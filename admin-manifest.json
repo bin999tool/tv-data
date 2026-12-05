@@ -1,0 +1,10 @@
+{
+  "app": "admin",
+  "versionCode": 21,
+  "versionName": "1.1.18",
+  "apkUrl": "https://aik.alwaysdata.net/r2drive/s.php?c=b7f2hm",
+  "apkMirrors": [],
+  "notes": "修复已知问题。",
+  "updatedAt": "2026-12-05",
+  "apkSha256": "ee701f85b131ae6b41a0f534551306e21f0f20af88c3a3c25f2b72201d1d033a"
+}
