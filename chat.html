@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>咱们的聊天群</title>
+<style>
+body{font-family:sans-serif;margin:0;background:#f5f5f5}
+#bar{background:#07c160;color:#fff;padding:12px 16px;font-size:18px}
+#msgs{padding:12px 12px 90px}
+.m{margin:8px 0;max-width:85%;padding:8px 12px;border-radius:10px;background:#fff;clear:both}
+.m.me{background:#95ec69;float:right}
+.m .who{font-size:12px;color:#888;margin-bottom:2px}
+.m .t{font-size:11px;color:#aaa;text-align:right}
+#foot{position:fixed;bottom:0;left:0;right:0;background:#fff;padding:8px;display:flex;gap:6px;border-top:1px solid #ddd}
+#txt{flex:1;font-size:16px;padding:10px;border:1px solid #ccc;border-radius:8px}
+button{background:#07c160;color:#fff;border:0;border-radius:8px;padding:0 18px;font-size:16px}
+#setup{padding:12px;background:#fff;margin:12px;border-radius:10px}
+#setup input{width:100%;padding:8px;margin:6px 0;box-sizing:border-box}
+select{font-size:16px;padding:8px}
+</style></head><body>
+<div id="bar">咱们的聊天群</div>
+<div id="setup">
+<div>我是：<select id="who"><option>宝宝</option><option>软软</option><option>豆包</option></select></div>
+<div>GitHub 口令（只存在你手机浏览器里）：<input id="tok" type="password" placeholder="粘贴 token"></div>
+<button onclick="saveSetup()">保存</button> <span id="st"></span>
+</div>
+<div id="msgs"></div>
+<div id="foot"><input id="txt" placeholder="说点什么…" onkeydown="if(event.key==='Enter')send()"><button onclick="send()">发送</button></div>
+<script>
+const REPO="bin999tool/tv-data", PATH="chat-messages.json";
+let msgs=[];
+function saveSetup(){localStorage.setItem("chat_who",document.getElementById("who").value);localStorage.setItem("chat_tok",document.getElementById("tok").value.trim());document.getElementById("st").textContent="已保存";load();}
+document.getElementById("who").value=localStorage.getItem("chat_who")||"宝宝";
+document.getElementById("tok").value=localStorage.getItem("chat_tok")||"";
+async function load(){
+  try{
+    const r=await fetch("https://cdn.jsdelivr.net/gh/"+REPO+"@main/"+PATH+"?t="+Date.now());
+    const d=await r.json(); msgs=d.messages||[]; render();
+  }catch(e){}
+}
+function render(){
+  const me=document.getElementById("who").value;
+  document.getElementById("msgs").innerHTML=msgs.map(m=>'<div class="m'+(m.who===me?' me':'')+'"><div class="who">'+m.who+'</div>'+m.text.replace(/</g,"&lt;")+'<div class="t">'+m.time+'</div></div>').join("");
+  window.scrollTo(0,document.body.scrollHeight);
+}
+async function send(){
+  const tok=localStorage.getItem("chat_tok"); const who=document.getElementById("who").value;
+  const txt=document.getElementById("txt").value.trim(); if(!txt)return;
+  if(!tok){alert("先保存 GitHub 口令");return;}
+  const api="https://api.github.com/repos/"+REPO+"/contents/"+PATH;
+  const h={Authorization:"Bearer "+tok,Accept:"application/vnd.github+json"};
+  const cur=await (await fetch(api,{headers:h})).json();
+  let data={messages:[]};
+  if(cur.content){data=JSON.parse(decodeURIComponent(escape(atob(cur.content.replace(/\n/g,"")))));}
+  data.messages.push({who:who,text:txt,time:new Date().toLocaleString("zh-CN",{hour12:false})});
+  data.messages=data.messages.slice(-200);
+  const body={message:"chat: "+who,content:btoa(unescape(encodeURIComponent(JSON.stringify(data,null,1)))),sha:cur.sha};
+  const r=await fetch(api,{method:"PUT",headers:h,body:JSON.stringify(body)});
+  if(r.ok){document.getElementById("txt").value="";msgs=data.messages;render();}
+  else{alert("发送失败："+r.status);}
+}
+load(); setInterval(load,10000);
+</script></body></html>
