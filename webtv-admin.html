@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>官网电视 · 节目单管理</title>
+<style>
+  * { box-sizing: border-box; }
+  body { font-family: sans-serif; margin: 0; background: #f5f5f5; color: #222; }
+  header { background: #1565c0; color: #fff; padding: 16px; font-size: 20px; font-weight: bold; }
+  .box { background: #fff; margin: 12px; padding: 14px; border-radius: 8px; }
+  .box h2 { margin: 0 0 10px; font-size: 17px; }
+  .tip { color: #555; font-size: 14px; line-height: 1.6; }
+  input, select { width: 100%; padding: 10px; font-size: 16px; margin: 6px 0; border: 1px solid #bbb; border-radius: 6px; }
+  button { font-size: 16px; padding: 10px 16px; border: 0; border-radius: 6px; background: #1565c0; color: #fff; margin: 4px 4px 4px 0; }
+  button.gray { background: #eee; color: #333; }
+  button.red { background: #c62828; }
+  button.small { font-size: 13px; padding: 5px 9px; }
+  .group-title { font-size: 17px; font-weight: bold; margin: 16px 0 6px; color: #1565c0; }
+  .ch { display: flex; align-items: center; gap: 6px; padding: 7px 0; border-bottom: 1px solid #eee; }
+  .ch .name { flex: 1; font-size: 16px; word-break: break-all; }
+  .ch .uri { color: #888; font-size: 12px; word-break: break-all; }
+  #status { font-size: 15px; margin-top: 8px; }
+  .ok { color: #2e7d32; } .err { color: #c62828; }
+</style>
+</head>
+<body>
+<header>官网电视 · 节目单管理</header>
+
+<div class="box">
+  <h2>第一步：填令牌（只需填一次）</h2>
+  <p class="tip">保存节目单要用到你的 GitHub 令牌。令牌只存在你自己这台手机的浏览器里，不会发给别人。
+  没有令牌就只能看、不能保存。填好点「保存令牌」。</p>
+  <input id="token" type="password" placeholder="把令牌粘贴到这里">
+  <button onclick="saveToken()">保存令牌</button>
+  <button class="gray" onclick="clearToken()">清除令牌</button>
+  <div id="tokenState" class="tip"></div>
+</div>
+
+<div class="box">
+  <h2>第二步：加台 / 改台</h2>
+  <p class="tip">填台名、官网播放页地址、选分组，点「加到节目单」。改已有的台：在下面列表里点「改」。
+  全部改完后点最下面的「保存到网上」，手机 APP 里打开就会自动变成新节目单，不用重装 APP。</p>
+  <input id="fTitle" placeholder="台名，如：湖南卫视">
+  <input id="fUri" placeholder="官网播放页地址，如：https://live.mgtv.com">
+  <input id="fUri2" placeholder="备用地址（可不填）">
+  <select id="fGroup"></select>
+  <input id="fNewGroup" placeholder="新分组名（选了「新分组」时填）" style="display:none">
+  <button onclick="addOrUpdate()" id="addBtn">加到节目单</button>
+  <button class="gray" onclick="cancelEdit()" id="cancelBtn" style="display:none">取消修改</button>
+</div>
+
+<div class="box">
+  <h2>节目单（共 <span id="count">…</span> 个台）</h2>
+  <div id="list">正在加载…</div>
+  <div style="margin-top:14px">
+    <button onclick="saveAll()">保存到网上</button>
+    <button class="gray" onclick="loadData()">重新加载</button>
+  </div>
+  <div id="status"></div>
+</div>
+
+<script>
+var REPO = 'bin999tool/tv-data';
+var FILE = 'webtv-channels.json';
+var data = { version: 0, channels: [] };
+var editIndex = -1;
+
+function $(id) { return document.getElementById(id); }
+function setStatus(msg, ok) {
+  var s = $('status');
+  s.textContent = msg;
+  s.className = ok ? 'ok' : 'err';
+}
+function token() { return localStorage.getItem('webtv_token') || ''; }
+function refreshTokenState() {
+  $('tokenState').textContent = token() ? '令牌已保存，可以保存节目单。' : '还没填令牌，现在只能看。';
+}
+function saveToken() {
+  var t = $('token').value.trim();
+  if (!t) { alert('先把令牌粘贴进来'); return; }
+  localStorage.setItem('webtv_token', t);
+  $('token').value = '';
+  refreshTokenState();
+  alert('令牌存好了');
+}
+function clearToken() {
+  localStorage.removeItem('webtv_token');
+  refreshTokenState();
+}
+
+function groups() {
+  var seen = {}, out = [];
+  data.channels.forEach(function (c) {
+    if (!seen[c.group]) { seen[c.group] = 1; out.push(c.group); }
+  });
+  return out;
+}
+
+function renderGroupOptions() {
+  var sel = $('fGroup');
+  sel.innerHTML = '';
+  groups().forEach(function (g) {
+    var o = document.createElement('option');
+    o.value = g; o.textContent = g;
+    sel.appendChild(o);
+  });
+  var o2 = document.createElement('option');
+  o2.value = '__new__'; o2.textContent = '＋ 新分组';
+  sel.appendChild(o2);
+  sel.onchange = function () {
+    $('fNewGroup').style.display = sel.value === '__new__' ? 'block' : 'none';
+  };
+}
+
+function render() {
+  $('count').textContent = data.channels.length;
+  var html = '';
+  var lastGroup = null;
+  data.channels.forEach(function (c, i) {
+    if (c.group !== lastGroup) {
+      html += '<div class="group-title">' + esc(c.group) + '</div>';
+      lastGroup = c.group;
+    }
+    html += '<div class="ch"><div class="name">' + esc(c.title) +
+      '<div class="uri">' + esc(c.uris.join(' / ')) + '</div></div>' +
+      '<button class="small gray" onclick="moveCh(' + i + ',-1)">↑</button>' +
+      '<button class="small gray" onclick="moveCh(' + i + ',1)">↓</button>' +
+      '<button class="small" onclick="editCh(' + i + ')">改</button>' +
+      '<button class="small red" onclick="delCh(' + i + ')">删</button></div>';
+  });
+  $('list').innerHTML = html || '节目单是空的';
+  renderGroupOptions();
+}
+
+function esc(s) {
+  return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+}
+
+function addOrUpdate() {
+  var title = $('fTitle').value.trim();
+  var uri = $('fUri').value.trim();
+  var uri2 = $('fUri2').value.trim();
+  var group = $('fGroup').value === '__new__' ? $('fNewGroup').value.trim() : $('fGroup').value;
+  if (!title) { alert('台名没填'); return; }
+  if (!/^https?:\/\//.test(uri)) { alert('地址要以 http:// 或 https:// 开头'); return; }
+  if (!group) { alert('分组没填'); return; }
+  var uris = [uri];
+  if (uri2) {
+    if (!/^https?:\/\//.test(uri2)) { alert('备用地址要以 http:// 或 https:// 开头'); return; }
+    uris.push(uri2);
+  }
+  var ch = { group: group, logo: '', name: '', title: title, uris: uris };
+  if (editIndex >= 0) {
+    data.channels[editIndex] = ch;
+    cancelEdit();
+  } else {
+    data.channels.push(ch);
+  }
+  sortByGroup();
+  render();
+  setStatus('已改好，记得点「保存到网上」', true);
+  $('fTitle').value = ''; $('fUri').value = ''; $('fUri2').value = '';
+}
+
+function sortByGroup() {
+  var order = {};
+  groups().forEach(function (g, i) { order[g] = i; });
+  data.channels.sort(function (a, b) { return (order[a.group] || 0) - (order[b.group] || 0); });
+}
+
+function editCh(i) {
+  var c = data.channels[i];
+  editIndex = i;
+  $('fTitle').value = c.title;
+  $('fUri').value = c.uris[0] || '';
+  $('fUri2').value = c.uris[1] || '';
+  $('fGroup').value = c.group;
+  $('addBtn').textContent = '保存修改';
+  $('cancelBtn').style.display = 'inline-block';
+  window.scrollTo(0, 0);
+}
+function cancelEdit() {
+  editIndex = -1;
+  $('addBtn').textContent = '加到节目单';
+  $('cancelBtn').style.display = 'none';
+  $('fTitle').value = ''; $('fUri').value = ''; $('fUri2').value = '';
+}
+function delCh(i) {
+  if (!confirm('删掉「' + data.channels[i].title + '」？')) return;
+  data.channels.splice(i, 1);
+  render();
+  setStatus('已删，记得点「保存到网上」', true);
+}
+function moveCh(i, dir) {
+  var j = i + dir;
+  if (j < 0 || j >= data.channels.length) return;
+  var t = data.channels[i];
+  data.channels[i] = data.channels[j];
+  data.channels[j] = t;
+  render();
+}
+
+function loadData() {
+  setStatus('正在加载节目单…', true);
+  fetch('https://cdn.jsdelivr.net/gh/' + REPO + '@main/' + FILE + '?t=' + Date.now())
+    .then(function (r) { return r.json(); })
+    .then(function (d) {
+      data = d;
+      render();
+      setStatus('加载好了（节目单版本 ' + d.version + '）', true);
+    })
+    .catch(function () {
+      fetch('https://raw.githubusercontent.com/' + REPO + '/main/' + FILE)
+        .then(function (r) { return r.json(); })
+        .then(function (d) { data = d; render(); setStatus('加载好了', true); })
+        .catch(function () { setStatus('节目单加载失败，检查网络后点「重新加载」', false); });
+    });
+}
+
+function saveAll() {
+  if (!token()) { alert('先在上面填令牌'); return; }
+  if (data.channels.length < 10) { alert('台太少了（不到 10 个），先检查是不是误删'); return; }
+  setStatus('正在保存…', true);
+  var headers = { 'Authorization': 'Bearer ' + token(), 'Accept': 'application/vnd.github+json' };
+  fetch('https://api.github.com/repos/' + REPO + '/contents/' + FILE, { headers: headers })
+    .then(function (r) { return r.json(); })
+    .then(function (cur) {
+      var newData = { version: (data.version || 0) + 1, channels: data.channels };
+      var body = {
+        message: 'webtv channels v' + newData.version,
+        content: btoa(unescape(encodeURIComponent(JSON.stringify(newData, null, 1)))),
+        sha: cur.sha
+      };
+      return fetch('https://api.github.com/repos/' + REPO + '/contents/' + FILE, {
+        method: 'PUT',
+        headers: headers,
+        body: JSON.stringify(body)
+      }).then(function (r) {
+        if (!r.ok) throw new Error('HTTP ' + r.status);
+        data = newData;
+        setStatus('保存成功！手机 APP 打开就会自动变成新节目单（版本 ' + newData.version + '）。', true);
+        fetch('https://purge.jsdelivr.net/gh/' + REPO + '@main/' + FILE).catch(function () {});
+      });
+    })
+    .catch(function (e) {
+      setStatus('保存失败（' + e.message + '）。令牌不对或没权限时也会这样，检查令牌后重试。', false);
+    });
+}
+
+refreshTokenState();
+loadData();
+</script>
+</body>
+</html>
