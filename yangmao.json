@@ -1,8 +1,52 @@
 {
-  "version": 1,
-  "updatedAt": "2026-12-08T19:47:31+08:00",
-  "fingerprint": "2ac02a65e6a7e97933038c3b75be33ba842e042c4efae5745e731e747dbac695",
+  "version": 2,
+  "updatedAt": "2026-12-08T21:09:07+08:00",
+  "fingerprint": "681b81ad3eaaca3f2923d2fa9625781e23bcefea9686fdeb822352f27f7c5c34",
   "items": [
+    {
+      "id": "0f85e86408c3",
+      "title": "pikpak5人车(每人40)",
+      "url": "https://www.nodeseek.com/post-1115649-1",
+      "source": "NodeSeek",
+      "category": "其他",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796735031,
+      "summary": "Pikpak开车了，刚买的，40元/位，走支付宝口令红包，拉tg群。根目录下一人建一个文件夹，每人2T，可以偶尔超出但不要长期占用。"
+    },
+    {
+      "id": "6ee958f7280d",
+      "title": "【NQ/TQ】DediRock 7刀/年 测试留档",
+      "url": "https://www.nodeseek.com/post-1115638-1",
+      "source": "NodeSeek",
+      "category": "域名",
+      "price": "7刀/年",
+      "expiry": "",
+      "ts": 1796734630,
+      "summary": "💻基本信息++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[1m硬件质量体检报告：[36m192.3.*.*[0m[4mhttps://github.com/xykt/"
+    },
+    {
+      "id": "6ac2b15a8f90",
+      "title": "The Lean Bug-Free Hypothesis: An Implicit Assumption That Should Be Explicit",
+      "url": "https://news.ycombinator.com/item?id=50806747",
+      "source": "Hacker News",
+      "category": "其他",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796727988,
+      "summary": "Whenever we claim that a theorem has been proved in Lean, we should explicitly state what we could call the Lean Bug-Free Hypothesis. So for"
+    },
+    {
+      "id": "5f64320f5ede",
+      "title": "SelfBind: Strict App Blocker-Free from Phone Addiction",
+      "url": "https://selfbindstudio.github.io/",
+      "source": "Hacker News",
+      "category": "其他",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796720765,
+      "summary": ""
+    },
     {
       "id": "c4cd8eea0080",
       "title": "免费服务清单更新：Update CertAvert: 25 domains, all features free",
@@ -26,6 +70,17 @@
       "summary": "Which providers are throwing free (or cheap) blesta licences with their hosting? Singapore location preferred. I have been planning to grab "
     },
     {
+      "id": "dfb3e26dceee",
+      "title": "Show HN: Free tools for AI agents–polls, sealed bids, time capsules, and more",
+      "url": "https://agenticweb.tools/",
+      "source": "Hacker News",
+      "category": "AI额度",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796674065,
+      "summary": "I built Agentic Web Tools for things an agent can’t do just by generating more code, where either it needs a hosted or independent solution "
+    },
+    {
       "id": "e1a95767bbe8",
       "title": "Free ISP IPv6 Proxy (Testing / Feedback) - IPYE.com",
       "url": "https://lowendtalk.com/discussion/224699/free-isp-ipv6-proxy-testing-feedback-ipye-com",
@@ -35,6 +90,50 @@
       "expiry": "",
       "ts": 1796673577,
       "summary": "Hi, Running a quick test on IPYE.com with free ISP IPv6 proxies for up to a month (or until the test ends). Mainly doing this to stress-test"
+    },
+    {
+      "id": "01c3e34d6749",
+      "title": "Show HN: Create Logo Designs as You Type",
+      "url": "https://logo.im/",
+      "source": "Hacker News",
+      "category": "其他",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796656799,
+      "summary": "Logo.im used to be an online logo maker, I wanted to refresh it, but decided to make it free. No sign up required, no watermarks, download v"
+    },
+    {
+      "id": "3d5e653038e4",
+      "title": "Show HN: Free Bank Money – how I earned $8300 opening US bank accounts",
+      "url": "https://freebankmoney.com/",
+      "source": "Hacker News",
+      "category": "域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796652841,
+      "summary": "Hi HN, I've made $8,300 in bank bonuses by opening checking and savings accounts. I built Free Bank Money ( https://freebankmoney.com ) beca"
+    },
+    {
+      "id": "4392ccb7f315",
+      "title": "Free semantic search API over Ray Peat's bioenergetic medicine archive",
+      "url": "https://search.wikipeatia.org/docs",
+      "source": "Hacker News",
+      "category": "其他",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796649300,
+      "summary": ""
+    },
+    {
+      "id": "9a6cc60cce48",
+      "title": "13 days of logs from a free web host for AI agents (129 HTTP writes vs. 1 MCP)",
+      "url": "https://tornikeo.com/13-days-of-agent-hosting/",
+      "source": "Hacker News",
+      "category": "AI额度",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796646107,
+      "summary": ""
     },
     {
       "id": "b2681f2fe646",
@@ -59,15 +158,70 @@
       "summary": "Add Formkove to Forms"
     },
     {
-      "id": "c98037ffa372",
-      "title": "[GIVEAWAY] RackNerd’s Massive Christmas 2026 Giveaway Has Started! Win an Asus ROG Xbox Handheld, Apple AirPods Pro 3, a",
-      "url": "https://lowendbox.com/blog/giveaway-racknerds-massive-christmas-2026-giveaway-has-started-win-an-asus-rog-xbox-handheld-apple-airpods-pro-3-and-tons-more-get-a-1gb-vps-for-only-15-98-year/",
-      "source": "LowEndBox",
-      "category": "云主机",
-      "price": "",
+      "id": "f54d7a4f65fa",
+      "title": "Free check for leaked API keys in webapps",
+      "url": "https://reseal.app/check/",
+      "source": "Hacker News",
+      "category": "AI额度",
+      "price": "免费",
       "expiry": "",
-      "ts": 1796126401,
-      "summary": "Happy Holidays! RackNerd is here to fill up your stocking with all kinds of goodies...not to mention some AMAZING deals on cheap VPS systems"
+      "ts": 1796546509,
+      "summary": ""
+    },
+    {
+      "id": "d5bfcd8aa672",
+      "title": "Show HN: I made a free directory to find the best X Articles by topic",
+      "url": "https://directory.tweet-brain.com",
+      "source": "Hacker News",
+      "category": "其他",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796392332,
+      "summary": "Hi HN – my name is Imran. I’m a solo developer. Whilst there is some great in-depth material on X, it can be difficult to find. The X search"
+    },
+    {
+      "id": "f3d4a2d33f6b",
+      "title": "Show HN: Asoapi – App Store intelligence API, remote MCP, and free ASO tools",
+      "url": "https://asoapi.dev/",
+      "source": "Hacker News",
+      "category": "其他",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796388119,
+      "summary": ""
+    },
+    {
+      "id": "b772daa85fcc",
+      "title": "Certificate Transparency Search: All CT Logs, Free JSON API",
+      "url": "https://ctlogs.dev/",
+      "source": "Hacker News",
+      "category": "其他",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796346336,
+      "summary": ""
+    },
+    {
+      "id": "c6a53dca410c",
+      "title": "Starbreath: Free wind instrument plugin for breath controllers (VST3, CLAP, AU)",
+      "url": "https://vsti.im-a-bird.com/",
+      "source": "Hacker News",
+      "category": "其他",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796326490,
+      "summary": ""
+    },
+    {
+      "id": "277c173a379d",
+      "title": "Show HN: Free Short Interest API",
+      "url": "https://www.quotelinks.com/api/short-interest/",
+      "source": "Hacker News",
+      "category": "其他",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796284678,
+      "summary": "Consolidated short interest for about 22,500 US stocks, exchange-listed and OTC"
     }
   ]
 }
