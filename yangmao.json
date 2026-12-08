@@ -1,8 +1,21 @@
 {
-  "version": 7,
-  "updatedAt": "2026-12-09T02:16:57+08:00",
-  "fingerprint": "c7abba0a17ce310702e6798707cbf0f67318607d507a3b37ab02114968df99e6",
+  "version": 8,
+  "updatedAt": "2026-12-09T04:50:41+08:00",
+  "fingerprint": "e840ecf8e9d8ea6f5c8f69859565fc210b5f78e77cca62ba720716c97b9bada9",
   "items": [
+    {
+      "id": "f4f6f9a75e10",
+      "title": "Cloudflare R2 price go up",
+      "url": "https://lowendtalk.com/discussion/224739/cloudflare-r2-price-go-up",
+      "source": "LowEndTalk",
+      "category": "云主机",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796762547,
+      "summary": "i don't care about R2, i just hope Cloudflare don't cut their free tier service, honestly, I’ve taken huge advantage of Cloudflare Read the ",
+      "title_zh": "Cloudflare R2 价格上涨",
+      "summary_zh": "我不在乎R2，我只希望Cloudflare不要削减他们的免费套餐服务。老实说，我从Cloudflare那里受益匪浅。阅读"
+    },
     {
       "id": "0957e6f5d373",
       "title": "FreeDns平台免费永久域名 （可挂cf",
@@ -159,18 +172,6 @@
       "summary_zh": "我构建了“智能体 Web 工具”，用于处理智能体无法仅通过生成更多代码就能完成的任务，这些任务需要托管式或独立式解决方案。"
     },
     {
-      "id": "e1a95767bbe8",
-      "title": "Free ISP IPv6 Proxy (Testing / Feedback) - IPYE.com",
-      "url": "https://lowendtalk.com/discussion/224699/free-isp-ipv6-proxy-testing-feedback-ipye-com",
-      "source": "LowEndTalk",
-      "category": "域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796673577,
-      "summary": "Hi, Running a quick test on IPYE.com with free ISP IPv6 proxies for up to a month (or until the test ends). Mainly doing this to stress-test",
-      "title_zh": "免费 ISP IPv6 代理（测试/反馈）- IPYE.com"
-    },
-    {
       "id": "01c3e34d6749",
       "title": "Show HN: Create Logo Designs as You Type",
       "url": "https://logo.im/",
@@ -256,6 +257,19 @@
       "ts": 1796326490,
       "summary": "",
       "title_zh": "Starbreath：适用于吹奏控制器的免费管乐器插件（VST3、CLAP、AU）"
+    },
+    {
+      "id": "945d96810b7d",
+      "title": "Show HN: Platen Reader, a free and OSS EPUB Reader for iOS and Mac",
+      "url": "https://shahidhussain.com/projects/platen-reader/",
+      "source": "Hacker News",
+      "category": "其他",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796220698,
+      "summary": "I’m a nerd, avid reader, occasional author. I created Platen Reader, a reading app for iOS and Mac. I created it because when I open an eboo",
+      "title_zh": "Show HN：Platen Reader，一款适用于iOS和Mac的免费开源EPUB阅读器",
+      "summary_zh": "我是一个书呆子，一个狂热的读者，偶尔也会写点东西。我开发了 Platen Reader，一款适用于 iOS 和 Mac 的阅读应用。我之所以开发这款应用，是因为当我打开一本电子书时……"
     }
   ]
 }
