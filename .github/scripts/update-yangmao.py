@@ -10,6 +10,7 @@ import html
 import json
 import re
 import sys
+import time
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -285,6 +286,64 @@ def score(item):
     return s
 
 
+def is_english(text):
+    letters = [c for c in text if c.isalpha()]
+    if len(letters) < 8:
+        return False
+    latin = sum(1 for c in letters if ord(c) < 128)
+    cjk = sum(1 for c in letters if 0x4E00 <= ord(c) <= 0x9FFF)
+    return latin / len(letters) > 0.6 and cjk / len(letters) < 0.1
+
+
+def translate_zh(text):
+    """免费翻译：MyMemory（带 de 邮箱额度更高）→ LibreTranslate 公共实例兜底；
+    全失败返回 None，页面回退显示原文。在 Actions 环境跑，IP 额度与本地不同。"""
+    q = urllib.parse.quote(text[:450])
+    url = f"https://api.mymemory.translated.net/get?q={q}&langpair=en|zh-CN&de=yangmao@bin999tool.github.io"
+    try:
+        data = json.loads(fetch(url, timeout=20))
+        if str(data.get("responseStatus")) == "200":
+            out = (data.get("responseData") or {}).get("translatedText", "").strip()
+            if out and "MYMEMORY WARNING" not in out.upper() and "QUERY LENGTH LIMIT" not in out.upper():
+                return out
+    except Exception:
+        pass
+    for host in ("https://translate.astian.org/translate", "https://lt.vern.cc/translate"):
+        try:
+            body = json.dumps({"q": text[:450], "source": "en", "target": "zh", "format": "text"}).encode()
+            req = urllib.request.Request(host, data=body, headers={**H, "Content-Type": "application/json"})
+            with urllib.request.urlopen(req, timeout=20) as r:
+                data = json.loads(r.read())
+            out = (data.get("translatedText") or "").strip()
+            if out:
+                return out
+        except Exception:
+            continue
+    return None
+
+
+def add_translations(items, limit=12):
+    """给英文条目补 title_zh/summary_zh（已有译文不重复翻，省免费额度）。"""
+    done = 0
+    for it in items:
+        if done >= limit:
+            break
+        if it.get("title_zh"):
+            continue
+        if not is_english(it["title"] + " " + it.get("summary", "")):
+            continue
+        zh = translate_zh(it["title"])
+        if zh:
+            it["title_zh"] = clean(zh, 120)
+            done += 1
+        if it.get("summary") and is_english(it["summary"]):
+            zhs = translate_zh(it["summary"])
+            if zhs:
+                it["summary_zh"] = clean(zhs, 200)
+        time.sleep(0.4)
+    return done
+
+
 def main():
     raw = []
     raw += rss_items("https://rss.nodeseek.com/", "NodeSeek")
@@ -308,6 +367,12 @@ def main():
 
     pool = {}
     for it in old_items + raw:
+        prev = pool.get(it["id"])
+        if prev:
+            # 新抓的条目没译文时，沿用旧译文，别白翻
+            for k in ("title_zh", "summary_zh"):
+                if not it.get(k) and prev.get(k):
+                    it[k] = prev[k]
         pool[it["id"]] = it
 
     items = [it for it in pool.values() if acceptable(it)]
@@ -340,7 +405,11 @@ def main():
         print(f"too few items ({len(final)}); keeping old yangmao.json")
         return 1
 
-    fp_src = "|".join(f"{it['id']}:{it['title']}:{it['price']}:{it['expiry']}" for it in sorted(final, key=lambda x: x["id"]))
+    n_zh = add_translations(final)
+    if n_zh:
+        print(f"translated {n_zh} English items to Chinese")
+
+    fp_src = "|".join(f"{it['id']}:{it['title']}:{it.get('title_zh','')}:{it['price']}:{it['expiry']}" for it in sorted(final, key=lambda x: x["id"]))
     fp = hashlib.sha256(fp_src.encode()).hexdigest()
     if fp == old_fp:
         print("unchanged; no version bump, no commit")
