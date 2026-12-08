@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-08T19:43:07+08:00",
+  "items": [
+    {
+      "id": "c4cd8eea0080",
+      "title": "免费服务清单更新：Update CertAvert: 25 domains, all features free",
+      "url": "https://github.com/ripienaar/free-for-dev/commit/ed5fcf377cf3370eb8476b5de676aadfe7fbd66c",
+      "source": "free-for-dev",
+      "category": "域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796712790,
+      "summary": "Update CertAvert: 25 domains, all features free Updated CertAvert free plan details to allow monitoring of 25 domains instead of 15, and add"
+    },
+    {
+      "id": "907f6e8bd610",
+      "title": "Free Blesta licenses with hosting",
+      "url": "https://lowendtalk.com/discussion/224700/free-blesta-licenses-with-hosting",
+      "source": "LowEndTalk",
+      "category": "其他",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796674408,
+      "summary": "Which providers are throwing free (or cheap) blesta licences with their hosting? Singapore location preferred. I have been planning to grab "
+    },
+    {
+      "id": "e1a95767bbe8",
+      "title": "Free ISP IPv6 Proxy (Testing / Feedback) - IPYE.com",
+      "url": "https://lowendtalk.com/discussion/224699/free-isp-ipv6-proxy-testing-feedback-ipye-com",
+      "source": "LowEndTalk",
+      "category": "域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796673577,
+      "summary": "Hi, Running a quick test on IPYE.com with free ISP IPv6 proxies for up to a month (or until the test ends). Mainly doing this to stress-test"
+    },
+    {
+      "id": "b2681f2fe646",
+      "title": "MUSE 免费 150 亿互助",
+      "url": "https://www.v2ex.com/t/1262766",
+      "source": "V2EX",
+      "category": "AI额度",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796624924,
+      "summary": "https://t.me/muse_token_store_bot?start=ref_6289609817 30 亿 https://t.me/xingliu_musebot?start=ref_6289609817 30 亿 https://t.me/MusePromoteB"
+    },
+    {
+      "id": "153e3a2f460a",
+      "title": "免费服务清单更新：Add Formkove to Forms",
+      "url": "https://github.com/ripienaar/free-for-dev/commit/cd28b912cf93bc011c59cee0a0f3e53c7d2131d2",
+      "source": "free-for-dev",
+      "category": "其他",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796600257,
+      "summary": "Add Formkove to Forms"
+    },
+    {
+      "id": "c98037ffa372",
+      "title": "[GIVEAWAY] RackNerd’s Massive Christmas 2026 Giveaway Has Started! Win an Asus ROG Xbox Handheld, Apple AirPods Pro 3, a",
+      "url": "https://lowendbox.com/blog/giveaway-racknerds-massive-christmas-2026-giveaway-has-started-win-an-asus-rog-xbox-handheld-apple-airpods-pro-3-and-tons-more-get-a-1gb-vps-for-only-15-98-year/",
+      "source": "LowEndBox",
+      "category": "云主机",
+      "price": "",
+      "expiry": "",
+      "ts": 1796126401,
+      "summary": "Happy Holidays! RackNerd is here to fill up your stocking with all kinds of goodies...not to mention some AMAZING deals on cheap VPS systems"
+    }
+  ]
+}
