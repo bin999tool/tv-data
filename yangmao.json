@@ -1,8 +1,21 @@
 {
-  "version": 5,
-  "updatedAt": "2026-12-08T23:57:26+08:00",
-  "fingerprint": "afae792d0db258210f63a57ba655df5392e1131255f7ca6201cb9d0649f3fbc8",
+  "version": 6,
+  "updatedAt": "2026-12-09T01:09:07+08:00",
+  "fingerprint": "19c9effea48f801093e1900dcf038f6667e93d51dcc492a80e01174530145607",
   "items": [
+    {
+      "id": "d493a534b7ee",
+      "title": "Ask HN: Has AI freed smart people from feeling they owe their brain to society?",
+      "url": "https://news.ycombinator.com/item?id=50810496",
+      "source": "Hacker News",
+      "category": "AI额度",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796747446,
+      "summary": "It seems that highly intelligent people would no longer feel the need to use their brain power to contribute to society in a useful way sinc",
+      "title_zh": "请教HN：人工智能是否让聪明人不再觉得他们的大脑对社会有亏欠？",
+      "summary_zh": "似乎高智商的人不再觉得有必要用自己的脑力来为社会做出有益的贡献，因为"
+    },
     {
       "id": "3423fb15bb02",
       "title": "dartnode中奖的机器VPS-3免费一年",
