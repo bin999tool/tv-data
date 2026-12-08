@@ -1,8 +1,41 @@
 {
-  "version": 8,
-  "updatedAt": "2026-12-09T04:50:41+08:00",
-  "fingerprint": "e840ecf8e9d8ea6f5c8f69859565fc210b5f78e77cca62ba720716c97b9bada9",
+  "version": 9,
+  "updatedAt": "2026-12-09T07:54:43+08:00",
+  "fingerprint": "04e7b2fd805ae442d6cfb7cc22f595521bc4d8f27ce21edcdc35325f0dc6d306",
   "items": [
+    {
+      "id": "0fdb42725fa7",
+      "title": "【出】shandun de 9929 3刀款",
+      "url": "https://www.nodeseek.com/post-1116267-1",
+      "source": "NodeSeek",
+      "category": "其他",
+      "price": "免费",
+      "expiry": "2026-12-16",
+      "ts": 1796773877,
+      "summary": "总价10元出，12月16日到期ip未被墙过ns邮箱push出"
+    },
+    {
+      "id": "afe6fc8daf97",
+      "title": "【收】450元收12月9日~15日的临期team母号，Q：1907245049",
+      "url": "https://www.nodeseek.com/post-1116259-1",
+      "source": "NodeSeek",
+      "category": "其他",
+      "price": "免费",
+      "expiry": "2026-12-09",
+      "ts": 1796772921,
+      "summary": "450元收临期team母号非盈利也可以但是需要初始所有者，空间不能换过所有人的有的加Q联系：1907245049"
+    },
+    {
+      "id": "ddcaf8759d43",
+      "title": "Bero-今天圣诞活动是每在我们这里注册满一年，您即可获得一天免费使用您选择的服务的机会，至少一年。",
+      "url": "https://www.nodeseek.com/post-1116247-1",
+      "source": "NodeSeek",
+      "category": "其他",
+      "price": "免费",
+      "expiry": "2026-12-24",
+      "ts": 1796771180,
+      "summary": "活动地址：https://bero-host.de/aktion/advent登录后开满15扇门，12月24日送€3.00余额每在我们这里注册满一年，您即可获得一天免费使用您选择的服务的机会，至少一年。我tmd一天也没"
+    },
     {
       "id": "f4f6f9a75e10",
       "title": "Cloudflare R2 price go up",
@@ -50,17 +83,6 @@
       "summary": "It seems that highly intelligent people would no longer feel the need to use their brain power to contribute to society in a useful way sinc",
       "title_zh": "请教HN：人工智能是否让聪明人不再觉得他们的大脑对社会有亏欠？",
       "summary_zh": "似乎高智商的人不再觉得有必要用自己的脑力来为社会做出有益的贡献，因为"
-    },
-    {
-      "id": "3423fb15bb02",
-      "title": "dartnode中奖的机器VPS-3免费一年",
-      "url": "https://www.nodeseek.com/post-1115850-1",
-      "source": "NodeSeek",
-      "category": "云主机",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796740482,
-      "summary": "等了7天也是终于等到了，这硬盘是真的辣鸡，免费使用一年也不错💻基本信息++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[1m硬件质量体检报告：[36m166.88.*."
     },
     {
       "id": "556345ead0a3",
