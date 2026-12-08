@@ -294,6 +294,10 @@ def main():
     raw += freefordev_items()
     raw += hn_items()
 
+    if not raw:
+        print("all sources failed; keeping old yangmao.json")
+        return 1
+
     try:
         old = json.load(open("yangmao.json", encoding="utf-8"))
         old_items = old.get("items", [])
