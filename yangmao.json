@@ -1,8 +1,30 @@
 {
-  "version": 3,
-  "updatedAt": "2026-12-08T22:39:19+08:00",
-  "fingerprint": "42a8a9d0c6264be9d52dcc6ef9bd4e36d5a6eff885678ce806bcdf8a102ee525",
+  "version": 4,
+  "updatedAt": "2026-12-08T22:40:44+08:00",
+  "fingerprint": "812d88bb5938ae721df29960eec17cc8d558cad7ef17b1f2ce8858c75ff18af9",
   "items": [
+    {
+      "id": "3423fb15bb02",
+      "title": "dartnode中奖的机器VPS-3免费一年",
+      "url": "https://www.nodeseek.com/post-1115850-1",
+      "source": "NodeSeek",
+      "category": "云主机",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796740482,
+      "summary": "等了7天也是终于等到了，这硬盘是真的辣鸡，免费使用一年也不错💻基本信息++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[1m硬件质量体检报告：[36m166.88.*."
+    },
+    {
+      "id": "61baf2936697",
+      "title": "Claude 通过 ios 订阅 MAX",
+      "url": "https://www.nodeseek.com/post-1115848-1",
+      "source": "NodeSeek",
+      "category": "AI额度",
+      "price": "100刀",
+      "expiry": "",
+      "ts": 1796740358,
+      "summary": "为何不是100刀，是124$？"
+    },
     {
       "id": "556345ead0a3",
       "title": "【收】Gcash代付",
@@ -13,6 +35,56 @@
       "expiry": "",
       "ts": 1796739614,
       "summary": "金额不大，买点东西大概10元左右，扫码就行"
+    },
+    {
+      "id": "d148c939836e",
+      "title": "Show HN: Free app to master mental math for kids: MathDojo",
+      "url": "https://apps.apple.com/us/app/mathdojo/id6820043175",
+      "source": "Hacker News",
+      "category": "其他",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796738130,
+      "summary": "Hi HN, a buddy and I created a mental math arithmetic app for kids app that I am proud of and wish to share with you called MathDojo. No sig",
+      "title_zh": "Show HN：帮助孩子掌握心算技巧的免费应用程序：MathDojo",
+      "summary_zh": "HN，您好！我和一个朋友为孩子们开发了一款心算应用，我对此感到自豪，并希望与您分享，这款应用名为MathDojo。无签名。"
+    },
+    {
+      "id": "2852e0015076",
+      "title": "Orbitly – a free night-sky dashboard (Moon, Aurora, ISS, planets)",
+      "url": "https://getorbitly.app/",
+      "source": "Hacker News",
+      "category": "其他",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796735590,
+      "summary": "",
+      "title_zh": "Orbitly – 免费的夜空仪表板（月亮、极光、国际空间站、行星）"
+    },
+    {
+      "id": "6ac2b15a8f90",
+      "title": "The Lean Bug-Free Hypothesis: An Implicit Assumption That Should Be Explicit",
+      "url": "https://news.ycombinator.com/item?id=50806747",
+      "source": "Hacker News",
+      "category": "其他",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796727988,
+      "summary": "Whenever we claim that a theorem has been proved in Lean, we should explicitly state what we could call the Lean Bug-Free Hypothesis. So for",
+      "title_zh": "精益无缺陷假设：一个应予明示的隐含假设",
+      "summary_zh": "每当我们声称一个定理已在Lean中得到证明时，我们都应明确说明我们可以称之为“Lean无缺陷假设”的内容。因此，对于"
+    },
+    {
+      "id": "5f64320f5ede",
+      "title": "SelfBind: Strict App Blocker-Free from Phone Addiction",
+      "url": "https://selfbindstudio.github.io/",
+      "source": "Hacker News",
+      "category": "其他",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796720765,
+      "summary": "",
+      "title_zh": "SelfBind：严格的应用程序拦截器——摆脱手机成瘾"
     },
     {
       "id": "c4cd8eea0080",
@@ -39,6 +111,19 @@
       "title_zh": "免费 Blesta 授权（随主机赠送）"
     },
     {
+      "id": "dfb3e26dceee",
+      "title": "Show HN: Free tools for AI agents–polls, sealed bids, time capsules, and more",
+      "url": "https://agenticweb.tools/",
+      "source": "Hacker News",
+      "category": "AI额度",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796674065,
+      "summary": "I built Agentic Web Tools for things an agent can’t do just by generating more code, where either it needs a hosted or independent solution ",
+      "title_zh": "Show HN：面向AI代理的免费工具——投票、密封竞标、时间胶囊等",
+      "summary_zh": "我构建了“智能体 Web 工具”，用于处理智能体无法仅通过生成更多代码就能完成的任务，这些任务需要托管式或独立式解决方案。"
+    },
+    {
       "id": "e1a95767bbe8",
       "title": "Free ISP IPv6 Proxy (Testing / Feedback) - IPYE.com",
       "url": "https://lowendtalk.com/discussion/224699/free-isp-ipv6-proxy-testing-feedback-ipye-com",
@@ -51,6 +136,56 @@
       "title_zh": "免费 ISP IPv6 代理（测试/反馈）- IPYE.com"
     },
     {
+      "id": "01c3e34d6749",
+      "title": "Show HN: Create Logo Designs as You Type",
+      "url": "https://logo.im/",
+      "source": "Hacker News",
+      "category": "其他",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796656799,
+      "summary": "Logo.im used to be an online logo maker, I wanted to refresh it, but decided to make it free. No sign up required, no watermarks, download v",
+      "title_zh": "Hacker News 展示：边打字边创作徽标设计",
+      "summary_zh": "Logo.im曾经是一款在线Logo制作工具，我想对其进行更新，但决定将其改为免费。无需注册，无水印，下载v"
+    },
+    {
+      "id": "3d5e653038e4",
+      "title": "Show HN: Free Bank Money – how I earned $8300 opening US bank accounts",
+      "url": "https://freebankmoney.com/",
+      "source": "Hacker News",
+      "category": "域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796652841,
+      "summary": "Hi HN, I've made $8,300 in bank bonuses by opening checking and savings accounts. I built Free Bank Money ( https://freebankmoney.com ) beca",
+      "title_zh": "Show HN：免费银行资金——我如何通过开设美国银行账户赚取8300美元",
+      "summary_zh": "HN，大家好！我通过开立支票账户和储蓄账户赚取了8300美元的银行奖金。我创建了Free Bank Money（ https://freebankmoney.com ） ，因为"
+    },
+    {
+      "id": "4392ccb7f315",
+      "title": "Free semantic search API over Ray Peat's bioenergetic medicine archive",
+      "url": "https://search.wikipeatia.org/docs",
+      "source": "Hacker News",
+      "category": "其他",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796649300,
+      "summary": "",
+      "title_zh": "基于雷·皮特（Ray Peat）生物能量医学档案的免费语义搜索API"
+    },
+    {
+      "id": "9a6cc60cce48",
+      "title": "13 days of logs from a free web host for AI agents (129 HTTP writes vs. 1 MCP)",
+      "url": "https://tornikeo.com/13-days-of-agent-hosting/",
+      "source": "Hacker News",
+      "category": "AI额度",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796646107,
+      "summary": "",
+      "title_zh": "来自免费网络主机的 AI 代理 13 天日志（129 次 HTTP 写操作 vs. 1 次 MCP）"
+    },
+    {
       "id": "b2681f2fe646",
       "title": "MUSE 免费 150 亿互助",
       "url": "https://www.v2ex.com/t/1262766",
@@ -59,7 +194,9 @@
       "price": "免费",
       "expiry": "",
       "ts": 1796624924,
-      "summary": "https://t.me/muse_token_store_bot?start=ref_6289609817 30 亿 https://t.me/xingliu_musebot?start=ref_6289609817 30 亿 https://t.me/MusePromoteB"
+      "summary": "https://t.me/muse_token_store_bot?start=ref_6289609817 30 亿 https://t.me/xingliu_musebot?start=ref_6289609817 30 亿 https://t.me/MusePromoteB",
+      "title_zh": "MUSE 免费 150 亿互助",
+      "summary_zh": "https://t.me/muse_token_store_bot?start=ref_6289609817 30亿 https://t.me/xingliu_musebot?start=ref_6289609817 30亿 https://t.me/MusePromoteB"
     },
     {
       "id": "153e3a2f460a",
@@ -72,6 +209,30 @@
       "ts": 1796600257,
       "summary": "Add Formkove to Forms",
       "title_zh": "免费服务清单更新：表单类新增 Formkove"
+    },
+    {
+      "id": "f54d7a4f65fa",
+      "title": "Free check for leaked API keys in webapps",
+      "url": "https://reseal.app/check/",
+      "source": "Hacker News",
+      "category": "AI额度",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796546509,
+      "summary": "",
+      "title_zh": "免费检查 Web 应用中是否存在泄露的 API 密钥"
+    },
+    {
+      "id": "c6a53dca410c",
+      "title": "Starbreath: Free wind instrument plugin for breath controllers (VST3, CLAP, AU)",
+      "url": "https://vsti.im-a-bird.com/",
+      "source": "Hacker News",
+      "category": "其他",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796326490,
+      "summary": "",
+      "title_zh": "Starbreath：适用于吹奏控制器的免费管乐器插件（VST3、CLAP、AU）"
     }
   ]
 }
