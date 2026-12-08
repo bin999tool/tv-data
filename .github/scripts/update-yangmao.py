@@ -297,9 +297,10 @@ def main():
     try:
         old = json.load(open("yangmao.json", encoding="utf-8"))
         old_items = old.get("items", [])
+        old_fp = old.get("fingerprint", "")
         ver = int(old.get("version", 0)) + 1
     except Exception:
-        old_items, ver = [], 1
+        old_items, old_fp, ver = [], "", 1
 
     pool = {}
     for it in old_items + raw:
@@ -335,8 +336,14 @@ def main():
         print(f"too few items ({len(final)}); keeping old yangmao.json")
         return 1
 
+    fp_src = "|".join(f"{it['id']}:{it['title']}:{it['price']}:{it['expiry']}" for it in sorted(final, key=lambda x: x["id"]))
+    fp = hashlib.sha256(fp_src.encode()).hexdigest()
+    if fp == old_fp:
+        print("unchanged; no version bump, no commit")
+        return 0
+
     now_iso = datetime.datetime.now(TZ8).isoformat(timespec="seconds")
-    doc = {"version": ver, "updatedAt": now_iso, "items": final}
+    doc = {"version": ver, "updatedAt": now_iso, "fingerprint": fp, "items": final}
     with open("yangmao.json", "w", encoding="utf-8") as f:
         json.dump(doc, f, ensure_ascii=False, indent=2)
     print(f"yangmao.json v{ver}: {len(final)} items")
