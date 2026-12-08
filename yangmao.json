@@ -1,7 +1,7 @@
 {
-  "version": 4,
-  "updatedAt": "2026-12-08T22:40:44+08:00",
-  "fingerprint": "812d88bb5938ae721df29960eec17cc8d558cad7ef17b1f2ce8858c75ff18af9",
+  "version": 5,
+  "updatedAt": "2026-12-08T23:57:26+08:00",
+  "fingerprint": "afae792d0db258210f63a57ba655df5392e1131255f7ca6201cb9d0649f3fbc8",
   "items": [
     {
       "id": "3423fb15bb02",
@@ -60,6 +60,17 @@
       "ts": 1796735590,
       "summary": "",
       "title_zh": "Orbitly – 免费的夜空仪表板（月亮、极光、国际空间站、行星）"
+    },
+    {
+      "id": "0cb4c918819d",
+      "title": "免费服务清单更新：Add ctlogs.dev",
+      "url": "https://github.com/ripienaar/free-for-dev/commit/5557df59c3a73502e13f834f43f9423e9c412f01",
+      "source": "free-for-dev",
+      "category": "其他",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796728139,
+      "summary": "Add ctlogs.dev"
     },
     {
       "id": "6ac2b15a8f90",
@@ -197,18 +208,6 @@
       "summary": "https://t.me/muse_token_store_bot?start=ref_6289609817 30 亿 https://t.me/xingliu_musebot?start=ref_6289609817 30 亿 https://t.me/MusePromoteB",
       "title_zh": "MUSE 免费 150 亿互助",
       "summary_zh": "https://t.me/muse_token_store_bot?start=ref_6289609817 30亿 https://t.me/xingliu_musebot?start=ref_6289609817 30亿 https://t.me/MusePromoteB"
-    },
-    {
-      "id": "153e3a2f460a",
-      "title": "免费服务清单更新：Add Formkove to Forms",
-      "url": "https://github.com/ripienaar/free-for-dev/commit/cd28b912cf93bc011c59cee0a0f3e53c7d2131d2",
-      "source": "free-for-dev",
-      "category": "其他",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796600257,
-      "summary": "Add Formkove to Forms",
-      "title_zh": "免费服务清单更新：表单类新增 Formkove"
     },
     {
       "id": "f54d7a4f65fa",
