@@ -1,8 +1,31 @@
 {
-  "version": 9,
-  "updatedAt": "2026-12-09T07:54:43+08:00",
-  "fingerprint": "04e7b2fd805ae442d6cfb7cc22f595521bc4d8f27ce21edcdc35325f0dc6d306",
+  "version": 10,
+  "updatedAt": "2026-12-09T09:09:48+08:00",
+  "fingerprint": "18f94d0e0a6096edd0b75afd7e62259a1b81ceb4fca7675fc0ca12dd8b66cfe7",
   "items": [
+    {
+      "id": "190cae3cfbc6",
+      "title": "【慢训】【教程】通过反代dot来实现无限6.2astra",
+      "url": "https://www.nodeseek.com/post-1116341-1",
+      "source": "NodeSeek",
+      "category": "AI额度",
+      "price": "",
+      "expiry": "",
+      "ts": 1796777955,
+      "summary": "众所周知，gpt这月即将合并chat和work。新推出的dot是完全不消耗额度的，前些时间也是推送plus用户，而dot是可以指定使用astra。然后反代dot爽吃。需要准备：plus/go/pro套餐账号，可能会封号。客户端→Sub2API→适配器→本机Codex→上游模型AP"
+    },
+    {
+      "id": "b1699ead1dde",
+      "title": "Show HN: CrawlCheck – free check of what AI crawlers get from your site",
+      "url": "https://crawlcheck.io/",
+      "source": "Hacker News",
+      "category": "AI额度",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796774998,
+      "summary": "",
+      "title_zh": "Show HN：CrawlCheck——免费检查 AI 爬虫从您的网站上获取的内容"
+    },
     {
       "id": "0fdb42725fa7",
       "title": "【出】shandun de 9929 3刀款",
