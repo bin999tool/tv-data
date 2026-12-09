@@ -48,10 +48,11 @@ DATE_ISO = re.compile(r"(20\d{2})[-/](\d{1,2})[-/](\d{1,2})")
 DATE_MD = re.compile(r"(?:截止|至|到|until|ends?)?\s*(\d{1,2})\s*月\s*(\d{1,2})\s*[日号]")
 
 # 哥哥 2026-12-09 加的 AI 模型类关键词：抓取与分类都认这几个词（仍只收免费的，付费不收）
-AI_MODEL_KEYWORDS = ["Ai模型", "克隆模型", "大模型", "换声模型", "换装模型", "换脸模型"]
+AI_MODEL_KEYWORDS = ["Ai模型", "克隆模型", "大模型", "换声模型", "换装模型", "换脸模型", "免费模型", "开源模型"]
 AI_MODEL = re.compile(
-    r"(ai\s*模型|克隆模型|大模型|换声模型|换装模型|换脸模型|声音克隆|语音克隆|换脸|换装|换声|"
-    r"voice\s*clon\w*|voice\s*swap|face\s*swap|faceswap|virtual\s*try[- ]?on|outfit\s*swap)",
+    r"(ai\s*模型|克隆模型|大模型|换声模型|换装模型|换脸模型|免费模型|开源模型|声音克隆|语音克隆|换脸|换装|换声|"
+    r"voice\s*clon\w*|voice\s*swap|face\s*swap|faceswap|virtual\s*try[- ]?on|outfit\s*swap|"
+    r"open[- ]?source\s+(ai\s+)?model|free\s+(ai\s+)?model)",
     re.I,
 )
 
@@ -59,7 +60,7 @@ AI_MODEL = re.compile(
 CAT_RULES = [
     ("GPU算力", re.compile(r"(gpu|显卡|算力|h100|a100|4090|3090|cuda|训练卡|tpu)", re.I)),
     ("建站与域名", re.compile(r"(域名|domain|\.com\b|\.xyz\b|\.net\b|\.org\b|ssl|证书|whois|建站|wordpress|hosting|虚拟主机|dns)", re.I)),
-    ("AI额度与工具", re.compile(r"(gpt|claude|gemini|llm|大模型|模型|token|api\s*(key|额度|免费)|ai\b|人工智能|chatgpt|deepseek|openai|anthropic|额度|credits|开源|工具|软件|self-host|ai\s*模型|克隆模型|换声模型|换装模型|换脸模型|声音克隆|语音克隆|换脸|换装|换声|voice\s*clon\w*|voice\s*swap|face\s*swap|faceswap|virtual\s*try[- ]?on)", re.I)),
+    ("AI额度与工具", re.compile(r"(gpt|claude|gemini|llm|大模型|模型|token|api\s*(key|额度|免费)|ai\b|人工智能|chatgpt|deepseek|openai|anthropic|额度|credits|开源|工具|软件|self-host|ai\s*模型|克隆模型|换声模型|换装模型|换脸模型|免费模型|开源模型|声音克隆|语音克隆|换脸|换装|换声|voice\s*clon\w*|voice\s*swap|face\s*swap|faceswap|virtual\s*try[- ]?on|open[- ]?source\s+(ai\s+)?model|free\s+(ai\s+)?model)", re.I)),
     ("服务器与容器", re.compile(r"(vps|云服务器|云主机|cloud|ec2|主机|轻量|实例|ecs|server|服务器|独立服务器|dedicated|托管|物理机|容器|docker|kubernetes|k8s)", re.I)),
 ]
 
@@ -249,7 +250,7 @@ def hn_items():
     # 只收近 48 小时：search_by_date 按发布时间倒序，窗口太宽会把几天前的旧帖顶上来
     since = NOW - FRESH
     for q in ("free tier", "GPU credits", "free API", "free credits", "free VPS",
-              "free AI model", "voice cloning", "face swap", "virtual try-on"):
+              "free AI model", "voice cloning", "face swap", "virtual try-on", "open source model"):
         url = ("https://hn.algolia.com/api/v1/search_by_date?tags=story&hitsPerPage=30"
                f"&numericFilters=created_at_i>{since}&query={urllib.parse.quote(q)}")
         data = None
@@ -276,7 +277,7 @@ def github_items():
     """GitHub Search API：按仓库创建时间倒序，只收近 48 小时新建的免费工具/服务项目。"""
     out = []
     since = datetime.datetime.fromtimestamp(NOW - FRESH, datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-    for q in ("free tier", "free api", "free credits", "voice cloning", "face swap", "ai model"):
+    for q in ("free tier", "free api", "free credits", "voice cloning", "face swap", "ai model", "open source model"):
         url = ("https://api.github.com/search/repositories?sort=created&order=desc&per_page=15&q="
                + urllib.parse.quote(f"{q} created:>{since}"))
         try:
