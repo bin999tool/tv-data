@@ -1,7 +1,7 @@
 {
-  "version": 17,
-  "updatedAt": "2026-12-09T17:52:32+08:00",
-  "fingerprint": "5f0ae87316f8092d29a5007ed162863d9ce7240cfce19d7656ad3983386a5fad",
+  "version": 18,
+  "updatedAt": "2026-12-09T18:21:54+08:00",
+  "fingerprint": "c339756efa66e42f51c6ad2dda79ac14b86c164bc32b36236c1e925ba0dd3260",
   "items": [
     {
       "id": "08f0fbfd16a3",
@@ -75,7 +75,9 @@
       "expiry": "",
       "ts": 1796783187,
       "fetched_at": 1796809650,
-      "summary": "AI voice changer for Windows with real-time voice conversion at ~30 ms latency, local voice cloning from 10 minutes of audio, 250+ free voic"
+      "summary": "AI voice changer for Windows with real-time voice conversion at ~30 ms latency, local voice cloning from 10 minutes of audio, 250+ free voic",
+      "title_zh": "SergeantPresent/voxshift：Windows 实时 AI 变声器，延迟约 30 毫秒，可本地克隆声音…",
+      "summary_zh": "Windows 实时 AI 变声器，转换延迟约 30 毫秒，用 10 分钟音频即可在本地克隆声音，附 250 多种免费声音…"
     },
     {
       "id": "f2b2e8c45df1",
@@ -127,7 +129,9 @@
       "expiry": "",
       "ts": 1796772984,
       "fetched_at": 1796807717,
-      "summary": "An open daily record of what is rising in open source: star growth rankings, a free API, README charts and public-domain data."
+      "summary": "An open daily record of what is rising in open source: star growth rankings, a free API, README charts and public-domain data.",
+      "title_zh": "mitchellfarley/trending：开源项目热度每日公开记录：星标增长排行、免费 API、README 图表…",
+      "summary_zh": "开源项目热度每日公开记录：星标增长排行、免费 API、README 图表与公共领域数据。"
     },
     {
       "id": "7bedb1cdd55a",
@@ -139,7 +143,9 @@
       "expiry": "",
       "ts": 1796762401,
       "fetched_at": 1796807717,
-      "summary": "IPRoyal Free Proxy is a web-based proxy list and browser utility providing complimentary HTTP, HTTPS, and SOCKS5 IP addresses for basic traf"
+      "summary": "IPRoyal Free Proxy is a web-based proxy list and browser utility providing complimentary HTTP, HTTPS, and SOCKS5 IP addresses for basic traf",
+      "title_zh": "rankarrowconcentrate/iproyal-free-proxy：IPRoyal 免费代理：网页版代理列表与浏览器工具…",
+      "summary_zh": "IPRoyal 免费代理是网页版代理列表与浏览器工具，提供免费的 HTTP、HTTPS 与 SOCKS5 代理地址，可用于基础流量…"
     },
     {
       "id": "64111d6eeaee",
@@ -163,7 +169,9 @@
       "expiry": "",
       "ts": 1796745958,
       "fetched_at": 1796809650,
-      "summary": "Best Free AI Image And Realistic Video Generation: https://rssbandit.org/nsfw-ai-generator/"
+      "summary": "Best Free AI Image And Realistic Video Generation: https://rssbandit.org/nsfw-ai-generator/",
+      "title_zh": "aisite209-dev/ai-model：免费 AI 图片与写实视频生成",
+      "summary_zh": "免费 AI 图片与写实视频生成。"
     },
     {
       "id": "e0cb2ac63f9c",
@@ -175,7 +183,9 @@
       "expiry": "",
       "ts": 1796739807,
       "fetched_at": 1796807717,
-      "summary": "The #1 router for tools. 4,500+ APIs. Start with $2 free."
+      "summary": "The #1 router for tools. 4,500+ APIs. Start with $2 free.",
+      "title_zh": "loootai/looot：工具聚合路由，4500 多个 API，新用户送 2 美元免费额度",
+      "summary_zh": "工具聚合路由，4500 多个 API，新用户可免费获得 2 美元额度。"
     },
     {
       "id": "d148c939836e",
@@ -201,7 +211,9 @@
       "expiry": "",
       "ts": 1796736717,
       "fetched_at": 1796807717,
-      "summary": "Curated bilingual directory of free AI API tokens, LLM inference tiers, RAG/Agent APIs, coding assistants, and multimodal platforms."
+      "summary": "Curated bilingual directory of free AI API tokens, LLM inference tiers, RAG/Agent APIs, coding assistants, and multimodal platforms.",
+      "title_zh": "jiji262/awesome-free-ai-tokens：免费 AI API 令牌双语精选目录，含大模型推理免费层、RAG/Agent API…",
+      "summary_zh": "免费 AI API 令牌双语精选目录，涵盖大模型推理免费层、RAG/Agent API、编程助手与多模态平台。"
     },
     {
       "id": "2852e0015076",
@@ -238,7 +250,9 @@
       "expiry": "",
       "ts": 1796675292,
       "fetched_at": 1796807717,
-      "summary": "Check AI agent skills before you install them. Reads the code, never runs it, gives one clear verdict. Free, local, no API keys."
+      "summary": "Check AI agent skills before you install them. Reads the code, never runs it, gives one clear verdict. Free, local, no API keys.",
+      "title_zh": "UKDean/reality-os：安装 AI 智能体技能前先检查：只读代码不运行，给出明确结论",
+      "summary_zh": "安装 AI 智能体技能前先检查：只读代码、绝不运行，给出一个明确结论。免费、本地运行、无需 API 密钥。"
     },
     {
       "id": "dfb3e26dceee",
@@ -264,7 +278,9 @@
       "expiry": "",
       "ts": 1796673577,
       "fetched_at": 1796808245,
-      "summary": "Hi, Running a quick test on IPYE.com with free ISP IPv6 proxies for up to a month (or until the test ends). Mainly doing this to stress-test"
+      "summary": "Hi, Running a quick test on IPYE.com with free ISP IPv6 proxies for up to a month (or until the test ends). Mainly doing this to stress-test",
+      "title_zh": "免费 ISP IPv6 代理（测试/征集反馈）- IPYE.com",
+      "summary_zh": "IPYE.com 正在测试免费 ISP IPv6 代理，最长可用一个月（或至测试结束），主要用于压力测试…"
     },
     {
       "id": "9fde099125c3",
@@ -276,7 +292,9 @@
       "expiry": "",
       "ts": 1796642212,
       "fetched_at": 1796807717,
-      "summary": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. "
+      "summary": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. ",
+      "title_zh": "onuncapca1973/patchmind-free-api-for-blender：Blender 免费 AI，只修改你选中的部分…",
+      "summary_zh": "Blender 免费 AI，只修改你选中的部分：圈选区域、点选面或点击物体，即可重新贴图、换风格、雕刻或替换。"
     },
     {
       "id": "b2681f2fe646",
@@ -302,7 +320,9 @@
       "expiry": "",
       "ts": 1796622977,
       "fetched_at": 1796807717,
-      "summary": "GetFoss: a Play Store-style catalog of free and open-source apps for Android, iOS, Windows, macOS, Linux and the web, built on the GitHub AP"
+      "summary": "GetFoss: a Play Store-style catalog of free and open-source apps for Android, iOS, Windows, macOS, Linux and the web, built on the GitHub AP",
+      "title_zh": "Setups-Works/getfoss：GetFoss：类似应用商店的免费开源应用目录，覆盖安卓、iOS、Windows、macOS…",
+      "summary_zh": "GetFoss：类似应用商店的免费开源应用目录，覆盖安卓、iOS、Windows、macOS、Linux 与网页版，基于 GitHub API…"
     },
     {
       "id": "46f53f87334f",
@@ -314,7 +334,9 @@
       "expiry": "",
       "ts": 1796594756,
       "fetched_at": 1796807717,
-      "summary": "Free AI API for developers: 13 top models behind one OpenAI-compatible endpoint. Chat right in PowerShell or set up OpenCode with every mode"
+      "summary": "Free AI API for developers: 13 top models behind one OpenAI-compatible endpoint. Chat right in PowerShell or set up OpenCode with every mode",
+      "title_zh": "keirioriawy1989/freelane：面向开发者的免费 AI API：一个兼容 OpenAI 的接口接入 13 个顶级模型…",
+      "summary_zh": "面向开发者的免费 AI API：一个兼容 OpenAI 的接口接入 13 个顶级模型，可直接在 PowerShell 里聊天，或配置 OpenCode 使用全部模型…"
     }
   ]
 }

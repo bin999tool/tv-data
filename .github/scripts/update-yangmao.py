@@ -392,9 +392,21 @@ def is_english(text):
 
 
 def translate_zh(text):
-    """免费翻译：MyMemory（带 de 邮箱额度更高）→ LibreTranslate 公共实例兜底；
-    全失败返回 None，页面回退显示原文。在 Actions 环境跑，IP 额度与本地不同。"""
+    """免费翻译三通道：Google gtx → MyMemory → LibreTranslate 公共实例兜底；
+    全失败返回 None，页面回退显示原文。2026-12-09 实测：MyMemory 当日额度会用完
+    （429），Libre 公共实例常挂，所以 gtx 放第一、且失败要留痕别每轮硬撞。"""
     q = urllib.parse.quote(text[:450])
+    # 通道1：Google 翻译 gtx（无密钥；Actions 出口 IP 与本地不同，本地 429 不代表 Actions 挂）
+    try:
+        data = json.loads(fetch(
+            f"https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=zh-CN&dt=t&q={q}",
+            timeout=20))
+        out = "".join(seg[0] for seg in (data[0] or []) if seg and seg[0]).strip()
+        if out:
+            return out
+    except Exception:
+        pass
+    # 通道2：MyMemory（带 de 邮箱额度更高，但当日额度用完会 429）
     url = f"https://api.mymemory.translated.net/get?q={q}&langpair=en|zh-CN&de=yangmao@bin999tool.github.io"
     try:
         data = json.loads(fetch(url, timeout=20))
@@ -404,6 +416,7 @@ def translate_zh(text):
                 return out
     except Exception:
         pass
+    # 通道3：LibreTranslate 公共实例（经常不稳定，只作兜底）
     for host in ("https://translate.astian.org/translate", "https://lt.vern.cc/translate"):
         try:
             body = json.dumps({"q": text[:450], "source": "en", "target": "zh", "format": "text"}).encode()
@@ -418,9 +431,13 @@ def translate_zh(text):
     return None
 
 
-def add_translations(items, limit=12):
-    """给英文条目补 title_zh/summary_zh（已有译文不重复翻，省免费额度）。"""
+def add_translations(items, limit=30):
+    """给英文条目补 title_zh/summary_zh（已有译文不重复翻，省免费额度）。
+    GitHub 条目标题是「owner/repo：英文描述」、摘要就是同一段描述：只翻一次摘要，
+    标题译文由仓库名+摘要译文拼出，别翻两遍浪费额度。
+    翻译失败记 zh_fail_at，6 小时内不重试，避免每 10 分钟一轮把免费额度撞光。"""
     done = 0
+    fails = 0
     for it in items:
         if done >= limit:
             break
@@ -428,15 +445,41 @@ def add_translations(items, limit=12):
             continue
         if not is_english(it["title"] + " " + it.get("summary", "")):
             continue
-        zh = translate_zh(it["title"])
+        if it.get("zh_fail_at") and NOW - int(it["zh_fail_at"]) < 6 * 3600:
+            continue
+        title = it["title"]
+        summary = it.get("summary", "")
+        repo = ""
+        if "：" in title and it.get("source") == "GitHub":
+            repo, _, desc = title.partition("：")
+            if "/" in repo and len(repo) < 60:
+                zh_desc = translate_zh(summary or desc)
+                if zh_desc:
+                    it["title_zh"] = clean(f"{repo}：{zh_desc}", 120)
+                    it["summary_zh"] = clean(zh_desc, 200)
+                    it.pop("zh_fail_at", None)
+                    done += 1
+                else:
+                    it["zh_fail_at"] = NOW
+                    fails += 1
+                time.sleep(0.4)
+                continue
+            repo = ""
+        zh = translate_zh(title)
         if zh:
             it["title_zh"] = clean(zh, 120)
+            it.pop("zh_fail_at", None)
             done += 1
-        if it.get("summary") and is_english(it["summary"]):
-            zhs = translate_zh(it["summary"])
-            if zhs:
-                it["summary_zh"] = clean(zhs, 200)
+            if summary and is_english(summary) and summary not in title:
+                zhs = translate_zh(summary)
+                if zhs:
+                    it["summary_zh"] = clean(zhs, 200)
+        else:
+            it["zh_fail_at"] = NOW
+            fails += 1
         time.sleep(0.4)
+    if fails:
+        print(f"translation failed for {fails} items (free endpoints down/quota); will retry after 6h")
     return done
 
 
@@ -467,8 +510,8 @@ def main():
     for it in old_items + raw:
         prev = pool.get(it["id"])
         if prev:
-            # 新抓的条目没译文时，沿用旧译文，别白翻
-            for k in ("title_zh", "summary_zh"):
+            # 新抓的条目没译文时，沿用旧译文，别白翻；翻译失败时间也沿用，别每轮重试撞额度
+            for k in ("title_zh", "summary_zh", "zh_fail_at"):
                 if not it.get(k) and prev.get(k):
                     it[k] = prev[k]
             # 首次抓取时间保留最早的，别让旧条目看起来像刚抓到的
