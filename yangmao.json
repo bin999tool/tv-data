@@ -1,8 +1,60 @@
 {
-  "version": 18,
-  "updatedAt": "2026-12-09T18:21:54+08:00",
-  "fingerprint": "c339756efa66e42f51c6ad2dda79ac14b86c164bc32b36236c1e925ba0dd3260",
+  "version": 19,
+  "updatedAt": "2026-12-09T18:36:21+08:00",
+  "fingerprint": "da0872a994d64ca1cc145272538edf415e655d0f9079af0253e50687cefdc587",
   "items": [
+    {
+      "id": "c5b642372236",
+      "title": "Fencer Intel",
+      "url": "https://www.producthunt.com/products/fencer-intel",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796812218,
+      "fetched_at": 1796812262,
+      "summary": "Find exploited vulnerabilities in your dependencies, free Discussion | Link",
+      "zh_fail_at": 1796812262
+    },
+    {
+      "id": "a70508ac5ca8",
+      "title": "Slatebox",
+      "url": "https://www.producthunt.com/products/slatebox",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796811590,
+      "fetched_at": 1796812262,
+      "summary": "Free, open-source Miro alternative for teams and agents Discussion | Link",
+      "zh_fail_at": 1796812262
+    },
+    {
+      "id": "73cd9108430f",
+      "title": "Career Visibility Report by Trove",
+      "url": "https://www.producthunt.com/products/career-visibility-report-by-trove",
+      "source": "Product Hunt",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796810951,
+      "fetched_at": 1796812262,
+      "summary": "See what AI tells people about you for free Discussion | Link",
+      "zh_fail_at": 1796812262
+    },
+    {
+      "id": "15d148853b80",
+      "title": "I built a free, open-source Jarvis for Windows on Gemini's free tier. Here's how it stays safe",
+      "url": "https://dev.to/sh1fuis/i-built-a-free-open-source-jarvis-for-windows-on-geminis-free-tier-heres-how-it-stays-safe-1m1n",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796810476,
+      "fetched_at": 1796812262,
+      "summary": "I wanted an assistant on my Windows PC that does things , not just chats, and I didn't want to pay a monthly subscription for it. So I built",
+      "zh_fail_at": 1796812262
+    },
     {
       "id": "08f0fbfd16a3",
       "title": "亏大了！！！",
@@ -28,6 +80,19 @@
       "summary": "1http:/$R3EFNr35d2bdc8$[復淛整段文案并咑閞「网易云音乐」，领免费会员] 黑胶邀请官 五***信 送你网易云音乐 12 月黑胶会员卡，领取享 20+会员权益。https://163cn.tv/bmQS3dE3"
     },
     {
+      "id": "68347686d2de",
+      "title": "2026 Game Server Cheat Sheet: Verified TCP/UDP Ports, RAM Sizing Formulas & a Free Public MCP Endpoint",
+      "url": "https://dev.to/saner_yan_8f4c566f7dced53/2026-game-server-cheat-sheet-verified-tcpudp-ports-ram-sizing-formulas-a-free-public-mcp-43hc",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796807819,
+      "fetched_at": 1796812262,
+      "summary": "If you self-host dedicated game servers on Linux VPS or Docker for friends, two things waste the most Friday-night hours: Under-sizing RAM (",
+      "zh_fail_at": 1796812262
+    },
+    {
       "id": "9b38a2166399",
       "title": "自研Emby服务端，可免刮削，极低占用内存",
       "url": "https://www.nodeseek.com/post-1117379-1",
@@ -38,6 +103,30 @@
       "ts": 1796807799,
       "fetched_at": 1796807972,
       "summary": "可以看到57万集库，磁盘空间才使用了61GB，包含了其他项目所占用的空间内存占用100Mb左右兼容emby协议的服务端只需要命名正确的strm，即可实时显示海报墙等元数据项目地址，部分开源：https://github.com/dhxjdmd43794/go-emby目前长期免费"
+    },
+    {
+      "id": "6ce99c96250a",
+      "title": "做了个纯本地生成 PDF 的 Bingo 卡片工具 BuildBingo，免登录免费导出 32 张，顺手带了音乐宾果和主持验牌",
+      "url": "https://www.v2ex.com/t/1263394",
+      "source": "V2EX",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796805232,
+      "fetched_at": 1796812262,
+      "summary": "最近抽空把之前折腾的一个小站上线了：**BuildBingo** 地址： https://buildbingo.com/ ![BuildBingo](https://buildbingo.com/social/buildbingo.png) ### 为什么做这个 最开始是看海外学"
+    },
+    {
+      "id": "f5eabdcf6a39",
+      "title": "看到抖音上 3D 圣诞树很火，做了一个，可以免费创建自己的圣诞树给朋友家人！",
+      "url": "https://www.v2ex.com/t/1263368",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796800880,
+      "fetched_at": 1796812262,
+      "summary": "昨天刷到抖音上很火的那个 3D 圣诞树，感觉很有意思，就基于一个开源项目做了一个可交互的 3D 圣诞树。 你可以创建自己的圣诞树并挂上照片以及祝福送给自己的亲朋好友！ 你也可以创建自己的圣诞树，然后邀请亲朋好友挂上照片祝福你！ 网址：https://www.my3dtree.or"
     },
     {
       "id": "4f74a88c019f",
@@ -174,6 +263,31 @@
       "summary_zh": "免费 AI 图片与写实视频生成。"
     },
     {
+      "id": "af4ad21d1cb8",
+      "title": "dnyuyre998-cry/ai-image-make：Best AI For Generating Images And Videos For Free: https://mongoengine.org/ai-porn-generato",
+      "url": "https://github.com/dnyuyre998-cry/ai-image-make",
+      "source": "GitHub",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796745497,
+      "fetched_at": 1796812262,
+      "summary": "Best AI For Generating Images And Videos For Free: https://mongoengine.org/ai-porn-generator/",
+      "zh_fail_at": 1796812262
+    },
+    {
+      "id": "f67d9a67fe6c",
+      "title": "kurzemnek/freefunnel：Открытая self-hosted платформа воронок для Telegram и MAX без платы за базу (MIT, форк ChatbotX CE)",
+      "url": "https://github.com/kurzemnek/freefunnel",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796740118,
+      "fetched_at": 1796812262,
+      "summary": "Открытая self-hosted платформа воронок для Telegram и MAX без платы за базу (MIT, форк ChatbotX CE): мини-лендинги с A/B и Яндекс Метрикой, "
+    },
+    {
       "id": "e0cb2ac63f9c",
       "title": "loootai/looot：The #1 router for tools. 4,500+ APIs. Start with $2 free.",
       "url": "https://github.com/loootai/looot",
@@ -241,6 +355,32 @@
       "summary": "Add ctlogs.dev"
     },
     {
+      "id": "c4cd8eea0080",
+      "title": "免费服务清单更新：Update CertAvert: 25 domains, all features free",
+      "url": "https://github.com/ripienaar/free-for-dev/commit/ed5fcf377cf3370eb8476b5de676aadfe7fbd66c",
+      "source": "free-for-dev",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796712790,
+      "fetched_at": 1796812262,
+      "summary": "Update CertAvert: 25 domains, all features free Updated CertAvert free plan details to allow monitoring of 25 domains instead of 15, and add",
+      "zh_fail_at": 1796812262
+    },
+    {
+      "id": "18a07ebdfbb1",
+      "title": "Zonghang-FU/Meeting-Me：Tiny native macOS Swift AI meeting assistant & free Cluely alternative — near-human local real-ti",
+      "url": "https://github.com/Zonghang-FU/Meeting-Me",
+      "source": "GitHub",
+      "category": "GPU算力",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796684219,
+      "fetched_at": 1796812262,
+      "summary": "Tiny native macOS Swift AI meeting assistant & free Cluely alternative — near-human local real-time bilingual translation, GPU transcription",
+      "zh_fail_at": 1796812262
+    },
+    {
       "id": "f35a40dd98f5",
       "title": "UKDean/reality-os：Check AI agent skills before you install them. Reads the code, never runs it, gives one clear verdict.",
       "url": "https://github.com/UKDean/reality-os",
@@ -283,6 +423,32 @@
       "summary_zh": "IPYE.com 正在测试免费 ISP IPv6 代理，最长可用一个月（或至测试结束），主要用于压力测试…"
     },
     {
+      "id": "2e37138bcc9b",
+      "title": "EnamelPotter28/airline-ticket-booking-app-free：Airline Ticket Booking App Free is a travel reservation application desig",
+      "url": "https://github.com/EnamelPotter28/airline-ticket-booking-app-free",
+      "source": "GitHub",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796668590,
+      "fetched_at": 1796812262,
+      "summary": "Airline Ticket Booking App Free is a travel reservation application designed for searching flight routes, comparing airfares, and managing e",
+      "zh_fail_at": 1796812262
+    },
+    {
+      "id": "f80936ed24f0",
+      "title": "TechnicianHut/ai-video：Best AI Generating Free Video and Images! Get For Free - https://top-nsfw-ai.pages.dev/",
+      "url": "https://github.com/TechnicianHut/ai-video",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796662405,
+      "fetched_at": 1796812262,
+      "summary": "Best AI Generating Free Video and Images! Get For Free - https://top-nsfw-ai.pages.dev/",
+      "zh_fail_at": 1796812262
+    },
+    {
       "id": "9fde099125c3",
       "title": "onuncapca1973/patchmind-free-api-for-blender：Free AI for Blender that edits only what you select: draw a region, pick fa",
       "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
@@ -297,46 +463,43 @@
       "summary_zh": "Blender 免费 AI，只修改你选中的部分：圈选区域、点选面或点击物体，即可重新贴图、换风格、雕刻或替换。"
     },
     {
-      "id": "b2681f2fe646",
-      "title": "MUSE 免费 150 亿互助",
-      "url": "https://www.v2ex.com/t/1262766",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796624924,
-      "fetched_at": 1796624924,
-      "summary": "https://t.me/muse_token_store_bot?start=ref_6289609817 30 亿 https://t.me/xingliu_musebot?start=ref_6289609817 30 亿 https://t.me/MusePromoteB",
-      "title_zh": "MUSE 免费 150 亿互助",
-      "summary_zh": "https://t.me/muse_token_store_bot?start=ref_6289609817 30亿 https://t.me/xingliu_musebot?start=ref_6289609817 30亿 https://t.me/MusePromoteB"
-    },
-    {
-      "id": "06dfa9f3338b",
-      "title": "Setups-Works/getfoss：GetFoss: a Play Store-style catalog of free and open-source apps for Android, iOS, Windows, macOS, ",
-      "url": "https://github.com/Setups-Works/getfoss",
-      "source": "GitHub",
+      "id": "d745935dea1f",
+      "title": "Free Qwen4 35B A3B endpoint for next 24h",
+      "url": "https://lowendtalk.com/discussion/224661/free-qwen4-35b-a3b-endpoint-for-next-24h",
+      "source": "LowEndTalk",
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1796622977,
-      "fetched_at": 1796807717,
-      "summary": "GetFoss: a Play Store-style catalog of free and open-source apps for Android, iOS, Windows, macOS, Linux and the web, built on the GitHub AP",
-      "title_zh": "Setups-Works/getfoss：GetFoss：类似应用商店的免费开源应用目录，覆盖安卓、iOS、Windows、macOS…",
-      "summary_zh": "GetFoss：类似应用商店的免费开源应用目录，覆盖安卓、iOS、Windows、macOS、Linux 与网页版，基于 GitHub API…"
+      "ts": 1796619757,
+      "fetched_at": 1796812262,
+      "summary": "Hi folks, In celebration of the recent (not so recent now but whatever) release of Qwen4 35B A3B, I'm running a free endpoint for the model ",
+      "zh_fail_at": 1796812262
     },
     {
-      "id": "46f53f87334f",
-      "title": "keirioriawy1989/freelane：Free AI API for developers: 13 top models behind one OpenAI-compatible endpoint. Chat right in ",
-      "url": "https://github.com/keirioriawy1989/freelane",
+      "id": "ca68d064fc53",
+      "title": "tadshino/free-model-rotation-skill-for-ai-agents：Agent skill for free-LLM operations — ① Monthly survey catches new free",
+      "url": "https://github.com/tadshino/free-model-rotation-skill-for-ai-agents",
       "source": "GitHub",
       "category": "AI额度与工具",
       "price": "免费",
       "expiry": "",
-      "ts": 1796594756,
-      "fetched_at": 1796807717,
-      "summary": "Free AI API for developers: 13 top models behind one OpenAI-compatible endpoint. Chat right in PowerShell or set up OpenCode with every mode",
-      "title_zh": "keirioriawy1989/freelane：面向开发者的免费 AI API：一个兼容 OpenAI 的接口接入 13 个顶级模型…",
-      "summary_zh": "面向开发者的免费 AI API：一个兼容 OpenAI 的接口接入 13 个顶级模型，可直接在 PowerShell 里聊天，或配置 OpenCode 使用全部模型…"
+      "ts": 1796549739,
+      "fetched_at": 1796812262,
+      "summary": "Agent skill for free-LLM operations — ① Monthly survey catches new free models, tier changes & shutdowns from primary sources · ② Pinned usa",
+      "zh_fail_at": 1796812262
+    },
+    {
+      "id": "d4fd3bd82e8f",
+      "title": "zeroLR/colab-llm-playground：Colab CLI open-source LLM playground scripts, Google Drive symlink-free model cache, researc",
+      "url": "https://github.com/zeroLR/colab-llm-playground",
+      "source": "GitHub",
+      "category": "GPU算力",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796525386,
+      "fetched_at": 1796812262,
+      "summary": "Colab CLI open-source LLM playground scripts, Google Drive symlink-free model cache, research report, and Antigravity Colab GPU Monitor plug",
+      "zh_fail_at": 1796812262
     }
   ]
 }
