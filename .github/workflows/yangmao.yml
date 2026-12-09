@@ -19,3 +19,7 @@ jobs:
           git add yangmao.json
           git diff --cached --quiet || git commit -m "Update yangmao deals"
           git push
+      - name: Purge jsDelivr cache
+        if: success()
+        run: |
+          curl -s "https://purge.jsdelivr.net/gh/bin999tool/tv-data@main/yangmao.json" || true
