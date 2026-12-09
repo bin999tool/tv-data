@@ -355,6 +355,8 @@ def atom_items(url, source, keyword_filter=True):
         ts = parse_ts(e.findtext("a:updated", default="", namespaces=ns) or
                       e.findtext("a:published", default="", namespaces=ns))
         content = e.findtext("a:content", default="", namespaces=ns) or e.findtext("a:summary", default="", namespaces=ns) or ""
+        # Product Hunt 摘要尾巴带 "Discussion | Link" 噪音，抓取时就剥掉，免得翻译和页面都带上
+        content = re.sub(r"\s*Discussion\s*\|\s*Link\s*$", "", content.strip())
         if ts < NOW - FRESH:
             continue
         if keyword_filter and not SIGNAL.search(title + " " + content):
@@ -433,12 +435,43 @@ def is_english(text):
     return latin / len(letters) > 0.6 and cjk / len(letters) < 0.1
 
 
+def needs_zh(text):
+    """需要翻译：字母够多且基本没有中文（含俄文等非英文，dict-chrome-ex sl=auto 能翻）。"""
+    letters = [c for c in text if c.isalpha()]
+    if len(letters) < 8:
+        return False
+    cjk = sum(1 for c in letters if 0x4E00 <= ord(c) <= 0x9FFF)
+    return cjk / len(letters) < 0.1
+
+
+def has_cjk(text):
+    return any(0x4E00 <= ord(c) <= 0x9FFF for c in text or "")
+
+
 def translate_zh(text):
-    """免费翻译三通道：Google gtx → MyMemory → LibreTranslate 公共实例兜底；
-    全失败返回 None，页面回退显示原文。2026-12-09 实测：MyMemory 当日额度会用完
-    （429），Libre 公共实例常挂，所以 gtx 放第一、且失败要留痕别每轮硬撞。"""
+    """免费翻译多通道：Google dict-chrome-ex → gtx → MyMemory → LibreTranslate 兜底；
+    全失败返回 None，页面回退显示原文。2026-12-09 晚实测：gtx 与 MyMemory 在本地和
+    Actions 都 429、Libre 公共实例挂，dict-chrome-ex 通道可用且支持 sl=auto（俄文等
+    非英文也能翻），放第一。"""
     q = urllib.parse.quote(text[:450])
-    # 通道1：Google 翻译 gtx（无密钥；Actions 出口 IP 与本地不同，本地 429 不代表 Actions 挂）
+    # 通道0：Google dict-chrome-ex（Chrome 词典扩展同款端点，限速比 gtx 宽松得多）
+    try:
+        data = json.loads(fetch(
+            f"https://translate.googleapis.com/translate_a/t?client=dict-chrome-ex&sl=auto&tl=zh-CN&q={q}",
+            timeout=20))
+        out = ""
+        if isinstance(data, list) and data:
+            if isinstance(data[0], str):
+                out = data[0].strip()
+            elif isinstance(data[0], list):
+                # 实测格式 [["译文","en"]]：每段 [译文, 源语言]，取每段首元素拼接
+                out = "".join(seg[0] for seg in data
+                              if isinstance(seg, list) and seg and isinstance(seg[0], str)).strip()
+        if out:
+            return out
+    except Exception:
+        pass
+    # 通道1：Google 翻译 gtx（无密钥）
     try:
         data = json.loads(fetch(
             f"https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=zh-CN&dt=t&q={q}",
@@ -474,23 +507,32 @@ def translate_zh(text):
 
 
 def add_translations(items, limit=30):
-    """给英文条目补 title_zh/summary_zh（已有译文不重复翻，省免费额度）。
+    """给外文条目补 title_zh/summary_zh（已有译文不重复翻，省免费额度）。
     GitHub 条目标题是「owner/repo：英文描述」、摘要就是同一段描述：只翻一次摘要，
     标题译文由仓库名+摘要译文拼出，别翻两遍浪费额度。
-    翻译失败记 zh_fail_at，6 小时内不重试，避免每 10 分钟一轮把免费额度撞光。"""
+    标题和摘要各自独立翻：Product Hunt 标题多是产品名（专有名词，翻译常原样返回或失败），
+    不能因为标题没翻成就连摘要也不翻（2026-12-09 哥哥反馈 PH 三条全英文就是这个坑）。
+    标题译文不含中文但摘要译好了，就拼「产品名：中文摘要」作标题译文。
+    标题与摘要都翻失败才记 zh_fail_at，2 小时内不重试，避免每 10 分钟一轮把免费额度撞光。"""
     done = 0
     fails = 0
     for it in items:
         if done >= limit:
             break
-        if it.get("title_zh"):
+        summary = re.sub(r"\s*Discussion\s*\|\s*Link\s*$", "", it.get("summary", "").strip())
+        if summary != it.get("summary", ""):
+            it["summary"] = summary
+        # 摘要就是标题后半段时（free-for-dev），摘要译文直接取标题译文的后半段，别重复翻
+        if it.get("title_zh") and not it.get("summary_zh") and summary and summary in it["title"] and "：" in it["title_zh"]:
+            it["summary_zh"] = clean(it["title_zh"].split("：", 1)[1], 200)
+        if it.get("title_zh") and (it.get("summary_zh") or not needs_zh(summary)):
             continue
-        if not is_english(it["title"] + " " + it.get("summary", "")):
+        # 标题、摘要任一需要翻译就处理（中英混排标题如「免费服务清单更新：Add X」合并算会漏）
+        if not (needs_zh(it["title"]) or needs_zh(summary)):
             continue
-        if it.get("zh_fail_at") and NOW - int(it["zh_fail_at"]) < 6 * 3600:
+        if it.get("zh_fail_at") and NOW - int(it["zh_fail_at"]) < 2 * 3600:
             continue
         title = it["title"]
-        summary = it.get("summary", "")
         repo = ""
         if "：" in title and it.get("source") == "GitHub":
             repo, _, desc = title.partition("：")
@@ -507,21 +549,33 @@ def add_translations(items, limit=30):
                 time.sleep(0.4)
                 continue
             repo = ""
-        zh = translate_zh(title)
-        if zh:
+        got = False
+        zhs = ""
+        if summary and needs_zh(summary) and summary not in title and not it.get("summary_zh"):
+            zhs = translate_zh(summary) or ""
+            if zhs:
+                it["summary_zh"] = clean(zhs, 200)
+                got = True
+            time.sleep(0.4)
+        # Product Hunt 标题是产品名，机器翻译会翻成「击剑者英特尔」这种错译：不翻标题，
+        # 走下面「产品名：中文摘要」的拼接
+        zh = translate_zh(title) if (not it.get("title_zh") and it.get("source") != "Product Hunt") else ""
+        if zh and has_cjk(zh):
             it["title_zh"] = clean(zh, 120)
+            got = True
+        elif it.get("summary_zh"):
+            # 标题是产品名等专有名词：保留原名，拼上中文摘要，页面一眼能看懂
+            it["title_zh"] = clean(f"{title}：{it['summary_zh']}", 120)
+            got = True
+        if got:
             it.pop("zh_fail_at", None)
             done += 1
-            if summary and is_english(summary) and summary not in title:
-                zhs = translate_zh(summary)
-                if zhs:
-                    it["summary_zh"] = clean(zhs, 200)
         else:
             it["zh_fail_at"] = NOW
             fails += 1
         time.sleep(0.4)
     if fails:
-        print(f"translation failed for {fails} items (free endpoints down/quota); will retry after 6h")
+        print(f"translation failed for {fails} items (free endpoints down/quota); will retry after 2h")
     return done
 
 
