@@ -1,7 +1,7 @@
 {
-  "version": 30,
-  "updatedAt": "2026-12-10T06:51:56+08:00",
-  "fingerprint": "1c2b6293f09292dc4752e2b3647ca1fb5ad41fa637b1ca653966dddae5cbe4e1",
+  "version": 31,
+  "updatedAt": "2026-12-10T07:56:47+08:00",
+  "fingerprint": "2cf766b6b3962d73ddf03e621c7f88bd45f4aab33af70da5a12664a776ed2cec",
   "items": [
     {
       "id": "c5b642372236",
@@ -11,11 +11,51 @@
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1796855864,
+      "ts": 1796859780,
       "fetched_at": 1796812262,
       "summary": "Find exploited vulnerabilities in your dependencies, free",
       "title_zh": "Fencer Intel：免费查找依赖项中被利用的漏洞",
       "summary_zh": "免费查找依赖项中被利用的漏洞"
+    },
+    {
+      "id": "9a5f2636ff03",
+      "title": "Most \"free AI tools\" lists tell you the tool, not the limit",
+      "url": "https://dev.to/freetiernotes/most-free-ai-tools-lists-tell-you-the-tool-not-the-limit-40ih",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796859550,
+      "fetched_at": 1796860523,
+      "summary": "Every list of free AI tools has the same shape: a name, a one line pitch, a link. What none of them tell you is what happens on day two, whe",
+      "summary_zh": "每个免费人工智能工具列表的格式都一样：一个名称、一行简短的介绍、一个链接。它们都没有告诉您的是，第二天会发生什么，当……",
+      "title_zh": "大多数“免费人工智能工具”列表告诉您工具，而不是限制"
+    },
+    {
+      "id": "ee0313c0238f",
+      "title": "放福利了，快来115 免费领空间",
+      "url": "https://www.nodeseek.com/post-1118533-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796859120,
+      "fetched_at": 1796860523,
+      "summary": "直接扫下面二维码，查看和领取你的空间"
+    },
+    {
+      "id": "24ee764184b8",
+      "title": "Check a CVE against CISA KEV from your MCP client",
+      "url": "https://dev.to/midkernel/check-a-cve-against-cisa-kev-from-your-mcp-client-1pb2",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796858777,
+      "fetched_at": 1796860523,
+      "summary": "Midkernel Threat Intel publishes a free, read-only MCP server over public-source threat evidence. It needs no account, API key or credits. T",
+      "summary_zh": "中内核威胁 英特尔根据公共源威胁证据发布免费、只读 MCP 服务器。它不需要帐户、API 密钥或积分。时间",
+      "title_zh": "从 MCP 客户端检查 CVE 与 CISA KEV"
     },
     {
       "id": "f320ff0c7020",
@@ -43,20 +83,6 @@
       "summary": "Multi-turn AI agents burn far more input tokens than single-turn chatbots because every single tool call or reasoning step replays the growi",
       "summary_zh": "多轮人工智能代理比单轮聊天机器人消耗更多的输入令牌，因为每个工具调用或推理步骤都会重播增长的过程。",
       "title_zh": "在发货前估算多轮 AI 代理和提示缓存 API 成本（JS 公式 + 免费工具）"
-    },
-    {
-      "id": "3c8aaccf0385",
-      "title": "I built a free tools directory that gives every listed tool a dofollow backlink — submit yours",
-      "url": "https://dev.to/asad_faizee/i-built-a-free-tools-directory-that-gives-every-listed-tool-a-dofollow-backlink-submit-yours-3g3l",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796853211,
-      "fetched_at": 1796856649,
-      "summary": "I built a free tools directory that gives every listed tool a dofollow backlink — submit yours If you've ever launched a small web tool, you",
-      "summary_zh": "我建立了一个免费的工具目录，为每个列出的工具提供一个 dofollow 反向链接 - 提交你的如果你曾经启动过一个小型网络工具，你",
-      "title_zh": "我建立了一个免费的工具目录，为每个列出的工具提供一个 dofollow 反向链接 - 提交你的"
     },
     {
       "id": "f782e69a3274",
@@ -126,18 +152,6 @@
       "summary_zh": "你好，让社区！ 👋 为了庆祝我们出现在 LowEndTalk，Infrawire 将赠送 1 个月的 10 倍 VPS 条目，以及您的位置"
     },
     {
-      "id": "74e57709b961",
-      "title": "第二台日本的AWS测评来啦，免费的羊毛，真实物超所值（不要钱的能有这质量还求什么？）",
-      "url": "https://www.nodeseek.com/post-1118467-1",
-      "source": "NodeSeek",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796845005,
-      "fetched_at": 1796848352,
-      "summary": "💻基本信息++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[1m硬件质量体检报告：[36m175.41.*.*[0m[4mhttps://github.com/xykt"
-    },
-    {
       "id": "30f27d4ac0a6",
       "title": "真的有点吓人了",
       "url": "https://www.nodeseek.com/post-1118455-1",
@@ -186,23 +200,9 @@
       "expiry": "",
       "ts": 1796838079,
       "fetched_at": 1796843333,
-      "summary": "Remove Gemini & AI Overviews from Google Search, Gmail, Docs, Sheets, Slides and Drive. Free, open-source Chrome extension. No tracking.",
+      "summary": "Remove Gemini & AI Overviews from Google Search, Gmail, Docs, Sheets, Slides and Drive. Free, open-source extension for Chrome and Firefox.",
       "title_zh": "doesthings/degemini：从 Google 搜索、Gmail、文档、表格、幻灯片和云端硬盘中删除 Gemini 和 AI 概述。免费、开源的 Chrome 扩展程序。没有跟踪。",
       "summary_zh": "从 Google 搜索、Gmail、文档、表格、幻灯片和云端硬盘中删除 Gemini 和 AI 概述。免费、开源的 Chrome 扩展程序。没有跟踪。"
-    },
-    {
-      "id": "ed9aeab56fad",
-      "title": "AGENTCode IDE: run coding agents on local open-source models, each in its own git worktree",
-      "url": "https://dev.to/kantorarthur/agentcode-ide-run-coding-agents-on-local-open-source-models-each-in-its-own-git-worktree-1ccb",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796837182,
-      "fetched_at": 1796839594,
-      "summary": "AGENTCode IDE is a free, open-source (MIT) desktop IDE for Windows and Linux, built for running AI coding agents. Because everyone deserves",
-      "summary_zh": "AGENTCode IDE 是一款适用于 Windows 和 Linux 的免费开源 (MIT) 桌面 IDE，专为运行 AI 编码代理而构建。因为每个人都值得",
-      "title_zh": "AGENTCode IDE：在本地开源模型上运行编码代理，每个代理都在自己的 git 工作树中"
     },
     {
       "id": "cf18000fad90",
@@ -439,6 +439,20 @@
       "summary_zh": "![sNYa3gxTLPiGwNuvKhRTY4axbl4cWYMb.webp](https://cdn.nodeimage.com/i/sNYa3gxTLPiGwNuvKhRTY4axbl4cWYMb.webp) ![zZUrzQjX5EvxM4wTR4UJl6CXxnBxNQ"
     },
     {
+      "id": "6f5380ccd29d",
+      "title": "SPARKEDIX/spark-gpu：Spark GPU — free T4 compute for any coding agent. Headless, multi-account, auto-failover.",
+      "url": "https://github.com/SPARKEDIX/spark-gpu",
+      "source": "GitHub",
+      "category": "GPU算力",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796814635,
+      "fetched_at": 1796860523,
+      "summary": "Spark GPU — free T4 compute for any coding agent. Headless, multi-account, auto-failover.",
+      "title_zh": "SPARKEDIX/spark-gpu：Spark GPU — 适用于任何编码代理的免费 T4 计算。无头、多帐户、自动故障转移。",
+      "summary_zh": "Spark GPU — 适用于任何编码代理的免费 T4 计算。无头、多帐户、自动故障转移。"
+    },
+    {
       "id": "76bf4db25ab3",
       "title": "Intel Xeon E5 V3/V4 Dedicated Servers – Starting at $183/Month | Free Trial Available",
       "url": "https://lowendtalk.com/discussion/224776/intel-xeon-e5-v3-v4-dedicated-servers-starting-at-183-month-free-trial-available",
@@ -646,20 +660,6 @@
       "summary": "Tiny native macOS Swift AI meeting assistant & free Cluely alternative — near-human local real-time bilingual translation, GPU transcription",
       "title_zh": "Zonghang-FU/Meeting-Me：小型原生 macOS Swift AI 会议助手和免费的 Cluely 替代方案 — 接近人类的本地实时双语翻译、GPU 转录",
       "summary_zh": "小型原生 macOS Swift AI 会议助手和免费的 Cluely 替代方案 — 接近人类的本地实时双语翻译、GPU 转录"
-    },
-    {
-      "id": "f35a40dd98f5",
-      "title": "UKDean/reality-os：Check AI agent skills before you install them. Reads the code, never runs it, gives one clear verdict.",
-      "url": "https://github.com/UKDean/reality-os",
-      "source": "GitHub",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796675292,
-      "fetched_at": 1796807717,
-      "summary": "Check AI agent skills before you install them. Reads the code, never runs it, gives one clear verdict. Free, local, no API keys.",
-      "title_zh": "UKDean/reality-os：安装 AI 智能体技能前先检查：只读代码不运行，给出明确结论",
-      "summary_zh": "安装 AI 智能体技能前先检查：只读代码、绝不运行，给出一个明确结论。免费、本地运行、无需 API 密钥。"
     },
     {
       "id": "e1a95767bbe8",
