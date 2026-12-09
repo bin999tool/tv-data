@@ -1,22 +1,8 @@
 {
-  "version": 20,
-  "updatedAt": "2026-12-09T18:49:35+08:00",
-  "fingerprint": "f546875051aee236cdb81113a5e04eb8b83618782db33057a2b8e4d0918faa0d",
+  "version": 21,
+  "updatedAt": "2026-12-09T19:22:02+08:00",
+  "fingerprint": "914bfef42266a4d2321dc41752b58466039b85efe2f60a9d0487d009f000732f",
   "items": [
-    {
-      "id": "c5b642372236",
-      "title": "Fencer Intel",
-      "url": "https://www.producthunt.com/products/fencer-intel",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796812218,
-      "fetched_at": 1796812262,
-      "summary": "Find exploited vulnerabilities in your dependencies, free",
-      "summary_zh": "免费查找依赖项中被利用的漏洞",
-      "title_zh": "Fencer Intel：免费查找依赖项中被利用的漏洞"
-    },
     {
       "id": "a70508ac5ca8",
       "title": "Slatebox",
@@ -25,11 +11,53 @@
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1796811590,
+      "ts": 1796815298,
       "fetched_at": 1796812262,
       "summary": "Free, open-source Miro alternative for teams and agents",
-      "summary_zh": "为团队和代理提供免费、开源的 Miro 替代方案",
-      "title_zh": "Slatebox：为团队和代理提供免费、开源的 Miro 替代方案"
+      "title_zh": "Slatebox：为团队和代理提供免费、开源的 Miro 替代方案",
+      "summary_zh": "为团队和代理提供免费、开源的 Miro 替代方案"
+    },
+    {
+      "id": "c5b642372236",
+      "title": "Fencer Intel",
+      "url": "https://www.producthunt.com/products/fencer-intel",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796814449,
+      "fetched_at": 1796812262,
+      "summary": "Find exploited vulnerabilities in your dependencies, free",
+      "title_zh": "Fencer Intel：免费查找依赖项中被利用的漏洞",
+      "summary_zh": "免费查找依赖项中被利用的漏洞"
+    },
+    {
+      "id": "588f3e4397dd",
+      "title": "Building SnapTik: a free, no-signup TikTok downloader with no watermark",
+      "url": "https://dev.to/najam_bhatti_db932dddbe67/building-snaptik-a-free-no-signup-tiktok-downloader-with-no-watermark-3a6o",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796814227,
+      "fetched_at": 1796815262,
+      "summary": "Disclosure: SnapTik is a tool owned by Olivia, and I am posting this on her behalf. This is a build write-up about the project, not a paid p",
+      "summary_zh": "披露：SnapTik 是 Olivia 拥有的工具，我代表她发布此内容。这是关于该项目的构建文章，而不是付费项目",
+      "title_zh": "打造 SnapTik：一款免费、无需注册、无水印的 TikTok 视频下载器"
+    },
+    {
+      "id": "10d95d381f2b",
+      "title": "QuantumBilling is live: free, open-source GST billing",
+      "url": "https://dev.to/phravins/quantumbilling-is-live-free-open-source-gst-billing-oaa",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796813994,
+      "fetched_at": 1796815262,
+      "summary": "QuantumBilling is live. Check it out here: https://quantumbilling.online/",
+      "summary_zh": "QuantumBilling 已上线。在这里查看：https://quantumbilling.online/",
+      "title_zh": "QuantumBilling 上线：免费、开源 GST 计费"
     },
     {
       "id": "73cd9108430f",
@@ -39,11 +67,25 @@
       "category": "AI额度与工具",
       "price": "免费",
       "expiry": "",
-      "ts": 1796810951,
+      "ts": 1796813664,
       "fetched_at": 1796812262,
       "summary": "See what AI tells people about you for free",
-      "summary_zh": "免费查看人工智能如何告诉人们有关您的信息",
-      "title_zh": "Career Visibility Report by Trove：免费查看人工智能如何告诉人们有关您的信息"
+      "title_zh": "Career Visibility Report by Trove：免费查看人工智能如何告诉人们有关您的信息",
+      "summary_zh": "免费查看人工智能如何告诉人们有关您的信息"
+    },
+    {
+      "id": "76bf4db25ab3",
+      "title": "Intel Xeon E5 V3/V4 Dedicated Servers – Starting at $183/Month | Free Trial Available",
+      "url": "https://lowendtalk.com/discussion/224776/intel-xeon-e5-v3-v4-dedicated-servers-starting-at-183-month-free-trial-available",
+      "source": "LowEndTalk",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796812210,
+      "fetched_at": 1796815262,
+      "summary": "Hello LowEndTalk! Looking for a reliable dedicated server with powerful Intel Xeon processors, flexible RAM and high-speed SSD/NVMe storage?",
+      "summary_zh": "你好低端谈话！正在寻找配备强大 Intel Xeon 处理器、灵活 RAM 和高速 SSD/NVMe 存储的可靠专用服务器？",
+      "title_zh": "Intel Xeon E5 V3/V4 专用服务器 – 起价 183 美元/月 |提供免费试用"
     },
     {
       "id": "15d148853b80",
@@ -84,20 +126,6 @@
       "summary": "1http:/$R3EFNr35d2bdc8$[復淛整段文案并咑閞「网易云音乐」，领免费会员] 黑胶邀请官 五***信 送你网易云音乐 12 月黑胶会员卡，领取享 20+会员权益。https://163cn.tv/bmQS3dE3"
     },
     {
-      "id": "68347686d2de",
-      "title": "2026 Game Server Cheat Sheet: Verified TCP/UDP Ports, RAM Sizing Formulas & a Free Public MCP Endpoint",
-      "url": "https://dev.to/saner_yan_8f4c566f7dced53/2026-game-server-cheat-sheet-verified-tcpudp-ports-ram-sizing-formulas-a-free-public-mcp-43hc",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796807819,
-      "fetched_at": 1796812262,
-      "summary": "If you self-host dedicated game servers on Linux VPS or Docker for friends, two things waste the most Friday-night hours: Under-sizing RAM (",
-      "summary_zh": "如果您在 Linux VPS 或 Docker 上为朋友自行托管专用游戏服务器，那么有两件事会浪费周五晚上的时间：RAM 大小不足（",
-      "title_zh": "2026 游戏服务器备忘单：经过验证的 TCP/UDP 端口、RAM 大小公式和免费的公共 MCP 端点"
-    },
-    {
       "id": "9b38a2166399",
       "title": "自研Emby服务端，可免刮削，极低占用内存",
       "url": "https://www.nodeseek.com/post-1117379-1",
@@ -134,6 +162,19 @@
       "summary": "昨天刷到抖音上很火的那个 3D 圣诞树，感觉很有意思，就基于一个开源项目做了一个可交互的 3D 圣诞树。 你可以创建自己的圣诞树并挂上照片以及祝福送给自己的亲朋好友！ 你也可以创建自己的圣诞树，然后邀请亲朋好友挂上照片祝福你！ 网址：https://www.my3dtree.or"
     },
     {
+      "id": "d0d981e4c8a8",
+      "title": "AOL's 1000 Hours Free: The Trial Offer by Year, 10 to 1,175",
+      "url": "https://imissit.com/articles/aol-free-trial-hours-by-year/",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796800753,
+      "fetched_at": 1796815262,
+      "summary": "",
+      "title_zh": "AOL 的 1000 小时免费：按年份划分的试用优惠，10 至 1,175"
+    },
+    {
       "id": "4f74a88c019f",
       "title": "VGPU on Nvidia Free at Last: Introducing Open-IOV VGSP",
       "url": "https://www.reddit.com/r/VFIO/s/2udp4GpP65",
@@ -142,9 +183,9 @@
       "price": "免费",
       "expiry": "",
       "ts": 1796793500,
+      "fetched_at": 1796793500,
       "summary": "",
-      "title_zh": "Nvidia VGPU终于免费：隆重推出Open-IOV VGSP",
-      "fetched_at": 1796793500
+      "title_zh": "Nvidia VGPU终于免费：隆重推出Open-IOV VGSP"
     },
     {
       "id": "2af03bcd5f56",
@@ -155,9 +196,9 @@
       "price": "免费",
       "expiry": "",
       "ts": 1796783949,
+      "fetched_at": 1796783949,
       "summary": "",
-      "title_zh": "Show HN：免费的HTML转APK工具——将网页或HTML5游戏转换为Android应用",
-      "fetched_at": 1796783949
+      "title_zh": "Show HN：免费的HTML转APK工具——将网页或HTML5游戏转换为Android应用"
     },
     {
       "id": "4424b08433e1",
@@ -182,9 +223,9 @@
       "price": "免费",
       "expiry": "",
       "ts": 1796782204,
+      "fetched_at": 1796782204,
       "summary": "",
-      "title_zh": "Show HN：转盘——一款永远不会遮挡结果的免费转盘",
-      "fetched_at": 1796782204
+      "title_zh": "Show HN：转盘——一款永远不会遮挡结果的免费转盘"
     },
     {
       "id": "6318ed30340d",
@@ -209,9 +250,9 @@
       "price": "免费",
       "expiry": "",
       "ts": 1796774998,
+      "fetched_at": 1796774998,
       "summary": "",
-      "title_zh": "Show HN：CrawlCheck——免费检查 AI 爬虫从您的网站上获取的内容",
-      "fetched_at": 1796774998
+      "title_zh": "Show HN：CrawlCheck——免费检查 AI 爬虫从您的网站上获取的内容"
     },
     {
       "id": "6dfb179fe893",
@@ -226,6 +267,33 @@
       "summary": "An open daily record of what is rising in open source: star growth rankings, a free API, README charts and public-domain data.",
       "title_zh": "mitchellfarley/trending：开源项目热度每日公开记录：星标增长排行、免费 API、README 图表…",
       "summary_zh": "开源项目热度每日公开记录：星标增长排行、免费 API、README 图表与公共领域数据。"
+    },
+    {
+      "id": "72514153c158",
+      "title": "Is it a good move to make your app free?",
+      "url": "https://news.ycombinator.com/item?id=50815669",
+      "source": "Hacker News",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796769342,
+      "fetched_at": 1796815262,
+      "summary": "I am building https://genclass.ai, the free tier now is burning us a ton of money. About 20 bucks a user per month. At what point would you",
+      "summary_zh": "我正在构建 https://genclass.ai，现在的免费套餐正在消耗我们大量的资金。每个用户每月大约 20 美元。你会在什么时候",
+      "title_zh": "让您的应用程序免费是一个好的举措吗？"
+    },
+    {
+      "id": "52f7b4e4deee",
+      "title": "Positron: A free IDE purpose-built for data science",
+      "url": "https://positron.posit.co/",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796767840,
+      "fetched_at": 1796815262,
+      "summary": "",
+      "title_zh": "Positron：专为数据科学而构建的免费 IDE"
     },
     {
       "id": "7bedb1cdd55a",
@@ -252,7 +320,8 @@
       "ts": 1796751584,
       "fetched_at": 1796807717,
       "summary": "Add Solta to Web Hosting",
-      "title_zh": "免费服务清单更新：Add Solta to Web Hosting"
+      "title_zh": "免费服务清单更新：Add Solta to Web Hosting",
+      "summary_zh": "Add Solta to Web Hosting"
     },
     {
       "id": "93f60221b5bd",
@@ -281,6 +350,19 @@
       "summary": "Best AI For Generating Images And Videos For Free: https://mongoengine.org/ai-porn-generator/",
       "title_zh": "dnyuyre998-cry/ai-image-make：免费生成图像和视频的最佳人工智能：https://mongoengine.org/ai-porn-generator/",
       "summary_zh": "免费生成图像和视频的最佳人工智能：https://mongoengine.org/ai-porn-generator/"
+    },
+    {
+      "id": "766417fde97d",
+      "title": "Show HN: Launch-kit, free tools to launch a site, with verified limits and costs",
+      "url": "https://github.com/cesaredavidepace/launch-kit",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796742384,
+      "fetched_at": 1796815262,
+      "summary": "",
+      "title_zh": "Show HN：启动套件，用于启动网站的免费工具，具有经过验证的限制和成本"
     },
     {
       "id": "f67d9a67fe6c",
@@ -319,10 +401,10 @@
       "price": "免费",
       "expiry": "",
       "ts": 1796738130,
+      "fetched_at": 1796738130,
       "summary": "Hi HN, a buddy and I created a mental math arithmetic app for kids app that I am proud of and wish to share with you called MathDojo. No sig",
       "title_zh": "Show HN：帮助孩子掌握心算技巧的免费应用程序：MathDojo",
-      "summary_zh": "HN，您好！我和一个朋友为孩子们开发了一款心算应用，我对此感到自豪，并希望与您分享，这款应用名为MathDojo。无签名。",
-      "fetched_at": 1796738130
+      "summary_zh": "HN，您好！我和一个朋友为孩子们开发了一款心算应用，我对此感到自豪，并希望与您分享，这款应用名为MathDojo。无签名。"
     },
     {
       "id": "12d2dc4ce57e",
@@ -347,9 +429,9 @@
       "price": "免费",
       "expiry": "",
       "ts": 1796735590,
+      "fetched_at": 1796735590,
       "summary": "",
-      "title_zh": "Orbitly – 免费的夜空仪表板（月亮、极光、国际空间站、行星）",
-      "fetched_at": 1796735590
+      "title_zh": "Orbitly – 免费的夜空仪表板（月亮、极光、国际空间站、行星）"
     },
     {
       "id": "0cb4c918819d",
@@ -362,7 +444,8 @@
       "ts": 1796728139,
       "fetched_at": 1796728139,
       "summary": "Add ctlogs.dev",
-      "title_zh": "免费服务清单更新：Add ctlogs.dev"
+      "title_zh": "免费服务清单更新：Add ctlogs.dev",
+      "summary_zh": "Add ctlogs.dev"
     },
     {
       "id": "c4cd8eea0080",
@@ -375,8 +458,8 @@
       "ts": 1796712790,
       "fetched_at": 1796812262,
       "summary": "Update CertAvert: 25 domains, all features free Updated CertAvert free plan details to allow monitoring of 25 domains instead of 15, and add",
-      "summary_zh": "更新 CertAvert：25 个域，所有功能免费更新了 CertAvert 免费计划详细信息，以允许监控 25 个域而不是 15 个域，并添加",
-      "title_zh": "免费服务清单更新：Update CertAvert: 25 domains, all features free"
+      "title_zh": "免费服务清单更新：Update CertAvert: 25 domains, all features free",
+      "summary_zh": "更新 CertAvert：25 个域，所有功能免费更新了 CertAvert 免费计划详细信息，以允许监控 25 个域而不是 15 个域，并添加"
     },
     {
       "id": "18a07ebdfbb1",
@@ -415,10 +498,10 @@
       "price": "免费",
       "expiry": "",
       "ts": 1796674065,
+      "fetched_at": 1796674065,
       "summary": "I built Agentic Web Tools for things an agent can’t do just by generating more code, where either it needs a hosted or independent solution",
       "title_zh": "Show HN：面向AI代理的免费工具——投票、密封竞标、时间胶囊等",
-      "summary_zh": "我构建了“智能体 Web 工具”，用于处理智能体无法仅通过生成更多代码就能完成的任务，这些任务需要托管式或独立式解决方案。",
-      "fetched_at": 1796674065
+      "summary_zh": "我构建了“智能体 Web 工具”，用于处理智能体无法仅通过生成更多代码就能完成的任务，这些任务需要托管式或独立式解决方案。"
     },
     {
       "id": "e1a95767bbe8",
@@ -463,6 +546,48 @@
       "summary_zh": "最好的人工智能生成免费视频和图像！免费获取 - https://top-nsfw-ai.pages.dev/"
     },
     {
+      "id": "01c3e34d6749",
+      "title": "Show HN: Create Logo Designs as You Type",
+      "url": "https://logo.im/",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796656799,
+      "fetched_at": 1796815262,
+      "summary": "Logo.im used to be an online logo maker, I wanted to refresh it, but decided to make it free. No sign up required, no watermarks, download v",
+      "summary_zh": "Logo.im 曾经是一个在线徽标制作器，我想刷新它，但决定将其免费。无需注册，无水印，下载v",
+      "title_zh": "Show HN：边输入边创建徽标设计"
+    },
+    {
+      "id": "3d5e653038e4",
+      "title": "Show HN: Free Bank Money – how I earned $8300 opening US bank accounts",
+      "url": "https://freebankmoney.com/",
+      "source": "Hacker News",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796652841,
+      "fetched_at": 1796815262,
+      "summary": "Hi HN, I've made $8,300 in bank bonuses by opening checking and savings accounts. I built Free Bank Money ( https://freebankmoney.com ) beca",
+      "summary_zh": "您好，HN，我通过开设支票账户和储蓄账户赚取了 8,300 美元的银行奖金。我建立了 Free Bank Money ( https://freebankmoney.com ) 因为",
+      "title_zh": "Show HN：免费银行资金 – 我如何通过开设美国银行账户赚到 8300 美元"
+    },
+    {
+      "id": "3fdfba0c7744",
+      "title": "Show HN: Rama Fingerprinting of HTTP, TLS, QUIC and IP",
+      "url": "https://fp.ramaproxy.org/consent",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796652083,
+      "fetched_at": 1796815262,
+      "summary": "Hi HN :) We have this since some years but seems I never got around sharing this free public service here. It is a free fingerprinting servi",
+      "summary_zh": "你好，HN :) 我们已经有几年了，但似乎我从来没有抽出时间在这里分享这项免费的公共服务。这是一个免费的指纹识别服务",
+      "title_zh": "显示 HN：HTTP、TLS、QUIC 和 IP 的 Rama 指纹"
+    },
+    {
       "id": "9fde099125c3",
       "title": "onuncapca1973/patchmind-free-api-for-blender：Free AI for Blender that edits only what you select: draw a region, pick fa",
       "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
@@ -477,20 +602,6 @@
       "summary_zh": "Blender 免费 AI，只修改你选中的部分：圈选区域、点选面或点击物体，即可重新贴图、换风格、雕刻或替换。"
     },
     {
-      "id": "d745935dea1f",
-      "title": "Free Qwen4 35B A3B endpoint for next 24h",
-      "url": "https://lowendtalk.com/discussion/224661/free-qwen4-35b-a3b-endpoint-for-next-24h",
-      "source": "LowEndTalk",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796619757,
-      "fetched_at": 1796812262,
-      "summary": "Hi folks, In celebration of the recent (not so recent now but whatever) release of Qwen4 35B A3B, I'm running a free endpoint for the model",
-      "summary_zh": "大家好，为了庆祝 Qwen4 35B A3B 最近（不是最近，但无论如何）发布，我正在为该模型运行一个免费端点",
-      "title_zh": "接下来 24 小时免费 Qwen4 35B A3B 端点"
-    },
-    {
       "id": "ca68d064fc53",
       "title": "tadshino/free-model-rotation-skill-for-ai-agents：Agent skill for free-LLM operations — ① Monthly survey catches new free",
       "url": "https://github.com/tadshino/free-model-rotation-skill-for-ai-agents",
@@ -503,6 +614,19 @@
       "summary": "Agent skill for free-LLM operations — ① Monthly survey catches new free models, tier changes & shutdowns from primary sources · ② Pinned usa",
       "title_zh": "tadshino/free-model-rotation-skill-for-ai-agents：免费法学硕士业务的代理技能 — ① 每月调查从主要来源捕获新的免费模型、等级变更和关闭 · ② 固定美国",
       "summary_zh": "免费法学硕士业务的代理技能 — ① 每月调查从主要来源捕获新的免费模型、等级变更和关闭 · ② 固定美国"
+    },
+    {
+      "id": "f1d39844a6ed",
+      "title": "Godot Bench: Best Free AI Models for Godot",
+      "url": "https://ziva.sh/docs/best-free-ai-models-for-godot",
+      "source": "Hacker News",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796538752,
+      "fetched_at": 1796815262,
+      "summary": "",
+      "title_zh": "Godot Bench：Godot 的最佳免费 AI 模型"
     },
     {
       "id": "d4fd3bd82e8f",
