@@ -1,7 +1,7 @@
 {
-  "version": 29,
-  "updatedAt": "2026-12-10T05:46:22+08:00",
-  "fingerprint": "1e3314a1554cf1d3e8a0ed183773542e2a31c64a08c0c20b094c85364d5424ca",
+  "version": 30,
+  "updatedAt": "2026-12-10T06:51:56+08:00",
+  "fingerprint": "1c2b6293f09292dc4752e2b3647ca1fb5ad41fa637b1ca653966dddae5cbe4e1",
   "items": [
     {
       "id": "c5b642372236",
@@ -11,25 +11,52 @@
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1796852498,
+      "ts": 1796855864,
       "fetched_at": 1796812262,
       "summary": "Find exploited vulnerabilities in your dependencies, free",
       "title_zh": "Fencer Intel：免费查找依赖项中被利用的漏洞",
       "summary_zh": "免费查找依赖项中被利用的漏洞"
     },
     {
-      "id": "d223d211b2e2",
-      "title": "HotaruNet v2.3.48: Sub-5s Zero-Stall Free Open-Source VPN for Android & Windows",
-      "url": "https://dev.to/deadboy0098/hotarunet-v2348-sub-5s-zero-stall-free-open-source-vpn-for-android-windows-28ol",
+      "id": "f320ff0c7020",
+      "title": "BaitGuard: Open-source bait-file antivirus for Windows that freezes info-stealer",
+      "url": "https://github.com/socialtommy/BaitGuard",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796855781,
+      "fetched_at": 1796856649,
+      "summary": "",
+      "title_zh": "BaitGuard：适用于 Windows 的开源诱饵文件防病毒软件，可冻结信息窃取者"
+    },
+    {
+      "id": "201d3b06a58b",
+      "title": "Estimating Multi-Turn AI Agent & Prompt-Caching API Costs Before You Ship (JS Formula + Free Tool)",
+      "url": "https://dev.to/nabil_zaqout_f53c887ccd02/estimating-multi-turn-ai-agent-prompt-caching-api-costs-before-you-ship-js-formula-free-tool-5hk8",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796853696,
+      "fetched_at": 1796856649,
+      "summary": "Multi-turn AI agents burn far more input tokens than single-turn chatbots because every single tool call or reasoning step replays the growi",
+      "summary_zh": "多轮人工智能代理比单轮聊天机器人消耗更多的输入令牌，因为每个工具调用或推理步骤都会重播增长的过程。",
+      "title_zh": "在发货前估算多轮 AI 代理和提示缓存 API 成本（JS 公式 + 免费工具）"
+    },
+    {
+      "id": "3c8aaccf0385",
+      "title": "I built a free tools directory that gives every listed tool a dofollow backlink — submit yours",
+      "url": "https://dev.to/asad_faizee/i-built-a-free-tools-directory-that-gives-every-listed-tool-a-dofollow-backlink-submit-yours-3g3l",
       "source": "Dev.to",
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1796852453,
-      "fetched_at": 1796852724,
-      "summary": "We just released HotaruNet v2.3.48 — a 100% free, open-source (GPL-3.0), zero-config VPN and anti-censorship client for Android and Windows",
-      "summary_zh": "我们刚刚发布了 HotaruNet v2.3.48 — 适用于 Android 和 Windows 的 100% 免费、开源 (GPL-3.0)、零配置 VPN 和反审查客户端",
-      "title_zh": "HotaruNet v2.3.48：适用于 Android 和 Windows 的 5 秒以下零失速免费开源 VPN"
+      "ts": 1796853211,
+      "fetched_at": 1796856649,
+      "summary": "I built a free tools directory that gives every listed tool a dofollow backlink — submit yours If you've ever launched a small web tool, you",
+      "summary_zh": "我建立了一个免费的工具目录，为每个列出的工具提供一个 dofollow 反向链接 - 提交你的如果你曾经启动过一个小型网络工具，你",
+      "title_zh": "我建立了一个免费的工具目录，为每个列出的工具提供一个 dofollow 反向链接 - 提交你的"
     },
     {
       "id": "f782e69a3274",
@@ -95,8 +122,8 @@
       "ts": 1796849450,
       "fetched_at": 1796852724,
       "summary": "Hello LET community! 👋 To celebrate our presence on LowEndTalk, Infrawire is giving away 10x VPS Entry for 1 month, with the location of you",
-      "summary_zh": "你好，让社区！ 👋 为了庆祝我们出现在 LowEndTalk，Infrawire 将赠送 1 个月的 10 倍 VPS 条目，以及您的位置",
-      "title_zh": "[赠品] Infrawire：10 个免费 NVMe VPS（4GB RAM，25TB）- 新加拿大位置 + 选择您的位置"
+      "title_zh": "[赠品] Infrawire：10 个免费 NVMe VPS（4GB RAM，25TB）- 新加拿大位置 + 选择您的位置",
+      "summary_zh": "你好，让社区！ 👋 为了庆祝我们出现在 LowEndTalk，Infrawire 将赠送 1 个月的 10 倍 VPS 条目，以及您的位置"
     },
     {
       "id": "74e57709b961",
@@ -254,20 +281,6 @@
       "fetched_at": 1796834447,
       "summary": "",
       "title_zh": "Show HN：DesignDrills – 免费系统设计指南（49 章，4 种语言）"
-    },
-    {
-      "id": "525e3ef2b42e",
-      "title": "Three Safety Steps Before You Run an Open-Weights Agent",
-      "url": "https://dev.to/dylan_53ef8559df1c0384740/three-safety-steps-before-you-run-an-open-weights-agent-4c7d",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796831909,
-      "fetched_at": 1796834447,
-      "summary": "This week, three groups released or announced free AI models. Amazon released Ergo, an open-weights model for code and agent work. Nvidia an",
-      "summary_zh": "本周，三个组织发布或宣布了免费的人工智能模型。亚马逊发布了 Ergo，一个用于代码和代理工作的开放权重模型。英伟达",
-      "title_zh": "运行开放重量代理之前的三个安全步骤"
     },
     {
       "id": "c8657391398d",
@@ -465,19 +478,6 @@
       "fetched_at": 1796821119,
       "summary": "",
       "title_zh": "AOL 的 1000 小时免费：按年份划分的试用优惠，10 至 1,175"
-    },
-    {
-      "id": "4f74a88c019f",
-      "title": "VGPU on Nvidia Free at Last: Introducing Open-IOV VGSP",
-      "url": "https://www.reddit.com/r/VFIO/s/2udp4GpP65",
-      "source": "Hacker News",
-      "category": "GPU算力",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796793500,
-      "fetched_at": 1796793500,
-      "summary": "",
-      "title_zh": "Nvidia VGPU终于免费：隆重推出Open-IOV VGSP"
     },
     {
       "id": "4424b08433e1",
