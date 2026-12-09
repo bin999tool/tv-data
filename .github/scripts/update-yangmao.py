@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """羊毛动态抓取脚本：NodeSeek / V2EX / LowEndBox / LowEndTalk / free-for-dev / HN / GitHub / Reddit
-输出 yangmao.json。时效规则（2026-12-09 哥哥反馈滞后后改）：
+输出 yangmao.json。只收免费（免费/0元/免费额度/免费试用），要花钱的一律不要（2026-12-09 哥哥定）。
+时效规则（2026-12-09 哥哥反馈滞后后改）：
 - 各源只抓最新：HN 用 search_by_date 且只收近 48 小时，V2EX 按创建时间过滤，
   GitHub 按仓库创建时间倒序，Reddit 用 new 排序 RSS；
 - 超过 48 小时的条目只保留仍在有效期内（expiry 未过期）的真羊毛，其余下架，
@@ -24,18 +25,24 @@ import xml.etree.ElementTree as ET
 H = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/120 Safari/537.36"}
 NOW = int(datetime.datetime.now(datetime.timezone.utc).timestamp())
 WEEK = 7 * 86400
-FRESH = 48 * 3600  # 新鲜窗口：超过这个时间的条目须仍在有效期内才保留
+FRESH = 72 * 3600  # 新鲜窗口：超过这个时间的条目须仍在有效期内才保留（48h 太严，V2EX/NodeSeek 好帖常无明确截止日）
 TZ8 = datetime.timezone(datetime.timedelta(hours=8))
 
+# 只收免费（2026-12-09 哥哥定：要花钱的一律不要，低价付费也不要）
 SIGNAL = re.compile(
-    r"(free|免费|0\s*元|\$\s*0\b|giveaway|credit|额度|试用|trial|赠送|白嫖|免费层|free tier|"
-    r"免费领|限时免费|0\s*刀|零元|送\s*\d|赠\s*\d|新用户|注册送|首月|首年|一分钱|1\s*元|一元)",
+    r"(free|免费|(?<![0-9.])0\s*元|\$\s*0\b|giveaway|免费额度|送额度|额度赠送|free\s+credits?|免费试用|试用|trial|"
+    r"赠送|白嫖|免费层|free tier|免费领|限时免费|(?<![0-9.])0\s*刀|零元|送\s*\d|赠\s*\d|注册送|新用户送|"
+    r"首月免费|首年免费|免费体验|免费使用|免费用|白送|0\s*成本|no\s+cost|free\s+forever)",
     re.I,
 )
-ENDED = re.compile(r"(已结束|已出|售罄|已过期|结束啦|ended|sold out|expired|已抢完|没了)", re.I)
-RESALE = re.compile(r"^(出|售|转让|转手|求购|收|求|拼车|合租|车位|出售|低价出|打包出)|拼车|合租|车队|席位出售|包\s*push|求购|收购|telegram\s*频道|电报频道|频道，只推|加群|入群", re.I)
-QUESTION = re.compile(r"^(what|how|why|which|请问|求助|有没有|怎么|如何|哪个好|求推荐)", re.I)
-CHEAP = re.compile(r"(\$\s*(\d+(?:\.\d+)?)\s*(?:/|per\s+)?(?:yr|year|年))|(\b(\d+(?:\.\d+)?)\s*(?:刀|美元)\s*/\s*年)|(\$\s*(\d+(?:\.\d+)?)\s*/\s*mo)|((\d+(?:\.\d+)?)\s*元\s*/\s*年)|((\d+(?:\.\d+)?)\s*元\s*/\s*月)", re.I)
+# 这些词里的 free 不是免费的意思，判信号前先抹掉（freed/bug-free/free from 等）
+NOTFREE = re.compile(r"(bug-free|free from|freed|freedom|freeing|toll-free|hands-free|carefree)", re.I)
+# 明确要花钱的信号：出现且没有免费信号时直接排除（低价付费也不要）
+PAID = re.compile(r"(\$\s*[1-9]\d*(\.\d+)?|\d+(\.\d+)?\s*(元|刀|美元|RMB|rmb|块)|\d+(\.\d+)?\s*R\s*/|\d+\s*%\s*off|折扣|促销|特价|优惠价|活动价|年付|月付|包月|包年|续费|充值|购买|下单|付费|收费|代认证|代过|包过)", re.I)
+ENDED = re.compile(r"(已结束|已出|售罄|已过期|结束啦|ended|sold out|expired|已抢完|没了|涨价|提价|price (go(es)? up|increase|hike))", re.I)
+# 二手/求购：标题常带【收】【出】【预出】等括号前缀，先剥掉括号再判；母号/代付/代充类一律算二手
+RESALE = re.compile(r"^[\[【(（\s]*(预)?(出|售|转让|转手|求购|收|求|拼车|合租|车位|出售|低价出|打包出)|拼车|合租|车队|席位出售|包\s*push|求购|收购|母号|代付|代充|出售价格|溢价|剩余价值|telegram\s*频道|电报频道|频道，只推|加群|入群", re.I)
+QUESTION = re.compile(r"^(ask\s*hn|what|how|why|which|请问|求助|有没有|怎么|如何|哪个好|求推荐)", re.I)
 PRICE = re.compile(r"(\$\s*\d+(?:\.\d+)?(?:\s*/\s*(?:yr|year|mo|month|年|月))?|¥\s*\d+(?:\.\d+)?|\d+(?:\.\d+)?\s*(?:元|刀|美元)(?:\s*/\s*(?:年|月))?)")
 DATE_ISO = re.compile(r"(20\d{2})[-/](\d{1,2})[-/](\d{1,2})")
 DATE_MD = re.compile(r"(?:截止|至|到|until|ends?)?\s*(\d{1,2})\s*月\s*(\d{1,2})\s*[日号]")
@@ -275,9 +282,9 @@ def github_items():
             # 新建仓库里刷量/SEO 仓库很多：要求已有真实关注（星标或复刻）且不是复刻仓
             if repo.get("fork"):
                 continue
-            if int(repo.get("stargazers_count") or 0) < 5 and int(repo.get("forks_count") or 0) < 2:
+            if int(repo.get("stargazers_count") or 0) < 3 and int(repo.get("forks_count") or 0) < 1:
                 continue
-            if len(desc) < 20:
+            if len(desc) < 15:
                 continue
             item = make_item(f"{repo.get('full_name', '')}：{desc}" if desc else repo.get("full_name", ""),
                              repo.get("html_url", ""), "GitHub",
@@ -317,13 +324,18 @@ def reddit_items():
 
 def acceptable(item):
     blob = item["title"] + " " + item["summary"]
+    blob_sig = NOTFREE.sub("", blob)
+    title_sig = NOTFREE.sub("", item["title"])
     if ENDED.search(blob):
         return False
-    if RESALE.search(item["title"]):
+    if RESALE.search(item["title"]) or re.search(r"(出售价格|溢价|剩余价值|母号|代付|代充|代认证|包过)", blob):
         return False
     if QUESTION.search(item["title"].strip()):
         return False
-    if item["source"] == "LowEndBox" and not (PRICE.search(item["title"]) or re.search(r"(giveaway|deal|discount|%\s*off|free\s+(vps|server|hosting|credit))", item["title"], re.I)):
+    if item["source"] == "LowEndBox" and not re.search(r"(giveaway|free\s+(vps|server|hosting|credit|trial))", blob_sig, re.I):
+        return False
+    # 只收免费：标题带价格且标题没有免费信号 = 付费帖（低价也不要）
+    if PAID.search(item["title"]) and not SIGNAL.search(title_sig):
         return False
     if item["ts"] < NOW - WEEK:
         return False
@@ -342,21 +354,8 @@ def acceptable(item):
                 return False
         except Exception:
             pass
-    if SIGNAL.search(blob):
-        return True
-    m = CHEAP.search(blob)
-    if m:
-        nums = [g for g in m.groups() if g and re.fullmatch(r"\d+(?:\.\d+)?", g)]
-        if not nums:
-            return False
-        v = float(nums[0])
-        g0 = m.group(0)
-        if "元" in g0:
-            return v <= 100 if "/年" in g0.replace(" ", "") or "年" in g0 else v <= 10
-        if "/mo" in g0.lower():
-            return v <= 1
-        return v <= 12
-    return False
+    # 只收免费：必须有免费信号；低价付费（$12/yr 等）不再放行
+    return bool(SIGNAL.search(blob_sig))
 
 
 def score(item):
@@ -483,12 +482,16 @@ def main():
             kept.append(it)
             fps.append(fp)
 
-    counts, final = {}, []
+    counts, srccounts, final = {}, {}, []
     for it in kept:
         mk = merchant_key(it["title"], it["url"])
         if counts.get(mk, 0) >= 2:
             continue
+        # 单源上限：HN 等英文源帖子多，别把国内源挤出列表
+        if srccounts.get(it["source"], 0) >= 10:
+            continue
         counts[mk] = counts.get(mk, 0) + 1
+        srccounts[it["source"]] = srccounts.get(it["source"], 0) + 1
         final.append(it)
 
     final.sort(key=lambda x: x["ts"], reverse=True)
