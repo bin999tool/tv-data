@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""羊毛动态抓取脚本：NodeSeek / V2EX / LowEndBox / LowEndTalk / free-for-dev / HN / GitHub / Reddit
+"""羊毛动态抓取脚本：NodeSeek / V2EX / LowEndBox / LowEndTalk / free-for-dev / HN / GitHub / Reddit / Dev.to / Lobsters / Product Hunt（2026-12-09 扩大范围）
 输出 yangmao.json。只收免费（免费/0元/免费额度/免费试用），要花钱的一律不要（2026-12-09 哥哥定）。
 时效规则（2026-12-09 哥哥反馈滞后后改）：
 - 各源只抓最新：HN 用 search_by_date 且只收近 48 小时，V2EX 按创建时间过滤，
@@ -25,7 +25,7 @@ import xml.etree.ElementTree as ET
 H = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/120 Safari/537.36"}
 NOW = int(datetime.datetime.now(datetime.timezone.utc).timestamp())
 WEEK = 7 * 86400
-FRESH = 72 * 3600  # 新鲜窗口：超过这个时间的条目须仍在有效期内才保留（48h 太严，V2EX/NodeSeek 好帖常无明确截止日）
+FRESH = 96 * 3600  # 新鲜窗口：超过这个时间的条目须仍在有效期内才保留（2026-12-09 哥哥要求扩大范围，72h→96h）
 TZ8 = datetime.timezone(datetime.timedelta(hours=8))
 
 # 只收免费（2026-12-09 哥哥定：要花钱的一律不要，低价付费也不要）
@@ -203,15 +203,17 @@ def rss_items(url, source, keyword_filter=False):
 
 def v2ex_items():
     out = []
-    for node in ("deals", "free", "vps", "cloud"):
+    # 2026-12-09 扩大范围：加分享发现/分享创造/AI/域名/服务器/开源等节点（节点名经 API 核对）
+    for node in ("deals", "free", "vps", "cloud", "share", "create", "openai", "domain",
+                 "server", "opensource", "software", "dn", "ai-tools", "agent", "aigc", "prompts"):
         try:
             data = json.loads(fetch(f"https://www.v2ex.com/api/topics/show.json?node_name={node}"))
         except Exception as e:
             print(f"[V2EX:{node}] fail: {e}")
             continue
         for t in data if isinstance(data, list) else []:
-            # 节点列表会按回复顶起旧帖，只收近 72 小时内创建的，避免旧帖冒充新帖
-            if int(t.get("created", NOW)) < NOW - 72 * 3600:
+            # 节点列表会按回复顶起旧帖，只收新鲜窗口内创建的，避免旧帖冒充新帖
+            if int(t.get("created", NOW)) < NOW - FRESH:
                 continue
             item = make_item(t.get("title", ""), t.get("url", ""), "V2EX",
                              t.get("created", NOW), t.get("content", ""))
@@ -250,7 +252,9 @@ def hn_items():
     # 只收近 48 小时：search_by_date 按发布时间倒序，窗口太宽会把几天前的旧帖顶上来
     since = NOW - FRESH
     for q in ("free tier", "GPU credits", "free API", "free credits", "free VPS",
-              "free AI model", "voice cloning", "face swap", "virtual try-on", "open source model"):
+              "free AI model", "voice cloning", "face swap", "virtual try-on", "open source model",
+              "free hosting", "free domain", "free LLM", "free GPU", "free trial",
+              "open source TTS", "free subdomain", "AI credits", "free server", "text to speech"):
         url = ("https://hn.algolia.com/api/v1/search_by_date?tags=story&hitsPerPage=30"
                f"&numericFilters=created_at_i>{since}&query={urllib.parse.quote(q)}")
         data = None
@@ -277,7 +281,9 @@ def github_items():
     """GitHub Search API：按仓库创建时间倒序，只收近 48 小时新建的免费工具/服务项目。"""
     out = []
     since = datetime.datetime.fromtimestamp(NOW - FRESH, datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-    for q in ("free tier", "free api", "free credits", "voice cloning", "face swap", "ai model", "open source model"):
+    for q in ("free tier", "free api", "free credits", "voice cloning", "face swap", "ai model",
+              "open source model", "free llm", "open source tts", "free domain", "free vps",
+              "free hosting", "free ai", "text to speech", "virtual try on", "free gpu"):
         url = ("https://api.github.com/search/repositories?sort=created&order=desc&per_page=15&q="
                + urllib.parse.quote(f"{q} created:>{since}"))
         try:
@@ -285,6 +291,7 @@ def github_items():
         except Exception as e:
             print(f"[GitHub:{q}] fail: {e}")
             continue
+        time.sleep(2)  # 未登录搜索限速 10 次/分钟，组间歇一下免得被限流
         for repo in data.get("items", []) if isinstance(data, dict) else []:
             desc = repo.get("description") or ""
             if not SIGNAL.search(desc + " " + (repo.get("name") or "")):
@@ -308,7 +315,7 @@ def github_items():
 def reddit_items():
     """Reddit 各版块 new 排序 RSS：只取新帖。数据中心 IP 可能 403，失败时静默跳过。"""
     out = []
-    for sub in ("selfhosted", "freebies", "VPS"):
+    for sub in ("selfhosted", "freebies", "VPS", "opensource", "LocalLLaMA"):
         try:
             root = ET.fromstring(fetch(f"https://old.reddit.com/r/{sub}/new/.rss", timeout=15))
         except Exception as e:
@@ -329,6 +336,41 @@ def reddit_items():
             if item:
                 out.append(item)
     print(f"[Reddit] {len(out)} raw")
+    return out
+
+
+def atom_items(url, source, keyword_filter=True):
+    """Atom 格式源（Product Hunt 等）。"""
+    out = []
+    ns = {"a": "http://www.w3.org/2005/Atom"}
+    try:
+        root = ET.fromstring(fetch(url))
+    except Exception as e:
+        print(f"[{source}] fetch fail: {e}")
+        return out
+    for e in root.findall("a:entry", ns):
+        title = (e.findtext("a:title", default="", namespaces=ns) or "").strip()
+        link_el = e.find("a:link", ns)
+        link = link_el.get("href", "") if link_el is not None else ""
+        ts = parse_ts(e.findtext("a:updated", default="", namespaces=ns) or
+                      e.findtext("a:published", default="", namespaces=ns))
+        content = e.findtext("a:content", default="", namespaces=ns) or e.findtext("a:summary", default="", namespaces=ns) or ""
+        if ts < NOW - FRESH:
+            continue
+        if keyword_filter and not SIGNAL.search(title + " " + content):
+            continue
+        item = make_item(title, link, source, ts, content)
+        if item:
+            out.append(item)
+    print(f"[{source}] {len(out)} raw")
+    return out
+
+
+def devto_items():
+    """Dev.to 按标签 RSS（2026-12-09 实测可达），只留带免费信号的。"""
+    out = []
+    for tag in ("freetier", "opensource", "ai", "selfhosted", "freebies"):
+        out += rss_items(f"https://dev.to/feed/tag/{tag}", "Dev.to", keyword_filter=True)
     return out
 
 
@@ -373,7 +415,7 @@ def score(item):
     if item["price"] == "免费":
         s += 50
     s += max(0, 48 - (NOW - item["ts"]) // 3600)
-    s += {"NodeSeek": 8, "V2EX": 6, "LowEndBox": 6, "free-for-dev": 5, "Hacker News": 4, "LowEndTalk": 3, "GitHub": 5, "Reddit": 4}.get(item["source"], 0)
+    s += {"NodeSeek": 8, "V2EX": 6, "LowEndBox": 6, "free-for-dev": 5, "Hacker News": 4, "LowEndTalk": 3, "GitHub": 5, "Reddit": 4, "Dev.to": 3, "Lobsters": 3, "Product Hunt": 3}.get(item["source"], 0)
     if item["expiry"]:
         s += 5
     # 命中哥哥加的 AI 模型类关键词，稍微往前排，方便先看到
@@ -493,6 +535,9 @@ def main():
     raw += hn_items()
     raw += github_items()
     raw += reddit_items()
+    raw += devto_items()
+    raw += rss_items("https://lobste.rs/rss", "Lobsters", keyword_filter=True)
+    raw += atom_items("https://www.producthunt.com/feed", "Product Hunt")
 
     if not raw:
         print("all sources failed; keeping old yangmao.json")
@@ -541,10 +586,10 @@ def main():
     counts, srccounts, final = {}, {}, []
     for it in kept:
         mk = merchant_key(it["title"], it["url"])
-        if counts.get(mk, 0) >= 2:
+        if counts.get(mk, 0) >= 3:
             continue
-        # 单源上限：HN 等英文源帖子多，别把国内源挤出列表
-        if srccounts.get(it["source"], 0) >= 10:
+        # 单源上限：HN 等英文源帖子多，别把国内源挤出列表（2026-12-09 扩大：10→15）
+        if srccounts.get(it["source"], 0) >= 15:
             continue
         counts[mk] = counts.get(mk, 0) + 1
         srccounts[it["source"]] = srccounts.get(it["source"], 0) + 1
