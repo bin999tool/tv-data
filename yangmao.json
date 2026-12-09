@@ -1,7 +1,7 @@
 {
-  "version": 27,
-  "updatedAt": "2026-12-10T03:10:20+08:00",
-  "fingerprint": "22e423045f67adfcd6438273aa7f2ad7dcbd8c06d78cc69d54861e0c28907a09",
+  "version": 28,
+  "updatedAt": "2026-12-10T04:33:27+08:00",
+  "fingerprint": "d9cf4e2a55a338cd7811a781009923e0bcd37fac9fca93bf7885d511a3e56f54",
   "items": [
     {
       "id": "73cd9108430f",
@@ -11,25 +11,25 @@
       "category": "AI额度与工具",
       "price": "免费",
       "expiry": "",
-      "ts": 1796843226,
+      "ts": 1796848178,
       "fetched_at": 1796812262,
       "summary": "See what AI tells people about you for free",
       "title_zh": "Career Visibility Report by Trove：免费查看人工智能如何告诉人们有关您的信息",
       "summary_zh": "免费查看人工智能如何告诉人们有关您的信息"
     },
     {
-      "id": "a605802ba6b4",
-      "title": "Multi-person group intercom via existing intercoms and earphones",
-      "url": "https://dev.to/shubhanjan-medhi/multi-person-group-intercom-via-existing-intercoms-and-earphones-3fb6",
-      "source": "Dev.to",
+      "id": "a70508ac5ca8",
+      "title": "Slatebox",
+      "url": "https://www.producthunt.com/products/slatebox",
+      "source": "Product Hunt",
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1796843226,
-      "fetched_at": 1796843333,
-      "summary": "Vroo is free software that enables a group of motorcyclists to simultaneously communicate via existing intercoms or earphones. However, whil",
-      "summary_zh": "Vroo 是一款免费软件，可以让一群摩托车手通过现有的对讲机或耳机同时进行通信。然而，虽然",
-      "title_zh": "通过现有对讲机和耳机进行多人群组对讲"
+      "ts": 1796847810,
+      "fetched_at": 1796839594,
+      "summary": "Free, open-source Miro alternative for teams and agents",
+      "title_zh": "Slatebox：为团队和代理提供免费、开源的 Miro 替代方案",
+      "summary_zh": "为团队和代理提供免费、开源的 Miro 替代方案"
     },
     {
       "id": "c5b642372236",
@@ -39,11 +39,49 @@
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1796843104,
+      "ts": 1796847245,
       "fetched_at": 1796812262,
       "summary": "Find exploited vulnerabilities in your dependencies, free",
       "title_zh": "Fencer Intel：免费查找依赖项中被利用的漏洞",
       "summary_zh": "免费查找依赖项中被利用的漏洞"
+    },
+    {
+      "id": "5074a0c4af46",
+      "title": "Free MIT Game Dev Assets for an RPG UI: 1 Theme, 40 Vector Icons, 50 Sounds & 2 Pixel Fonts",
+      "url": "https://dev.to/yaotao3000/free-mit-game-dev-assets-for-an-rpg-ui-1-theme-40-vector-icons-50-sounds-2-pixel-fonts-53od",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796846775,
+      "fetched_at": 1796848352,
+      "summary": "If you're prototyping a 2D RPG inventory, build one working screen before drawing the rest of the menus. A panel with three slots, one label",
+      "summary_zh": "如果您正在制作 2D RPG 库存原型，请先构建一个工作屏幕，然后再绘制其余菜单。具有三个插槽、一个标签的面板",
+      "title_zh": "用于 RPG UI 的免费 MIT 游戏开发资源：1 个主题、40 个矢量图标、50 个声音和 2 个像素字体"
+    },
+    {
+      "id": "74e57709b961",
+      "title": "第二台日本的AWS测评来啦，免费的羊毛，真实物超所值（不要钱的能有这质量还求什么？）",
+      "url": "https://www.nodeseek.com/post-1118467-1",
+      "source": "NodeSeek",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796845005,
+      "fetched_at": 1796848352,
+      "summary": "💻基本信息++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[1m硬件质量体检报告：[36m175.41.*.*[0m[4mhttps://github.com/xykt"
+    },
+    {
+      "id": "20b86811593a",
+      "title": "AWS今天开了两台小鸡，一台是新加坡，一台日本，我先发新加坡的，有点出乎意料。这免费的比不少收费的还要好",
+      "url": "https://www.nodeseek.com/post-1118464-1",
+      "source": "NodeSeek",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796844673,
+      "fetched_at": 1796848352,
+      "summary": "💻基本信息++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[1m硬件质量体检报告：[36m47.131.*.*[0m[4mhttps://github.com/xykt"
     },
     {
       "id": "30f27d4ac0a6",
@@ -56,20 +94,6 @@
       "ts": 1796842903,
       "fetched_at": 1796843333,
       "summary": "我在115生活已经12年了。我领到了75TB长期空间。领长期空间·好运天天见抽长期VIP(高级版)·老乡星期五抽现金，头奖18000元(税前)欢迎扫码看看，符合条件的老乡可以免费领空间。活动到元宵节2027年02月20日结束。https://115.com/storage/end"
-    },
-    {
-      "id": "a70508ac5ca8",
-      "title": "Slatebox",
-      "url": "https://www.producthunt.com/products/slatebox",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796842824,
-      "fetched_at": 1796839594,
-      "summary": "Free, open-source Miro alternative for teams and agents",
-      "title_zh": "Slatebox：为团队和代理提供免费、开源的 Miro 替代方案",
-      "summary_zh": "为团队和代理提供免费、开源的 Miro 替代方案"
     },
     {
       "id": "58686f53310a",
@@ -151,18 +175,6 @@
       "fetched_at": 1796834447,
       "summary": "",
       "title_zh": "Show HN：一款理财规划应用程序：本地、无账户、无人工智能、无广告、免费"
-    },
-    {
-      "id": "f4e9d5b276ce",
-      "title": "分析一下115这波的圈钱思路",
-      "url": "https://www.nodeseek.com/post-1118293-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796833837,
-      "fetched_at": 1796834447,
-      "summary": "免费老原石用户获得了空间要么开vip自用要么花150把空间打包卖出去无论如何都能捞一笔"
     },
     {
       "id": "306996847fec",
@@ -320,19 +332,6 @@
       "fetched_at": 1796821119,
       "summary": "",
       "title_zh": "Show HN：CastBay – 适用于 Android TV 的免费开源 AirPlay/DLNA 接收器"
-    },
-    {
-      "id": "722e50891cf1",
-      "title": "Firefox iOS",
-      "url": "https://www.nodeseek.com/post-1117846-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796820997,
-      "fetched_at": 1796821119,
-      "summary": "FirefoxiOS免费内置VPN开始推送，每月5GB不用账号。Mozilla说iOS用户会逐步用上，每月5GB应用内浏览流量，无需Mozilla账号。桌面和Android仍需登录，以后iOS可选登录换更多流量。VPN开启时受WebKit限制，部分WebRTC、WebTransp",
-      "title_zh": "火狐 iOS"
     },
     {
       "id": "89ab820edd61",
