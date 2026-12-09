@@ -464,6 +464,8 @@ def main():
                 it["fetched_at"] = prev["fetched_at"]
         # 分类规则更新后，旧条目也按新规则重分
         it["category"] = classify(it["title"], it.get("summary", ""))
+        # 老数据没有 fetched_at 字段，用原发布时间兜底
+        it.setdefault("fetched_at", it["ts"])
         pool[it["id"]] = it
 
     items = [it for it in pool.values() if acceptable(it)]
