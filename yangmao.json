@@ -1,21 +1,47 @@
 {
-  "version": 28,
-  "updatedAt": "2026-12-10T04:33:27+08:00",
-  "fingerprint": "d9cf4e2a55a338cd7811a781009923e0bcd37fac9fca93bf7885d511a3e56f54",
+  "version": 29,
+  "updatedAt": "2026-12-10T05:46:22+08:00",
+  "fingerprint": "1e3314a1554cf1d3e8a0ed183773542e2a31c64a08c0c20b094c85364d5424ca",
   "items": [
     {
-      "id": "73cd9108430f",
-      "title": "Career Visibility Report by Trove",
-      "url": "https://www.producthunt.com/products/career-visibility-report-by-trove",
+      "id": "c5b642372236",
+      "title": "Fencer Intel",
+      "url": "https://www.producthunt.com/products/fencer-intel",
       "source": "Product Hunt",
-      "category": "AI额度与工具",
+      "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1796848178,
+      "ts": 1796852498,
       "fetched_at": 1796812262,
-      "summary": "See what AI tells people about you for free",
-      "title_zh": "Career Visibility Report by Trove：免费查看人工智能如何告诉人们有关您的信息",
-      "summary_zh": "免费查看人工智能如何告诉人们有关您的信息"
+      "summary": "Find exploited vulnerabilities in your dependencies, free",
+      "title_zh": "Fencer Intel：免费查找依赖项中被利用的漏洞",
+      "summary_zh": "免费查找依赖项中被利用的漏洞"
+    },
+    {
+      "id": "d223d211b2e2",
+      "title": "HotaruNet v2.3.48: Sub-5s Zero-Stall Free Open-Source VPN for Android & Windows",
+      "url": "https://dev.to/deadboy0098/hotarunet-v2348-sub-5s-zero-stall-free-open-source-vpn-for-android-windows-28ol",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796852453,
+      "fetched_at": 1796852724,
+      "summary": "We just released HotaruNet v2.3.48 — a 100% free, open-source (GPL-3.0), zero-config VPN and anti-censorship client for Android and Windows",
+      "summary_zh": "我们刚刚发布了 HotaruNet v2.3.48 — 适用于 Android 和 Windows 的 100% 免费、开源 (GPL-3.0)、零配置 VPN 和反审查客户端",
+      "title_zh": "HotaruNet v2.3.48：适用于 Android 和 Windows 的 5 秒以下零失速免费开源 VPN"
+    },
+    {
+      "id": "f782e69a3274",
+      "title": "抓紧吧兄弟们，115点这个链接可以免费领永久空间，115事实上的网盘之王，何乐而不为呢？",
+      "url": "https://www.nodeseek.com/post-1118497-1",
+      "source": "NodeSeek",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "2027-02-20",
+      "ts": 1796852246,
+      "fetched_at": 1796852724,
+      "summary": "我在115生活已经12年了。我领到了63TB长期空间。领长期空间·好运天天见抽长期VIP(高级版)·老乡星期五抽现金，头奖18000元(税前)欢迎扫码看看，符合条件的老乡可以免费领空间。活动到元宵节2027年02月20日结束。https://115.com/storage/end"
     },
     {
       "id": "a70508ac5ca8",
@@ -25,39 +51,52 @@
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1796847810,
+      "ts": 1796851845,
       "fetched_at": 1796839594,
       "summary": "Free, open-source Miro alternative for teams and agents",
       "title_zh": "Slatebox：为团队和代理提供免费、开源的 Miro 替代方案",
       "summary_zh": "为团队和代理提供免费、开源的 Miro 替代方案"
     },
     {
-      "id": "c5b642372236",
-      "title": "Fencer Intel",
-      "url": "https://www.producthunt.com/products/fencer-intel",
+      "id": "73cd9108430f",
+      "title": "Career Visibility Report by Trove",
+      "url": "https://www.producthunt.com/products/career-visibility-report-by-trove",
       "source": "Product Hunt",
-      "category": "其他免费",
+      "category": "AI额度与工具",
       "price": "免费",
       "expiry": "",
-      "ts": 1796847245,
+      "ts": 1796851771,
       "fetched_at": 1796812262,
-      "summary": "Find exploited vulnerabilities in your dependencies, free",
-      "title_zh": "Fencer Intel：免费查找依赖项中被利用的漏洞",
-      "summary_zh": "免费查找依赖项中被利用的漏洞"
+      "summary": "See what AI tells people about you for free",
+      "title_zh": "Career Visibility Report by Trove：免费查看人工智能如何告诉人们有关您的信息",
+      "summary_zh": "免费查看人工智能如何告诉人们有关您的信息"
     },
     {
-      "id": "5074a0c4af46",
-      "title": "Free MIT Game Dev Assets for an RPG UI: 1 Theme, 40 Vector Icons, 50 Sounds & 2 Pixel Fonts",
-      "url": "https://dev.to/yaotao3000/free-mit-game-dev-assets-for-an-rpg-ui-1-theme-40-vector-icons-50-sounds-2-pixel-fonts-53od",
-      "source": "Dev.to",
+      "id": "e862f249daee",
+      "title": "Show HN: Kudzu, a free open-source Mac text expander and clipboard history",
+      "url": "https://github.com/Stringsaeed/kudzu",
+      "source": "Hacker News",
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1796846775,
-      "fetched_at": 1796848352,
-      "summary": "If you're prototyping a 2D RPG inventory, build one working screen before drawing the rest of the menus. A panel with three slots, one label",
-      "summary_zh": "如果您正在制作 2D RPG 库存原型，请先构建一个工作屏幕，然后再绘制其余菜单。具有三个插槽、一个标签的面板",
-      "title_zh": "用于 RPG UI 的免费 MIT 游戏开发资源：1 个主题、40 个矢量图标、50 个声音和 2 个像素字体"
+      "ts": 1796851285,
+      "fetched_at": 1796852724,
+      "summary": "",
+      "title_zh": "Show HN：Kudzu，免费的开源 Mac 文本扩展器和剪贴板历史记录"
+    },
+    {
+      "id": "647431107858",
+      "title": "[GIVEAWAY] Infrawire: 10x FREE NVMe VPS (4GB RAM, 25TB) – NEW Canada location + choose yours",
+      "url": "https://lowendtalk.com/discussion/224787/giveaway-infrawire-10x-free-nvme-vps-4gb-ram-25tb-new-canada-location-choose-yours",
+      "source": "LowEndTalk",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796849450,
+      "fetched_at": 1796852724,
+      "summary": "Hello LET community! 👋 To celebrate our presence on LowEndTalk, Infrawire is giving away 10x VPS Entry for 1 month, with the location of you",
+      "summary_zh": "你好，让社区！ 👋 为了庆祝我们出现在 LowEndTalk，Infrawire 将赠送 1 个月的 10 倍 VPS 条目，以及您的位置",
+      "title_zh": "[赠品] Infrawire：10 个免费 NVMe VPS（4GB RAM，25TB）- 新加拿大位置 + 选择您的位置"
     },
     {
       "id": "74e57709b961",
@@ -70,18 +109,6 @@
       "ts": 1796845005,
       "fetched_at": 1796848352,
       "summary": "💻基本信息++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[1m硬件质量体检报告：[36m175.41.*.*[0m[4mhttps://github.com/xykt"
-    },
-    {
-      "id": "20b86811593a",
-      "title": "AWS今天开了两台小鸡，一台是新加坡，一台日本，我先发新加坡的，有点出乎意料。这免费的比不少收费的还要好",
-      "url": "https://www.nodeseek.com/post-1118464-1",
-      "source": "NodeSeek",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796844673,
-      "fetched_at": 1796848352,
-      "summary": "💻基本信息++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[1m硬件质量体检报告：[36m47.131.*.*[0m[4mhttps://github.com/xykt"
     },
     {
       "id": "30f27d4ac0a6",
@@ -107,6 +134,20 @@
       "fetched_at": 1796843333,
       "summary": "",
       "title_zh": "Show HN：免费的浏览器本地音域测试和音高监视器（Float32 YIN）"
+    },
+    {
+      "id": "b5974bd212e6",
+      "title": "waltermoinac-cmyk/raziel_relay_llm：Multi-stage LLM orchestrator on free providers (Groq, OpenRouter, Gemini) or local Ol",
+      "url": "https://github.com/waltermoinac-cmyk/raziel_relay_llm",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796839854,
+      "fetched_at": 1796852724,
+      "summary": "Multi-stage LLM orchestrator on free providers (Groq, OpenRouter, Gemini) or local Ollama",
+      "title_zh": "waltermoinac-cmyk/raziel_relay_llm：免费提供商（Groq、OpenRouter、Gemini）或本地 Ollama 上的多阶段 LLM 编排器",
+      "summary_zh": "免费提供商（Groq、OpenRouter、Gemini）或本地 Ollama 上的多阶段 LLM 编排器"
     },
     {
       "id": "9c27be030036",
@@ -439,19 +480,6 @@
       "title_zh": "Nvidia VGPU终于免费：隆重推出Open-IOV VGSP"
     },
     {
-      "id": "2af03bcd5f56",
-      "title": "Show HN: Free HTML to APK – turn a web page or HTML5 game into an Android app",
-      "url": "https://freehtmltoapk.com/",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796783949,
-      "fetched_at": 1796783949,
-      "summary": "",
-      "title_zh": "Show HN：免费的HTML转APK工具——将网页或HTML5游戏转换为Android应用"
-    },
-    {
       "id": "4424b08433e1",
       "title": "SergeantPresent/voxshift：AI voice changer for Windows with real-time voice conversion at ~30 ms latency, local voice clo",
       "url": "https://github.com/SergeantPresent/voxshift",
@@ -646,20 +674,6 @@
       "summary": "Hi, Running a quick test on IPYE.com with free ISP IPv6 proxies for up to a month (or until the test ends). Mainly doing this to stress-test",
       "title_zh": "免费 ISP IPv6 代理（测试/征集反馈）- IPYE.com",
       "summary_zh": "IPYE.com 正在测试免费 ISP IPv6 代理，最长可用一个月（或至测试结束），主要用于压力测试…"
-    },
-    {
-      "id": "2e37138bcc9b",
-      "title": "EnamelPotter28/airline-ticket-booking-app-free：Airline Ticket Booking App Free is a travel reservation application desig",
-      "url": "https://github.com/EnamelPotter28/airline-ticket-booking-app-free",
-      "source": "GitHub",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796668590,
-      "fetched_at": 1796812262,
-      "summary": "Airline Ticket Booking App Free is a travel reservation application designed for searching flight routes, comparing airfares, and managing e",
-      "title_zh": "EnamelPotter28/airline-ticket-booking-app-free：机票预订App Free是一款专为搜索航线、比较机票、管理电子机票而设计的旅行预订应用程序。",
-      "summary_zh": "机票预订App Free是一款专为搜索航线、比较机票、管理电子机票而设计的旅行预订应用程序。"
     },
     {
       "id": "ca68d064fc53",
