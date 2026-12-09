@@ -1,8 +1,20 @@
 {
-  "version": 16,
-  "updatedAt": "2026-12-09T17:28:30+08:00",
-  "fingerprint": "94119a767e5e6eddbf52e880a46a554d6e40560d574c86d27fde4a170c306d1f",
+  "version": 17,
+  "updatedAt": "2026-12-09T17:35:50+08:00",
+  "fingerprint": "7321ce4f5f560e23aeb8b8ebd54fe5c7fc6dfe3fbd3d7a2504f308bd72a14bfd",
   "items": [
+    {
+      "id": "16e382654f22",
+      "title": "终于找到一个Termius平替 SSH项目-Termoso 可自建 可免费多端同步",
+      "url": "https://www.nodeseek.com/post-1117408-1",
+      "source": "NodeSeek",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796808431,
+      "fetched_at": 1796808910,
+      "summary": "有了AI是方便多了目前测试多端同步很方便我部署在阿里的国内小鸡上官网：https://termoso.dev/GITHU：https://github.com/termoso/termoso图片是我优化后的界面"
+    },
     {
       "id": "75075bb439f6",
       "title": "「网易云音乐」12 月领免费会员，随机 7 天 左右 ，共 256 天",
@@ -36,9 +48,9 @@
       "price": "免费",
       "expiry": "",
       "ts": 1796793500,
+      "fetched_at": 1796793500,
       "summary": "",
-      "title_zh": "Nvidia VGPU终于免费：隆重推出Open-IOV VGSP",
-      "fetched_at": 1796793500
+      "title_zh": "Nvidia VGPU终于免费：隆重推出Open-IOV VGSP"
     },
     {
       "id": "2af03bcd5f56",
@@ -49,9 +61,9 @@
       "price": "免费",
       "expiry": "",
       "ts": 1796783949,
+      "fetched_at": 1796783949,
       "summary": "",
-      "title_zh": "Show HN：免费的HTML转APK工具——将网页或HTML5游戏转换为Android应用",
-      "fetched_at": 1796783949
+      "title_zh": "Show HN：免费的HTML转APK工具——将网页或HTML5游戏转换为Android应用"
     },
     {
       "id": "f2b2e8c45df1",
@@ -62,9 +74,9 @@
       "price": "免费",
       "expiry": "",
       "ts": 1796782204,
+      "fetched_at": 1796782204,
       "summary": "",
-      "title_zh": "Show HN：转盘——一款永远不会遮挡结果的免费转盘",
-      "fetched_at": 1796782204
+      "title_zh": "Show HN：转盘——一款永远不会遮挡结果的免费转盘"
     },
     {
       "id": "6318ed30340d",
@@ -89,9 +101,9 @@
       "price": "免费",
       "expiry": "",
       "ts": 1796774998,
+      "fetched_at": 1796774998,
       "summary": "",
-      "title_zh": "Show HN：CrawlCheck——免费检查 AI 爬虫从您的网站上获取的内容",
-      "fetched_at": 1796774998
+      "title_zh": "Show HN：CrawlCheck——免费检查 AI 爬虫从您的网站上获取的内容"
     },
     {
       "id": "6dfb179fe893",
@@ -103,19 +115,23 @@
       "expiry": "",
       "ts": 1796772984,
       "fetched_at": 1796807717,
-      "summary": "An open daily record of what is rising in open source: star growth rankings, a free API, README charts and public-domain data."
+      "summary": "An open daily record of what is rising in open source: star growth rankings, a free API, README charts and public-domain data.",
+      "title_zh": "mitchellfarley/trending：开源领域热门项目的每日公开记录：星标增长排名、免费API、自述文件",
+      "summary_zh": "开源领域最新动态的每日公开记录：星标增长排名、免费 API、自述文件图表和公有领域数据。"
     },
     {
-      "id": "ddcaf8759d43",
-      "title": "Bero-今天圣诞活动是每在我们这里注册满一年，您即可获得一天免费使用您选择的服务的机会，至少一年。",
-      "url": "https://www.nodeseek.com/post-1116247-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
+      "id": "72514153c158",
+      "title": "Is it a good move to make your app free?",
+      "url": "https://news.ycombinator.com/item?id=50815669",
+      "source": "Hacker News",
+      "category": "AI额度与工具",
       "price": "免费",
-      "expiry": "2026-12-24",
-      "ts": 1796771180,
-      "summary": "活动地址：https://bero-host.de/aktion/advent登录后开满15扇门，12月24日送€3.00余额每在我们这里注册满一年，您即可获得一天免费使用您选择的服务的机会，至少一年。我tmd一天也没",
-      "fetched_at": 1796771180
+      "expiry": "",
+      "ts": 1796769342,
+      "fetched_at": 1796808910,
+      "summary": "I am building https://genclass.ai, the free tier now is burning us a ton of money. About 20 bucks a user per month. At what point would you ",
+      "title_zh": "将您的应用程序设置为免费是否明智？",
+      "summary_zh": "我正在搭建https://genclass.ai，免费套餐现在正在让我们烧掉一大笔钱。每个用户每月大约20美元。您会在什么时候"
     },
     {
       "id": "7bedb1cdd55a",
@@ -127,7 +143,9 @@
       "expiry": "",
       "ts": 1796762401,
       "fetched_at": 1796807717,
-      "summary": "IPRoyal Free Proxy is a web-based proxy list and browser utility providing complimentary HTTP, HTTPS, and SOCKS5 IP addresses for basic traf"
+      "summary": "IPRoyal Free Proxy is a web-based proxy list and browser utility providing complimentary HTTP, HTTPS, and SOCKS5 IP addresses for basic traf",
+      "title_zh": "rankarrowconcentrate/iproyal-free-proxy：IPRoyal Free Proxy 是一个基于 Web 的代理列表和浏览器实用工具，提供免费的",
+      "summary_zh": "IPRoyal Free Proxy 是一款基于 Web 的代理列表和浏览器实用工具，提供免费的 HTTP、HTTPS 和 SOCKS5 IP 地址，用于基本流量。"
     },
     {
       "id": "64111d6eeaee",
@@ -151,7 +169,9 @@
       "expiry": "",
       "ts": 1796739807,
       "fetched_at": 1796807717,
-      "summary": "The #1 router for tools. 4,500+ APIs. Start with $2 free."
+      "summary": "The #1 router for tools. 4,500+ APIs. Start with $2 free.",
+      "title_zh": "loootai/looot：首屈一指的工具路由器。4,500 多个 API。免费试用，只需 $2。",
+      "summary_zh": "首屈一指的工具路由器。4500 多个 API。2 美元即可免费起步。"
     },
     {
       "id": "d148c939836e",
@@ -162,10 +182,10 @@
       "price": "免费",
       "expiry": "",
       "ts": 1796738130,
+      "fetched_at": 1796738130,
       "summary": "Hi HN, a buddy and I created a mental math arithmetic app for kids app that I am proud of and wish to share with you called MathDojo. No sig",
       "title_zh": "Show HN：帮助孩子掌握心算技巧的免费应用程序：MathDojo",
-      "summary_zh": "HN，您好！我和一个朋友为孩子们开发了一款心算应用，我对此感到自豪，并希望与您分享，这款应用名为MathDojo。无签名。",
-      "fetched_at": 1796738130
+      "summary_zh": "HN，您好！我和一个朋友为孩子们开发了一款心算应用，我对此感到自豪，并希望与您分享，这款应用名为MathDojo。无签名。"
     },
     {
       "id": "12d2dc4ce57e",
@@ -177,7 +197,9 @@
       "expiry": "",
       "ts": 1796736717,
       "fetched_at": 1796807717,
-      "summary": "Curated bilingual directory of free AI API tokens, LLM inference tiers, RAG/Agent APIs, coding assistants, and multimodal platforms."
+      "summary": "Curated bilingual directory of free AI API tokens, LLM inference tiers, RAG/Agent APIs, coding assistants, and multimodal platforms.",
+      "title_zh": "jiji262/awesome-free-ai-tokens：精选的双语免费AI API令牌、LLM推理层、RAG/Agent API目录，c",
+      "summary_zh": "精心整理的双语目录，收录免费的 AI API 令牌、LLM 推理层、RAG/Agent API、编码助手和多模态平台。"
     },
     {
       "id": "2852e0015076",
@@ -188,9 +210,9 @@
       "price": "免费",
       "expiry": "",
       "ts": 1796735590,
+      "fetched_at": 1796735590,
       "summary": "",
-      "title_zh": "Orbitly – 免费的夜空仪表板（月亮、极光、国际空间站、行星）",
-      "fetched_at": 1796735590
+      "title_zh": "Orbitly – 免费的夜空仪表板（月亮、极光、国际空间站、行星）"
     },
     {
       "id": "0cb4c918819d",
@@ -214,7 +236,9 @@
       "expiry": "",
       "ts": 1796675292,
       "fetched_at": 1796807717,
-      "summary": "Check AI agent skills before you install them. Reads the code, never runs it, gives one clear verdict. Free, local, no API keys."
+      "summary": "Check AI agent skills before you install them. Reads the code, never runs it, gives one clear verdict. Free, local, no API keys.",
+      "title_zh": "UKDean/reality-os：在安装 AI 代理之前，请先检查其技能。阅读代码，绝不运行代码，给出明确的判断。",
+      "summary_zh": "在安装 AI 代理之前，请先检查其技能。阅读代码，绝不运行代码，给出明确的判断。免费、本地、无需 API 密钥。"
     },
     {
       "id": "dfb3e26dceee",
@@ -225,10 +249,10 @@
       "price": "免费",
       "expiry": "",
       "ts": 1796674065,
+      "fetched_at": 1796674065,
       "summary": "I built Agentic Web Tools for things an agent can’t do just by generating more code, where either it needs a hosted or independent solution ",
       "title_zh": "Show HN：面向AI代理的免费工具——投票、密封竞标、时间胶囊等",
-      "summary_zh": "我构建了“智能体 Web 工具”，用于处理智能体无法仅通过生成更多代码就能完成的任务，这些任务需要托管式或独立式解决方案。",
-      "fetched_at": 1796674065
+      "summary_zh": "我构建了“智能体 Web 工具”，用于处理智能体无法仅通过生成更多代码就能完成的任务，这些任务需要托管式或独立式解决方案。"
     },
     {
       "id": "e1a95767bbe8",
@@ -240,7 +264,37 @@
       "expiry": "",
       "ts": 1796673577,
       "fetched_at": 1796808245,
-      "summary": "Hi, Running a quick test on IPYE.com with free ISP IPv6 proxies for up to a month (or until the test ends). Mainly doing this to stress-test"
+      "summary": "Hi, Running a quick test on IPYE.com with free ISP IPv6 proxies for up to a month (or until the test ends). Mainly doing this to stress-test",
+      "title_zh": "免费ISP IPv6代理（测试/反馈）- IPYE.com",
+      "summary_zh": "您好！我们正在使用免费的ISP IPv6代理在IPYE.com上进行快速测试，测试时间最长可达一个月（或直至测试结束）。主要目的是进行压力测试。"
+    },
+    {
+      "id": "01c3e34d6749",
+      "title": "Show HN: Create Logo Designs as You Type",
+      "url": "https://logo.im/",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796656799,
+      "fetched_at": 1796808910,
+      "summary": "Logo.im used to be an online logo maker, I wanted to refresh it, but decided to make it free. No sign up required, no watermarks, download v",
+      "title_zh": "Hacker News 展示：边打字边创作徽标设计",
+      "summary_zh": "Logo.im曾经是一款在线Logo制作工具，我想对其进行更新，但决定将其改为免费。无需注册，无水印，下载v"
+    },
+    {
+      "id": "3d5e653038e4",
+      "title": "Show HN: Free Bank Money – how I earned $8300 opening US bank accounts",
+      "url": "https://freebankmoney.com/",
+      "source": "Hacker News",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796652841,
+      "fetched_at": 1796808910,
+      "summary": "Hi HN, I've made $8,300 in bank bonuses by opening checking and savings accounts. I built Free Bank Money ( https://freebankmoney.com ) beca",
+      "title_zh": "Show HN：免费银行资金——我如何通过开设美国银行账户赚取8300美元",
+      "summary_zh": "HN，大家好！我通过开立支票账户和储蓄账户赚取了8300美元的银行奖励。我创建了Free Bank Money（ https://freebankmoney.com ） ，因为"
     },
     {
       "id": "9fde099125c3",
@@ -252,7 +306,9 @@
       "expiry": "",
       "ts": 1796642212,
       "fetched_at": 1796807717,
-      "summary": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. "
+      "summary": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. ",
+      "title_zh": "onuncapca1973/patchmind-free-api-for-blender：适用于 Blender 的免费 AI，仅编辑您选择的内容：绘制区域，选择面部",
+      "summary_zh": "适用于 Blender 的免费 AI，仅编辑您选择的内容：绘制区域、选择面或点击对象以重新贴图、重新造型、雕刻或替换。"
     },
     {
       "id": "b2681f2fe646",
@@ -278,7 +334,9 @@
       "expiry": "",
       "ts": 1796622977,
       "fetched_at": 1796807717,
-      "summary": "GetFoss: a Play Store-style catalog of free and open-source apps for Android, iOS, Windows, macOS, Linux and the web, built on the GitHub AP"
+      "summary": "GetFoss: a Play Store-style catalog of free and open-source apps for Android, iOS, Windows, macOS, Linux and the web, built on the GitHub AP",
+      "title_zh": "设置-作品/getfoss：GetFoss：一款类似 Play Store 的免费和开源应用程序目录，适用于 Android、iOS、Windows、macOS，",
+      "summary_zh": "GetFoss：一款基于 GitHub API 的免费和开源应用程序目录，类似于 Play Store，适用于 Android、iOS、Windows、macOS、Linux 和网页。"
     },
     {
       "id": "46f53f87334f",
@@ -290,7 +348,9 @@
       "expiry": "",
       "ts": 1796594756,
       "fetched_at": 1796807717,
-      "summary": "Free AI API for developers: 13 top models behind one OpenAI-compatible endpoint. Chat right in PowerShell or set up OpenCode with every mode"
+      "summary": "Free AI API for developers: 13 top models behind one OpenAI-compatible endpoint. Chat right in PowerShell or set up OpenCode with every mode",
+      "title_zh": "keirioriawy1989/freelane：面向开发人员的免费 AI API：13 款顶级模型，一个与 OpenAI 兼容的端点。直接聊天",
+      "summary_zh": "面向开发人员的免费 AI API：一个与 OpenAI 兼容的端点背后有 13 个顶级模型。直接在 PowerShell 中聊天，或在每种模式下设置 OpenCode"
     },
     {
       "id": "ca68d064fc53",
