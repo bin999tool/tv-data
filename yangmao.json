@@ -1,8 +1,44 @@
 {
-  "version": 10,
-  "updatedAt": "2026-12-09T09:09:48+08:00",
-  "fingerprint": "18f94d0e0a6096edd0b75afd7e62259a1b81ceb4fca7675fc0ca12dd8b66cfe7",
+  "version": 11,
+  "updatedAt": "2026-12-09T10:39:14+08:00",
+  "fingerprint": "07ed0b50991241fd472b64e373b9d302d1b63c5c84be84fc288de3a392fd4994",
   "items": [
+    {
+      "id": "b3de09858e81",
+      "title": "【55R/人】Google Gemini Sheerid 谷歌 学生 认证 | NS已过40+",
+      "url": "https://www.nodeseek.com/post-1116554-1",
+      "source": "NodeSeek",
+      "category": "AI额度",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796783826,
+      "summary": "当天完成，**加急+15块半小时内搞定**，不过包退注意：仅适用于准备换日区支付资料订阅720日元每月（30块）pro或购买其他低价区会员，不适用免费领的PRO，支持二验机器人过不了的可以来找我，账号有资格就好5个以上可插队与账号地区无关、与IP地址无关，确认有资格即可认证TG联"
+    },
+    {
+      "id": "f2b2e8c45df1",
+      "title": "Show HN: Spin the Wheel – a free picker wheel that never covers the result",
+      "url": "https://spinthewheel.date/",
+      "source": "Hacker News",
+      "category": "其他",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796782204,
+      "summary": "",
+      "title_zh": "Show HN：转盘——一款永远不会遮挡结果的免费转盘"
+    },
+    {
+      "id": "6318ed30340d",
+      "title": "cfscan — free Cloudflare preferred-IP scanner (Python, zero dependencies)",
+      "url": "https://lowendtalk.com/discussion/224749/cfscan-free-cloudflare-preferred-ip-scanner-python-zero-dependencies",
+      "source": "LowEndTalk",
+      "category": "云主机",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796780702,
+      "summary": "I wrote a small tool to find the fastest Cloudflare edge IP from your own network and open-sourced it: * Stage 1: concurrent TCP latency pro",
+      "title_zh": "cfscan — 免费的 Cloudflare 首选 IP 扫描器（Python，零依赖）",
+      "summary_zh": "我编写了一个小工具，用于从您自己的网络中找到最快的 Cloudflare 边缘 IP，并将其开源：*第 1 阶段：并发 TCP 延迟探测"
+    },
     {
       "id": "190cae3cfbc6",
       "title": "【慢训】【教程】通过反代dot来实现无限6.2astra",
@@ -190,18 +226,6 @@
       "ts": 1796712790,
       "summary": "Update CertAvert: 25 domains, all features free Updated CertAvert free plan details to allow monitoring of 25 domains instead of 15, and add",
       "title_zh": "免费服务清单更新：CertAvert 更新，25 个域名全部功能免费"
-    },
-    {
-      "id": "907f6e8bd610",
-      "title": "Free Blesta licenses with hosting",
-      "url": "https://lowendtalk.com/discussion/224700/free-blesta-licenses-with-hosting",
-      "source": "LowEndTalk",
-      "category": "其他",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796674408,
-      "summary": "Which providers are throwing free (or cheap) blesta licences with their hosting? Singapore location preferred. I have been planning to grab ",
-      "title_zh": "免费 Blesta 授权（随主机赠送）"
     },
     {
       "id": "dfb3e26dceee",
