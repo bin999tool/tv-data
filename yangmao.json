@@ -1,8 +1,31 @@
 {
-  "version": 12,
-  "updatedAt": "2026-12-09T12:23:26+08:00",
-  "fingerprint": "5528f0baacec792c3b6c417bc2e6516a501147154930eda72b5926ccd1682e50",
+  "version": 13,
+  "updatedAt": "2026-12-09T14:07:12+08:00",
+  "fingerprint": "48dfa7a1d6d80744645bff685241e7812590234cfb7070c9ca5d193d4b4dd7e1",
   "items": [
+    {
+      "id": "83efc4d78d58",
+      "title": "[收】750元收12月9日,600收10日的临期team母号，500收11-15号。Q:2280297541",
+      "url": "https://www.nodeseek.com/post-1116951-1",
+      "source": "NodeSeek",
+      "category": "其他",
+      "price": "免费",
+      "expiry": "2026-12-09",
+      "ts": 1796795804,
+      "summary": "收临期team母号，价格如题，交付格式：账密+2fa。不要非盈利需要初始所有者，空间不能换过所有人的有的加Q联系：2280297541"
+    },
+    {
+      "id": "4f74a88c019f",
+      "title": "VGPU on Nvidia Free at Last: Introducing Open-IOV VGSP",
+      "url": "https://www.reddit.com/r/VFIO/s/2udp4GpP65",
+      "source": "Hacker News",
+      "category": "GPU",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796793500,
+      "summary": "",
+      "title_zh": "Nvidia VGPU终于免费：隆重推出Open-IOV VGSP"
+    },
     {
       "id": "2af03bcd5f56",
       "title": "Show HN: Free HTML to APK – turn a web page or HTML5 game into an Android app",
@@ -12,7 +35,8 @@
       "price": "免费",
       "expiry": "",
       "ts": 1796783949,
-      "summary": ""
+      "summary": "",
+      "title_zh": "Show HN：免费的HTML转APK工具——将网页或HTML5游戏转换为Android应用"
     },
     {
       "id": "b3de09858e81",
@@ -153,17 +177,6 @@
       "summary": "It seems that highly intelligent people would no longer feel the need to use their brain power to contribute to society in a useful way sinc",
       "title_zh": "请教HN：人工智能是否让聪明人不再觉得他们的大脑对社会有亏欠？",
       "summary_zh": "似乎高智商的人不再觉得有必要用自己的脑力来为社会做出有益的贡献，因为"
-    },
-    {
-      "id": "556345ead0a3",
-      "title": "【收】Gcash代付",
-      "url": "https://www.nodeseek.com/post-1115815-1",
-      "source": "NodeSeek",
-      "category": "其他",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796739614,
-      "summary": "金额不大，买点东西大概10元左右，扫码就行"
     },
     {
       "id": "d148c939836e",
