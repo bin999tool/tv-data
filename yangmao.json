@@ -1,8 +1,22 @@
 {
-  "version": 23,
-  "updatedAt": "2026-12-09T20:59:55+08:00",
-  "fingerprint": "1f94a878c6ed6f7461e3f881b8e0702731833f00a3dd2f6d8da6927649bd1d2b",
+  "version": 24,
+  "updatedAt": "2026-12-09T22:57:47+08:00",
+  "fingerprint": "1c8a38516eaa7d6502e3033cb44f5ca969199d2342b07c1ec51a2b437ece1716",
   "items": [
+    {
+      "id": "73cd9108430f",
+      "title": "Career Visibility Report by Trove",
+      "url": "https://www.producthunt.com/products/career-visibility-report-by-trove",
+      "source": "Product Hunt",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796828190,
+      "fetched_at": 1796812262,
+      "summary": "See what AI tells people about you for free",
+      "title_zh": "Career Visibility Report by Trove：免费查看人工智能如何告诉人们有关您的信息",
+      "summary_zh": "免费查看人工智能如何告诉人们有关您的信息"
+    },
     {
       "id": "c5b642372236",
       "title": "Fencer Intel",
@@ -11,11 +25,90 @@
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1796821119,
+      "ts": 1796828083,
       "fetched_at": 1796812262,
       "summary": "Find exploited vulnerabilities in your dependencies, free",
       "title_zh": "Fencer Intel：免费查找依赖项中被利用的漏洞",
       "summary_zh": "免费查找依赖项中被利用的漏洞"
+    },
+    {
+      "id": "8083451aefda",
+      "title": "Show HN: Freelm – a library that pools free LLM API tiers, with failover",
+      "url": "https://github.com/shihabshahrier/freelm",
+      "source": "Hacker News",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796827355,
+      "fetched_at": 1796828197,
+      "summary": "",
+      "title_zh": "Show HN：Freelm – 一个汇集免费 LLM API 层并具有故障转移功能的库"
+    },
+    {
+      "id": "f9f30098e3a7",
+      "title": "Proofs for free",
+      "url": "https://elm-lang.org/news/proofs-for-free",
+      "source": "Lobsters",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796826821,
+      "fetched_at": 1796828197,
+      "summary": "Comments",
+      "summary_zh": "评论",
+      "title_zh": "免费提供证明"
+    },
+    {
+      "id": "9bce5604898d",
+      "title": "Show HN: KleanStack – free local-first developer disk cleaner (Windows and Mac)",
+      "url": "https://kleanstack.vercel.app/download",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796826765,
+      "fetched_at": 1796828197,
+      "summary": "",
+      "title_zh": "Show HN：KleanStack – 免费的本地优先开发磁盘清理器（Windows 和 Mac）"
+    },
+    {
+      "id": "a70508ac5ca8",
+      "title": "Slatebox",
+      "url": "https://www.producthunt.com/products/slatebox",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796825419,
+      "fetched_at": 1796812262,
+      "summary": "Free, open-source Miro alternative for teams and agents",
+      "title_zh": "Slatebox：为团队和代理提供免费、开源的 Miro 替代方案",
+      "summary_zh": "为团队和代理提供免费、开源的 Miro 替代方案"
+    },
+    {
+      "id": "8aeea1aa2e76",
+      "title": "做了 6 个免登录、纯浏览器本地运行的阅读与 MCP 小工具（Kindle/微信读书清洗、MCP 配置生成、挖空自测、卡片图）",
+      "url": "https://www.v2ex.com/t/1263450",
+      "source": "V2EX",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796824458,
+      "fetched_at": 1796828197,
+      "summary": "做卡片笔记产品 reminds 的过程中，顺手把平时自己高频用的几个小需求抽出来，做成了一组**完全免费、免登录、纯浏览器本地运行**的小工具，没有任何数据上传服务器，直接打开就能用： 合集入口：https://reminds-app.com/tools 目前一共 6 个工具，挑"
+    },
+    {
+      "id": "bf0e35a35c50",
+      "title": "Show HN: Open Secret Manager – server-free P2P password manager in Rust",
+      "url": "https://github.com/tksuns12/open-secret-manager",
+      "source": "Hacker News",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796822316,
+      "fetched_at": 1796828197,
+      "summary": "",
+      "title_zh": "Show HN：Open Secret Manager – Rust 中的无服务器 P2P 密码管理器"
     },
     {
       "id": "8e49856ab0bf",
@@ -66,34 +159,6 @@
       "ts": 1796820580,
       "fetched_at": 1796821119,
       "summary": "刷ns看到https://www.nodeseek.com/post-1117256-1本来没打算尝试，因为心已死。最终还是没抵过那一瞬间的念头，试了试。从今天起我也是有🐢🐢的人了💻基本信息+++++++++++++++++++++++++++++++++++++++++++++"
-    },
-    {
-      "id": "73cd9108430f",
-      "title": "Career Visibility Report by Trove",
-      "url": "https://www.producthunt.com/products/career-visibility-report-by-trove",
-      "source": "Product Hunt",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796820464,
-      "fetched_at": 1796812262,
-      "summary": "See what AI tells people about you for free",
-      "title_zh": "Career Visibility Report by Trove：免费查看人工智能如何告诉人们有关您的信息",
-      "summary_zh": "免费查看人工智能如何告诉人们有关您的信息"
-    },
-    {
-      "id": "a70508ac5ca8",
-      "title": "Slatebox",
-      "url": "https://www.producthunt.com/products/slatebox",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796820314,
-      "fetched_at": 1796812262,
-      "summary": "Free, open-source Miro alternative for teams and agents",
-      "title_zh": "Slatebox：为团队和代理提供免费、开源的 Miro 替代方案",
-      "summary_zh": "为团队和代理提供免费、开源的 Miro 替代方案"
     },
     {
       "id": "b7dc34497ebe",
@@ -215,18 +280,6 @@
       "summary": "1http:/$R3EFNr35d2bdc8$[復淛整段文案并咑閞「网易云音乐」，领免费会员] 黑胶邀请官 五***信 送你网易云音乐 12 月黑胶会员卡，领取享 20+会员权益。https://163cn.tv/bmQS3dE3"
     },
     {
-      "id": "6ce99c96250a",
-      "title": "做了个纯本地生成 PDF 的 Bingo 卡片工具 BuildBingo，免登录免费导出 32 张，顺手带了音乐宾果和主持验牌",
-      "url": "https://www.v2ex.com/t/1263394",
-      "source": "V2EX",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796805232,
-      "fetched_at": 1796812262,
-      "summary": "最近抽空把之前折腾的一个小站上线了：**BuildBingo** 地址： https://buildbingo.com/ ![BuildBingo](https://buildbingo.com/social/buildbingo.png) ### 为什么做这个 最开始是看海外学"
-    },
-    {
       "id": "d0d981e4c8a8",
       "title": "AOL's 1000 Hours Free: The Trial Offer by Year, 10 to 1,175",
       "url": "https://imissit.com/articles/aol-free-trial-hours-by-year/",
@@ -344,8 +397,8 @@
       "ts": 1796769342,
       "fetched_at": 1796821119,
       "summary": "I am building https://genclass.ai, the free tier now is burning us a ton of money. About 20 bucks a user per month. At what point would you",
-      "summary_zh": "我正在构建 https://genclass.ai，现在的免费套餐正在消耗我们大量的资金。每个用户每月大约 20 美元。你会在什么时候",
-      "title_zh": "让您的应用程序免费是一个好的举措吗？"
+      "title_zh": "让您的应用程序免费是一个好的举措吗？",
+      "summary_zh": "我正在构建 https://genclass.ai，现在的免费套餐正在消耗我们大量的资金。每个用户每月大约 20 美元。你会在什么时候"
     },
     {
       "id": "52f7b4e4deee",
@@ -513,20 +566,6 @@
       "summary_zh": "Add ctlogs.dev"
     },
     {
-      "id": "c4a1d7e443d6",
-      "title": "Show HN: WarmerThan – Free tool to find a trip destination with nice weather",
-      "url": "https://warmerthan.com/",
-      "source": "Hacker News",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796714401,
-      "fetched_at": 1796821119,
-      "summary": "I had this tool built like 10 years ago, then archived. Now with the power of AI I made it even better. It is using historic weather data po",
-      "summary_zh": "我在 10 年前就构建了这个工具，然后存档。现在，借助人工智能的力量，我让它变得更好。它正在使用历史天气数据",
-      "title_zh": "Show HN：WarmerThan – 寻找天气好的旅行目的地的免费工具"
-    },
-    {
       "id": "c4cd8eea0080",
       "title": "免费服务清单更新：Update CertAvert: 25 domains, all features free",
       "url": "https://github.com/ripienaar/free-for-dev/commit/ed5fcf377cf3370eb8476b5de676aadfe7fbd66c",
@@ -567,20 +606,6 @@
       "summary": "Check AI agent skills before you install them. Reads the code, never runs it, gives one clear verdict. Free, local, no API keys.",
       "title_zh": "UKDean/reality-os：安装 AI 智能体技能前先检查：只读代码不运行，给出明确结论",
       "summary_zh": "安装 AI 智能体技能前先检查：只读代码、绝不运行，给出一个明确结论。免费、本地运行、无需 API 密钥。"
-    },
-    {
-      "id": "dfb3e26dceee",
-      "title": "Show HN: Free tools for AI agents–polls, sealed bids, time capsules, and more",
-      "url": "https://agenticweb.tools/",
-      "source": "Hacker News",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796674065,
-      "fetched_at": 1796674065,
-      "summary": "I built Agentic Web Tools for things an agent can’t do just by generating more code, where either it needs a hosted or independent solution",
-      "title_zh": "Show HN：面向AI代理的免费工具——投票、密封竞标、时间胶囊等",
-      "summary_zh": "我构建了“智能体 Web 工具”，用于处理智能体无法仅通过生成更多代码就能完成的任务，这些任务需要托管式或独立式解决方案。"
     },
     {
       "id": "e1a95767bbe8",
@@ -651,19 +676,6 @@
       "summary": "Agent skill for free-LLM operations — ① Monthly survey catches new free models, tier changes & shutdowns from primary sources · ② Pinned usa",
       "title_zh": "tadshino/free-model-rotation-skill-for-ai-agents：免费法学硕士业务的代理技能 — ① 每月调查从主要来源捕获新的免费模型、等级变更和关闭 · ② 固定美国",
       "summary_zh": "免费法学硕士业务的代理技能 — ① 每月调查从主要来源捕获新的免费模型、等级变更和关闭 · ② 固定美国"
-    },
-    {
-      "id": "f1d39844a6ed",
-      "title": "Godot Bench: Best Free AI Models for Godot",
-      "url": "https://ziva.sh/docs/best-free-ai-models-for-godot",
-      "source": "Hacker News",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796538752,
-      "fetched_at": 1796821119,
-      "summary": "",
-      "title_zh": "Godot Bench：Godot 的最佳免费 AI 模型"
     },
     {
       "id": "d4fd3bd82e8f",
