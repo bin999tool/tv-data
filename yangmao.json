@@ -1,63 +1,21 @@
 {
-  "version": 21,
-  "updatedAt": "2026-12-09T19:22:02+08:00",
-  "fingerprint": "914bfef42266a4d2321dc41752b58466039b85efe2f60a9d0487d009f000732f",
+  "version": 22,
+  "updatedAt": "2026-12-09T20:15:16+08:00",
+  "fingerprint": "9d6241a847b457526da5cbb04db05be585d0340e77bf44dc33ea34264fc7151e",
   "items": [
     {
-      "id": "a70508ac5ca8",
-      "title": "Slatebox",
-      "url": "https://www.producthunt.com/products/slatebox",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796815298,
-      "fetched_at": 1796812262,
-      "summary": "Free, open-source Miro alternative for teams and agents",
-      "title_zh": "Slatebox：为团队和代理提供免费、开源的 Miro 替代方案",
-      "summary_zh": "为团队和代理提供免费、开源的 Miro 替代方案"
-    },
-    {
-      "id": "c5b642372236",
-      "title": "Fencer Intel",
-      "url": "https://www.producthunt.com/products/fencer-intel",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796814449,
-      "fetched_at": 1796812262,
-      "summary": "Find exploited vulnerabilities in your dependencies, free",
-      "title_zh": "Fencer Intel：免费查找依赖项中被利用的漏洞",
-      "summary_zh": "免费查找依赖项中被利用的漏洞"
-    },
-    {
-      "id": "588f3e4397dd",
-      "title": "Building SnapTik: a free, no-signup TikTok downloader with no watermark",
-      "url": "https://dev.to/najam_bhatti_db932dddbe67/building-snaptik-a-free-no-signup-tiktok-downloader-with-no-watermark-3a6o",
+      "id": "2f98db7e1892",
+      "title": "The Model Is Free Now. Your Agent Still Fails.",
+      "url": "https://dev.to/leandrocaladoapiglitch/the-model-is-free-now-your-agent-still-fails-3c5j",
       "source": "Dev.to",
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1796814227,
-      "fetched_at": 1796815262,
-      "summary": "Disclosure: SnapTik is a tool owned by Olivia, and I am posting this on her behalf. This is a build write-up about the project, not a paid p",
-      "summary_zh": "披露：SnapTik 是 Olivia 拥有的工具，我代表她发布此内容。这是关于该项目的构建文章，而不是付费项目",
-      "title_zh": "打造 SnapTik：一款免费、无需注册、无水印的 TikTok 视频下载器"
-    },
-    {
-      "id": "10d95d381f2b",
-      "title": "QuantumBilling is live: free, open-source GST billing",
-      "url": "https://dev.to/phravins/quantumbilling-is-live-free-open-source-gst-billing-oaa",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796813994,
-      "fetched_at": 1796815262,
-      "summary": "QuantumBilling is live. Check it out here: https://quantumbilling.online/",
-      "summary_zh": "QuantumBilling 已上线。在这里查看：https://quantumbilling.online/",
-      "title_zh": "QuantumBilling 上线：免费、开源 GST 计费"
+      "ts": 1796818305,
+      "fetched_at": 1796818342,
+      "summary": "The Model Is Free Now. Your Agent Still Fails. Amazon just gave away a frontier model. On December 1, at re:Invent, Amazon announced Ergo —",
+      "summary_zh": "该模型现在免费。你的代理仍然失败。亚马逊刚刚赠送了一款前沿模型。 12 月 1 日，亚马逊在 re:Invent 大会上宣布 Ergo —",
+      "title_zh": "该模型现在免费。你的代理仍然失败。"
     },
     {
       "id": "73cd9108430f",
@@ -67,11 +25,67 @@
       "category": "AI额度与工具",
       "price": "免费",
       "expiry": "",
-      "ts": 1796813664,
+      "ts": 1796817621,
       "fetched_at": 1796812262,
       "summary": "See what AI tells people about you for free",
       "title_zh": "Career Visibility Report by Trove：免费查看人工智能如何告诉人们有关您的信息",
       "summary_zh": "免费查看人工智能如何告诉人们有关您的信息"
+    },
+    {
+      "id": "a70508ac5ca8",
+      "title": "Slatebox",
+      "url": "https://www.producthunt.com/products/slatebox",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796817401,
+      "fetched_at": 1796812262,
+      "summary": "Free, open-source Miro alternative for teams and agents",
+      "title_zh": "Slatebox：为团队和代理提供免费、开源的 Miro 替代方案",
+      "summary_zh": "为团队和代理提供免费、开源的 Miro 替代方案"
+    },
+    {
+      "id": "e6375f759c70",
+      "title": "LM Studio: What It Is, Is It Free, and What to Set Before Your First Document",
+      "url": "https://dev.to/vladimir_beskorovainyi/lm-studio-what-it-is-is-it-free-and-what-to-set-before-your-first-document-1e5o",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796816144,
+      "fetched_at": 1796818342,
+      "summary": "LM Studio is a free desktop app that downloads open language models and runs them on your own computer. I installed version 0.4.30 on a 24 G",
+      "summary_zh": "LM Studio 是一款免费的桌面应用程序，可下载开放语言模型并在您自己的计算机上运行它们。我在24G上安装了0.4.30版本",
+      "title_zh": "LM Studio：它是什么，它是免费的，以及在您的第一个文档之前要设置什么"
+    },
+    {
+      "id": "2e2bea9105a5",
+      "title": "亚马逊免费鸡（AWS 免费 200 刀 Lightsail 5 刀+15 刀/月）",
+      "url": "https://www.v2ex.com/t/1263432",
+      "source": "V2EX",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796816121,
+      "fetched_at": 1796818269,
+      "summary": "![sNYa3gxTLPiGwNuvKhRTY4axbl4cWYMb.webp](https://cdn.nodeimage.com/i/sNYa3gxTLPiGwNuvKhRTY4axbl4cWYMb.webp) ![zZUrzQjX5EvxM4wTR4UJl6CXxnBxNQ",
+      "title_zh": "亚马逊免费鸡（AWS 免费 200 刀 Lightsail 5 刀+15 刀/月）",
+      "summary_zh": "![sNYa3gxTLPiGwNuvKhRTY4axbl4cWYMb.webp](https://cdn.nodeimage.com/i/sNYa3gxTLPiGwNuvKhRTY4axbl4cWYMb.webp) ![zZUrzQjX5EvxM4wTR4UJl6CXxnBxNQ"
+    },
+    {
+      "id": "c5b642372236",
+      "title": "Fencer Intel",
+      "url": "https://www.producthunt.com/products/fencer-intel",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796815851,
+      "fetched_at": 1796812262,
+      "summary": "Find exploited vulnerabilities in your dependencies, free",
+      "title_zh": "Fencer Intel：免费查找依赖项中被利用的漏洞",
+      "summary_zh": "免费查找依赖项中被利用的漏洞"
     },
     {
       "id": "76bf4db25ab3",
@@ -82,10 +96,10 @@
       "price": "免费",
       "expiry": "",
       "ts": 1796812210,
-      "fetched_at": 1796815262,
+      "fetched_at": 1796818269,
       "summary": "Hello LowEndTalk! Looking for a reliable dedicated server with powerful Intel Xeon processors, flexible RAM and high-speed SSD/NVMe storage?",
-      "summary_zh": "你好低端谈话！正在寻找配备强大 Intel Xeon 处理器、灵活 RAM 和高速 SSD/NVMe 存储的可靠专用服务器？",
-      "title_zh": "Intel Xeon E5 V3/V4 专用服务器 – 起价 183 美元/月 |提供免费试用"
+      "title_zh": "Intel Xeon E5 V3/V4 专用服务器 – 起价 183 美元/月 |提供免费试用",
+      "summary_zh": "你好低端谈话！正在寻找配备强大 Intel Xeon 处理器、灵活 RAM 和高速 SSD/NVMe 存储的可靠专用服务器？"
     },
     {
       "id": "15d148853b80",
@@ -150,31 +164,6 @@
       "summary": "最近抽空把之前折腾的一个小站上线了：**BuildBingo** 地址： https://buildbingo.com/ ![BuildBingo](https://buildbingo.com/social/buildbingo.png) ### 为什么做这个 最开始是看海外学"
     },
     {
-      "id": "f5eabdcf6a39",
-      "title": "看到抖音上 3D 圣诞树很火，做了一个，可以免费创建自己的圣诞树给朋友家人！",
-      "url": "https://www.v2ex.com/t/1263368",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796800880,
-      "fetched_at": 1796812262,
-      "summary": "昨天刷到抖音上很火的那个 3D 圣诞树，感觉很有意思，就基于一个开源项目做了一个可交互的 3D 圣诞树。 你可以创建自己的圣诞树并挂上照片以及祝福送给自己的亲朋好友！ 你也可以创建自己的圣诞树，然后邀请亲朋好友挂上照片祝福你！ 网址：https://www.my3dtree.or"
-    },
-    {
-      "id": "d0d981e4c8a8",
-      "title": "AOL's 1000 Hours Free: The Trial Offer by Year, 10 to 1,175",
-      "url": "https://imissit.com/articles/aol-free-trial-hours-by-year/",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796800753,
-      "fetched_at": 1796815262,
-      "summary": "",
-      "title_zh": "AOL 的 1000 小时免费：按年份划分的试用优惠，10 至 1,175"
-    },
-    {
       "id": "4f74a88c019f",
       "title": "VGPU on Nvidia Free at Last: Introducing Open-IOV VGSP",
       "url": "https://www.reddit.com/r/VFIO/s/2udp4GpP65",
@@ -183,9 +172,9 @@
       "price": "免费",
       "expiry": "",
       "ts": 1796793500,
-      "fetched_at": 1796793500,
       "summary": "",
-      "title_zh": "Nvidia VGPU终于免费：隆重推出Open-IOV VGSP"
+      "title_zh": "Nvidia VGPU终于免费：隆重推出Open-IOV VGSP",
+      "fetched_at": 1796793500
     },
     {
       "id": "2af03bcd5f56",
@@ -196,9 +185,9 @@
       "price": "免费",
       "expiry": "",
       "ts": 1796783949,
-      "fetched_at": 1796783949,
       "summary": "",
-      "title_zh": "Show HN：免费的HTML转APK工具——将网页或HTML5游戏转换为Android应用"
+      "title_zh": "Show HN：免费的HTML转APK工具——将网页或HTML5游戏转换为Android应用",
+      "fetched_at": 1796783949
     },
     {
       "id": "4424b08433e1",
@@ -223,9 +212,9 @@
       "price": "免费",
       "expiry": "",
       "ts": 1796782204,
-      "fetched_at": 1796782204,
       "summary": "",
-      "title_zh": "Show HN：转盘——一款永远不会遮挡结果的免费转盘"
+      "title_zh": "Show HN：转盘——一款永远不会遮挡结果的免费转盘",
+      "fetched_at": 1796782204
     },
     {
       "id": "6318ed30340d",
@@ -250,9 +239,9 @@
       "price": "免费",
       "expiry": "",
       "ts": 1796774998,
-      "fetched_at": 1796774998,
       "summary": "",
-      "title_zh": "Show HN：CrawlCheck——免费检查 AI 爬虫从您的网站上获取的内容"
+      "title_zh": "Show HN：CrawlCheck——免费检查 AI 爬虫从您的网站上获取的内容",
+      "fetched_at": 1796774998
     },
     {
       "id": "6dfb179fe893",
@@ -267,33 +256,6 @@
       "summary": "An open daily record of what is rising in open source: star growth rankings, a free API, README charts and public-domain data.",
       "title_zh": "mitchellfarley/trending：开源项目热度每日公开记录：星标增长排行、免费 API、README 图表…",
       "summary_zh": "开源项目热度每日公开记录：星标增长排行、免费 API、README 图表与公共领域数据。"
-    },
-    {
-      "id": "72514153c158",
-      "title": "Is it a good move to make your app free?",
-      "url": "https://news.ycombinator.com/item?id=50815669",
-      "source": "Hacker News",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796769342,
-      "fetched_at": 1796815262,
-      "summary": "I am building https://genclass.ai, the free tier now is burning us a ton of money. About 20 bucks a user per month. At what point would you",
-      "summary_zh": "我正在构建 https://genclass.ai，现在的免费套餐正在消耗我们大量的资金。每个用户每月大约 20 美元。你会在什么时候",
-      "title_zh": "让您的应用程序免费是一个好的举措吗？"
-    },
-    {
-      "id": "52f7b4e4deee",
-      "title": "Positron: A free IDE purpose-built for data science",
-      "url": "https://positron.posit.co/",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796767840,
-      "fetched_at": 1796815262,
-      "summary": "",
-      "title_zh": "Positron：专为数据科学而构建的免费 IDE"
     },
     {
       "id": "7bedb1cdd55a",
@@ -352,19 +314,6 @@
       "summary_zh": "免费生成图像和视频的最佳人工智能：https://mongoengine.org/ai-porn-generator/"
     },
     {
-      "id": "766417fde97d",
-      "title": "Show HN: Launch-kit, free tools to launch a site, with verified limits and costs",
-      "url": "https://github.com/cesaredavidepace/launch-kit",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796742384,
-      "fetched_at": 1796815262,
-      "summary": "",
-      "title_zh": "Show HN：启动套件，用于启动网站的免费工具，具有经过验证的限制和成本"
-    },
-    {
       "id": "f67d9a67fe6c",
       "title": "kurzemnek/freefunnel：Открытая self-hosted платформа воронок для Telegram и MAX без платы за базу (MIT, форк ChatbotX CE)",
       "url": "https://github.com/kurzemnek/freefunnel",
@@ -401,10 +350,10 @@
       "price": "免费",
       "expiry": "",
       "ts": 1796738130,
-      "fetched_at": 1796738130,
       "summary": "Hi HN, a buddy and I created a mental math arithmetic app for kids app that I am proud of and wish to share with you called MathDojo. No sig",
       "title_zh": "Show HN：帮助孩子掌握心算技巧的免费应用程序：MathDojo",
-      "summary_zh": "HN，您好！我和一个朋友为孩子们开发了一款心算应用，我对此感到自豪，并希望与您分享，这款应用名为MathDojo。无签名。"
+      "summary_zh": "HN，您好！我和一个朋友为孩子们开发了一款心算应用，我对此感到自豪，并希望与您分享，这款应用名为MathDojo。无签名。",
+      "fetched_at": 1796738130
     },
     {
       "id": "12d2dc4ce57e",
@@ -429,9 +378,9 @@
       "price": "免费",
       "expiry": "",
       "ts": 1796735590,
-      "fetched_at": 1796735590,
       "summary": "",
-      "title_zh": "Orbitly – 免费的夜空仪表板（月亮、极光、国际空间站、行星）"
+      "title_zh": "Orbitly – 免费的夜空仪表板（月亮、极光、国际空间站、行星）",
+      "fetched_at": 1796735590
     },
     {
       "id": "0cb4c918819d",
@@ -498,10 +447,10 @@
       "price": "免费",
       "expiry": "",
       "ts": 1796674065,
-      "fetched_at": 1796674065,
       "summary": "I built Agentic Web Tools for things an agent can’t do just by generating more code, where either it needs a hosted or independent solution",
       "title_zh": "Show HN：面向AI代理的免费工具——投票、密封竞标、时间胶囊等",
-      "summary_zh": "我构建了“智能体 Web 工具”，用于处理智能体无法仅通过生成更多代码就能完成的任务，这些任务需要托管式或独立式解决方案。"
+      "summary_zh": "我构建了“智能体 Web 工具”，用于处理智能体无法仅通过生成更多代码就能完成的任务，这些任务需要托管式或独立式解决方案。",
+      "fetched_at": 1796674065
     },
     {
       "id": "e1a95767bbe8",
@@ -546,48 +495,6 @@
       "summary_zh": "最好的人工智能生成免费视频和图像！免费获取 - https://top-nsfw-ai.pages.dev/"
     },
     {
-      "id": "01c3e34d6749",
-      "title": "Show HN: Create Logo Designs as You Type",
-      "url": "https://logo.im/",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796656799,
-      "fetched_at": 1796815262,
-      "summary": "Logo.im used to be an online logo maker, I wanted to refresh it, but decided to make it free. No sign up required, no watermarks, download v",
-      "summary_zh": "Logo.im 曾经是一个在线徽标制作器，我想刷新它，但决定将其免费。无需注册，无水印，下载v",
-      "title_zh": "Show HN：边输入边创建徽标设计"
-    },
-    {
-      "id": "3d5e653038e4",
-      "title": "Show HN: Free Bank Money – how I earned $8300 opening US bank accounts",
-      "url": "https://freebankmoney.com/",
-      "source": "Hacker News",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796652841,
-      "fetched_at": 1796815262,
-      "summary": "Hi HN, I've made $8,300 in bank bonuses by opening checking and savings accounts. I built Free Bank Money ( https://freebankmoney.com ) beca",
-      "summary_zh": "您好，HN，我通过开设支票账户和储蓄账户赚取了 8,300 美元的银行奖金。我建立了 Free Bank Money ( https://freebankmoney.com ) 因为",
-      "title_zh": "Show HN：免费银行资金 – 我如何通过开设美国银行账户赚到 8300 美元"
-    },
-    {
-      "id": "3fdfba0c7744",
-      "title": "Show HN: Rama Fingerprinting of HTTP, TLS, QUIC and IP",
-      "url": "https://fp.ramaproxy.org/consent",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796652083,
-      "fetched_at": 1796815262,
-      "summary": "Hi HN :) We have this since some years but seems I never got around sharing this free public service here. It is a free fingerprinting servi",
-      "summary_zh": "你好，HN :) 我们已经有几年了，但似乎我从来没有抽出时间在这里分享这项免费的公共服务。这是一个免费的指纹识别服务",
-      "title_zh": "显示 HN：HTTP、TLS、QUIC 和 IP 的 Rama 指纹"
-    },
-    {
       "id": "9fde099125c3",
       "title": "onuncapca1973/patchmind-free-api-for-blender：Free AI for Blender that edits only what you select: draw a region, pick fa",
       "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
@@ -614,19 +521,6 @@
       "summary": "Agent skill for free-LLM operations — ① Monthly survey catches new free models, tier changes & shutdowns from primary sources · ② Pinned usa",
       "title_zh": "tadshino/free-model-rotation-skill-for-ai-agents：免费法学硕士业务的代理技能 — ① 每月调查从主要来源捕获新的免费模型、等级变更和关闭 · ② 固定美国",
       "summary_zh": "免费法学硕士业务的代理技能 — ① 每月调查从主要来源捕获新的免费模型、等级变更和关闭 · ② 固定美国"
-    },
-    {
-      "id": "f1d39844a6ed",
-      "title": "Godot Bench: Best Free AI Models for Godot",
-      "url": "https://ziva.sh/docs/best-free-ai-models-for-godot",
-      "source": "Hacker News",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796538752,
-      "fetched_at": 1796815262,
-      "summary": "",
-      "title_zh": "Godot Bench：Godot 的最佳免费 AI 模型"
     },
     {
       "id": "d4fd3bd82e8f",

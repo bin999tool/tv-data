@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """羊毛动态抓取脚本：NodeSeek / V2EX / LowEndBox / LowEndTalk / free-for-dev / HN / GitHub / Reddit / Dev.to / Lobsters / Product Hunt（2026-12-09 扩大范围）
 输出 yangmao.json。只收免费（免费/0元/免费额度/免费试用），要花钱的一律不要（2026-12-09 哥哥定）。
+例外：2026-12-09 晚哥哥加的 AI 资讯/前景/高科技类关键词（AI资讯、AI前景、AI趋势、高科技、前沿科技、
+AI芯片、智能机器人等）是资讯不按免费筛，但只收当天（上海时间）发布的，过了当天自动下架。
 时效规则（2026-12-09 哥哥反馈滞后后改）：
 - 各源只抓最新：HN 用 search_by_date 且只收近 48 小时，V2EX 按创建时间过滤，
   GitHub 按仓库创建时间倒序，Reddit 用 new 排序 RSS；
@@ -56,8 +58,33 @@ AI_MODEL = re.compile(
     re.I,
 )
 
+# 哥哥 2026-12-09 晚加的 AI 资讯/前景/高科技类关键词（私聊 1516）：这类是资讯不是羊毛，不按免费筛，
+# 但只收今天（Asia/Shanghai 当天 00:00 起）发布的，过了当天自动下架；其余羊毛仍只收免费。
+# 同一条若本身带免费信号（真羊毛），按羊毛走 96 小时窗口，不受当天限制。
+AI_NEWS_KEYWORDS = ["AI资讯", "人工智能资讯", "AI新闻", "大模型发布", "模型发布", "AI发布",
+                    "AI前景", "人工智能前景", "AI趋势", "高科技", "前沿科技", "科技前沿",
+                    "AI芯片", "芯片", "半导体", "智能机器人", "机器人", "具身智能",
+                    "自动驾驶", "量子计算", "航天", "火箭", "卫星", "脑机接口"]
+AI_NEWS = re.compile(
+    r"(ai\s*资讯|人工智能资讯|ai\s*新闻|人工智能新闻|大模型发布|模型发布|ai\s*发布|新模型发布|"
+    r"ai\s*前景|人工智能前景|ai\s*趋势|人工智能趋势|高科技|前沿科技|科技前沿|"
+    r"ai\s*芯片|人工智能芯片|芯片|半导体|光刻|智能机器人|人形机器人|机器人|具身智能|"
+    r"自动驾驶|无人驾驶|量子计算|量子计算机|航天|火箭发射|卫星发射|脑机接口|"
+    r"ai\s+news|artificial\s+intelligence\s+(news|trends?|future)|future\s+of\s+ai|ai\s+trends?|"
+    r"llm\s+(release|launch)|model\s+release|ai\s+(model\s+)?(release|launch)|"
+    r"ai\s+chips?|semiconductors?|humanoid\s+robots?|robotics|embodied\s+ai|"
+    r"quantum\s+comput\w*|autonomous\s+driving|self[- ]driving|space\s+tech|rocket\s+launch|"
+    r"frontier\s+technolog\w*|high[- ]?tech|\bagi\b)",
+    re.I,
+)
+# 今天 00:00（上海时间）的 epoch：AI 资讯类只收这个时间之后发布的
+_TODAY8 = datetime.datetime.now(TZ8).replace(hour=0, minute=0, second=0, microsecond=0)
+TODAY_START = int(_TODAY8.timestamp())
+
 # 分类对齐豆包旧羊毛站（aik.yzz.me）：服务器与容器 / AI额度与工具 / 建站与域名 / 其他免费，外加 GPU算力
 CAT_RULES = [
+    # AI 资讯/高科技类并入「AI额度与工具」，不新增分类，免得页面分类对不上（哥哥 2026-12-09 私聊 1516 要求沿用现有分类）
+    ("AI额度与工具", AI_NEWS),
     ("GPU算力", re.compile(r"(gpu|显卡|算力|h100|a100|4090|3090|cuda|训练卡|tpu)", re.I)),
     ("建站与域名", re.compile(r"(域名|domain|\.com\b|\.xyz\b|\.net\b|\.org\b|ssl|证书|whois|建站|wordpress|hosting|虚拟主机|dns)", re.I)),
     ("AI额度与工具", re.compile(r"(gpt|claude|gemini|llm|大模型|模型|token|api\s*(key|额度|免费)|ai\b|人工智能|chatgpt|deepseek|openai|anthropic|额度|credits|开源|工具|软件|self-host|ai\s*模型|克隆模型|换声模型|换装模型|换脸模型|免费模型|开源模型|声音克隆|语音克隆|换脸|换装|换声|voice\s*clon\w*|voice\s*swap|face\s*swap|faceswap|virtual\s*try[- ]?on|open[- ]?source\s+(ai\s+)?model|free\s+(ai\s+)?model)", re.I)),
@@ -192,7 +219,7 @@ def rss_items(url, source, keyword_filter=False):
         link = (it.findtext("link") or "").strip()
         desc = it.findtext("description") or ""
         ts = parse_ts(it.findtext("pubDate") or "")
-        if keyword_filter and not SIGNAL.search(title + " " + desc):
+        if keyword_filter and not (SIGNAL.search(title + " " + desc) or AI_NEWS.search(title + " " + desc)):
             continue
         item = make_item(title, link, source, ts, desc)
         if item:
@@ -205,7 +232,8 @@ def v2ex_items():
     out = []
     # 2026-12-09 扩大范围：加分享发现/分享创造/AI/域名/服务器/开源等节点（节点名经 API 核对）
     for node in ("deals", "free", "vps", "cloud", "share", "create", "openai", "domain",
-                 "server", "opensource", "software", "dn", "ai-tools", "agent", "aigc", "prompts"):
+                 "server", "opensource", "software", "dn", "ai-tools", "agent", "aigc", "prompts",
+                 "ai"):
         try:
             data = json.loads(fetch(f"https://www.v2ex.com/api/topics/show.json?node_name={node}"))
         except Exception as e:
@@ -254,7 +282,13 @@ def hn_items():
     for q in ("free tier", "GPU credits", "free API", "free credits", "free VPS",
               "free AI model", "voice cloning", "face swap", "virtual try-on", "open source model",
               "free hosting", "free domain", "free LLM", "free GPU", "free trial",
-              "open source TTS", "free subdomain", "AI credits", "free server", "text to speech"):
+              "open source TTS", "free subdomain", "AI credits", "free server", "text to speech",
+              # 2026-12-09 晚哥哥加（私聊 1516）：AI 资讯/前景/高科技（acceptable 里只收今天的）
+              "AI news", "future of AI", "AI trends", "AI chip", "humanoid robot",
+              "artificial intelligence future", "frontier technology",
+              "LLM release", "AI model release", "robotics", "quantum computing",
+              "autonomous driving", "self-driving", "space tech", "rocket launch",
+              "semiconductor", "embodied AI", "AGI", "AI launch"):
         url = ("https://hn.algolia.com/api/v1/search_by_date?tags=story&hitsPerPage=30"
                f"&numericFilters=created_at_i>{since}&query={urllib.parse.quote(q)}")
         data = None
@@ -283,7 +317,9 @@ def github_items():
     since = datetime.datetime.fromtimestamp(NOW - FRESH, datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     for q in ("free tier", "free api", "free credits", "voice cloning", "face swap", "ai model",
               "open source model", "free llm", "open source tts", "free domain", "free vps",
-              "free hosting", "free ai", "text to speech", "virtual try on", "free gpu"):
+              "free hosting", "free ai", "text to speech", "virtual try on", "free gpu",
+              # 2026-12-09 晚哥哥加的 AI 资讯方向：新发布的开源模型/工具仓（仍须带免费信号才收）
+              "llm release", "open source llm", "ai agent", "robotics"):
         url = ("https://api.github.com/search/repositories?sort=created&order=desc&per_page=15&q="
                + urllib.parse.quote(f"{q} created:>{since}"))
         try:
@@ -315,7 +351,8 @@ def github_items():
 def reddit_items():
     """Reddit 各版块 new 排序 RSS：只取新帖。数据中心 IP 可能 403，失败时静默跳过。"""
     out = []
-    for sub in ("selfhosted", "freebies", "VPS", "opensource", "LocalLLaMA"):
+    for sub in ("selfhosted", "freebies", "VPS", "opensource", "LocalLLaMA",
+                "artificial", "Futurology", "technology"):
         try:
             root = ET.fromstring(fetch(f"https://old.reddit.com/r/{sub}/new/.rss", timeout=15))
         except Exception as e:
@@ -330,7 +367,7 @@ def reddit_items():
             if ts < NOW - FRESH:
                 continue
             content = e.findtext("a:content", default="", namespaces=ns) or ""
-            if not SIGNAL.search(title + " " + content):
+            if not (SIGNAL.search(title + " " + content) or AI_NEWS.search(title + " " + content)):
                 continue
             item = make_item(title, link, "Reddit", ts, content)
             if item:
@@ -359,7 +396,7 @@ def atom_items(url, source, keyword_filter=True):
         content = re.sub(r"\s*Discussion\s*\|\s*Link\s*$", "", content.strip())
         if ts < NOW - FRESH:
             continue
-        if keyword_filter and not SIGNAL.search(title + " " + content):
+        if keyword_filter and not (SIGNAL.search(title + " " + content) or AI_NEWS.search(title + " " + content)):
             continue
         item = make_item(title, link, source, ts, content)
         if item:
@@ -371,7 +408,9 @@ def atom_items(url, source, keyword_filter=True):
 def devto_items():
     """Dev.to 按标签 RSS（2026-12-09 实测可达），只留带免费信号的。"""
     out = []
-    for tag in ("freetier", "opensource", "ai", "selfhosted", "freebies"):
+    for tag in ("freetier", "opensource", "ai", "selfhosted", "freebies",
+                # 2026-12-09 晚哥哥加：AI 资讯/大模型/机器人方向（资讯类只收当天的，acceptable 把关）
+                "machinelearning", "llm", "robotics"):
         out += rss_items(f"https://dev.to/feed/tag/{tag}", "Dev.to", keyword_filter=True)
     return out
 
@@ -388,8 +427,14 @@ def acceptable(item):
         return False
     if item["source"] == "LowEndBox" and not re.search(r"(giveaway|free\s+(vps|server|hosting|credit|trial))", blob_sig, re.I):
         return False
-    # 只收免费：标题带价格且标题没有免费信号 = 付费帖（低价也不要）
-    if PAID.search(item["title"]) and not SIGNAL.search(title_sig):
+    # AI 资讯/前景/高科技类只抓当天的：命中这类关键词、不是今天发布、且本身不是免费羊毛的，直接不收；
+    # 带免费信号的真羊毛按羊毛走 96 小时窗口，不受当天限制
+    has_free = bool(SIGNAL.search(blob_sig))
+    ai_news = bool(AI_NEWS.search(blob)) and item["ts"] >= TODAY_START
+    if AI_NEWS.search(blob) and item["ts"] < TODAY_START and not has_free:
+        return False
+    # 只收免费：标题带价格且标题没有免费信号 = 付费帖（低价也不要）；今天的 AI 资讯是资讯不按付费帖筛
+    if PAID.search(item["title"]) and not SIGNAL.search(title_sig) and not ai_news:
         return False
     if item["ts"] < NOW - WEEK:
         return False
@@ -408,8 +453,9 @@ def acceptable(item):
                 return False
         except Exception:
             pass
-    # 只收免费：必须有免费信号；低价付费（$12/yr 等）不再放行
-    return bool(SIGNAL.search(blob_sig))
+    # 只收免费：必须有免费信号；低价付费（$12/yr 等）不再放行。
+    # 例外：今天的 AI 资讯/前景/高科技类是资讯不是羊毛，不要求免费信号（上面已保证是今天的）
+    return bool(SIGNAL.search(blob_sig)) or ai_news
 
 
 def score(item):
@@ -422,6 +468,9 @@ def score(item):
         s += 5
     # 命中哥哥加的 AI 模型类关键词，稍微往前排，方便先看到
     if AI_MODEL.search(item["title"] + " " + item.get("summary", "")):
+        s += 5
+    # 今天的 AI 资讯/高科技类同样稍微往前排（只活一天，别被挤掉）
+    if item["ts"] >= TODAY_START and AI_NEWS.search(item["title"] + " " + item.get("summary", "")):
         s += 5
     return s
 
