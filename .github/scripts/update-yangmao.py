@@ -1,6 +1,12 @@
 #!/usr/bin/env python3
-"""羊毛动态抓取脚本：NodeSeek / V2EX / LowEndBox / LowEndTalk / free-for-dev / HN
-输出 yangmao.json（保留近 7 天）。仅用标准库，GitHub Actions 与本地均可跑。
+"""羊毛动态抓取脚本：NodeSeek / V2EX / LowEndBox / LowEndTalk / free-for-dev / HN / GitHub / Reddit
+输出 yangmao.json。时效规则（2026-12-09 哥哥反馈滞后后改）：
+- 各源只抓最新：HN 用 search_by_date 且只收近 48 小时，V2EX 按创建时间过滤，
+  GitHub 按仓库创建时间倒序，Reddit 用 new 排序 RSS；
+- 超过 48 小时的条目只保留仍在有效期内（expiry 未过期）的真羊毛，其余下架，
+  不让旧帖冒充新消息；最长保留 7 天；
+- 每条同时存原发布时间 ts 与首次抓取时间 fetched_at，列表按原发布时间倒序。
+仅用标准库，GitHub Actions 与本地均可跑。
 """
 import datetime
 import difflib
@@ -18,6 +24,7 @@ import xml.etree.ElementTree as ET
 H = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/120 Safari/537.36"}
 NOW = int(datetime.datetime.now(datetime.timezone.utc).timestamp())
 WEEK = 7 * 86400
+FRESH = 48 * 3600  # 新鲜窗口：超过这个时间的条目须仍在有效期内才保留
 TZ8 = datetime.timezone(datetime.timedelta(hours=8))
 
 SIGNAL = re.compile(
@@ -33,12 +40,12 @@ PRICE = re.compile(r"(\$\s*\d+(?:\.\d+)?(?:\s*/\s*(?:yr|year|mo|month|年|月))?
 DATE_ISO = re.compile(r"(20\d{2})[-/](\d{1,2})[-/](\d{1,2})")
 DATE_MD = re.compile(r"(?:截止|至|到|until|ends?)?\s*(\d{1,2})\s*月\s*(\d{1,2})\s*[日号]")
 
+# 分类对齐豆包旧羊毛站（aik.yzz.me）：服务器与容器 / AI额度与工具 / 建站与域名 / 其他免费，外加 GPU算力
 CAT_RULES = [
-    ("GPU", re.compile(r"(gpu|显卡|算力|h100|a100|4090|3090|cuda|训练卡|tpu)", re.I)),
-    ("域名", re.compile(r"(域名|domain|\.com\b|\.xyz\b|\.net\b|\.org\b|ssl|证书|whois)", re.I)),
-    ("AI额度", re.compile(r"(gpt|claude|gemini|llm|大模型|模型|token|api\s*(key|额度|免费)|ai\b|人工智能|chatgpt|deepseek|openai|anthropic|额度|credits)", re.I)),
-    ("云主机", re.compile(r"(vps|云服务器|云主机|cloud|ec2|主机|轻量|实例|ecs)", re.I)),
-    ("服务器", re.compile(r"(server|服务器|独立服务器|dedicated|托管|物理机)", re.I)),
+    ("GPU算力", re.compile(r"(gpu|显卡|算力|h100|a100|4090|3090|cuda|训练卡|tpu)", re.I)),
+    ("建站与域名", re.compile(r"(域名|domain|\.com\b|\.xyz\b|\.net\b|\.org\b|ssl|证书|whois|建站|wordpress|hosting|虚拟主机|dns)", re.I)),
+    ("AI额度与工具", re.compile(r"(gpt|claude|gemini|llm|大模型|模型|token|api\s*(key|额度|免费)|ai\b|人工智能|chatgpt|deepseek|openai|anthropic|额度|credits|开源|工具|软件|self-host)", re.I)),
+    ("服务器与容器", re.compile(r"(vps|云服务器|云主机|cloud|ec2|主机|轻量|实例|ecs|server|服务器|独立服务器|dedicated|托管|物理机|容器|docker|kubernetes|k8s)", re.I)),
 ]
 
 
@@ -78,7 +85,7 @@ def classify(title, summary):
     for name, pat in CAT_RULES:
         if pat.search(blob):
             return name
-    return "其他"
+    return "其他免费"
 
 
 def extract_price(title, summary):
@@ -130,7 +137,11 @@ def merchant_key(title, url):
     m = re.search(r"[【\[](.+?)[】\]]", title)
     if m:
         return m.group(1).strip().lower()[:20]
-    host = urllib.parse.urlparse(url).netloc.lower()
+    p = urllib.parse.urlparse(url)
+    host = p.netloc.lower()
+    if host == "github.com":
+        seg = [s for s in p.path.split("/") if s]
+        return "github:" + (seg[0].lower() if seg else host)
     return host
 
 
@@ -148,6 +159,7 @@ def make_item(title, url, source, ts, summary=""):
         "price": extract_price(title, summary),
         "expiry": extract_expiry(title, summary),
         "ts": int(ts),
+        "fetched_at": NOW,
         "summary": summary,
     }
 
@@ -182,6 +194,9 @@ def v2ex_items():
             print(f"[V2EX:{node}] fail: {e}")
             continue
         for t in data if isinstance(data, list) else []:
+            # 节点列表会按回复顶起旧帖，只收近 72 小时内创建的，避免旧帖冒充新帖
+            if int(t.get("created", NOW)) < NOW - 72 * 3600:
+                continue
             item = make_item(t.get("title", ""), t.get("url", ""), "V2EX",
                              t.get("created", NOW), t.get("content", ""))
             if item:
@@ -216,9 +231,10 @@ def freefordev_items():
 
 def hn_items():
     out = []
-    since = NOW - WEEK
+    # 只收近 48 小时：search_by_date 按发布时间倒序，窗口太宽会把几天前的旧帖顶上来
+    since = NOW - FRESH
     for q in ("free tier", "GPU credits", "free API", "free credits", "free VPS"):
-        url = ("https://hn.algolia.com/api/v1/search_by_date?tags=story&hitsPerPage=20"
+        url = ("https://hn.algolia.com/api/v1/search_by_date?tags=story&hitsPerPage=30"
                f"&numericFilters=created_at_i>{since}&query={urllib.parse.quote(q)}")
         data = None
         for _ in range(2):
@@ -240,6 +256,65 @@ def hn_items():
     return out
 
 
+def github_items():
+    """GitHub Search API：按仓库创建时间倒序，只收近 48 小时新建的免费工具/服务项目。"""
+    out = []
+    since = datetime.datetime.fromtimestamp(NOW - FRESH, datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    for q in ("free tier", "free api", "free credits"):
+        url = ("https://api.github.com/search/repositories?sort=created&order=desc&per_page=15&q="
+               + urllib.parse.quote(f"{q} created:>{since}"))
+        try:
+            data = json.loads(fetch(url, timeout=20))
+        except Exception as e:
+            print(f"[GitHub:{q}] fail: {e}")
+            continue
+        for repo in data.get("items", []) if isinstance(data, dict) else []:
+            desc = repo.get("description") or ""
+            if not SIGNAL.search(desc + " " + (repo.get("name") or "")):
+                continue
+            # 新建仓库里刷量/SEO 仓库很多：要求已有真实关注（星标或复刻）且不是复刻仓
+            if repo.get("fork"):
+                continue
+            if int(repo.get("stargazers_count") or 0) < 5 and int(repo.get("forks_count") or 0) < 2:
+                continue
+            if len(desc) < 20:
+                continue
+            item = make_item(f"{repo.get('full_name', '')}：{desc}" if desc else repo.get("full_name", ""),
+                             repo.get("html_url", ""), "GitHub",
+                             parse_ts(repo.get("created_at", "")), desc)
+            if item:
+                out.append(item)
+    print(f"[GitHub] {len(out)} raw")
+    return out
+
+
+def reddit_items():
+    """Reddit 各版块 new 排序 RSS：只取新帖。数据中心 IP 可能 403，失败时静默跳过。"""
+    out = []
+    for sub in ("selfhosted", "freebies", "VPS"):
+        try:
+            root = ET.fromstring(fetch(f"https://old.reddit.com/r/{sub}/new/.rss", timeout=15))
+        except Exception as e:
+            print(f"[Reddit:{sub}] fail: {e}")
+            continue
+        ns = {"a": "http://www.w3.org/2005/Atom"}
+        for e in root.findall("a:entry", ns):
+            title = (e.findtext("a:title", default="", namespaces=ns) or "").strip()
+            link_el = e.find("a:link", ns)
+            link = link_el.get("href", "") if link_el is not None else ""
+            ts = parse_ts(e.findtext("a:updated", default="", namespaces=ns))
+            if ts < NOW - FRESH:
+                continue
+            content = e.findtext("a:content", default="", namespaces=ns) or ""
+            if not SIGNAL.search(title + " " + content):
+                continue
+            item = make_item(title, link, "Reddit", ts, content)
+            if item:
+                out.append(item)
+    print(f"[Reddit] {len(out)} raw")
+    return out
+
+
 def acceptable(item):
     blob = item["title"] + " " + item["summary"]
     if ENDED.search(blob):
@@ -252,6 +327,15 @@ def acceptable(item):
         return False
     if item["ts"] < NOW - WEEK:
         return False
+    # 超过 48 小时的旧帖：只有仍在有效期内的真羊毛才留，其余下架，不冒充新消息
+    if item["ts"] < NOW - FRESH:
+        if not item["expiry"]:
+            return False
+        try:
+            if datetime.date.fromisoformat(item["expiry"]) < datetime.datetime.now(TZ8).date():
+                return False
+        except Exception:
+            return False
     if item["expiry"]:
         try:
             if datetime.date.fromisoformat(item["expiry"]) < datetime.datetime.now(TZ8).date():
@@ -279,8 +363,8 @@ def score(item):
     s = 0
     if item["price"] == "免费":
         s += 50
-    s += max(0, 30 - (NOW - item["ts"]) // 86400 * 4)
-    s += {"NodeSeek": 8, "V2EX": 6, "LowEndBox": 6, "free-for-dev": 5, "Hacker News": 4, "LowEndTalk": 3}.get(item["source"], 0)
+    s += max(0, 48 - (NOW - item["ts"]) // 3600)
+    s += {"NodeSeek": 8, "V2EX": 6, "LowEndBox": 6, "free-for-dev": 5, "Hacker News": 4, "LowEndTalk": 3, "GitHub": 5, "Reddit": 4}.get(item["source"], 0)
     if item["expiry"]:
         s += 5
     return s
@@ -352,6 +436,8 @@ def main():
     raw += rss_items("https://lowendtalk.com/discussions/feed.rss", "LowEndTalk", keyword_filter=True)
     raw += freefordev_items()
     raw += hn_items()
+    raw += github_items()
+    raw += reddit_items()
 
     if not raw:
         print("all sources failed; keeping old yangmao.json")
@@ -373,6 +459,11 @@ def main():
             for k in ("title_zh", "summary_zh"):
                 if not it.get(k) and prev.get(k):
                     it[k] = prev[k]
+            # 首次抓取时间保留最早的，别让旧条目看起来像刚抓到的
+            if prev.get("fetched_at") and prev["fetched_at"] < it.get("fetched_at", NOW):
+                it["fetched_at"] = prev["fetched_at"]
+        # 分类规则更新后，旧条目也按新规则重分
+        it["category"] = classify(it["title"], it.get("summary", ""))
         pool[it["id"]] = it
 
     items = [it for it in pool.values() if acceptable(it)]
@@ -409,7 +500,7 @@ def main():
     if n_zh:
         print(f"translated {n_zh} English items to Chinese")
 
-    fp_src = "|".join(f"{it['id']}:{it['title']}:{it.get('title_zh','')}:{it['price']}:{it['expiry']}" for it in sorted(final, key=lambda x: x["id"]))
+    fp_src = "|".join(f"{it['id']}:{it['title']}:{it.get('title_zh','')}:{it['price']}:{it['expiry']}:{it['category']}:{it['ts']}" for it in sorted(final, key=lambda x: x["id"]))
     fp = hashlib.sha256(fp_src.encode()).hexdigest()
     if fp == old_fp:
         print("unchanged; no version bump, no commit")
