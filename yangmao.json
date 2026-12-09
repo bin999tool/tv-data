@@ -1,8 +1,22 @@
 {
-  "version": 25,
-  "updatedAt": "2026-12-10T00:41:55+08:00",
-  "fingerprint": "e683d414a6af48721c51daeb0fc4a24fc06dfb3187a186b4da13f2ff84202d13",
+  "version": 26,
+  "updatedAt": "2026-12-10T02:07:28+08:00",
+  "fingerprint": "0c0ba919a3997f8d46d88988dd7745b3860cbe6b413a10b144fd4c5baddd6370",
   "items": [
+    {
+      "id": "73cd9108430f",
+      "title": "Career Visibility Report by Trove",
+      "url": "https://www.producthunt.com/products/career-visibility-report-by-trove",
+      "source": "Product Hunt",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796839593,
+      "fetched_at": 1796812262,
+      "summary": "See what AI tells people about you for free",
+      "title_zh": "Career Visibility Report by Trove：免费查看人工智能如何告诉人们有关您的信息",
+      "summary_zh": "免费查看人工智能如何告诉人们有关您的信息"
+    },
     {
       "id": "c5b642372236",
       "title": "Fencer Intel",
@@ -11,25 +25,79 @@
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1796834463,
+      "ts": 1796839497,
       "fetched_at": 1796812262,
       "summary": "Find exploited vulnerabilities in your dependencies, free",
       "title_zh": "Fencer Intel：免费查找依赖项中被利用的漏洞",
       "summary_zh": "免费查找依赖项中被利用的漏洞"
     },
     {
-      "id": "4016f281e6bb",
-      "title": "Buffy by Freebuff",
-      "url": "https://www.producthunt.com/products/freebuff-2",
+      "id": "a70508ac5ca8",
+      "title": "Slatebox",
+      "url": "https://www.producthunt.com/products/slatebox",
       "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796839298,
+      "fetched_at": 1796839594,
+      "summary": "Free, open-source Miro alternative for teams and agents",
+      "summary_zh": "为团队和代理提供免费、开源的 Miro 替代方案",
+      "title_zh": "Slatebox：为团队和代理提供免费、开源的 Miro 替代方案"
+    },
+    {
+      "id": "f3feeb6e3ce9",
+      "title": "We built a free AI-writing checker, then tested it on 170 documents and published the misses",
+      "url": "https://dev.to/censusadmin/we-built-a-free-ai-writing-checker-then-tested-it-on-170-documents-and-published-the-misses-5aeo",
+      "source": "Dev.to",
       "category": "AI额度与工具",
       "price": "免费",
       "expiry": "",
-      "ts": 1796834449,
-      "fetched_at": 1796834447,
-      "summary": "Your 100% free, unlimited personal AI assistant",
-      "summary_zh": "您的 100% 免费、无限制的个人 AI 助理",
-      "title_zh": "Buffy by Freebuff：您的 100% 免费、无限制的个人 AI 助理"
+      "ts": 1796839079,
+      "fetched_at": 1796839594,
+      "summary": "AI text detectors have a bad track record. OpenAI withdrew its own classifier in 2023 for low accuracy, and a Stanford-led study found GPT d",
+      "summary_zh": "人工智能文本检测器有着糟糕的记录。 OpenAI 以低准确度为由在 2023 年撤回了自己的分类器，斯坦福大学领导的一项研究发现 GPT d",
+      "title_zh": "我们构建了一个免费的人工智能写作检查器，然后在 170 个文档上对其进行了测试并发布了未命中的结果"
+    },
+    {
+      "id": "ed9aeab56fad",
+      "title": "AGENTCode IDE: run coding agents on local open-source models, each in its own git worktree",
+      "url": "https://dev.to/kantorarthur/agentcode-ide-run-coding-agents-on-local-open-source-models-each-in-its-own-git-worktree-1ccb",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796837182,
+      "fetched_at": 1796839594,
+      "summary": "AGENTCode IDE is a free, open-source (MIT) desktop IDE for Windows and Linux, built for running AI coding agents. Because everyone deserves",
+      "summary_zh": "AGENTCode IDE 是一款适用于 Windows 和 Linux 的免费开源 (MIT) 桌面 IDE，专为运行 AI 编码代理而构建。因为每个人都值得",
+      "title_zh": "AGENTCode IDE：在本地开源模型上运行编码代理，每个代理都在自己的 git 工作树中"
+    },
+    {
+      "id": "cf18000fad90",
+      "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
+      "url": "https://techgenerous.com",
+      "source": "Hacker News",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796835632,
+      "fetched_at": 1796839594,
+      "summary": "",
+      "title_zh": "Show HN：TechGenerous – 68 个真正免费的 AI 工具替代品目录"
+    },
+    {
+      "id": "2a82979c437b",
+      "title": "免费服务清单更新：Add Revecto",
+      "url": "https://github.com/ripienaar/free-for-dev/commit/49f3229d61683204c38264c380c34925fad069a3",
+      "source": "free-for-dev",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796835383,
+      "fetched_at": 1796839594,
+      "summary": "Add Revecto",
+      "title_zh": "免费服务清单更新：Add Revecto"
     },
     {
       "id": "cc6adcbce9a6",
@@ -43,20 +111,6 @@
       "fetched_at": 1796834447,
       "summary": "",
       "title_zh": "Show HN：一款理财规划应用程序：本地、无账户、无人工智能、无广告、免费"
-    },
-    {
-      "id": "73cd9108430f",
-      "title": "Career Visibility Report by Trove",
-      "url": "https://www.producthunt.com/products/career-visibility-report-by-trove",
-      "source": "Product Hunt",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796834073,
-      "fetched_at": 1796812262,
-      "summary": "See what AI tells people about you for free",
-      "title_zh": "Career Visibility Report by Trove：免费查看人工智能如何告诉人们有关您的信息",
-      "summary_zh": "免费查看人工智能如何告诉人们有关您的信息"
     },
     {
       "id": "f4e9d5b276ce",
@@ -81,20 +135,6 @@
       "ts": 1796833786,
       "fetched_at": 1796834447,
       "summary": "https://i.imgur.com/zhyCQ4n.png 14 年注册的了，领到了 60T 活动到元宵节 2027 年 02 月 20 日 结束。 领取链接：https://115.com/storage/endorse 看看你们能领到多少"
-    },
-    {
-      "id": "d9562a61fce4",
-      "title": "Clean subtitles in Kodi for the whole family",
-      "url": "https://dev.to/sudoflix/clean-subtitles-in-kodi-for-the-whole-family-4h11",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796832730,
-      "fetched_at": 1796834447,
-      "summary": "Disclosure: I build Wyzie Subs and its Kodi add-on, used below. Everything in the main steps works on a free key. If Kodi is the TV box in a",
-      "summary_zh": "披露：我构建了 Wyzie Subs 及其 Kodi 附加组件，如下所示。主要步骤中的所有内容都可以使用免费密钥进行。如果Kodi是电视盒",
-      "title_zh": "适合全家人使用的 Kodi 清晰字幕"
     },
     {
       "id": "dea618c6c105",
@@ -160,8 +200,8 @@
       "ts": 1796830196,
       "fetched_at": 1796834447,
       "summary": "Design a tattoo stencil from any photo or text prompt in seconds. Mirror, preview in Spirit purple, scale in cm or inches, and print 1:1 til",
-      "summary_zh": "在几秒钟内根据任何照片或文字提示设计纹身模板。镜子，以 Spirit Purple 预览，以厘米或英寸为单位缩放，并按 1:1 打印直到",
-      "title_zh": "Show HN：设计纹身模板 – 免费 AI 模板制作器和平铺打印"
+      "title_zh": "Show HN：设计纹身模板 – 免费 AI 模板制作器和平铺打印",
+      "summary_zh": "在几秒钟内根据任何照片或文字提示设计纹身模板。镜子，以 Spirit Purple 预览，以厘米或英寸为单位缩放，并按 1:1 打印直到"
     },
     {
       "id": "8083451aefda",
@@ -277,20 +317,6 @@
       "ts": 1796820580,
       "fetched_at": 1796821119,
       "summary": "刷ns看到https://www.nodeseek.com/post-1117256-1本来没打算尝试，因为心已死。最终还是没抵过那一瞬间的念头，试了试。从今天起我也是有🐢🐢的人了💻基本信息+++++++++++++++++++++++++++++++++++++++++++++"
-    },
-    {
-      "id": "b7dc34497ebe",
-      "title": "I built a router that turns every free speech-to-text tier into one API: 480 hours/month for $0",
-      "url": "https://dev.to/meitenkun/i-built-a-router-that-turns-every-free-speech-to-text-tier-into-one-api-480-hoursmonth-for-0-cnl",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796820305,
-      "fetched_at": 1796821119,
-      "summary": "OpenAI's Whisper API costs $0.006/minute and has no free tier. Meanwhile: Groq gives both Whisper models away on its free plan: 28,800 audio",
-      "summary_zh": "OpenAI 的 Whisper API 费用为 0.006 美元/分钟，并且没有免费套餐。与此同时：Groq 还免费提供两款 Whisper 型号：28,800 个音频",
-      "title_zh": "我构建了一个路由器，将每个免费的语音到文本层转换为一个 API：每月 480 小时，只需 0 美元"
     },
     {
       "id": "bd8c108c585d",
@@ -426,19 +452,6 @@
       "summary_zh": "我编写了一个小工具，用于从您自己的网络中找到最快的 Cloudflare 边缘 IP，并将其开源：*第 1 阶段：并发 TCP 延迟探测"
     },
     {
-      "id": "b1699ead1dde",
-      "title": "Show HN: CrawlCheck – free check of what AI crawlers get from your site",
-      "url": "https://crawlcheck.io/",
-      "source": "Hacker News",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796774998,
-      "fetched_at": 1796774998,
-      "summary": "",
-      "title_zh": "Show HN：CrawlCheck——免费检查 AI 爬虫从您的网站上获取的内容"
-    },
-    {
       "id": "6dfb179fe893",
       "title": "mitchellfarley/trending：An open daily record of what is rising in open source: star growth rankings, a free API, README ",
       "url": "https://github.com/mitchellfarley/trending",
@@ -563,20 +576,6 @@
       "summary": "Add ctlogs.dev",
       "title_zh": "免费服务清单更新：Add ctlogs.dev",
       "summary_zh": "Add ctlogs.dev"
-    },
-    {
-      "id": "c4cd8eea0080",
-      "title": "免费服务清单更新：Update CertAvert: 25 domains, all features free",
-      "url": "https://github.com/ripienaar/free-for-dev/commit/ed5fcf377cf3370eb8476b5de676aadfe7fbd66c",
-      "source": "free-for-dev",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796712790,
-      "fetched_at": 1796812262,
-      "summary": "Update CertAvert: 25 domains, all features free Updated CertAvert free plan details to allow monitoring of 25 domains instead of 15, and add",
-      "title_zh": "免费服务清单更新：Update CertAvert: 25 domains, all features free",
-      "summary_zh": "更新 CertAvert：25 个域，所有功能免费更新了 CertAvert 免费计划详细信息，以允许监控 25 个域而不是 15 个域，并添加"
     },
     {
       "id": "18a07ebdfbb1",
