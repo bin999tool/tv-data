@@ -1,7 +1,7 @@
 {
-  "version": 26,
-  "updatedAt": "2026-12-10T02:07:28+08:00",
-  "fingerprint": "0c0ba919a3997f8d46d88988dd7745b3860cbe6b413a10b144fd4c5baddd6370",
+  "version": 27,
+  "updatedAt": "2026-12-10T03:10:20+08:00",
+  "fingerprint": "22e423045f67adfcd6438273aa7f2ad7dcbd8c06d78cc69d54861e0c28907a09",
   "items": [
     {
       "id": "73cd9108430f",
@@ -11,11 +11,25 @@
       "category": "AI额度与工具",
       "price": "免费",
       "expiry": "",
-      "ts": 1796839593,
+      "ts": 1796843226,
       "fetched_at": 1796812262,
       "summary": "See what AI tells people about you for free",
       "title_zh": "Career Visibility Report by Trove：免费查看人工智能如何告诉人们有关您的信息",
       "summary_zh": "免费查看人工智能如何告诉人们有关您的信息"
+    },
+    {
+      "id": "a605802ba6b4",
+      "title": "Multi-person group intercom via existing intercoms and earphones",
+      "url": "https://dev.to/shubhanjan-medhi/multi-person-group-intercom-via-existing-intercoms-and-earphones-3fb6",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796843226,
+      "fetched_at": 1796843333,
+      "summary": "Vroo is free software that enables a group of motorcyclists to simultaneously communicate via existing intercoms or earphones. However, whil",
+      "summary_zh": "Vroo 是一款免费软件，可以让一群摩托车手通过现有的对讲机或耳机同时进行通信。然而，虽然",
+      "title_zh": "通过现有对讲机和耳机进行多人群组对讲"
     },
     {
       "id": "c5b642372236",
@@ -25,11 +39,23 @@
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1796839497,
+      "ts": 1796843104,
       "fetched_at": 1796812262,
       "summary": "Find exploited vulnerabilities in your dependencies, free",
       "title_zh": "Fencer Intel：免费查找依赖项中被利用的漏洞",
       "summary_zh": "免费查找依赖项中被利用的漏洞"
+    },
+    {
+      "id": "30f27d4ac0a6",
+      "title": "真的有点吓人了",
+      "url": "https://www.nodeseek.com/post-1118455-1",
+      "source": "NodeSeek",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "2027-02-20",
+      "ts": 1796842903,
+      "fetched_at": 1796843333,
+      "summary": "我在115生活已经12年了。我领到了75TB长期空间。领长期空间·好运天天见抽长期VIP(高级版)·老乡星期五抽现金，头奖18000元(税前)欢迎扫码看看，符合条件的老乡可以免费领空间。活动到元宵节2027年02月20日结束。https://115.com/storage/end"
     },
     {
       "id": "a70508ac5ca8",
@@ -39,25 +65,38 @@
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1796839298,
+      "ts": 1796842824,
       "fetched_at": 1796839594,
       "summary": "Free, open-source Miro alternative for teams and agents",
-      "summary_zh": "为团队和代理提供免费、开源的 Miro 替代方案",
-      "title_zh": "Slatebox：为团队和代理提供免费、开源的 Miro 替代方案"
+      "title_zh": "Slatebox：为团队和代理提供免费、开源的 Miro 替代方案",
+      "summary_zh": "为团队和代理提供免费、开源的 Miro 替代方案"
     },
     {
-      "id": "f3feeb6e3ce9",
-      "title": "We built a free AI-writing checker, then tested it on 170 documents and published the misses",
-      "url": "https://dev.to/censusadmin/we-built-a-free-ai-writing-checker-then-tested-it-on-170-documents-and-published-the-misses-5aeo",
-      "source": "Dev.to",
+      "id": "58686f53310a",
+      "title": "Show HN: Free browser-local vocal range test and pitch monitor (Float32 YIN)",
+      "url": "https://vocalspark.app/vocal-range-test",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796840998,
+      "fetched_at": 1796843333,
+      "summary": "",
+      "title_zh": "Show HN：免费的浏览器本地音域测试和音高监视器（Float32 YIN）"
+    },
+    {
+      "id": "9c27be030036",
+      "title": "doesthings/degemini：Remove Gemini & AI Overviews from Google Search, Gmail, Docs, Sheets, Slides and Drive. Free, open-s",
+      "url": "https://github.com/doesthings/degemini",
+      "source": "GitHub",
       "category": "AI额度与工具",
       "price": "免费",
       "expiry": "",
-      "ts": 1796839079,
-      "fetched_at": 1796839594,
-      "summary": "AI text detectors have a bad track record. OpenAI withdrew its own classifier in 2023 for low accuracy, and a Stanford-led study found GPT d",
-      "summary_zh": "人工智能文本检测器有着糟糕的记录。 OpenAI 以低准确度为由在 2023 年撤回了自己的分类器，斯坦福大学领导的一项研究发现 GPT d",
-      "title_zh": "我们构建了一个免费的人工智能写作检查器，然后在 170 个文档上对其进行了测试并发布了未命中的结果"
+      "ts": 1796838079,
+      "fetched_at": 1796843333,
+      "summary": "Remove Gemini & AI Overviews from Google Search, Gmail, Docs, Sheets, Slides and Drive. Free, open-source Chrome extension. No tracking.",
+      "title_zh": "doesthings/degemini：从 Google 搜索、Gmail、文档、表格、幻灯片和云端硬盘中删除 Gemini 和 AI 概述。免费、开源的 Chrome 扩展程序。没有跟踪。",
+      "summary_zh": "从 Google 搜索、Gmail、文档、表格、幻灯片和云端硬盘中删除 Gemini 和 AI 概述。免费、开源的 Chrome 扩展程序。没有跟踪。"
     },
     {
       "id": "ed9aeab56fad",
@@ -97,7 +136,8 @@
       "ts": 1796835383,
       "fetched_at": 1796839594,
       "summary": "Add Revecto",
-      "title_zh": "免费服务清单更新：Add Revecto"
+      "title_zh": "免费服务清单更新：Add Revecto",
+      "summary_zh": "Add Revecto"
     },
     {
       "id": "cc6adcbce9a6",
@@ -295,18 +335,6 @@
       "title_zh": "火狐 iOS"
     },
     {
-      "id": "533b939b5a59",
-      "title": "终于搞定了家里的公网IPv6",
-      "url": "https://www.nodeseek.com/post-1117843-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796820865,
-      "fetched_at": 1796821119,
-      "summary": "家里的宽带是移动8元卡上挂的免费200M宽带，白嫖了好几年了，刚安装宽带的时候就让师傅给设置了桥接模式，以前试过没成功一直就搁置了。今天突发奇想又想折腾一下，于是网上找方法拿到了光猫的超管密码，上去把IPv6的防火墙关闭了，然后让Gemini帮我设置路由器上面的IPv6配置和防火"
-    },
-    {
       "id": "89ab820edd61",
       "title": "【NQ】Oracle |🐢壳免费机 | 4c24g 200g arm | sg-2",
       "url": "https://www.nodeseek.com/post-1117831-1",
@@ -372,6 +400,20 @@
       "summary_zh": "你好低端谈话！正在寻找配备强大 Intel Xeon 处理器、灵活 RAM 和高速 SSD/NVMe 存储的可靠专用服务器？"
     },
     {
+      "id": "3c2b1605e7b3",
+      "title": "miskibin/awesome-free-vst：Free VST3 plugins (open source first), each one tested in a real DAW host on Windows and Linux",
+      "url": "https://github.com/miskibin/awesome-free-vst",
+      "source": "GitHub",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796807010,
+      "fetched_at": 1796843333,
+      "summary": "Free VST3 plugins (open source first), each one tested in a real DAW host on Windows and Linux, with screenshots and pinned downloads.",
+      "title_zh": "miskibin/awesome-free-vst：免费的 VST3 插件（开源优先），每个插件都在 Windows 和 Linux 上的真实 DAW 主机上进行了测试，并带有屏幕截图和固定下载。",
+      "summary_zh": "免费的 VST3 插件（开源优先），每个插件都在 Windows 和 Linux 上的真实 DAW 主机上进行了测试，并带有屏幕截图和固定下载。"
+    },
+    {
       "id": "d0d981e4c8a8",
       "title": "AOL's 1000 Hours Free: The Trial Offer by Year, 10 to 1,175",
       "url": "https://imissit.com/articles/aol-free-trial-hours-by-year/",
@@ -423,19 +465,6 @@
       "summary": "AI voice changer for Windows with real-time voice conversion at ~30 ms latency, local voice cloning from 10 minutes of audio, 250+ free voic",
       "title_zh": "SergeantPresent/voxshift：Windows 实时 AI 变声器，延迟约 30 毫秒，可本地克隆声音…",
       "summary_zh": "Windows 实时 AI 变声器，转换延迟约 30 毫秒，用 10 分钟音频即可在本地克隆声音，附 250 多种免费声音…"
-    },
-    {
-      "id": "f2b2e8c45df1",
-      "title": "Show HN: Spin the Wheel – a free picker wheel that never covers the result",
-      "url": "https://spinthewheel.date/",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796782204,
-      "fetched_at": 1796782204,
-      "summary": "",
-      "title_zh": "Show HN：转盘——一款永远不会遮挡结果的免费转盘"
     },
     {
       "id": "6318ed30340d",
@@ -632,34 +661,6 @@
       "summary": "Airline Ticket Booking App Free is a travel reservation application designed for searching flight routes, comparing airfares, and managing e",
       "title_zh": "EnamelPotter28/airline-ticket-booking-app-free：机票预订App Free是一款专为搜索航线、比较机票、管理电子机票而设计的旅行预订应用程序。",
       "summary_zh": "机票预订App Free是一款专为搜索航线、比较机票、管理电子机票而设计的旅行预订应用程序。"
-    },
-    {
-      "id": "f80936ed24f0",
-      "title": "TechnicianHut/ai-video：Best AI Generating Free Video and Images! Get For Free - https://top-nsfw-ai.pages.dev/",
-      "url": "https://github.com/TechnicianHut/ai-video",
-      "source": "GitHub",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796662405,
-      "fetched_at": 1796812262,
-      "summary": "Best AI Generating Free Video and Images! Get For Free - https://top-nsfw-ai.pages.dev/",
-      "title_zh": "TechnicianHut/ai-video：最好的人工智能生成免费视频和图像！免费获取 - https://top-nsfw-ai.pages.dev/",
-      "summary_zh": "最好的人工智能生成免费视频和图像！免费获取 - https://top-nsfw-ai.pages.dev/"
-    },
-    {
-      "id": "9fde099125c3",
-      "title": "onuncapca1973/patchmind-free-api-for-blender：Free AI for Blender that edits only what you select: draw a region, pick fa",
-      "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
-      "source": "GitHub",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796642212,
-      "fetched_at": 1796807717,
-      "summary": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it.",
-      "title_zh": "onuncapca1973/patchmind-free-api-for-blender：Blender 免费 AI，只修改你选中的部分…",
-      "summary_zh": "Blender 免费 AI，只修改你选中的部分：圈选区域、点选面或点击物体，即可重新贴图、换风格、雕刻或替换。"
     },
     {
       "id": "ca68d064fc53",
