@@ -1,8 +1,19 @@
 {
-  "version": 11,
-  "updatedAt": "2026-12-09T10:39:14+08:00",
-  "fingerprint": "07ed0b50991241fd472b64e373b9d302d1b63c5c84be84fc288de3a392fd4994",
+  "version": 12,
+  "updatedAt": "2026-12-09T12:23:26+08:00",
+  "fingerprint": "5528f0baacec792c3b6c417bc2e6516a501147154930eda72b5926ccd1682e50",
   "items": [
+    {
+      "id": "2af03bcd5f56",
+      "title": "Show HN: Free HTML to APK – turn a web page or HTML5 game into an Android app",
+      "url": "https://freehtmltoapk.com/",
+      "source": "Hacker News",
+      "category": "其他",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796783949,
+      "summary": ""
+    },
     {
       "id": "b3de09858e81",
       "title": "【55R/人】Google Gemini Sheerid 谷歌 学生 认证 | NS已过40+",
