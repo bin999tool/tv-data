@@ -1,8 +1,87 @@
 {
-  "version": 41,
-  "updatedAt": "2026-12-11T01:55:55+08:00",
-  "fingerprint": "64b35ac851427f7047a2a5d992d467f91c9650b6431c244815c508eacfe4e470",
+  "version": 42,
+  "updatedAt": "2026-12-11T03:11:57+08:00",
+  "fingerprint": "988d63ee944c0fb98a28381957c77d14098feb30ef88992a37e33486af7b98a3",
   "items": [
+    {
+      "id": "9f48a33d8344",
+      "title": "Watch An Open Field Film: Online For free (2026) SEO Guide",
+      "url": "https://dev.to/winnifred_joo_4b37c52ec77/watch-an-open-field-film-online-for-free-2026-seo-guide-1e59",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796929187,
+      "fetched_at": 1796929858,
+      "summary": "n Open Field is an award-winning 38-minute documentary directed by Teboho Edkins. The film follows Edkins and his father as they travel to E",
+      "summary_zh": "《n Open Field》是一部屡获殊荣的 38 分钟纪录片，由 Teboho Edkins 执导。这部电影讲述了埃德金斯和他的父亲前往 E",
+      "title_zh": "观看露天电影：免费在线 (2026) SEO 指南"
+    },
+    {
+      "id": "2110660c7589",
+      "title": "【车找人】大妈美西Pro用不完啊",
+      "url": "https://www.nodeseek.com/post-1120804-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796928585,
+      "fetched_at": 1796929858,
+      "summary": "买了用不完，想找人分摊成本，可免费提供双ISP落地配套使用"
+    },
+    {
+      "id": "62afaf4e7875",
+      "title": "A free WordPress plugin that checks if \"GPTBot\" is GPTBot",
+      "url": "https://wordpress.org/plugins/ai-crawl-citation-report/",
+      "source": "Hacker News",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796927893,
+      "fetched_at": 1796929858,
+      "summary": "",
+      "title_zh": "一个免费的 WordPress 插件，用于检查“GPTBot”是否是 GPTBot"
+    },
+    {
+      "id": "c5b642372236",
+      "title": "Fencer Intel",
+      "url": "https://www.producthunt.com/products/fencer-intel",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796927305,
+      "fetched_at": 1796812262,
+      "summary": "Find exploited vulnerabilities in your dependencies, free",
+      "title_zh": "Fencer Intel：免费查找依赖项中被利用的漏洞",
+      "summary_zh": "免费查找依赖项中被利用的漏洞"
+    },
+    {
+      "id": "1d935bda06a9",
+      "title": "OpenFreeMap – display custom maps on your website and apps for free",
+      "url": "https://openfreemap.org/",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796926871,
+      "fetched_at": 1796929858,
+      "summary": "",
+      "title_zh": "OpenFreeMap – 在您的网站和应用程序上免费显示自定义地图"
+    },
+    {
+      "id": "48e252150ba3",
+      "title": "Free Domain Tools",
+      "url": "https://tools.kumbaya.com",
+      "source": "Hacker News",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796926324,
+      "fetched_at": 1796929858,
+      "summary": "",
+      "title_zh": "免费域名工具"
+    },
     {
       "id": "6a323f9eb3f4",
       "title": "[NQ] netcup eos 16C/64G/100G",
@@ -27,8 +106,8 @@
       "ts": 1796924019,
       "fetched_at": 1796925307,
       "summary": "See what AI tells people about you for free",
-      "summary_zh": "免费查看人工智能如何告诉人们有关您的信息",
-      "title_zh": "Career Visibility Report by Trove：免费查看人工智能如何告诉人们有关您的信息"
+      "title_zh": "Career Visibility Report by Trove：免费查看人工智能如何告诉人们有关您的信息",
+      "summary_zh": "免费查看人工智能如何告诉人们有关您的信息"
     },
     {
       "id": "007bb2d2009b",
@@ -85,20 +164,6 @@
       "summary": "坐标：山东济宁引领网咖免费洗澡免费洗衣服？？？价格六毛一小时2060显卡一块五一小时3070显卡单人包间4块钱一小时5070显卡这尼玛太离谱了慈善呢？"
     },
     {
-      "id": "3716969be00f",
-      "title": "Let Claude or Cursor find and download subtitles with one MCP server",
-      "url": "https://dev.to/sudoflix/let-claude-or-cursor-find-and-download-subtitles-with-one-mcp-server-25dh",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796919193,
-      "fetched_at": 1796919385,
-      "summary": "Disclosure: I build Wyzie Subs, the API behind this server. The setup and the subtitle tools below work on the free key. wyzie-mcp is an MCP",
-      "summary_zh": "披露：我构建了 Wyzie Subs，这是该服务器背后的 API。下面的设置和字幕工具适用于免费密钥。 wyzie-mcp 是一个 MCP",
-      "title_zh": "让 Claude 或 Cursor 通过一台 MCP 服务器查找并下载字幕"
-    },
-    {
       "id": "0ae361925c65",
       "title": "Four coding agents were a crowd, so I built Tirion. It's free",
       "url": "https://www.tirioncode.com",
@@ -124,6 +189,20 @@
       "summary": "No more monitoring tools Signed-off-by: R.I.Pienaar <rip@devco.net>",
       "title_zh": "免费服务清单更新：No more monitoring tools",
       "summary_zh": "不再有监控工具 签署人：R.I.Pienaar"
+    },
+    {
+      "id": "107db3e6f6e4",
+      "title": "RitOnchain/awesome-free-ai-apis：Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200",
+      "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796916080,
+      "fetched_at": 1796929858,
+      "summary": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+      "title_zh": "RitOnchain/awesome-free-ai-apis：每个免费 AI API 的精选工厂：89 个经过验证的提供商、458 个免费模型以及每月多达 200,000 个免费请求。",
+      "summary_zh": "每个免费 AI API 的精选工厂：89 个经过验证的提供商、458 个免费模型以及每月多达 200,000 个免费请求。"
     },
     {
       "id": "c56c16a06a65",
@@ -163,20 +242,6 @@
       "summary": "Hi HN community, MyVPN is wireguard VPN deployment and configuration automation recipe based on Terraform and Azure cloud. Feel free to take",
       "title_zh": "显示 HN：MyVPN – 固执己见的 WireGuard VPN 部署自动化秘诀",
       "summary_zh": "HN 社区您好，MyVPN 是基于 Terraform 和 Azure 云的wireguard VPN 部署和配置自动化配方。随意拿走"
-    },
-    {
-      "id": "c5b642372236",
-      "title": "Fencer Intel",
-      "url": "https://www.producthunt.com/products/fencer-intel",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796908035,
-      "fetched_at": 1796812262,
-      "summary": "Find exploited vulnerabilities in your dependencies, free",
-      "title_zh": "Fencer Intel：免费查找依赖项中被利用的漏洞",
-      "summary_zh": "免费查找依赖项中被利用的漏洞"
     },
     {
       "id": "ad326e01c075",
@@ -319,6 +384,20 @@
       "summary": "Hey LET, Liam from Trivox here. We run our own network (AS216078) in Amsterdam, NorthC and Databarn, since 2023. First offer on here, so kee",
       "title_zh": "Trivox | AMS AS216078 | 10G Dedis €159.99/月 | KVM €24.99/年 |免费经销商 API | 3x VPS 赠品",
       "summary_zh": "嘿，请让，这里是来自 Trivox 的 Liam。自 2023 年起，我们在阿姆斯特丹、NorthC 和 Databarn 运行我们自己的网络 (AS216078)。这里是第一个报价，所以请关注"
+    },
+    {
+      "id": "cb69ec57af76",
+      "title": "Jonnyhlkw/muse-xkit：Free, login-free X toolkit for AI agents: read posts & comments, search X in 5 languages, track tren",
+      "url": "https://github.com/Jonnyhlkw/muse-xkit",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796884674,
+      "fetched_at": 1796929858,
+      "summary": "Free, login-free X toolkit for AI agents: read posts & comments, search X in 5 languages, track trends & hot lists. No API key, no cookies —",
+      "title_zh": "Jonnyhlkw/muse-xkit：适用于 AI 代理的免费、免登录 X 工具包：阅读帖子和评论、以 5 种语言搜索 X、跟踪趋势和热门列表。没有 API 密钥，没有 cookie —",
+      "summary_zh": "适用于 AI 代理的免费、免登录 X 工具包：阅读帖子和评论、以 5 种语言搜索 X、跟踪趋势和热门列表。没有 API 密钥，没有 cookie —"
     },
     {
       "id": "44d854c7d3aa",
@@ -504,19 +583,6 @@
       "summary_zh": "你好，让社区！ 👋 为了庆祝我们出现在 LowEndTalk，Infrawire 将赠送 1 个月的 10 倍 VPS 条目，以及您的位置"
     },
     {
-      "id": "58686f53310a",
-      "title": "Show HN: Free browser-local vocal range test and pitch monitor (Float32 YIN)",
-      "url": "https://vocalspark.app/vocal-range-test",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796840998,
-      "fetched_at": 1796843333,
-      "summary": "",
-      "title_zh": "Show HN：免费的浏览器本地音域测试和音高监视器（Float32 YIN）"
-    },
-    {
       "id": "b5974bd212e6",
       "title": "waltermoinac-cmyk/raziel_relay_llm：Multi-stage LLM orchestrator on free providers (Groq, OpenRouter, Gemini) or local Ol",
       "url": "https://github.com/waltermoinac-cmyk/raziel_relay_llm",
@@ -543,32 +609,6 @@
       "summary": "Remove Gemini & AI Overviews from Google Search, Gmail, Docs, Sheets, Slides and Drive. Free, open-source extension for Chrome and Firefox.",
       "title_zh": "doesthings/degemini：从 Google 搜索、Gmail、文档、表格、幻灯片和云端硬盘中删除 Gemini 和 AI 概述。免费、开源的 Chrome 扩展程序。没有跟踪。",
       "summary_zh": "从 Google 搜索、Gmail、文档、表格、幻灯片和云端硬盘中删除 Gemini 和 AI 概述。免费、开源的 Chrome 扩展程序。没有跟踪。"
-    },
-    {
-      "id": "cf18000fad90",
-      "title": "Show HN: TechGenerous – A directory of 68 genuinely free AI tool alternatives",
-      "url": "https://techgenerous.com",
-      "source": "Hacker News",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796835632,
-      "fetched_at": 1796839594,
-      "summary": "",
-      "title_zh": "Show HN：TechGenerous – 68 个真正免费的 AI 工具替代品目录"
-    },
-    {
-      "id": "cc6adcbce9a6",
-      "title": "Show HN: A finance planner app that is: local, no account, no AI, no ads, free",
-      "url": "https://www.finplanner.io/",
-      "source": "Hacker News",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796834286,
-      "fetched_at": 1796834447,
-      "summary": "",
-      "title_zh": "Show HN：一款理财规划应用程序：本地、无账户、无人工智能、无广告、免费"
     },
     {
       "id": "f9f30098e3a7",
@@ -761,34 +801,6 @@
       "summary": "Curated bilingual directory of free AI API tokens, LLM inference tiers, RAG/Agent APIs, coding assistants, and multimodal platforms.",
       "title_zh": "jiji262/awesome-free-ai-tokens：免费 AI API 令牌双语精选目录，含大模型推理免费层、RAG/Agent API…",
       "summary_zh": "免费 AI API 令牌双语精选目录，涵盖大模型推理免费层、RAG/Agent API、编程助手与多模态平台。"
-    },
-    {
-      "id": "18a07ebdfbb1",
-      "title": "Zonghang-FU/Meeting-Me：Tiny native macOS Swift AI meeting assistant & free Cluely alternative — near-human local real-ti",
-      "url": "https://github.com/Zonghang-FU/Meeting-Me",
-      "source": "GitHub",
-      "category": "GPU算力",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796684219,
-      "fetched_at": 1796812262,
-      "summary": "Tiny native macOS Swift AI meeting assistant & free Cluely alternative — near-human local real-time bilingual translation, GPU transcription",
-      "title_zh": "Zonghang-FU/Meeting-Me：小型原生 macOS Swift AI 会议助手和免费的 Cluely 替代方案 — 接近人类的本地实时双语翻译、GPU 转录",
-      "summary_zh": "小型原生 macOS Swift AI 会议助手和免费的 Cluely 替代方案 — 接近人类的本地实时双语翻译、GPU 转录"
-    },
-    {
-      "id": "9fde099125c3",
-      "title": "onuncapca1973/patchmind-free-api-for-blender：Free AI for Blender that edits only what you select: draw a region, pick fa",
-      "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
-      "source": "GitHub",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796642212,
-      "fetched_at": 1796899833,
-      "summary": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it.",
-      "title_zh": "onuncapca1973/patchmind-free-api-for-blender：适用于 Blender 的免费 AI 仅编辑您选择的内容：绘制区域、选取面或单击对象以重新纹理、重新设计样式、雕刻或交换它。",
-      "summary_zh": "适用于 Blender 的免费 AI 仅编辑您选择的内容：绘制区域、选取面或单击对象以重新纹理、重新设计样式、雕刻或交换它。"
     }
   ]
 }
