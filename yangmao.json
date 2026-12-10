@@ -1,8 +1,48 @@
 {
-  "version": 31,
-  "updatedAt": "2026-12-10T07:56:47+08:00",
-  "fingerprint": "2cf766b6b3962d73ddf03e621c7f88bd45f4aab33af70da5a12664a776ed2cec",
+  "version": 32,
+  "updatedAt": "2026-12-10T09:23:53+08:00",
+  "fingerprint": "e3c66ab8e94705cb943004e54201f0e142dc177b92210c405b1be58f251b171c",
   "items": [
+    {
+      "id": "73cd9108430f",
+      "title": "Career Visibility Report by Trove",
+      "url": "https://www.producthunt.com/products/career-visibility-report-by-trove",
+      "source": "Product Hunt",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796864983,
+      "fetched_at": 1796812262,
+      "summary": "See what AI tells people about you for free",
+      "title_zh": "Career Visibility Report by Trove：免费查看人工智能如何告诉人们有关您的信息",
+      "summary_zh": "免费查看人工智能如何告诉人们有关您的信息"
+    },
+    {
+      "id": "cddf71a16dd0",
+      "title": "paper-bro 把 arxiv 论文变成免费互动课程，实验终于适配手机，subq 重写了 133 个",
+      "url": "https://www.v2ex.com/t/1263492",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796864769,
+      "fetched_at": 1796865770,
+      "summary": "我做了一个把 arxiv 论文变成免费互动课程的开源工具 paper-bro，每门课有几节短课、能动手玩的小实验和一个小测验 这些小实验是 ai 照着论文写的小网页，按电脑上 700 像素左右的宽度排版，手机只给它 260 到 340 像素，这周分三步把站上所有课都修好了 第一步"
+    },
+    {
+      "id": "a70508ac5ca8",
+      "title": "Slatebox",
+      "url": "https://www.producthunt.com/products/slatebox",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796864709,
+      "fetched_at": 1796839594,
+      "summary": "Free, open-source Miro alternative for teams and agents",
+      "title_zh": "Slatebox：为团队和代理提供免费、开源的 Miro 替代方案",
+      "summary_zh": "为团队和代理提供免费、开源的 Miro 替代方案"
+    },
     {
       "id": "c5b642372236",
       "title": "Fencer Intel",
@@ -11,11 +51,50 @@
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1796859780,
+      "ts": 1796863702,
       "fetched_at": 1796812262,
       "summary": "Find exploited vulnerabilities in your dependencies, free",
       "title_zh": "Fencer Intel：免费查找依赖项中被利用的漏洞",
       "summary_zh": "免费查找依赖项中被利用的漏洞"
+    },
+    {
+      "id": "be8f4eb9818f",
+      "title": "Free Domainsproject.org Tool – Domain Overview",
+      "url": "https://domainsproject.org/tools/overview",
+      "source": "Hacker News",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796863087,
+      "fetched_at": 1796865770,
+      "summary": "",
+      "title_zh": "免费 Domainsproject.org 工具 – 域名概述"
+    },
+    {
+      "id": "8541b91bbd68",
+      "title": "A Free Cobalt Instance",
+      "url": "https://news.ycombinator.com/item?id=50831570",
+      "source": "Hacker News",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796862795,
+      "fetched_at": 1796865770,
+      "summary": "tldr: i host an instance at https://cobalt.cloudwaddie.com Hi HN, Since the official Cobalt instance (cobalt.tools) dropped YouTube and seve",
+      "summary_zh": "tldr：我在 https://cobalt.cloudwaddie.com 托管一个实例，HN 您好，由于官方 Cobalt 实例 (cobalt.tools) 放弃了 YouTube 和 seve",
+      "title_zh": "免费的 Cobalt 实例"
+    },
+    {
+      "id": "7475679cdb44",
+      "title": "做了一个聚合 Steam / Epic / GOG / Xbox 喜加一与免费周末试玩的实时追踪站",
+      "url": "https://www.v2ex.com/t/1263483",
+      "source": "V2EX",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796862672,
+      "fetched_at": 1796865770,
+      "summary": "站点地址：https://freevideogamesweekenddeals.net/ 平时每到周四到周末，Epic 每周喜加一、Steam 免费周末/限时 100% Off、Xbox Free Play Days、GOG 限免都会集中放出来。之前看过的不少聚合站有几个用起来比"
     },
     {
       "id": "9a5f2636ff03",
@@ -85,6 +164,18 @@
       "title_zh": "在发货前估算多轮 AI 代理和提示缓存 API 成本（JS 公式 + 免费工具）"
     },
     {
+      "id": "1a4648198eaf",
+      "title": "上线了一个 100%开源的小项目 fastest.cv [最快简历]",
+      "url": "https://www.v2ex.com/t/1263474",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "",
+      "expiry": "",
+      "ts": 1796852309,
+      "fetched_at": 1796865770,
+      "summary": "https://fastest.cv 欢迎试用 网页源码：100%开源"
+    },
+    {
       "id": "f782e69a3274",
       "title": "抓紧吧兄弟们，115点这个链接可以免费领永久空间，115事实上的网盘之王，何乐而不为呢？",
       "url": "https://www.nodeseek.com/post-1118497-1",
@@ -95,34 +186,6 @@
       "ts": 1796852246,
       "fetched_at": 1796852724,
       "summary": "我在115生活已经12年了。我领到了63TB长期空间。领长期空间·好运天天见抽长期VIP(高级版)·老乡星期五抽现金，头奖18000元(税前)欢迎扫码看看，符合条件的老乡可以免费领空间。活动到元宵节2027年02月20日结束。https://115.com/storage/end"
-    },
-    {
-      "id": "a70508ac5ca8",
-      "title": "Slatebox",
-      "url": "https://www.producthunt.com/products/slatebox",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796851845,
-      "fetched_at": 1796839594,
-      "summary": "Free, open-source Miro alternative for teams and agents",
-      "title_zh": "Slatebox：为团队和代理提供免费、开源的 Miro 替代方案",
-      "summary_zh": "为团队和代理提供免费、开源的 Miro 替代方案"
-    },
-    {
-      "id": "73cd9108430f",
-      "title": "Career Visibility Report by Trove",
-      "url": "https://www.producthunt.com/products/career-visibility-report-by-trove",
-      "source": "Product Hunt",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796851771,
-      "fetched_at": 1796812262,
-      "summary": "See what AI tells people about you for free",
-      "title_zh": "Career Visibility Report by Trove：免费查看人工智能如何告诉人们有关您的信息",
-      "summary_zh": "免费查看人工智能如何告诉人们有关您的信息"
     },
     {
       "id": "e862f249daee",
@@ -350,18 +413,6 @@
       "title_zh": "Show HN：KleanStack – 免费的本地优先开发磁盘清理器（Windows 和 Mac）"
     },
     {
-      "id": "8aeea1aa2e76",
-      "title": "做了 6 个免登录、纯浏览器本地运行的阅读与 MCP 小工具（Kindle/微信读书清洗、MCP 配置生成、挖空自测、卡片图）",
-      "url": "https://www.v2ex.com/t/1263450",
-      "source": "V2EX",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796824458,
-      "fetched_at": 1796828197,
-      "summary": "做卡片笔记产品 reminds 的过程中，顺手把平时自己高频用的几个小需求抽出来，做成了一组**完全免费、免登录、纯浏览器本地运行**的小工具，没有任何数据上传服务器，直接打开就能用： 合集入口：https://reminds-app.com/tools 目前一共 6 个工具，挑"
-    },
-    {
       "id": "bf0e35a35c50",
       "title": "Show HN: Open Secret Manager – server-free P2P password manager in Rust",
       "url": "https://github.com/tksuns12/open-secret-manager",
@@ -412,33 +463,6 @@
       "summary": "新写了一个 AI 语音面试工具，帮助大家针对某个具体岗位做面试训练及简历修改。送 10 个 50 元的兑换码，希望多多体验，提一些建议，万分感谢。 ![](https://i.v2ex.co/DU7M061u.jpeg) ![](https://i.v2ex.co/8diF6Wa"
     },
     {
-      "id": "9724299e9433",
-      "title": "Show HN: Show HN: Lumbni a Free Grok Bot Alternative for My Mom",
-      "url": "https://lumbni.tech/",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796819160,
-      "fetched_at": 1796821119,
-      "summary": "",
-      "title_zh": "Show HN：Show HN：Lumbni 是我妈妈的免费 G​​rok 机器人替代品"
-    },
-    {
-      "id": "2e2bea9105a5",
-      "title": "亚马逊免费鸡（AWS 免费 200 刀 Lightsail 5 刀+15 刀/月）",
-      "url": "https://www.v2ex.com/t/1263432",
-      "source": "V2EX",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796816121,
-      "fetched_at": 1796818269,
-      "summary": "![sNYa3gxTLPiGwNuvKhRTY4axbl4cWYMb.webp](https://cdn.nodeimage.com/i/sNYa3gxTLPiGwNuvKhRTY4axbl4cWYMb.webp) ![zZUrzQjX5EvxM4wTR4UJl6CXxnBxNQ",
-      "title_zh": "亚马逊免费鸡（AWS 免费 200 刀 Lightsail 5 刀+15 刀/月）",
-      "summary_zh": "![sNYa3gxTLPiGwNuvKhRTY4axbl4cWYMb.webp](https://cdn.nodeimage.com/i/sNYa3gxTLPiGwNuvKhRTY4axbl4cWYMb.webp) ![zZUrzQjX5EvxM4wTR4UJl6CXxnBxNQ"
-    },
-    {
       "id": "6f5380ccd29d",
       "title": "SPARKEDIX/spark-gpu：Spark GPU — free T4 compute for any coding agent. Headless, multi-account, auto-failover.",
       "url": "https://github.com/SPARKEDIX/spark-gpu",
@@ -479,19 +503,6 @@
       "summary": "Free VST3 plugins (open source first), each one tested in a real DAW host on Windows and Linux, with screenshots and pinned downloads.",
       "title_zh": "miskibin/awesome-free-vst：免费的 VST3 插件（开源优先），每个插件都在 Windows 和 Linux 上的真实 DAW 主机上进行了测试，并带有屏幕截图和固定下载。",
       "summary_zh": "免费的 VST3 插件（开源优先），每个插件都在 Windows 和 Linux 上的真实 DAW 主机上进行了测试，并带有屏幕截图和固定下载。"
-    },
-    {
-      "id": "d0d981e4c8a8",
-      "title": "AOL's 1000 Hours Free: The Trial Offer by Year, 10 to 1,175",
-      "url": "https://imissit.com/articles/aol-free-trial-hours-by-year/",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796800753,
-      "fetched_at": 1796821119,
-      "summary": "",
-      "title_zh": "AOL 的 1000 小时免费：按年份划分的试用优惠，10 至 1,175"
     },
     {
       "id": "4424b08433e1",
