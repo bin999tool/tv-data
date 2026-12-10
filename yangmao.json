@@ -1,7 +1,7 @@
 {
-  "version": 33,
-  "updatedAt": "2026-12-10T11:17:52+08:00",
-  "fingerprint": "2c455c2eae02b008f2f62a5bc9e8606e744f253689a9e374ac4053a0a1b8a390",
+  "version": 34,
+  "updatedAt": "2026-12-10T13:09:17+08:00",
+  "fingerprint": "376ea223272fffd5c374c222efbae8157fdb82e03a9bba20a79a941479b09b41",
   "items": [
     {
       "id": "4016f281e6bb",
@@ -11,11 +11,104 @@
       "category": "AI额度与工具",
       "price": "免费",
       "expiry": "",
-      "ts": 1796872635,
+      "ts": 1796879310,
       "fetched_at": 1796872621,
       "summary": "Your 100% free, unlimited personal AI assistant",
-      "summary_zh": "您的 100% 免费、无限制的个人 AI 助理",
-      "title_zh": "Buffy by Freebuff：您的 100% 免费、无限制的个人 AI 助理"
+      "title_zh": "Buffy by Freebuff：您的 100% 免费、无限制的个人 AI 助理",
+      "summary_zh": "您的 100% 免费、无限制的个人 AI 助理"
+    },
+    {
+      "id": "c5b642372236",
+      "title": "Fencer Intel",
+      "url": "https://www.producthunt.com/products/fencer-intel",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796879138,
+      "fetched_at": 1796812262,
+      "summary": "Find exploited vulnerabilities in your dependencies, free",
+      "title_zh": "Fencer Intel：免费查找依赖项中被利用的漏洞",
+      "summary_zh": "免费查找依赖项中被利用的漏洞"
+    },
+    {
+      "id": "73cd9108430f",
+      "title": "Career Visibility Report by Trove",
+      "url": "https://www.producthunt.com/products/career-visibility-report-by-trove",
+      "source": "Product Hunt",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796879099,
+      "fetched_at": 1796812262,
+      "summary": "See what AI tells people about you for free",
+      "title_zh": "Career Visibility Report by Trove：免费查看人工智能如何告诉人们有关您的信息",
+      "summary_zh": "免费查看人工智能如何告诉人们有关您的信息"
+    },
+    {
+      "id": "7fe702faf933",
+      "title": "ngrok's Free Plan Keeps Shrinking — 7 Free Alternatives Worth Using in 2026",
+      "url": "https://dev.to/hoangtuvungcao/ngroks-free-plan-keeps-shrinking-7-free-alternatives-worth-using-in-2026-27op",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796876254,
+      "fetched_at": 1796879286,
+      "summary": "ngrok used to be the default choice for putting localhost on the Internet. But its free plan has been squeezed hard: only 1 GB of data trans",
+      "summary_zh": "ngrok 曾经是将 localhost 放到 Internet 上的默认选择。但其免费套餐却受到了严峻的挤压：只有1GB的数据传输量",
+      "title_zh": "ngrok 的免费计划不断缩减——2026 年值得使用的 7 个免费替代方案"
+    },
+    {
+      "id": "5f9b1a6a3b37",
+      "title": "115 网盘又送空间了，免费领取最高 90tb",
+      "url": "https://www.v2ex.com/t/1263582",
+      "source": "V2EX",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "2027-02-20",
+      "ts": 1796876134,
+      "fetched_at": 1796879286,
+      "summary": "注册年限每满一年 5TB，最多 90TB， 还有 900 元 18 年的 vip 活动到元宵节 2027 年 02 月 20 日(周六) 23:59:59 结束 活动链接 https://115.com/storage/endorse > 注意：没开通 VIP 每月最高上传 50"
+    },
+    {
+      "id": "cd38863be46a",
+      "title": "bitlightningshadow/free-windows-tools：Free Windows software, portable apps, PC utilities, gaming tools, AI desktop apps,",
+      "url": "https://github.com/bitlightningshadow/free-windows-tools",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796875735,
+      "fetched_at": 1796879286,
+      "summary": "Free Windows software, portable apps, PC utilities, gaming tools, AI desktop apps, and automation tools. Discover useful EXE downloads.",
+      "title_zh": "bitlightningshadow/free-windows-tools：免费 Windows 软件、便携式应用程序、PC 实用程序、游戏工具、AI 桌面应用程序和自动化工具。发现有用的 EXE 下载。",
+      "summary_zh": "免费 Windows 软件、便携式应用程序、PC 实用程序、游戏工具、AI 桌面应用程序和自动化工具。发现有用的 EXE 下载。"
+    },
+    {
+      "id": "dc12ae954920",
+      "title": "QQ 音乐简洁版复活了",
+      "url": "https://www.v2ex.com/t/1263578",
+      "source": "V2EX",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796874699,
+      "fetched_at": 1796879286,
+      "summary": "好像更好看了，实际用下来还行，点进去就放歌，没给我要会员，也没有一点广告（个人页面有会员提示横幅） 应用宝: https://sj.qq.com/appdetail/com.tencent.freemusic [![https://cdn.life/img/qq-music-li"
+    },
+    {
+      "id": "c8858f25e55a",
+      "title": "Locked to Cloudflare's IPs? So Is Every Attacker with a Free Account",
+      "url": "https://profero.io/blog/cloudflare-workers-waf-bypass",
+      "source": "Hacker News",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796872653,
+      "fetched_at": 1796879286,
+      "summary": "",
+      "title_zh": "锁定 Cloudflare 的 IP？每个拥有免费帐户的攻击者也是如此"
     },
     {
       "id": "cbb78cfa25fd",
@@ -68,20 +161,6 @@
       "title_zh": "yfinance vs AKShare vs OpenBB vs EODHD API：为 Python 回测选择市场数据"
     },
     {
-      "id": "c5b642372236",
-      "title": "Fencer Intel",
-      "url": "https://www.producthunt.com/products/fencer-intel",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796872181,
-      "fetched_at": 1796812262,
-      "summary": "Find exploited vulnerabilities in your dependencies, free",
-      "title_zh": "Fencer Intel：免费查找依赖项中被利用的漏洞",
-      "summary_zh": "免费查找依赖项中被利用的漏洞"
-    },
-    {
       "id": "9e3011185d54",
       "title": "We run a verdict data factory for AI-agent supply-chain risk — free tier is open, audits settle on-chain via x402",
       "url": "https://dev.to/correctover/we-run-a-verdict-data-factory-for-ai-agent-supply-chain-risk-free-tier-is-open-audits-settle-5f32",
@@ -94,20 +173,6 @@
       "summary": "Every day our pipeline runs a live scan across the npm ecosystem and emits verdicts — machine-readable judgments about what an AI-agent pack",
       "summary_zh": "每天，我们的管道都会对 npm 生态系统进行实时扫描并发出判决 - 关于 AI 代理包内容的机器可读判断",
       "title_zh": "我们为人工智能代理供应链风险运行一个判决数据工厂——免费层开放，审计通过 x402 在链上结算"
-    },
-    {
-      "id": "73cd9108430f",
-      "title": "Career Visibility Report by Trove",
-      "url": "https://www.producthunt.com/products/career-visibility-report-by-trove",
-      "source": "Product Hunt",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796870940,
-      "fetched_at": 1796812262,
-      "summary": "See what AI tells people about you for free",
-      "title_zh": "Career Visibility Report by Trove：免费查看人工智能如何告诉人们有关您的信息",
-      "summary_zh": "免费查看人工智能如何告诉人们有关您的信息"
     },
     {
       "id": "a2758c06cf00",
@@ -148,30 +213,6 @@
       "title_zh": "免费 – 代理寻找工作、练习和教练"
     },
     {
-      "id": "d12d98735791",
-      "title": "免费开源的 V2EX 客户端上架了",
-      "url": "https://www.v2ex.com/t/1263510",
-      "source": "V2EX",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796867476,
-      "fetched_at": 1796872621,
-      "summary": "知道这里的客户端没有一万也有八千了，但各有各的特色： - 好看又好用的要收费 - 个性化带上小组件的要收费 - 免费的还不开源 - 又开源又免费的不咋更新了或者被上架拦住了 那么我蹬一个，已经上架 appstore（不包含国区） https://i.imgur.com/OTMKX"
-    },
-    {
-      "id": "90241b162fb9",
-      "title": "上海联通可以领取 0 元 70G",
-      "url": "https://www.v2ex.com/t/1263501",
-      "source": "V2EX",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796867022,
-      "fetched_at": 1796872621,
-      "summary": "主卡类套餐（B2I、快卡、流量王三类）的部分套餐 可以联系客服自测"
-    },
-    {
       "id": "be8f4eb9818f",
       "title": "Free Domainsproject.org Tool – Domain Overview",
       "url": "https://domainsproject.org/tools/overview",
@@ -197,20 +238,6 @@
       "summary": "tldr: i host an instance at https://cobalt.cloudwaddie.com Hi HN, Since the official Cobalt instance (cobalt.tools) dropped YouTube and seve",
       "title_zh": "免费的 Cobalt 实例",
       "summary_zh": "tldr：我在 https://cobalt.cloudwaddie.com 托管一个实例，HN 您好，由于官方 Cobalt 实例 (cobalt.tools) 放弃了 YouTube 和 seve"
-    },
-    {
-      "id": "9a5f2636ff03",
-      "title": "Most \"free AI tools\" lists tell you the tool, not the limit",
-      "url": "https://dev.to/freetiernotes/most-free-ai-tools-lists-tell-you-the-tool-not-the-limit-40ih",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796859550,
-      "fetched_at": 1796860523,
-      "summary": "Every list of free AI tools has the same shape: a name, a one line pitch, a link. What none of them tell you is what happens on day two, whe",
-      "summary_zh": "每个免费人工智能工具列表的格式都一样：一个名称、一行简短的介绍、一个链接。它们都没有告诉您的是，第二天会发生什么，当……",
-      "title_zh": "大多数“免费人工智能工具”列表告诉您工具，而不是限制"
     },
     {
       "id": "f320ff0c7020",
@@ -436,19 +463,6 @@
       "summary": "Comments",
       "title_zh": "免费提供证明",
       "summary_zh": "评论"
-    },
-    {
-      "id": "9bce5604898d",
-      "title": "Show HN: KleanStack – free local-first developer disk cleaner (Windows and Mac)",
-      "url": "https://kleanstack.vercel.app/download",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796826765,
-      "fetched_at": 1796828197,
-      "summary": "",
-      "title_zh": "Show HN：KleanStack – 免费的本地优先开发磁盘清理器（Windows 和 Mac）"
     },
     {
       "id": "89ab820edd61",
@@ -697,20 +711,6 @@
       "summary": "Hi, Running a quick test on IPYE.com with free ISP IPv6 proxies for up to a month (or until the test ends). Mainly doing this to stress-test",
       "title_zh": "免费 ISP IPv6 代理（测试/征集反馈）- IPYE.com",
       "summary_zh": "IPYE.com 正在测试免费 ISP IPv6 代理，最长可用一个月（或至测试结束），主要用于压力测试…"
-    },
-    {
-      "id": "9fde099125c3",
-      "title": "onuncapca1973/patchmind-free-api-for-blender：Free AI for Blender that edits only what you select: draw a region, pick fa",
-      "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
-      "source": "GitHub",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796642212,
-      "fetched_at": 1796872621,
-      "summary": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it.",
-      "title_zh": "onuncapca1973/patchmind-free-api-for-blender：Blender 的免费 AI 仅编辑您选择的内容：绘制区域、选取面或单击对象以重新纹理、重新设计样式、雕刻或交换它。",
-      "summary_zh": "Blender 的免费 AI 仅编辑您选择的内容：绘制区域、选取面或单击对象以重新纹理、重新设计样式、雕刻或交换它。"
     },
     {
       "id": "ca68d064fc53",
