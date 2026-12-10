@@ -1,8 +1,77 @@
 {
-  "version": 40,
-  "updatedAt": "2026-12-11T00:17:24+08:00",
-  "fingerprint": "349050ab8fea0a413d7719aa79ec0805af827e5b72f29308c64dc72cd29c1b2a",
+  "version": 41,
+  "updatedAt": "2026-12-11T01:55:55+08:00",
+  "fingerprint": "64b35ac851427f7047a2a5d992d467f91c9650b6431c244815c508eacfe4e470",
   "items": [
+    {
+      "id": "6a323f9eb3f4",
+      "title": "[NQ] netcup eos 16C/64G/100G",
+      "url": "https://www.nodeseek.com/post-1120771-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796925219,
+      "fetched_at": 1796925307,
+      "summary": "netcup还是有钱，让兄弟们免费用💻基本信息🎬IP质量🌐网络质量📍回程路由NodeQuality链接",
+      "zh_fail_at": 1796925307
+    },
+    {
+      "id": "73cd9108430f",
+      "title": "Career Visibility Report by Trove",
+      "url": "https://www.producthunt.com/products/career-visibility-report-by-trove",
+      "source": "Product Hunt",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796924019,
+      "fetched_at": 1796925307,
+      "summary": "See what AI tells people about you for free",
+      "summary_zh": "免费查看人工智能如何告诉人们有关您的信息",
+      "title_zh": "Career Visibility Report by Trove：免费查看人工智能如何告诉人们有关您的信息"
+    },
+    {
+      "id": "007bb2d2009b",
+      "title": "camelRun by camelAI",
+      "url": "https://www.producthunt.com/products/camelai",
+      "source": "Product Hunt",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796923778,
+      "fetched_at": 1796893639,
+      "summary": "Spin up reliable AI agents fast. Any model. $0 when idle.",
+      "title_zh": "camelRun by camelAI：快速启动可靠的人工智能代理。任何型号。闲置时 0 美元。",
+      "summary_zh": "快速启动可靠的人工智能代理。任何型号。闲置时 0 美元。"
+    },
+    {
+      "id": "25ad60ec6e82",
+      "title": "A Real Website, Not a Benchmark: Claude Opus at $3.65 vs. Local Qwen at $0 in API Costs",
+      "url": "https://dev.to/karelbecerra/a-real-website-not-a-benchmark-claude-opus-at-365-vs-local-qwen-at-0-in-api-costs-5a4l",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796922775,
+      "fetched_at": 1796925307,
+      "summary": "LinkedIn I asked Claude Opus and my local Qwen to build the same website. Here's what I got. In Part 1 , I ran an 80B coding model on my own",
+      "summary_zh": "LinkedIn 我要求 Claude Opus 和我当地的 Qwen 建立同一个网站。这就是我得到的。在第 1 部分中，我自己运行了一个 80B 编码模型",
+      "title_zh": "真实的网站，而不是基准：Claude Opus 的 API 成本为 3.65 美元，而本地 Qwen 的 API 成本为 0 美元"
+    },
+    {
+      "id": "030e357b45cc",
+      "title": "8,478 new MCP servers landed this week — only 1,961 answer a live check",
+      "url": "https://dev.to/serverdex/8478-new-mcp-servers-landed-this-week-only-1961-answer-a-live-check-2khb",
+      "source": "Dev.to",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796922592,
+      "fetched_at": 1796925307,
+      "summary": "Bottom line: The MCP registry added 8,478 servers in the last 7 days — but a credential-free live check reaches only 1,961 of them (23.1%) ,",
+      "summary_zh": "底线：MCP 注册中心在过去 7 天内添加了 8,478 台服务器，但无凭证实时检查仅覆盖其中 1,961 台 (23.1%)，",
+      "title_zh": "本周有 8,478 台新 MCP 服务器登陆 — 只有 1,961 台回复实时检查"
+    },
     {
       "id": "813e5d87e80f",
       "title": "2026年了 还有六毛一小时的网吧？",
@@ -43,34 +112,6 @@
       "title_zh": "四个编码特工是一群人，所以我建造了提里奥。它是免费的"
     },
     {
-      "id": "007bb2d2009b",
-      "title": "camelRun by camelAI",
-      "url": "https://www.producthunt.com/products/camelai",
-      "source": "Product Hunt",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796918350,
-      "fetched_at": 1796893639,
-      "summary": "Spin up reliable AI agents fast. Any model. $0 when idle.",
-      "title_zh": "camelRun by camelAI：快速启动可靠的人工智能代理。任何型号。闲置时 0 美元。",
-      "summary_zh": "快速启动可靠的人工智能代理。任何型号。闲置时 0 美元。"
-    },
-    {
-      "id": "ae2056c1585d",
-      "title": "18,946 image transformations against a 5,000 free quota — so I wrote a 30-line loader for my movie site's posters",
-      "url": "https://dev.to/krish_verma_77e28d3fd63ca/18946-image-transformations-against-a-5000-free-quota-so-i-wrote-a-30-line-loader-for-my-movie-3o5",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796918024,
-      "fetched_at": 1796919385,
-      "summary": "18,946 image transformations against a 5,000 free quota — so I wrote a 30-line loader for my movie site's posters CineHindi, the Hindi-first",
-      "summary_zh": "针对 5,000 个免费配额进行 18,946 次图像转换 — 因此我为我的电影网站海报 CineHindi（印地语第一）编写了一个 30 行加载程序",
-      "title_zh": "针对 5,000 个免费配额进行 18,946 次图像转换 — 因此我为我的电影网站的海报编写了一个 30 行加载程序"
-    },
-    {
       "id": "c0cb69454c2b",
       "title": "免费服务清单更新：No more monitoring tools",
       "url": "https://github.com/ripienaar/free-for-dev/commit/90a8de3245d5aad16481b3738378441c58693382",
@@ -81,22 +122,8 @@
       "ts": 1796917046,
       "fetched_at": 1796919385,
       "summary": "No more monitoring tools Signed-off-by: R.I.Pienaar <rip@devco.net>",
-      "summary_zh": "不再有监控工具 签署人：R.I.Pienaar",
-      "title_zh": "免费服务清单更新：No more monitoring tools"
-    },
-    {
-      "id": "4dad432b6fc5",
-      "title": "CogVideoX: Free Open-Source AI Video Generator — Full Guide (Browser Demo, Colab, Local)",
-      "url": "https://dev.to/haroonch_rashid_72f1d7e31/cogvideox-free-open-source-ai-video-generator-full-guide-browser-demo-colab-local-107j",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796916968,
-      "fetched_at": 1796919385,
-      "summary": "CogVideoX is a free, open-source AI video generator from Zhipu AI that turns text prompts — and still images — into short video clips. There",
-      "summary_zh": "CogVideoX 是智普 AI 推出的一款免费开源 AI 视频生成器，可将文本提示和静态图像转换为短视频剪辑。那里",
-      "title_zh": "CogVideoX：免费开源 AI 视频生成器 — 完整指南（浏览器演示、Colab、本地）"
+      "title_zh": "免费服务清单更新：No more monitoring tools",
+      "summary_zh": "不再有监控工具 签署人：R.I.Pienaar"
     },
     {
       "id": "c56c16a06a65",
@@ -178,20 +205,6 @@
       "summary_zh": "更新 Forminit 的免费计划详细信息将每月提交限制从 100 更新为 250，并提及 AI 分类、表单分析、条件"
     },
     {
-      "id": "a70508ac5ca8",
-      "title": "Slatebox",
-      "url": "https://www.producthunt.com/products/slatebox",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796905454,
-      "fetched_at": 1796919385,
-      "summary": "Free, open-source Miro alternative for teams and agents",
-      "summary_zh": "为团队和代理提供免费、开源的 Miro 替代品",
-      "title_zh": "Slatebox：为团队和代理提供免费、开源的 Miro 替代品"
-    },
-    {
       "id": "32172e3860c5",
       "title": "免费服务清单更新：Add LogFunnel to Monitoring",
       "url": "https://github.com/ripienaar/free-for-dev/commit/8dbc2df93d744c3853f0b5ccf8aa75cfe2ec4546",
@@ -202,7 +215,8 @@
       "ts": 1796904500,
       "fetched_at": 1796919385,
       "summary": "Add LogFunnel to Monitoring",
-      "title_zh": "免费服务清单更新：Add LogFunnel to Monitoring"
+      "title_zh": "免费服务清单更新：Add LogFunnel to Monitoring",
+      "summary_zh": "Add LogFunnel to Monitoring"
     },
     {
       "id": "5047f01a23de",
