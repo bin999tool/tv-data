@@ -1,8 +1,72 @@
 {
-  "version": 36,
-  "updatedAt": "2026-12-10T17:08:34+08:00",
-  "fingerprint": "c72224b85c31f4c50c724804076180f4d0a73da736f67e4708a909bc02495e74",
+  "version": 37,
+  "updatedAt": "2026-12-10T18:51:37+08:00",
+  "fingerprint": "44afdee98bd673ad00022abac8048a9dc867545de80e8bd8aa538632e00df7d5",
   "items": [
+    {
+      "id": "b5d7454e0f49",
+      "title": "买了给双ISP诺联的伪家宽，很不干净啊",
+      "url": "https://www.nodeseek.com/post-1120019-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796899785,
+      "fetched_at": 1796899833,
+      "summary": "注册给telegram都要开会员才能过，换成甲骨文的节点就没问题了。比我线路机还贵10刀，干啥都像是万人骑的节点，如此看来双ISP伪家宽纯智商税啊，还不如甲骨文的免费IP啊。"
+    },
+    {
+      "id": "183edccbce95",
+      "title": "最近出的那种谷歌0元号gpt哪里来的？",
+      "url": "https://www.nodeseek.com/post-1120014-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796899600,
+      "fetched_at": 1796899833,
+      "summary": "半价号我知道，但是我没听说过那里弄那种谷歌0元号还有就是半价资格号咋来的？兄弟们有懂的吗"
+    },
+    {
+      "id": "73675ed7b4cf",
+      "title": "I built a bait-file antivirus for Windows that freezes info-stealers in about a second",
+      "url": "https://dev.to/socialtommy/i-built-a-bait-file-antivirus-for-windows-that-freezes-info-stealers-in-about-a-second-2fi0",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796899545,
+      "fetched_at": 1796899833,
+      "summary": "Info-stealers are the malware behind most \"my Discord got hacked\" and \"my wallet got drained\" stories. They hide in fake game cheats, cracke",
+      "summary_zh": "信息窃取者是大多数“我的 Discord 被黑客攻击”和“我的钱包被掏空”故事背后的恶意软件。他们隐藏在虚假的游戏作弊中，破解",
+      "title_zh": "我为 Windows 构建了一个诱饵文件防病毒软件，可以在大约一秒钟内冻结信息窃取者"
+    },
+    {
+      "id": "007bb2d2009b",
+      "title": "camelRun by camelAI",
+      "url": "https://www.producthunt.com/products/camelai",
+      "source": "Product Hunt",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796899333,
+      "fetched_at": 1796893639,
+      "summary": "Spin up reliable AI agents fast. Any model. $0 when idle.",
+      "title_zh": "camelRun by camelAI：快速启动可靠的人工智能代理。任何型号。闲置时 0 美元。",
+      "summary_zh": "快速启动可靠的人工智能代理。任何型号。闲置时 0 美元。"
+    },
+    {
+      "id": "ee94d1e4ba60",
+      "title": "做了个纯前端本地跑的 X (Twitter) 2026 年度总结工具",
+      "url": "https://www.v2ex.com/t/1263707",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796896794,
+      "fetched_at": 1796899833,
+      "summary": "作为 10 年+Android 开发，失业好几个月了，在运营 X、做自己的产品，想尝试借助 AI 走出新路 --- 已经 12 月了，26 年要结束了，X 也运营了几个月了。所以想着总结一波，于是借助 AI 搞了一个免费且纯前端运行的 X 总结工具，来总结下这几个月的运行情况。下"
+    },
     {
       "id": "935e3649dec3",
       "title": "[macOS/iOS] 做了个可以带原文例句复习英语单词的 App (送 30 个 PRO 版 免费兑换码)",
@@ -14,20 +78,6 @@
       "ts": 1796892833,
       "fetched_at": 1796893639,
       "summary": "很多人应该都跟我一样，读英文材料的时候，一个词查过好几次，换个地方再碰到，还是得查。 后来发现是查完就把窗口关了。这个词在哪句话里遇到的、当时怎么理解的，什么都没留下。也用了很多背单词的 APP，最后发现该忘的还是忘。 收集生词到自己的生词本可能是不少人的选择，但收集到生词本这个"
-    },
-    {
-      "id": "007bb2d2009b",
-      "title": "camelRun by camelAI",
-      "url": "https://www.producthunt.com/products/camelai",
-      "source": "Product Hunt",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796892713,
-      "fetched_at": 1796893639,
-      "summary": "Spin up reliable AI agents fast. Any model. $0 when idle.",
-      "summary_zh": "快速启动可靠的人工智能代理。任何型号。闲置时 0 美元。",
-      "title_zh": "camelRun by camelAI：快速启动可靠的人工智能代理。任何型号。闲置时 0 美元。"
     },
     {
       "id": "b69b7d3060fe",
@@ -72,6 +122,20 @@
       "summary_zh": "免费查找依赖项中被利用的漏洞"
     },
     {
+      "id": "73cd9108430f",
+      "title": "Career Visibility Report by Trove",
+      "url": "https://www.producthunt.com/products/career-visibility-report-by-trove",
+      "source": "Product Hunt",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796889434,
+      "fetched_at": 1796812262,
+      "summary": "See what AI tells people about you for free",
+      "title_zh": "Career Visibility Report by Trove：免费查看人工智能如何告诉人们有关您的信息",
+      "summary_zh": "免费查看人工智能如何告诉人们有关您的信息"
+    },
+    {
       "id": "eb5ead3d0e79",
       "title": "Show HN: Free MCP server for getting Google Play appdata",
       "url": "https://mcp.andro.io/",
@@ -82,8 +146,8 @@
       "ts": 1796889211,
       "fetched_at": 1796893639,
       "summary": "I've run andro.io an Android apps catalog for years. I exposed it as a public MCP server so you can analyse Google Play from your own agent",
-      "summary_zh": "我多年来一直运行 andro.io 一个 Android 应用程序目录。我将其公开为公共 MCP 服务器，以便您可以从您自己的代理分析 Google Play",
-      "title_zh": "Show HN：用于获取 Google Play 应用程序数据的免费 MCP 服务器"
+      "title_zh": "Show HN：用于获取 Google Play 应用程序数据的免费 MCP 服务器",
+      "summary_zh": "我多年来一直运行 andro.io 一个 Android 应用程序目录。我将其公开为公共 MCP 服务器，以便您可以从您自己的代理分析 Google Play"
     },
     {
       "id": "5fd3dd3b5bc3",
@@ -108,8 +172,8 @@
       "ts": 1796886476,
       "fetched_at": 1796893639,
       "summary": "Hey LET, Liam from Trivox here. We run our own network (AS216078) in Amsterdam, NorthC and Databarn, since 2023. First offer on here, so kee",
-      "summary_zh": "嘿，请让，这里是来自 Trivox 的 Liam。自 2023 年起，我们在阿姆斯特丹、NorthC 和 Databarn 运行我们自己的网络 (AS216078)。这里是第一个报价，所以请关注",
-      "title_zh": "Trivox | AMS AS216078 | 10G Dedis €159.99/月 | KVM €24.99/年 |免费经销商 API | 3x VPS 赠品"
+      "title_zh": "Trivox | AMS AS216078 | 10G Dedis €159.99/月 | KVM €24.99/年 |免费经销商 API | 3x VPS 赠品",
+      "summary_zh": "嘿，请让，这里是来自 Trivox 的 Liam。自 2023 年起，我们在阿姆斯特丹、NorthC 和 Databarn 运行我们自己的网络 (AS216078)。这里是第一个报价，所以请关注"
     },
     {
       "id": "6201acbf8e00",
@@ -149,34 +213,6 @@
       "fetched_at": 1796885745,
       "summary": "",
       "title_zh": "我差点就得到了终生免费的麦当劳"
-    },
-    {
-      "id": "cd88493f4ba7",
-      "title": "Three more tools, three more everyday questions: Kazakh and Kyrgyz filler text, and a Sinhala date that knows its Poya d",
-      "url": "https://dev.to/zaidi617796/three-more-tools-three-more-everyday-questions-kazakh-and-kyrgyz-filler-text-and-a-sinhala-date-3l6f",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796883838,
-      "fetched_at": 1796885745,
-      "summary": "Today's additions take RozKaTool — free, no sign-up, everything runs in your browser — from 139 to 142 free tools. Two more placeholder-text",
-      "summary_zh": "今天添加的内容将 RozKaTool（免费、无需注册、一切都在浏览器中运行）从 139 个免费工具增加到 142 个免费工具。另外两个占位符文本",
-      "title_zh": "另外三个工具，另外三个日常问题：哈萨克语和吉尔吉斯语填充文本，以及知道其 Poya d 的僧伽罗语日期"
-    },
-    {
-      "id": "73cd9108430f",
-      "title": "Career Visibility Report by Trove",
-      "url": "https://www.producthunt.com/products/career-visibility-report-by-trove",
-      "source": "Product Hunt",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796883625,
-      "fetched_at": 1796812262,
-      "summary": "See what AI tells people about you for free",
-      "title_zh": "Career Visibility Report by Trove：免费查看人工智能如何告诉人们有关您的信息",
-      "summary_zh": "免费查看人工智能如何告诉人们有关您的信息"
     },
     {
       "id": "d5a9efbd1309",
@@ -231,18 +267,6 @@
       "summary_zh": "免费 Windows 软件、便携式应用程序、PC 实用程序、游戏工具、AI 桌面应用程序和自动化工具。发现有用的 EXE 下载。"
     },
     {
-      "id": "dc12ae954920",
-      "title": "QQ 音乐简洁版复活了",
-      "url": "https://www.v2ex.com/t/1263578",
-      "source": "V2EX",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796874699,
-      "fetched_at": 1796879286,
-      "summary": "好像更好看了，实际用下来还行，点进去就放歌，没给我要会员，也没有一点广告（个人页面有会员提示横幅） 应用宝: https://sj.qq.com/appdetail/com.tencent.freemusic [![https://cdn.life/img/qq-music-li"
-    },
-    {
       "id": "c8858f25e55a",
       "title": "Locked to Cloudflare's IPs? So Is Every Attacker with a Free Account",
       "url": "https://profero.io/blog/cloudflare-workers-waf-bypass",
@@ -266,30 +290,6 @@
       "ts": 1796872553,
       "fetched_at": 1796872621,
       "summary": "RT，有意的佬请标明到期时间"
-    },
-    {
-      "id": "5a4fa13daff6",
-      "title": "115的免费空间你们都去领了吗？",
-      "url": "https://www.nodeseek.com/post-1118994-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796872539,
-      "fetched_at": 1796872621,
-      "summary": "RT，力度很大啊，我领了81TB"
-    },
-    {
-      "id": "a55020eee92e",
-      "title": "大家平时手机端都用什么刷 NodeSeek？",
-      "url": "https://www.nodeseek.com/post-1118989-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796872434,
-      "fetched_at": 1796872621,
-      "summary": "最近想在手机上刷NS，发现iOS商店里的客户端要2刀。想问问大家平时都是直接用浏览器，还是有其他第三方客户端？有没有类似L站那种免费又好用的iOS客户端，求推荐。"
     },
     {
       "id": "a2758c06cf00",
@@ -765,18 +765,18 @@
       "summary_zh": "小型原生 macOS Swift AI 会议助手和免费的 Cluely 替代方案 — 接近人类的本地实时双语翻译、GPU 转录"
     },
     {
-      "id": "ca68d064fc53",
-      "title": "tadshino/free-model-rotation-skill-for-ai-agents：Agent skill for free-LLM operations — ① Monthly survey catches new free",
-      "url": "https://github.com/tadshino/free-model-rotation-skill-for-ai-agents",
+      "id": "9fde099125c3",
+      "title": "onuncapca1973/patchmind-free-api-for-blender：Free AI for Blender that edits only what you select: draw a region, pick fa",
+      "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
       "source": "GitHub",
       "category": "AI额度与工具",
       "price": "免费",
       "expiry": "",
-      "ts": 1796549739,
-      "fetched_at": 1796812262,
-      "summary": "Agent skill for free-LLM operations — ① Monthly survey catches new free models, tier changes & shutdowns from primary sources · ② Pinned usa",
-      "title_zh": "tadshino/free-model-rotation-skill-for-ai-agents：免费法学硕士业务的代理技能 — ① 每月调查从主要来源捕获新的免费模型、等级变更和关闭 · ② 固定美国",
-      "summary_zh": "免费法学硕士业务的代理技能 — ① 每月调查从主要来源捕获新的免费模型、等级变更和关闭 · ② 固定美国"
+      "ts": 1796642212,
+      "fetched_at": 1796899833,
+      "summary": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it.",
+      "title_zh": "onuncapca1973/patchmind-free-api-for-blender：适用于 Blender 的免费 AI 仅编辑您选择的内容：绘制区域、选取面或单击对象以重新纹理、重新设计样式、雕刻或交换它。",
+      "summary_zh": "适用于 Blender 的免费 AI 仅编辑您选择的内容：绘制区域、选取面或单击对象以重新纹理、重新设计样式、雕刻或交换它。"
     }
   ]
 }
