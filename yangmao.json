@@ -1,8 +1,116 @@
 {
-  "version": 35,
-  "updatedAt": "2026-12-10T14:56:17+08:00",
-  "fingerprint": "157673a1fa8584fa65c7c3390f1e7905b64aee90893fbfc41b86f1c88f8500ef",
+  "version": 36,
+  "updatedAt": "2026-12-10T17:08:34+08:00",
+  "fingerprint": "c72224b85c31f4c50c724804076180f4d0a73da736f67e4708a909bc02495e74",
   "items": [
+    {
+      "id": "935e3649dec3",
+      "title": "[macOS/iOS] 做了个可以带原文例句复习英语单词的 App (送 30 个 PRO 版 免费兑换码)",
+      "url": "https://www.v2ex.com/t/1263679",
+      "source": "V2EX",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796892833,
+      "fetched_at": 1796893639,
+      "summary": "很多人应该都跟我一样，读英文材料的时候，一个词查过好几次，换个地方再碰到，还是得查。 后来发现是查完就把窗口关了。这个词在哪句话里遇到的、当时怎么理解的，什么都没留下。也用了很多背单词的 APP，最后发现该忘的还是忘。 收集生词到自己的生词本可能是不少人的选择，但收集到生词本这个"
+    },
+    {
+      "id": "007bb2d2009b",
+      "title": "camelRun by camelAI",
+      "url": "https://www.producthunt.com/products/camelai",
+      "source": "Product Hunt",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796892713,
+      "fetched_at": 1796893639,
+      "summary": "Spin up reliable AI agents fast. Any model. $0 when idle.",
+      "summary_zh": "快速启动可靠的人工智能代理。任何型号。闲置时 0 美元。",
+      "title_zh": "camelRun by camelAI：快速启动可靠的人工智能代理。任何型号。闲置时 0 美元。"
+    },
+    {
+      "id": "b69b7d3060fe",
+      "title": "Building an Open-Source 16.7M-Block 3D Voxel Browser MMO with C++20/WASM, React Three Fiber, and Go",
+      "url": "https://dev.to/metacubegames/building-an-open-source-167m-block-3d-voxel-browser-mmo-with-c20wasm-react-three-fiber-and-go-216e",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796892369,
+      "fetched_at": 1796893639,
+      "summary": "We open-sourced Metacube: Quantum Resistance under the MIT license. It is a free-to-play, massively multiplayer 3D voxel browser MMO built b",
+      "summary_zh": "我们在 MIT 许可下开源了 Metacube：量子电阻。它是一款免费的大型多人 3D 体素浏览器 MMO，由",
+      "title_zh": "使用 C++20/WASM、React Three Fiber 和 Go 构建开源 16.7M 块 3D 体素浏览器 MMO"
+    },
+    {
+      "id": "a0de221f21f8",
+      "title": "Turning devpack's image compressor into a 4 KB open-source library",
+      "url": "https://dev.to/madhushankarox/turning-devpacks-image-compressor-into-a-4-kb-open-source-library-11cc",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796891525,
+      "fetched_at": 1796893639,
+      "summary": "devpack is a set of free tools that run in the browser. The Image Compressor has been there since October 25: drop in a batch of photos, pic",
+      "summary_zh": "devpack 是一组在浏览器中运行的免费工具。图像压缩器自 10 月 25 日起就已存在：放入一批照片、pic",
+      "title_zh": "将 devpack 的图像压缩器变成 4 KB 的开源库"
+    },
+    {
+      "id": "c5b642372236",
+      "title": "Fencer Intel",
+      "url": "https://www.producthunt.com/products/fencer-intel",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796890443,
+      "fetched_at": 1796812262,
+      "summary": "Find exploited vulnerabilities in your dependencies, free",
+      "title_zh": "Fencer Intel：免费查找依赖项中被利用的漏洞",
+      "summary_zh": "免费查找依赖项中被利用的漏洞"
+    },
+    {
+      "id": "eb5ead3d0e79",
+      "title": "Show HN: Free MCP server for getting Google Play appdata",
+      "url": "https://mcp.andro.io/",
+      "source": "Hacker News",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796889211,
+      "fetched_at": 1796893639,
+      "summary": "I've run andro.io an Android apps catalog for years. I exposed it as a public MCP server so you can analyse Google Play from your own agent",
+      "summary_zh": "我多年来一直运行 andro.io 一个 Android 应用程序目录。我将其公开为公共 MCP 服务器，以便您可以从您自己的代理分析 Google Play",
+      "title_zh": "Show HN：用于获取 Google Play 应用程序数据的免费 MCP 服务器"
+    },
+    {
+      "id": "5fd3dd3b5bc3",
+      "title": "[送 50 个 1 年 Pro 会员福利码] 做了个叫「YCBA 课代表」的微信小程序：整理录音课件 + 微信 AI 抽背",
+      "url": "https://www.v2ex.com/t/1263649",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "",
+      "expiry": "",
+      "ts": 1796887900,
+      "fetched_at": 1796893639,
+      "summary": "大家好，我是这个小程序的个人开发者。 平时经常遇到一个困扰：网课录音、会议记录、各种 PDF/PPTX 课件，当时觉得很有用，存进微信后过几天就再也想不起来翻了。因为我自己有把资料拆成卡片、反复抽背的习惯，市面上很多笔记工具又做得太重，所以干脆顺手做了个微信小程序 **「YCBA"
+    },
+    {
+      "id": "f2a9f7b5781c",
+      "title": "Trivox | AMS AS216078 | 10G Dedis €159.99/mo | KVM €24.99/yr | Free Reseller API | 3x VPS Giveaway",
+      "url": "https://lowendtalk.com/discussion/224815/trivox-ams-as216078-10g-dedis-159-99-mo-kvm-24-99-yr-free-reseller-api-3x-vps-giveaway",
+      "source": "LowEndTalk",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796886476,
+      "fetched_at": 1796893639,
+      "summary": "Hey LET, Liam from Trivox here. We run our own network (AS216078) in Amsterdam, NorthC and Databarn, since 2023. First offer on here, so kee",
+      "summary_zh": "嘿，请让，这里是来自 Trivox 的 Liam。自 2023 年起，我们在阿姆斯特丹、NorthC 和 Databarn 运行我们自己的网络 (AS216078)。这里是第一个报价，所以请关注",
+      "title_zh": "Trivox | AMS AS216078 | 10G Dedis €159.99/月 | KVM €24.99/年 |免费经销商 API | 3x VPS 赠品"
+    },
     {
       "id": "6201acbf8e00",
       "title": "新加坡版WorkBuddy免费用 Claude Opus 5.5/6.2Astra",
@@ -14,20 +122,6 @@
       "ts": 1796885498,
       "fetched_at": 1796885745,
       "summary": "实测登录送4000积分，每日免费1000积分签到加对话可获得300积分，100积分等于1美元来领鸡蛋啦"
-    },
-    {
-      "id": "c5b642372236",
-      "title": "Fencer Intel",
-      "url": "https://www.producthunt.com/products/fencer-intel",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796885342,
-      "fetched_at": 1796812262,
-      "summary": "Find exploited vulnerabilities in your dependencies, free",
-      "title_zh": "Fencer Intel：免费查找依赖项中被利用的漏洞",
-      "summary_zh": "免费查找依赖项中被利用的漏洞"
     },
     {
       "id": "ac6605841a81",
@@ -85,20 +179,6 @@
       "summary_zh": "免费查看人工智能如何告诉人们有关您的信息"
     },
     {
-      "id": "a70508ac5ca8",
-      "title": "Slatebox",
-      "url": "https://www.producthunt.com/products/slatebox",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796883614,
-      "fetched_at": 1796885745,
-      "summary": "Free, open-source Miro alternative for teams and agents",
-      "summary_zh": "为团队和代理提供免费、开源的 Miro 替代方案",
-      "title_zh": "Slatebox：为团队和代理提供免费、开源的 Miro 替代方案"
-    },
-    {
       "id": "d5a9efbd1309",
       "title": "这个月才 10 号用了 4 张重置卡了，额度还是不够用。Tibo 赶紧重置吧。",
       "url": "https://www.v2ex.com/t/1263603",
@@ -121,36 +201,8 @@
       "ts": 1796880744,
       "fetched_at": 1796885745,
       "summary": "Hello LET! Missed our Black Friday specials? We're bringing them back for another round, and this time we're throwing in DOUBLE NVMe storage",
-      "summary_zh": "你好，让！错过了我们的黑色星期五特价吗？我们将把它们带回来进行另一轮，这一次我们将投入双 NVMe 存储",
-      "title_zh": "[黑色星期五闪购回归] EnderHost |纽约 KVM VPS 低至 30.60 美元/年 |双 NVMe |免费边界网关协议"
-    },
-    {
-      "id": "8c774d4d439e",
-      "title": "Stop Paying for PDF Tools: Self-Host Stirling-PDF with Docker in 10 Minutes",
-      "url": "https://dev.to/ylemoncoder/stop-paying-for-pdf-tools-self-host-stirling-pdf-with-docker-in-10-minutes-2825",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796880415,
-      "fetched_at": 1796885745,
-      "summary": "Every month, millions of people upload contracts, invoices, and ID scans to random \"free PDF tool\" websites — and pay a subscription on top",
-      "summary_zh": "每个月，数百万人将合同、发票和身份证扫描件上传到随机的“免费 PDF 工具”网站，并在上面支付订阅费用",
-      "title_zh": "不再为 PDF 工具付费：10 分钟内使用 Docker 自托管 Stirling-PDF"
-    },
-    {
-      "id": "7fe702faf933",
-      "title": "ngrok's Free Plan Keeps Shrinking — 7 Free Alternatives Worth Using in 2026",
-      "url": "https://dev.to/hoangtuvungcao/ngroks-free-plan-keeps-shrinking-7-free-alternatives-worth-using-in-2026-27op",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796876254,
-      "fetched_at": 1796879286,
-      "summary": "ngrok used to be the default choice for putting localhost on the Internet. But its free plan has been squeezed hard: only 1 GB of data trans",
-      "summary_zh": "ngrok 曾经是将 localhost 放到 Internet 上的默认选择。但其免费套餐却受到了严峻的挤压：只有1GB的数据传输量",
-      "title_zh": "ngrok 的免费计划不断缩减——2026 年值得使用的 7 个免费替代方案"
+      "title_zh": "[黑色星期五闪购回归] EnderHost |纽约 KVM VPS 低至 30.60 美元/年 |双 NVMe |免费边界网关协议",
+      "summary_zh": "你好，让！错过了我们的黑色星期五特价吗？我们将把它们带回来进行另一轮，这一次我们将投入双 NVMe 存储"
     },
     {
       "id": "5f9b1a6a3b37",
@@ -465,20 +517,6 @@
       "title_zh": "用于无曲面细分位移光线追踪的回归多重 mipmap"
     },
     {
-      "id": "9ea96bb0d2ac",
-      "title": "Show HN: Design Tattoo Stencil – Free AI Stencil Maker and Tiled Print",
-      "url": "https://designtattoostencil.com/",
-      "source": "Hacker News",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796830196,
-      "fetched_at": 1796834447,
-      "summary": "Design a tattoo stencil from any photo or text prompt in seconds. Mirror, preview in Spirit purple, scale in cm or inches, and print 1:1 til",
-      "title_zh": "Show HN：设计纹身模板 – 免费 AI 模板制作器和平铺打印",
-      "summary_zh": "在几秒钟内根据任何照片或文字提示设计纹身模板。镜子，以 Spirit Purple 预览，以厘米或英寸为单位缩放，并按 1:1 打印直到"
-    },
-    {
       "id": "f9f30098e3a7",
       "title": "Proofs for free",
       "url": "https://elm-lang.org/news/proofs-for-free",
@@ -725,20 +763,6 @@
       "summary": "Tiny native macOS Swift AI meeting assistant & free Cluely alternative — near-human local real-time bilingual translation, GPU transcription",
       "title_zh": "Zonghang-FU/Meeting-Me：小型原生 macOS Swift AI 会议助手和免费的 Cluely 替代方案 — 接近人类的本地实时双语翻译、GPU 转录",
       "summary_zh": "小型原生 macOS Swift AI 会议助手和免费的 Cluely 替代方案 — 接近人类的本地实时双语翻译、GPU 转录"
-    },
-    {
-      "id": "e1a95767bbe8",
-      "title": "Free ISP IPv6 Proxy (Testing / Feedback) - IPYE.com",
-      "url": "https://lowendtalk.com/discussion/224699/free-isp-ipv6-proxy-testing-feedback-ipye-com",
-      "source": "LowEndTalk",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796673577,
-      "fetched_at": 1796808245,
-      "summary": "Hi, Running a quick test on IPYE.com with free ISP IPv6 proxies for up to a month (or until the test ends). Mainly doing this to stress-test",
-      "title_zh": "免费 ISP IPv6 代理（测试/征集反馈）- IPYE.com",
-      "summary_zh": "IPYE.com 正在测试免费 ISP IPv6 代理，最长可用一个月（或至测试结束），主要用于压力测试…"
     },
     {
       "id": "ca68d064fc53",
