@@ -1,8 +1,112 @@
 {
-  "version": 44,
-  "updatedAt": "2026-12-11T06:02:49+08:00",
-  "fingerprint": "2ac4ed4353237e96a577fbfe1eb1e86ab687763e1a97b79388b900cfbb08074a",
+  "version": 45,
+  "updatedAt": "2026-12-11T07:22:03+08:00",
+  "fingerprint": "db7631870bfb74d75e84c3c16d0c3ead4bb2e433f23fff2909426809d73a3713",
   "items": [
+    {
+      "id": "fcc323ca611d",
+      "title": "Muse Ember 真好用，和肥鱼差不多价钱性能好像更好",
+      "url": "https://www.nodeseek.com/post-1120867-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796944802,
+      "fetched_at": 1796944869,
+      "summary": "经过opencodego免费额度用的，连续找到好几次肥鱼找不到的bug，甚至gpt6.2astra也没翻出来。6.2astra感觉很拉，开到ultra还是啥都没翻出来。甚至有一次它放行了，代码直接粘贴到qwen4网页端找到快20个问题"
+    },
+    {
+      "id": "7a178e7fff5c",
+      "title": "【Netcup EOS 图文教程】从零开机、绑定独立公网IP、配置ACL及ROOT远程登录",
+      "url": "https://www.nodeseek.com/post-1120855-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796943622,
+      "fetched_at": 1796944869,
+      "summary": "上一篇帖子介绍了NetcupEOSFriends&Family免费活动、200欧元额度及20核64GB资源配额。这篇主要分享具体开机流程，以及如何配置独立公网IP、ACL防火墙和ROOT远程登录。EOS和传统NetcupVPS的管理方式有些区别，创建机器后并不会直接拥有独立公网I"
+    },
+    {
+      "id": "007bb2d2009b",
+      "title": "camelRun by camelAI",
+      "url": "https://www.producthunt.com/products/camelai",
+      "source": "Product Hunt",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796943492,
+      "fetched_at": 1796893639,
+      "summary": "Spin up reliable AI agents fast. Any model. $0 when idle.",
+      "title_zh": "camelRun by camelAI：快速启动可靠的人工智能代理。任何型号。闲置时 0 美元。",
+      "summary_zh": "快速启动可靠的人工智能代理。任何型号。闲置时 0 美元。"
+    },
+    {
+      "id": "c5b642372236",
+      "title": "Fencer Intel",
+      "url": "https://www.producthunt.com/products/fencer-intel",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796943393,
+      "fetched_at": 1796812262,
+      "summary": "Find exploited vulnerabilities in your dependencies, free",
+      "title_zh": "Fencer Intel：免费查找依赖项中被利用的漏洞",
+      "summary_zh": "免费查找依赖项中被利用的漏洞"
+    },
+    {
+      "id": "2b3319cc1bda",
+      "title": "4h16g 100g免费机，Netcup 新云平台EOS",
+      "url": "https://www.nodeseek.com/post-1120850-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796942258,
+      "fetched_at": 1796944869,
+      "summary": "开了四台💻基本信息🎬IP质量🌐网络质量📍回程路由NodeQuality链接"
+    },
+    {
+      "id": "5d6db48456db",
+      "title": "免费机，Netcup 新云平台 EOS，每月200欧额度，一直免费到正式阶段",
+      "url": "https://www.nodeseek.com/post-1120849-1",
+      "source": "NodeSeek",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796941990,
+      "fetched_at": 1796944869,
+      "summary": "实测开了四台4h16g100g(NQhttps://www.nodeseek.com/post-1120850-1)Netcup新云平台EOS正式开启Friends&Family（亲友测试）阶段，目前所有Netcup用户均可通过CCP注册并立即使用。本人已经成功开出4台机器，整理"
+    },
+    {
+      "id": "4f03c397798a",
+      "title": "Navigating On-Device Android Agents, Tokenizer-Free Transformers, and Hidden Misalignment Triggers",
+      "url": "https://dev.to/githubopensource/navigating-on-device-android-agents-tokenizer-free-transformers-and-hidden-misalignment-triggers-5anb",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796941436,
+      "fetched_at": 1796944869,
+      "summary": "TL;DR Microsoft drops the MIT-licensed Sico-GUI-0.8B for on-device Android navigation, Anthropic surfaces hidden pretraining misalignment tr",
+      "summary_zh": "TL;DR Microsoft 放弃了 MIT 许可的 Sico-GUI-0.8B，用于设备上的 Android 导航、Anthropic 表面隐藏的预训练错位 tr",
+      "title_zh": "导航设备上的 Android 代理、无标记器转换器和隐藏的错位触发器"
+    },
+    {
+      "id": "117dcafdd381",
+      "title": "Show HN: Detour – Free open-source SSH/SFTP client for Teams",
+      "url": "https://detourssh.com/",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796940338,
+      "fetched_at": 1796944869,
+      "summary": "Hi everyone! My team and I were building some projects that require constant use of several hosts and everyone needs to have access to them,",
+      "summary_zh": "大家好！我和我的团队正在构建一些需要不断使用多个主机的项目，并且每个人都需要访问它们，",
+      "title_zh": "Show HN：Detour – 适用于 Teams 的免费开源 SSH/SFTP 客户端"
+    },
     {
       "id": "766c6a6a75a4",
       "title": "Muse Invite Code BSGGV4: Get 1 Billion Free Tokens",
@@ -45,48 +149,6 @@
       "title_zh": "Miomoto – 免费视频编辑器和 CapCut 替代方案，具有 AI 和动态图形功能"
     },
     {
-      "id": "ab0455c3ddc7",
-      "title": "Minions gives Codex and Claude Code a worker for CI log triage",
-      "url": "https://dev.to/seddik_trk_c02000be21dba1/minions-gives-codex-and-claude-code-a-worker-for-ci-log-triage-254m",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796934093,
-      "fetched_at": 1796935409,
-      "summary": "A CI job can print several errors before the stage you care about. Minions lets Codex or Claude Code hand that log to a configured free host",
-      "summary_zh": "CI 作业可以在您关心的阶段之前打印多个错误。 Minions 让 Codex 或 Claude Code 将日志交给已配置的免费主机",
-      "title_zh": "Minions 为 Codex 和 Claude Code 提供了一个用于 CI 日志分类的工作人员"
-    },
-    {
-      "id": "007bb2d2009b",
-      "title": "camelRun by camelAI",
-      "url": "https://www.producthunt.com/products/camelai",
-      "source": "Product Hunt",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796933335,
-      "fetched_at": 1796893639,
-      "summary": "Spin up reliable AI agents fast. Any model. $0 when idle.",
-      "title_zh": "camelRun by camelAI：快速启动可靠的人工智能代理。任何型号。闲置时 0 美元。",
-      "summary_zh": "快速启动可靠的人工智能代理。任何型号。闲置时 0 美元。"
-    },
-    {
-      "id": "c5b642372236",
-      "title": "Fencer Intel",
-      "url": "https://www.producthunt.com/products/fencer-intel",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796931275,
-      "fetched_at": 1796812262,
-      "summary": "Find exploited vulnerabilities in your dependencies, free",
-      "title_zh": "Fencer Intel：免费查找依赖项中被利用的漏洞",
-      "summary_zh": "免费查找依赖项中被利用的漏洞"
-    },
-    {
       "id": "2110660c7589",
       "title": "【车找人】大妈美西Pro用不完啊",
       "url": "https://www.nodeseek.com/post-1120804-1",
@@ -122,8 +184,8 @@
       "ts": 1796927305,
       "fetched_at": 1796939990,
       "summary": "Free, open-source Miro alternative for teams and agents",
-      "summary_zh": "为团队和代理提供免费、开源的 Miro 替代方案",
-      "title_zh": "Slatebox：为团队和代理提供免费、开源的 Miro 替代方案"
+      "title_zh": "Slatebox：为团队和代理提供免费、开源的 Miro 替代方案",
+      "summary_zh": "为团队和代理提供免费、开源的 Miro 替代方案"
     },
     {
       "id": "1d935bda06a9",
@@ -162,19 +224,7 @@
       "ts": 1796925219,
       "fetched_at": 1796925307,
       "summary": "netcup还是有钱，让兄弟们免费用💻基本信息🎬IP质量🌐网络质量📍回程路由NodeQuality链接",
-      "zh_fail_at": 1796935409
-    },
-    {
-      "id": "813e5d87e80f",
-      "title": "2026年了 还有六毛一小时的网吧？",
-      "url": "https://www.nodeseek.com/post-1120644-1",
-      "source": "NodeSeek",
-      "category": "GPU算力",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796919221,
-      "fetched_at": 1796919385,
-      "summary": "坐标：山东济宁引领网咖免费洗澡免费洗衣服？？？价格六毛一小时2060显卡一块五一小时3070显卡单人包间4块钱一小时5070显卡这尼玛太离谱了慈善呢？"
+      "zh_fail_at": 1796944869
     },
     {
       "id": "0ae361925c65",
@@ -323,30 +373,6 @@
       "summary": "Hello LET Community! 👋 We're back with our regular Budget VPS Sale! We know many of you have probably secured some great deals during Black",
       "title_zh": "NolimitHost 预算促销│优惠 12.99 欧元/年起！ | NVMe KVM VPS |免费赠品 |德国、荷兰、中国",
       "summary_zh": "你好，让社区！ 👋 我们又推出常规预算 VPS 促销活动了！我们知道你们中的许多人可能在黑色期间获得了一些超值优惠"
-    },
-    {
-      "id": "b5d7454e0f49",
-      "title": "买了给双ISP诺联的伪家宽，很不干净啊",
-      "url": "https://www.nodeseek.com/post-1120019-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796899785,
-      "fetched_at": 1796899833,
-      "summary": "注册给telegram都要开会员才能过，换成甲骨文的节点就没问题了。比我线路机还贵10刀，干啥都像是万人骑的节点，如此看来双ISP伪家宽纯智商税啊，还不如甲骨文的免费IP啊。"
-    },
-    {
-      "id": "183edccbce95",
-      "title": "最近出的那种谷歌0元号gpt哪里来的？",
-      "url": "https://www.nodeseek.com/post-1120014-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796899600,
-      "fetched_at": 1796899833,
-      "summary": "半价号我知道，但是我没听说过那里弄那种谷歌0元号还有就是半价资格号咋来的？兄弟们有懂的吗"
     },
     {
       "id": "ee94d1e4ba60",
@@ -556,19 +582,6 @@
       "summary": "tldr: i host an instance at https://cobalt.cloudwaddie.com Hi HN, Since the official Cobalt instance (cobalt.tools) dropped YouTube and seve",
       "title_zh": "免费的 Cobalt 实例",
       "summary_zh": "tldr：我在 https://cobalt.cloudwaddie.com 托管一个实例，HN 您好，由于官方 Cobalt 实例 (cobalt.tools) 放弃了 YouTube 和 seve"
-    },
-    {
-      "id": "f320ff0c7020",
-      "title": "BaitGuard: Open-source bait-file antivirus for Windows that freezes info-stealer",
-      "url": "https://github.com/socialtommy/BaitGuard",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796855781,
-      "fetched_at": 1796856649,
-      "summary": "",
-      "title_zh": "BaitGuard：适用于 Windows 的开源诱饵文件防病毒软件，可冻结信息窃取者"
     },
     {
       "id": "1a4648198eaf",
