@@ -1,8 +1,77 @@
 {
-  "version": 42,
-  "updatedAt": "2026-12-11T03:11:57+08:00",
-  "fingerprint": "988d63ee944c0fb98a28381957c77d14098feb30ef88992a37e33486af7b98a3",
+  "version": 43,
+  "updatedAt": "2026-12-11T04:44:16+08:00",
+  "fingerprint": "ab4968d90b27d6ffdc440e7e9aea0dca2ca56c2dda56fbce89cdea9a7a92aa6c",
   "items": [
+    {
+      "id": "8777fbab3f2d",
+      "title": "Miomoto – Free video editor and CapCut alternative with AI and motion graphics",
+      "url": "https://usemoto.app/",
+      "source": "Hacker News",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796934787,
+      "fetched_at": 1796935409,
+      "summary": "",
+      "title_zh": "Miomoto – 免费视频编辑器和 CapCut 替代方案，具有 AI 和动态图形功能"
+    },
+    {
+      "id": "ab0455c3ddc7",
+      "title": "Minions gives Codex and Claude Code a worker for CI log triage",
+      "url": "https://dev.to/seddik_trk_c02000be21dba1/minions-gives-codex-and-claude-code-a-worker-for-ci-log-triage-254m",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796934093,
+      "fetched_at": 1796935409,
+      "summary": "A CI job can print several errors before the stage you care about. Minions lets Codex or Claude Code hand that log to a configured free host",
+      "summary_zh": "CI 作业可以在您关心的阶段之前打印多个错误。 Minions 让 Codex 或 Claude Code 将日志交给已配置的免费主机",
+      "title_zh": "Minions 为 Codex 和 Claude Code 提供了一个用于 CI 日志分类的工作人员"
+    },
+    {
+      "id": "5c72f80997e7",
+      "title": "I put every AI account I own behind one door, it costs me nothing",
+      "url": "https://dev.to/darshsoni/i-put-every-ai-account-i-own-behind-one-door-it-costs-me-nothing-172k",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796933921,
+      "fetched_at": 1796935409,
+      "summary": "I had a ChatGPT plan, Copilot through college, and a pile of free API keys. Every app wanted its own login. Every limit hit at the worst mom",
+      "summary_zh": "我有一个 ChatGPT 计划、大学期间的 Copilot 以及一堆免费的 API 密钥。每个应用程序都需要自己的登录信息。每一个极限都遭遇了最糟糕的妈妈",
+      "title_zh": "我把我拥有的每个人工智能账户都放在一扇门后面，这不需要我花任何钱"
+    },
+    {
+      "id": "007bb2d2009b",
+      "title": "camelRun by camelAI",
+      "url": "https://www.producthunt.com/products/camelai",
+      "source": "Product Hunt",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796933335,
+      "fetched_at": 1796893639,
+      "summary": "Spin up reliable AI agents fast. Any model. $0 when idle.",
+      "title_zh": "camelRun by camelAI：快速启动可靠的人工智能代理。任何型号。闲置时 0 美元。",
+      "summary_zh": "快速启动可靠的人工智能代理。任何型号。闲置时 0 美元。"
+    },
+    {
+      "id": "c5b642372236",
+      "title": "Fencer Intel",
+      "url": "https://www.producthunt.com/products/fencer-intel",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796931275,
+      "fetched_at": 1796812262,
+      "summary": "Find exploited vulnerabilities in your dependencies, free",
+      "title_zh": "Fencer Intel：免费查找依赖项中被利用的漏洞",
+      "summary_zh": "免费查找依赖项中被利用的漏洞"
+    },
     {
       "id": "9f48a33d8344",
       "title": "Watch An Open Field Film: Online For free (2026) SEO Guide",
@@ -43,20 +112,6 @@
       "title_zh": "一个免费的 WordPress 插件，用于检查“GPTBot”是否是 GPTBot"
     },
     {
-      "id": "c5b642372236",
-      "title": "Fencer Intel",
-      "url": "https://www.producthunt.com/products/fencer-intel",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796927305,
-      "fetched_at": 1796812262,
-      "summary": "Find exploited vulnerabilities in your dependencies, free",
-      "title_zh": "Fencer Intel：免费查找依赖项中被利用的漏洞",
-      "summary_zh": "免费查找依赖项中被利用的漏洞"
-    },
-    {
       "id": "1d935bda06a9",
       "title": "OpenFreeMap – display custom maps on your website and apps for free",
       "url": "https://openfreemap.org/",
@@ -93,7 +148,7 @@
       "ts": 1796925219,
       "fetched_at": 1796925307,
       "summary": "netcup还是有钱，让兄弟们免费用💻基本信息🎬IP质量🌐网络质量📍回程路由NodeQuality链接",
-      "zh_fail_at": 1796925307
+      "zh_fail_at": 1796935409
     },
     {
       "id": "73cd9108430f",
@@ -108,48 +163,6 @@
       "summary": "See what AI tells people about you for free",
       "title_zh": "Career Visibility Report by Trove：免费查看人工智能如何告诉人们有关您的信息",
       "summary_zh": "免费查看人工智能如何告诉人们有关您的信息"
-    },
-    {
-      "id": "007bb2d2009b",
-      "title": "camelRun by camelAI",
-      "url": "https://www.producthunt.com/products/camelai",
-      "source": "Product Hunt",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796923778,
-      "fetched_at": 1796893639,
-      "summary": "Spin up reliable AI agents fast. Any model. $0 when idle.",
-      "title_zh": "camelRun by camelAI：快速启动可靠的人工智能代理。任何型号。闲置时 0 美元。",
-      "summary_zh": "快速启动可靠的人工智能代理。任何型号。闲置时 0 美元。"
-    },
-    {
-      "id": "25ad60ec6e82",
-      "title": "A Real Website, Not a Benchmark: Claude Opus at $3.65 vs. Local Qwen at $0 in API Costs",
-      "url": "https://dev.to/karelbecerra/a-real-website-not-a-benchmark-claude-opus-at-365-vs-local-qwen-at-0-in-api-costs-5a4l",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796922775,
-      "fetched_at": 1796925307,
-      "summary": "LinkedIn I asked Claude Opus and my local Qwen to build the same website. Here's what I got. In Part 1 , I ran an 80B coding model on my own",
-      "summary_zh": "LinkedIn 我要求 Claude Opus 和我当地的 Qwen 建立同一个网站。这就是我得到的。在第 1 部分中，我自己运行了一个 80B 编码模型",
-      "title_zh": "真实的网站，而不是基准：Claude Opus 的 API 成本为 3.65 美元，而本地 Qwen 的 API 成本为 0 美元"
-    },
-    {
-      "id": "030e357b45cc",
-      "title": "8,478 new MCP servers landed this week — only 1,961 answer a live check",
-      "url": "https://dev.to/serverdex/8478-new-mcp-servers-landed-this-week-only-1961-answer-a-live-check-2khb",
-      "source": "Dev.to",
-      "category": "服务器与容器",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796922592,
-      "fetched_at": 1796925307,
-      "summary": "Bottom line: The MCP registry added 8,478 servers in the last 7 days — but a credential-free live check reaches only 1,961 of them (23.1%) ,",
-      "summary_zh": "底线：MCP 注册中心在过去 7 天内添加了 8,478 台服务器，但无凭证实时检查仅覆盖其中 1,961 台 (23.1%)，",
-      "title_zh": "本周有 8,478 台新 MCP 服务器登陆 — 只有 1,961 台回复实时检查"
     },
     {
       "id": "813e5d87e80f",
@@ -175,6 +188,20 @@
       "fetched_at": 1796919385,
       "summary": "",
       "title_zh": "四个编码特工是一群人，所以我建造了提里奥。它是免费的"
+    },
+    {
+      "id": "04b3acfac0df",
+      "title": "Cyclopsdrocairn/netflix-premium：Netflix Premium is Netflix's top-tier subscription plan that provides ad-free streaming ",
+      "url": "https://github.com/Cyclopsdrocairn/netflix-premium",
+      "source": "GitHub",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796918328,
+      "fetched_at": 1796935409,
+      "summary": "Netflix Premium is Netflix's top-tier subscription plan that provides ad-free streaming in Ultra HD (4K) with HDR and spatial audio across u",
+      "title_zh": "Cyclopsdrocairn/netflix-premium：Netflix Premium 是 Netflix 的顶级订阅计划，提供无广告的超高清 (4K) 流媒体服务，支持 HDR 和空间音频。",
+      "summary_zh": "Netflix Premium 是 Netflix 的顶级订阅计划，提供无广告的超高清 (4K) 流媒体服务，支持 HDR 和空间音频。"
     },
     {
       "id": "c0cb69454c2b",
@@ -556,19 +583,6 @@
       "summary": "https://fastest.cv 欢迎试用 网页源码：100%开源"
     },
     {
-      "id": "e862f249daee",
-      "title": "Show HN: Kudzu, a free open-source Mac text expander and clipboard history",
-      "url": "https://github.com/Stringsaeed/kudzu",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796851285,
-      "fetched_at": 1796852724,
-      "summary": "",
-      "title_zh": "Show HN：Kudzu，免费的开源 Mac 文本扩展器和剪贴板历史记录"
-    },
-    {
       "id": "647431107858",
       "title": "[GIVEAWAY] Infrawire: 10x FREE NVMe VPS (4GB RAM, 25TB) – NEW Canada location + choose yours",
       "url": "https://lowendtalk.com/discussion/224787/giveaway-infrawire-10x-free-nvme-vps-4gb-ram-25tb-new-canada-location-choose-yours",
@@ -787,20 +801,6 @@
       "summary": "The #1 router for tools. 4,500+ APIs. Start with $2 free.",
       "title_zh": "loootai/looot：工具聚合路由，4500 多个 API，新用户送 2 美元免费额度",
       "summary_zh": "工具聚合路由，4500 多个 API，新用户可免费获得 2 美元额度。"
-    },
-    {
-      "id": "12d2dc4ce57e",
-      "title": "jiji262/awesome-free-ai-tokens：Curated bilingual directory of free AI API tokens, LLM inference tiers, RAG/Agent APIs, c",
-      "url": "https://github.com/jiji262/awesome-free-ai-tokens",
-      "source": "GitHub",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796736717,
-      "fetched_at": 1796807717,
-      "summary": "Curated bilingual directory of free AI API tokens, LLM inference tiers, RAG/Agent APIs, coding assistants, and multimodal platforms.",
-      "title_zh": "jiji262/awesome-free-ai-tokens：免费 AI API 令牌双语精选目录，含大模型推理免费层、RAG/Agent API…",
-      "summary_zh": "免费 AI API 令牌双语精选目录，涵盖大模型推理免费层、RAG/Agent API、编程助手与多模态平台。"
     }
   ]
 }
