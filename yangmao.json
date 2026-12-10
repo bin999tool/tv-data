@@ -1,21 +1,19 @@
 {
-  "version": 34,
-  "updatedAt": "2026-12-10T13:09:17+08:00",
-  "fingerprint": "376ea223272fffd5c374c222efbae8157fdb82e03a9bba20a79a941479b09b41",
+  "version": 35,
+  "updatedAt": "2026-12-10T14:56:17+08:00",
+  "fingerprint": "157673a1fa8584fa65c7c3390f1e7905b64aee90893fbfc41b86f1c88f8500ef",
   "items": [
     {
-      "id": "4016f281e6bb",
-      "title": "Buffy by Freebuff",
-      "url": "https://www.producthunt.com/products/freebuff-2",
-      "source": "Product Hunt",
+      "id": "6201acbf8e00",
+      "title": "新加坡版WorkBuddy免费用 Claude Opus 5.5/6.2Astra",
+      "url": "https://www.nodeseek.com/post-1119486-1",
+      "source": "NodeSeek",
       "category": "AI额度与工具",
       "price": "免费",
       "expiry": "",
-      "ts": 1796879310,
-      "fetched_at": 1796872621,
-      "summary": "Your 100% free, unlimited personal AI assistant",
-      "title_zh": "Buffy by Freebuff：您的 100% 免费、无限制的个人 AI 助理",
-      "summary_zh": "您的 100% 免费、无限制的个人 AI 助理"
+      "ts": 1796885498,
+      "fetched_at": 1796885745,
+      "summary": "实测登录送4000积分，每日免费1000积分签到加对话可获得300积分，100积分等于1美元来领鸡蛋啦"
     },
     {
       "id": "c5b642372236",
@@ -25,11 +23,52 @@
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1796879138,
+      "ts": 1796885342,
       "fetched_at": 1796812262,
       "summary": "Find exploited vulnerabilities in your dependencies, free",
       "title_zh": "Fencer Intel：免费查找依赖项中被利用的漏洞",
       "summary_zh": "免费查找依赖项中被利用的漏洞"
+    },
+    {
+      "id": "ac6605841a81",
+      "title": "AI Foundations — Ch.10: The Road to AGI [KR]",
+      "url": "https://dev.to/richard_minsoogo/ai-foundations-ch10-the-road-to-agi-kr-2mcp",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "",
+      "expiry": "",
+      "ts": 1796885062,
+      "fetched_at": 1796885745,
+      "summary": "STATERA Library · Series 00 · Volume 01 · Chapter 10 · KR Parent Index: PAI-SG Library — 00 Intro AI Universe [KR] Other-language Index: PAI",
+      "summary_zh": "STATERA 图书馆 · 系列 00 · 第 01 卷 · 第 10 章 · KR 父索引：PAI-SG 图书馆 — 00 介绍 AI Universe [KR] 其他语言索引：PAI",
+      "title_zh": "AI 基础 — 第 10 章：通向 AGI 之路 [KR]"
+    },
+    {
+      "id": "44d854c7d3aa",
+      "title": "I almost got free McDonald's for life",
+      "url": "https://tahag.dev/posts/mcdelivery-almost-free-order-bug",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796884419,
+      "fetched_at": 1796885745,
+      "summary": "",
+      "title_zh": "我差点就得到了终生免费的麦当劳"
+    },
+    {
+      "id": "cd88493f4ba7",
+      "title": "Three more tools, three more everyday questions: Kazakh and Kyrgyz filler text, and a Sinhala date that knows its Poya d",
+      "url": "https://dev.to/zaidi617796/three-more-tools-three-more-everyday-questions-kazakh-and-kyrgyz-filler-text-and-a-sinhala-date-3l6f",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796883838,
+      "fetched_at": 1796885745,
+      "summary": "Today's additions take RozKaTool — free, no sign-up, everything runs in your browser — from 139 to 142 free tools. Two more placeholder-text",
+      "summary_zh": "今天添加的内容将 RozKaTool（免费、无需注册、一切都在浏览器中运行）从 139 个免费工具增加到 142 个免费工具。另外两个占位符文本",
+      "title_zh": "另外三个工具，另外三个日常问题：哈萨克语和吉尔吉斯语填充文本，以及知道其 Poya d 的僧伽罗语日期"
     },
     {
       "id": "73cd9108430f",
@@ -39,11 +78,65 @@
       "category": "AI额度与工具",
       "price": "免费",
       "expiry": "",
-      "ts": 1796879099,
+      "ts": 1796883625,
       "fetched_at": 1796812262,
       "summary": "See what AI tells people about you for free",
       "title_zh": "Career Visibility Report by Trove：免费查看人工智能如何告诉人们有关您的信息",
       "summary_zh": "免费查看人工智能如何告诉人们有关您的信息"
+    },
+    {
+      "id": "a70508ac5ca8",
+      "title": "Slatebox",
+      "url": "https://www.producthunt.com/products/slatebox",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796883614,
+      "fetched_at": 1796885745,
+      "summary": "Free, open-source Miro alternative for teams and agents",
+      "summary_zh": "为团队和代理提供免费、开源的 Miro 替代方案",
+      "title_zh": "Slatebox：为团队和代理提供免费、开源的 Miro 替代方案"
+    },
+    {
+      "id": "d5a9efbd1309",
+      "title": "这个月才 10 号用了 4 张重置卡了，额度还是不够用。Tibo 赶紧重置吧。",
+      "url": "https://www.v2ex.com/t/1263603",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796882258,
+      "fetched_at": 1796885745,
+      "summary": "A➗真的牛逼，免费账号 on hold, 申请人工 review 直接封号。"
+    },
+    {
+      "id": "8f1d34d837c7",
+      "title": "[BLACK FRIDAY FLASH SALE RETURNS] EnderHost | NY KVM VPS from $30.60/YR | DOUBLE NVMe | Free BGP",
+      "url": "https://lowendtalk.com/discussion/224808/black-friday-flash-sale-returns-enderhost-ny-kvm-vps-from-30-60-yr-double-nvme-free-bgp",
+      "source": "LowEndTalk",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796880744,
+      "fetched_at": 1796885745,
+      "summary": "Hello LET! Missed our Black Friday specials? We're bringing them back for another round, and this time we're throwing in DOUBLE NVMe storage",
+      "summary_zh": "你好，让！错过了我们的黑色星期五特价吗？我们将把它们带回来进行另一轮，这一次我们将投入双 NVMe 存储",
+      "title_zh": "[黑色星期五闪购回归] EnderHost |纽约 KVM VPS 低至 30.60 美元/年 |双 NVMe |免费边界网关协议"
+    },
+    {
+      "id": "8c774d4d439e",
+      "title": "Stop Paying for PDF Tools: Self-Host Stirling-PDF with Docker in 10 Minutes",
+      "url": "https://dev.to/ylemoncoder/stop-paying-for-pdf-tools-self-host-stirling-pdf-with-docker-in-10-minutes-2825",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796880415,
+      "fetched_at": 1796885745,
+      "summary": "Every month, millions of people upload contracts, invoices, and ID scans to random \"free PDF tool\" websites — and pay a subscription on top",
+      "summary_zh": "每个月，数百万人将合同、发票和身份证扫描件上传到随机的“免费 PDF 工具”网站，并在上面支付订阅费用",
+      "title_zh": "不再为 PDF 工具付费：10 分钟内使用 Docker 自托管 Stirling-PDF"
     },
     {
       "id": "7fe702faf933",
@@ -147,34 +240,6 @@
       "summary": "最近想在手机上刷NS，发现iOS商店里的客户端要2刀。想问问大家平时都是直接用浏览器，还是有其他第三方客户端？有没有类似L站那种免费又好用的iOS客户端，求推荐。"
     },
     {
-      "id": "afa167348a40",
-      "title": "yfinance vs AKShare vs OpenBB vs EODHD APIs: Choosing Market Data for Python Backtesting",
-      "url": "https://dev.to/jun_yin_6302a0bd8ff9871c1/yfinance-vs-akshare-vs-openbb-vs-eodhd-apis-choosing-market-data-for-python-backtesting-3233",
-      "source": "Dev.to",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796872216,
-      "fetched_at": 1796872621,
-      "summary": "Disclosure: I run aiquantnav.com , which is an affiliate partner of EODHD APIs. The other three projects are free/open-source and I have no",
-      "summary_zh": "披露：我经营 aiquantnav.com，它是 EODHD API 的附属合作伙伴。其他三个项目是免费/开源的，我没有",
-      "title_zh": "yfinance vs AKShare vs OpenBB vs EODHD API：为 Python 回测选择市场数据"
-    },
-    {
-      "id": "9e3011185d54",
-      "title": "We run a verdict data factory for AI-agent supply-chain risk — free tier is open, audits settle on-chain via x402",
-      "url": "https://dev.to/correctover/we-run-a-verdict-data-factory-for-ai-agent-supply-chain-risk-free-tier-is-open-audits-settle-5f32",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796871818,
-      "fetched_at": 1796872621,
-      "summary": "Every day our pipeline runs a live scan across the npm ecosystem and emits verdicts — machine-readable judgments about what an AI-agent pack",
-      "summary_zh": "每天，我们的管道都会对 npm 生态系统进行实时扫描并发出判决 - 关于 AI 代理包内容的机器可读判断",
-      "title_zh": "我们为人工智能代理供应链风险运行一个判决数据工厂——免费层开放，审计通过 x402 在链上结算"
-    },
-    {
       "id": "a2758c06cf00",
       "title": "Show HN: 2,880 live-verified free public APIs and $0-token AI endpoints",
       "url": "https://nexaiz.com/free-apis",
@@ -186,18 +251,6 @@
       "fetched_at": 1796872621,
       "summary": "",
       "title_zh": "Show HN：2,880 个经过实时验证的免费公共 API 和 0 美元代币 AI 端点"
-    },
-    {
-      "id": "dbb063ae73b5",
-      "title": "115 网盘现在可以领免费空间（非推广）",
-      "url": "https://www.v2ex.com/t/1263525",
-      "source": "V2EX",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796868882,
-      "fetched_at": 1796872621,
-      "summary": "每注册一年=5tb 空间 是个限时活动，登录以后就能看见 https://115.com/storage/endorse"
     },
     {
       "id": "a61fdf49cd88",
@@ -263,18 +316,6 @@
       "ts": 1796852309,
       "fetched_at": 1796865770,
       "summary": "https://fastest.cv 欢迎试用 网页源码：100%开源"
-    },
-    {
-      "id": "f782e69a3274",
-      "title": "抓紧吧兄弟们，115点这个链接可以免费领永久空间，115事实上的网盘之王，何乐而不为呢？",
-      "url": "https://www.nodeseek.com/post-1118497-1",
-      "source": "NodeSeek",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "2027-02-20",
-      "ts": 1796852246,
-      "fetched_at": 1796852724,
-      "summary": "我在115生活已经12年了。我领到了63TB长期空间。领长期空间·好运天天见抽长期VIP(高级版)·老乡星期五抽现金，头奖18000元(税前)欢迎扫码看看，符合条件的老乡可以免费领空间。活动到元宵节2027年02月20日结束。https://115.com/storage/end"
     },
     {
       "id": "e862f249daee",
@@ -436,19 +477,6 @@
       "summary": "Design a tattoo stencil from any photo or text prompt in seconds. Mirror, preview in Spirit purple, scale in cm or inches, and print 1:1 til",
       "title_zh": "Show HN：设计纹身模板 – 免费 AI 模板制作器和平铺打印",
       "summary_zh": "在几秒钟内根据任何照片或文字提示设计纹身模板。镜子，以 Spirit Purple 预览，以厘米或英寸为单位缩放，并按 1:1 打印直到"
-    },
-    {
-      "id": "8083451aefda",
-      "title": "Show HN: Freelm – a library that pools free LLM API tiers, with failover",
-      "url": "https://github.com/shihabshahrier/freelm",
-      "source": "Hacker News",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796827355,
-      "fetched_at": 1796828197,
-      "summary": "",
-      "title_zh": "Show HN：Freelm – 一个汇集免费 LLM API 层并具有故障转移功能的库"
     },
     {
       "id": "f9f30098e3a7",
