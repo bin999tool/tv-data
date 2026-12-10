@@ -1,8 +1,36 @@
 {
-  "version": 43,
-  "updatedAt": "2026-12-11T04:44:16+08:00",
-  "fingerprint": "ab4968d90b27d6ffdc440e7e9aea0dca2ca56c2dda56fbce89cdea9a7a92aa6c",
+  "version": 44,
+  "updatedAt": "2026-12-11T06:02:49+08:00",
+  "fingerprint": "2ac4ed4353237e96a577fbfe1eb1e86ab687763e1a97b79388b900cfbb08074a",
   "items": [
+    {
+      "id": "766c6a6a75a4",
+      "title": "Muse Invite Code BSGGV4: Get 1 Billion Free Tokens",
+      "url": "https://dev.to/edmond37/muse-invite-code-bsggv4-get-1-billion-free-tokens-1mbj",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796939893,
+      "fetched_at": 1796939990,
+      "summary": "Invite code: BSGGV4 Join Muse at https://muse.ai/join , then redeem the code in Settings within 48 hours of creating your account. We both g",
+      "summary_zh": "邀请码：BSGGV4 通过 https://muse.ai/join 加入 Muse，然后在创建帐户后 48 小时内在“设置”中兑换代码。我们都 g",
+      "title_zh": "Muse邀请码BSGGV4：获得10亿免费代币"
+    },
+    {
+      "id": "ab272f1005ff",
+      "title": "Upgrading a legacy PHP 7.4 app: how we migrate Epesi 1.x to 3.0",
+      "url": "https://dev.to/epesi_dev/upgrading-a-legacy-php-74-app-how-we-migrate-epesi-1x-to-30-p2c",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796937917,
+      "fetched_at": 1796939990,
+      "summary": "Epesi is a free, open source CRM we have maintained since 2006. Classic Epesi (1.x) runs on PHP 7.4, which has had no security fixes from th",
+      "summary_zh": "Epesi 是我们自 2006 年以来一直维护的免费开源 CRM。经典 Epesi (1.x) 在 PHP 7.4 上运行，该版本没有任何安全修复程序",
+      "title_zh": "升级旧版 PHP 7.4 应用程序：我们如何将 Epesi 1.x 迁移到 3.0"
+    },
     {
       "id": "8777fbab3f2d",
       "title": "Miomoto – Free video editor and CapCut alternative with AI and motion graphics",
@@ -29,20 +57,6 @@
       "summary": "A CI job can print several errors before the stage you care about. Minions lets Codex or Claude Code hand that log to a configured free host",
       "summary_zh": "CI 作业可以在您关心的阶段之前打印多个错误。 Minions 让 Codex 或 Claude Code 将日志交给已配置的免费主机",
       "title_zh": "Minions 为 Codex 和 Claude Code 提供了一个用于 CI 日志分类的工作人员"
-    },
-    {
-      "id": "5c72f80997e7",
-      "title": "I put every AI account I own behind one door, it costs me nothing",
-      "url": "https://dev.to/darshsoni/i-put-every-ai-account-i-own-behind-one-door-it-costs-me-nothing-172k",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796933921,
-      "fetched_at": 1796935409,
-      "summary": "I had a ChatGPT plan, Copilot through college, and a pile of free API keys. Every app wanted its own login. Every limit hit at the worst mom",
-      "summary_zh": "我有一个 ChatGPT 计划、大学期间的 Copilot 以及一堆免费的 API 密钥。每个应用程序都需要自己的登录信息。每一个极限都遭遇了最糟糕的妈妈",
-      "title_zh": "我把我拥有的每个人工智能账户都放在一扇门后面，这不需要我花任何钱"
     },
     {
       "id": "007bb2d2009b",
@@ -73,20 +87,6 @@
       "summary_zh": "免费查找依赖项中被利用的漏洞"
     },
     {
-      "id": "9f48a33d8344",
-      "title": "Watch An Open Field Film: Online For free (2026) SEO Guide",
-      "url": "https://dev.to/winnifred_joo_4b37c52ec77/watch-an-open-field-film-online-for-free-2026-seo-guide-1e59",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796929187,
-      "fetched_at": 1796929858,
-      "summary": "n Open Field is an award-winning 38-minute documentary directed by Teboho Edkins. The film follows Edkins and his father as they travel to E",
-      "summary_zh": "《n Open Field》是一部屡获殊荣的 38 分钟纪录片，由 Teboho Edkins 执导。这部电影讲述了埃德金斯和他的父亲前往 E",
-      "title_zh": "观看露天电影：免费在线 (2026) SEO 指南"
-    },
-    {
       "id": "2110660c7589",
       "title": "【车找人】大妈美西Pro用不完啊",
       "url": "https://www.nodeseek.com/post-1120804-1",
@@ -110,6 +110,20 @@
       "fetched_at": 1796929858,
       "summary": "",
       "title_zh": "一个免费的 WordPress 插件，用于检查“GPTBot”是否是 GPTBot"
+    },
+    {
+      "id": "a70508ac5ca8",
+      "title": "Slatebox",
+      "url": "https://www.producthunt.com/products/slatebox",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796927305,
+      "fetched_at": 1796939990,
+      "summary": "Free, open-source Miro alternative for teams and agents",
+      "summary_zh": "为团队和代理提供免费、开源的 Miro 替代方案",
+      "title_zh": "Slatebox：为团队和代理提供免费、开源的 Miro 替代方案"
     },
     {
       "id": "1d935bda06a9",
@@ -149,20 +163,6 @@
       "fetched_at": 1796925307,
       "summary": "netcup还是有钱，让兄弟们免费用💻基本信息🎬IP质量🌐网络质量📍回程路由NodeQuality链接",
       "zh_fail_at": 1796935409
-    },
-    {
-      "id": "73cd9108430f",
-      "title": "Career Visibility Report by Trove",
-      "url": "https://www.producthunt.com/products/career-visibility-report-by-trove",
-      "source": "Product Hunt",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796924019,
-      "fetched_at": 1796925307,
-      "summary": "See what AI tells people about you for free",
-      "title_zh": "Career Visibility Report by Trove：免费查看人工智能如何告诉人们有关您的信息",
-      "summary_zh": "免费查看人工智能如何告诉人们有关您的信息"
     },
     {
       "id": "813e5d87e80f",
