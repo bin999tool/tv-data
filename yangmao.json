@@ -1,21 +1,88 @@
 {
-  "version": 38,
-  "updatedAt": "2026-12-10T20:30:09+08:00",
-  "fingerprint": "45f418bf8754568eecc05d5e538b50bbcc8359d279dcf39f9adc2f08357f4270",
+  "version": 39,
+  "updatedAt": "2026-12-10T22:32:09+08:00",
+  "fingerprint": "6d4faeb5620f5d118199ba4d6d80e7bfc0fe58898d71b5fce32dea0decf66dd5",
   "items": [
     {
-      "id": "68b8806894fc",
-      "title": "I routed every free voice tier into one API — text-to-speech out, speech-to-text back, $0",
-      "url": "https://dev.to/meitenkun/i-routed-every-free-voice-tier-into-one-api-text-to-speech-out-speech-to-text-back-0-3a47",
+      "id": "1c48a341ad4d",
+      "title": "Open-Sourcing 24 Audited 8-Tab Excel Financial Models (23,496 Live Formulas, $0.00 Balance Check)",
+      "url": "https://dev.to/tobias_halloran/open-sourcing-24-audited-8-tab-excel-financial-models-23496-live-formulas-000-balance-check-546m",
       "source": "Dev.to",
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1796905602,
-      "fetched_at": 1796905752,
-      "summary": "Free tiers are fragmented on purpose. Every voice provider gives you a slice — a few million characters here, a few hundred transcription ho",
-      "summary_zh": "免费套餐是故意分散的。每个语音提供商都会给你分一杯羹——这里有几百万个字符，还有几百个转录",
-      "title_zh": "我将每个免费语音层路由到一个 API - 文本到语音输出、语音到文本返回，0 美元"
+      "ts": 1796912989,
+      "fetched_at": 1796913063,
+      "summary": "Over the last week we shipped Release v1.4.0 of our MIT-licensed repository proformaplan/sba-5yr-financial-model-excel : 24 complete US NAIC",
+      "summary_zh": "上周，我们发布了 MIT 许可的存储库 proformaplan/sba-5yr-financial-model-excel 的 v1.4.0 版：24 个完整的美国 NAIC",
+      "title_zh": "开源 24 个经过审计的 8-Tab Excel 财务模型（23,496 个实时公式，0.00 美元余额检查）"
+    },
+    {
+      "id": "0f47ddf8af17",
+      "title": "Approve, then retry: editing a WooCommerce product with an AI client over MCP",
+      "url": "https://dev.to/wpsays/approve-then-retry-editing-a-woocommerce-product-with-an-ai-client-over-mcp-1kbg",
+      "source": "Dev.to",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796912863,
+      "fetched_at": 1796913063,
+      "summary": "This walkthrough comes from the WPSays team. We build WPSays, a free plugin that runs an MCP server on your own WordPress site, and the step",
+      "summary_zh": "本演练来自 WPsays 团队。我们构建了 WPays，一个免费插件，可在您自己的 WordPress 网站上运行 MCP 服务器，以及步骤",
+      "title_zh": "批准，然后重试：通过 MCP 使用 AI 客户端编辑 WooCommerce 产品"
+    },
+    {
+      "id": "c56c16a06a65",
+      "title": "【NQ+TQ】CentrixNodes 布法罗 $0.64/月 晚高峰",
+      "url": "https://www.nodeseek.com/post-1120434-1",
+      "source": "NodeSeek",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796912266,
+      "fetched_at": 1796913063,
+      "summary": "💻基本信息++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[1m硬件质量体检报告：[36m23.238.*.*[0m[4mhttps://github.com/xykt"
+    },
+    {
+      "id": "ee60a8a5c4f6",
+      "title": "Show HN: 2,550 free LinkedIn-style puzzle boards, each checked by a solver",
+      "url": "https://puzzleanswertoday.com/queens-unlimited/",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796911642,
+      "fetched_at": 1796913063,
+      "summary": "",
+      "title_zh": "Show HN：2,550 个免费的 LinkedIn 风格的拼图板，每个都由求解器检查"
+    },
+    {
+      "id": "04a799c42ec8",
+      "title": "Install a free hosting control panel on Ubuntu 24.04",
+      "url": "https://dev.to/amirapanel/install-a-free-hosting-control-panel-on-ubuntu-2404-2666",
+      "source": "Dev.to",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796911200,
+      "fetched_at": 1796913063,
+      "summary": "I work on Amira Panel. This tutorial was drafted with AI help from our fact-checked video script. In this tutorial, we install Amira Solo on",
+      "summary_zh": "我在阿米拉小组工作。本教程是在我们经过事实核查的视频脚本的人工智能帮助下起草的。在本教程中，我们将 Amira Solo 安装在",
+      "title_zh": "在 Ubuntu 24.04 上安装免费托管控制面板"
+    },
+    {
+      "id": "af0fe658c51f",
+      "title": "Show HN: MyVPN – an opinionated WireGuard VPN deployment automation recipe",
+      "url": "https://github.com/b-draoui/myvpn",
+      "source": "Hacker News",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796909302,
+      "fetched_at": 1796913063,
+      "summary": "Hi HN community, MyVPN is wireguard VPN deployment and configuration automation recipe based on Terraform and Azure cloud. Feel free to take",
+      "summary_zh": "HN 社区您好，MyVPN 是基于 Terraform 和 Azure 云的wireguard VPN 部署和配置自动化配方。随意拿走",
+      "title_zh": "显示 HN：MyVPN – 固执己见的 WireGuard VPN 部署自动化秘诀"
     },
     {
       "id": "007bb2d2009b",
@@ -25,39 +92,37 @@
       "category": "AI额度与工具",
       "price": "免费",
       "expiry": "",
-      "ts": 1796905478,
+      "ts": 1796906253,
       "fetched_at": 1796893639,
       "summary": "Spin up reliable AI agents fast. Any model. $0 when idle.",
       "title_zh": "camelRun by camelAI：快速启动可靠的人工智能代理。任何型号。闲置时 0 美元。",
       "summary_zh": "快速启动可靠的人工智能代理。任何型号。闲置时 0 美元。"
     },
     {
-      "id": "c654fff152e8",
-      "title": "I Built 200 File Tools That Never Upload Your Files. Here Is Why",
-      "url": "https://dev.to/chalidade/i-built-200-file-tools-that-never-upload-your-files-here-is-why-47fi",
-      "source": "Dev.to",
-      "category": "其他免费",
+      "id": "ad326e01c075",
+      "title": "做了两个免安装的免费网页小工具 + 开源 6 大行业评论区问价词库（小红书 / 抖音运营避坑）",
+      "url": "https://www.v2ex.com/t/1263730",
+      "source": "V2EX",
+      "category": "AI额度与工具",
       "price": "免费",
       "expiry": "",
-      "ts": 1796904900,
-      "fetched_at": 1796905752,
-      "summary": "A personal toolbox that grew into a free, open-source site, and what I learned on the way. It started as my own everyday toolbox. Like most",
-      "summary_zh": "一个个人工具箱，后来发展成为一个免费的开源网站，以及我在此过程中学到的东西。它最初是我自己的日常工具箱。像大多数人一样",
-      "title_zh": "我构建了 200 个从不上传文件的文件工具。这就是为什么"
+      "ts": 1796905807,
+      "fetched_at": 1796913063,
+      "summary": "平时在做小红书和抖音的桌面运营工具，发现很多做本地门店、家装、摄影和 B2B 的朋友，一上来并不是缺工具，而是根本不知道「评论区包含词 / 排除词」该怎么配——最常见的翻车就是把“多少钱”单独设成包含词，结果筛出一堆“这也太贵了多少钱啊”的吐槽评论。 为了方便大家不用装任何东西就"
     },
     {
-      "id": "1deddaf81622",
-      "title": "Qwen 4 35B vs Opus 5.5: Can a Free Local Model Replace Opus?",
-      "url": "https://dev.to/mariya_atomicagent/qwen-4-35b-vs-opus-55-can-a-free-local-model-replace-opus-3i7f",
-      "source": "Dev.to",
-      "category": "GPU算力",
+      "id": "c420f19b7503",
+      "title": "免费服务清单更新：Update Forminit’s free plan details",
+      "url": "https://github.com/ripienaar/free-for-dev/commit/f4b4285326ea9d054d06b9150b705c6d509f9019",
+      "source": "free-for-dev",
+      "category": "AI额度与工具",
       "price": "免费",
       "expiry": "",
-      "ts": 1796904508,
-      "fetched_at": 1796905752,
-      "summary": "Qwen4-35B-A3B is free to run on your own computer. Claude Opus 5.5 costs $4 per million input tokens and $20 per million output, and only ru",
-      "summary_zh": "Qwen4-35B-A3B可以在您自己的计算机上免费运行。 Claude Opus 5.5 每百万输入代币的成本为 4 美元，每百万输出代币的成本为 20 美元，并且仅 ru",
-      "title_zh": "Qwen 4 35B vs Opus 5.5：免费的本地模型能否取代 Opus？"
+      "ts": 1796905503,
+      "fetched_at": 1796913063,
+      "summary": "Update Forminit’s free plan details Update the monthly submission limit from 100 to 250 and mention AI Classify, form analytics, conditional",
+      "summary_zh": "更新 Forminit 的免费计划详细信息将每月提交限制从 100 更新为 250，并提及 AI 分类、表单分析、条件",
+      "title_zh": "免费服务清单更新：Update Forminit’s free plan details"
     },
     {
       "id": "c5b642372236",
@@ -98,8 +163,8 @@
       "ts": 1796900969,
       "fetched_at": 1796905752,
       "summary": "Hello LET Community! 👋 We're back with our regular Budget VPS Sale! We know many of you have probably secured some great deals during Black",
-      "summary_zh": "你好，让社区！ 👋 我们又推出常规预算 VPS 促销活动了！我们知道你们中的许多人可能在黑色期间获得了一些超值优惠",
-      "title_zh": "NolimitHost 预算促销│优惠 12.99 欧元/年起！ | NVMe KVM VPS |免费赠品 |德国、荷兰、中国"
+      "title_zh": "NolimitHost 预算促销│优惠 12.99 欧元/年起！ | NVMe KVM VPS |免费赠品 |德国、荷兰、中国",
+      "summary_zh": "你好，让社区！ 👋 我们又推出常规预算 VPS 促销活动了！我们知道你们中的许多人可能在黑色期间获得了一些超值优惠"
     },
     {
       "id": "b5d7454e0f49",
@@ -112,6 +177,19 @@
       "ts": 1796899785,
       "fetched_at": 1796899833,
       "summary": "注册给telegram都要开会员才能过，换成甲骨文的节点就没问题了。比我线路机还贵10刀，干啥都像是万人骑的节点，如此看来双ISP伪家宽纯智商税啊，还不如甲骨文的免费IP啊。"
+    },
+    {
+      "id": "9ad8b85bfb85",
+      "title": "免费服务清单更新：Add Rixl to Storage and Media Processing",
+      "url": "https://github.com/ripienaar/free-for-dev/commit/1f489865648d3ce9ed7335a528922370780ae78f",
+      "source": "free-for-dev",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796899678,
+      "fetched_at": 1796913063,
+      "summary": "Add Rixl to Storage and Media Processing",
+      "title_zh": "免费服务清单更新：Add Rixl to Storage and Media Processing"
     },
     {
       "id": "183edccbce95",
@@ -229,16 +307,17 @@
       "title_zh": "我差点就得到了终生免费的麦当劳"
     },
     {
-      "id": "d5a9efbd1309",
-      "title": "这个月才 10 号用了 4 张重置卡了，额度还是不够用。Tibo 赶紧重置吧。",
-      "url": "https://www.v2ex.com/t/1263603",
-      "source": "V2EX",
-      "category": "AI额度与工具",
+      "id": "3557ab816a3b",
+      "title": "免费服务清单更新：Add mapmira.com",
+      "url": "https://github.com/ripienaar/free-for-dev/commit/6c55e633908e811fcf39cde41af196e2b66c8a62",
+      "source": "free-for-dev",
+      "category": "建站与域名",
       "price": "免费",
       "expiry": "",
-      "ts": 1796882258,
-      "fetched_at": 1796885745,
-      "summary": "A➗真的牛逼，免费账号 on hold, 申请人工 review 直接封号。"
+      "ts": 1796881949,
+      "fetched_at": 1796913063,
+      "summary": "Add mapmira.com",
+      "title_zh": "免费服务清单更新：Add mapmira.com"
     },
     {
       "id": "8f1d34d837c7",
@@ -465,20 +544,6 @@
       "title_zh": "Show HN：TechGenerous – 68 个真正免费的 AI 工具替代品目录"
     },
     {
-      "id": "2a82979c437b",
-      "title": "免费服务清单更新：Add Revecto",
-      "url": "https://github.com/ripienaar/free-for-dev/commit/49f3229d61683204c38264c380c34925fad069a3",
-      "source": "free-for-dev",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796835383,
-      "fetched_at": 1796839594,
-      "summary": "Add Revecto",
-      "title_zh": "免费服务清单更新：Add Revecto",
-      "summary_zh": "Add Revecto"
-    },
-    {
       "id": "cc6adcbce9a6",
       "title": "Show HN: A finance planner app that is: local, no account, no AI, no ads, free",
       "url": "https://www.finplanner.io/",
@@ -503,32 +568,6 @@
       "fetched_at": 1796834447,
       "summary": "",
       "title_zh": "Show HN：BlackAudit – 针对 vivi 编码应用程序的免费安全扫描"
-    },
-    {
-      "id": "14cfb8fdf122",
-      "title": "Show HN: DesignDrills – Free system design guide (49 chapters, 4 languages)",
-      "url": "https://designdrills.pages.dev",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796832344,
-      "fetched_at": 1796834447,
-      "summary": "",
-      "title_zh": "Show HN：DesignDrills – 免费系统设计指南（49 章，4 种语言）"
-    },
-    {
-      "id": "c8657391398d",
-      "title": "Regression multi-mipmaps for tessellation-free displacement ray tracing",
-      "url": "https://iliyan.com/publications/RegressionMultiMipmaps/",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796831385,
-      "fetched_at": 1796834447,
-      "summary": "",
-      "title_zh": "用于无曲面细分位移光线追踪的回归多重 mipmap"
     },
     {
       "id": "f9f30098e3a7",
@@ -653,20 +692,6 @@
       "summary_zh": "IPRoyal 免费代理是网页版代理列表与浏览器工具，提供免费的 HTTP、HTTPS 与 SOCKS5 代理地址，可用于基础流量…"
     },
     {
-      "id": "64111d6eeaee",
-      "title": "免费服务清单更新：Add Solta to Web Hosting",
-      "url": "https://github.com/ripienaar/free-for-dev/commit/f91b5c68e669ddf1946e333751066f8aca2b25b2",
-      "source": "free-for-dev",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796751584,
-      "fetched_at": 1796807717,
-      "summary": "Add Solta to Web Hosting",
-      "title_zh": "免费服务清单更新：Add Solta to Web Hosting",
-      "summary_zh": "Add Solta to Web Hosting"
-    },
-    {
       "id": "93f60221b5bd",
       "title": "aisite209-dev/ai-model：Best Free AI Image And Realistic Video Generation: https://rssbandit.org/nsfw-ai-generator/",
       "url": "https://github.com/aisite209-dev/ai-model",
@@ -735,20 +760,6 @@
       "summary": "Curated bilingual directory of free AI API tokens, LLM inference tiers, RAG/Agent APIs, coding assistants, and multimodal platforms.",
       "title_zh": "jiji262/awesome-free-ai-tokens：免费 AI API 令牌双语精选目录，含大模型推理免费层、RAG/Agent API…",
       "summary_zh": "免费 AI API 令牌双语精选目录，涵盖大模型推理免费层、RAG/Agent API、编程助手与多模态平台。"
-    },
-    {
-      "id": "0cb4c918819d",
-      "title": "免费服务清单更新：Add ctlogs.dev",
-      "url": "https://github.com/ripienaar/free-for-dev/commit/5557df59c3a73502e13f834f43f9423e9c412f01",
-      "source": "free-for-dev",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796728139,
-      "fetched_at": 1796728139,
-      "summary": "Add ctlogs.dev",
-      "title_zh": "免费服务清单更新：Add ctlogs.dev",
-      "summary_zh": "Add ctlogs.dev"
     },
     {
       "id": "18a07ebdfbb1",
