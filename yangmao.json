@@ -1,47 +1,71 @@
 {
-  "version": 32,
-  "updatedAt": "2026-12-10T09:23:53+08:00",
-  "fingerprint": "e3c66ab8e94705cb943004e54201f0e142dc177b92210c405b1be58f251b171c",
+  "version": 33,
+  "updatedAt": "2026-12-10T11:17:52+08:00",
+  "fingerprint": "2c455c2eae02b008f2f62a5bc9e8606e744f253689a9e374ac4053a0a1b8a390",
   "items": [
     {
-      "id": "73cd9108430f",
-      "title": "Career Visibility Report by Trove",
-      "url": "https://www.producthunt.com/products/career-visibility-report-by-trove",
+      "id": "4016f281e6bb",
+      "title": "Buffy by Freebuff",
+      "url": "https://www.producthunt.com/products/freebuff-2",
       "source": "Product Hunt",
       "category": "AI额度与工具",
       "price": "免费",
       "expiry": "",
-      "ts": 1796864983,
-      "fetched_at": 1796812262,
-      "summary": "See what AI tells people about you for free",
-      "title_zh": "Career Visibility Report by Trove：免费查看人工智能如何告诉人们有关您的信息",
-      "summary_zh": "免费查看人工智能如何告诉人们有关您的信息"
+      "ts": 1796872635,
+      "fetched_at": 1796872621,
+      "summary": "Your 100% free, unlimited personal AI assistant",
+      "summary_zh": "您的 100% 免费、无限制的个人 AI 助理",
+      "title_zh": "Buffy by Freebuff：您的 100% 免费、无限制的个人 AI 助理"
     },
     {
-      "id": "cddf71a16dd0",
-      "title": "paper-bro 把 arxiv 论文变成免费互动课程，实验终于适配手机，subq 重写了 133 个",
-      "url": "https://www.v2ex.com/t/1263492",
-      "source": "V2EX",
+      "id": "cbb78cfa25fd",
+      "title": "【人找车】GPT 0刀5席位Team，10元",
+      "url": "https://www.nodeseek.com/post-1118997-1",
+      "source": "NodeSeek",
       "category": "AI额度与工具",
       "price": "免费",
       "expiry": "",
-      "ts": 1796864769,
-      "fetched_at": 1796865770,
-      "summary": "我做了一个把 arxiv 论文变成免费互动课程的开源工具 paper-bro，每门课有几节短课、能动手玩的小实验和一个小测验 这些小实验是 ai 照着论文写的小网页，按电脑上 700 像素左右的宽度排版，手机只给它 260 到 340 像素，这周分三步把站上所有课都修好了 第一步"
+      "ts": 1796872553,
+      "fetched_at": 1796872621,
+      "summary": "RT，有意的佬请标明到期时间"
     },
     {
-      "id": "a70508ac5ca8",
-      "title": "Slatebox",
-      "url": "https://www.producthunt.com/products/slatebox",
-      "source": "Product Hunt",
+      "id": "5a4fa13daff6",
+      "title": "115的免费空间你们都去领了吗？",
+      "url": "https://www.nodeseek.com/post-1118994-1",
+      "source": "NodeSeek",
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1796864709,
-      "fetched_at": 1796839594,
-      "summary": "Free, open-source Miro alternative for teams and agents",
-      "title_zh": "Slatebox：为团队和代理提供免费、开源的 Miro 替代方案",
-      "summary_zh": "为团队和代理提供免费、开源的 Miro 替代方案"
+      "ts": 1796872539,
+      "fetched_at": 1796872621,
+      "summary": "RT，力度很大啊，我领了81TB"
+    },
+    {
+      "id": "a55020eee92e",
+      "title": "大家平时手机端都用什么刷 NodeSeek？",
+      "url": "https://www.nodeseek.com/post-1118989-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796872434,
+      "fetched_at": 1796872621,
+      "summary": "最近想在手机上刷NS，发现iOS商店里的客户端要2刀。想问问大家平时都是直接用浏览器，还是有其他第三方客户端？有没有类似L站那种免费又好用的iOS客户端，求推荐。"
+    },
+    {
+      "id": "afa167348a40",
+      "title": "yfinance vs AKShare vs OpenBB vs EODHD APIs: Choosing Market Data for Python Backtesting",
+      "url": "https://dev.to/jun_yin_6302a0bd8ff9871c1/yfinance-vs-akshare-vs-openbb-vs-eodhd-apis-choosing-market-data-for-python-backtesting-3233",
+      "source": "Dev.to",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796872216,
+      "fetched_at": 1796872621,
+      "summary": "Disclosure: I run aiquantnav.com , which is an affiliate partner of EODHD APIs. The other three projects are free/open-source and I have no",
+      "summary_zh": "披露：我经营 aiquantnav.com，它是 EODHD API 的附属合作伙伴。其他三个项目是免费/开源的，我没有",
+      "title_zh": "yfinance vs AKShare vs OpenBB vs EODHD API：为 Python 回测选择市场数据"
     },
     {
       "id": "c5b642372236",
@@ -51,11 +75,101 @@
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1796863702,
+      "ts": 1796872181,
       "fetched_at": 1796812262,
       "summary": "Find exploited vulnerabilities in your dependencies, free",
       "title_zh": "Fencer Intel：免费查找依赖项中被利用的漏洞",
       "summary_zh": "免费查找依赖项中被利用的漏洞"
+    },
+    {
+      "id": "9e3011185d54",
+      "title": "We run a verdict data factory for AI-agent supply-chain risk — free tier is open, audits settle on-chain via x402",
+      "url": "https://dev.to/correctover/we-run-a-verdict-data-factory-for-ai-agent-supply-chain-risk-free-tier-is-open-audits-settle-5f32",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796871818,
+      "fetched_at": 1796872621,
+      "summary": "Every day our pipeline runs a live scan across the npm ecosystem and emits verdicts — machine-readable judgments about what an AI-agent pack",
+      "summary_zh": "每天，我们的管道都会对 npm 生态系统进行实时扫描并发出判决 - 关于 AI 代理包内容的机器可读判断",
+      "title_zh": "我们为人工智能代理供应链风险运行一个判决数据工厂——免费层开放，审计通过 x402 在链上结算"
+    },
+    {
+      "id": "73cd9108430f",
+      "title": "Career Visibility Report by Trove",
+      "url": "https://www.producthunt.com/products/career-visibility-report-by-trove",
+      "source": "Product Hunt",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796870940,
+      "fetched_at": 1796812262,
+      "summary": "See what AI tells people about you for free",
+      "title_zh": "Career Visibility Report by Trove：免费查看人工智能如何告诉人们有关您的信息",
+      "summary_zh": "免费查看人工智能如何告诉人们有关您的信息"
+    },
+    {
+      "id": "a2758c06cf00",
+      "title": "Show HN: 2,880 live-verified free public APIs and $0-token AI endpoints",
+      "url": "https://nexaiz.com/free-apis",
+      "source": "Hacker News",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796869248,
+      "fetched_at": 1796872621,
+      "summary": "",
+      "title_zh": "Show HN：2,880 个经过实时验证的免费公共 API 和 0 美元代币 AI 端点"
+    },
+    {
+      "id": "dbb063ae73b5",
+      "title": "115 网盘现在可以领免费空间（非推广）",
+      "url": "https://www.v2ex.com/t/1263525",
+      "source": "V2EX",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796868882,
+      "fetched_at": 1796872621,
+      "summary": "每注册一年=5tb 空间 是个限时活动，登录以后就能看见 https://115.com/storage/endorse"
+    },
+    {
+      "id": "a61fdf49cd88",
+      "title": "Free – Agent to find job, practise and coach",
+      "url": "https://prepin.ai/",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796868133,
+      "fetched_at": 1796872621,
+      "summary": "",
+      "title_zh": "免费 – 代理寻找工作、练习和教练"
+    },
+    {
+      "id": "d12d98735791",
+      "title": "免费开源的 V2EX 客户端上架了",
+      "url": "https://www.v2ex.com/t/1263510",
+      "source": "V2EX",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796867476,
+      "fetched_at": 1796872621,
+      "summary": "知道这里的客户端没有一万也有八千了，但各有各的特色： - 好看又好用的要收费 - 个性化带上小组件的要收费 - 免费的还不开源 - 又开源又免费的不咋更新了或者被上架拦住了 那么我蹬一个，已经上架 appstore（不包含国区） https://i.imgur.com/OTMKX"
+    },
+    {
+      "id": "90241b162fb9",
+      "title": "上海联通可以领取 0 元 70G",
+      "url": "https://www.v2ex.com/t/1263501",
+      "source": "V2EX",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796867022,
+      "fetched_at": 1796872621,
+      "summary": "主卡类套餐（B2I、快卡、流量王三类）的部分套餐 可以联系客服自测"
     },
     {
       "id": "be8f4eb9818f",
@@ -81,20 +195,8 @@
       "ts": 1796862795,
       "fetched_at": 1796865770,
       "summary": "tldr: i host an instance at https://cobalt.cloudwaddie.com Hi HN, Since the official Cobalt instance (cobalt.tools) dropped YouTube and seve",
-      "summary_zh": "tldr：我在 https://cobalt.cloudwaddie.com 托管一个实例，HN 您好，由于官方 Cobalt 实例 (cobalt.tools) 放弃了 YouTube 和 seve",
-      "title_zh": "免费的 Cobalt 实例"
-    },
-    {
-      "id": "7475679cdb44",
-      "title": "做了一个聚合 Steam / Epic / GOG / Xbox 喜加一与免费周末试玩的实时追踪站",
-      "url": "https://www.v2ex.com/t/1263483",
-      "source": "V2EX",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796862672,
-      "fetched_at": 1796865770,
-      "summary": "站点地址：https://freevideogamesweekenddeals.net/ 平时每到周四到周末，Epic 每周喜加一、Steam 免费周末/限时 100% Off、Xbox Free Play Days、GOG 限免都会集中放出来。之前看过的不少聚合站有几个用起来比"
+      "title_zh": "免费的 Cobalt 实例",
+      "summary_zh": "tldr：我在 https://cobalt.cloudwaddie.com 托管一个实例，HN 您好，由于官方 Cobalt 实例 (cobalt.tools) 放弃了 YouTube 和 seve"
     },
     {
       "id": "9a5f2636ff03",
@@ -111,32 +213,6 @@
       "title_zh": "大多数“免费人工智能工具”列表告诉您工具，而不是限制"
     },
     {
-      "id": "ee0313c0238f",
-      "title": "放福利了，快来115 免费领空间",
-      "url": "https://www.nodeseek.com/post-1118533-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796859120,
-      "fetched_at": 1796860523,
-      "summary": "直接扫下面二维码，查看和领取你的空间"
-    },
-    {
-      "id": "24ee764184b8",
-      "title": "Check a CVE against CISA KEV from your MCP client",
-      "url": "https://dev.to/midkernel/check-a-cve-against-cisa-kev-from-your-mcp-client-1pb2",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796858777,
-      "fetched_at": 1796860523,
-      "summary": "Midkernel Threat Intel publishes a free, read-only MCP server over public-source threat evidence. It needs no account, API key or credits. T",
-      "summary_zh": "中内核威胁 英特尔根据公共源威胁证据发布免费、只读 MCP 服务器。它不需要帐户、API 密钥或积分。时间",
-      "title_zh": "从 MCP 客户端检查 CVE 与 CISA KEV"
-    },
-    {
       "id": "f320ff0c7020",
       "title": "BaitGuard: Open-source bait-file antivirus for Windows that freezes info-stealer",
       "url": "https://github.com/socialtommy/BaitGuard",
@@ -148,20 +224,6 @@
       "fetched_at": 1796856649,
       "summary": "",
       "title_zh": "BaitGuard：适用于 Windows 的开源诱饵文件防病毒软件，可冻结信息窃取者"
-    },
-    {
-      "id": "201d3b06a58b",
-      "title": "Estimating Multi-Turn AI Agent & Prompt-Caching API Costs Before You Ship (JS Formula + Free Tool)",
-      "url": "https://dev.to/nabil_zaqout_f53c887ccd02/estimating-multi-turn-ai-agent-prompt-caching-api-costs-before-you-ship-js-formula-free-tool-5hk8",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796853696,
-      "fetched_at": 1796856649,
-      "summary": "Multi-turn AI agents burn far more input tokens than single-turn chatbots because every single tool call or reasoning step replays the growi",
-      "summary_zh": "多轮人工智能代理比单轮聊天机器人消耗更多的输入令牌，因为每个工具调用或推理步骤都会重播增长的过程。",
-      "title_zh": "在发货前估算多轮 AI 代理和提示缓存 API 成本（JS 公式 + 免费工具）"
     },
     {
       "id": "1a4648198eaf",
@@ -213,18 +275,6 @@
       "summary": "Hello LET community! 👋 To celebrate our presence on LowEndTalk, Infrawire is giving away 10x VPS Entry for 1 month, with the location of you",
       "title_zh": "[赠品] Infrawire：10 个免费 NVMe VPS（4GB RAM，25TB）- 新加拿大位置 + 选择您的位置",
       "summary_zh": "你好，让社区！ 👋 为了庆祝我们出现在 LowEndTalk，Infrawire 将赠送 1 个月的 10 倍 VPS 条目，以及您的位置"
-    },
-    {
-      "id": "30f27d4ac0a6",
-      "title": "真的有点吓人了",
-      "url": "https://www.nodeseek.com/post-1118455-1",
-      "source": "NodeSeek",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "2027-02-20",
-      "ts": 1796842903,
-      "fetched_at": 1796843333,
-      "summary": "我在115生活已经12年了。我领到了75TB长期空间。领长期空间·好运天天见抽长期VIP(高级版)·老乡星期五抽现金，头奖18000元(税前)欢迎扫码看看，符合条件的老乡可以免费领空间。活动到元宵节2027年02月20日结束。https://115.com/storage/end"
     },
     {
       "id": "58686f53310a",
@@ -306,18 +356,6 @@
       "fetched_at": 1796834447,
       "summary": "",
       "title_zh": "Show HN：一款理财规划应用程序：本地、无账户、无人工智能、无广告、免费"
-    },
-    {
-      "id": "306996847fec",
-      "title": "115 周年庆福利，免费领取几十 T 空间，我领了 60T",
-      "url": "https://www.v2ex.com/t/1263466",
-      "source": "V2EX",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "2027-02-20",
-      "ts": 1796833786,
-      "fetched_at": 1796834447,
-      "summary": "https://i.imgur.com/zhyCQ4n.png 14 年注册的了，领到了 60T 活动到元宵节 2027 年 02 月 20 日 结束。 领取链接：https://115.com/storage/endorse 看看你们能领到多少"
     },
     {
       "id": "dea618c6c105",
@@ -411,32 +449,6 @@
       "fetched_at": 1796828197,
       "summary": "",
       "title_zh": "Show HN：KleanStack – 免费的本地优先开发磁盘清理器（Windows 和 Mac）"
-    },
-    {
-      "id": "bf0e35a35c50",
-      "title": "Show HN: Open Secret Manager – server-free P2P password manager in Rust",
-      "url": "https://github.com/tksuns12/open-secret-manager",
-      "source": "Hacker News",
-      "category": "服务器与容器",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796822316,
-      "fetched_at": 1796828197,
-      "summary": "",
-      "title_zh": "Show HN：Open Secret Manager – Rust 中的无服务器 P2P 密码管理器"
-    },
-    {
-      "id": "8e49856ab0bf",
-      "title": "Show HN: CastBay – Free and Open-Source AirPlay/DLNA Receiver for Android TV",
-      "url": "https://castbay.weenas.com/",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796821107,
-      "fetched_at": 1796821119,
-      "summary": "",
-      "title_zh": "Show HN：CastBay – 适用于 Android TV 的免费开源 AirPlay/DLNA 接收器"
     },
     {
       "id": "89ab820edd61",
@@ -687,6 +699,20 @@
       "summary_zh": "IPYE.com 正在测试免费 ISP IPv6 代理，最长可用一个月（或至测试结束），主要用于压力测试…"
     },
     {
+      "id": "9fde099125c3",
+      "title": "onuncapca1973/patchmind-free-api-for-blender：Free AI for Blender that edits only what you select: draw a region, pick fa",
+      "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796642212,
+      "fetched_at": 1796872621,
+      "summary": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it.",
+      "title_zh": "onuncapca1973/patchmind-free-api-for-blender：Blender 的免费 AI 仅编辑您选择的内容：绘制区域、选取面或单击对象以重新纹理、重新设计样式、雕刻或交换它。",
+      "summary_zh": "Blender 的免费 AI 仅编辑您选择的内容：绘制区域、选取面或单击对象以重新纹理、重新设计样式、雕刻或交换它。"
+    },
+    {
       "id": "ca68d064fc53",
       "title": "tadshino/free-model-rotation-skill-for-ai-agents：Agent skill for free-LLM operations — ① Monthly survey catches new free",
       "url": "https://github.com/tadshino/free-model-rotation-skill-for-ai-agents",
@@ -699,20 +725,6 @@
       "summary": "Agent skill for free-LLM operations — ① Monthly survey catches new free models, tier changes & shutdowns from primary sources · ② Pinned usa",
       "title_zh": "tadshino/free-model-rotation-skill-for-ai-agents：免费法学硕士业务的代理技能 — ① 每月调查从主要来源捕获新的免费模型、等级变更和关闭 · ② 固定美国",
       "summary_zh": "免费法学硕士业务的代理技能 — ① 每月调查从主要来源捕获新的免费模型、等级变更和关闭 · ② 固定美国"
-    },
-    {
-      "id": "d4fd3bd82e8f",
-      "title": "zeroLR/colab-llm-playground：Colab CLI open-source LLM playground scripts, Google Drive symlink-free model cache, researc",
-      "url": "https://github.com/zeroLR/colab-llm-playground",
-      "source": "GitHub",
-      "category": "GPU算力",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796525386,
-      "fetched_at": 1796812262,
-      "summary": "Colab CLI open-source LLM playground scripts, Google Drive symlink-free model cache, research report, and Antigravity Colab GPU Monitor plug",
-      "title_zh": "zeroLR/colab-llm-playground：Colab CLI 开源 LLM 游乐场脚本、Google Drive 无符号链接模型缓存、研究报告和 Antigravity Colab GPU 监视器插件",
-      "summary_zh": "Colab CLI 开源 LLM 游乐场脚本、Google Drive 无符号链接模型缓存、研究报告和 Antigravity Colab GPU 监视器插件"
     }
   ]
 }
