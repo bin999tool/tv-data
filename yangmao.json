@@ -1,8 +1,75 @@
 {
-  "version": 56,
-  "updatedAt": "2026-12-11T22:26:36+08:00",
-  "fingerprint": "03ff92c31689ea750245fd983e1470abccc0d2bf9915869f918b18b30ea3143c",
+  "version": 57,
+  "updatedAt": "2026-12-11T23:59:16+08:00",
+  "fingerprint": "02c51a104ba069665b9d327002e9d37d16b566ad5bacd44e91bc31e164cf4349",
   "items": [
+    {
+      "id": "aab03e404276",
+      "title": "Built free credits directory for AI tokens, GPUs and agentic tools",
+      "url": "https://www.aicredits.space/",
+      "source": "Hacker News",
+      "category": "GPU算力",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797004138,
+      "fetched_at": 1797004713,
+      "summary": "",
+      "title_zh": "为 AI 代币、GPU 和代理工具构建免费积分目录"
+    },
+    {
+      "id": "e1a073945356",
+      "title": "发现一个打开就能玩的网页游戏站：60+ 款免费游戏，还能拉朋友联机",
+      "url": "https://www.v2ex.com/t/1264023",
+      "source": "V2EX",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797003500,
+      "fetched_at": 1797004713,
+      "summary": "- **简体中文主站（星入幻境）** [https://www.xrhshui.com/zh/](https://www.xrhshui.com/zh/) - **英文主站（XEROSH）** [https://www.xrhshui.com/](https://www.xrhs",
+      "summary_zh": "- **简体中文主站（星入幻境）** [ - **英文主站（XEROSH）** ["
+    },
+    {
+      "id": "4cee10124419",
+      "title": "CosyVoice 3: Clone a Voice in 9 Languages for Free — Open-Source Guide",
+      "url": "https://dev.to/haroonch_rashid_72f1d7e31/cosyvoice-3-clone-a-voice-in-9-languages-for-free-open-source-guide-4bbl",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797003391,
+      "fetched_at": 1797004713,
+      "summary": "CosyVoice 3 is a free, open-source voice cloning and text-to-speech model from Alibaba's FunAudioLLM team. It clones a voice in 9 languages",
+      "summary_zh": "CosyVoice 3是来自阿里巴巴FunAudioLLM团队的免费开源语音克隆和文本转语音模型。它克隆了 9 种语言的声音",
+      "title_zh": "CosyVoice 3：免费克隆 9 种语言的声音 — 开源指南"
+    },
+    {
+      "id": "b7402a55c01f",
+      "title": "Build Hallucination-Free AI Knowledge Bases: Top Free RAG & Vector Search Tools in 2026",
+      "url": "https://dev.to/aidevtoolkit/build-hallucination-free-ai-knowledge-bases-top-free-rag-vector-search-tools-in-2026-4eg3",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797002435,
+      "fetched_at": 1797004713,
+      "summary": "Connecting large language models to private company docs, wikis, and product manuals without hallucinated answers is essential for modern AI",
+      "summary_zh": "将大型语言模型连接到私人公司文档、维基百科和产品手册而不产生幻觉答案对于现代人工智能至关重要",
+      "title_zh": "构建无幻觉的人工智能知识库：2026 年顶级免费 RAG 和矢量搜索工具"
+    },
+    {
+      "id": "66f2daef15d0",
+      "title": "Patched – free, open-source Mac app updater, Homebrew, Sparkle, Electron",
+      "url": "https://patched.im/",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797001037,
+      "fetched_at": 1797004713,
+      "summary": "",
+      "title_zh": "已修补 – 免费、开源 Mac 应用程序更新程序、Homebrew、Sparkle、Electron"
+    },
     {
       "id": "5a6fba2df2bc",
       "title": "Building Zero-Trust Guardrails for AI Agents: Lessons from CyberGate & FlagGate (Plus Free Microsoft Learn Paths)",
@@ -435,20 +502,6 @@
       "summary_zh": "腾讯云12.12秒杀狂欢10:00开始，每整点1场，共13场·轻量2核4G88元/年（1.1折）·轻量2核2G一年58元/3年199元（折合5.53元/月）·海外轻量99元/年·国内/海外轻量续费3.5折/年起另有.xyz域名首单0元、CloudBase多款商品限时优惠"
     },
     {
-      "id": "9e8757010b9b",
-      "title": "Wan 2.7 Image Spicy vs Pro Spicy: $0.03 or $0.075?",
-      "url": "https://dev.to/sirayb96080876b90914/wan-27-image-spicy-vs-pro-spicy-003-or-0075-k26",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796961271,
-      "fetched_at": 1796961897,
-      "summary": "Wan 2.7 Image Pro Spicy is the $0.075-per-image tier of Alibaba's Wan 2.7 Image model on Siray AI; Wan 2.7 Image Spicy is the $0.03 tier. Th",
-      "summary_zh": "Wan 2.7 Image Pro Spicy 是 Siray AI 上阿里巴巴 Wan 2.7 Image 模型的每张图像 0.075 美元的价格； Wan 2.7 Image Spicy 是 0.03 美元级别。钍",
-      "title_zh": "Wan 2.7 Image Spicy 与 Pro Spicy：0.03 美元还是 0.075 美元？"
-    },
-    {
       "id": "0cf4be01e015",
       "title": "Doing saas for free, geting money from public company",
       "url": "https://news.ycombinator.com/item?id=50848354",
@@ -461,20 +514,6 @@
       "summary": "Build the same product as a public company, offer it for free, and then short their stock. I tried to post an article about this a few days",
       "title_zh": "免费做SaaS，从上市公司拿钱",
       "summary_zh": "开发与上市公司相同的产品，免费提供，然后做空其股票。几天我试图发表一篇关于此的文章"
-    },
-    {
-      "id": "a79adbf37485",
-      "title": "วิธีติดตั้ง Vidu S3 แบบฟรีบนเครื่อง: รันโมเดลด้วย GPU ของคุณเอง",
-      "url": "https://dev.to/thanawat_wonchai/withiitidtang-vidu-s3-aebbfriibnekhruueng-ranomedldwy-gpu-khngkhuneng-32d1",
-      "source": "Dev.to",
-      "category": "GPU算力",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796961144,
-      "fetched_at": 1796961897,
-      "summary": "ใช่แล้ว คุณสามารถรัน Vidu S3 ฟรี ๆ บนฮาร์ดแวร์ของคุณเองได้ ทั้งน้ำหนักโมเดล (weights) โค้ดสำหรับ inference และ offline CLI มีราคา $0 และ rep",
-      "summary_zh": "没错，您可以在自己的硬件上免费运行Vidu S3。模型权重、推理代码和离线 CLI 的成本均为 0 美元，代表成本为 0 美元。",
-      "title_zh": "如何在您的计算机上免费安装 Vidu S3： 在您自己的 GPU 上运行模型。"
     },
     {
       "id": "826916a94bf2",
@@ -705,19 +744,6 @@
       "summary_zh": "免费查看人工智能如何告诉人们有关您的信息"
     },
     {
-      "id": "0ae361925c65",
-      "title": "Four coding agents were a crowd, so I built Tirion. It's free",
-      "url": "https://www.tirioncode.com",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796918968,
-      "fetched_at": 1796919385,
-      "summary": "",
-      "title_zh": "四个编码特工是一群人，所以我建造了提里奥。它是免费的"
-    },
-    {
       "id": "02d7a174a096",
       "title": "ColonyMizukageFoster/disney-plus-premium：Disney+ Premium is Disney's top-tier subscription plan that provides ad-free st",
       "url": "https://github.com/ColonyMizukageFoster/disney-plus-premium",
@@ -813,19 +839,6 @@
       "fetched_at": 1796913063,
       "summary": "💻基本信息++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[1m硬件质量体检报告：[36m23.238.*.*[0m[4mhttps://github.com/xykt",
       "summary_zh": "💻基本信息++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[1m硬件质量体检报告：[36m23.238.*.*[0m[4m"
-    },
-    {
-      "id": "ee60a8a5c4f6",
-      "title": "Show HN: 2,550 free LinkedIn-style puzzle boards, each checked by a solver",
-      "url": "https://puzzleanswertoday.com/queens-unlimited/",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796911642,
-      "fetched_at": 1796913063,
-      "summary": "",
-      "title_zh": "Show HN：2,550 个免费的 LinkedIn 风格的拼图板，每个都由求解器检查"
     },
     {
       "id": "ad326e01c075",
@@ -1097,19 +1110,6 @@
       "summary": "Remove Gemini & AI Overviews from Google Search, Gmail, Docs, Sheets, Slides and Drive. Free, open-source extension for Chrome and Firefox.",
       "title_zh": "doesthings/degemini：从 Google 搜索、Gmail、文档、表格、幻灯片和云端硬盘中删除 Gemini 和 AI 概述。免费、开源的 Chrome 扩展程序。没有跟踪。",
       "summary_zh": "从 Google 搜索、Gmail、文档、表格、幻灯片和云端硬盘中删除 Gemini 和 AI 概述。免费、开源的 Chrome 扩展程序。没有跟踪。"
-    },
-    {
-      "id": "306996847fec",
-      "title": "115 周年庆福利，免费领取几十 T 空间，我领了 60T",
-      "url": "https://www.v2ex.com/t/1263466",
-      "source": "V2EX",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "2027-02-20",
-      "ts": 1796833786,
-      "fetched_at": 1796948913,
-      "summary": "https://i.imgur.com/zhyCQ4n.png 14 年注册的了，领到了 60T 活动到元宵节 2027 年 02 月 20 日 结束。 领取链接：https://115.com/storage/endorse 看看你们能领到多少",
-      "summary_zh": "14 年注册的了，领到了 60T 活动到元宵节 2027 年 02 月 20 日 结束。 领取链接： 看看你们能领到多少"
     },
     {
       "id": "6f5380ccd29d",
