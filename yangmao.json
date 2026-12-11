@@ -1,8 +1,36 @@
 {
-  "version": 48,
-  "updatedAt": "2026-12-11T08:54:45+08:00",
-  "fingerprint": "d956dbc1bc3921430cee7e626a72eb455013a02449f0dd06fde8f4cc7b0e35a0",
+  "version": 49,
+  "updatedAt": "2026-12-11T10:25:28+08:00",
+  "fingerprint": "14d350dd82034cd4736dfa6c69b7cec348bf3a55faa4baffa88bf6390e605667",
   "items": [
+    {
+      "id": "321488253898",
+      "title": "Microsoft's MAI Code 2.1 Ties GPT-6.2 Astra on the Coding Agent Index at $0.52 a Task — Here's the Catch",
+      "url": "https://dev.to/yehechuhai/microsofts-mai-code-21-ties-gpt-62-astra-on-the-coding-agent-index-at-052-a-task-heres-the-3ebm",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796955598,
+      "fetched_at": 1796955864,
+      "summary": "Microsoft's in-house coding model just got its first independent check — and the headline number is a tie. Artificial Analysis scored MAI Co",
+      "summary_zh": "微软的内部编码模型刚刚得到了第一次独立检查——标题数字是平局。人工分析评分MAI Co",
+      "title_zh": "Microsoft 的 MAI Code 2.1 以每项任务 0.52 美元的价格与 GPT-6.2 Astra 并列编码代理指数 — 这里有一个要点"
+    },
+    {
+      "id": "007bb2d2009b",
+      "title": "camelRun by camelAI",
+      "url": "https://www.producthunt.com/products/camelai",
+      "source": "Product Hunt",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796954117,
+      "fetched_at": 1796893639,
+      "summary": "Spin up reliable AI agents fast. Any model. $0 when idle.",
+      "title_zh": "camelRun by camelAI：快速启动可靠的人工智能代理。任何型号。闲置时 0 美元。",
+      "summary_zh": "快速启动可靠的人工智能代理。任何型号。闲置时 0 美元。"
+    },
     {
       "id": "232c28e82894",
       "title": "长江存储计划在武汉新建 4 座工厂，最多增至第 7 工厂",
@@ -98,20 +126,6 @@
       "summary_zh": "上一篇帖子介绍了NetcupEOSFriends&Family免费活动、200欧元额度及20核64GB资源配额。这篇主要分享具体开机流程，以及如何配置独立公网IP、ACL防火墙和ROOT远程登录。EOS和传统NetcupVPS的管理方式有些区别，创建机器后并不会直接拥有独立公网I"
     },
     {
-      "id": "007bb2d2009b",
-      "title": "camelRun by camelAI",
-      "url": "https://www.producthunt.com/products/camelai",
-      "source": "Product Hunt",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796943492,
-      "fetched_at": 1796893639,
-      "summary": "Spin up reliable AI agents fast. Any model. $0 when idle.",
-      "title_zh": "camelRun by camelAI：快速启动可靠的人工智能代理。任何型号。闲置时 0 美元。",
-      "summary_zh": "快速启动可靠的人工智能代理。任何型号。闲置时 0 美元。"
-    },
-    {
       "id": "c5b642372236",
       "title": "Fencer Intel",
       "url": "https://www.producthunt.com/products/fencer-intel",
@@ -176,8 +190,8 @@
       "ts": 1796940338,
       "fetched_at": 1796944869,
       "summary": "Hi everyone! My team and I were building some projects that require constant use of several hosts and everyone needs to have access to them,",
-      "summary_zh": "大家好！我和我的团队正在构建一些需要不断使用多个主机的项目，并且每个人都需要访问它们，",
-      "title_zh": "Show HN：Detour – 适用于 Teams 的免费开源 SSH/SFTP 客户端"
+      "title_zh": "Show HN：Detour – 适用于 Teams 的免费开源 SSH/SFTP 客户端",
+      "summary_zh": "大家好！我和我的团队正在构建一些需要不断使用多个主机的项目，并且每个人都需要访问它们，"
     },
     {
       "id": "766c6a6a75a4",
@@ -329,6 +343,20 @@
       "title_zh": "[NQ] netcup eos 16C/64G/100G：netcup还是有钱，让兄弟们免费用💻基本信息🎬IP质量🌐网络质量📍回程路由NodeQuality链接"
     },
     {
+      "id": "73cd9108430f",
+      "title": "Career Visibility Report by Trove",
+      "url": "https://www.producthunt.com/products/career-visibility-report-by-trove",
+      "source": "Product Hunt",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796924019,
+      "fetched_at": 1796955864,
+      "summary": "See what AI tells people about you for free",
+      "summary_zh": "免费查看人工智能如何告诉人们有关您的信息",
+      "title_zh": "Career Visibility Report by Trove：免费查看人工智能如何告诉人们有关您的信息"
+    },
+    {
       "id": "0ae361925c65",
       "title": "Four coding agents were a crowd, so I built Tirion. It's free",
       "url": "https://www.tirioncode.com",
@@ -382,6 +410,20 @@
       "summary": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
       "title_zh": "RitOnchain/awesome-free-ai-apis：每个免费 AI API 的精选工厂：89 个经过验证的提供商、458 个免费模型以及每月多达 200,000 个免费请求。",
       "summary_zh": "每个免费 AI API 的精选工厂：89 个经过验证的提供商、458 个免费模型以及每月多达 200,000 个免费请求。"
+    },
+    {
+      "id": "e0768ac4b02a",
+      "title": "henney1000/3d-character-mocap-pipeline：Free 2D-to-3D game character pipeline (Blender 4.2, Mixamo mocap retargeting, Ver",
+      "url": "https://github.com/henney1000/3d-character-mocap-pipeline",
+      "source": "GitHub",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796913498,
+      "fetched_at": 1796955864,
+      "summary": "Free 2D-to-3D game character pipeline (Blender 4.2, Mixamo mocap retargeting, Verlet cloth/tail physics, interactive 3D weapon socket tuner,",
+      "title_zh": "henney1000/3d-character-mocap-pipeline：免费 2D 到 3D 游戏角色管道（Blender 4.2、Mixamo mocap 重定向、Verlet 布/尾巴物理、交互式 3D 武器插槽调谐器、",
+      "summary_zh": "免费 2D 到 3D 游戏角色管道（Blender 4.2、Mixamo mocap 重定向、Verlet 布/尾巴物理、交互式 3D 武器插槽调谐器、"
     },
     {
       "id": "c56c16a06a65",
@@ -975,20 +1017,6 @@
       "summary": "https://freedns.my/zh 可以升级永久不需要续期在兑换中心填兑换码： PERM-4037-EE44永久升级券3STAR-7EED-002FSTAR20STAR-77F3-C6BESTAR*3（STAR可兑换永久升级券）可托管cf域名pvf.cc，kz.ci，xy",
       "fetched_at": 1796753251,
       "summary_zh": "可以升级永久不需要续期在兑换中心填兑换码： PERM-4037-EE44永久升级券3STAR-7EED-002FSTAR20STAR-77F3-C6BESTAR*3（STAR可兑换永久升级券）可托管cf域名pvf.cc，kz.ci，xy"
-    },
-    {
-      "id": "93f60221b5bd",
-      "title": "aisite209-dev/ai-model：Best Free AI Image And Realistic Video Generation: https://rssbandit.org/nsfw-ai-generator/",
-      "url": "https://github.com/aisite209-dev/ai-model",
-      "source": "GitHub",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796745958,
-      "fetched_at": 1796809650,
-      "summary": "Best Free AI Image And Realistic Video Generation: https://rssbandit.org/nsfw-ai-generator/",
-      "title_zh": "aisite209-dev/ai-model：免费 AI 图片与写实视频生成",
-      "summary_zh": "免费 AI 图片与写实视频生成。"
     },
     {
       "id": "b2681f2fe646",
