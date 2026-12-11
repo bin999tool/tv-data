@@ -1,7 +1,7 @@
 {
-  "version": 47,
-  "updatedAt": "2026-12-11T08:50:55+08:00",
-  "fingerprint": "1b2d457f84a0bc3824c723831877ce33bd6e811dfc4dba4fea1d1891841993f7",
+  "version": 48,
+  "updatedAt": "2026-12-11T08:54:45+08:00",
+  "fingerprint": "d956dbc1bc3921430cee7e626a72eb455013a02449f0dd06fde8f4cc7b0e35a0",
   "items": [
     {
       "id": "232c28e82894",
@@ -13,7 +13,8 @@
       "expiry": "",
       "ts": 1796948597,
       "fetched_at": 1796948913,
-      "summary": "中国存储芯片大厂长江存储科技（YMTC）计划在武汉新建四座工厂。多名知情人士称，新工厂将自2027年起陆续建成，总数增至第7工厂。长江存储是中国最大的NAND型闪存企业。报道称，该公司一旦增产，铠侠控股等多家厂商可能受到存储价格下跌的影响。"
+      "summary": "中国存储芯片大厂长江存储科技（YMTC）计划在武汉新建四座工厂。多名知情人士称，新工厂将自2027年起陆续建成，总数增至第7工厂。长江存储是中国最大的NAND型闪存企业。报道称，该公司一旦增产，铠侠控股等多家厂商可能受到存储价格下跌的影响。",
+      "summary_zh": "中国存储芯片大厂长江存储科技（YMTC）计划在武汉新建四座工厂。多名知情人士称，新工厂将自2027年起陆续建成，总数增至第7工厂。长江存储是中国最大的NAND型闪存企业。报道称，该公司一旦增产，铠侠控股等多家厂商可能受到存储价格下跌的影响。"
     },
     {
       "id": "26ffe2c38b14",
@@ -39,7 +40,8 @@
       "expiry": "",
       "ts": 1796947405,
       "fetched_at": 1796948913,
-      "summary": "最近刷 X 刷得越来越多，深感广告和 Bot 号越发污染时间线；另外也想验证下跨 Provider Agent 协作工作流，于是有了这款 Fable 规划，Neon 编写，Astra 审查的客户端。 [![首页时间线](https://i.imgur.com/6rA91zql.j"
+      "summary": "最近刷 X 刷得越来越多，深感广告和 Bot 号越发污染时间线；另外也想验证下跨 Provider Agent 协作工作流，于是有了这款 Fable 规划，Neon 编写，Astra 审查的客户端。 [![首页时间线](https://i.imgur.com/6rA91zql.j",
+      "summary_zh": "最近刷 X 刷得越来越多，深感广告和 Bot 号越发污染时间线；另外也想验证下跨 Provider Agent 协作工作流，于是有了这款 Fable 规划，Neon 编写，Astra 审查的客户端。 [![首页时间线]("
     },
     {
       "id": "8396c3fe5daa",
@@ -79,7 +81,8 @@
       "expiry": "",
       "ts": 1796944802,
       "fetched_at": 1796944869,
-      "summary": "经过opencodego免费额度用的，连续找到好几次肥鱼找不到的bug，甚至gpt6.2astra也没翻出来。6.2astra感觉很拉，开到ultra还是啥都没翻出来。甚至有一次它放行了，代码直接粘贴到qwen4网页端找到快20个问题"
+      "summary": "经过opencodego免费额度用的，连续找到好几次肥鱼找不到的bug，甚至gpt6.2astra也没翻出来。6.2astra感觉很拉，开到ultra还是啥都没翻出来。甚至有一次它放行了，代码直接粘贴到qwen4网页端找到快20个问题",
+      "summary_zh": "经过opencodego免费额度用的，连续找到好几次肥鱼找不到的bug，甚至gpt6.2astra也没翻出来。6.2astra感觉很拉，开到ultra还是啥都没翻出来。甚至有一次它放行了，代码直接粘贴到qwen4网页端找到快20个问题"
     },
     {
       "id": "7a178e7fff5c",
@@ -91,7 +94,8 @@
       "expiry": "",
       "ts": 1796943622,
       "fetched_at": 1796944869,
-      "summary": "上一篇帖子介绍了NetcupEOSFriends&Family免费活动、200欧元额度及20核64GB资源配额。这篇主要分享具体开机流程，以及如何配置独立公网IP、ACL防火墙和ROOT远程登录。EOS和传统NetcupVPS的管理方式有些区别，创建机器后并不会直接拥有独立公网I"
+      "summary": "上一篇帖子介绍了NetcupEOSFriends&Family免费活动、200欧元额度及20核64GB资源配额。这篇主要分享具体开机流程，以及如何配置独立公网IP、ACL防火墙和ROOT远程登录。EOS和传统NetcupVPS的管理方式有些区别，创建机器后并不会直接拥有独立公网I",
+      "summary_zh": "上一篇帖子介绍了NetcupEOSFriends&Family免费活动、200欧元额度及20核64GB资源配额。这篇主要分享具体开机流程，以及如何配置独立公网IP、ACL防火墙和ROOT远程登录。EOS和传统NetcupVPS的管理方式有些区别，创建机器后并不会直接拥有独立公网I"
     },
     {
       "id": "007bb2d2009b",
@@ -131,7 +135,8 @@
       "expiry": "",
       "ts": 1796942258,
       "fetched_at": 1796944869,
-      "summary": "开了四台💻基本信息🎬IP质量🌐网络质量📍回程路由NodeQuality链接"
+      "summary": "开了四台💻基本信息🎬IP质量🌐网络质量📍回程路由NodeQuality链接",
+      "summary_zh": "开了四台💻基本信息🎬IP质量🌐网络质量📍回程路由NodeQuality链接"
     },
     {
       "id": "5d6db48456db",
@@ -143,7 +148,8 @@
       "expiry": "",
       "ts": 1796941990,
       "fetched_at": 1796944869,
-      "summary": "实测开了四台4h16g100g(NQhttps://www.nodeseek.com/post-1120850-1)Netcup新云平台EOS正式开启Friends&Family（亲友测试）阶段，目前所有Netcup用户均可通过CCP注册并立即使用。本人已经成功开出4台机器，整理"
+      "summary": "实测开了四台4h16g100g(NQhttps://www.nodeseek.com/post-1120850-1)Netcup新云平台EOS正式开启Friends&Family（亲友测试）阶段，目前所有Netcup用户均可通过CCP注册并立即使用。本人已经成功开出4台机器，整理",
+      "summary_zh": "实测开了四台4h16g100g(NQ"
     },
     {
       "id": "4f03c397798a",
@@ -252,7 +258,8 @@
       "expiry": "",
       "ts": 1796928585,
       "fetched_at": 1796929858,
-      "summary": "买了用不完，想找人分摊成本，可免费提供双ISP落地配套使用"
+      "summary": "买了用不完，想找人分摊成本，可免费提供双ISP落地配套使用",
+      "summary_zh": "买了用不完，想找人分摊成本，可免费提供双ISP落地配套使用"
     },
     {
       "id": "62afaf4e7875",
@@ -318,7 +325,8 @@
       "ts": 1796925219,
       "fetched_at": 1796925307,
       "summary": "netcup还是有钱，让兄弟们免费用💻基本信息🎬IP质量🌐网络质量📍回程路由NodeQuality链接",
-      "zh_fail_at": 1796944869
+      "summary_zh": "netcup还是有钱，让兄弟们免费用💻基本信息🎬IP质量🌐网络质量📍回程路由NodeQuality链接",
+      "title_zh": "[NQ] netcup eos 16C/64G/100G：netcup还是有钱，让兄弟们免费用💻基本信息🎬IP质量🌐网络质量📍回程路由NodeQuality链接"
     },
     {
       "id": "0ae361925c65",
@@ -358,7 +366,7 @@
       "ts": 1796917046,
       "fetched_at": 1796919385,
       "summary": "No more monitoring tools Signed-off-by: R.I.Pienaar <rip@devco.net>",
-      "title_zh": "免费服务清单更新：No more monitoring tools",
+      "title_zh": "免费服务清单更新：不再有监控工具 签署人：R.I.Pienaar",
       "summary_zh": "不再有监控工具 签署人：R.I.Pienaar"
     },
     {
@@ -385,7 +393,8 @@
       "expiry": "",
       "ts": 1796912266,
       "fetched_at": 1796913063,
-      "summary": "💻基本信息++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[1m硬件质量体检报告：[36m23.238.*.*[0m[4mhttps://github.com/xykt"
+      "summary": "💻基本信息++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[1m硬件质量体检报告：[36m23.238.*.*[0m[4mhttps://github.com/xykt",
+      "summary_zh": "💻基本信息++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[1m硬件质量体检报告：[36m23.238.*.*[0m[4m"
     },
     {
       "id": "ee60a8a5c4f6",
@@ -424,7 +433,8 @@
       "expiry": "",
       "ts": 1796905807,
       "fetched_at": 1796913063,
-      "summary": "平时在做小红书和抖音的桌面运营工具，发现很多做本地门店、家装、摄影和 B2B 的朋友，一上来并不是缺工具，而是根本不知道「评论区包含词 / 排除词」该怎么配——最常见的翻车就是把“多少钱”单独设成包含词，结果筛出一堆“这也太贵了多少钱啊”的吐槽评论。 为了方便大家不用装任何东西就"
+      "summary": "平时在做小红书和抖音的桌面运营工具，发现很多做本地门店、家装、摄影和 B2B 的朋友，一上来并不是缺工具，而是根本不知道「评论区包含词 / 排除词」该怎么配——最常见的翻车就是把“多少钱”单独设成包含词，结果筛出一堆“这也太贵了多少钱啊”的吐槽评论。 为了方便大家不用装任何东西就",
+      "summary_zh": "平时在做小红书和抖音的桌面运营工具，发现很多做本地门店、家装、摄影和 B2B 的朋友，一上来并不是缺工具，而是根本不知道「评论区包含词 / 排除词」该怎么配——最常见的翻车就是把“多少钱”单独设成包含词，结果筛出一堆“这也太贵了多少钱啊”的吐槽评论。 为了方便大家不用装任何东西就"
     },
     {
       "id": "c420f19b7503",
@@ -437,7 +447,7 @@
       "ts": 1796905503,
       "fetched_at": 1796913063,
       "summary": "Update Forminit’s free plan details Update the monthly submission limit from 100 to 250 and mention AI Classify, form analytics, conditional",
-      "title_zh": "免费服务清单更新：Update Forminit’s free plan details",
+      "title_zh": "免费服务清单更新：更新 Forminit 的免费计划详细信息将每月提交限制从 100 更新为 25",
       "summary_zh": "更新 Forminit 的免费计划详细信息将每月提交限制从 100 更新为 250，并提及 AI 分类、表单分析、条件"
     },
     {
@@ -451,8 +461,8 @@
       "ts": 1796904500,
       "fetched_at": 1796919385,
       "summary": "Add LogFunnel to Monitoring",
-      "title_zh": "免费服务清单更新：Add LogFunnel to Monitoring",
-      "summary_zh": "Add LogFunnel to Monitoring"
+      "title_zh": "免费服务清单更新：添加LogFunnel到监控",
+      "summary_zh": "添加LogFunnel到监控"
     },
     {
       "id": "5047f01a23de",
@@ -478,7 +488,8 @@
       "expiry": "",
       "ts": 1796896794,
       "fetched_at": 1796899833,
-      "summary": "作为 10 年+Android 开发，失业好几个月了，在运营 X、做自己的产品，想尝试借助 AI 走出新路 --- 已经 12 月了，26 年要结束了，X 也运营了几个月了。所以想着总结一波，于是借助 AI 搞了一个免费且纯前端运行的 X 总结工具，来总结下这几个月的运行情况。下"
+      "summary": "作为 10 年+Android 开发，失业好几个月了，在运营 X、做自己的产品，想尝试借助 AI 走出新路 --- 已经 12 月了，26 年要结束了，X 也运营了几个月了。所以想着总结一波，于是借助 AI 搞了一个免费且纯前端运行的 X 总结工具，来总结下这几个月的运行情况。下",
+      "summary_zh": "作为 10 年+Android 开发，失业好几个月了，在运营 X、做自己的产品，想尝试借助 AI 走出新路 --- 已经 12 月了，26 年要结束了，X 也运营了几个月了。所以想着总结一波，于是借助 AI 搞了一个免费且纯前端运行的 X 总结工具，来总结下这几个月的运行情况。下"
     },
     {
       "id": "935e3649dec3",
@@ -490,7 +501,8 @@
       "expiry": "",
       "ts": 1796892833,
       "fetched_at": 1796893639,
-      "summary": "很多人应该都跟我一样，读英文材料的时候，一个词查过好几次，换个地方再碰到，还是得查。 后来发现是查完就把窗口关了。这个词在哪句话里遇到的、当时怎么理解的，什么都没留下。也用了很多背单词的 APP，最后发现该忘的还是忘。 收集生词到自己的生词本可能是不少人的选择，但收集到生词本这个"
+      "summary": "很多人应该都跟我一样，读英文材料的时候，一个词查过好几次，换个地方再碰到，还是得查。 后来发现是查完就把窗口关了。这个词在哪句话里遇到的、当时怎么理解的，什么都没留下。也用了很多背单词的 APP，最后发现该忘的还是忘。 收集生词到自己的生词本可能是不少人的选择，但收集到生词本这个",
+      "summary_zh": "很多人应该都跟我一样，读英文材料的时候，一个词查过好几次，换个地方再碰到，还是得查。 后来发现是查完就把窗口关了。这个词在哪句话里遇到的、当时怎么理解的，什么都没留下。也用了很多背单词的 APP，最后发现该忘的还是忘。 收集生词到自己的生词本可能是不少人的选择，但收集到生词本这个"
     },
     {
       "id": "4f78edac0d2a",
@@ -571,7 +583,8 @@
       "expiry": "",
       "ts": 1796882258,
       "fetched_at": 1796948913,
-      "summary": "A➗真的牛逼，免费账号 on hold, 申请人工 review 直接封号。"
+      "summary": "A➗真的牛逼，免费账号 on hold, 申请人工 review 直接封号。",
+      "summary_zh": "A➗真的牛逼，免费账号 on hold, 申请人工 review 直接封号。"
     },
     {
       "id": "8f1d34d837c7",
@@ -597,7 +610,8 @@
       "expiry": "2027-02-20",
       "ts": 1796876134,
       "fetched_at": 1796879286,
-      "summary": "注册年限每满一年 5TB，最多 90TB， 还有 900 元 18 年的 vip 活动到元宵节 2027 年 02 月 20 日(周六) 23:59:59 结束 活动链接 https://115.com/storage/endorse > 注意：没开通 VIP 每月最高上传 50"
+      "summary": "注册年限每满一年 5TB，最多 90TB， 还有 900 元 18 年的 vip 活动到元宵节 2027 年 02 月 20 日(周六) 23:59:59 结束 活动链接 https://115.com/storage/endorse > 注意：没开通 VIP 每月最高上传 50",
+      "summary_zh": "注册年限每满一年 5TB，最多 90TB， 还有 900 元 18 年的 vip 活动到元宵节 2027 年 02 月 20 日(周六) 23:59:59 结束 活动链接 > 注意：没开通 VIP 每月最高上传 50"
     },
     {
       "id": "cd38863be46a",
@@ -623,7 +637,8 @@
       "expiry": "",
       "ts": 1796874699,
       "fetched_at": 1796948913,
-      "summary": "好像更好看了，实际用下来还行，点进去就放歌，没给我要会员，也没有一点广告（个人页面有会员提示横幅） 应用宝: https://sj.qq.com/appdetail/com.tencent.freemusic [![https://cdn.life/img/qq-music-li"
+      "summary": "好像更好看了，实际用下来还行，点进去就放歌，没给我要会员，也没有一点广告（个人页面有会员提示横幅） 应用宝: https://sj.qq.com/appdetail/com.tencent.freemusic [![https://cdn.life/img/qq-music-li",
+      "summary_zh": "好像更好看了，实际用下来还行，点进去就放歌，没给我要会员，也没有一点广告（个人页面有会员提示横幅） 应用宝: ["
     },
     {
       "id": "c8858f25e55a",
@@ -648,7 +663,8 @@
       "expiry": "",
       "ts": 1796872553,
       "fetched_at": 1796872621,
-      "summary": "RT，有意的佬请标明到期时间"
+      "summary": "RT，有意的佬请标明到期时间",
+      "summary_zh": "RT，有意的佬请标明到期时间"
     },
     {
       "id": "a2758c06cf00",
@@ -673,7 +689,8 @@
       "expiry": "",
       "ts": 1796868882,
       "fetched_at": 1796948913,
-      "summary": "每注册一年=5tb 空间 是个限时活动，登录以后就能看见 https://115.com/storage/endorse"
+      "summary": "每注册一年=5tb 空间 是个限时活动，登录以后就能看见 https://115.com/storage/endorse",
+      "summary_zh": "每注册一年=5tb 空间 是个限时活动，登录以后就能看见"
     },
     {
       "id": "a61fdf49cd88",
@@ -698,7 +715,8 @@
       "expiry": "",
       "ts": 1796867022,
       "fetched_at": 1796948913,
-      "summary": "主卡类套餐（B2I、快卡、流量王三类）的部分套餐 可以联系客服自测"
+      "summary": "主卡类套餐（B2I、快卡、流量王三类）的部分套餐 可以联系客服自测",
+      "summary_zh": "主卡类套餐（B2I、快卡、流量王三类）的部分套餐 可以联系客服自测"
     },
     {
       "id": "be8f4eb9818f",
@@ -779,7 +797,8 @@
       "expiry": "2027-02-20",
       "ts": 1796833786,
       "fetched_at": 1796948913,
-      "summary": "https://i.imgur.com/zhyCQ4n.png 14 年注册的了，领到了 60T 活动到元宵节 2027 年 02 月 20 日 结束。 领取链接：https://115.com/storage/endorse 看看你们能领到多少"
+      "summary": "https://i.imgur.com/zhyCQ4n.png 14 年注册的了，领到了 60T 活动到元宵节 2027 年 02 月 20 日 结束。 领取链接：https://115.com/storage/endorse 看看你们能领到多少",
+      "summary_zh": "14 年注册的了，领到了 60T 活动到元宵节 2027 年 02 月 20 日 结束。 领取链接： 看看你们能领到多少"
     },
     {
       "id": "f9f30098e3a7",
@@ -805,7 +824,8 @@
       "expiry": "",
       "ts": 1796820580,
       "fetched_at": 1796821119,
-      "summary": "刷ns看到https://www.nodeseek.com/post-1117256-1本来没打算尝试，因为心已死。最终还是没抵过那一瞬间的念头，试了试。从今天起我也是有🐢🐢的人了💻基本信息+++++++++++++++++++++++++++++++++++++++++++++"
+      "summary": "刷ns看到https://www.nodeseek.com/post-1117256-1本来没打算尝试，因为心已死。最终还是没抵过那一瞬间的念头，试了试。从今天起我也是有🐢🐢的人了💻基本信息+++++++++++++++++++++++++++++++++++++++++++++",
+      "summary_zh": "刷ns看到"
     },
     {
       "id": "bd8c108c585d",
@@ -817,7 +837,8 @@
       "expiry": "",
       "ts": 1796819725,
       "fetched_at": 1796821119,
-      "summary": "新写了一个 AI 语音面试工具，帮助大家针对某个具体岗位做面试训练及简历修改。送 10 个 50 元的兑换码，希望多多体验，提一些建议，万分感谢。 ![](https://i.v2ex.co/DU7M061u.jpeg) ![](https://i.v2ex.co/8diF6Wa"
+      "summary": "新写了一个 AI 语音面试工具，帮助大家针对某个具体岗位做面试训练及简历修改。送 10 个 50 元的兑换码，希望多多体验，提一些建议，万分感谢。 ![](https://i.v2ex.co/DU7M061u.jpeg) ![](https://i.v2ex.co/8diF6Wa",
+      "summary_zh": "新写了一个 AI 语音面试工具，帮助大家针对某个具体岗位做面试训练及简历修改。送 10 个 50 元的兑换码，希望多多体验，提一些建议，万分感谢。 ![]("
     },
     {
       "id": "2e2bea9105a5",
@@ -830,7 +851,7 @@
       "ts": 1796816121,
       "fetched_at": 1796948913,
       "summary": "![sNYa3gxTLPiGwNuvKhRTY4axbl4cWYMb.webp](https://cdn.nodeimage.com/i/sNYa3gxTLPiGwNuvKhRTY4axbl4cWYMb.webp) ![zZUrzQjX5EvxM4wTR4UJl6CXxnBxNQ",
-      "zh_fail_at": 1796948913
+      "summary_zh": "（图片内容，点原帖查看）"
     },
     {
       "id": "6f5380ccd29d",
@@ -870,7 +891,8 @@
       "expiry": "",
       "ts": 1796807865,
       "fetched_at": 1796948913,
-      "summary": "1http:/$R3EFNr35d2bdc8$[復淛整段文案并咑閞「网易云音乐」，领免费会员] 黑胶邀请官 五***信 送你网易云音乐 12 月黑胶会员卡，领取享 20+会员权益。https://163cn.tv/bmQS3dE3"
+      "summary": "1http:/$R3EFNr35d2bdc8$[復淛整段文案并咑閞「网易云音乐」，领免费会员] 黑胶邀请官 五***信 送你网易云音乐 12 月黑胶会员卡，领取享 20+会员权益。https://163cn.tv/bmQS3dE3",
+      "summary_zh": "1http:/$R3EFNr35d2bdc8$[復淛整段文案并咑閞「网易云音乐」，领免费会员] 黑胶邀请官 五***信 送你网易云音乐 12 月黑胶会员卡，领取享 20+会员权益。"
     },
     {
       "id": "3c2b1605e7b3",
@@ -896,7 +918,8 @@
       "expiry": "",
       "ts": 1796800880,
       "fetched_at": 1796948913,
-      "summary": "昨天刷到抖音上很火的那个 3D 圣诞树，感觉很有意思，就基于一个开源项目做了一个可交互的 3D 圣诞树。 你可以创建自己的圣诞树并挂上照片以及祝福送给自己的亲朋好友！ 你也可以创建自己的圣诞树，然后邀请亲朋好友挂上照片祝福你！ 网址：https://www.my3dtree.or"
+      "summary": "昨天刷到抖音上很火的那个 3D 圣诞树，感觉很有意思，就基于一个开源项目做了一个可交互的 3D 圣诞树。 你可以创建自己的圣诞树并挂上照片以及祝福送给自己的亲朋好友！ 你也可以创建自己的圣诞树，然后邀请亲朋好友挂上照片祝福你！ 网址：https://www.my3dtree.or",
+      "summary_zh": "昨天刷到抖音上很火的那个 3D 圣诞树，感觉很有意思，就基于一个开源项目做了一个可交互的 3D 圣诞树。 你可以创建自己的圣诞树并挂上照片以及祝福送给自己的亲朋好友！ 你也可以创建自己的圣诞树，然后邀请亲朋好友挂上照片祝福你！ 网址："
     },
     {
       "id": "4424b08433e1",
@@ -950,7 +973,8 @@
       "expiry": "",
       "ts": 1796753251,
       "summary": "https://freedns.my/zh 可以升级永久不需要续期在兑换中心填兑换码： PERM-4037-EE44永久升级券3STAR-7EED-002FSTAR20STAR-77F3-C6BESTAR*3（STAR可兑换永久升级券）可托管cf域名pvf.cc，kz.ci，xy",
-      "fetched_at": 1796753251
+      "fetched_at": 1796753251,
+      "summary_zh": "可以升级永久不需要续期在兑换中心填兑换码： PERM-4037-EE44永久升级券3STAR-7EED-002FSTAR20STAR-77F3-C6BESTAR*3（STAR可兑换永久升级券）可托管cf域名pvf.cc，kz.ci，xy"
     },
     {
       "id": "93f60221b5bd",
@@ -977,7 +1001,7 @@
       "ts": 1796624924,
       "fetched_at": 1796948913,
       "summary": "https://t.me/muse_token_store_bot?start=ref_6289609817 30 亿 https://t.me/xingliu_musebot?start=ref_6289609817 30 亿 https://t.me/MusePromoteB",
-      "zh_fail_at": 1796948913
+      "summary_zh": "30 亿 30 亿"
     },
     {
       "id": "ca68d064fc53",
@@ -1007,5 +1031,6 @@
       "title_zh": "zeroLR/colab-llm-playground：Colab命令行开源大模型实验场脚本",
       "summary_zh": "Colab命令行开源大模型实验场脚本：Google Drive免软链接的模型缓存、研究报告，以及Antigravity的Colab GPU监控插件……"
     }
-  ]
+  ],
+  "held": []
 }
