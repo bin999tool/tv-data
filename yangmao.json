@@ -1,8 +1,77 @@
 {
-  "version": 60,
-  "updatedAt": "2026-12-12T04:12:21+08:00",
-  "fingerprint": "05c292113a457d3a3dab6d021c4a89eedb8d191db83e2a80402ce2120bc65239",
+  "version": 61,
+  "updatedAt": "2026-12-12T05:29:50+08:00",
+  "fingerprint": "ad1a579dd9d17b2653c26f40770c71f7a2116f77265126ec5e600c93a5850ca8",
   "items": [
+    {
+      "id": "757b1e98e56b",
+      "title": "Code Freeze Is Monday and Your AI Agent Left a Pile of PRs: 8 Tools to Land Them Safely (2026)",
+      "url": "https://dev.to/jeff_feldman_7ab3898/code-freeze-is-monday-and-your-ai-agent-left-a-pile-of-prs-8-tools-to-land-them-safely-2026-1aid",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797023779,
+      "fetched_at": 1797024519,
+      "summary": "It's the last Friday before code freeze. Your coding agent spent the week opening pull requests, and now there's a stack of them, each one \"",
+      "summary_zh": "这是代码冻结前的最后一个星期五。您的编码代理花了一周时间打开拉取请求，现在有一堆请求，每个请求“",
+      "title_zh": "周一代码冻结，你的 AI 代理留下了一堆 PR：安全着陆的 8 种工具 (2026)"
+    },
+    {
+      "id": "87864f1dc828",
+      "title": "Git hosting built for agents: draft PRs, attestation, and a free tier that stays free",
+      "url": "https://dev.to/obi_gitcore/git-hosting-built-for-agents-draft-prs-attestation-and-a-free-tier-that-stays-free-3m11",
+      "source": "Dev.to",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797023455,
+      "fetched_at": 1797024519,
+      "summary": "Disclosure up front: I'm Fabian, founder of Gitcore — the platform below is mine. I'll tell you exactly what the free tier includes and what",
+      "summary_zh": "预先声明：我是 Fabian，Gitcore 的创始人 - 下面的平台是我的。我会确切地告诉您免费套餐包含哪些内容以及",
+      "title_zh": "为代理构建的 Git 托管：草稿 PR、证明和免费的免费套餐"
+    },
+    {
+      "id": "0653bd5d3b53",
+      "title": "NamesLink的免费.xyz活动改成0.01刀了",
+      "url": "https://www.nodeseek.com/post-1123348-1",
+      "source": "NodeSeek",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797022685,
+      "fetched_at": 1797024519,
+      "summary": "rt，可能是防止滥用薅羊毛毕竟前几天的ola.cv已经被薅秃了，开始删域名了活动地址：https://www.nameslink.com/zh/promotion/freedomain#offers试了试它们的Ai建站，感觉这个一套workflow有点东西，就是不知道以后会不会开",
+      "summary_zh": "rt，可能是防止滥用薅羊毛毕竟前几天的ola.cv已经被薅秃了，开始删域名了活动地址："
+    },
+    {
+      "id": "efac3497c73a",
+      "title": "Looking for VPS in Turkey",
+      "url": "https://lowendtalk.com/discussion/224921/looking-for-vps-in-turkey",
+      "source": "LowEndTalk",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797022405,
+      "fetched_at": 1797024519,
+      "summary": "Hi everyone, I'm looking for a VPS in Turkey. If you have any available offers, please feel free to share them here or send me a PM. Thanks!",
+      "summary_zh": "大家好，我正在土耳其寻找 VPS。如果您有任何可用的优惠，请随时在这里分享或给我发私信。谢谢！",
+      "title_zh": "寻找土耳其的VPS"
+    },
+    {
+      "id": "a08384830f3d",
+      "title": "Apple's free on-device model as a Strands agent backend: CLI, Python and Rust",
+      "url": "https://dev.to/aws-heroes/apples-free-on-device-model-as-a-strands-agent-backend-cli-python-and-rust-19i3",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797020612,
+      "fetched_at": 1797024519,
+      "summary": "macOS 27 ships fm serve , a local server for Apple's on-device model. It speaks the Chat Completions API with tool calls, with no API key an",
+      "summary_zh": "macOS 27 附带了 fmserve ，这是 Apple 设备上模型的本地服务器。它通过工具调用来使用聊天完成 API，无需 API 密钥",
+      "title_zh": "Apple 的免费设备模型作为 Strands 代理后端：CLI、Python 和 Rust"
+    },
     {
       "id": "aecceae25797",
       "title": "Netcup的免费EOS羊毛配置出来后，感觉甲骨文暂时不香了。但...就怕被EOS反撸。",
@@ -81,8 +150,8 @@
       "ts": 1797015590,
       "fetched_at": 1797019857,
       "summary": "Add Ravenstash to Artifact Repos",
-      "summary_zh": "将 Ravenstash 添加到 Artifact 存储库",
-      "title_zh": "免费服务清单更新：将 Ravenstash 添加到 Artifact 存储库"
+      "title_zh": "免费服务清单更新：将 Ravenstash 添加到 Artifact 存储库",
+      "summary_zh": "将 Ravenstash 添加到 Artifact 存储库"
     },
     {
       "id": "9760421dc876",
@@ -300,6 +369,19 @@
       "title_zh": "已修补 – 免费、开源 Mac 应用程序更新程序、Homebrew、Sparkle、Electron"
     },
     {
+      "id": "aef8d2ed63a3",
+      "title": "GreatSawyer/awesome-free-ai-apis-zh：awesome-free-ai-apis 的中文翻译版（原作者 @RitOnchain）",
+      "url": "https://github.com/GreatSawyer/awesome-free-ai-apis-zh",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797000420,
+      "fetched_at": 1797024519,
+      "summary": "awesome-free-ai-apis 的中文翻译版（原作者 @RitOnchain）",
+      "summary_zh": "awesome-free-ai-apis 的中文翻译版（原作者 @RitOnchain）"
+    },
+    {
       "id": "5a6fba2df2bc",
       "title": "Building Zero-Trust Guardrails for AI Agents: Lessons from CyberGate & FlagGate (Plus Free Microsoft Learn Paths)",
       "url": "https://dev.to/vishwanath-kunwar/building-zero-trust-guardrails-for-ai-agents-lessons-from-cybergate-flaggate-plus-free-p2a",
@@ -435,20 +517,6 @@
       "title_zh": "Big Walk 开发者称“自由巴勒斯坦”，并呼吁在游戏颁奖典礼上抵制 Xbox"
     },
     {
-      "id": "674e2f6b0c24",
-      "title": "I got tired of background removers that secretly shrink your photo, so I built one that doesn't",
-      "url": "https://dev.to/maulik_solanki_6660abf902/i-got-tired-of-background-removers-that-secretly-shrink-your-photo-so-i-built-one-that-doesnt-46b7",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796985573,
-      "fetched_at": 1796986849,
-      "summary": "A few weeks ago I needed to remove the background from a photo. It should have taken 30 seconds. It took an hour, because every free tool I",
-      "summary_zh": "几周前，我需要从照片中删除背景。应该需要 30 秒。花了一个小时，因为我的每一个免费工具",
-      "title_zh": "我厌倦了背景去除剂会偷偷缩小你的照片，所以我制作了一款不会缩小照片的背景去除剂"
-    },
-    {
       "id": "df6da9e416f0",
       "title": "LightningTruss/Uncensored-AI-Generation：AI tool for generating uncensored images and videos! Get For Free - https://top-",
       "url": "https://github.com/LightningTruss/Uncensored-AI-Generation",
@@ -474,34 +542,6 @@
       "fetched_at": 1796986849,
       "summary": "",
       "title_zh": "Show HN：适用于 YouTube、TikTok 和 Reddit 的免费社交 API"
-    },
-    {
-      "id": "b6fa6bd161bf",
-      "title": "I built an open-source extension to wire and audit Packet Tracer labs",
-      "url": "https://dev.to/crumka/i-built-an-open-source-extension-to-wire-and-audit-packet-tracer-labs-1mn5",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796980398,
-      "fetched_at": 1796980725,
-      "summary": "Wiring a full mesh in Packet Tracer means finding free ports, connecting each pair, and assigning /30 subnets. I built Router Links to autom",
-      "summary_zh": "在 Packet Tracer 中连接全网意味着查找空闲端口、连接每对端口并分配 /30 子网。我建立了自动路由器链接",
-      "title_zh": "我构建了一个开源扩展来连接和审核 Packet Tracer 实验室"
-    },
-    {
-      "id": "631a5daf8841",
-      "title": "A free, open-source cPanel alternative: what a real install looks like",
-      "url": "https://dev.to/goadmiohq/a-free-open-source-cpanel-alternative-what-a-real-install-looks-like-2dof",
-      "source": "Dev.to",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796979956,
-      "fetched_at": 1796980725,
-      "summary": "Hosting panels usually cost per account or per server. For a box running a handful of client sites, that cost is hard to justify, and it is",
-      "title_zh": "免费、开源的 cPanel 替代方案：真正的安装是什么样子",
-      "summary_zh": "托管面板通常按帐户或按服务器收费。对于运行少数客户端站点的盒子来说，这一成本很难证明是合理的，而且"
     },
     {
       "id": "635a23f7de44",
@@ -715,19 +755,6 @@
       "summary_zh": "经过opencodego免费额度用的，连续找到好几次肥鱼找不到的bug，甚至gpt6.2astra也没翻出来。6.2astra感觉很拉，开到ultra还是啥都没翻出来。甚至有一次它放行了，代码直接粘贴到qwen4网页端找到快20个问题"
     },
     {
-      "id": "7a178e7fff5c",
-      "title": "【Netcup EOS 图文教程】从零开机、绑定独立公网IP、配置ACL及ROOT远程登录",
-      "url": "https://www.nodeseek.com/post-1120855-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796943622,
-      "fetched_at": 1796944869,
-      "summary": "上一篇帖子介绍了NetcupEOSFriends&Family免费活动、200欧元额度及20核64GB资源配额。这篇主要分享具体开机流程，以及如何配置独立公网IP、ACL防火墙和ROOT远程登录。EOS和传统NetcupVPS的管理方式有些区别，创建机器后并不会直接拥有独立公网I",
-      "summary_zh": "上一篇帖子介绍了NetcupEOSFriends&Family免费活动、200欧元额度及20核64GB资源配额。这篇主要分享具体开机流程，以及如何配置独立公网IP、ACL防火墙和ROOT远程登录。EOS和传统NetcupVPS的管理方式有些区别，创建机器后并不会直接拥有独立公网I"
-    },
-    {
       "id": "c5b642372236",
       "title": "Fencer Intel",
       "url": "https://www.producthunt.com/products/fencer-intel",
@@ -766,8 +793,8 @@
       "ts": 1796936125,
       "fetched_at": 1797019857,
       "summary": "Update specgit free tier limit to 5 publishes to main/week",
-      "summary_zh": "将 Specgit 免费层限制更新为每周 5 次发布到主版本",
-      "title_zh": "免费服务清单更新：将 Specgit 免费层限制更新为每周 5 次发布到主版本"
+      "title_zh": "免费服务清单更新：将 Specgit 免费层限制更新为每周 5 次发布到主版本",
+      "summary_zh": "将 Specgit 免费层限制更新为每周 5 次发布到主版本"
     },
     {
       "id": "8777fbab3f2d",
@@ -1179,20 +1206,6 @@
       "summary": "A gateway that keeps coding agents running on free models, and the tools that decide which free model is used",
       "title_zh": "ange007/free-llm：一个让编码代理在免费模型上运行的网关，以及决定使用哪个免费模型的工具",
       "summary_zh": "一个让编码代理在免费模型上运行的网关，以及决定使用哪个免费模型的工具"
-    },
-    {
-      "id": "4424b08433e1",
-      "title": "SergeantPresent/voxshift：AI voice changer for Windows with real-time voice conversion at ~30 ms latency, local voice clo",
-      "url": "https://github.com/SergeantPresent/voxshift",
-      "source": "GitHub",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796783187,
-      "fetched_at": 1796809650,
-      "summary": "AI voice changer for Windows with real-time voice conversion at ~30 ms latency, local voice cloning from 10 minutes of audio, 250+ free voic",
-      "title_zh": "SergeantPresent/voxshift：Windows 实时 AI 变声器，延迟约 30 毫秒，可本地克隆声音…",
-      "summary_zh": "Windows 实时 AI 变声器，转换延迟约 30 毫秒，用 10 分钟音频即可在本地克隆声音，附 250 多种免费声音…"
     },
     {
       "id": "e747fae49b91",
