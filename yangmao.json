@@ -1,11 +1,25 @@
 {
-  "version": 57,
-  "updatedAt": "2026-12-11T23:59:16+08:00",
-  "fingerprint": "02c51a104ba069665b9d327002e9d37d16b566ad5bacd44e91bc31e164cf4349",
+  "version": 58,
+  "updatedAt": "2026-12-12T01:26:54+08:00",
+  "fingerprint": "92d45e16d1ebe5031edba03d4aae0f7b8f26f4657dfc54ef3ca19824fb97dc6c",
   "items": [
     {
+      "id": "da58b4ef9f4e",
+      "title": "I bundled my routine SEO checks into a free scan (SEO, GEO and AEO)",
+      "url": "https://dev.to/werfgoed/i-bundled-my-routine-seo-checks-into-a-free-scan-seo-geo-and-aeo-3p1c",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797009509,
+      "fetched_at": 1797009970,
+      "summary": "When I build or review a website for a small business, I end up running the same checks every time. Is there exactly one H1? Do the meta tit",
+      "summary_zh": "当我为小型企业构建或审查网站时，我最终每次都会运行相同的检查。是否只有一个H1？做元山雀",
+      "title_zh": "我将日常 SEO 检查捆绑到免费扫描中（SEO、GEO 和 AEO）"
+    },
+    {
       "id": "aab03e404276",
-      "title": "Built free credits directory for AI tokens, GPUs and agentic tools",
+      "title": "Free credits for AI tokens, GPUs and Agentic tools",
       "url": "https://www.aicredits.space/",
       "source": "Hacker News",
       "category": "GPU算力",
@@ -288,20 +302,6 @@
       "title_zh": "Show HN：我将 350 条宠物进口路线转化为每日更新的免费数据集"
     },
     {
-      "id": "00083f4d9c80",
-      "title": "Show HN: I built TikTok but for Bible study. (FREE)",
-      "url": "https://apps.apple.com/us/app/neri-scroll-listen-bible/id6830832527",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796978739,
-      "fetched_at": 1796980725,
-      "summary": "It uses on device text to speech, Compiled the TTS model in rust for better performance and used audio frequency spikes to guess the text ti",
-      "title_zh": "Show HN：我创建 TikTok 是为了学习圣经。 （自由的）",
-      "summary_zh": "它在设备上使用文本到语音，在 Rust 中编译 TTS 模型以获得更好的性能，并使用音频尖峰来猜测文本 ti"
-    },
-    {
       "id": "858847341e84",
       "title": "[开源] 做了个免费、零修改 Antigravity 的实时看额度 macOS 应用，求个 Star",
       "url": "https://www.v2ex.com/t/1263933",
@@ -447,20 +447,6 @@
       "fetched_at": 1796967972,
       "summary": "直达链接:点击这里【领取流程】打开NamesLink官网注册账号，支持域名邮箱。登录后在「产品」中找到AI建站，随便输入一句提示词，生成网站预览。生成完成后，在右上角任务栏领取「.xyz免费域名券」。返回首页搜索自己喜欢的.xyz域名，结账时自动抵扣至$0提交订单。顺手完成分享任",
       "summary_zh": "直达链接:点击这里【领取流程】打开NamesLink官网注册账号，支持域名邮箱。登录后在「产品」中找到AI建站，随便输入一句提示词，生成网站预览。生成完成后，在右上角任务栏领取「.xyz免费域名券」。返回首页搜索自己喜欢的.xyz域名，结账时自动抵扣至$0提交订单。顺手完成分享任"
-    },
-    {
-      "id": "a64f0633ec55",
-      "title": "My AI agents work like a 2015 dev team, and that's the point",
-      "url": "https://dev.to/rafalpienkowski/my-ai-agents-work-like-a-2015-dev-team-and-thats-the-point-4jp2",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796967218,
-      "fetched_at": 1796967972,
-      "summary": "Introduction Today my free iPhone weather app: Meteogram , is available in the App Store in the European Union and in the US. The EU storefr",
-      "summary_zh": "简介 今天，我的免费 iPhone 天气应用程序：Meteogram 已在欧盟和美国的 App Store 中提供。欧盟商店",
-      "title_zh": "我的 AI 代理就像 2015 年的开发团队一样工作，这就是重点"
     },
     {
       "id": "62117f327d97",
@@ -742,6 +728,19 @@
       "summary": "See what AI tells people about you for free",
       "title_zh": "Career Visibility Report by Trove：免费查看人工智能如何告诉人们有关您的信息",
       "summary_zh": "免费查看人工智能如何告诉人们有关您的信息"
+    },
+    {
+      "id": "0ae361925c65",
+      "title": "Four coding agents were a crowd, so I built Tirion. It's free",
+      "url": "https://www.tirioncode.com",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796918968,
+      "fetched_at": 1797009970,
+      "summary": "",
+      "title_zh": "四个编码特工是一群人，所以我建造了提里奥。它是免费的"
     },
     {
       "id": "02d7a174a096",
