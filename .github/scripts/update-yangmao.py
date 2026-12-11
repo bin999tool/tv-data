@@ -3,11 +3,11 @@
 输出 yangmao.json。只收免费（免费/0元/免费额度/免费试用），要花钱的一律不要（2026-12-09 哥哥定）。
 例外：2026-12-09 晚哥哥加的 AI 资讯/前景/高科技类关键词（AI资讯、AI前景、AI趋势、高科技、前沿科技、
 AI芯片、智能机器人等）是资讯不按免费筛，但只收当天（上海时间）发布的，过了当天自动下架。
-时效规则（2026-12-09 哥哥反馈滞后后改）：
-- 各源只抓最新：HN 用 search_by_date 且只收近 48 小时，V2EX 按创建时间过滤，
+时效规则（2026-12-09 哥哥反馈滞后后改；2026-12-11 哥哥改保留时长）：
+- 各源只抓最新：HN 用 search_by_date 且只收近 7 天，V2EX 按创建时间过滤，
   GitHub 按仓库创建时间倒序，Reddit 用 new 排序 RSS；
-- 超过 48 小时的条目只保留仍在有效期内（expiry 未过期）的真羊毛，其余下架，
-  不让旧帖冒充新消息；最长保留 7 天；
+- 羊毛条目保留 7 天（没写明确有效期的也留满 7 天，明确已过期的提前下架）；
+  AI 资讯类仍只收当天的，过了当天自动下架；
 - 每条同时存原发布时间 ts 与首次抓取时间 fetched_at，列表按原发布时间倒序。
 仅用标准库，GitHub Actions 与本地均可跑。
 """
@@ -27,7 +27,7 @@ import xml.etree.ElementTree as ET
 H = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/120 Safari/537.36"}
 NOW = int(datetime.datetime.now(datetime.timezone.utc).timestamp())
 WEEK = 7 * 86400
-FRESH = 96 * 3600  # 新鲜窗口：超过这个时间的条目须仍在有效期内才保留（2026-12-09 哥哥要求扩大范围，72h→96h）
+FRESH = 7 * 86400  # 新鲜/保留窗口：羊毛条目保留 7 天（2026-12-11 哥哥改：96h→7天；没写有效期的也留满 7 天，明确过期的提前下架）
 TZ8 = datetime.timezone(datetime.timedelta(hours=8))
 
 # 只收免费（2026-12-09 哥哥定：要花钱的一律不要，低价付费也不要）
@@ -60,7 +60,7 @@ AI_MODEL = re.compile(
 
 # 哥哥 2026-12-09 晚加的 AI 资讯/前景/高科技类关键词（私聊 1516）：这类是资讯不是羊毛，不按免费筛，
 # 但只收今天（Asia/Shanghai 当天 00:00 起）发布的，过了当天自动下架；其余羊毛仍只收免费。
-# 同一条若本身带免费信号（真羊毛），按羊毛走 96 小时窗口，不受当天限制。
+# 同一条若本身带免费信号（真羊毛），按羊毛走 7 天保留窗口，不受当天限制。
 AI_NEWS_KEYWORDS = ["AI资讯", "人工智能资讯", "AI新闻", "大模型发布", "模型发布", "AI发布",
                     "AI前景", "人工智能前景", "AI趋势", "高科技", "前沿科技", "科技前沿",
                     "AI芯片", "芯片", "半导体", "智能机器人", "机器人", "具身智能",
@@ -176,6 +176,12 @@ def title_fp(t):
     return re.sub(r"[^0-9a-z\u4e00-\u9fff]+", "", t.lower())[:48]
 
 
+FORUM_HOSTS = {"nodeseek.com", "www.nodeseek.com", "v2ex.com", "www.v2ex.com",
+               "lowendtalk.com", "www.lowendtalk.com", "lobste.rs", "dev.to",
+               "producthunt.com", "www.producthunt.com", "old.reddit.com",
+               "www.reddit.com", "reddit.com", "news.ycombinator.com"}
+
+
 def merchant_key(title, url):
     m = re.search(r"[【\[](.+?)[】\]]", title)
     if m:
@@ -185,6 +191,11 @@ def merchant_key(title, url):
     if host == "github.com":
         seg = [s for s in p.path.split("/") if s]
         return "github:" + (seg[0].lower() if seg else host)
+    if host in FORUM_HOSTS:
+        # 论坛帖子的「商家」不是论坛本身：同站无括号标题若都算一个商家，
+        # 每商家 3 条上限会把正常帖子挤掉（如 FreeDns 免费永久域名帖，2026-12-11 恢复时修）。
+        # 论坛帖按帖子路径区分，仍受单源 15 条上限约束；带【商家】括号的上面已按商家归类。
+        return host + ":" + p.path.rstrip("/").lower()
     return host
 
 
@@ -277,7 +288,7 @@ def freefordev_items():
 
 def hn_items():
     out = []
-    # 只收近 48 小时：search_by_date 按发布时间倒序，窗口太宽会把几天前的旧帖顶上来
+    # 只收近 7 天：search_by_date 按发布时间倒序（2026-12-11 保留窗口改 7 天）
     since = NOW - FRESH
     for q in ("free tier", "GPU credits", "free API", "free credits", "free VPS",
               "free AI model", "voice cloning", "face swap", "virtual try-on", "open source model",
@@ -312,7 +323,7 @@ def hn_items():
 
 
 def github_items():
-    """GitHub Search API：按仓库创建时间倒序，只收近 48 小时新建的免费工具/服务项目。"""
+    """GitHub Search API：按仓库创建时间倒序，只收近 7 天新建的免费工具/服务项目。"""
     out = []
     since = datetime.datetime.fromtimestamp(NOW - FRESH, datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     for q in ("free tier", "free api", "free credits", "voice cloning", "face swap", "ai model",
@@ -428,7 +439,7 @@ def acceptable(item):
     if item["source"] == "LowEndBox" and not re.search(r"(giveaway|free\s+(vps|server|hosting|credit|trial))", blob_sig, re.I):
         return False
     # AI 资讯/前景/高科技类只抓当天的：命中这类关键词、不是今天发布、且本身不是免费羊毛的，直接不收；
-    # 带免费信号的真羊毛按羊毛走 96 小时窗口，不受当天限制
+    # 带免费信号的真羊毛按羊毛走 7 天保留窗口，不受当天限制
     has_free = bool(SIGNAL.search(blob_sig))
     ai_news = bool(AI_NEWS.search(blob)) and item["ts"] >= TODAY_START
     if AI_NEWS.search(blob) and item["ts"] < TODAY_START and not has_free:
@@ -438,15 +449,8 @@ def acceptable(item):
         return False
     if item["ts"] < NOW - WEEK:
         return False
-    # 超过 48 小时的旧帖：只有仍在有效期内的真羊毛才留，其余下架，不冒充新消息
-    if item["ts"] < NOW - FRESH:
-        if not item["expiry"]:
-            return False
-        try:
-            if datetime.date.fromisoformat(item["expiry"]) < datetime.datetime.now(TZ8).date():
-                return False
-        except Exception:
-            return False
+    # 保留窗口 7 天（FRESH 与 WEEK 同为 7 天，上面已按 WEEK 拦过更旧的）；没写有效期的也留满 7 天，
+    # 明确写了有效期且已过期的，在下面统一提前下架
     if item["expiry"]:
         try:
             if datetime.date.fromisoformat(item["expiry"]) < datetime.datetime.now(TZ8).date():
