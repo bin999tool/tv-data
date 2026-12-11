@@ -1,8 +1,142 @@
 {
-  "version": 58,
-  "updatedAt": "2026-12-12T01:26:54+08:00",
-  "fingerprint": "92d45e16d1ebe5031edba03d4aae0f7b8f26f4657dfc54ef3ca19824fb97dc6c",
+  "version": 59,
+  "updatedAt": "2026-12-12T02:46:28+08:00",
+  "fingerprint": "e44c9425649c53487bad5d0bd628007f18eb1a8fb92166c4dd48a6a310e516c6",
   "items": [
+    {
+      "id": "9760421dc876",
+      "title": "The path to AI FDE #42: Embeddings and cosine similarity",
+      "url": "https://dev.to/dhanushkumarsivaji/the-path-to-ai-fde-42-embeddings-and-cosine-similarity-257b",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797014618,
+      "fetched_at": 1797014710,
+      "summary": "Originally published on my newsletter, The Path to AI FDE. Subscribe free to get each issue by email. In #41 a tiny word-matching function p",
+      "summary_zh": "本文最初发表于我的时事通讯《The Path to AI FDE》。免费订阅，通过电子邮件接收每期内容。在第41期中，一个微小的单词匹配函数p",
+      "title_zh": "通往 AI FDE 的道路 #42：嵌入和余弦相似度"
+    },
+    {
+      "id": "69f79530e246",
+      "title": "123网盘真的有人在用吗？",
+      "url": "https://www.nodeseek.com/post-1123272-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797014485,
+      "fetched_at": 1797014710,
+      "summary": "123网盘用户大量流失，现在开始亡羊补牢。感觉力度也不大啊123云盘在2026年12月发布公告，对此前取消免费下载流量后的规则做了回调：每天02:00至09:00前，从个人云盘取回本人首次上传的文件可不限速、不限量，且不扣自用下载流量；同时免费用户每月自动获赠20GB文件首传流量",
+      "summary_zh": "123网盘用户大量流失，现在开始亡羊补牢。感觉力度也不大啊123云盘在2026年12月发布公告，对此前取消免费下载流量后的规则做了回调：每天02:00至09:00前，从个人云盘取回本人首次上传的文件可不限速、不限量，且不扣自用下载流量；同时免费用户每月自动获赠20GB文件首传流量"
+    },
+    {
+      "id": "45ed8347328a",
+      "title": "Show HN: HeadStart – Webcam head tracking for 100+ non-simulator games",
+      "url": "https://headstart.decoupled.cam/announcement/",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797014389,
+      "fetched_at": 1797014710,
+      "summary": "Hi all, HeadStart is a free app that adds head tracking to 100+ games on Windows and Linux. It works with a normal webcam (or anything that",
+      "summary_zh": "大家好，HeadStart是一款免费应用程序，可为Windows和Linux上的100多款游戏添加头部追踪功能。它可与普通网络摄像头（或任何",
+      "title_zh": "Show HN：HeadStart – 适用于100多款非模拟器的游戏的摄像头头部追踪"
+    },
+    {
+      "id": "f6770654b430",
+      "title": "muse最新可用免费30亿token，速度去领",
+      "url": "https://www.nodeseek.com/post-1123271-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797014303,
+      "fetched_at": 1797014710,
+      "summary": "https://t.me/masktai_bot?start=-OcYIwa7USgbaXl3",
+      "summary_zh": "（图片内容，点原帖查看）"
+    },
+    {
+      "id": "846e48eb6a19",
+      "title": "115开始疯狂的赠送空间了，完全免费!",
+      "url": "https://www.nodeseek.com/post-1123270-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797014288,
+      "fetched_at": 1797014710,
+      "summary": "好险之前没有花60多块钱去买它一个T，也没有续充会员!这是下面115核算的空间赠送:我在115生活已经16年了。我领到了84TB长期空间。领长期空间·好运天天见抽长期VIP(高级版)·老乡星期五抽现金，头奖18000元(税前)欢迎扫码看看，符合条件的老乡可以免费领空间。活动到元宵",
+      "summary_zh": "好险之前没有花60多块钱去买它一个T，也没有续充会员!这是下面115核算的空间赠送:我在115生活已经16年了。我领到了84TB长期空间。领长期空间·好运天天见抽长期VIP(高级版)·老乡星期五抽现金，头奖18000元(税前)欢迎扫码看看，符合条件的老乡可以免费领空间。活动到元宵"
+    },
+    {
+      "id": "e47211687c4e",
+      "title": "My free antivirus flagged 102 files on a clean PC. Here's how I got it to zero false alarms.",
+      "url": "https://dev.to/bigmanjer/my-free-antivirus-flagged-102-files-on-a-clean-pc-heres-how-i-got-it-to-zero-false-alarms-55pm",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797013663,
+      "fetched_at": 1797014710,
+      "summary": "I make YUMRAM, a free, open-source PC care app for Windows. A few weeks ago I added its own malware scanner: about 140,000 known-malware fin",
+      "summary_zh": "我开发了YUMRAM，这是一款适用于Windows的免费开源PC维护应用程序。几周前，我为其添加了自己的恶意软件扫描程序：约14万个已知恶意软件指纹。",
+      "title_zh": "我的免费杀毒软件在一台干净的电脑上标记了 102 个文件。以下是我将误报降至零的方法。"
+    },
+    {
+      "id": "475aab19b499",
+      "title": "Brussels wants to hand Europeans' private data to US AI giants for free",
+      "url": "https://www.opendemocracy.net/brussels-wants-to-hand-europeans-private-data-to-us-ai-giants-for-free/",
+      "source": "Hacker News",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797013119,
+      "fetched_at": 1797014710,
+      "summary": "",
+      "title_zh": "布鲁塞尔希望免费将欧洲人的个人数据交给美国人工智能巨头"
+    },
+    {
+      "id": "ae3899a28eb6",
+      "title": "I built a free code reviewer that checks my AI agent's work before it ships",
+      "url": "https://dev.to/ernestojost/i-built-a-free-code-reviewer-that-checks-my-ai-agents-work-before-it-ships-2jjo",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797013069,
+      "fetched_at": 1797014710,
+      "summary": "I build sites and browser games on my own, and an AI agent writes most of the code. There's no team and no pull requests, so nobody reviews",
+      "summary_zh": "我独自开发网站和浏览器游戏，大部分代码由人工智能代理编写。没有团队，也没有拉取请求，所以没有人进行代码审查。",
+      "title_zh": "我开发了一个免费的代码审核工具，用于在交付之前检查我的 AI 代理的工作成果"
+    },
+    {
+      "id": "7c4bb9dec5a8",
+      "title": "HumanWare BrailleNote Apex and FreeBSD via Bluetooth",
+      "url": "https://alfonsosiciliano.gitlab.io/posts/2026-12-03-freebsd-apex-bluetooth.html",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797012786,
+      "fetched_at": 1797014710,
+      "summary": "",
+      "title_zh": "通过蓝牙连接HumanWare BrailleNote Apex和FreeBSD"
+    },
+    {
+      "id": "6aa340a81dd8",
+      "title": "Aligner: Free, local-first agentic task coordination.",
+      "url": "https://xaido.com/aligner",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797010502,
+      "fetched_at": 1797014710,
+      "summary": "",
+      "title_zh": "Aligner：免费的、以本地为先的代理任务协调。"
+    },
     {
       "id": "da58b4ef9f4e",
       "title": "I bundled my routine SEO checks into a free scan (SEO, GEO and AEO)",
@@ -381,34 +515,6 @@
       "summary_zh": "这种天翼学习型云电脑如何保活啊。。。"
     },
     {
-      "id": "7bd5f5775d84",
-      "title": "GLM-5.3-Flash costs $0.003 per million tokens — so why does the API charge $0.15?",
-      "url": "https://dev.to/qisuancloud/glm-53-flash-costs-0003-per-million-tokens-so-why-does-the-api-charge-015-a5o",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796972731,
-      "fetched_at": 1796973593,
-      "summary": "A benchmark crossed my feed this week: GLM-5.3-Flash, served on a GB300 NVL72, costs $0.003 per million tokens. The official API charges $0.",
-      "summary_zh": "本周我的提要中出现了一个基准：GLM-5.3-Flash，在 GB300 NVL72 上运行，每百万代币的成本为 0.003 美元。官方API收费0美元。",
-      "title_zh": "GLM-5.3-Flash 每百万代币的成本为 0.003 美元——那么为什么 API 收费 0.15 美元呢？"
-    },
-    {
-      "id": "283d6a508f0f",
-      "title": "71.85 Billion Free Tokens: Where Free AI Quotas Come From, and Why Providers Offer Them",
-      "url": "https://dev.to/abel_chang/7185-billion-free-tokens-where-free-ai-quotas-come-from-and-why-providers-offer-them-3b2o",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796972718,
-      "fetched_at": 1796973593,
-      "summary": "If you use Claude Code, Codex CLI, Gemini CLI or any AI coding tool, you have probably hit a usage limit at the worst moment. Many AI provid",
-      "summary_zh": "如果您使用 Claude Code、Codex CLI、Gemini CLI 或任何 AI 编码工具，您可能在最糟糕的时刻达到了使用限制。许多AI提供",
-      "title_zh": "718.5 亿免费代币：免费 AI 配额从何而来，以及提供商为何提供它们"
-    },
-    {
       "id": "a4f543da21e0",
       "title": "上海联通 免费领取 0 元 70G/月 通用流量",
       "url": "https://www.v2ex.com/t/1263909",
@@ -420,20 +526,6 @@
       "fetched_at": 1796973593,
       "summary": "上海联通，打电话或者联通 app 联系 客服 说： “我要办理上海联通 0 元 70G 流量业务” 短信验证后，每个月 70g 通用流量",
       "summary_zh": "上海联通，打电话或者联通 app 联系 客服 说： “我要办理上海联通 0 元 70G 流量业务” 短信验证后，每个月 70g 通用流量"
-    },
-    {
-      "id": "e35fd6ab59a0",
-      "title": "nnDesk: Native Rust + GPUI 4K 4:4:4 Ultra-Low-Latency P2P Remote Desktop (Desktop, Web, Mobile & Self-Hosted Server)",
-      "url": "https://dev.to/kongweiguang/nndesk-native-rust-gpui-4k-444-ultra-low-latency-p2p-remote-desktop-desktop-web-mobile--4d1e",
-      "source": "Dev.to",
-      "category": "GPU算力",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796969645,
-      "fetched_at": 1796973593,
-      "summary": "Tired of commercial remote desktop tools throttling free users, smearing crisp code text with chroma subsampling, stalling the video stream",
-      "title_zh": "nnDesk：本机 Rust + GPUI 4K 4:4:4 超低延迟 P2P 远程桌面（桌面、Web、移动和自托管服务器）",
-      "summary_zh": "厌倦了商业远程桌面工具限制免费用户、使用色度子采样涂抹清晰的代码文本、停止视频流"
     },
     {
       "id": "de82c4ad9d3b",
@@ -649,19 +741,6 @@
       "summary_zh": "买了用不完，想找人分摊成本，可免费提供双ISP落地配套使用"
     },
     {
-      "id": "62afaf4e7875",
-      "title": "A free WordPress plugin that checks if \"GPTBot\" is GPTBot",
-      "url": "https://wordpress.org/plugins/ai-crawl-citation-report/",
-      "source": "Hacker News",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796927893,
-      "fetched_at": 1796929858,
-      "summary": "",
-      "title_zh": "一个免费的 WordPress 插件，用于检查“GPTBot”是否是 GPTBot"
-    },
-    {
       "id": "a70508ac5ca8",
       "title": "Slatebox",
       "url": "https://www.producthunt.com/products/slatebox",
@@ -676,46 +755,6 @@
       "summary_zh": "为团队和代理提供免费、开源的 Miro 替代方案"
     },
     {
-      "id": "1d935bda06a9",
-      "title": "OpenFreeMap – display custom maps on your website and apps for free",
-      "url": "https://openfreemap.org/",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796926871,
-      "fetched_at": 1796929858,
-      "summary": "",
-      "title_zh": "OpenFreeMap – 在您的网站和应用程序上免费显示自定义地图"
-    },
-    {
-      "id": "48e252150ba3",
-      "title": "Free Domain Tools",
-      "url": "https://tools.kumbaya.com",
-      "source": "Hacker News",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796926324,
-      "fetched_at": 1796929858,
-      "summary": "",
-      "title_zh": "免费域名工具"
-    },
-    {
-      "id": "6a323f9eb3f4",
-      "title": "[NQ] netcup eos 16C/64G/100G",
-      "url": "https://www.nodeseek.com/post-1120771-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796925219,
-      "fetched_at": 1796925307,
-      "summary": "netcup还是有钱，让兄弟们免费用💻基本信息🎬IP质量🌐网络质量📍回程路由NodeQuality链接",
-      "summary_zh": "netcup还是有钱，让兄弟们免费用💻基本信息🎬IP质量🌐网络质量📍回程路由NodeQuality链接",
-      "title_zh": "[NQ] netcup eos 16C/64G/100G：netcup还是有钱，让兄弟们免费用💻基本信息🎬IP质量🌐网络质量📍回程路由NodeQuality链接"
-    },
-    {
       "id": "73cd9108430f",
       "title": "Career Visibility Report by Trove",
       "url": "https://www.producthunt.com/products/career-visibility-report-by-trove",
@@ -728,19 +767,6 @@
       "summary": "See what AI tells people about you for free",
       "title_zh": "Career Visibility Report by Trove：免费查看人工智能如何告诉人们有关您的信息",
       "summary_zh": "免费查看人工智能如何告诉人们有关您的信息"
-    },
-    {
-      "id": "0ae361925c65",
-      "title": "Four coding agents were a crowd, so I built Tirion. It's free",
-      "url": "https://www.tirioncode.com",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796918968,
-      "fetched_at": 1797009970,
-      "summary": "",
-      "title_zh": "四个编码特工是一群人，所以我建造了提里奥。它是免费的"
     },
     {
       "id": "02d7a174a096",
@@ -825,19 +851,6 @@
       "summary": "Free 2D-to-3D game character pipeline (Blender 4.2, Mixamo mocap retargeting, Verlet cloth/tail physics, interactive 3D weapon socket tuner,",
       "title_zh": "henney1000/3d-character-mocap-pipeline：免费 2D 到 3D 游戏角色管道（Blender 4.2、Mixamo mocap 重定向、Verlet 布/尾巴物理、交互式 3D 武器插槽调谐器、",
       "summary_zh": "免费 2D 到 3D 游戏角色管道（Blender 4.2、Mixamo mocap 重定向、Verlet 布/尾巴物理、交互式 3D 武器插槽调谐器、"
-    },
-    {
-      "id": "c56c16a06a65",
-      "title": "【NQ+TQ】CentrixNodes 布法罗 $0.64/月 晚高峰",
-      "url": "https://www.nodeseek.com/post-1120434-1",
-      "source": "NodeSeek",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796912266,
-      "fetched_at": 1796913063,
-      "summary": "💻基本信息++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[1m硬件质量体检报告：[36m23.238.*.*[0m[4mhttps://github.com/xykt",
-      "summary_zh": "💻基本信息++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[1m硬件质量体检报告：[36m23.238.*.*[0m[4m"
     },
     {
       "id": "ad326e01c075",
@@ -1030,19 +1043,6 @@
       "summary_zh": "好像更好看了，实际用下来还行，点进去就放歌，没给我要会员，也没有一点广告（个人页面有会员提示横幅） 应用宝: ["
     },
     {
-      "id": "cbb78cfa25fd",
-      "title": "【人找车】GPT 0刀5席位Team，10元",
-      "url": "https://www.nodeseek.com/post-1118997-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796872553,
-      "fetched_at": 1796872621,
-      "summary": "RT，有意的佬请标明到期时间",
-      "summary_zh": "RT，有意的佬请标明到期时间"
-    },
-    {
       "id": "dbb063ae73b5",
       "title": "115 网盘现在可以领免费空间（非推广）",
       "url": "https://www.v2ex.com/t/1263525",
@@ -1139,18 +1139,18 @@
       "summary_zh": "你好低端谈话！正在寻找配备强大 Intel Xeon 处理器、灵活 RAM 和高速 SSD/NVMe 存储的可靠专用服务器？"
     },
     {
-      "id": "3c2b1605e7b3",
-      "title": "miskibin/awesome-free-vst：Free VST3 plugins (open source first), each one tested in a real DAW host on Windows and Linux",
-      "url": "https://github.com/miskibin/awesome-free-vst",
+      "id": "4d071f131b19",
+      "title": "ange007/free-llm：A gateway that keeps coding agents running on free models, and the tools that decide which free model i",
+      "url": "https://github.com/ange007/free-llm",
       "source": "GitHub",
-      "category": "其他免费",
+      "category": "AI额度与工具",
       "price": "免费",
       "expiry": "",
-      "ts": 1796807010,
-      "fetched_at": 1796843333,
-      "summary": "Free VST3 plugins (open source first), each one tested in a real DAW host on Windows and Linux, with screenshots and pinned downloads.",
-      "title_zh": "miskibin/awesome-free-vst：免费的 VST3 插件（开源优先），每个插件都在 Windows 和 Linux 上的真实 DAW 主机上进行了测试，并带有屏幕截图和固定下载。",
-      "summary_zh": "免费的 VST3 插件（开源优先），每个插件都在 Windows 和 Linux 上的真实 DAW 主机上进行了测试，并带有屏幕截图和固定下载。"
+      "ts": 1796797776,
+      "fetched_at": 1797014710,
+      "summary": "A gateway that keeps coding agents running on free models, and the tools that decide which free model is used",
+      "title_zh": "ange007/free-llm：一个让编码代理在免费模型上运行的网关，以及决定使用哪个免费模型的工具",
+      "summary_zh": "一个让编码代理在免费模型上运行的网关，以及决定使用哪个免费模型的工具"
     },
     {
       "id": "4424b08433e1",
