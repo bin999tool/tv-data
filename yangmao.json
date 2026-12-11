@@ -1,7 +1,7 @@
 {
-  "version": 46,
-  "updatedAt": "2026-12-11T08:37:13+08:00",
-  "fingerprint": "0d5bff814831a5b9531b769419208270bf7fae7b8c1d80c5218be9d86dbe7f1c",
+  "version": 47,
+  "updatedAt": "2026-12-11T08:50:55+08:00",
+  "fingerprint": "1b2d457f84a0bc3824c723831877ce33bd6e811dfc4dba4fea1d1891841993f7",
   "items": [
     {
       "id": "232c28e82894",
@@ -26,7 +26,8 @@
       "ts": 1796948117,
       "fetched_at": 1796948913,
       "summary": "Today's Storylines The Week Everyone Asked for a Name The AI news today is about receipts. Daily AI news for December 11 keeps returning to",
-      "zh_fail_at": 1796948913
+      "title_zh": "12月11日AI日报：那张谁都拿不出来的凭证",
+      "summary_zh": "今日看点：这一周大家都在追问一个名字。今天的AI新闻讲的是「凭证」，12月11日的日报反复回到这个话题。"
     },
     {
       "id": "cc4881e19c21",
@@ -51,7 +52,8 @@
       "ts": 1796946000,
       "fetched_at": 1796948913,
       "summary": "Of the ten smartest models on the Artificial Analysis Intelligence Index, eight got less than 1% of OpenRouter's November tokens. Meanwhile",
-      "zh_fail_at": 1796948913
+      "title_zh": "OpenRouter 2026年AI现状：一个0.02美元的DeepSeek模型吃掉了29%的Token",
+      "summary_zh": "在Artificial Analysis智能指数最聪明的十个模型里，有八个在OpenRouter 11月的Token用量中占比不到1%，与此同时……"
     },
     {
       "id": "e02ac04e5eac",
@@ -64,7 +66,8 @@
       "ts": 1796945255,
       "fetched_at": 1796948913,
       "summary": "Coding agents forget. Every new session starts from zero, so you re-explain the stack, the constraints you already vetoed, and why that one",
-      "zh_fail_at": 1796948913
+      "title_zh": "用一个SQLite文件给AI智能体做长期记忆——LongMemEval-S得分92.6%，每题成本0.0065美元",
+      "summary_zh": "编程智能体总是健忘。每次新会话都从零开始，你得重新解释技术栈、那些早已被你否决的约束，以及为什么选了这个方案……"
     },
     {
       "id": "fcc323ca611d",
@@ -209,7 +212,8 @@
       "ts": 1796937703,
       "fetched_at": 1796948913,
       "summary": "Try to find out what a humanoid robot costs and you will mostly find a contact form. At The Techlantis we keep a price table for humanoid ro",
-      "zh_fail_at": 1796948913
+      "title_zh": "我们追踪了22款人形机器人的在售信息，其中14款没有公开价格",
+      "summary_zh": "想查一台人形机器人多少钱，你多半只能找到一个联系表单。我们在The Techlantis维护着一张人形机器人价格表……"
     },
     {
       "id": "8777fbab3f2d",
@@ -235,7 +239,8 @@
       "ts": 1796929169,
       "fetched_at": 1796948913,
       "summary": "hello i'm looking for an offer Windows VPS: -AMD processor Epyc/Ryzen -6/8 GB RAM -40/50GB NVME Raid-1 -Windows server 2022 evaluation 180 d",
-      "zh_fail_at": 1796948913
+      "title_zh": "求购带Win Server 2022试用版的VPS，评估版也可以",
+      "summary_zh": "大家好，我在找一台Windows VPS：AMD Epyc/Ryzen处理器、6/8GB内存、40/50GB NVME RAID-1、Windows Server 2022评估版180天……"
     },
     {
       "id": "2110660c7589",
@@ -498,7 +503,8 @@
       "ts": 1796891244,
       "fetched_at": 1796948913,
       "summary": "Best AI Generating Free Video and Images! Get For Free - https://tinyurl.com/best-free-ai-generator",
-      "zh_fail_at": 1796948913
+      "title_zh": "jhonwalter119/ai-generaror：最佳AI免费生成视频和图片，免费获取",
+      "summary_zh": "最佳AI免费生成视频和图片，免费获取（链接见原帖）。"
     },
     {
       "id": "eb5ead3d0e79",
@@ -984,7 +990,8 @@
       "ts": 1796549739,
       "fetched_at": 1796948913,
       "summary": "Agent skill for free-LLM operations — ① Monthly survey catches new free models, tier changes & shutdowns from primary sources · ② Pinned usa",
-      "zh_fail_at": 1796948913
+      "title_zh": "tadshino/free-model-rotation-skill-for-ai-agents：免费大模型运维的智能体技能——每月调研抓取新的免费模型",
+      "summary_zh": "用于免费大模型运维的智能体技能：①每月调研，从一手来源抓取新免费模型、档位变化与停服信息；②置顶使用……"
     },
     {
       "id": "d4fd3bd82e8f",
@@ -997,7 +1004,8 @@
       "ts": 1796525386,
       "fetched_at": 1796948913,
       "summary": "Colab CLI open-source LLM playground scripts, Google Drive symlink-free model cache, research report, and Antigravity Colab GPU Monitor plug",
-      "zh_fail_at": 1796948913
+      "title_zh": "zeroLR/colab-llm-playground：Colab命令行开源大模型实验场脚本",
+      "summary_zh": "Colab命令行开源大模型实验场脚本：Google Drive免软链接的模型缓存、研究报告，以及Antigravity的Colab GPU监控插件……"
     }
   ]
 }

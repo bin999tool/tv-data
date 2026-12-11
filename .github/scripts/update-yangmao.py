@@ -489,8 +489,13 @@ def is_english(text):
 
 
 def needs_zh(text):
-    """需要翻译：字母够多且基本没有中文（含俄文等非英文，dict-chrome-ex sl=auto 能翻）。"""
-    letters = [c for c in text if c.isalpha()]
+    """需要翻译：字母够多且基本没有中文（含俄文等非英文，dict-chrome-ex sl=auto 能翻）。
+    先剥掉链接和 Markdown 图片：V2EX 等摘要常是图片/链接串，字母全来自 URL，
+    不剥会误判成英文、白白消耗翻译额度还记失败（2026-12-11 修）。"""
+    t = re.sub(r"!\[[^\]]*\]\([^)]*\)", " ", text or "")
+    t = re.sub(r"!\[\S+", " ", t)  # 摘要截断时图片语法没闭合，残段也剥掉
+    t = re.sub(r"https?://\S+", " ", t)
+    letters = [c for c in t if c.isalpha()]
     if len(letters) < 8:
         return False
     cjk = sum(1 for c in letters if 0x4E00 <= ord(c) <= 0x9FFF)
@@ -566,7 +571,8 @@ def add_translations(items, limit=30):
     标题和摘要各自独立翻：Product Hunt 标题多是产品名（专有名词，翻译常原样返回或失败），
     不能因为标题没翻成就连摘要也不翻（2026-12-09 哥哥反馈 PH 三条全英文就是这个坑）。
     标题译文不含中文但摘要译好了，就拼「产品名：中文摘要」作标题译文。
-    标题与摘要都翻失败才记 zh_fail_at，2 小时内不重试，避免每 10 分钟一轮把免费额度撞光。"""
+    标题与摘要都翻失败才记 zh_fail_at，30 分钟内不重试，避免每 10 分钟一轮把免费额度撞光
+    （原 2 小时太长：2026-12-11 08:37 一轮通道全失败，英文条目挂了近 2 小时，哥哥截图反馈）。"""
     done = 0
     fails = 0
     for it in items:
@@ -581,9 +587,12 @@ def add_translations(items, limit=30):
         if it.get("title_zh") and (it.get("summary_zh") or not needs_zh(summary)):
             continue
         # 标题、摘要任一需要翻译就处理（中英混排标题如「免费服务清单更新：Add X」合并算会漏）
-        if not (needs_zh(it["title"]) or needs_zh(summary)):
+        # 标题字母太少的多是规格串（如「[NQ] netcup eos 16C/64G/100G」），本身可读，
+        # 不因标题单独触发翻译，免得翻不出中文还记失败；摘要需要翻时仍会顺带处理标题。
+        title_letters = sum(1 for c in it["title"] if c.isalpha())
+        if not (needs_zh(summary) or (needs_zh(it["title"]) and title_letters >= 20)):
             continue
-        if it.get("zh_fail_at") and NOW - int(it["zh_fail_at"]) < 2 * 3600:
+        if it.get("zh_fail_at") and NOW - int(it["zh_fail_at"]) < 30 * 60:
             continue
         title = it["title"]
         repo = ""
@@ -628,7 +637,7 @@ def add_translations(items, limit=30):
             fails += 1
         time.sleep(0.4)
     if fails:
-        print(f"translation failed for {fails} items (free endpoints down/quota); will retry after 2h")
+        print(f"translation failed for {fails} items (free endpoints down/quota); will retry after 30min")
     return done
 
 
