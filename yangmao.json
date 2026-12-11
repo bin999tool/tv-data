@@ -1,8 +1,130 @@
 {
-  "version": 51,
-  "updatedAt": "2026-12-11T13:47:17+08:00",
-  "fingerprint": "f9c49e4d9f9925b90038909f7f50fd88053006dcd821cdb66edf66b7ef4c56ea",
+  "version": 52,
+  "updatedAt": "2026-12-11T15:20:49+08:00",
+  "fingerprint": "d4d745c6eb6f8ec4af24f9f351f8ef2dd91ea0e092fef63f1a565fd23b567d7d",
   "items": [
+    {
+      "id": "a421d9fc81a8",
+      "title": "龟壳免费VPS要长期20%+ 负载么？",
+      "url": "https://www.nodeseek.com/post-1121964-1",
+      "source": "NodeSeek",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796973365,
+      "fetched_at": 1796973593,
+      "summary": "佬一般怎么维护装个探针就ok？",
+      "summary_zh": "佬一般怎么维护装个探针就ok？"
+    },
+    {
+      "id": "b8488285ac76",
+      "title": "英国chase，现在有活动得50磅",
+      "url": "https://www.nodeseek.com/post-1121959-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796973281,
+      "fetched_at": 1796973593,
+      "summary": "🇬🇧英国Chase免费get50胖子ChaseUK有一个好友邀请的小活动，分享给有需要的英国留子们～💙新用户参与活动，双方都有机会拿到£50🎁参与方式也很简单：①下载ChaseUKApp并完成注册②在App内输入好友邀请🐎③30天内累计转进去£1,000满足官方活动条件后，双方各",
+      "summary_zh": "🇬🇧英国Chase免费get50胖子ChaseUK有一个好友邀请的小活动，分享给有需要的英国留子们～💙新用户参与活动，双方都有机会拿到£50🎁参与方式也很简单：①下载ChaseUKApp并完成注册②在App内输入好友邀请🐎③30天内累计转进去£1,000满足官方活动条件后，双方各"
+    },
+    {
+      "id": "4d6c5adf2708",
+      "title": "Castmagic is $29/mo with no free plan — I built a free transcript-to-show-notes maker that runs in your browser",
+      "url": "https://dev.to/virabuilds/castmagic-is-29mo-with-no-free-plan-i-built-a-free-transcript-to-show-notes-maker-that-runs-in-3ic3",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796973273,
+      "fetched_at": 1796973593,
+      "summary": "Recording an episode is the fun part. Then comes the packaging: a title, a summary, chapters, show notes, a quote worth posting, and social",
+      "summary_zh": "录制剧集是有趣的部分。然后是包装：标题、摘要、章节、展示注释、值得发布的引用以及社交信息",
+      "title_zh": "Castmagic 的价格为 29 美元/月，没有免费计划——我构建了一个免费的转录到显示笔记生成器，可以在浏览器中运行"
+    },
+    {
+      "id": "8751b96c12a3",
+      "title": "免费的天翼云电脑如何保活。有朋友知道吗，",
+      "url": "https://www.nodeseek.com/post-1121955-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796973241,
+      "fetched_at": 1796973593,
+      "summary": "这种天翼学习型云电脑如何保活啊。。。https://www.ctyun.cn/登录这个提示没有机器，登录这个需要下载天翼AI云电脑客户端我这个应该是天翼AI云电脑。。。",
+      "summary_zh": "这种天翼学习型云电脑如何保活啊。。。"
+    },
+    {
+      "id": "007bb2d2009b",
+      "title": "camelRun by camelAI",
+      "url": "https://www.producthunt.com/products/camelai",
+      "source": "Product Hunt",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796972953,
+      "fetched_at": 1796893639,
+      "summary": "Spin up reliable AI agents fast. Any model. $0 when idle.",
+      "title_zh": "camelRun by camelAI：快速启动可靠的人工智能代理。任何型号。闲置时 0 美元。",
+      "summary_zh": "快速启动可靠的人工智能代理。任何型号。闲置时 0 美元。"
+    },
+    {
+      "id": "7bd5f5775d84",
+      "title": "GLM-5.3-Flash costs $0.003 per million tokens — so why does the API charge $0.15?",
+      "url": "https://dev.to/qisuancloud/glm-53-flash-costs-0003-per-million-tokens-so-why-does-the-api-charge-015-a5o",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796972731,
+      "fetched_at": 1796973593,
+      "summary": "A benchmark crossed my feed this week: GLM-5.3-Flash, served on a GB300 NVL72, costs $0.003 per million tokens. The official API charges $0.",
+      "summary_zh": "本周我的提要中出现了一个基准：GLM-5.3-Flash，在 GB300 NVL72 上运行，每百万代币的成本为 0.003 美元。官方API收费0美元。",
+      "title_zh": "GLM-5.3-Flash 每百万代币的成本为 0.003 美元——那么为什么 API 收费 0.15 美元呢？"
+    },
+    {
+      "id": "283d6a508f0f",
+      "title": "71.85 Billion Free Tokens: Where Free AI Quotas Come From, and Why Providers Offer Them",
+      "url": "https://dev.to/abel_chang/7185-billion-free-tokens-where-free-ai-quotas-come-from-and-why-providers-offer-them-3b2o",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796972718,
+      "fetched_at": 1796973593,
+      "summary": "If you use Claude Code, Codex CLI, Gemini CLI or any AI coding tool, you have probably hit a usage limit at the worst moment. Many AI provid",
+      "summary_zh": "如果您使用 Claude Code、Codex CLI、Gemini CLI 或任何 AI 编码工具，您可能在最糟糕的时刻达到了使用限制。许多AI提供",
+      "title_zh": "718.5 亿免费代币：免费 AI 配额从何而来，以及提供商为何提供它们"
+    },
+    {
+      "id": "a4f543da21e0",
+      "title": "上海联通 免费领取 0 元 70G/月 通用流量",
+      "url": "https://www.v2ex.com/t/1263909",
+      "source": "V2EX",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796972066,
+      "fetched_at": 1796973593,
+      "summary": "上海联通，打电话或者联通 app 联系 客服 说： “我要办理上海联通 0 元 70G 流量业务” 短信验证后，每个月 70g 通用流量",
+      "summary_zh": "上海联通，打电话或者联通 app 联系 客服 说： “我要办理上海联通 0 元 70G 流量业务” 短信验证后，每个月 70g 通用流量"
+    },
+    {
+      "id": "e35fd6ab59a0",
+      "title": "nnDesk: Native Rust + GPUI 4K 4:4:4 Ultra-Low-Latency P2P Remote Desktop (Desktop, Web, Mobile & Self-Hosted Server)",
+      "url": "https://dev.to/kongweiguang/nndesk-native-rust-gpui-4k-444-ultra-low-latency-p2p-remote-desktop-desktop-web-mobile--4d1e",
+      "source": "Dev.to",
+      "category": "GPU算力",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796969645,
+      "fetched_at": 1796973593,
+      "summary": "Tired of commercial remote desktop tools throttling free users, smearing crisp code text with chroma subsampling, stalling the video stream",
+      "summary_zh": "厌倦了商业远程桌面工具限制免费用户、使用色度子采样涂抹清晰的代码文本、停止视频流",
+      "title_zh": "nnDesk：本机 Rust + GPUI 4K 4:4:4 超低延迟 P2P 远程桌面（桌面、Web、移动和自托管服务器）"
+    },
     {
       "id": "de82c4ad9d3b",
       "title": "白嫖1年免费 *.xyz 顶级域名，不用绑卡",
@@ -29,20 +151,6 @@
       "summary": "Introduction Today my free iPhone weather app: Meteogram , is available in the App Store in the European Union and in the US. The EU storefr",
       "summary_zh": "简介 今天，我的免费 iPhone 天气应用程序：Meteogram 已在欧盟和美国的 App Store 中提供。欧盟商店",
       "title_zh": "我的 AI 代理就像 2015 年的开发团队一样工作，这就是重点"
-    },
-    {
-      "id": "007bb2d2009b",
-      "title": "camelRun by camelAI",
-      "url": "https://www.producthunt.com/products/camelai",
-      "source": "Product Hunt",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796967133,
-      "fetched_at": 1796893639,
-      "summary": "Spin up reliable AI agents fast. Any model. $0 when idle.",
-      "title_zh": "camelRun by camelAI：快速启动可靠的人工智能代理。任何型号。闲置时 0 美元。",
-      "summary_zh": "快速启动可靠的人工智能代理。任何型号。闲置时 0 美元。"
     },
     {
       "id": "62117f327d97",
@@ -81,8 +189,8 @@
       "ts": 1796965757,
       "fetched_at": 1796967972,
       "summary": "UniWind Insurance is a prelaunch project on Machine.fun , the Solana launchpad for physical machines and robotics. Its project page is machi",
-      "summary_zh": "UniWind Insurance 是 Machine.fun 上的一个预发布项目，Machine.fun 是物理机器和机器人技术的 Solana 启动板。它的项目页面是machi",
-      "title_zh": "UniWind Insurance：机器人保险项目实际运送了什么（以及未运送什么）"
+      "title_zh": "UniWind Insurance：机器人保险项目实际运送了什么（以及未运送什么）",
+      "summary_zh": "UniWind Insurance 是 Machine.fun 上的一个预发布项目，Machine.fun 是物理机器和机器人技术的 Solana 启动板。它的项目页面是machi"
     },
     {
       "id": "c6ffe596fc8a",
@@ -166,19 +274,6 @@
       "summary": "Microsoft's in-house coding model just got its first independent check — and the headline number is a tie. Artificial Analysis scored MAI Co",
       "summary_zh": "微软的内部编码模型刚刚得到了第一次独立检查——标题数字是平局。人工分析评分MAI Co",
       "title_zh": "Microsoft 的 MAI Code 2.1 以每项任务 0.52 美元的价格与 GPT-6.2 Astra 并列编码代理指数 — 这里有一个要点"
-    },
-    {
-      "id": "232c28e82894",
-      "title": "长江存储计划在武汉新建 4 座工厂，最多增至第 7 工厂",
-      "url": "https://www.nodeseek.com/post-1120899-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "",
-      "expiry": "",
-      "ts": 1796948597,
-      "fetched_at": 1796948913,
-      "summary": "中国存储芯片大厂长江存储科技（YMTC）计划在武汉新建四座工厂。多名知情人士称，新工厂将自2027年起陆续建成，总数增至第7工厂。长江存储是中国最大的NAND型闪存企业。报道称，该公司一旦增产，铠侠控股等多家厂商可能受到存储价格下跌的影响。",
-      "summary_zh": "中国存储芯片大厂长江存储科技（YMTC）计划在武汉新建四座工厂。多名知情人士称，新工厂将自2027年起陆续建成，总数增至第7工厂。长江存储是中国最大的NAND型闪存企业。报道称，该公司一旦增产，铠侠控股等多家厂商可能受到存储价格下跌的影响。"
     },
     {
       "id": "26ffe2c38b14",
@@ -358,20 +453,6 @@
       "title_zh": "升级旧版 PHP 7.4 应用程序：我们如何将 Epesi 1.x 迁移到 3.0"
     },
     {
-      "id": "611cf5ff0db9",
-      "title": "We track 22 humanoid robot listings. 14 have no public price.",
-      "url": "https://dev.to/thetechlantis/we-track-22-humanoid-robot-listings-14-have-no-public-price-4ml2",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "",
-      "expiry": "",
-      "ts": 1796937703,
-      "fetched_at": 1796948913,
-      "summary": "Try to find out what a humanoid robot costs and you will mostly find a contact form. At The Techlantis we keep a price table for humanoid ro",
-      "title_zh": "我们追踪了22款人形机器人的在售信息，其中14款没有公开价格",
-      "summary_zh": "想查一台人形机器人多少钱，你多半只能找到一个联系表单。我们在The Techlantis维护着一张人形机器人价格表……"
-    },
-    {
       "id": "8777fbab3f2d",
       "title": "Miomoto – Free video editor and CapCut alternative with AI and motion graphics",
       "url": "https://usemoto.app/",
@@ -506,6 +587,20 @@
       "title_zh": "四个编码特工是一群人，所以我建造了提里奥。它是免费的"
     },
     {
+      "id": "02d7a174a096",
+      "title": "ColonyMizukageFoster/disney-plus-premium：Disney+ Premium is Disney's top-tier subscription plan that provides ad-free st",
+      "url": "https://github.com/ColonyMizukageFoster/disney-plus-premium",
+      "source": "GitHub",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796918387,
+      "fetched_at": 1796973593,
+      "summary": "Disney+ Premium is Disney's top-tier subscription plan that provides ad-free streaming in up to 4K Ultra HD with HDR10, Dolby Vision, and Do",
+      "title_zh": "ColonyMizukageFoster/disney-plus-premium：Disney+ Premium 是迪士尼的顶级订阅计划，可提供高达 4K 超高清的无广告流媒体，支持 HDR10、杜比视界和 Do",
+      "summary_zh": "Disney+ Premium 是迪士尼的顶级订阅计划，可提供高达 4K 超高清的无广告流媒体，支持 HDR10、杜比视界和 Do"
+    },
+    {
       "id": "04b3acfac0df",
       "title": "Cyclopsdrocairn/netflix-premium：Netflix Premium is Netflix's top-tier subscription plan that provides ad-free streaming ",
       "url": "https://github.com/Cyclopsdrocairn/netflix-premium",
@@ -518,6 +613,20 @@
       "summary": "Netflix Premium is Netflix's top-tier subscription plan that provides ad-free streaming in Ultra HD (4K) with HDR and spatial audio across u",
       "title_zh": "Cyclopsdrocairn/netflix-premium：Netflix Premium 是 Netflix 的顶级订阅计划，提供无广告的超高清 (4K) 流媒体服务，支持 HDR 和空间音频。",
       "summary_zh": "Netflix Premium 是 Netflix 的顶级订阅计划，提供无广告的超高清 (4K) 流媒体服务，支持 HDR 和空间音频。"
+    },
+    {
+      "id": "2d1c2975a202",
+      "title": "Quarkniproduce/free-api-proxy：Free API Proxy is a lightweight network middleware utility that provides automated access ",
+      "url": "https://github.com/Quarkniproduce/free-api-proxy",
+      "source": "GitHub",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796917172,
+      "fetched_at": 1796973593,
+      "summary": "Free API Proxy is a lightweight network middleware utility that provides automated access to rotating HTTP, HTTPS, SOCKS4, and SOCKS5 proxy",
+      "title_zh": "Quarkniproduce/free-api-proxy：免费 API 代理是一种轻量级网络中间件实用程序，可自动访问旋转 HTTP、HTTPS、SOCKS4 和 SOCKS5 代理",
+      "summary_zh": "免费 API 代理是一种轻量级网络中间件实用程序，可自动访问旋转 HTTP、HTTPS、SOCKS4 和 SOCKS5 代理"
     },
     {
       "id": "c0cb69454c2b",
@@ -1033,19 +1142,6 @@
       "summary_zh": "你好低端谈话！正在寻找配备强大 Intel Xeon 处理器、灵活 RAM 和高速 SSD/NVMe 存储的可靠专用服务器？"
     },
     {
-      "id": "75075bb439f6",
-      "title": "「网易云音乐」12 月领免费会员，随机 7 天 左右 ，共 256 天",
-      "url": "https://www.v2ex.com/t/1263410",
-      "source": "V2EX",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796807865,
-      "fetched_at": 1796948913,
-      "summary": "1http:/$R3EFNr35d2bdc8$[復淛整段文案并咑閞「网易云音乐」，领免费会员] 黑胶邀请官 五***信 送你网易云音乐 12 月黑胶会员卡，领取享 20+会员权益。https://163cn.tv/bmQS3dE3",
-      "summary_zh": "1http:/$R3EFNr35d2bdc8$[復淛整段文案并咑閞「网易云音乐」，领免费会员] 黑胶邀请官 五***信 送你网易云音乐 12 月黑胶会员卡，领取享 20+会员权益。"
-    },
-    {
       "id": "3c2b1605e7b3",
       "title": "miskibin/awesome-free-vst：Free VST3 plugins (open source first), each one tested in a real DAW host on Windows and Linux",
       "url": "https://github.com/miskibin/awesome-free-vst",
@@ -1072,34 +1168,6 @@
       "summary": "AI voice changer for Windows with real-time voice conversion at ~30 ms latency, local voice cloning from 10 minutes of audio, 250+ free voic",
       "title_zh": "SergeantPresent/voxshift：Windows 实时 AI 变声器，延迟约 30 毫秒，可本地克隆声音…",
       "summary_zh": "Windows 实时 AI 变声器，转换延迟约 30 毫秒，用 10 分钟音频即可在本地克隆声音，附 250 多种免费声音…"
-    },
-    {
-      "id": "6dfb179fe893",
-      "title": "mitchellfarley/trending：An open daily record of what is rising in open source: star growth rankings, a free API, README ",
-      "url": "https://github.com/mitchellfarley/trending",
-      "source": "GitHub",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796772984,
-      "fetched_at": 1796807717,
-      "summary": "An open daily record of what is rising in open source: star growth rankings, a free API, README charts and public-domain data.",
-      "title_zh": "mitchellfarley/trending：开源项目热度每日公开记录：星标增长排行、免费 API、README 图表…",
-      "summary_zh": "开源项目热度每日公开记录：星标增长排行、免费 API、README 图表与公共领域数据。"
-    },
-    {
-      "id": "7bedb1cdd55a",
-      "title": "rankarrowconcentrate/iproyal-free-proxy：IPRoyal Free Proxy is a web-based proxy list and browser utility providing compl",
-      "url": "https://github.com/rankarrowconcentrate/iproyal-free-proxy",
-      "source": "GitHub",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796762401,
-      "fetched_at": 1796807717,
-      "summary": "IPRoyal Free Proxy is a web-based proxy list and browser utility providing complimentary HTTP, HTTPS, and SOCKS5 IP addresses for basic traf",
-      "title_zh": "rankarrowconcentrate/iproyal-free-proxy：IPRoyal 免费代理：网页版代理列表与浏览器工具…",
-      "summary_zh": "IPRoyal 免费代理是网页版代理列表与浏览器工具，提供免费的 HTTP、HTTPS 与 SOCKS5 代理地址，可用于基础流量…"
     },
     {
       "id": "0957e6f5d373",
