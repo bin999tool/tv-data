@@ -1,8 +1,103 @@
 {
-  "version": 52,
-  "updatedAt": "2026-12-11T15:20:49+08:00",
-  "fingerprint": "d4d745c6eb6f8ec4af24f9f351f8ef2dd91ea0e092fef63f1a565fd23b567d7d",
+  "version": 53,
+  "updatedAt": "2026-12-11T17:19:30+08:00",
+  "fingerprint": "95e4436d7e3081e95f586f5b330b879e749df410ec38133ca0247ac68c642666",
   "items": [
+    {
+      "id": "b6fa6bd161bf",
+      "title": "I built an open-source extension to wire and audit Packet Tracer labs",
+      "url": "https://dev.to/crumka/i-built-an-open-source-extension-to-wire-and-audit-packet-tracer-labs-1mn5",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796980398,
+      "fetched_at": 1796980725,
+      "summary": "Wiring a full mesh in Packet Tracer means finding free ports, connecting each pair, and assigning /30 subnets. I built Router Links to autom",
+      "summary_zh": "在 Packet Tracer 中连接全网意味着查找空闲端口、连接每对端口并分配 /30 子网。我建立了自动路由器链接",
+      "title_zh": "我构建了一个开源扩展来连接和审核 Packet Tracer 实验室"
+    },
+    {
+      "id": "631a5daf8841",
+      "title": "A free, open-source cPanel alternative: what a real install looks like",
+      "url": "https://dev.to/goadmiohq/a-free-open-source-cpanel-alternative-what-a-real-install-looks-like-2dof",
+      "source": "Dev.to",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796979956,
+      "fetched_at": 1796980725,
+      "summary": "Hosting panels usually cost per account or per server. For a box running a handful of client sites, that cost is hard to justify, and it is",
+      "summary_zh": "托管面板通常按帐户或按服务器收费。对于运行少数客户端站点的盒子来说，这一成本很难证明是合理的，而且",
+      "title_zh": "免费、开源的 cPanel 替代方案：真正的安装是什么样子"
+    },
+    {
+      "id": "95351394beb1",
+      "title": "Your PDF Filing Cabinet Is Now Searchable — For Free",
+      "url": "https://dev.to/tm_gunderson_9cff63a7ba/your-pdf-filing-cabinet-is-now-searchable-for-free-163b",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796979655,
+      "fetched_at": 1796980725,
+      "summary": "If your business has a box — or a folder — of scanned PDFs, you probably already know the feeling: the information is in there, but it might",
+      "summary_zh": "如果您的企业有一盒或一个文件夹，里面装着扫描的 PDF，您可能已经知道这种感觉：信息就在那里，但它可能",
+      "title_zh": "您的 PDF 文件柜现在可以免费搜索"
+    },
+    {
+      "id": "635a23f7de44",
+      "title": "Show HN: I turned 350 pet import routes into a free, daily-updated dataset",
+      "url": "https://github.com/petimportguide/pet-import-guide-data",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796978796,
+      "fetched_at": 1796980725,
+      "summary": "",
+      "title_zh": "Show HN：我将 350 条宠物进口路线转化为每日更新的免费数据集"
+    },
+    {
+      "id": "00083f4d9c80",
+      "title": "Show HN: I built TikTok but for Bible study. (FREE)",
+      "url": "https://apps.apple.com/us/app/neri-scroll-listen-bible/id6830832527",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796978739,
+      "fetched_at": 1796980725,
+      "summary": "It uses on device text to speech, Compiled the TTS model in rust for better performance and used audio frequency spikes to guess the text ti",
+      "summary_zh": "它在设备上使用文本到语音，在 Rust 中编译 TTS 模型以获得更好的性能，并使用音频尖峰来猜测文本 ti",
+      "title_zh": "Show HN：我创建 TikTok 是为了学习圣经。 （自由的）"
+    },
+    {
+      "id": "858847341e84",
+      "title": "[开源] 做了个免费、零修改 Antigravity 的实时看额度 macOS 应用，求个 Star",
+      "url": "https://www.v2ex.com/t/1263933",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796976085,
+      "fetched_at": 1796980725,
+      "summary": "我最近爱上了 Antigravity，一直用 GUI 开发；之前 Claude Code 的 `statusline` 能实时看额度让我很放心，但我又不想改 Antigravity 程序（免得改崩了或升级失效），所以做了 **AgyPulse（反反重力）**——完全第三方外挂，不",
+      "summary_zh": "我最近爱上了 Antigravity，一直用 GUI 开发；之前 Claude Code 的 `statusline` 能实时看额度让我很放心，但我又不想改 Antigravity 程序（免得改崩了或升级失效），所以做了 **AgyPulse（反反重力）**——完全第三方外挂，不"
+    },
+    {
+      "id": "ed776d56543a",
+      "title": "Show HN: KDPFit – free KDP cover size and spine width calculator",
+      "url": "https://kdpfit.com/",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796973791,
+      "fetched_at": 1796980725,
+      "summary": "",
+      "title_zh": "显示 HN：KDPFit – 免费 KDP 封面尺寸和书脊宽度计算器"
+    },
     {
       "id": "a421d9fc81a8",
       "title": "龟壳免费VPS要长期20%+ 负载么？",
@@ -122,8 +217,8 @@
       "ts": 1796969645,
       "fetched_at": 1796973593,
       "summary": "Tired of commercial remote desktop tools throttling free users, smearing crisp code text with chroma subsampling, stalling the video stream",
-      "summary_zh": "厌倦了商业远程桌面工具限制免费用户、使用色度子采样涂抹清晰的代码文本、停止视频流",
-      "title_zh": "nnDesk：本机 Rust + GPUI 4K 4:4:4 超低延迟 P2P 远程桌面（桌面、Web、移动和自托管服务器）"
+      "title_zh": "nnDesk：本机 Rust + GPUI 4K 4:4:4 超低延迟 P2P 远程桌面（桌面、Web、移动和自托管服务器）",
+      "summary_zh": "厌倦了商业远程桌面工具限制免费用户、使用色度子采样涂抹清晰的代码文本、停止视频流"
     },
     {
       "id": "de82c4ad9d3b",
@@ -177,20 +272,6 @@
       "fetched_at": 1796967972,
       "summary": "平时听英文技术播客和小宇宙节目比较多，之前一直用 Podwise / Snipd 这类云端 AI 播客 App ，但有两个痛点受不了： 1. 每月 $20 订阅费太贵，而且所有高光、字幕、笔记全锁在云端闭源网页里； 2. 很多工具需要自己折腾云端转写 API 或 HuggingF",
       "summary_zh": "平时听英文技术播客和小宇宙节目比较多，之前一直用 Podwise / Snipd 这类云端 AI 播客 App ，但有两个痛点受不了： 1. 每月 $20 订阅费太贵，而且所有高光、字幕、笔记全锁在云端闭源网页里； 2. 很多工具需要自己折腾云端转写 API 或 HuggingF"
-    },
-    {
-      "id": "fe3006ccca26",
-      "title": "UniWind Insurance: what the robot-insurance project has actually shipped (and what it hasn't)",
-      "url": "https://dev.to/jevismiller/uniwind-insurance-what-the-robot-insurance-project-has-actually-shipped-and-what-it-hasnt-k0",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "",
-      "expiry": "",
-      "ts": 1796965757,
-      "fetched_at": 1796967972,
-      "summary": "UniWind Insurance is a prelaunch project on Machine.fun , the Solana launchpad for physical machines and robotics. Its project page is machi",
-      "title_zh": "UniWind Insurance：机器人保险项目实际运送了什么（以及未运送什么）",
-      "summary_zh": "UniWind Insurance 是 Machine.fun 上的一个预发布项目，Machine.fun 是物理机器和机器人技术的 Solana 启动板。它的项目页面是machi"
     },
     {
       "id": "c6ffe596fc8a",
@@ -274,20 +355,6 @@
       "summary": "Microsoft's in-house coding model just got its first independent check — and the headline number is a tie. Artificial Analysis scored MAI Co",
       "summary_zh": "微软的内部编码模型刚刚得到了第一次独立检查——标题数字是平局。人工分析评分MAI Co",
       "title_zh": "Microsoft 的 MAI Code 2.1 以每项任务 0.52 美元的价格与 GPT-6.2 Astra 并列编码代理指数 — 这里有一个要点"
-    },
-    {
-      "id": "26ffe2c38b14",
-      "title": "Daily AI News Dec 11: The Receipt Nobody Can Produce",
-      "url": "https://dev.to/trillioniar_s_14a3c313e14/daily-ai-news-dec-11-the-receipt-nobody-can-produce-3e3",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "",
-      "expiry": "",
-      "ts": 1796948117,
-      "fetched_at": 1796948913,
-      "summary": "Today's Storylines The Week Everyone Asked for a Name The AI news today is about receipts. Daily AI news for December 11 keeps returning to",
-      "title_zh": "12月11日AI日报：那张谁都拿不出来的凭证",
-      "summary_zh": "今日看点：这一周大家都在追问一个名字。今天的AI新闻讲的是「凭证」，12月11日的日报反复回到这个话题。"
     },
     {
       "id": "cc4881e19c21",
@@ -437,20 +504,6 @@
       "summary": "Invite code: BSGGV4 Join Muse at https://muse.ai/join , then redeem the code in Settings within 48 hours of creating your account. We both g",
       "summary_zh": "邀请码：BSGGV4 通过 https://muse.ai/join 加入 Muse，然后在创建帐户后 48 小时内在“设置”中兑换代码。我们都 g",
       "title_zh": "Muse邀请码BSGGV4：获得10亿免费代币"
-    },
-    {
-      "id": "ab272f1005ff",
-      "title": "Upgrading a legacy PHP 7.4 app: how we migrate Epesi 1.x to 3.0",
-      "url": "https://dev.to/epesi_dev/upgrading-a-legacy-php-74-app-how-we-migrate-epesi-1x-to-30-p2c",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796937917,
-      "fetched_at": 1796939990,
-      "summary": "Epesi is a free, open source CRM we have maintained since 2006. Classic Epesi (1.x) runs on PHP 7.4, which has had no security fixes from th",
-      "summary_zh": "Epesi 是我们自 2006 年以来一直维护的免费开源 CRM。经典 Epesi (1.x) 在 PHP 7.4 上运行，该版本没有任何安全修复程序",
-      "title_zh": "升级旧版 PHP 7.4 应用程序：我们如何将 Epesi 1.x 迁移到 3.0"
     },
     {
       "id": "8777fbab3f2d",
@@ -928,19 +981,6 @@
       "summary_zh": "好像更好看了，实际用下来还行，点进去就放歌，没给我要会员，也没有一点广告（个人页面有会员提示横幅） 应用宝: ["
     },
     {
-      "id": "c8858f25e55a",
-      "title": "Locked to Cloudflare's IPs? So Is Every Attacker with a Free Account",
-      "url": "https://profero.io/blog/cloudflare-workers-waf-bypass",
-      "source": "Hacker News",
-      "category": "服务器与容器",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796872653,
-      "fetched_at": 1796879286,
-      "summary": "",
-      "title_zh": "锁定 Cloudflare 的 IP？每个拥有免费帐户的攻击者也是如此"
-    },
-    {
       "id": "cbb78cfa25fd",
       "title": "【人找车】GPT 0刀5席位Team，10元",
       "url": "https://www.nodeseek.com/post-1118997-1",
@@ -954,19 +994,6 @@
       "summary_zh": "RT，有意的佬请标明到期时间"
     },
     {
-      "id": "a2758c06cf00",
-      "title": "Show HN: 2,880 live-verified free public APIs and $0-token AI endpoints",
-      "url": "https://nexaiz.com/free-apis",
-      "source": "Hacker News",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796869248,
-      "fetched_at": 1796872621,
-      "summary": "",
-      "title_zh": "Show HN：2,880 个经过实时验证的免费公共 API 和 0 美元代币 AI 端点"
-    },
-    {
       "id": "dbb063ae73b5",
       "title": "115 网盘现在可以领免费空间（非推广）",
       "url": "https://www.v2ex.com/t/1263525",
@@ -978,19 +1005,6 @@
       "fetched_at": 1796948913,
       "summary": "每注册一年=5tb 空间 是个限时活动，登录以后就能看见 https://115.com/storage/endorse",
       "summary_zh": "每注册一年=5tb 空间 是个限时活动，登录以后就能看见"
-    },
-    {
-      "id": "a61fdf49cd88",
-      "title": "Free – Agent to find job, practise and coach",
-      "url": "https://prepin.ai/",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796868133,
-      "fetched_at": 1796872621,
-      "summary": "",
-      "title_zh": "免费 – 代理寻找工作、练习和教练"
     },
     {
       "id": "90241b162fb9",
@@ -1099,19 +1113,6 @@
       "fetched_at": 1796821119,
       "summary": "新写了一个 AI 语音面试工具，帮助大家针对某个具体岗位做面试训练及简历修改。送 10 个 50 元的兑换码，希望多多体验，提一些建议，万分感谢。 ![](https://i.v2ex.co/DU7M061u.jpeg) ![](https://i.v2ex.co/8diF6Wa",
       "summary_zh": "新写了一个 AI 语音面试工具，帮助大家针对某个具体岗位做面试训练及简历修改。送 10 个 50 元的兑换码，希望多多体验，提一些建议，万分感谢。 ![]("
-    },
-    {
-      "id": "2e2bea9105a5",
-      "title": "亚马逊免费鸡（AWS 免费 200 刀 Lightsail 5 刀+15 刀/月）",
-      "url": "https://www.v2ex.com/t/1263432",
-      "source": "V2EX",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796816121,
-      "fetched_at": 1796948913,
-      "summary": "![sNYa3gxTLPiGwNuvKhRTY4axbl4cWYMb.webp](https://cdn.nodeimage.com/i/sNYa3gxTLPiGwNuvKhRTY4axbl4cWYMb.webp) ![zZUrzQjX5EvxM4wTR4UJl6CXxnBxNQ",
-      "summary_zh": "（图片内容，点原帖查看）"
     },
     {
       "id": "6f5380ccd29d",
