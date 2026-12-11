@@ -1,8 +1,89 @@
 {
-  "version": 59,
-  "updatedAt": "2026-12-12T02:46:28+08:00",
-  "fingerprint": "e44c9425649c53487bad5d0bd628007f18eb1a8fb92166c4dd48a6a310e516c6",
+  "version": 60,
+  "updatedAt": "2026-12-12T04:12:21+08:00",
+  "fingerprint": "05c292113a457d3a3dab6d021c4a89eedb8d191db83e2a80402ce2120bc65239",
   "items": [
+    {
+      "id": "aecceae25797",
+      "title": "Netcup的免费EOS羊毛配置出来后，感觉甲骨文暂时不香了。但...就怕被EOS反撸。",
+      "url": "https://www.nodeseek.com/post-1123322-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797019635,
+      "fetched_at": 1797019857,
+      "summary": "应该不会被反撸吧？也没让填写什么付款信息绑卡什么的。就是不知能用到2027什么时候。但是免费配置真的很能打，暂时把甲骨文比下去了。",
+      "summary_zh": "应该不会被反撸吧？也没让填写什么付款信息绑卡什么的。就是不知能用到2027什么时候。但是免费配置真的很能打，暂时把甲骨文比下去了。"
+    },
+    {
+      "id": "3130a2715216",
+      "title": "I build ad-free apps after hours. Here's what 6 apps taught me.",
+      "url": "https://dev.to/vxapps/i-build-ad-free-apps-after-hours-heres-what-6-apps-taught-me-2nip",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797019420,
+      "fetched_at": 1797019857,
+      "summary": "Last month I couldn't finish a series on my phone. Ten minutes left, and ads kept popping up until I had to leave. I've built apps for years",
+      "summary_zh": "上个月我无法在手机上完成一个系列。还剩十分钟，广告不断弹出，直到我不得不离开。我开发应用程序已有多年",
+      "title_zh": "我在下班后构建无广告的应用程序。以下是 6 个应用程序教给我的内容。"
+    },
+    {
+      "id": "00c326133996",
+      "title": "自己做了个四源聚合音乐站，免费开放，欢迎来听",
+      "url": "https://www.nodeseek.com/post-1123311-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797018457,
+      "fetched_at": 1797019857,
+      "summary": "各位佬好，分享一个自己维护的音乐站。起因很简单：听首歌要在网易云、QQ、酷我之间来回切，这个没版权、那个要会员。干脆自己做了一个网页版，四源聚合，一个搜索框全搞定。功能：网易云/QQ/酷我/JOOX四源，自动找最佳音质，播不了自动换源无损音质，歌词同步每日推荐+站长精选等25个混",
+      "summary_zh": "各位佬好，分享一个自己维护的音乐站。起因很简单：听首歌要在网易云、QQ、酷我之间来回切，这个没版权、那个要会员。干脆自己做了一个网页版，四源聚合，一个搜索框全搞定。功能：网易云/QQ/酷我/JOOX四源，自动找最佳音质，播不了自动换源无损音质，歌词同步每日推荐+站长精选等25个混"
+    },
+    {
+      "id": "430d4d77346d",
+      "title": "Netcup EOS 免费机 邮件领取修好了",
+      "url": "https://www.nodeseek.com/post-1123308-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797018187,
+      "fetched_at": 1797019857,
+      "summary": "之前邮件服务有问题，一直收不到邮件，现在恢复了，已经成功两台，还能申请个4c16g的等会再说吧",
+      "summary_zh": "之前邮件服务有问题，一直收不到邮件，现在恢复了，已经成功两台，还能申请个4c16g的等会再说吧"
+    },
+    {
+      "id": "35d38d3ebe66",
+      "title": "Freehand: How Frontier Models Benefit from Choosing Their Own Agent Workflow",
+      "url": "https://dev.to/aimodels-fyi/freehand-how-frontier-models-benefit-from-choosing-their-own-agent-workflow-4mci",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797016811,
+      "fetched_at": 1797019857,
+      "summary": "This is a Plain English Papers summary of a research paper called Freehand: How Frontier Models Benefit from Choosing Their Own Agent Workfl",
+      "summary_zh": "这是一篇名为“徒手：前沿模型如何从选择自己的代理工作中受益”的研究论文的简单英语论文摘要",
+      "title_zh": "写意：前沿模型如何从选择自己的代理工作流程中受益"
+    },
+    {
+      "id": "f43dd818b6df",
+      "title": "免费服务清单更新：Add Ravenstash to Artifact Repos",
+      "url": "https://github.com/ripienaar/free-for-dev/commit/284d3475f819933cf7143f4d71ce64328050ec6f",
+      "source": "free-for-dev",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797015590,
+      "fetched_at": 1797019857,
+      "summary": "Add Ravenstash to Artifact Repos",
+      "summary_zh": "将 Ravenstash 添加到 Artifact 存储库",
+      "title_zh": "免费服务清单更新：将 Ravenstash 添加到 Artifact 存储库"
+    },
     {
       "id": "9760421dc876",
       "title": "The path to AI FDE #42: Embeddings and cosine similarity",
@@ -41,8 +122,8 @@
       "ts": 1797014389,
       "fetched_at": 1797014710,
       "summary": "Hi all, HeadStart is a free app that adds head tracking to 100+ games on Windows and Linux. It works with a normal webcam (or anything that",
-      "summary_zh": "大家好，HeadStart是一款免费应用程序，可为Windows和Linux上的100多款游戏添加头部追踪功能。它可与普通网络摄像头（或任何",
-      "title_zh": "Show HN：HeadStart – 适用于100多款非模拟器的游戏的摄像头头部追踪"
+      "title_zh": "Show HN：HeadStart – 适用于100多款非模拟器的游戏的摄像头头部追踪",
+      "summary_zh": "大家好，HeadStart是一款免费应用程序，可为Windows和Linux上的100多款游戏添加头部追踪功能。它可与普通网络摄像头（或任何"
     },
     {
       "id": "f6770654b430",
@@ -368,6 +449,20 @@
       "title_zh": "我厌倦了背景去除剂会偷偷缩小你的照片，所以我制作了一款不会缩小照片的背景去除剂"
     },
     {
+      "id": "df6da9e416f0",
+      "title": "LightningTruss/Uncensored-AI-Generation：AI tool for generating uncensored images and videos! Get For Free - https://top-",
+      "url": "https://github.com/LightningTruss/Uncensored-AI-Generation",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796984931,
+      "fetched_at": 1797019857,
+      "summary": "AI tool for generating uncensored images and videos! Get For Free - https://top-nsfw-ai.pages.dev/",
+      "title_zh": "LightningTruss/Uncensored-AI-Generation：用于生成未经审查的图像和视频的人工智能工具！免费获取 - https://top-nsfw-ai.pages.dev/",
+      "summary_zh": "用于生成未经审查的图像和视频的人工智能工具！免费获取 - https://top-nsfw-ai.pages.dev/"
+    },
+    {
       "id": "5db836668b9c",
       "title": "Show HN: Free social API for YouTube, TikTok and Reddit",
       "url": "https://monid.ai/lp/free-social-api",
@@ -407,20 +502,6 @@
       "summary": "Hosting panels usually cost per account or per server. For a box running a handful of client sites, that cost is hard to justify, and it is",
       "title_zh": "免费、开源的 cPanel 替代方案：真正的安装是什么样子",
       "summary_zh": "托管面板通常按帐户或按服务器收费。对于运行少数客户端站点的盒子来说，这一成本很难证明是合理的，而且"
-    },
-    {
-      "id": "95351394beb1",
-      "title": "Your PDF Filing Cabinet Is Now Searchable — For Free",
-      "url": "https://dev.to/tm_gunderson_9cff63a7ba/your-pdf-filing-cabinet-is-now-searchable-for-free-163b",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796979655,
-      "fetched_at": 1796980725,
-      "summary": "If your business has a box — or a folder — of scanned PDFs, you probably already know the feeling: the information is in there, but it might",
-      "summary_zh": "如果您的企业有一盒或一个文件夹，里面装着扫描的 PDF，您可能已经知道这种感觉：信息就在那里，但它可能",
-      "title_zh": "您的 PDF 文件柜现在可以免费搜索"
     },
     {
       "id": "635a23f7de44",
@@ -488,20 +569,6 @@
       "summary_zh": "🇬🇧英国Chase免费get50胖子ChaseUK有一个好友邀请的小活动，分享给有需要的英国留子们～💙新用户参与活动，双方都有机会拿到£50🎁参与方式也很简单：①下载ChaseUKApp并完成注册②在App内输入好友邀请🐎③30天内累计转进去£1,000满足官方活动条件后，双方各"
     },
     {
-      "id": "4d6c5adf2708",
-      "title": "Castmagic is $29/mo with no free plan — I built a free transcript-to-show-notes maker that runs in your browser",
-      "url": "https://dev.to/virabuilds/castmagic-is-29mo-with-no-free-plan-i-built-a-free-transcript-to-show-notes-maker-that-runs-in-3ic3",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796973273,
-      "fetched_at": 1796973593,
-      "summary": "Recording an episode is the fun part. Then comes the packaging: a title, a summary, chapters, show notes, a quote worth posting, and social",
-      "summary_zh": "录制剧集是有趣的部分。然后是包装：标题、摘要、章节、展示注释、值得发布的引用以及社交信息",
-      "title_zh": "Castmagic 的价格为 29 美元/月，没有免费计划——我构建了一个免费的转录到显示笔记生成器，可以在浏览器中运行"
-    },
-    {
       "id": "8751b96c12a3",
       "title": "免费的天翼云电脑如何保活。有朋友知道吗，",
       "url": "https://www.nodeseek.com/post-1121955-1",
@@ -565,6 +632,20 @@
       "fetched_at": 1796967972,
       "summary": "平时听英文技术播客和小宇宙节目比较多，之前一直用 Podwise / Snipd 这类云端 AI 播客 App ，但有两个痛点受不了： 1. 每月 $20 订阅费太贵，而且所有高光、字幕、笔记全锁在云端闭源网页里； 2. 很多工具需要自己折腾云端转写 API 或 HuggingF",
       "summary_zh": "平时听英文技术播客和小宇宙节目比较多，之前一直用 Podwise / Snipd 这类云端 AI 播客 App ，但有两个痛点受不了： 1. 每月 $20 订阅费太贵，而且所有高光、字幕、笔记全锁在云端闭源网页里； 2. 很多工具需要自己折腾云端转写 API 或 HuggingF"
+    },
+    {
+      "id": "ddafbe185130",
+      "title": "techclin/vps-autoscript：Free open-source VPS autoscript for Ubuntu 22.04 & 24.04 - Xray VMess VLESS Trojan Shadowsocks, ",
+      "url": "https://github.com/techclin/vps-autoscript",
+      "source": "GitHub",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796965761,
+      "fetched_at": 1797019857,
+      "summary": "Free open-source VPS autoscript for Ubuntu 22.04 & 24.04 - Xray VMess VLESS Trojan Shadowsocks, Hysteria2, DNSTT, SSH WebSocket payload, Ope",
+      "title_zh": "techclin/vps-autoscript：适用于 Ubuntu 22.04 和 24.04 的免费开源 VPS 自动脚本 - Xray VMess VLESS 木马 Shadowsocks、Hysteria2、DNSTT、SSH We",
+      "summary_zh": "适用于 Ubuntu 22.04 和 24.04 的免费开源 VPS 自动脚本 - Xray VMess VLESS 木马 Shadowsocks、Hysteria2、DNSTT、SSH WebSocket 负载、Ope"
     },
     {
       "id": "c6ffe596fc8a",
@@ -661,32 +742,6 @@
       "summary_zh": "免费查找依赖项中被利用的漏洞"
     },
     {
-      "id": "2b3319cc1bda",
-      "title": "4h16g 100g免费机，Netcup 新云平台EOS",
-      "url": "https://www.nodeseek.com/post-1120850-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796942258,
-      "fetched_at": 1796944869,
-      "summary": "开了四台💻基本信息🎬IP质量🌐网络质量📍回程路由NodeQuality链接",
-      "summary_zh": "开了四台💻基本信息🎬IP质量🌐网络质量📍回程路由NodeQuality链接"
-    },
-    {
-      "id": "5d6db48456db",
-      "title": "免费机，Netcup 新云平台 EOS，每月200欧额度，一直免费到正式阶段",
-      "url": "https://www.nodeseek.com/post-1120849-1",
-      "source": "NodeSeek",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796941990,
-      "fetched_at": 1796944869,
-      "summary": "实测开了四台4h16g100g(NQhttps://www.nodeseek.com/post-1120850-1)Netcup新云平台EOS正式开启Friends&Family（亲友测试）阶段，目前所有Netcup用户均可通过CCP注册并立即使用。本人已经成功开出4台机器，整理",
-      "summary_zh": "实测开了四台4h16g100g(NQ"
-    },
-    {
       "id": "117dcafdd381",
       "title": "Show HN: Detour – Free open-source SSH/SFTP client for Teams",
       "url": "https://detourssh.com/",
@@ -699,6 +754,20 @@
       "summary": "Hi everyone! My team and I were building some projects that require constant use of several hosts and everyone needs to have access to them,",
       "title_zh": "Show HN：Detour – 适用于 Teams 的免费开源 SSH/SFTP 客户端",
       "summary_zh": "大家好！我和我的团队正在构建一些需要不断使用多个主机的项目，并且每个人都需要访问它们，"
+    },
+    {
+      "id": "0cc8e493d8a5",
+      "title": "免费服务清单更新：Update specgit free tier limit to 5 publishes to main/week",
+      "url": "https://github.com/ripienaar/free-for-dev/commit/483efbc775b6abf087cf76c92a1984e1520b880f",
+      "source": "free-for-dev",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796936125,
+      "fetched_at": 1797019857,
+      "summary": "Update specgit free tier limit to 5 publishes to main/week",
+      "summary_zh": "将 Specgit 免费层限制更新为每周 5 次发布到主版本",
+      "title_zh": "免费服务清单更新：将 Specgit 免费层限制更新为每周 5 次发布到主版本"
     },
     {
       "id": "8777fbab3f2d",
@@ -728,19 +797,6 @@
       "summary_zh": "大家好，我在找一台Windows VPS：AMD Epyc/Ryzen处理器、6/8GB内存、40/50GB NVME RAID-1、Windows Server 2022评估版180天……"
     },
     {
-      "id": "2110660c7589",
-      "title": "【车找人】大妈美西Pro用不完啊",
-      "url": "https://www.nodeseek.com/post-1120804-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796928585,
-      "fetched_at": 1796929858,
-      "summary": "买了用不完，想找人分摊成本，可免费提供双ISP落地配套使用",
-      "summary_zh": "买了用不完，想找人分摊成本，可免费提供双ISP落地配套使用"
-    },
-    {
       "id": "a70508ac5ca8",
       "title": "Slatebox",
       "url": "https://www.producthunt.com/products/slatebox",
@@ -753,6 +809,20 @@
       "summary": "Free, open-source Miro alternative for teams and agents",
       "title_zh": "Slatebox：为团队和代理提供免费、开源的 Miro 替代方案",
       "summary_zh": "为团队和代理提供免费、开源的 Miro 替代方案"
+    },
+    {
+      "id": "5f9d8d877ed4",
+      "title": "parvez1521/opendm：Open-source Instagram & Facebook comment-to-DM automation. Self-host free, or use hosted OpenDM.",
+      "url": "https://github.com/parvez1521/opendm",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796924525,
+      "fetched_at": 1797019857,
+      "summary": "Open-source Instagram & Facebook comment-to-DM automation. Self-host free, or use hosted OpenDM.",
+      "title_zh": "parvez1521/opendm：开源 Instagram 和 Facebook 评论到 DM 自动化。免费自托管，或使用托管 OpenDM。",
+      "summary_zh": "开源 Instagram 和 Facebook 评论到 DM 自动化。免费自托管，或使用托管 OpenDM。"
     },
     {
       "id": "73cd9108430f",
@@ -795,6 +865,20 @@
       "summary": "Netflix Premium is Netflix's top-tier subscription plan that provides ad-free streaming in Ultra HD (4K) with HDR and spatial audio across u",
       "title_zh": "Cyclopsdrocairn/netflix-premium：Netflix Premium 是 Netflix 的顶级订阅计划，提供无广告的超高清 (4K) 流媒体服务，支持 HDR 和空间音频。",
       "summary_zh": "Netflix Premium 是 Netflix 的顶级订阅计划，提供无广告的超高清 (4K) 流媒体服务，支持 HDR 和空间音频。"
+    },
+    {
+      "id": "a315435e8aa8",
+      "title": "Ultimateplusoul/vegas-pro-free-2026：Vegas Pro Free 2026 refers to unauthorized patched installers, keygens, and pre-acti",
+      "url": "https://github.com/Ultimateplusoul/vegas-pro-free-2026",
+      "source": "GitHub",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796918029,
+      "fetched_at": 1797019857,
+      "summary": "Vegas Pro Free 2026 refers to unauthorized patched installers, keygens, and pre-activated distributions of MAGIX's non-linear video editing",
+      "title_zh": "Ultimateplusoul/vegas-pro-free-2026：Vegas Pro Free 2026 指未经授权的修补安装程序、注册机和 MAGIX 非线性视频编辑的预激活发行版",
+      "summary_zh": "Vegas Pro Free 2026 指未经授权的修补安装程序、注册机和 MAGIX 非线性视频编辑的预激活发行版"
     },
     {
       "id": "2d1c2975a202",
@@ -853,6 +937,20 @@
       "summary_zh": "免费 2D 到 3D 游戏角色管道（Blender 4.2、Mixamo mocap 重定向、Verlet 布/尾巴物理、交互式 3D 武器插槽调谐器、"
     },
     {
+      "id": "c38cdc5ae916",
+      "title": "wrong-nebula/uncentral：Setup-free, anonymous-first P2P seeding and fetching for open-weight AI models",
+      "url": "https://github.com/wrong-nebula/uncentral",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796911368,
+      "fetched_at": 1797019857,
+      "summary": "Setup-free, anonymous-first P2P seeding and fetching for open-weight AI models",
+      "title_zh": "wrong-nebula/uncentral：开放权重 AI 模型的免设置、匿名优先 P2P 播种和获取",
+      "summary_zh": "开放权重 AI 模型的免设置、匿名优先 P2P 播种和获取"
+    },
+    {
       "id": "ad326e01c075",
       "title": "做了两个免安装的免费网页小工具 + 开源 6 大行业评论区问价词库（小红书 / 抖音运营避坑）",
       "url": "https://www.v2ex.com/t/1263730",
@@ -864,34 +962,6 @@
       "fetched_at": 1796913063,
       "summary": "平时在做小红书和抖音的桌面运营工具，发现很多做本地门店、家装、摄影和 B2B 的朋友，一上来并不是缺工具，而是根本不知道「评论区包含词 / 排除词」该怎么配——最常见的翻车就是把“多少钱”单独设成包含词，结果筛出一堆“这也太贵了多少钱啊”的吐槽评论。 为了方便大家不用装任何东西就",
       "summary_zh": "平时在做小红书和抖音的桌面运营工具，发现很多做本地门店、家装、摄影和 B2B 的朋友，一上来并不是缺工具，而是根本不知道「评论区包含词 / 排除词」该怎么配——最常见的翻车就是把“多少钱”单独设成包含词，结果筛出一堆“这也太贵了多少钱啊”的吐槽评论。 为了方便大家不用装任何东西就"
-    },
-    {
-      "id": "c420f19b7503",
-      "title": "免费服务清单更新：Update Forminit’s free plan details",
-      "url": "https://github.com/ripienaar/free-for-dev/commit/f4b4285326ea9d054d06b9150b705c6d509f9019",
-      "source": "free-for-dev",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796905503,
-      "fetched_at": 1796913063,
-      "summary": "Update Forminit’s free plan details Update the monthly submission limit from 100 to 250 and mention AI Classify, form analytics, conditional",
-      "title_zh": "免费服务清单更新：更新 Forminit 的免费计划详细信息将每月提交限制从 100 更新为 25",
-      "summary_zh": "更新 Forminit 的免费计划详细信息将每月提交限制从 100 更新为 250，并提及 AI 分类、表单分析、条件"
-    },
-    {
-      "id": "32172e3860c5",
-      "title": "免费服务清单更新：Add LogFunnel to Monitoring",
-      "url": "https://github.com/ripienaar/free-for-dev/commit/8dbc2df93d744c3853f0b5ccf8aa75cfe2ec4546",
-      "source": "free-for-dev",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796904500,
-      "fetched_at": 1796919385,
-      "summary": "Add LogFunnel to Monitoring",
-      "title_zh": "免费服务清单更新：添加LogFunnel到监控",
-      "summary_zh": "添加LogFunnel到监控"
     },
     {
       "id": "5047f01a23de",
@@ -1083,48 +1153,6 @@
       "summary_zh": "你好，让社区！ 👋 为了庆祝我们出现在 LowEndTalk，Infrawire 将赠送 1 个月的 10 倍 VPS 条目，以及您的位置"
     },
     {
-      "id": "b5974bd212e6",
-      "title": "waltermoinac-cmyk/raziel_relay_llm：Multi-stage LLM orchestrator on free providers (Groq, OpenRouter, Gemini) or local Ol",
-      "url": "https://github.com/waltermoinac-cmyk/raziel_relay_llm",
-      "source": "GitHub",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796839854,
-      "fetched_at": 1796852724,
-      "summary": "Multi-stage LLM orchestrator on free providers (Groq, OpenRouter, Gemini) or local Ollama",
-      "title_zh": "waltermoinac-cmyk/raziel_relay_llm：免费提供商（Groq、OpenRouter、Gemini）或本地 Ollama 上的多阶段 LLM 编排器",
-      "summary_zh": "免费提供商（Groq、OpenRouter、Gemini）或本地 Ollama 上的多阶段 LLM 编排器"
-    },
-    {
-      "id": "9c27be030036",
-      "title": "doesthings/degemini：Remove Gemini & AI Overviews from Google Search, Gmail, Docs, Sheets, Slides and Drive. Free, open-s",
-      "url": "https://github.com/doesthings/degemini",
-      "source": "GitHub",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796838079,
-      "fetched_at": 1796843333,
-      "summary": "Remove Gemini & AI Overviews from Google Search, Gmail, Docs, Sheets, Slides and Drive. Free, open-source extension for Chrome and Firefox.",
-      "title_zh": "doesthings/degemini：从 Google 搜索、Gmail、文档、表格、幻灯片和云端硬盘中删除 Gemini 和 AI 概述。免费、开源的 Chrome 扩展程序。没有跟踪。",
-      "summary_zh": "从 Google 搜索、Gmail、文档、表格、幻灯片和云端硬盘中删除 Gemini 和 AI 概述。免费、开源的 Chrome 扩展程序。没有跟踪。"
-    },
-    {
-      "id": "6f5380ccd29d",
-      "title": "SPARKEDIX/spark-gpu：Spark GPU — free T4 compute for any coding agent. Headless, multi-account, auto-failover.",
-      "url": "https://github.com/SPARKEDIX/spark-gpu",
-      "source": "GitHub",
-      "category": "GPU算力",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796814635,
-      "fetched_at": 1796860523,
-      "summary": "Spark GPU — free T4 compute for any coding agent. Headless, multi-account, auto-failover.",
-      "title_zh": "SPARKEDIX/spark-gpu：Spark GPU — 适用于任何编码代理的免费 T4 计算。无头、多帐户、自动故障转移。",
-      "summary_zh": "Spark GPU — 适用于任何编码代理的免费 T4 计算。无头、多帐户、自动故障转移。"
-    },
-    {
       "id": "76bf4db25ab3",
       "title": "Intel Xeon E5 V3/V4 Dedicated Servers – Starting at $183/Month | Free Trial Available",
       "url": "https://lowendtalk.com/discussion/224776/intel-xeon-e5-v3-v4-dedicated-servers-starting-at-183-month-free-trial-available",
@@ -1179,34 +1207,6 @@
       "summary": "Hey LET, Got tired of clicking through dozens of WHMCS order pages just to see which budget / Asia-optimized VPS plans are actually in stock",
       "title_zh": "[工具] 构建 ebbr.dev — 库存 VPS 目录 + 免费免登录 MCP（Claude/Grok 机器人）",
       "summary_zh": "嘿，让我们厌倦了点击数十个 WHMCS 订单页面只是为了查看哪些预算/亚洲优化的 VPS 计划实际上有库存"
-    },
-    {
-      "id": "ca68d064fc53",
-      "title": "tadshino/free-model-rotation-skill-for-ai-agents：Agent skill for free-LLM operations — ① Monthly survey catches new free",
-      "url": "https://github.com/tadshino/free-model-rotation-skill-for-ai-agents",
-      "source": "GitHub",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796549739,
-      "fetched_at": 1796948913,
-      "summary": "Agent skill for free-LLM operations — ① Monthly survey catches new free models, tier changes & shutdowns from primary sources · ② Pinned usa",
-      "title_zh": "tadshino/free-model-rotation-skill-for-ai-agents：免费大模型运维的智能体技能——每月调研抓取新的免费模型",
-      "summary_zh": "用于免费大模型运维的智能体技能：①每月调研，从一手来源抓取新免费模型、档位变化与停服信息；②置顶使用……"
-    },
-    {
-      "id": "d4fd3bd82e8f",
-      "title": "zeroLR/colab-llm-playground：Colab CLI open-source LLM playground scripts, Google Drive symlink-free model cache, researc",
-      "url": "https://github.com/zeroLR/colab-llm-playground",
-      "source": "GitHub",
-      "category": "GPU算力",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796525386,
-      "fetched_at": 1796948913,
-      "summary": "Colab CLI open-source LLM playground scripts, Google Drive symlink-free model cache, research report, and Antigravity Colab GPU Monitor plug",
-      "title_zh": "zeroLR/colab-llm-playground：Colab命令行开源大模型实验场脚本",
-      "summary_zh": "Colab命令行开源大模型实验场脚本：Google Drive免软链接的模型缓存、研究报告，以及Antigravity的Colab GPU监控插件……"
     }
   ],
   "held": []
