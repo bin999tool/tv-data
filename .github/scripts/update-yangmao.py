@@ -564,7 +564,38 @@ def translate_zh(text):
     return None
 
 
-def add_translations(items, limit=30):
+def strip_noise(text):
+    """去掉摘要里的图片标记和链接再判断要不要翻译：V2EX 摘要常是整段图片/链接，
+    字母全来自网址，误判成英文会记翻译失败、页面挂英文（2026-12-11 哥哥反馈）。"""
+    t = re.sub(r"!\[[^\]]*\]\([^)]*\)", " ", text or "")
+    t = re.sub(r"!\[[^\]]*$", " ", t)  # 被截断的图片标记尾巴
+    t = re.sub(r"https?://\S+", " ", t)
+    return re.sub(r"\s+", " ", t).strip()
+
+
+def title_en_part(title):
+    """中英混排标题（如「免费服务清单更新：Add X」）取英文后半段判断是否漏译。"""
+    if "：" in title:
+        head, _, tail = title.partition("：")
+        if has_cjk(head) and tail:
+            return tail
+    return title
+
+
+def title_untranslated(it):
+    part = title_en_part(it["title"])
+    letters = sum(1 for c in part if c.isalpha())
+    if not (needs_zh(part) and letters >= 12):
+        return False
+    tz = it.get("title_zh") or ""
+    if not tz or tz == it["title"]:
+        return True
+    # 译文里英文后半段还原样留着（如「前缀：English：中文摘要」拼接）也算漏译
+    tz_part = title_en_part(tz)
+    return needs_zh(tz_part) and part.strip() in tz
+
+
+def add_translations(items, limit=30, _retry=False):
     """给外文条目补 title_zh/summary_zh（已有译文不重复翻，省免费额度）。
     GitHub 条目标题是「owner/repo：英文描述」、摘要就是同一段描述：只翻一次摘要，
     标题译文由仓库名+摘要译文拼出，别翻两遍浪费额度。
@@ -581,16 +612,30 @@ def add_translations(items, limit=30):
         summary = re.sub(r"\s*Discussion\s*\|\s*Link\s*$", "", it.get("summary", "").strip())
         if summary != it.get("summary", ""):
             it["summary"] = summary
-        # 摘要就是标题后半段时（free-for-dev），摘要译文直接取标题译文的后半段，别重复翻
+        # 已有摘要译文若本身还是英文（旧版通道原样返回的假译文），清掉重翻
+        if it.get("summary_zh") and needs_zh(strip_noise(it["summary_zh"])):
+            it["summary_zh"] = ""
+        # 摘要就是标题后半段时（free-for-dev），摘要译文取标题译文后半段——
+        # 但后半段必须真有中文且与原文不同，否则是通道原样返回的假译文（2026-12-11 漏译根源）
         if it.get("title_zh") and not it.get("summary_zh") and summary and summary in it["title"] and "：" in it["title_zh"]:
-            it["summary_zh"] = clean(it["title_zh"].split("：", 1)[1], 200)
-        if it.get("title_zh") and (it.get("summary_zh") or not needs_zh(summary)):
+            suffix = it["title_zh"].split("：", 1)[1].strip()
+            if has_cjk(suffix) and suffix != summary.strip():
+                it["summary_zh"] = clean(suffix, 200)
+        # 摘要去掉图片/链接后不含英文正文的，不需要机器翻译：有中文正文直接用作摘要译文，
+        # 只剩图片的给一句中文说明，免得挂英文摘要或记翻译失败
+        s_text = strip_noise(summary)
+        if summary and not it.get("summary_zh") and not needs_zh(s_text):
+            if s_text and has_cjk(s_text):
+                it["summary_zh"] = clean(s_text, 200)
+            else:
+                it["summary_zh"] = "（图片内容，点原帖查看）"
+        if it.get("title_zh") and not title_untranslated(it) and (it.get("summary_zh") or not needs_zh(s_text)):
             continue
         # 标题、摘要任一需要翻译就处理（中英混排标题如「免费服务清单更新：Add X」合并算会漏）
         # 标题字母太少的多是规格串（如「[NQ] netcup eos 16C/64G/100G」），本身可读，
         # 不因标题单独触发翻译，免得翻不出中文还记失败；摘要需要翻时仍会顺带处理标题。
         title_letters = sum(1 for c in it["title"] if c.isalpha())
-        if not (needs_zh(summary) or (needs_zh(it["title"]) and title_letters >= 20)):
+        if not (needs_zh(s_text) or title_untranslated(it) or (needs_zh(it["title"]) and title_letters >= 20)):
             continue
         if it.get("zh_fail_at") and NOW - int(it["zh_fail_at"]) < 30 * 60:
             continue
@@ -613,21 +658,35 @@ def add_translations(items, limit=30):
             repo = ""
         got = False
         zhs = ""
-        if summary and needs_zh(summary) and summary not in title and not it.get("summary_zh"):
-            zhs = translate_zh(summary) or ""
-            if zhs:
+        if summary and needs_zh(s_text) and not it.get("summary_zh"):
+            # 摘要在标题里时（free-for-dev）也要翻摘要本身，再拼标题译文，
+            # 不能整段翻中英混排标题——通道常原样返回，英文就漏过去了
+            zhs = translate_zh(s_text) or ""
+            if zhs and zhs.strip() != s_text and has_cjk(zhs):
                 it["summary_zh"] = clean(zhs, 200)
                 got = True
+                en_part = title_en_part(title)
+                if title_untranslated(it) and en_part != title and en_part in summary:
+                    prefix = title.split("：", 1)[0].strip()
+                    head = re.split(r"[。！？]", it["summary_zh"])[0][:40]
+                    it["title_zh"] = clean(f"{prefix}：{head}" if prefix else head, 120)
             time.sleep(0.4)
         # Product Hunt 标题是产品名，机器翻译会翻成「击剑者英特尔」这种错译：不翻标题，
         # 走下面「产品名：中文摘要」的拼接
-        zh = translate_zh(title) if (not it.get("title_zh") and it.get("source") != "Product Hunt") else ""
+        zh = translate_zh(title) if (title_untranslated(it) and it.get("source") != "Product Hunt") else ""
+        if zh and zh.strip() == title.strip():
+            zh = ""  # 通道原样返回不是译文，按失败处理走兜底/重试
         if zh and has_cjk(zh):
             it["title_zh"] = clean(zh, 120)
             got = True
         elif it.get("summary_zh"):
-            # 标题是产品名等专有名词：保留原名，拼上中文摘要，页面一眼能看懂
-            it["title_zh"] = clean(f"{title}：{it['summary_zh']}", 120)
+            # 标题是产品名等专有名词：保留原名，拼上中文摘要，页面一眼能看懂；
+            # 中英混排标题（如「免费服务清单更新：Add X」）只留中文前缀+摘要首句，不重复英文
+            head = re.split(r"[。！？]", it["summary_zh"])[0][:40]
+            if "：" in title and has_cjk(title.split("：", 1)[0]) and title_en_part(title) != title:
+                it["title_zh"] = clean(f"{title.split('：', 1)[0]}：{head}", 120)
+            else:
+                it["title_zh"] = clean(f"{title}：{it['summary_zh']}", 120)
             got = True
         if got:
             it.pop("zh_fail_at", None)
@@ -636,6 +695,18 @@ def add_translations(items, limit=30):
             it["zh_fail_at"] = NOW
             fails += 1
         time.sleep(0.4)
+    if fails and not _retry:
+        # 同轮再重试一次：通道抖动常是一过性的，别让英文条目挂到下一轮
+        subset = [it for it in items
+                  if title_untranslated(it)
+                  or (needs_zh(strip_noise(it.get("summary", ""))) and not it.get("summary_zh"))]
+        if subset:
+            print(f"retrying translation for {len(subset)} items in same run")
+            time.sleep(5)
+            for it in subset:
+                it.pop("zh_fail_at", None)
+            done += add_translations(subset, limit=limit, _retry=True)
+            fails = sum(1 for it in subset if title_untranslated(it))
     if fails:
         print(f"translation failed for {fails} items (free endpoints down/quota); will retry after 30min")
     return done
@@ -661,7 +732,8 @@ def main():
 
     try:
         old = json.load(open("yangmao.json", encoding="utf-8"))
-        old_items = old.get("items", [])
+        # 上轮因漏译被暂存的条目也进合并池，翻好了这轮再发布，不丢条目
+        old_items = old.get("items", []) + old.get("held", [])
         old_fp = old.get("fingerprint", "")
         ver = int(old.get("version", 0)) + 1
     except Exception:
@@ -722,6 +794,17 @@ def main():
     if n_zh:
         print(f"translated {n_zh} English items to Chinese")
 
+    # 发布门槛：英文标题仍没译文的条目本轮不发布，暂存 held 下轮翻好再上，
+    # 不让朋友圈挂纯英文标题（规格串等短标题不在此列）
+    held = [it for it in final if title_untranslated(it)]
+    if held:
+        held_ids = {it["id"] for it in held}
+        final = [it for it in final if it["id"] not in held_ids]
+        print(f"holding {len(held)} untranslated items until next run: {[it['id'] for it in held]}")
+        if len(final) < 3:
+            print(f"too few items after hold ({len(final)}); keeping old yangmao.json")
+            return 1
+
     fp_src = "|".join(f"{it['id']}:{it['title']}:{it.get('title_zh','')}:{it['price']}:{it['expiry']}:{it['category']}:{it['ts']}" for it in sorted(final, key=lambda x: x["id"]))
     fp = hashlib.sha256(fp_src.encode()).hexdigest()
     if fp == old_fp:
@@ -729,7 +812,7 @@ def main():
         return 0
 
     now_iso = datetime.datetime.now(TZ8).isoformat(timespec="seconds")
-    doc = {"version": ver, "updatedAt": now_iso, "fingerprint": fp, "items": final}
+    doc = {"version": ver, "updatedAt": now_iso, "fingerprint": fp, "items": final, "held": held}
     with open("yangmao.json", "w", encoding="utf-8") as f:
         json.dump(doc, f, ensure_ascii=False, indent=2)
     print(f"yangmao.json v{ver}: {len(final)} items")
