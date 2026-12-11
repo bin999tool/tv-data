@@ -1,8 +1,49 @@
 {
-  "version": 55,
-  "updatedAt": "2026-12-11T20:32:23+08:00",
-  "fingerprint": "d2be6e8414e8a48ebde7d0f849f213cb87fefbbd13364f6f234ee670051782b7",
+  "version": 56,
+  "updatedAt": "2026-12-11T22:26:36+08:00",
+  "fingerprint": "03ff92c31689ea750245fd983e1470abccc0d2bf9915869f918b18b30ea3143c",
   "items": [
+    {
+      "id": "5a6fba2df2bc",
+      "title": "Building Zero-Trust Guardrails for AI Agents: Lessons from CyberGate & FlagGate (Plus Free Microsoft Learn Paths)",
+      "url": "https://dev.to/vishwanath-kunwar/building-zero-trust-guardrails-for-ai-agents-lessons-from-cybergate-flaggate-plus-free-p2a",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796998862,
+      "fetched_at": 1796999148,
+      "summary": "As a 1st-year Robotics & Artificial Intelligence student, one of the most interesting engineering problems I’ve been exploring is how to giv",
+      "summary_zh": "作为一名机器人与人工智能一年级学生，我一直在探索的最有趣的工程问题之一是如何给予",
+      "title_zh": "为 AI 代理构建零信任护栏：Cyber​​Gate 和 FlagGate 的经验教训（以及免费的 Microsoft 学习路径）"
+    },
+    {
+      "id": "f63687799b94",
+      "title": "免费的ai模型调用，可以调用Claude，OpenAI， DeepSeek、Kimi、智谱 GLM、MiniMax",
+      "url": "https://www.nodeseek.com/post-1122881-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796998745,
+      "fetched_at": 1796999148,
+      "summary": "免费的ai模型调用可以调用Anthropic/Claude，OpenAI/GPT，DeepSeek、Kimi、智谱GLM、MiniMax点击这里直达",
+      "summary_zh": "免费的ai模型调用可以调用Anthropic/Claude，OpenAI/GPT，DeepSeek、Kimi、智谱GLM、MiniMax点击这里直达"
+    },
+    {
+      "id": "fb95d5272848",
+      "title": "Mail.tm vs Mail.td for AI agents: free API vs MCP-native inbox",
+      "url": "https://dev.to/mailtd/mailtm-vs-mailtd-for-ai-agents-free-api-vs-mcp-native-inbox-hb1",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796998486,
+      "fetched_at": 1796999148,
+      "summary": "If your agent or test suite needs a disposable inbox, two names come up constantly: Mail.tm and Mail.td . I work on the second one, so this",
+      "summary_zh": "如果您的代理或测试套件需要一次性收件箱，则会经常出现两个名称： Mail.tm 和 Mail.td 。我正在研究第二个，所以这个",
+      "title_zh": "AI 代理的 Mail.tm 与 Mail.td：免费 API 与 MCP 原生收件箱"
+    },
     {
       "id": "574bd3d378e6",
       "title": "【65出】Yuusei v6 HK免费机/原装机(1c 0.5g 5g)",
@@ -68,8 +109,8 @@
       "ts": 1796988146,
       "fetched_at": 1796992321,
       "summary": "TL;DR AWS added two Free Tier credit activities on 7 December 2026: deploy a full-stack app with Amplify, and create a DynamoDB table. There",
-      "summary_zh": "TL;DR AWS 于 2026 年 12 月 7 日添加了两项免费套餐积分活动：使用 Amplify 部署全栈应用程序，并创建 DynamoDB 表。那里",
-      "title_zh": "AWS 免费套餐积分：七项活动、高达 100 美元的额外奖励和好处"
+      "title_zh": "AWS 免费套餐积分：七项活动、高达 100 美元的额外奖励和好处",
+      "summary_zh": "TL;DR AWS 于 2026 年 12 月 7 日添加了两项免费套餐积分活动：使用 Amplify 部署全栈应用程序，并创建 DynamoDB 表。那里"
     },
     {
       "id": "4aa9963a0c3d",
@@ -450,20 +491,6 @@
       "summary_zh": "您好，我是一名独立开发者，运行一款免费 MMORPG，运行了 4 个多月，并记录了 90,000 小时的玩家时间。无需安装，无需登录（如果您同意"
     },
     {
-      "id": "321488253898",
-      "title": "Microsoft's MAI Code 2.1 Ties GPT-6.2 Astra on the Coding Agent Index at $0.52 a Task — Here's the Catch",
-      "url": "https://dev.to/yehechuhai/microsofts-mai-code-21-ties-gpt-62-astra-on-the-coding-agent-index-at-052-a-task-heres-the-3ebm",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796955598,
-      "fetched_at": 1796955864,
-      "summary": "Microsoft's in-house coding model just got its first independent check — and the headline number is a tie. Artificial Analysis scored MAI Co",
-      "summary_zh": "微软的内部编码模型刚刚得到了第一次独立检查——标题数字是平局。人工分析评分MAI Co",
-      "title_zh": "Microsoft 的 MAI Code 2.1 以每项任务 0.52 美元的价格与 GPT-6.2 Astra 并列编码代理指数 — 这里有一个要点"
-    },
-    {
       "id": "cc4881e19c21",
       "title": "Roost v1.0.0：iOS 第三方 X 客户端，开源、免费、原生、无广告",
       "url": "https://www.v2ex.com/t/1263764",
@@ -475,20 +502,6 @@
       "fetched_at": 1796948913,
       "summary": "最近刷 X 刷得越来越多，深感广告和 Bot 号越发污染时间线；另外也想验证下跨 Provider Agent 协作工作流，于是有了这款 Fable 规划，Neon 编写，Astra 审查的客户端。 [![首页时间线](https://i.imgur.com/6rA91zql.j",
       "summary_zh": "最近刷 X 刷得越来越多，深感广告和 Bot 号越发污染时间线；另外也想验证下跨 Provider Agent 协作工作流，于是有了这款 Fable 规划，Neon 编写，Astra 审查的客户端。 [![首页时间线]("
-    },
-    {
-      "id": "8396c3fe5daa",
-      "title": "OpenRouter State of AI 2026: A $0.02 DeepSeek Model Took 29% of Tokens",
-      "url": "https://dev.to/alanwest/openrouter-state-of-ai-2026-a-002-deepseek-model-took-29-of-tokens-2ol7",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796946000,
-      "fetched_at": 1796948913,
-      "summary": "Of the ten smartest models on the Artificial Analysis Intelligence Index, eight got less than 1% of OpenRouter's November tokens. Meanwhile",
-      "title_zh": "OpenRouter 2026年AI现状：一个0.02美元的DeepSeek模型吃掉了29%的Token",
-      "summary_zh": "在Artificial Analysis智能指数最聪明的十个模型里，有八个在OpenRouter 11月的Token用量中占比不到1%，与此同时……"
     },
     {
       "id": "fcc323ca611d",
@@ -1097,19 +1110,6 @@
       "fetched_at": 1796948913,
       "summary": "https://i.imgur.com/zhyCQ4n.png 14 年注册的了，领到了 60T 活动到元宵节 2027 年 02 月 20 日 结束。 领取链接：https://115.com/storage/endorse 看看你们能领到多少",
       "summary_zh": "14 年注册的了，领到了 60T 活动到元宵节 2027 年 02 月 20 日 结束。 领取链接： 看看你们能领到多少"
-    },
-    {
-      "id": "89ab820edd61",
-      "title": "【NQ】Oracle |🐢壳免费机 | 4c24g 200g arm | sg-2",
-      "url": "https://www.nodeseek.com/post-1117831-1",
-      "source": "NodeSeek",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796820580,
-      "fetched_at": 1796821119,
-      "summary": "刷ns看到https://www.nodeseek.com/post-1117256-1本来没打算尝试，因为心已死。最终还是没抵过那一瞬间的念头，试了试。从今天起我也是有🐢🐢的人了💻基本信息+++++++++++++++++++++++++++++++++++++++++++++",
-      "summary_zh": "刷ns看到"
     },
     {
       "id": "6f5380ccd29d",
