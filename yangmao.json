@@ -1,8 +1,62 @@
 {
-  "version": 61,
-  "updatedAt": "2026-12-12T05:29:50+08:00",
-  "fingerprint": "ad1a579dd9d17b2653c26f40770c71f7a2116f77265126ec5e600c93a5850ca8",
+  "version": 62,
+  "updatedAt": "2026-12-12T06:39:40+08:00",
+  "fingerprint": "e23fc54abe6bfe46c4854a3f2e0fe312901827d0d0ecca4a0691b31b65e9907b",
   "items": [
+    {
+      "id": "4871efb092b9",
+      "title": "I Scored 3 Real TikTok Shop Hooks With Pluck's Free Hook Scorer (250ms Each) — Honest Merchant Review",
+      "url": "https://dev.to/imam_arifin_49f42d7c016e4/i-scored-3-real-tiktok-shop-hooks-with-plucks-free-hook-scorer-250ms-each-honest-merchant-oe3",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797027988,
+      "fetched_at": 1797028727,
+      "summary": "Created for a Pluck Taskmarket bounty. All scores below are real, first-hand results I got today (December 12, 2026) from the live tool. If",
+      "summary_zh": "为 Pluck Taskmarket 赏金而创建。以下所有分数都是我今天（2026 年 12 月 12 日）从实时工具获得的真实第一手结果。如果",
+      "title_zh": "我用 Pluck 的免费 Hook Scorer 获得了 3 个真正的 TikTok 商店 Hooks（每个 250 毫秒）——诚实的商家评论"
+    },
+    {
+      "id": "37dd094cdbf3",
+      "title": "Show HN: Cut-the-grass, a free, fun, multiplayer incremental game",
+      "url": "https://cut-the-grass.pages.dev",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797027853,
+      "fetched_at": 1797028727,
+      "summary": "",
+      "title_zh": "Show HN：割草，一款免费、有趣的多人增量游戏"
+    },
+    {
+      "id": "aaf53806b0e6",
+      "title": "I built Kyvon, a free AI chat that builds what you describe, in 2 days (beta)",
+      "url": "https://dev.to/timofeus_248d45d3902a91a3/i-built-kyvon-a-free-ai-chat-that-builds-what-you-describe-in-2-days-beta-12fb",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797027814,
+      "fetched_at": 1797028727,
+      "summary": "Hi dev.to! I'm a solo developer. Over the last two days, about 14 hours of actual work, I built Kyvon : a free AI chat with a designer's eye",
+      "summary_zh": "嗨，开发者！我是一名独立开发者。在过去的两天里，大约 14 个小时的实际工作中，我构建了 Kyvon：以设计师的眼光进行免费的 AI 聊天",
+      "title_zh": "我在 2 天内构建了 Kyvon，一个免费的 AI 聊天工具，可以构建您所描述的内容（测试版）"
+    },
+    {
+      "id": "20af92c149d5",
+      "title": "A free IDE for writing LaTeX live",
+      "url": "https://literati.ai/",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797026971,
+      "fetched_at": 1797028727,
+      "summary": "",
+      "title_zh": "用于实时编写 LaTeX 的免费 IDE"
+    },
     {
       "id": "757b1e98e56b",
       "title": "Code Freeze Is Monday and Your AI Agent Left a Pile of PRs: 8 Tools to Land Them Safely (2026)",
@@ -55,8 +109,8 @@
       "ts": 1797022405,
       "fetched_at": 1797024519,
       "summary": "Hi everyone, I'm looking for a VPS in Turkey. If you have any available offers, please feel free to share them here or send me a PM. Thanks!",
-      "summary_zh": "大家好，我正在土耳其寻找 VPS。如果您有任何可用的优惠，请随时在这里分享或给我发私信。谢谢！",
-      "title_zh": "寻找土耳其的VPS"
+      "title_zh": "寻找土耳其的VPS",
+      "summary_zh": "大家好，我正在土耳其寻找 VPS。如果您有任何可用的优惠，请随时在这里分享或给我发私信。谢谢！"
     },
     {
       "id": "a08384830f3d",
@@ -436,20 +490,6 @@
       "summary_zh": "配置如图所示"
     },
     {
-      "id": "6a1735b418ad",
-      "title": "A new Gemini API key will not fix 403 FREE_TIER_VERIFICATION_REQUIRED. The check is on the project",
-      "url": "https://dev.to/altrouter/a-new-gemini-api-key-will-not-fix-403-freetierverificationrequired-the-check-is-on-the-project-4dlo",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796990402,
-      "fetched_at": 1796992321,
-      "summary": "Most Gemini API tutorials still say the same thing: open Google AI Studio, click \"Create API key\", paste it into your code, done. In 2026 th",
-      "summary_zh": "大多数 Gemini API 教程仍然说同样的事情：打开 Google AI Studio，单击“创建 API 密钥”，将其粘贴到您的代码中，完成。 2026年",
-      "title_zh": "新的 Gemini API 密钥不会修复 403 FREE_TIER_VERIFICATION_REQUIRED。支票在项目上"
-    },
-    {
       "id": "14895112d8a5",
       "title": "不用生成式 AI，我用纯前端确定性算法做了个免登录奇幻地图生成器 Civika（支持分层 SVG 导出）",
       "url": "https://www.v2ex.com/t/1263987",
@@ -475,20 +515,6 @@
       "summary": "Spin up reliable AI agents fast. Any model. $0 when idle.",
       "title_zh": "camelRun by camelAI：快速启动可靠的人工智能代理。任何型号。闲置时 0 美元。",
       "summary_zh": "快速启动可靠的人工智能代理。任何型号。闲置时 0 美元。"
-    },
-    {
-      "id": "5991906e1ee6",
-      "title": "AWS Free Tier Credits: Seven Activities, Up to $100 Extra, and the Catch",
-      "url": "https://dev.to/damogallagher/aws-free-tier-credits-seven-activities-up-to-100-extra-and-the-catch-el9",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796988146,
-      "fetched_at": 1796992321,
-      "summary": "TL;DR AWS added two Free Tier credit activities on 7 December 2026: deploy a full-stack app with Amplify, and create a DynamoDB table. There",
-      "title_zh": "AWS 免费套餐积分：七项活动、高达 100 美元的额外奖励和好处",
-      "summary_zh": "TL;DR AWS 于 2026 年 12 月 7 日添加了两项免费套餐积分活动：使用 Amplify 部署全栈应用程序，并创建 DynamoDB 表。那里"
     },
     {
       "id": "4aa9963a0c3d",
@@ -769,20 +795,6 @@
       "summary_zh": "免费查找依赖项中被利用的漏洞"
     },
     {
-      "id": "117dcafdd381",
-      "title": "Show HN: Detour – Free open-source SSH/SFTP client for Teams",
-      "url": "https://detourssh.com/",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796940338,
-      "fetched_at": 1796944869,
-      "summary": "Hi everyone! My team and I were building some projects that require constant use of several hosts and everyone needs to have access to them,",
-      "title_zh": "Show HN：Detour – 适用于 Teams 的免费开源 SSH/SFTP 客户端",
-      "summary_zh": "大家好！我和我的团队正在构建一些需要不断使用多个主机的项目，并且每个人都需要访问它们，"
-    },
-    {
       "id": "0cc8e493d8a5",
       "title": "免费服务清单更新：Update specgit free tier limit to 5 publishes to main/week",
       "url": "https://github.com/ripienaar/free-for-dev/commit/483efbc775b6abf087cf76c92a1984e1520b880f",
@@ -795,19 +807,6 @@
       "summary": "Update specgit free tier limit to 5 publishes to main/week",
       "title_zh": "免费服务清单更新：将 Specgit 免费层限制更新为每周 5 次发布到主版本",
       "summary_zh": "将 Specgit 免费层限制更新为每周 5 次发布到主版本"
-    },
-    {
-      "id": "8777fbab3f2d",
-      "title": "Miomoto – Free video editor and CapCut alternative with AI and motion graphics",
-      "url": "https://usemoto.app/",
-      "source": "Hacker News",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796934787,
-      "fetched_at": 1796935409,
-      "summary": "",
-      "title_zh": "Miomoto – 免费视频编辑器和 CapCut 替代方案，具有 AI 和动态图形功能"
     },
     {
       "id": "b3f413293709",
@@ -1153,19 +1152,6 @@
       "summary_zh": "每注册一年=5tb 空间 是个限时活动，登录以后就能看见"
     },
     {
-      "id": "90241b162fb9",
-      "title": "上海联通可以领取 0 元 70G",
-      "url": "https://www.v2ex.com/t/1263501",
-      "source": "V2EX",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796867022,
-      "fetched_at": 1796948913,
-      "summary": "主卡类套餐（B2I、快卡、流量王三类）的部分套餐 可以联系客服自测",
-      "summary_zh": "主卡类套餐（B2I、快卡、流量王三类）的部分套餐 可以联系客服自测"
-    },
-    {
       "id": "647431107858",
       "title": "[GIVEAWAY] Infrawire: 10x FREE NVMe VPS (4GB RAM, 25TB) – NEW Canada location + choose yours",
       "url": "https://lowendtalk.com/discussion/224787/giveaway-infrawire-10x-free-nvme-vps-4gb-ram-25tb-new-canada-location-choose-yours",
@@ -1178,6 +1164,19 @@
       "summary": "Hello LET community! 👋 To celebrate our presence on LowEndTalk, Infrawire is giving away 10x VPS Entry for 1 month, with the location of you",
       "title_zh": "[赠品] Infrawire：10 个免费 NVMe VPS（4GB RAM，25TB）- 新加拿大位置 + 选择您的位置",
       "summary_zh": "你好，让社区！ 👋 为了庆祝我们出现在 LowEndTalk，Infrawire 将赠送 1 个月的 10 倍 VPS 条目，以及您的位置"
+    },
+    {
+      "id": "306996847fec",
+      "title": "115 周年庆福利，免费领取几十 T 空间，我领了 60T",
+      "url": "https://www.v2ex.com/t/1263466",
+      "source": "V2EX",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "2027-02-20",
+      "ts": 1796833786,
+      "fetched_at": 1797028727,
+      "summary": "https://i.imgur.com/zhyCQ4n.png 14 年注册的了，领到了 60T 活动到元宵节 2027 年 02 月 20 日 结束。 领取链接：https://115.com/storage/endorse 看看你们能领到多少",
+      "summary_zh": "14 年注册的了，领到了 60T 活动到元宵节 2027 年 02 月 20 日 结束。 领取链接： 看看你们能领到多少"
     },
     {
       "id": "76bf4db25ab3",
@@ -1206,6 +1205,20 @@
       "summary": "A gateway that keeps coding agents running on free models, and the tools that decide which free model is used",
       "title_zh": "ange007/free-llm：一个让编码代理在免费模型上运行的网关，以及决定使用哪个免费模型的工具",
       "summary_zh": "一个让编码代理在免费模型上运行的网关，以及决定使用哪个免费模型的工具"
+    },
+    {
+      "id": "e1a95767bbe8",
+      "title": "Free ISP IPv6 Proxy (Testing / Feedback) - IPYE.com",
+      "url": "https://lowendtalk.com/discussion/224699/free-isp-ipv6-proxy-testing-feedback-ipye-com",
+      "source": "LowEndTalk",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796673577,
+      "fetched_at": 1797028727,
+      "summary": "Hi, Running a quick test on IPYE.com with free ISP IPv6 proxies for up to a month (or until the test ends). Mainly doing this to stress-test",
+      "summary_zh": "您好，使用免费 ISP IPv6 代理在 IPYE.com 上运行长达一个月的快速测试（或直到测试结束）。这样做主要是为了压力测试",
+      "title_zh": "免费 ISP IPv6 代理（测试/反馈）- IPYE.com"
     },
     {
       "id": "e747fae49b91",
