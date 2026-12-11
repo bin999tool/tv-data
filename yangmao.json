@@ -1,8 +1,34 @@
 {
-  "version": 62,
-  "updatedAt": "2026-12-12T06:39:40+08:00",
-  "fingerprint": "e23fc54abe6bfe46c4854a3f2e0fe312901827d0d0ecca4a0691b31b65e9907b",
+  "version": 63,
+  "updatedAt": "2026-12-12T07:43:37+08:00",
+  "fingerprint": "5374691fa41d08529070f2483a3fe57ae6f98770bbc7d90b85959a6225b7c0de",
   "items": [
+    {
+      "id": "9908748d22c0",
+      "title": "甲骨文PAYG的免费额度到底是2h12g还是4h24g",
+      "url": "https://www.nodeseek.com/post-1123400-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797032274,
+      "fetched_at": 1797032570,
+      "summary": "升级后额度是不是变成4h24g了？到底去哪里看？",
+      "summary_zh": "升级后额度是不是变成4h24g了？到底去哪里看？"
+    },
+    {
+      "id": "4abf196c2b27",
+      "title": "FreeBSD Receives $450k+ USD for Work on AI-Assisted Vulnerability Discovery",
+      "url": "https://www.phoronix.com/news/FreeBSD-450k-AI-Bug-Discovery",
+      "source": "Hacker News",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797029898,
+      "fetched_at": 1797032570,
+      "summary": "",
+      "title_zh": "FreeBSD 因人工智能辅助漏洞发现工作获得超过 45 万美元的奖励"
+    },
     {
       "id": "4871efb092b9",
       "title": "I Scored 3 Real TikTok Shop Hooks With Pluck's Free Hook Scorer (250ms Each) — Honest Merchant Review",
@@ -741,20 +767,6 @@
       "summary_zh": "开发与上市公司相同的产品，免费提供，然后做空其股票。几天我试图发表一篇关于此的文章"
     },
     {
-      "id": "826916a94bf2",
-      "title": "Show HN: Browser MMORPG on Go and SQLite, 2 vCPU / 2GB RAM (90k player-hours)",
-      "url": "https://modakmmo.com/",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796957288,
-      "fetched_at": 1796961897,
-      "summary": "Hello, I'm solo developer and run a free mmorpg, I run more then 4 month, and record 90,000 player hours. no install, no sign in (if you con",
-      "title_zh": "Show HN：Go 和 SQLite 上的浏览​​器 MMORPG，2 个 vCPU / 2GB RAM（9 万玩家小时）",
-      "summary_zh": "您好，我是一名独立开发者，运行一款免费 MMORPG，运行了 4 个多月，并记录了 90,000 小时的玩家时间。无需安装，无需登录（如果您同意"
-    },
-    {
       "id": "cc4881e19c21",
       "title": "Roost v1.0.0：iOS 第三方 X 客户端，开源、免费、原生、无广告",
       "url": "https://www.v2ex.com/t/1263764",
@@ -766,19 +778,6 @@
       "fetched_at": 1796948913,
       "summary": "最近刷 X 刷得越来越多，深感广告和 Bot 号越发污染时间线；另外也想验证下跨 Provider Agent 协作工作流，于是有了这款 Fable 规划，Neon 编写，Astra 审查的客户端。 [![首页时间线](https://i.imgur.com/6rA91zql.j",
       "summary_zh": "最近刷 X 刷得越来越多，深感广告和 Bot 号越发污染时间线；另外也想验证下跨 Provider Agent 协作工作流，于是有了这款 Fable 规划，Neon 编写，Astra 审查的客户端。 [![首页时间线]("
-    },
-    {
-      "id": "fcc323ca611d",
-      "title": "Muse Ember 真好用，和肥鱼差不多价钱性能好像更好",
-      "url": "https://www.nodeseek.com/post-1120867-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796944802,
-      "fetched_at": 1796944869,
-      "summary": "经过opencodego免费额度用的，连续找到好几次肥鱼找不到的bug，甚至gpt6.2astra也没翻出来。6.2astra感觉很拉，开到ultra还是啥都没翻出来。甚至有一次它放行了，代码直接粘贴到qwen4网页端找到快20个问题",
-      "summary_zh": "经过opencodego免费额度用的，连续找到好几次肥鱼找不到的bug，甚至gpt6.2astra也没翻出来。6.2astra感觉很拉，开到ultra还是啥都没翻出来。甚至有一次它放行了，代码直接粘贴到qwen4网页端找到快20个问题"
     },
     {
       "id": "c5b642372236",
@@ -1217,8 +1216,8 @@
       "ts": 1796673577,
       "fetched_at": 1797028727,
       "summary": "Hi, Running a quick test on IPYE.com with free ISP IPv6 proxies for up to a month (or until the test ends). Mainly doing this to stress-test",
-      "summary_zh": "您好，使用免费 ISP IPv6 代理在 IPYE.com 上运行长达一个月的快速测试（或直到测试结束）。这样做主要是为了压力测试",
-      "title_zh": "免费 ISP IPv6 代理（测试/反馈）- IPYE.com"
+      "title_zh": "免费 ISP IPv6 代理（测试/反馈）- IPYE.com",
+      "summary_zh": "您好，使用免费 ISP IPv6 代理在 IPYE.com 上运行长达一个月的快速测试（或直到测试结束）。这样做主要是为了压力测试"
     },
     {
       "id": "e747fae49b91",
