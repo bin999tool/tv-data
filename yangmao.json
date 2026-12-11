@@ -1,8 +1,76 @@
 {
-  "version": 54,
-  "updatedAt": "2026-12-11T19:02:46+08:00",
-  "fingerprint": "6482f728b63b3b463c3f592fdc12ad93cf510793d8229b01cff542ecb1e8a0de",
+  "version": 55,
+  "updatedAt": "2026-12-11T20:32:23+08:00",
+  "fingerprint": "d2be6e8414e8a48ebde7d0f849f213cb87fefbbd13364f6f234ee670051782b7",
   "items": [
+    {
+      "id": "574bd3d378e6",
+      "title": "【65出】Yuusei v6 HK免费机/原装机(1c 0.5g 5g)",
+      "url": "https://www.nodeseek.com/post-1122638-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796991623,
+      "fetched_at": 1796992321,
+      "summary": "配置如图所示",
+      "summary_zh": "配置如图所示"
+    },
+    {
+      "id": "6a1735b418ad",
+      "title": "A new Gemini API key will not fix 403 FREE_TIER_VERIFICATION_REQUIRED. The check is on the project",
+      "url": "https://dev.to/altrouter/a-new-gemini-api-key-will-not-fix-403-freetierverificationrequired-the-check-is-on-the-project-4dlo",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796990402,
+      "fetched_at": 1796992321,
+      "summary": "Most Gemini API tutorials still say the same thing: open Google AI Studio, click \"Create API key\", paste it into your code, done. In 2026 th",
+      "summary_zh": "大多数 Gemini API 教程仍然说同样的事情：打开 Google AI Studio，单击“创建 API 密钥”，将其粘贴到您的代码中，完成。 2026年",
+      "title_zh": "新的 Gemini API 密钥不会修复 403 FREE_TIER_VERIFICATION_REQUIRED。支票在项目上"
+    },
+    {
+      "id": "14895112d8a5",
+      "title": "不用生成式 AI，我用纯前端确定性算法做了个免登录奇幻地图生成器 Civika（支持分层 SVG 导出）",
+      "url": "https://www.v2ex.com/t/1263987",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796988532,
+      "fetched_at": 1796992321,
+      "summary": "最近自己捣鼓了一个面向跑团 DM、奇幻小说作者和世界观设定爱好者的免费浏览器制图工具 **Civika**：https://civika.io ### 为什么不用生成式 AI 做地图？ 试过用 AI 生图画奇幻地图的朋友应该都有同感： - 地名经常乱码，改一个字就得整张重画； -",
+      "summary_zh": "最近自己捣鼓了一个面向跑团 DM、奇幻小说作者和世界观设定爱好者的免费浏览器制图工具 **Civika**： ### 为什么不用生成式 AI 做地图？ 试过用 AI 生图画奇幻地图的朋友应该都有同感： - 地名经常乱码，改一个字就得整张重画； -"
+    },
+    {
+      "id": "007bb2d2009b",
+      "title": "camelRun by camelAI",
+      "url": "https://www.producthunt.com/products/camelai",
+      "source": "Product Hunt",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796988300,
+      "fetched_at": 1796893639,
+      "summary": "Spin up reliable AI agents fast. Any model. $0 when idle.",
+      "title_zh": "camelRun by camelAI：快速启动可靠的人工智能代理。任何型号。闲置时 0 美元。",
+      "summary_zh": "快速启动可靠的人工智能代理。任何型号。闲置时 0 美元。"
+    },
+    {
+      "id": "5991906e1ee6",
+      "title": "AWS Free Tier Credits: Seven Activities, Up to $100 Extra, and the Catch",
+      "url": "https://dev.to/damogallagher/aws-free-tier-credits-seven-activities-up-to-100-extra-and-the-catch-el9",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796988146,
+      "fetched_at": 1796992321,
+      "summary": "TL;DR AWS added two Free Tier credit activities on 7 December 2026: deploy a full-stack app with Amplify, and create a DynamoDB table. There",
+      "summary_zh": "TL;DR AWS 于 2026 年 12 月 7 日添加了两项免费套餐积分活动：使用 Amplify 部署全栈应用程序，并创建 DynamoDB 表。那里",
+      "title_zh": "AWS 免费套餐积分：七项活动、高达 100 美元的额外奖励和好处"
+    },
     {
       "id": "4aa9963a0c3d",
       "title": "WSP MCP Free MCP Plugin for WordPress: Simplifying AI-Powered Website Management",
@@ -203,20 +271,6 @@
       "fetched_at": 1796973593,
       "summary": "这种天翼学习型云电脑如何保活啊。。。https://www.ctyun.cn/登录这个提示没有机器，登录这个需要下载天翼AI云电脑客户端我这个应该是天翼AI云电脑。。。",
       "summary_zh": "这种天翼学习型云电脑如何保活啊。。。"
-    },
-    {
-      "id": "007bb2d2009b",
-      "title": "camelRun by camelAI",
-      "url": "https://www.producthunt.com/products/camelai",
-      "source": "Product Hunt",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796972953,
-      "fetched_at": 1796893639,
-      "summary": "Spin up reliable AI agents fast. Any model. $0 when idle.",
-      "title_zh": "camelRun by camelAI：快速启动可靠的人工智能代理。任何型号。闲置时 0 美元。",
-      "summary_zh": "快速启动可靠的人工智能代理。任何型号。闲置时 0 美元。"
     },
     {
       "id": "7bd5f5775d84",
@@ -437,20 +491,6 @@
       "summary_zh": "在Artificial Analysis智能指数最聪明的十个模型里，有八个在OpenRouter 11月的Token用量中占比不到1%，与此同时……"
     },
     {
-      "id": "e02ac04e5eac",
-      "title": "Long-term memory for AI agents in one SQLite file — 92.6% on LongMemEval-S at $0.0065/question",
-      "url": "https://dev.to/kimseungdae5/long-term-memory-for-ai-agents-in-one-sqlite-file-926-on-longmemeval-s-at-00065question-2pgj",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796945255,
-      "fetched_at": 1796948913,
-      "summary": "Coding agents forget. Every new session starts from zero, so you re-explain the stack, the constraints you already vetoed, and why that one",
-      "title_zh": "用一个SQLite文件给AI智能体做长期记忆——LongMemEval-S得分92.6%，每题成本0.0065美元",
-      "summary_zh": "编程智能体总是健忘。每次新会话都从零开始，你得重新解释技术栈、那些早已被你否决的约束，以及为什么选了这个方案……"
-    },
-    {
       "id": "fcc323ca611d",
       "title": "Muse Ember 真好用，和肥鱼差不多价钱性能好像更好",
       "url": "https://www.nodeseek.com/post-1120867-1",
@@ -515,20 +555,6 @@
       "fetched_at": 1796944869,
       "summary": "实测开了四台4h16g100g(NQhttps://www.nodeseek.com/post-1120850-1)Netcup新云平台EOS正式开启Friends&Family（亲友测试）阶段，目前所有Netcup用户均可通过CCP注册并立即使用。本人已经成功开出4台机器，整理",
       "summary_zh": "实测开了四台4h16g100g(NQ"
-    },
-    {
-      "id": "4f03c397798a",
-      "title": "Navigating On-Device Android Agents, Tokenizer-Free Transformers, and Hidden Misalignment Triggers",
-      "url": "https://dev.to/githubopensource/navigating-on-device-android-agents-tokenizer-free-transformers-and-hidden-misalignment-triggers-5anb",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796941436,
-      "fetched_at": 1796944869,
-      "summary": "TL;DR Microsoft drops the MIT-licensed Sico-GUI-0.8B for on-device Android navigation, Anthropic surfaces hidden pretraining misalignment tr",
-      "summary_zh": "TL;DR Microsoft 放弃了 MIT 许可的 Sico-GUI-0.8B，用于设备上的 Android 导航、Anthropic 表面隐藏的预训练错位 tr",
-      "title_zh": "导航设备上的 Android 代理、无标记器转换器和隐藏的错位触发器"
     },
     {
       "id": "117dcafdd381",
@@ -1086,19 +1112,6 @@
       "summary_zh": "刷ns看到"
     },
     {
-      "id": "bd8c108c585d",
-      "title": "[送码]新写了一个 AI 语音面试工具，帮助大家针对某个具体岗位做语音面试训练及简历修改，送 10 个兑换码",
-      "url": "https://www.v2ex.com/t/1263441",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796819725,
-      "fetched_at": 1796821119,
-      "summary": "新写了一个 AI 语音面试工具，帮助大家针对某个具体岗位做面试训练及简历修改。送 10 个 50 元的兑换码，希望多多体验，提一些建议，万分感谢。 ![](https://i.v2ex.co/DU7M061u.jpeg) ![](https://i.v2ex.co/8diF6Wa",
-      "summary_zh": "新写了一个 AI 语音面试工具，帮助大家针对某个具体岗位做面试训练及简历修改。送 10 个 50 元的兑换码，希望多多体验，提一些建议，万分感谢。 ![]("
-    },
-    {
       "id": "6f5380ccd29d",
       "title": "SPARKEDIX/spark-gpu：Spark GPU — free T4 compute for any coding agent. Headless, multi-account, auto-failover.",
       "url": "https://github.com/SPARKEDIX/spark-gpu",
@@ -1155,19 +1168,6 @@
       "summary_zh": "Windows 实时 AI 变声器，转换延迟约 30 毫秒，用 10 分钟音频即可在本地克隆声音，附 250 多种免费声音…"
     },
     {
-      "id": "0957e6f5d373",
-      "title": "FreeDns平台免费永久域名 （可挂cf",
-      "url": "https://www.nodeseek.com/post-1116154-1",
-      "source": "NodeSeek",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796753251,
-      "summary": "https://freedns.my/zh 可以升级永久不需要续期在兑换中心填兑换码： PERM-4037-EE44永久升级券3STAR-7EED-002FSTAR20STAR-77F3-C6BESTAR*3（STAR可兑换永久升级券）可托管cf域名pvf.cc，kz.ci，xy",
-      "fetched_at": 1796753251,
-      "summary_zh": "可以升级永久不需要续期在兑换中心填兑换码： PERM-4037-EE44永久升级券3STAR-7EED-002FSTAR20STAR-77F3-C6BESTAR*3（STAR可兑换永久升级券）可托管cf域名pvf.cc，kz.ci，xy"
-    },
-    {
       "id": "e747fae49b91",
       "title": "[Tool] Built ebbr.dev — in-stock VPS catalog + free no-login MCP (Claude/Grok bot)",
       "url": "https://lowendtalk.com/discussion/224665/tool-built-ebbr-dev-in-stock-vps-catalog-free-no-login-mcp-claude-grok-bot",
@@ -1178,8 +1178,8 @@
       "ts": 1796627752,
       "fetched_at": 1796986849,
       "summary": "Hey LET, Got tired of clicking through dozens of WHMCS order pages just to see which budget / Asia-optimized VPS plans are actually in stock",
-      "summary_zh": "嘿，让我们厌倦了点击数十个 WHMCS 订单页面只是为了查看哪些预算/亚洲优化的 VPS 计划实际上有库存",
-      "title_zh": "[工具] 构建 ebbr.dev — 库存 VPS 目录 + 免费免登录 MCP（Claude/Grok 机器人）"
+      "title_zh": "[工具] 构建 ebbr.dev — 库存 VPS 目录 + 免费免登录 MCP（Claude/Grok 机器人）",
+      "summary_zh": "嘿，让我们厌倦了点击数十个 WHMCS 订单页面只是为了查看哪些预算/亚洲优化的 VPS 计划实际上有库存"
     },
     {
       "id": "ca68d064fc53",
