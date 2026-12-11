@@ -1,8 +1,61 @@
 {
-  "version": 53,
-  "updatedAt": "2026-12-11T17:19:30+08:00",
-  "fingerprint": "95e4436d7e3081e95f586f5b330b879e749df410ec38133ca0247ac68c642666",
+  "version": 54,
+  "updatedAt": "2026-12-11T19:02:46+08:00",
+  "fingerprint": "6482f728b63b3b463c3f592fdc12ad93cf510793d8229b01cff542ecb1e8a0de",
   "items": [
+    {
+      "id": "4aa9963a0c3d",
+      "title": "WSP MCP Free MCP Plugin for WordPress: Simplifying AI-Powered Website Management",
+      "url": "https://github.com/bilalnaseer/wsp-wordpress-mcp",
+      "source": "Hacker News",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796986365,
+      "fetched_at": 1796986849,
+      "summary": "",
+      "title_zh": "WSP MCP 适用于 WordPress 的免费 MCP 插件：简化 AI 驱动的网站管理"
+    },
+    {
+      "id": "821bb1c0fb36",
+      "title": "Big Walk dev says Free Palestine, calls for Xbox boycott at Game Awards",
+      "url": "https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796986119,
+      "fetched_at": 1796986849,
+      "summary": "",
+      "title_zh": "Big Walk 开发者称“自由巴勒斯坦”，并呼吁在游戏颁奖典礼上抵制 Xbox"
+    },
+    {
+      "id": "674e2f6b0c24",
+      "title": "I got tired of background removers that secretly shrink your photo, so I built one that doesn't",
+      "url": "https://dev.to/maulik_solanki_6660abf902/i-got-tired-of-background-removers-that-secretly-shrink-your-photo-so-i-built-one-that-doesnt-46b7",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796985573,
+      "fetched_at": 1796986849,
+      "summary": "A few weeks ago I needed to remove the background from a photo. It should have taken 30 seconds. It took an hour, because every free tool I",
+      "summary_zh": "几周前，我需要从照片中删除背景。应该需要 30 秒。花了一个小时，因为我的每一个免费工具",
+      "title_zh": "我厌倦了背景去除剂会偷偷缩小你的照片，所以我制作了一款不会缩小照片的背景去除剂"
+    },
+    {
+      "id": "5db836668b9c",
+      "title": "Show HN: Free social API for YouTube, TikTok and Reddit",
+      "url": "https://monid.ai/lp/free-social-api",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796982016,
+      "fetched_at": 1796986849,
+      "summary": "",
+      "title_zh": "Show HN：适用于 YouTube、TikTok 和 Reddit 的免费社交 API"
+    },
     {
       "id": "b6fa6bd161bf",
       "title": "I built an open-source extension to wire and audit Packet Tracer labs",
@@ -28,8 +81,8 @@
       "ts": 1796979956,
       "fetched_at": 1796980725,
       "summary": "Hosting panels usually cost per account or per server. For a box running a handful of client sites, that cost is hard to justify, and it is",
-      "summary_zh": "托管面板通常按帐户或按服务器收费。对于运行少数客户端站点的盒子来说，这一成本很难证明是合理的，而且",
-      "title_zh": "免费、开源的 cPanel 替代方案：真正的安装是什么样子"
+      "title_zh": "免费、开源的 cPanel 替代方案：真正的安装是什么样子",
+      "summary_zh": "托管面板通常按帐户或按服务器收费。对于运行少数客户端站点的盒子来说，这一成本很难证明是合理的，而且"
     },
     {
       "id": "95351394beb1",
@@ -69,8 +122,8 @@
       "ts": 1796978739,
       "fetched_at": 1796980725,
       "summary": "It uses on device text to speech, Compiled the TTS model in rust for better performance and used audio frequency spikes to guess the text ti",
-      "summary_zh": "它在设备上使用文本到语音，在 Rust 中编译 TTS 模型以获得更好的性能，并使用音频尖峰来猜测文本 ti",
-      "title_zh": "Show HN：我创建 TikTok 是为了学习圣经。 （自由的）"
+      "title_zh": "Show HN：我创建 TikTok 是为了学习圣经。 （自由的）",
+      "summary_zh": "它在设备上使用文本到语音，在 Rust 中编译 TTS 模型以获得更好的性能，并使用音频尖峰来猜测文本 ti"
     },
     {
       "id": "858847341e84",
@@ -492,20 +545,6 @@
       "summary_zh": "大家好！我和我的团队正在构建一些需要不断使用多个主机的项目，并且每个人都需要访问它们，"
     },
     {
-      "id": "766c6a6a75a4",
-      "title": "Muse Invite Code BSGGV4: Get 1 Billion Free Tokens",
-      "url": "https://dev.to/edmond37/muse-invite-code-bsggv4-get-1-billion-free-tokens-1mbj",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796939893,
-      "fetched_at": 1796939990,
-      "summary": "Invite code: BSGGV4 Join Muse at https://muse.ai/join , then redeem the code in Settings within 48 hours of creating your account. We both g",
-      "summary_zh": "邀请码：BSGGV4 通过 https://muse.ai/join 加入 Muse，然后在创建帐户后 48 小时内在“设置”中兑换代码。我们都 g",
-      "title_zh": "Muse邀请码BSGGV4：获得10亿免费代币"
-    },
-    {
       "id": "8777fbab3f2d",
       "title": "Miomoto – Free video editor and CapCut alternative with AI and motion graphics",
       "url": "https://usemoto.app/",
@@ -750,20 +789,6 @@
       "title_zh": "Show HN：2,550 个免费的 LinkedIn 风格的拼图板，每个都由求解器检查"
     },
     {
-      "id": "af0fe658c51f",
-      "title": "Show HN: MyVPN – an opinionated WireGuard VPN deployment automation recipe",
-      "url": "https://github.com/b-draoui/myvpn",
-      "source": "Hacker News",
-      "category": "服务器与容器",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796909302,
-      "fetched_at": 1796913063,
-      "summary": "Hi HN community, MyVPN is wireguard VPN deployment and configuration automation recipe based on Terraform and Azure cloud. Feel free to take",
-      "title_zh": "显示 HN：MyVPN – 固执己见的 WireGuard VPN 部署自动化秘诀",
-      "summary_zh": "HN 社区您好，MyVPN 是基于 Terraform 和 Azure 云的wireguard VPN 部署和配置自动化配方。随意拿走"
-    },
-    {
       "id": "ad326e01c075",
       "title": "做了两个免安装的免费网页小工具 + 开源 6 大行业评论区问价词库（小红书 / 抖音运营避坑）",
       "url": "https://www.v2ex.com/t/1263730",
@@ -859,20 +884,6 @@
       "summary_zh": "最佳AI免费生成视频和图片，免费获取（链接见原帖）。"
     },
     {
-      "id": "eb5ead3d0e79",
-      "title": "Show HN: Free MCP server for getting Google Play appdata",
-      "url": "https://mcp.andro.io/",
-      "source": "Hacker News",
-      "category": "服务器与容器",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796889211,
-      "fetched_at": 1796893639,
-      "summary": "I've run andro.io an Android apps catalog for years. I exposed it as a public MCP server so you can analyse Google Play from your own agent",
-      "title_zh": "Show HN：用于获取 Google Play 应用程序数据的免费 MCP 服务器",
-      "summary_zh": "我多年来一直运行 andro.io 一个 Android 应用程序目录。我将其公开为公共 MCP 服务器，以便您可以从您自己的代理分析 Google Play"
-    },
-    {
       "id": "f2a9f7b5781c",
       "title": "Trivox | AMS AS216078 | 10G Dedis €159.99/mo | KVM €24.99/yr | Free Reseller API | 3x VPS Giveaway",
       "url": "https://lowendtalk.com/discussion/224815/trivox-ams-as216078-10g-dedis-159-99-mo-kvm-24-99-yr-free-reseller-api-3x-vps-giveaway",
@@ -899,19 +910,6 @@
       "summary": "Free, login-free X toolkit for AI agents: read posts & comments, search X in 5 languages, track trends & hot lists. No API key, no cookies —",
       "title_zh": "Jonnyhlkw/muse-xkit：适用于 AI 代理的免费、免登录 X 工具包：阅读帖子和评论、以 5 种语言搜索 X、跟踪趋势和热门列表。没有 API 密钥，没有 cookie —",
       "summary_zh": "适用于 AI 代理的免费、免登录 X 工具包：阅读帖子和评论、以 5 种语言搜索 X、跟踪趋势和热门列表。没有 API 密钥，没有 cookie —"
-    },
-    {
-      "id": "44d854c7d3aa",
-      "title": "I almost got free McDonald's for life",
-      "url": "https://tahag.dev/posts/mcdelivery-almost-free-order-bug",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796884419,
-      "fetched_at": 1796885745,
-      "summary": "",
-      "title_zh": "我差点就得到了终生免费的麦当劳"
     },
     {
       "id": "d5a9efbd1309",
@@ -1075,20 +1073,6 @@
       "summary_zh": "14 年注册的了，领到了 60T 活动到元宵节 2027 年 02 月 20 日 结束。 领取链接： 看看你们能领到多少"
     },
     {
-      "id": "f9f30098e3a7",
-      "title": "Proofs for free",
-      "url": "https://elm-lang.org/news/proofs-for-free",
-      "source": "Lobsters",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796826821,
-      "fetched_at": 1796828197,
-      "summary": "Comments",
-      "title_zh": "免费提供证明",
-      "summary_zh": "评论"
-    },
-    {
       "id": "89ab820edd61",
       "title": "【NQ】Oracle |🐢壳免费机 | 4c24g 200g arm | sg-2",
       "url": "https://www.nodeseek.com/post-1117831-1",
@@ -1182,6 +1166,20 @@
       "summary": "https://freedns.my/zh 可以升级永久不需要续期在兑换中心填兑换码： PERM-4037-EE44永久升级券3STAR-7EED-002FSTAR20STAR-77F3-C6BESTAR*3（STAR可兑换永久升级券）可托管cf域名pvf.cc，kz.ci，xy",
       "fetched_at": 1796753251,
       "summary_zh": "可以升级永久不需要续期在兑换中心填兑换码： PERM-4037-EE44永久升级券3STAR-7EED-002FSTAR20STAR-77F3-C6BESTAR*3（STAR可兑换永久升级券）可托管cf域名pvf.cc，kz.ci，xy"
+    },
+    {
+      "id": "e747fae49b91",
+      "title": "[Tool] Built ebbr.dev — in-stock VPS catalog + free no-login MCP (Claude/Grok bot)",
+      "url": "https://lowendtalk.com/discussion/224665/tool-built-ebbr-dev-in-stock-vps-catalog-free-no-login-mcp-claude-grok-bot",
+      "source": "LowEndTalk",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796627752,
+      "fetched_at": 1796986849,
+      "summary": "Hey LET, Got tired of clicking through dozens of WHMCS order pages just to see which budget / Asia-optimized VPS plans are actually in stock",
+      "summary_zh": "嘿，让我们厌倦了点击数十个 WHMCS 订单页面只是为了查看哪些预算/亚洲优化的 VPS 计划实际上有库存",
+      "title_zh": "[工具] 构建 ebbr.dev — 库存 VPS 目录 + 免费免登录 MCP（Claude/Grok 机器人）"
     },
     {
       "id": "ca68d064fc53",
