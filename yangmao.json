@@ -1,8 +1,89 @@
 {
-  "version": 50,
-  "updatedAt": "2026-12-11T12:06:01+08:00",
-  "fingerprint": "db3afa338171137ad237a99e357cca142a9b5c46f4c768ed848bfcffbfb83798",
+  "version": 51,
+  "updatedAt": "2026-12-11T13:47:17+08:00",
+  "fingerprint": "f9c49e4d9f9925b90038909f7f50fd88053006dcd821cdb66edf66b7ef4c56ea",
   "items": [
+    {
+      "id": "de82c4ad9d3b",
+      "title": "白嫖1年免费 *.xyz 顶级域名，不用绑卡",
+      "url": "https://www.nodeseek.com/post-1121755-1",
+      "source": "NodeSeek",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796967699,
+      "fetched_at": 1796967972,
+      "summary": "直达链接:点击这里【领取流程】打开NamesLink官网注册账号，支持域名邮箱。登录后在「产品」中找到AI建站，随便输入一句提示词，生成网站预览。生成完成后，在右上角任务栏领取「.xyz免费域名券」。返回首页搜索自己喜欢的.xyz域名，结账时自动抵扣至$0提交订单。顺手完成分享任",
+      "summary_zh": "直达链接:点击这里【领取流程】打开NamesLink官网注册账号，支持域名邮箱。登录后在「产品」中找到AI建站，随便输入一句提示词，生成网站预览。生成完成后，在右上角任务栏领取「.xyz免费域名券」。返回首页搜索自己喜欢的.xyz域名，结账时自动抵扣至$0提交订单。顺手完成分享任"
+    },
+    {
+      "id": "a64f0633ec55",
+      "title": "My AI agents work like a 2015 dev team, and that's the point",
+      "url": "https://dev.to/rafalpienkowski/my-ai-agents-work-like-a-2015-dev-team-and-thats-the-point-4jp2",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796967218,
+      "fetched_at": 1796967972,
+      "summary": "Introduction Today my free iPhone weather app: Meteogram , is available in the App Store in the European Union and in the US. The EU storefr",
+      "summary_zh": "简介 今天，我的免费 iPhone 天气应用程序：Meteogram 已在欧盟和美国的 App Store 中提供。欧盟商店",
+      "title_zh": "我的 AI 代理就像 2015 年的开发团队一样工作，这就是重点"
+    },
+    {
+      "id": "007bb2d2009b",
+      "title": "camelRun by camelAI",
+      "url": "https://www.producthunt.com/products/camelai",
+      "source": "Product Hunt",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796967133,
+      "fetched_at": 1796893639,
+      "summary": "Spin up reliable AI agents fast. Any model. $0 when idle.",
+      "title_zh": "camelRun by camelAI：快速启动可靠的人工智能代理。任何型号。闲置时 0 美元。",
+      "summary_zh": "快速启动可靠的人工智能代理。任何型号。闲置时 0 美元。"
+    },
+    {
+      "id": "62117f327d97",
+      "title": "给 macOS 造了个毫无“存在感”的效率玩具 FlickPill，公测免费求拍砖",
+      "url": "https://www.v2ex.com/t/1263875",
+      "source": "V2EX",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796967029,
+      "fetched_at": 1796967972,
+      "summary": "先放 3 分钟演示视频，用 Google Neon + Gemini tts 做的： https://www.bilibili.com/video/BV1aBCWz2EzY/ 最近几天又写了个叫 FlickPill 的小玩具，设计原则就一条：平时毫无存在感。 主要动机就是，我现在",
+      "summary_zh": "先放 3 分钟演示视频，用 Google Neon + Gemini tts 做的： 最近几天又写了个叫 FlickPill 的小玩具，设计原则就一条：平时毫无存在感。 主要动机就是，我现在"
+    },
+    {
+      "id": "aa6f3c090e06",
+      "title": "开源了本地优先 AI 播客客户端与知识库 PodLocal（Apple Silicon 75 倍速转写 + 免费 iOS TestFlight + 导出 Obsidian/Notion）",
+      "url": "https://www.v2ex.com/t/1263872",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796966392,
+      "fetched_at": 1796967972,
+      "summary": "平时听英文技术播客和小宇宙节目比较多，之前一直用 Podwise / Snipd 这类云端 AI 播客 App ，但有两个痛点受不了： 1. 每月 $20 订阅费太贵，而且所有高光、字幕、笔记全锁在云端闭源网页里； 2. 很多工具需要自己折腾云端转写 API 或 HuggingF",
+      "summary_zh": "平时听英文技术播客和小宇宙节目比较多，之前一直用 Podwise / Snipd 这类云端 AI 播客 App ，但有两个痛点受不了： 1. 每月 $20 订阅费太贵，而且所有高光、字幕、笔记全锁在云端闭源网页里； 2. 很多工具需要自己折腾云端转写 API 或 HuggingF"
+    },
+    {
+      "id": "fe3006ccca26",
+      "title": "UniWind Insurance: what the robot-insurance project has actually shipped (and what it hasn't)",
+      "url": "https://dev.to/jevismiller/uniwind-insurance-what-the-robot-insurance-project-has-actually-shipped-and-what-it-hasnt-k0",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "",
+      "expiry": "",
+      "ts": 1796965757,
+      "fetched_at": 1796967972,
+      "summary": "UniWind Insurance is a prelaunch project on Machine.fun , the Solana launchpad for physical machines and robotics. Its project page is machi",
+      "summary_zh": "UniWind Insurance 是 Machine.fun 上的一个预发布项目，Machine.fun 是物理机器和机器人技术的 Solana 启动板。它的项目页面是machi",
+      "title_zh": "UniWind Insurance：机器人保险项目实际运送了什么（以及未运送什么）"
+    },
     {
       "id": "c6ffe596fc8a",
       "title": "腾讯云 12.12 秒杀狂欢",
@@ -41,8 +122,8 @@
       "ts": 1796961193,
       "fetched_at": 1796961897,
       "summary": "Build the same product as a public company, offer it for free, and then short their stock. I tried to post an article about this a few days",
-      "summary_zh": "开发与上市公司相同的产品，免费提供，然后做空其股票。几天我试图发表一篇关于此的文章",
-      "title_zh": "免费做SaaS，从上市公司拿钱"
+      "title_zh": "免费做SaaS，从上市公司拿钱",
+      "summary_zh": "开发与上市公司相同的产品，免费提供，然后做空其股票。几天我试图发表一篇关于此的文章"
     },
     {
       "id": "a79adbf37485",
@@ -69,8 +150,8 @@
       "ts": 1796957288,
       "fetched_at": 1796961897,
       "summary": "Hello, I'm solo developer and run a free mmorpg, I run more then 4 month, and record 90,000 player hours. no install, no sign in (if you con",
-      "summary_zh": "您好，我是一名独立开发者，运行一款免费 MMORPG，运行了 4 个多月，并记录了 90,000 小时的玩家时间。无需安装，无需登录（如果您同意",
-      "title_zh": "Show HN：Go 和 SQLite 上的浏览​​器 MMORPG，2 个 vCPU / 2GB RAM（9 万玩家小时）"
+      "title_zh": "Show HN：Go 和 SQLite 上的浏览​​器 MMORPG，2 个 vCPU / 2GB RAM（9 万玩家小时）",
+      "summary_zh": "您好，我是一名独立开发者，运行一款免费 MMORPG，运行了 4 个多月，并记录了 90,000 小时的玩家时间。无需安装，无需登录（如果您同意"
     },
     {
       "id": "321488253898",
@@ -85,20 +166,6 @@
       "summary": "Microsoft's in-house coding model just got its first independent check — and the headline number is a tie. Artificial Analysis scored MAI Co",
       "summary_zh": "微软的内部编码模型刚刚得到了第一次独立检查——标题数字是平局。人工分析评分MAI Co",
       "title_zh": "Microsoft 的 MAI Code 2.1 以每项任务 0.52 美元的价格与 GPT-6.2 Astra 并列编码代理指数 — 这里有一个要点"
-    },
-    {
-      "id": "007bb2d2009b",
-      "title": "camelRun by camelAI",
-      "url": "https://www.producthunt.com/products/camelai",
-      "source": "Product Hunt",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796954117,
-      "fetched_at": 1796893639,
-      "summary": "Spin up reliable AI agents fast. Any model. $0 when idle.",
-      "title_zh": "camelRun by camelAI：快速启动可靠的人工智能代理。任何型号。闲置时 0 美元。",
-      "summary_zh": "快速启动可靠的人工智能代理。任何型号。闲置时 0 美元。"
     },
     {
       "id": "232c28e82894",
@@ -422,8 +489,8 @@
       "ts": 1796924019,
       "fetched_at": 1796955864,
       "summary": "See what AI tells people about you for free",
-      "summary_zh": "免费查看人工智能如何告诉人们有关您的信息",
-      "title_zh": "Career Visibility Report by Trove：免费查看人工智能如何告诉人们有关您的信息"
+      "title_zh": "Career Visibility Report by Trove：免费查看人工智能如何告诉人们有关您的信息",
+      "summary_zh": "免费查看人工智能如何告诉人们有关您的信息"
     },
     {
       "id": "0ae361925c65",
@@ -993,19 +1060,6 @@
       "summary_zh": "免费的 VST3 插件（开源优先），每个插件都在 Windows 和 Linux 上的真实 DAW 主机上进行了测试，并带有屏幕截图和固定下载。"
     },
     {
-      "id": "f5eabdcf6a39",
-      "title": "看到抖音上 3D 圣诞树很火，做了一个，可以免费创建自己的圣诞树给朋友家人！",
-      "url": "https://www.v2ex.com/t/1263368",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796800880,
-      "fetched_at": 1796948913,
-      "summary": "昨天刷到抖音上很火的那个 3D 圣诞树，感觉很有意思，就基于一个开源项目做了一个可交互的 3D 圣诞树。 你可以创建自己的圣诞树并挂上照片以及祝福送给自己的亲朋好友！ 你也可以创建自己的圣诞树，然后邀请亲朋好友挂上照片祝福你！ 网址：https://www.my3dtree.or",
-      "summary_zh": "昨天刷到抖音上很火的那个 3D 圣诞树，感觉很有意思，就基于一个开源项目做了一个可交互的 3D 圣诞树。 你可以创建自己的圣诞树并挂上照片以及祝福送给自己的亲朋好友！ 你也可以创建自己的圣诞树，然后邀请亲朋好友挂上照片祝福你！ 网址："
-    },
-    {
       "id": "4424b08433e1",
       "title": "SergeantPresent/voxshift：AI voice changer for Windows with real-time voice conversion at ~30 ms latency, local voice clo",
       "url": "https://github.com/SergeantPresent/voxshift",
@@ -1059,19 +1113,6 @@
       "summary": "https://freedns.my/zh 可以升级永久不需要续期在兑换中心填兑换码： PERM-4037-EE44永久升级券3STAR-7EED-002FSTAR20STAR-77F3-C6BESTAR*3（STAR可兑换永久升级券）可托管cf域名pvf.cc，kz.ci，xy",
       "fetched_at": 1796753251,
       "summary_zh": "可以升级永久不需要续期在兑换中心填兑换码： PERM-4037-EE44永久升级券3STAR-7EED-002FSTAR20STAR-77F3-C6BESTAR*3（STAR可兑换永久升级券）可托管cf域名pvf.cc，kz.ci，xy"
-    },
-    {
-      "id": "b2681f2fe646",
-      "title": "MUSE 免费 150 亿互助",
-      "url": "https://www.v2ex.com/t/1262766",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796624924,
-      "fetched_at": 1796948913,
-      "summary": "https://t.me/muse_token_store_bot?start=ref_6289609817 30 亿 https://t.me/xingliu_musebot?start=ref_6289609817 30 亿 https://t.me/MusePromoteB",
-      "summary_zh": "30 亿 30 亿"
     },
     {
       "id": "ca68d064fc53",
