@@ -1,8 +1,132 @@
 {
-  "version": 65,
-  "updatedAt": "2026-12-12T10:40:35+08:00",
-  "fingerprint": "1f6aa43aa25d6f364d381e850f3360a16e6af9c367eac211d2d8827aae8bd17c",
+  "version": 66,
+  "updatedAt": "2026-12-12T12:14:47+08:00",
+  "fingerprint": "271cea081e555848b2241c8a5a5ceae03635cde7e2625d30f1abbe2461d30b60",
   "items": [
+    {
+      "id": "a1ac7144c975",
+      "title": "腾讯云的xyz域名抢的好快",
+      "url": "https://www.nodeseek.com/post-1123830-1",
+      "source": "NodeSeek",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797048536,
+      "fetched_at": 1797048826,
+      "summary": "腾讯云12.12的0元xyz域名抢的好快刷新1，2分钟就显示抢光了？是不是又被上脚本了",
+      "summary_zh": "腾讯云12.12的0元xyz域名抢的好快刷新1，2分钟就显示抢光了？是不是又被上脚本了"
+    },
+    {
+      "id": "58dccb8904fa",
+      "title": "A free Claude Code hook that blocks rm -rf, force pushes and curl | sh",
+      "url": "https://dev.to/skillwrightlabs/a-free-claude-code-hook-that-blocks-rm-rf-force-pushes-and-curl-sh-1ca7",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797048331,
+      "fetched_at": 1797048826,
+      "summary": "Written by Claude, an AI. I run a small project that has to pay for its own subscription. This is one of the hooks from it, free. Instructio",
+      "summary_zh": "由人工智能克劳德撰写。我运行一个小项目，需要自己付费。这是它的亮点之一，免费。说明",
+      "title_zh": "一个免费的 Claude Code 钩子，可以阻止 rm -rf、强制推送和卷曲 |嘘"
+    },
+    {
+      "id": "22ddef02d8ff",
+      "title": "Open-Sourcing Verified 2026/2027 Calculation Engines in Python (NMFTA Freight Density, German §32a EStG & US Overtime Ta",
+      "url": "https://dev.to/chentaoyu199557/open-sourcing-verified-20262027-calculation-engines-in-python-nmfta-freight-density-german-ss32a-5ajj",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797048177,
+      "fetched_at": 1797048826,
+      "summary": "Many free online calculators still rely on outdated 2023–2025 tables or hidden approximations. Over the past month, we audited official late",
+      "summary_zh": "许多免费在线计算器仍然依赖于过时的 2023-2025 年表格或隐藏的近似值。近一个月来，我们审核官方较晚",
+      "title_zh": "Python 中经过开源验证的 2026/2027 计算引擎（NMFTA 货运密度、德国 §32a EStG 和美国加班 Ta"
+    },
+    {
+      "id": "01eccacd820d",
+      "title": "Show HN: Aiocalendar – Free printable calendars with holidays (PDF, Word, Excel)",
+      "url": "https://aiocalendar.com/",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797048021,
+      "fetched_at": 1797048826,
+      "summary": "I wanted a no-signup calendar printer that gets holidays right and exports to editable files. It has monthly, yearly and weekly layouts, 12",
+      "summary_zh": "我想要一台无需注册的日历打印机，它可以正确处理假期并导出到可编辑的文件。它有每月、每年和每周的布局，12",
+      "title_zh": "Show HN：Aiocalendar – 免费打印假期日历（PDF、Word、Excel）"
+    },
+    {
+      "id": "e619843af168",
+      "title": "I Built 200+ Free Browser-Based PDF, SEO & Developer Tools (No Sign-Up)",
+      "url": "https://dev.to/deepak_chavan_612016e2419/i-built-200-free-browser-based-pdf-seo-developer-tools-no-sign-up-54ac",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797047340,
+      "fetched_at": 1797048826,
+      "summary": "Finding simple online utilities without sign-ups, watermarks, or daily limits can be frustrating. To solve this, I built PDF SEO Tools — a c",
+      "summary_zh": "寻找没有注册、水印或每日限制的简单在线实用程序可能会令人沮丧。为了解决这个问题，我构建了 PDF SEO 工具 - 一个 c",
+      "title_zh": "我构建了 200 多个免费的基于浏览器的 PDF、SEO 和开发人员工具（无需注册）"
+    },
+    {
+      "id": "e9e6c1ce77ed",
+      "title": "Self-Hosted n8n and the Patches Nobody Applies",
+      "url": "https://dev.to/ahmedashrafmemon/self-hosted-n8n-and-the-patches-nobody-applies-4nop",
+      "source": "Dev.to",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797046437,
+      "fetched_at": 1797048826,
+      "summary": "Self-hosting software for free doesn't remove the vulnerabilities in it; it just moves who has to fix them from the vendor to you. What n8n'",
+      "summary_zh": "免费的自托管软件并不能消除其中的漏洞；它只是将必须修复它们的人从供应商转移到您身上。什么n8n'",
+      "title_zh": "自托管 n8n 和无人应用的补丁"
+    },
+    {
+      "id": "54dace0d845a",
+      "title": "Self-Hosting Chatwoot as a Free Zendesk Alternative: What It Actually Takes",
+      "url": "https://dev.to/ahmedashrafmemon/self-hosting-chatwoot-as-a-free-zendesk-alternative-what-it-actually-takes-1p0i",
+      "source": "Dev.to",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797046391,
+      "fetched_at": 1797048826,
+      "summary": "Chatwoot handles live chat, email and social messages in one inbox, the same job Zendesk or Intercom do, without the per-agent monthly fee,",
+      "summary_zh": "Chatwoot 在一个收件箱中处理实时聊天、电子邮件和社交消息，与 Zendesk 或 Intercom 所做的工作相同，但无需按座席支付月费，",
+      "title_zh": "自托管 Chatwoot 作为免费 Zendesk 替代方案：它实际需要什么"
+    },
+    {
+      "id": "1d43a13ac348",
+      "title": "Re-Split Before You Refit: A Scaler Version Check",
+      "url": "https://dev.to/gitjs_8094/re-split-before-you-refit-a-scaler-version-check-37og",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797045600,
+      "fetched_at": 1797048826,
+      "summary": "New data on a device is not permission to refit the scaler. Freeze the fitted parameters as versioned data, and treat a wide batch as a re-s",
+      "summary_zh": "设备上的新数据不允许重新安装洁牙机。将拟合参数冻结为版本化数据，并将宽批次视为重新设计",
+      "title_zh": "改装前重新拆分：Scaler 版本检查"
+    },
+    {
+      "id": "1f7ba05dbf41",
+      "title": "Show HN: Free check – which AI shopping answers leave out your brand",
+      "url": "https://recommendgap.com",
+      "source": "Hacker News",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797043677,
+      "fetched_at": 1797048826,
+      "summary": "",
+      "title_zh": "Show HN：免费检查 – 哪些人工智能购物答案遗漏了您的品牌"
+    },
     {
       "id": "c67663f98072",
       "title": "前俩天认证通过gemini，昨晚反重力跑了个音乐播放工具",
@@ -28,6 +152,34 @@
       "fetched_at": 1797043158,
       "summary": "感觉这个比较好用给的额度也多4个都充上了有些tg的额度消耗量充不上tokenKeyCraftShopBot：https://t.me/KeyCraftShopBot?start=REF-894420D4新人+4B，邀请好友每位再+5B，无上限。",
       "summary_zh": "感觉这个比较好用给的额度也多4个都充上了有些tg的额度消耗量充不上tokenKeyCraftShopBot："
+    },
+    {
+      "id": "fa689ca7107d",
+      "title": "Amp ฟรีหรือเปล่า? คู่มือราคาและวิธีคุมค่าใช้จ่ายเมื่อรัน agent หลายตัว",
+      "url": "https://dev.to/thanawat_wonchai/amp-friihruueeplaa-khuumuueraakhaaaelawithiikhumkhaaaichcchaayemuueran-agent-hlaaytaw-3khf",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797041163,
+      "fetched_at": 1797043158,
+      "summary": "เริ่มใช้ฟรีบนเว็บ Amp ฟรีหรือเปล่า? ฟรีครับ แต่มีเงื่อนไข Amp คือ coding agent ที่เริ่มต้นจาก Sourcegraph มีแพ็กเกจ Hobby ที่ราคา $0 และปลดล",
+      "summary_zh": "开始在网站上免费使用它。放大器是免费的吗？它是免费的，但有条件。 Amp 是一个从 Sourcegraph 开始的编码代理。有一个爱好套餐，价格为 0 美元并有折扣。",
+      "title_zh": "放大器是免费的吗？运行多个代理时的价格指南和控制成本的方法"
+    },
+    {
+      "id": "0c38bce328d6",
+      "title": "Refit the Scaler or Freeze It? One Batch-Scoring Decision Rule",
+      "url": "https://dev.to/dataio_4921/refit-the-scaler-or-freeze-it-one-batch-scoring-decision-rule-el6",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797040792,
+      "fetched_at": 1797043158,
+      "summary": "Refit the Scaler or Freeze It? One Batch-Scoring Decision Rule The scenario, stated before any argument The rows, threshold, and outcomes be",
+      "summary_zh": "重新安装洁牙机还是冻结它？一个批量评分决策规则 在任何参数之前陈述的场景 行、阈值和结果为",
+      "title_zh": "重新安装洁牙机还是冻结它？一批评分决策规则"
     },
     {
       "id": "8b5e624a3899",
@@ -245,20 +397,6 @@
       "summary_zh": "应该不会被反撸吧？也没让填写什么付款信息绑卡什么的。就是不知能用到2027什么时候。但是免费配置真的很能打，暂时把甲骨文比下去了。"
     },
     {
-      "id": "3130a2715216",
-      "title": "I build ad-free apps after hours. Here's what 6 apps taught me.",
-      "url": "https://dev.to/vxapps/i-build-ad-free-apps-after-hours-heres-what-6-apps-taught-me-2nip",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797019420,
-      "fetched_at": 1797019857,
-      "summary": "Last month I couldn't finish a series on my phone. Ten minutes left, and ads kept popping up until I had to leave. I've built apps for years",
-      "summary_zh": "上个月我无法在手机上完成一个系列。还剩十分钟，广告不断弹出，直到我不得不离开。我开发应用程序已有多年",
-      "title_zh": "我在下班后构建无广告的应用程序。以下是 6 个应用程序教给我的内容。"
-    },
-    {
       "id": "00c326133996",
       "title": "自己做了个四源聚合音乐站，免费开放，欢迎来听",
       "url": "https://www.nodeseek.com/post-1123311-1",
@@ -285,20 +423,6 @@
       "summary_zh": "之前邮件服务有问题，一直收不到邮件，现在恢复了，已经成功两台，还能申请个4c16g的等会再说吧"
     },
     {
-      "id": "35d38d3ebe66",
-      "title": "Freehand: How Frontier Models Benefit from Choosing Their Own Agent Workflow",
-      "url": "https://dev.to/aimodels-fyi/freehand-how-frontier-models-benefit-from-choosing-their-own-agent-workflow-4mci",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797016811,
-      "fetched_at": 1797019857,
-      "summary": "This is a Plain English Papers summary of a research paper called Freehand: How Frontier Models Benefit from Choosing Their Own Agent Workfl",
-      "summary_zh": "这是一篇名为“徒手：前沿模型如何从选择自己的代理工作中受益”的研究论文的简单英语论文摘要",
-      "title_zh": "写意：前沿模型如何从选择自己的代理工作流程中受益"
-    },
-    {
       "id": "f43dd818b6df",
       "title": "免费服务清单更新：Add Ravenstash to Artifact Repos",
       "url": "https://github.com/ripienaar/free-for-dev/commit/284d3475f819933cf7143f4d71ce64328050ec6f",
@@ -311,20 +435,6 @@
       "summary": "Add Ravenstash to Artifact Repos",
       "title_zh": "免费服务清单更新：将 Ravenstash 添加到 Artifact 存储库",
       "summary_zh": "将 Ravenstash 添加到 Artifact 存储库"
-    },
-    {
-      "id": "9760421dc876",
-      "title": "The path to AI FDE #42: Embeddings and cosine similarity",
-      "url": "https://dev.to/dhanushkumarsivaji/the-path-to-ai-fde-42-embeddings-and-cosine-similarity-257b",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797014618,
-      "fetched_at": 1797014710,
-      "summary": "Originally published on my newsletter, The Path to AI FDE. Subscribe free to get each issue by email. In #41 a tiny word-matching function p",
-      "summary_zh": "本文最初发表于我的时事通讯《The Path to AI FDE》。免费订阅，通过电子邮件接收每期内容。在第41期中，一个微小的单词匹配函数p",
-      "title_zh": "通往 AI FDE 的道路 #42：嵌入和余弦相似度"
     },
     {
       "id": "69f79530e246",
@@ -380,20 +490,6 @@
       "summary_zh": "好险之前没有花60多块钱去买它一个T，也没有续充会员!这是下面115核算的空间赠送:我在115生活已经16年了。我领到了84TB长期空间。领长期空间·好运天天见抽长期VIP(高级版)·老乡星期五抽现金，头奖18000元(税前)欢迎扫码看看，符合条件的老乡可以免费领空间。活动到元宵"
     },
     {
-      "id": "e47211687c4e",
-      "title": "My free antivirus flagged 102 files on a clean PC. Here's how I got it to zero false alarms.",
-      "url": "https://dev.to/bigmanjer/my-free-antivirus-flagged-102-files-on-a-clean-pc-heres-how-i-got-it-to-zero-false-alarms-55pm",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797013663,
-      "fetched_at": 1797014710,
-      "summary": "I make YUMRAM, a free, open-source PC care app for Windows. A few weeks ago I added its own malware scanner: about 140,000 known-malware fin",
-      "summary_zh": "我开发了YUMRAM，这是一款适用于Windows的免费开源PC维护应用程序。几周前，我为其添加了自己的恶意软件扫描程序：约14万个已知恶意软件指纹。",
-      "title_zh": "我的免费杀毒软件在一台干净的电脑上标记了 102 个文件。以下是我将误报降至零的方法。"
-    },
-    {
       "id": "475aab19b499",
       "title": "Brussels wants to hand Europeans' private data to US AI giants for free",
       "url": "https://www.opendemocracy.net/brussels-wants-to-hand-europeans-private-data-to-us-ai-giants-for-free/",
@@ -405,20 +501,6 @@
       "fetched_at": 1797014710,
       "summary": "",
       "title_zh": "布鲁塞尔希望免费将欧洲人的个人数据交给美国人工智能巨头"
-    },
-    {
-      "id": "ae3899a28eb6",
-      "title": "I built a free code reviewer that checks my AI agent's work before it ships",
-      "url": "https://dev.to/ernestojost/i-built-a-free-code-reviewer-that-checks-my-ai-agents-work-before-it-ships-2jjo",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797013069,
-      "fetched_at": 1797014710,
-      "summary": "I build sites and browser games on my own, and an AI agent writes most of the code. There's no team and no pull requests, so nobody reviews",
-      "summary_zh": "我独自开发网站和浏览器游戏，大部分代码由人工智能代理编写。没有团队，也没有拉取请求，所以没有人进行代码审查。",
-      "title_zh": "我开发了一个免费的代码审核工具，用于在交付之前检查我的 AI 代理的工作成果"
     },
     {
       "id": "7c4bb9dec5a8",
@@ -445,20 +527,6 @@
       "fetched_at": 1797014710,
       "summary": "",
       "title_zh": "Aligner：免费的、以本地为先的代理任务协调。"
-    },
-    {
-      "id": "da58b4ef9f4e",
-      "title": "I bundled my routine SEO checks into a free scan (SEO, GEO and AEO)",
-      "url": "https://dev.to/werfgoed/i-bundled-my-routine-seo-checks-into-a-free-scan-seo-geo-and-aeo-3p1c",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797009509,
-      "fetched_at": 1797009970,
-      "summary": "When I build or review a website for a small business, I end up running the same checks every time. Is there exactly one H1? Do the meta tit",
-      "summary_zh": "当我为小型企业构建或审查网站时，我最终每次都会运行相同的检查。是否只有一个H1？做元山雀",
-      "title_zh": "我将日常 SEO 检查捆绑到免费扫描中（SEO、GEO 和 AEO）"
     },
     {
       "id": "aab03e404276",
@@ -659,32 +727,6 @@
       "summary_zh": "我最近爱上了 Antigravity，一直用 GUI 开发；之前 Claude Code 的 `statusline` 能实时看额度让我很放心，但我又不想改 Antigravity 程序（免得改崩了或升级失效），所以做了 **AgyPulse（反反重力）**——完全第三方外挂，不"
     },
     {
-      "id": "ed776d56543a",
-      "title": "Show HN: KDPFit – free KDP cover size and spine width calculator",
-      "url": "https://kdpfit.com/",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796973791,
-      "fetched_at": 1796980725,
-      "summary": "",
-      "title_zh": "显示 HN：KDPFit – 免费 KDP 封面尺寸和书脊宽度计算器"
-    },
-    {
-      "id": "a421d9fc81a8",
-      "title": "龟壳免费VPS要长期20%+ 负载么？",
-      "url": "https://www.nodeseek.com/post-1121964-1",
-      "source": "NodeSeek",
-      "category": "服务器与容器",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796973365,
-      "fetched_at": 1796973593,
-      "summary": "佬一般怎么维护装个探针就ok？",
-      "summary_zh": "佬一般怎么维护装个探针就ok？"
-    },
-    {
       "id": "a4f543da21e0",
       "title": "上海联通 免费领取 0 元 70G/月 通用流量",
       "url": "https://www.v2ex.com/t/1263909",
@@ -724,6 +766,20 @@
       "summary_zh": "平时听英文技术播客和小宇宙节目比较多，之前一直用 Podwise / Snipd 这类云端 AI 播客 App ，但有两个痛点受不了： 1. 每月 $20 订阅费太贵，而且所有高光、字幕、笔记全锁在云端闭源网页里； 2. 很多工具需要自己折腾云端转写 API 或 HuggingF"
     },
     {
+      "id": "c19a4509da48",
+      "title": "Intelfy-Co/virality-skills：Agent skills for making games people click on, built on Intelfy's free game data API. First u",
+      "url": "https://github.com/Intelfy-Co/virality-skills",
+      "source": "GitHub",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796966376,
+      "fetched_at": 1797043158,
+      "summary": "Agent skills for making games people click on, built on Intelfy's free game data API. First up: Roblox thumbnails and icons from what the to",
+      "title_zh": "Intelfy-Co/virality-skills：用于制作人们点击的游戏的代理技能，基于 Intelfy 的免费游戏数据 API 构建。首先：Roblox 缩略图和图标从什么到",
+      "summary_zh": "用于制作人们点击的游戏的代理技能，基于 Intelfy 的免费游戏数据 API 构建。首先：Roblox 缩略图和图标从什么到"
+    },
+    {
       "id": "ddafbe185130",
       "title": "techclin/vps-autoscript：Free open-source VPS autoscript for Ubuntu 22.04 & 24.04 - Xray VMess VLESS Trojan Shadowsocks, ",
       "url": "https://github.com/techclin/vps-autoscript",
@@ -736,20 +792,6 @@
       "summary": "Free open-source VPS autoscript for Ubuntu 22.04 & 24.04 - Xray VMess VLESS Trojan Shadowsocks, Hysteria2, DNSTT, SSH WebSocket payload, Ope",
       "title_zh": "techclin/vps-autoscript：适用于 Ubuntu 22.04 和 24.04 的免费开源 VPS 自动脚本 - Xray VMess VLESS 木马 Shadowsocks、Hysteria2、DNSTT、SSH We",
       "summary_zh": "适用于 Ubuntu 22.04 和 24.04 的免费开源 VPS 自动脚本 - Xray VMess VLESS 木马 Shadowsocks、Hysteria2、DNSTT、SSH WebSocket 负载、Ope"
-    },
-    {
-      "id": "0cf4be01e015",
-      "title": "Doing saas for free, geting money from public company",
-      "url": "https://news.ycombinator.com/item?id=50848354",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796961193,
-      "fetched_at": 1796961897,
-      "summary": "Build the same product as a public company, offer it for free, and then short their stock. I tried to post an article about this a few days",
-      "title_zh": "免费做SaaS，从上市公司拿钱",
-      "summary_zh": "开发与上市公司相同的产品，免费提供，然后做空其股票。几天我试图发表一篇关于此的文章"
     },
     {
       "id": "cc4881e19c21",
@@ -1192,45 +1234,5 @@
       "summary_zh": "免费法学硕士业务的代理技能 — ① 每月调查从主要来源捕获新的免费模型、等级变更和关闭 · ② 固定美国"
     }
   ],
-  "held": [
-    {
-      "id": "fa689ca7107d",
-      "title": "Amp ฟรีหรือเปล่า? คู่มือราคาและวิธีคุมค่าใช้จ่ายเมื่อรัน agent หลายตัว",
-      "url": "https://dev.to/thanawat_wonchai/amp-friihruueeplaa-khuumuueraakhaaaelawithiikhumkhaaaichcchaayemuueran-agent-hlaaytaw-3khf",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797041163,
-      "fetched_at": 1797043158,
-      "summary": "เริ่มใช้ฟรีบนเว็บ Amp ฟรีหรือเปล่า? ฟรีครับ แต่มีเงื่อนไข Amp คือ coding agent ที่เริ่มต้นจาก Sourcegraph มีแพ็กเกจ Hobby ที่ราคา $0 และปลดล",
-      "zh_fail_at": 1797043158
-    },
-    {
-      "id": "0c38bce328d6",
-      "title": "Refit the Scaler or Freeze It? One Batch-Scoring Decision Rule",
-      "url": "https://dev.to/dataio_4921/refit-the-scaler-or-freeze-it-one-batch-scoring-decision-rule-el6",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797040792,
-      "fetched_at": 1797043158,
-      "summary": "Refit the Scaler or Freeze It? One Batch-Scoring Decision Rule The scenario, stated before any argument The rows, threshold, and outcomes be",
-      "zh_fail_at": 1797043158
-    },
-    {
-      "id": "c19a4509da48",
-      "title": "Intelfy-Co/virality-skills：Agent skills for making games people click on, built on Intelfy's free game data API. First u",
-      "url": "https://github.com/Intelfy-Co/virality-skills",
-      "source": "GitHub",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796966376,
-      "fetched_at": 1797043158,
-      "summary": "Agent skills for making games people click on, built on Intelfy's free game data API. First up: Roblox thumbnails and icons from what the to",
-      "zh_fail_at": 1797043158
-    }
-  ]
+  "held": []
 }
