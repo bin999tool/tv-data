@@ -1,7 +1,7 @@
 {
-  "version": 74,
-  "updatedAt": "2026-12-12T23:03:23+08:00",
-  "fingerprint": "b0a61b045cf2191f9a7e58759f900410c8e1a53456f1dcaee2a4e1413bfe6a7b",
+  "version": 75,
+  "updatedAt": "2026-12-13T00:14:41+08:00",
+  "fingerprint": "906ad9a5cb00558ee8ab95d4b9eaf9a94b33f33e1fd200fefaca18fce6a2e3d1",
   "items": [
     {
       "id": "2306669c6ae3",
@@ -11,7 +11,7 @@
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1797087568,
+      "ts": 1797088349,
       "fetched_at": 1797065838,
       "summary": "Free, on-device photo and video search",
       "title_zh": "Floodlight：免费的设备上照片和视频搜索",
@@ -68,8 +68,8 @@
       "ts": 1797085056,
       "fetched_at": 1797087770,
       "summary": "Hey HN! Vaishnav here again. We posted Kado here a few months ago when we were building free search. We learned that people who want free se",
-      "summary_zh": "嘿，HN！瓦什纳夫又来了。几个月前，当我们构建免费搜索时，我们在这里发布了 Kado。我们了解到，想要免费服务的人",
-      "title_zh": "Show HN：Kado – 面向消费者应用程序开发人员的免费、支持广告的 LLM API"
+      "title_zh": "Show HN：Kado – 面向消费者应用程序开发人员的免费、支持广告的 LLM API",
+      "summary_zh": "嘿，HN！瓦什纳夫又来了。几个月前，当我们构建免费搜索时，我们在这里发布了 Kado。我们了解到，想要免费服务的人"
     },
     {
       "id": "b7709b5b7caa",
@@ -307,20 +307,6 @@
       "title_zh": "我将免费烤你的自述文件（前 3 个）"
     },
     {
-      "id": "8e04c2f21110",
-      "title": "I Built a Neuroplastic AI from Scratch in Pure Python (No PyTorch). Here’s How It Learns on the Fly.",
-      "url": "https://dev.to/necoz/i-built-a-neuroplastic-ai-from-scratch-in-pure-python-no-pytorch-heres-how-it-learns-on-the-fly-5h26",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797066013,
-      "fetched_at": 1797070642,
-      "summary": "God morning. 👑 Most AI models are static. You train them on a massive server, freeze the weights, and deploy them. If the world changes, the",
-      "summary_zh": "天哪早上好。 👑 大多数人工智能模型都是静态的。您在大型服务器上训练它们，冻结权重，然后部署它们。如果世界发生变化，",
-      "title_zh": "我用纯 Python（没有 PyTorch）从头开始构建了一个神经可塑性人工智能。这是它如何即时学习的。"
-    },
-    {
       "id": "c5d8cfb44576",
       "title": "Tips for running Go services reliably on strict 256 MB RAM containers (OOM & DNS gotchas)",
       "url": "https://lowendtalk.com/discussion/224939/tips-for-running-go-services-reliably-on-strict-256-mb-ram-containers-oom-dns-gotchas",
@@ -333,20 +319,6 @@
       "summary": "Sharing a few practical lessons after deploying lightweight Go services on several 256 MB RAM free/low-end containers recently: * Set GOMEML",
       "title_zh": "在严格的 256 MB RAM 容器上可靠运行 Go 服务的技巧（OOM 和 DNS 陷阱）",
       "summary_zh": "分享最近在几个 256 MB RAM 免费/低端容器上部署轻量级 Go 服务后的一些实践经验： * 设置 GOMEML"
-    },
-    {
-      "id": "9f8281b92a0c",
-      "title": "Building Zero-Upload Browser Audio DSP Without FFmpeg WASM: BPM Detection, 10-Band EQ, and 24-Bit WAV Encoding",
-      "url": "https://dev.to/_e4aae51541f4c5468758fb/building-zero-upload-browser-audio-dsp-without-ffmpeg-wasm-bpm-detection-10-band-eq-and-24-bit-19hd",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797064300,
-      "fetched_at": 1797065838,
-      "summary": "Disclosure: I build iloveaudio.tools , a free collection of 15 browser-native audio tools. All DSP verification scripts referenced in this p",
-      "summary_zh": "披露：我构建了 iloveaudio.tools ，这是 15 个浏览器原生音频工具的免费集合。本页引用的所有 DSP 验证脚本",
-      "title_zh": "在没有 FFmpeg WASM 的情况下构建零上传浏览器音频 DSP：BPM 检测、10 频段 EQ 和 24 位 WAV 编码"
     },
     {
       "id": "60b5b48158b4",
@@ -1044,20 +1016,6 @@
       "summary_zh": "免费 API 代理是一种轻量级网络中间件实用程序，可自动访问旋转 HTTP、HTTPS、SOCKS4 和 SOCKS5 代理"
     },
     {
-      "id": "c0cb69454c2b",
-      "title": "免费服务清单更新：No more monitoring tools",
-      "url": "https://github.com/ripienaar/free-for-dev/commit/90a8de3245d5aad16481b3738378441c58693382",
-      "source": "free-for-dev",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796917046,
-      "fetched_at": 1796919385,
-      "summary": "No more monitoring tools Signed-off-by: R.I.Pienaar <rip@devco.net>",
-      "title_zh": "免费服务清单更新：不再有监控工具 签署人：R.I.Pienaar",
-      "summary_zh": "不再有监控工具 签署人：R.I.Pienaar"
-    },
-    {
       "id": "107db3e6f6e4",
       "title": "RitOnchain/awesome-free-ai-apis：Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200",
       "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
@@ -1070,20 +1028,6 @@
       "summary": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
       "title_zh": "RitOnchain/awesome-free-ai-apis：每个免费 AI API 的精选工厂：89 个经过验证的提供商、458 个免费模型以及每月多达 200,000 个免费请求。",
       "summary_zh": "每个免费 AI API 的精选工厂：89 个经过验证的提供商、458 个免费模型以及每月多达 200,000 个免费请求。"
-    },
-    {
-      "id": "e0768ac4b02a",
-      "title": "henney1000/3d-character-mocap-pipeline：Free 2D-to-3D game character pipeline (Blender 4.2, Mixamo mocap retargeting, Ver",
-      "url": "https://github.com/henney1000/3d-character-mocap-pipeline",
-      "source": "GitHub",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796913498,
-      "fetched_at": 1796955864,
-      "summary": "Free 2D-to-3D game character pipeline (Blender 4.2, Mixamo mocap retargeting, Verlet cloth/tail physics, interactive 3D weapon socket tuner,",
-      "title_zh": "henney1000/3d-character-mocap-pipeline：免费 2D 到 3D 游戏角色管道（Blender 4.2、Mixamo mocap 重定向、Verlet 布/尾巴物理、交互式 3D 武器插槽调谐器、",
-      "summary_zh": "免费 2D 到 3D 游戏角色管道（Blender 4.2、Mixamo mocap 重定向、Verlet 布/尾巴物理、交互式 3D 武器插槽调谐器、"
     },
     {
       "id": "ad326e01c075",
@@ -1291,5 +1235,58 @@
       "summary_zh": "Colab CLI 开源 LLM 游乐场脚本、Google Drive 无符号链接模型缓存、研究报告和 Antigravity Colab GPU 监视器插件"
     }
   ],
-  "held": []
+  "held": [
+    {
+      "id": "441c89fcaa75",
+      "title": "Muse Invite Code 5534M5: Get 1 Billion Free Tokens (and How to Redeem in Time)",
+      "url": "https://dev.to/7719akistack/muse-invite-code-5534m5-get-1-billion-free-tokens-and-how-to-redeem-in-time-425b",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797091378,
+      "fetched_at": 1797092016,
+      "summary": "Full disclosure up front: this post contains my Muse invite code. If you join Muse and redeem it within 48 hours, we both get 1 billion Muse",
+      "zh_fail_at": 1797092016
+    },
+    {
+      "id": "99c8e038c8c2",
+      "title": "7,949 Lines of Verified AI & ESP32 Robotics Code (Free on Kindle Dec 12–16)",
+      "url": "https://dev.to/nikhil_soni_4646fa6b4172b/7949-lines-of-verified-ai-esp32-robotics-code-free-on-kindle-dec-12-16-4alf",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797090104,
+      "fetched_at": 1797092016,
+      "summary": "I just made the Kindle edition of Master AI, Robotics & Frontier Systems Omnibus free for 5 days ( December 12–16, 2026 ). Instead of abstra",
+      "zh_fail_at": 1797092016
+    },
+    {
+      "id": "8fdcf45b5bc0",
+      "title": "免费服务清单更新：Removed Replit because it is no longer free",
+      "url": "https://github.com/ripienaar/free-for-dev/commit/6c45615a95268fb026126b2257bb8b200975835a",
+      "source": "free-for-dev",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797087143,
+      "fetched_at": 1797092016,
+      "summary": "Removed Replit because it is no longer free",
+      "zh_fail_at": 1797092016
+    },
+    {
+      "id": "463097d7c657",
+      "title": "0xCodez/all-uncensored-ai：Your own uncensored AI on your computer or phone. Free, offline, private. One command picks, i",
+      "url": "https://github.com/0xCodez/all-uncensored-ai",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797007783,
+      "fetched_at": 1797092016,
+      "summary": "Your own uncensored AI on your computer or phone. Free, offline, private. One command picks, installs and tunes the best model for your hard",
+      "zh_fail_at": 1797092016
+    }
+  ]
 }
