@@ -1,8 +1,63 @@
 {
-  "version": 68,
-  "updatedAt": "2026-12-12T15:19:05+08:00",
-  "fingerprint": "02990c10249b060dca52421df2c5aa1984a36265b5c28643ab13e38f5c5a40d3",
+  "version": 69,
+  "updatedAt": "2026-12-12T16:58:09+08:00",
+  "fingerprint": "8aa0ba86b93f4be4964d57dadb26bce021ef0b87cc046eff1c625754a23b7273",
   "items": [
+    {
+      "id": "2306669c6ae3",
+      "title": "Floodlight",
+      "url": "https://www.producthunt.com/products/floodlight",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797065077,
+      "fetched_at": 1797065838,
+      "summary": "Free, on-device photo and video search",
+      "summary_zh": "免费的设备上照片和视频搜索",
+      "title_zh": "Floodlight：免费的设备上照片和视频搜索"
+    },
+    {
+      "id": "9f8281b92a0c",
+      "title": "Building Zero-Upload Browser Audio DSP Without FFmpeg WASM: BPM Detection, 10-Band EQ, and 24-Bit WAV Encoding",
+      "url": "https://dev.to/_e4aae51541f4c5468758fb/building-zero-upload-browser-audio-dsp-without-ffmpeg-wasm-bpm-detection-10-band-eq-and-24-bit-19hd",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797064300,
+      "fetched_at": 1797065838,
+      "summary": "Disclosure: I build iloveaudio.tools , a free collection of 15 browser-native audio tools. All DSP verification scripts referenced in this p",
+      "summary_zh": "披露：我构建了 iloveaudio.tools ，这是 15 个浏览器原生音频工具的免费集合。本页引用的所有 DSP 验证脚本",
+      "title_zh": "在没有 FFmpeg WASM 的情况下构建零上传浏览器音频 DSP：BPM 检测、10 频段 EQ 和 24 位 WAV 编码"
+    },
+    {
+      "id": "60b5b48158b4",
+      "title": "开源免费的 WordPress AI 多语言后端翻译插件",
+      "url": "https://www.v2ex.com/t/1264125",
+      "source": "V2EX",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797063706,
+      "fetched_at": 1797065838,
+      "summary": "这个和我以前开源的翻译插件不一样，这个是用于后端的，以前那个翻译插件是前端翻译。 插件本来是属于启灵商业生态的插件，因为最近在调整，所以这个插件也转为 github 开源的了。 插件内置了基础的多语言 URL 路由重写规则（默认涵盖了 zh、en、jp、fr、de、es、ko、r",
+      "summary_zh": "这个和我以前开源的翻译插件不一样，这个是用于后端的，以前那个翻译插件是前端翻译。 插件本来是属于启灵商业生态的插件，因为最近在调整，所以这个插件也转为 github 开源的了。 插件内置了基础的多语言 URL 路由重写规则（默认涵盖了 zh、en、jp、fr、de、es、ko、r"
+    },
+    {
+      "id": "d713e4de3d66",
+      "title": "Gemini 3.8 Flash Doubles in 20 Days (Jan 1, 2027): Real Cost Math Across 12 LLM APIs, Prompt Caching & GPU Breakeven",
+      "url": "https://dev.to/addictor_dev/gemini-38-flash-doubles-in-20-days-jan-1-2027-real-cost-math-across-12-llm-apis-prompt-1h7j",
+      "source": "Dev.to",
+      "category": "GPU算力",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797061835,
+      "fetched_at": 1797065838,
+      "summary": "In 20 days (January 1, 2027), Google's promotional pricing on Gemini 3.8 Flash ( $0.75 / 1M input, $3.75 / 1M output) standardizes to $1.50",
+      "summary_zh": "20 天后（2027 年 1 月 1 日），Google 对 Gemini 3.8 Flash 的促销价格（0.75 美元/100 万输入，3.75 美元/100 万输出）标准化为 1.50 美元",
+      "title_zh": "Gemini 3.8 Flash 在 20 天内翻倍（2027 年 1 月 1 日）：跨 12 个 LLM API 的实际成本数学、即时缓存和 GPU 盈亏平衡"
+    },
     {
       "id": "7119d2a18be5",
       "title": "I built 19 free tools in public. Today I built the front door.",
@@ -318,20 +373,6 @@
       "title_zh": "FreeBSD 因人工智能辅助漏洞发现工作获得超过 45 万美元的奖励"
     },
     {
-      "id": "4871efb092b9",
-      "title": "I Scored 3 Real TikTok Shop Hooks With Pluck's Free Hook Scorer (250ms Each) — Honest Merchant Review",
-      "url": "https://dev.to/imam_arifin_49f42d7c016e4/i-scored-3-real-tiktok-shop-hooks-with-plucks-free-hook-scorer-250ms-each-honest-merchant-oe3",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797027988,
-      "fetched_at": 1797028727,
-      "summary": "Created for a Pluck Taskmarket bounty. All scores below are real, first-hand results I got today (December 12, 2026) from the live tool. If",
-      "summary_zh": "为 Pluck Taskmarket 赏金而创建。以下所有分数都是我今天（2026 年 12 月 12 日）从实时工具获得的真实第一手结果。如果",
-      "title_zh": "我用 Pluck 的免费 Hook Scorer 获得了 3 个真正的 TikTok 商店 Hooks（每个 250 毫秒）——诚实的商家评论"
-    },
-    {
       "id": "37dd094cdbf3",
       "title": "Show HN: Cut-the-grass, a free, fun, multiplayer incremental game",
       "url": "https://cut-the-grass.pages.dev",
@@ -343,20 +384,6 @@
       "fetched_at": 1797028727,
       "summary": "",
       "title_zh": "Show HN：割草，一款免费、有趣的多人增量游戏"
-    },
-    {
-      "id": "aaf53806b0e6",
-      "title": "I built Kyvon, a free AI chat that builds what you describe, in 2 days (beta)",
-      "url": "https://dev.to/timofeus_248d45d3902a91a3/i-built-kyvon-a-free-ai-chat-that-builds-what-you-describe-in-2-days-beta-12fb",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797027814,
-      "fetched_at": 1797028727,
-      "summary": "Hi dev.to! I'm a solo developer. Over the last two days, about 14 hours of actual work, I built Kyvon : a free AI chat with a designer's eye",
-      "summary_zh": "嗨，开发者！我是一名独立开发者。在过去的两天里，大约 14 个小时的实际工作中，我构建了 Kyvon：以设计师的眼光进行免费的 AI 聊天",
-      "title_zh": "我在 2 天内构建了 Kyvon，一个免费的 AI 聊天工具，可以构建您所描述的内容（测试版）"
     },
     {
       "id": "20af92c149d5",
@@ -1108,19 +1135,6 @@
       "fetched_at": 1796948913,
       "summary": "好像更好看了，实际用下来还行，点进去就放歌，没给我要会员，也没有一点广告（个人页面有会员提示横幅） 应用宝: https://sj.qq.com/appdetail/com.tencent.freemusic [![https://cdn.life/img/qq-music-li",
       "summary_zh": "好像更好看了，实际用下来还行，点进去就放歌，没给我要会员，也没有一点广告（个人页面有会员提示横幅） 应用宝: ["
-    },
-    {
-      "id": "dbb063ae73b5",
-      "title": "115 网盘现在可以领免费空间（非推广）",
-      "url": "https://www.v2ex.com/t/1263525",
-      "source": "V2EX",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796868882,
-      "fetched_at": 1797054798,
-      "summary": "每注册一年=5tb 空间 是个限时活动，登录以后就能看见 https://115.com/storage/endorse",
-      "summary_zh": "每注册一年=5tb 空间 是个限时活动，登录以后就能看见"
     },
     {
       "id": "647431107858",
