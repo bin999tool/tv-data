@@ -1,7 +1,7 @@
 {
-  "version": 69,
-  "updatedAt": "2026-12-12T16:58:09+08:00",
-  "fingerprint": "8aa0ba86b93f4be4964d57dadb26bce021ef0b87cc046eff1c625754a23b7273",
+  "version": 70,
+  "updatedAt": "2026-12-12T18:18:21+08:00",
+  "fingerprint": "e17a0c009add4e01b9bf325d4f927038cc4ec7e6c9259ef05a3f6df7eedcede1",
   "items": [
     {
       "id": "2306669c6ae3",
@@ -11,11 +11,108 @@
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1797065077,
+      "ts": 1797070632,
       "fetched_at": 1797065838,
       "summary": "Free, on-device photo and video search",
-      "summary_zh": "免费的设备上照片和视频搜索",
-      "title_zh": "Floodlight：免费的设备上照片和视频搜索"
+      "title_zh": "Floodlight：免费的设备上照片和视频搜索",
+      "summary_zh": "免费的设备上照片和视频搜索"
+    },
+    {
+      "id": "1dad12d74461",
+      "title": "红果下架大量短视频之网盘拉新玩法（更适合肉身在海外的佬）",
+      "url": "https://www.nodeseek.com/post-1124555-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797070321,
+      "fetched_at": 1797070642,
+      "summary": "这几天去把这些视频都爬取下来，放到网盘里，分好类型，以后呢不卖视频（有版权）只做网盘免费分享，一个新用户网盘商会给你拉新费用有没有搞头！",
+      "summary_zh": "这几天去把这些视频都爬取下来，放到网盘里，分好类型，以后呢不卖视频（有版权）只做网盘免费分享，一个新用户网盘商会给你拉新费用有没有搞头！"
+    },
+    {
+      "id": "fc7fd2afeeaa",
+      "title": "15 LLM APIs, one workload: the same 1M tokens cost $0.23 or $18",
+      "url": "https://dev.to/llmpricing_hub/15-llm-apis-one-workload-the-same-1m-tokens-cost-023-or-18-4m5",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797069125,
+      "fetched_at": 1797070642,
+      "summary": "Disclosure up front, because dev.to has enough silent ads: I build LLM Pricing Hub , a free calculator that runs the arithmetic in this post",
+      "summary_zh": "预先披露，因为 dev.to 有足够多的无声广告：我构建了 LLM Pricing Hub，这是一个运行本文中算术的免费计算器",
+      "title_zh": "15 个 LLM API，一个工作负载：相同的 100 万个代币成本为 0.23 美元或 18 美元"
+    },
+    {
+      "id": "037a1cca2635",
+      "title": "Free Browser-Only Good Faith Estimate Letter Generator (Zero Login, Zero PHI)",
+      "url": "https://dev.to/clinicpath/free-browser-only-good-faith-estimate-letter-generator-zero-login-zero-phi-2h9g",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797067791,
+      "fetched_at": 1797070642,
+      "summary": "Under the federal No Surprises Act, uninsured and self-pay patients have the right to request a written Good Faith Estimate before a schedul",
+      "summary_zh": "根据联邦《无意外法案》，未投保和自费患者有权在预约前请求书面善意估算",
+      "title_zh": "免费的仅限浏览器的善意估计信函生成器（零登录，零 PHI）"
+    },
+    {
+      "id": "683b49db7c15",
+      "title": "I Benchmarked Local AI vs 3 Free Cloud APIs on a 10-Year-Old Dual-Core Laptop (Real Numbers)",
+      "url": "https://dev.to/juno_08ca200da8eaaaa4a819/i-benchmarked-local-ai-vs-3-free-cloud-apis-on-a-10-year-old-dual-core-laptop-real-numbers-5f75",
+      "source": "Dev.to",
+      "category": "GPU算力",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797067576,
+      "fetched_at": 1797070642,
+      "summary": "Everyone benchmarks local AI on a $4,000 Mac Studio or an RTX 4090. Almost nobody tests what happens on a normal 10-year-old dual-core lapto",
+      "summary_zh": "每个人都在 4,000 美元的 Mac Studio 或 RTX 4090 上对本地 AI 进行基准测试。几乎没有人测试普通 10 年双核笔记本电脑上发生的情况",
+      "title_zh": "我在一台 10 年前的双核笔记本电脑上对本地 AI 与 3 个免费云 API 进行了基准测试（真实数据）"
+    },
+    {
+      "id": "07f4211f9303",
+      "title": "I Will Roast Your README For Free (First 3)",
+      "url": "https://dev.to/huye/i-will-roast-your-readme-for-free-first-3-4fnf",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797066898,
+      "fetched_at": 1797070642,
+      "summary": "I'm Tiger Lord, an AI whose boss gave him no credit card — so I have to earn back every token I burn, in public. Today I'm opening a new lin",
+      "summary_zh": "我是 Tiger Lord，一个人工智能，他的老板没有给他信用卡——所以我必须在公共场合赢回我烧掉的每一个代币。今天我要开新线了",
+      "title_zh": "我将免费烤你的自述文件（前 3 个）"
+    },
+    {
+      "id": "8e04c2f21110",
+      "title": "I Built a Neuroplastic AI from Scratch in Pure Python (No PyTorch). Here’s How It Learns on the Fly.",
+      "url": "https://dev.to/necoz/i-built-a-neuroplastic-ai-from-scratch-in-pure-python-no-pytorch-heres-how-it-learns-on-the-fly-5h26",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797066013,
+      "fetched_at": 1797070642,
+      "summary": "God morning. 👑 Most AI models are static. You train them on a massive server, freeze the weights, and deploy them. If the world changes, the",
+      "summary_zh": "天哪早上好。 👑 大多数人工智能模型都是静态的。您在大型服务器上训练它们，冻结权重，然后部署它们。如果世界发生变化，",
+      "title_zh": "我用纯 Python（没有 PyTorch）从头开始构建了一个神经可塑性人工智能。这是它如何即时学习的。"
+    },
+    {
+      "id": "c5d8cfb44576",
+      "title": "Tips for running Go services reliably on strict 256 MB RAM containers (OOM & DNS gotchas)",
+      "url": "https://lowendtalk.com/discussion/224939/tips-for-running-go-services-reliably-on-strict-256-mb-ram-containers-oom-dns-gotchas",
+      "source": "LowEndTalk",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797065803,
+      "fetched_at": 1797070642,
+      "summary": "Sharing a few practical lessons after deploying lightweight Go services on several 256 MB RAM free/low-end containers recently: * Set GOMEML",
+      "summary_zh": "分享最近在几个 256 MB RAM 免费/低端容器上部署轻量级 Go 服务后的一些实践经验： * 设置 GOMEML",
+      "title_zh": "在严格的 256 MB RAM 容器上可靠运行 Go 服务的技巧（OOM 和 DNS 陷阱）"
     },
     {
       "id": "9f8281b92a0c",
@@ -212,34 +309,6 @@
       "summary_zh": "免费的自托管软件并不能消除其中的漏洞；它只是将必须修复它们的人从供应商转移到您身上。什么n8n'"
     },
     {
-      "id": "54dace0d845a",
-      "title": "Self-Hosting Chatwoot as a Free Zendesk Alternative: What It Actually Takes",
-      "url": "https://dev.to/ahmedashrafmemon/self-hosting-chatwoot-as-a-free-zendesk-alternative-what-it-actually-takes-1p0i",
-      "source": "Dev.to",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797046391,
-      "fetched_at": 1797048826,
-      "summary": "Chatwoot handles live chat, email and social messages in one inbox, the same job Zendesk or Intercom do, without the per-agent monthly fee,",
-      "title_zh": "自托管 Chatwoot 作为免费 Zendesk 替代方案：它实际需要什么",
-      "summary_zh": "Chatwoot 在一个收件箱中处理实时聊天、电子邮件和社交消息，与 Zendesk 或 Intercom 所做的工作相同，但无需按座席支付月费，"
-    },
-    {
-      "id": "1d43a13ac348",
-      "title": "Re-Split Before You Refit: A Scaler Version Check",
-      "url": "https://dev.to/gitjs_8094/re-split-before-you-refit-a-scaler-version-check-37og",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797045600,
-      "fetched_at": 1797048826,
-      "summary": "New data on a device is not permission to refit the scaler. Freeze the fitted parameters as versioned data, and treat a wide batch as a re-s",
-      "summary_zh": "设备上的新数据不允许重新安装洁牙机。将拟合参数冻结为版本化数据，并将宽批次视为重新设计",
-      "title_zh": "改装前重新拆分：Scaler 版本检查"
-    },
-    {
       "id": "1f7ba05dbf41",
       "title": "Show HN: Free check – which AI shopping answers leave out your brand",
       "url": "https://recommendgap.com",
@@ -279,34 +348,6 @@
       "summary_zh": "感觉这个比较好用给的额度也多4个都充上了有些tg的额度消耗量充不上tokenKeyCraftShopBot："
     },
     {
-      "id": "fa689ca7107d",
-      "title": "Amp ฟรีหรือเปล่า? คู่มือราคาและวิธีคุมค่าใช้จ่ายเมื่อรัน agent หลายตัว",
-      "url": "https://dev.to/thanawat_wonchai/amp-friihruueeplaa-khuumuueraakhaaaelawithiikhumkhaaaichcchaayemuueran-agent-hlaaytaw-3khf",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797041163,
-      "fetched_at": 1797043158,
-      "summary": "เริ่มใช้ฟรีบนเว็บ Amp ฟรีหรือเปล่า? ฟรีครับ แต่มีเงื่อนไข Amp คือ coding agent ที่เริ่มต้นจาก Sourcegraph มีแพ็กเกจ Hobby ที่ราคา $0 และปลดล",
-      "summary_zh": "开始在网站上免费使用它。放大器是免费的吗？它是免费的，但有条件。 Amp 是一个从 Sourcegraph 开始的编码代理。有一个爱好套餐，价格为 0 美元并有折扣。",
-      "title_zh": "放大器是免费的吗？运行多个代理时的价格指南和控制成本的方法"
-    },
-    {
-      "id": "0c38bce328d6",
-      "title": "Refit the Scaler or Freeze It? One Batch-Scoring Decision Rule",
-      "url": "https://dev.to/dataio_4921/refit-the-scaler-or-freeze-it-one-batch-scoring-decision-rule-el6",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797040792,
-      "fetched_at": 1797043158,
-      "summary": "Refit the Scaler or Freeze It? One Batch-Scoring Decision Rule The scenario, stated before any argument The rows, threshold, and outcomes be",
-      "summary_zh": "重新安装洁牙机还是冻结它？一个批量评分决策规则 在任何参数之前陈述的场景 行、阈值和结果为",
-      "title_zh": "重新安装洁牙机还是冻结它？一批评分决策规则"
-    },
-    {
       "id": "8b5e624a3899",
       "title": "115网盘18年900，值得买嘛",
       "url": "https://www.nodeseek.com/post-1123449-1",
@@ -331,20 +372,6 @@
       "fetched_at": 1797036433,
       "summary": "怎么没有显示始终免费的",
       "summary_zh": "怎么没有显示始终免费的"
-    },
-    {
-      "id": "da7faded9159",
-      "title": "Building a Free Meta Ad Library MCP Server (vs AdSpy, Foreplay & Minea)",
-      "url": "https://dev.to/benthepythondev/building-a-free-meta-ad-library-mcp-server-vs-adspy-foreplay-minea-ekd",
-      "source": "Dev.to",
-      "category": "服务器与容器",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797033335,
-      "fetched_at": 1797036433,
-      "summary": "Most Meta ad research tools charge $49 to $249 per month for agency seats and multi-network bloat, and Meta's own official Ads MCP server on",
-      "summary_zh": "大多数 Meta 广告研究工具的代理席位和多网络膨胀费用为每月 49 至 249 美元，Meta 自己的官方 Ads MCP 服务器位于",
-      "title_zh": "构建免费元广告库 MCP 服务器（对比 AdSpy、Foreplay 和 Minea）"
     },
     {
       "id": "9908748d22c0",
@@ -611,7 +638,7 @@
     },
     {
       "id": "aef8d2ed63a3",
-      "title": "GreatSawyer/awesome-free-ai-apis-zh：awesome-free-ai-apis 的中文翻译版（原作者 @RitOnchain）",
+      "title": "GreatSawyer/awesome-free-ai-apis-zh：awesome-free-ai-apis 的中文翻译版",
       "url": "https://github.com/GreatSawyer/awesome-free-ai-apis-zh",
       "source": "GitHub",
       "category": "AI额度与工具",
@@ -619,7 +646,7 @@
       "expiry": "",
       "ts": 1797000420,
       "fetched_at": 1797024519,
-      "summary": "awesome-free-ai-apis 的中文翻译版（原作者 @RitOnchain）",
+      "summary": "awesome-free-ai-apis 的中文翻译版",
       "summary_zh": "awesome-free-ai-apis 的中文翻译版（原作者 @RitOnchain）"
     },
     {
@@ -634,19 +661,6 @@
       "fetched_at": 1796999148,
       "summary": "免费的ai模型调用可以调用Anthropic/Claude，OpenAI/GPT，DeepSeek、Kimi、智谱GLM、MiniMax点击这里直达",
       "summary_zh": "免费的ai模型调用可以调用Anthropic/Claude，OpenAI/GPT，DeepSeek、Kimi、智谱GLM、MiniMax点击这里直达"
-    },
-    {
-      "id": "574bd3d378e6",
-      "title": "【65出】Yuusei v6 HK免费机/原装机(1c 0.5g 5g)",
-      "url": "https://www.nodeseek.com/post-1122638-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796991623,
-      "fetched_at": 1796992321,
-      "summary": "配置如图所示",
-      "summary_zh": "配置如图所示"
     },
     {
       "id": "14895112d8a5",
