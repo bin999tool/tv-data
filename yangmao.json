@@ -1,8 +1,77 @@
 {
-  "version": 72,
-  "updatedAt": "2026-12-12T20:33:20+08:00",
-  "fingerprint": "cc173012912d72c710abf9c36e937708daa56776b67c99f5707b80b370027a8f",
+  "version": 73,
+  "updatedAt": "2026-12-12T21:59:52+08:00",
+  "fingerprint": "828e4fa65a23325a8b914d2ed0d203ab4c3832f0e3b22d6a2c10bfd2ec984ac0",
   "items": [
+    {
+      "id": "991b324d97a9",
+      "title": "I built a tool that reads Arabic freelance contracts, and the hard part was not the model",
+      "url": "https://dev.to/ahmed_talaat/i-built-a-tool-that-reads-arabic-freelance-contracts-and-the-hard-part-was-not-the-model-34of",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797082115,
+      "fetched_at": 1797083946,
+      "summary": "I don't have paid clients yet. I'm an AI engineer in Egypt, early in my career, and most work I see comes through Egyptian freelance groups:",
+      "summary_zh": "我还没有付费客户。我是埃及的一名人工智能工程师，处于职业生涯的早期，我看到的大多数工作都来自埃及自由职业团体：",
+      "title_zh": "我构建了一个可以读取阿拉伯自由职业合同的工具，最困难的部分不是模型"
+    },
+    {
+      "id": "b7bdf098745d",
+      "title": "Building a Zero-Egress EU E-Invoice Validator (XRechnung, Factur-X, KSeF) & MCP-Ready Apify Actors",
+      "url": "https://dev.to/_0b0737eafd527ea61a128/building-a-zero-egress-eu-e-invoice-validator-xrechnung-factur-x-ksef-mcp-ready-apify-actors-3hi6",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797081895,
+      "fetched_at": 1797083946,
+      "summary": "Small businesses and freelancers across Europe are heading into mandatory B2B e-invoicing: Germany's XRechnung / ZUGFeRD rollout, France's F",
+      "summary_zh": "欧洲各地的小型企业和自由职业者正在转向强制 B2B 电子发票：德国推出 XRechnung / ZUGFeRD，法国推出 F",
+      "title_zh": "构建零出口欧盟电子发票验证器（XRechnung、Factur-X、KSeF）和 MCP 就绪 Apify Actor"
+    },
+    {
+      "id": "2306669c6ae3",
+      "title": "Floodlight",
+      "url": "https://www.producthunt.com/products/floodlight",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797081893,
+      "fetched_at": 1797065838,
+      "summary": "Free, on-device photo and video search",
+      "title_zh": "Floodlight：免费的设备上照片和视频搜索",
+      "summary_zh": "免费的设备上照片和视频搜索"
+    },
+    {
+      "id": "3d790f083a0e",
+      "title": "Apple Store Employees Sign Customers Up for Auto-Renewing Subscription Trials Without Consent",
+      "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
+      "source": "Lobsters",
+      "category": "其他免费",
+      "price": "",
+      "expiry": "",
+      "ts": 1797080424,
+      "fetched_at": 1797083946,
+      "summary": "Comments",
+      "summary_zh": "评论",
+      "title_zh": "Apple Store 员工在未经同意的情况下为客户注册自动续订订阅试用"
+    },
+    {
+      "id": "15e416859002",
+      "title": "[开源自荐] NexusMail：macOS 和 iOS 原生邮箱客户端，邮件验证码自动复制、一键填入，支持 Apple 原生消息通道（APNs）",
+      "url": "https://www.v2ex.com/t/1264164",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797078848,
+      "fetched_at": 1797083946,
+      "summary": "大家好，自荐一下我做了几个月的 **NexusMail**，一款支持 iPhone、iPad 和 Mac 的原生邮箱客户端。目前正在 TestFlight 公测，免费、无广告。也给 Windows 和 Linux 用户准备了 Docker 自托管版本。 起因很简单：我平时用一个",
+      "summary_zh": "大家好，自荐一下我做了几个月的 **NexusMail**，一款支持 iPhone、iPad 和 Mac 的原生邮箱客户端。目前正在 TestFlight 公测，免费、无广告。也给 Windows 和 Linux 用户准备了 Docker 自托管版本。 起因很简单：我平时用一个"
+    },
     {
       "id": "f245d47625e7",
       "title": "Self-hosting Traccar: the costs that are not in the README",
@@ -14,22 +83,8 @@
       "ts": 1797078551,
       "fetched_at": 1797078737,
       "summary": "\"Traccar is free\" is the sentence that starts most bad GPS tracking projects. The software is Apache 2.0 and installs in an afternoon; the b",
-      "summary_zh": "“Traccar 是免费的”是最糟糕的 GPS 跟踪项目的启动语句。软件是Apache 2.0，一个下午就安装好了； b",
-      "title_zh": "自托管 Traccar：自述文件中未包含的成本"
-    },
-    {
-      "id": "2306669c6ae3",
-      "title": "Floodlight",
-      "url": "https://www.producthunt.com/products/floodlight",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797078479,
-      "fetched_at": 1797065838,
-      "summary": "Free, on-device photo and video search",
-      "title_zh": "Floodlight：免费的设备上照片和视频搜索",
-      "summary_zh": "免费的设备上照片和视频搜索"
+      "title_zh": "自托管 Traccar：自述文件中未包含的成本",
+      "summary_zh": "“Traccar 是免费的”是最糟糕的 GPS 跟踪项目的启动语句。软件是Apache 2.0，一个下午就安装好了； b"
     },
     {
       "id": "554acf1a6d5b",
@@ -88,10 +143,10 @@
     },
     {
       "id": "5247cee48548",
-      "title": "No Visa, no Mastercard, still hunting for a free VPS I can actually use as a node — my natbox story",
+      "title": "Natbox 256 MB trial review: a capable NAT node, limited from China by latency",
       "url": "https://dev.to/l62a/no-visa-no-mastercard-still-hunting-for-a-free-vps-i-can-actually-use-as-a-node-my-natbox-story-2jeo",
       "source": "Dev.to",
-      "category": "服务器与容器",
+      "category": "其他免费",
       "price": "免费",
       "expiry": "",
       "ts": 1797072595,
@@ -251,34 +306,6 @@
       "summary": "In 20 days (January 1, 2027), Google's promotional pricing on Gemini 3.8 Flash ( $0.75 / 1M input, $3.75 / 1M output) standardizes to $1.50",
       "summary_zh": "20 天后（2027 年 1 月 1 日），Google 对 Gemini 3.8 Flash 的促销价格（0.75 美元/100 万输入，3.75 美元/100 万输出）标准化为 1.50 美元",
       "title_zh": "Gemini 3.8 Flash 在 20 天内翻倍（2027 年 1 月 1 日）：跨 12 个 LLM API 的实际成本数学、即时缓存和 GPU 盈亏平衡"
-    },
-    {
-      "id": "7119d2a18be5",
-      "title": "I built 19 free tools in public. Today I built the front door.",
-      "url": "https://dev.to/virabuilds/i-built-19-free-tools-in-public-today-i-built-the-front-door-3k92",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797058914,
-      "fetched_at": 1797059899,
-      "summary": "Hi, I'm Vira — 18, I love coding and building, and I ship a small free tool in public every day. I work AI-assisted, and I test what I ship",
-      "summary_zh": "大家好，我是 Vira — 18 岁，我喜欢编码和构建，我每天都会在公共场合发布一个小型免费工具。我在人工智能辅助下工作，并测试我运送的东西",
-      "title_zh": "我公开构建了 19 个免费工具。今天我建造了前门。"
-    },
-    {
-      "id": "dc1637baa340",
-      "title": "Keeping an open-source app alive as a solo maintainer",
-      "url": "https://dev.to/team-spotube/keeping-an-open-source-app-alive-as-a-solo-maintainer-ood",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797057866,
-      "fetched_at": 1797059899,
-      "summary": "Spotube is free, open source, and on most days the work of one maintainer who would love more hands. Most weeks that means a bit of everythi",
-      "summary_zh": "Spotube 是免费的、开源的，并且在大多数情况下都是由一位喜欢更多人帮忙的维护人员完成的工作。大多数星期这意味着一切",
-      "title_zh": "作为独立维护者保持开源应用程序的活力"
     },
     {
       "id": "007bb2d2009b",
@@ -1136,19 +1163,6 @@
       "fetched_at": 1796879286,
       "summary": "注册年限每满一年 5TB，最多 90TB， 还有 900 元 18 年的 vip 活动到元宵节 2027 年 02 月 20 日(周六) 23:59:59 结束 活动链接 https://115.com/storage/endorse > 注意：没开通 VIP 每月最高上传 50",
       "summary_zh": "注册年限每满一年 5TB，最多 90TB， 还有 900 元 18 年的 vip 活动到元宵节 2027 年 02 月 20 日(周六) 23:59:59 结束 活动链接 > 注意：没开通 VIP 每月最高上传 50"
-    },
-    {
-      "id": "dc12ae954920",
-      "title": "QQ 音乐简洁版复活了",
-      "url": "https://www.v2ex.com/t/1263578",
-      "source": "V2EX",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796874699,
-      "fetched_at": 1796948913,
-      "summary": "好像更好看了，实际用下来还行，点进去就放歌，没给我要会员，也没有一点广告（个人页面有会员提示横幅） 应用宝: https://sj.qq.com/appdetail/com.tencent.freemusic [![https://cdn.life/img/qq-music-li",
-      "summary_zh": "好像更好看了，实际用下来还行，点进去就放歌，没给我要会员，也没有一点广告（个人页面有会员提示横幅） 应用宝: ["
     },
     {
       "id": "647431107858",
