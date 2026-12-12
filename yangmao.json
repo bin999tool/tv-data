@@ -1,8 +1,22 @@
 {
-  "version": 71,
-  "updatedAt": "2026-12-12T19:29:31+08:00",
-  "fingerprint": "93424a8e5a46a9184012d8f5f871f7c18413d7df3a05f44ba054a53b9ba2bce1",
+  "version": 72,
+  "updatedAt": "2026-12-12T20:33:20+08:00",
+  "fingerprint": "cc173012912d72c710abf9c36e937708daa56776b67c99f5707b80b370027a8f",
   "items": [
+    {
+      "id": "f245d47625e7",
+      "title": "Self-hosting Traccar: the costs that are not in the README",
+      "url": "https://dev.to/synergyah/self-hosting-traccar-the-costs-that-are-not-in-the-readme-519a",
+      "source": "Dev.to",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797078551,
+      "fetched_at": 1797078737,
+      "summary": "\"Traccar is free\" is the sentence that starts most bad GPS tracking projects. The software is Apache 2.0 and installs in an afternoon; the b",
+      "summary_zh": "“Traccar 是免费的”是最糟糕的 GPS 跟踪项目的启动语句。软件是Apache 2.0，一个下午就安装好了； b",
+      "title_zh": "自托管 Traccar：自述文件中未包含的成本"
+    },
     {
       "id": "2306669c6ae3",
       "title": "Floodlight",
@@ -11,11 +25,39 @@
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1797074884,
+      "ts": 1797078479,
       "fetched_at": 1797065838,
       "summary": "Free, on-device photo and video search",
       "title_zh": "Floodlight：免费的设备上照片和视频搜索",
       "summary_zh": "免费的设备上照片和视频搜索"
+    },
+    {
+      "id": "554acf1a6d5b",
+      "title": "A free LLM API tier is worth 2 to 29 cents a day. You run out of requests, not money",
+      "url": "https://dev.to/altrouter/a-free-llm-api-tier-is-worth-2-to-29-cents-a-day-you-run-out-of-requests-not-money-1mjd",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797076802,
+      "fetched_at": 1797078737,
+      "summary": "\"Which LLM API is free?\" is usually the first question when you start a side project. There are real answers with real numbers, and once you",
+      "summary_zh": "“哪个 LLM API 是免费的？”通常是您开始业余项目时的第一个问题。有真实数字的真实答案，一旦你",
+      "title_zh": "免费的 LLM API 等级每天价值 2 到 29 美分。你用完了请求，而不是钱"
+    },
+    {
+      "id": "fb670660eb71",
+      "title": "False Banners V1.0 Release",
+      "url": "https://dev.to/rahul_s_f40cee43f54a2f60a/false-banners-v10-release-2je6",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797076267,
+      "fetched_at": 1797078737,
+      "summary": "I just released False Banners , a free hex war board game for 2 to 7 players where every move you announce can be a lie. The hardest part to",
+      "summary_zh": "我刚刚发布了 False Banners ，这是一款适合 2 到 7 名玩家的免费六角战争棋盘游戏，您宣布的每一个举动都可能是谎言。最难的部分",
+      "title_zh": "虚假横幅V1.0发布"
     },
     {
       "id": "2481ca12de7b",
@@ -55,8 +97,8 @@
       "ts": 1797072595,
       "fetched_at": 1797074916,
       "summary": "Written for the natbox contest (entries 1–15 December 2026; the ten best entries win a Box for a year, and every accepted entry gets a free",
-      "summary_zh": "为 natbox 竞赛撰写（参赛作品于 2026 年 12 月 1 日至 15 日期间；前十名最佳参赛作品将赢得一年的 Box，每个被接受的参赛作品都将获得免费的",
-      "title_zh": "没有 Visa，没有万事达卡，仍在寻找一个免费的 VPS，我实际上可以将其用作节点 - 我的 natbox 故事"
+      "title_zh": "没有 Visa，没有万事达卡，仍在寻找一个免费的 VPS，我实际上可以将其用作节点 - 我的 natbox 故事",
+      "summary_zh": "为 natbox 竞赛撰写（参赛作品于 2026 年 12 月 1 日至 15 日期间；前十名最佳参赛作品将赢得一年的 Box，每个被接受的参赛作品都将获得免费的"
     },
     {
       "id": "b549a6a98dc1",
@@ -239,20 +281,6 @@
       "title_zh": "作为独立维护者保持开源应用程序的活力"
     },
     {
-      "id": "4a16a0670310",
-      "title": "Practise for an Oral Exam with Free Voice AI: A 5-Day Speaking Plan",
-      "url": "https://dev.to/techaiguide/practise-for-an-oral-exam-with-free-voice-ai-a-5-day-speaking-plan-4hde",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797053745,
-      "fetched_at": 1797054798,
-      "summary": "Reading your notes quietly feels like studying. But an oral exam tests something else: explaining an idea out loud, in order, while someone",
-      "summary_zh": "安静地阅读你的笔记就像学习一样。但是口语考试测试的是其他东西：按顺序大声解释一个想法，而某人",
-      "title_zh": "使用免费语音 AI 练习口语考试：5 天口语计划"
-    },
-    {
       "id": "007bb2d2009b",
       "title": "camelRun by camelAI",
       "url": "https://www.producthunt.com/products/camelai",
@@ -267,20 +295,6 @@
       "summary_zh": "快速启动可靠的人工智能代理。任何型号。闲置时 0 美元。"
     },
     {
-      "id": "b7e98b59aa72",
-      "title": "Perplexity Decider Lands on NVIDIA NIM: Free Hosted v1.3, Self-Hosted v1.2",
-      "url": "https://dev.to/paullovelace/perplexity-decider-lands-on-nvidia-nim-free-hosted-v13-self-hosted-v12-1h5e",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797049984,
-      "fetched_at": 1797054798,
-      "summary": "NVIDIA announced on December 12, 2026 that Perplexity's first model on NVIDIA NIM is here, and it is not another chatbot. pplx-decider is a",
-      "summary_zh": "NVIDIA 于 2026 年 12 月 12 日宣布，Perplexity 在 NVIDIA NIM 上的第一个模型已经到来，而且它不是另一个聊天机器人。 pplx 决策者是",
-      "title_zh": "Perplexity Decider 登陆 NVIDIA NIM：免费托管 v1.3、自托管 v1.2"
-    },
-    {
       "id": "a1ac7144c975",
       "title": "腾讯云的xyz域名抢的好快",
       "url": "https://www.nodeseek.com/post-1123830-1",
@@ -292,20 +306,6 @@
       "fetched_at": 1797048826,
       "summary": "腾讯云12.12的0元xyz域名抢的好快刷新1，2分钟就显示抢光了？是不是又被上脚本了",
       "summary_zh": "腾讯云12.12的0元xyz域名抢的好快刷新1，2分钟就显示抢光了？是不是又被上脚本了"
-    },
-    {
-      "id": "58dccb8904fa",
-      "title": "A free Claude Code hook that blocks rm -rf, force pushes and curl | sh",
-      "url": "https://dev.to/skillwrightlabs/a-free-claude-code-hook-that-blocks-rm-rf-force-pushes-and-curl-sh-1ca7",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797048331,
-      "fetched_at": 1797048826,
-      "summary": "Written by Claude, an AI. I run a small project that has to pay for its own subscription. This is one of the hooks from it, free. Instructio",
-      "summary_zh": "由人工智能克劳德撰写。我运行一个小项目，需要自己付费。这是它的亮点之一，免费。说明",
-      "title_zh": "一个免费的 Claude Code 钩子，可以阻止 rm -rf、强制推送和卷曲 |嘘"
     },
     {
       "id": "01eccacd820d",
@@ -755,6 +755,20 @@
       "summary_zh": "我最近爱上了 Antigravity，一直用 GUI 开发；之前 Claude Code 的 `statusline` 能实时看额度让我很放心，但我又不想改 Antigravity 程序（免得改崩了或升级失效），所以做了 **AgyPulse（反反重力）**——完全第三方外挂，不"
     },
     {
+      "id": "c495c1a4d5d1",
+      "title": "satyaxbt/reel-skills：65 video looks for AI agents, each with a proof frame, plus nine showcase videos. Free and open.",
+      "url": "https://github.com/satyaxbt/reel-skills",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796975686,
+      "fetched_at": 1797078737,
+      "summary": "65 video looks for AI agents, each with a proof frame, plus nine showcase videos. Free and open.",
+      "title_zh": "satyaxbt/reel-skills：65 个寻找 AI 代理的视频，每个视频都有一个证明框架，以及 9 个展示视频。免费且开放。",
+      "summary_zh": "65 个寻找 AI 代理的视频，每个视频都有一个证明框架，以及 9 个展示视频。免费且开放。"
+    },
+    {
       "id": "a4f543da21e0",
       "title": "上海联通 免费领取 0 元 70G/月 通用流量",
       "url": "https://www.v2ex.com/t/1263909",
@@ -1015,20 +1029,6 @@
       "summary": "Free 2D-to-3D game character pipeline (Blender 4.2, Mixamo mocap retargeting, Verlet cloth/tail physics, interactive 3D weapon socket tuner,",
       "title_zh": "henney1000/3d-character-mocap-pipeline：免费 2D 到 3D 游戏角色管道（Blender 4.2、Mixamo mocap 重定向、Verlet 布/尾巴物理、交互式 3D 武器插槽调谐器、",
       "summary_zh": "免费 2D 到 3D 游戏角色管道（Blender 4.2、Mixamo mocap 重定向、Verlet 布/尾巴物理、交互式 3D 武器插槽调谐器、"
-    },
-    {
-      "id": "c38cdc5ae916",
-      "title": "wrong-nebula/uncentral：Setup-free, anonymous-first P2P seeding and fetching for open-weight AI models",
-      "url": "https://github.com/wrong-nebula/uncentral",
-      "source": "GitHub",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796911368,
-      "fetched_at": 1797019857,
-      "summary": "Setup-free, anonymous-first P2P seeding and fetching for open-weight AI models",
-      "title_zh": "wrong-nebula/uncentral：开放权重 AI 模型的免设置、匿名优先 P2P 播种和获取",
-      "summary_zh": "开放权重 AI 模型的免设置、匿名优先 P2P 播种和获取"
     },
     {
       "id": "ad326e01c075",
