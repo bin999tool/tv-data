@@ -1,8 +1,61 @@
 {
-  "version": 63,
-  "updatedAt": "2026-12-12T07:43:37+08:00",
-  "fingerprint": "5374691fa41d08529070f2483a3fe57ae6f98770bbc7d90b85959a6225b7c0de",
+  "version": 64,
+  "updatedAt": "2026-12-12T08:48:15+08:00",
+  "fingerprint": "a25fa3bf371d904512d555121ad0099f0dd1676aa469a4f8b4d66ad7243a661f",
   "items": [
+    {
+      "id": "8b5e624a3899",
+      "title": "115网盘18年900，值得买嘛",
+      "url": "https://www.nodeseek.com/post-1123449-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797036116,
+      "fetched_at": 1797036433,
+      "summary": "18周年庆，本来是免费领的空间，结果不是会员好像领不到啊，看到会员是18年900，折合每年50，每年的价格倒是不贵，但是总价不便宜啊，而且不知道能撑到啥时候",
+      "summary_zh": "18周年庆，本来是免费领的空间，结果不是会员好像领不到啊，看到会员是18年900，折合每年50，每年的价格倒是不贵，但是总价不便宜啊，而且不知道能撑到啥时候"
+    },
+    {
+      "id": "dd19ea818ea8",
+      "title": "帮我看看甲骨文是不是开错了",
+      "url": "https://www.nodeseek.com/post-1123434-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797034960,
+      "fetched_at": 1797036433,
+      "summary": "怎么没有显示始终免费的",
+      "summary_zh": "怎么没有显示始终免费的"
+    },
+    {
+      "id": "2a8468165010",
+      "title": "ChatGPT 6.3 Astra 发布了！曾经的天才少年回归了！",
+      "url": "https://www.v2ex.com/t/1264047",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "",
+      "expiry": "",
+      "ts": 1797034937,
+      "fetched_at": 1797036433,
+      "summary": "GPT6.3 Astra 模型发布了，比预期的晚了一天，但是，在 X 上好多博主都在反馈，这次真的可以。直接眩晕瘫坐，原地起飞！ https://i.imgur.com/RTymoNJ.jpeg 为了让大家体验 S6.3 模型，额度翻了 3 倍。 https://i.imgur.",
+      "summary_zh": "GPT6.3 Astra 模型发布了，比预期的晚了一天，但是，在 X 上好多博主都在反馈，这次真的可以。直接眩晕瘫坐，原地起飞！ 为了让大家体验 S6.3 模型，额度翻了 3 倍。"
+    },
+    {
+      "id": "da7faded9159",
+      "title": "Building a Free Meta Ad Library MCP Server (vs AdSpy, Foreplay & Minea)",
+      "url": "https://dev.to/benthepythondev/building-a-free-meta-ad-library-mcp-server-vs-adspy-foreplay-minea-ekd",
+      "source": "Dev.to",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797033335,
+      "fetched_at": 1797036433,
+      "summary": "Most Meta ad research tools charge $49 to $249 per month for agency seats and multi-network bloat, and Meta's own official Ads MCP server on",
+      "summary_zh": "大多数 Meta 广告研究工具的代理席位和多网络膨胀费用为每月 49 至 249 美元，Meta 自己的官方 Ads MCP 服务器位于",
+      "title_zh": "构建免费元广告库 MCP 服务器（对比 AdSpy、Foreplay 和 Minea）"
+    },
     {
       "id": "9908748d22c0",
       "title": "甲骨文PAYG的免费额度到底是2h12g还是4h24g",
@@ -489,20 +542,6 @@
       "summary_zh": "免费的ai模型调用可以调用Anthropic/Claude，OpenAI/GPT，DeepSeek、Kimi、智谱GLM、MiniMax点击这里直达"
     },
     {
-      "id": "fb95d5272848",
-      "title": "Mail.tm vs Mail.td for AI agents: free API vs MCP-native inbox",
-      "url": "https://dev.to/mailtd/mailtm-vs-mailtd-for-ai-agents-free-api-vs-mcp-native-inbox-hb1",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796998486,
-      "fetched_at": 1796999148,
-      "summary": "If your agent or test suite needs a disposable inbox, two names come up constantly: Mail.tm and Mail.td . I work on the second one, so this",
-      "summary_zh": "如果您的代理或测试套件需要一次性收件箱，则会经常出现两个名称： Mail.tm 和 Mail.td 。我正在研究第二个，所以这个",
-      "title_zh": "AI 代理的 Mail.tm 与 Mail.td：免费 API 与 MCP 原生收件箱"
-    },
-    {
       "id": "574bd3d378e6",
       "title": "【65出】Yuusei v6 HK免费机/原装机(1c 0.5g 5g)",
       "url": "https://www.nodeseek.com/post-1122638-1",
@@ -687,19 +726,6 @@
       "summary_zh": "上海联通，打电话或者联通 app 联系 客服 说： “我要办理上海联通 0 元 70G 流量业务” 短信验证后，每个月 70g 通用流量"
     },
     {
-      "id": "de82c4ad9d3b",
-      "title": "白嫖1年免费 *.xyz 顶级域名，不用绑卡",
-      "url": "https://www.nodeseek.com/post-1121755-1",
-      "source": "NodeSeek",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796967699,
-      "fetched_at": 1796967972,
-      "summary": "直达链接:点击这里【领取流程】打开NamesLink官网注册账号，支持域名邮箱。登录后在「产品」中找到AI建站，随便输入一句提示词，生成网站预览。生成完成后，在右上角任务栏领取「.xyz免费域名券」。返回首页搜索自己喜欢的.xyz域名，结账时自动抵扣至$0提交订单。顺手完成分享任",
-      "summary_zh": "直达链接:点击这里【领取流程】打开NamesLink官网注册账号，支持域名邮箱。登录后在「产品」中找到AI建站，随便输入一句提示词，生成网站预览。生成完成后，在右上角任务栏领取「.xyz免费域名券」。返回首页搜索自己喜欢的.xyz域名，结账时自动抵扣至$0提交订单。顺手完成分享任"
-    },
-    {
       "id": "62117f327d97",
       "title": "给 macOS 造了个毫无“存在感”的效率玩具 FlickPill，公测免费求拍砖",
       "url": "https://www.v2ex.com/t/1263875",
@@ -738,19 +764,6 @@
       "summary": "Free open-source VPS autoscript for Ubuntu 22.04 & 24.04 - Xray VMess VLESS Trojan Shadowsocks, Hysteria2, DNSTT, SSH WebSocket payload, Ope",
       "title_zh": "techclin/vps-autoscript：适用于 Ubuntu 22.04 和 24.04 的免费开源 VPS 自动脚本 - Xray VMess VLESS 木马 Shadowsocks、Hysteria2、DNSTT、SSH We",
       "summary_zh": "适用于 Ubuntu 22.04 和 24.04 的免费开源 VPS 自动脚本 - Xray VMess VLESS 木马 Shadowsocks、Hysteria2、DNSTT、SSH WebSocket 负载、Ope"
-    },
-    {
-      "id": "c6ffe596fc8a",
-      "title": "腾讯云 12.12 秒杀狂欢",
-      "url": "https://www.nodeseek.com/post-1121444-1",
-      "source": "NodeSeek",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796961618,
-      "fetched_at": 1796961897,
-      "summary": "腾讯云12.12秒杀狂欢10:00开始，每整点1场，共13场·轻量2核4G88元/年（1.1折）·轻量2核2G一年58元/3年199元（折合5.53元/月）·海外轻量99元/年·国内/海外轻量续费3.5折/年起另有.xyz域名首单0元、CloudBase多款商品限时优惠",
-      "summary_zh": "腾讯云12.12秒杀狂欢10:00开始，每整点1场，共13场·轻量2核4G88元/年（1.1折）·轻量2核2G一年58元/3年199元（折合5.53元/月）·海外轻量99元/年·国内/海外轻量续费3.5折/年起另有.xyz域名首单0元、CloudBase多款商品限时优惠"
     },
     {
       "id": "0cf4be01e015",
@@ -1111,20 +1124,6 @@
       "summary_zh": "注册年限每满一年 5TB，最多 90TB， 还有 900 元 18 年的 vip 活动到元宵节 2027 年 02 月 20 日(周六) 23:59:59 结束 活动链接 > 注意：没开通 VIP 每月最高上传 50"
     },
     {
-      "id": "cd38863be46a",
-      "title": "bitlightningshadow/free-windows-tools：Free Windows software, portable apps, PC utilities, gaming tools, AI desktop apps,",
-      "url": "https://github.com/bitlightningshadow/free-windows-tools",
-      "source": "GitHub",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796875735,
-      "fetched_at": 1796879286,
-      "summary": "Free Windows software, portable apps, PC utilities, gaming tools, AI desktop apps, and automation tools. Discover useful EXE downloads.",
-      "title_zh": "bitlightningshadow/free-windows-tools：免费 Windows 软件、便携式应用程序、PC 实用程序、游戏工具、AI 桌面应用程序和自动化工具。发现有用的 EXE 下载。",
-      "summary_zh": "免费 Windows 软件、便携式应用程序、PC 实用程序、游戏工具、AI 桌面应用程序和自动化工具。发现有用的 EXE 下载。"
-    },
-    {
       "id": "dc12ae954920",
       "title": "QQ 音乐简洁版复活了",
       "url": "https://www.v2ex.com/t/1263578",
@@ -1136,19 +1135,6 @@
       "fetched_at": 1796948913,
       "summary": "好像更好看了，实际用下来还行，点进去就放歌，没给我要会员，也没有一点广告（个人页面有会员提示横幅） 应用宝: https://sj.qq.com/appdetail/com.tencent.freemusic [![https://cdn.life/img/qq-music-li",
       "summary_zh": "好像更好看了，实际用下来还行，点进去就放歌，没给我要会员，也没有一点广告（个人页面有会员提示横幅） 应用宝: ["
-    },
-    {
-      "id": "dbb063ae73b5",
-      "title": "115 网盘现在可以领免费空间（非推广）",
-      "url": "https://www.v2ex.com/t/1263525",
-      "source": "V2EX",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796868882,
-      "fetched_at": 1796948913,
-      "summary": "每注册一年=5tb 空间 是个限时活动，登录以后就能看见 https://115.com/storage/endorse",
-      "summary_zh": "每注册一年=5tb 空间 是个限时活动，登录以后就能看见"
     },
     {
       "id": "647431107858",
@@ -1232,6 +1218,20 @@
       "summary": "Hey LET, Got tired of clicking through dozens of WHMCS order pages just to see which budget / Asia-optimized VPS plans are actually in stock",
       "title_zh": "[工具] 构建 ebbr.dev — 库存 VPS 目录 + 免费免登录 MCP（Claude/Grok 机器人）",
       "summary_zh": "嘿，让我们厌倦了点击数十个 WHMCS 订单页面只是为了查看哪些预算/亚洲优化的 VPS 计划实际上有库存"
+    },
+    {
+      "id": "ca68d064fc53",
+      "title": "tadshino/free-model-rotation-skill-for-ai-agents：Agent skill for free-LLM operations — ① Monthly survey catches new free",
+      "url": "https://github.com/tadshino/free-model-rotation-skill-for-ai-agents",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796549739,
+      "fetched_at": 1797036433,
+      "summary": "Agent skill for free-LLM operations — ① Monthly survey catches new free models, tier changes & shutdowns from primary sources · ② Pinned usa",
+      "title_zh": "tadshino/free-model-rotation-skill-for-ai-agents：免费法学硕士业务的代理技能 — ① 每月调查从主要来源捕获新的免费模型、等级变更和关闭 · ② 固定美国",
+      "summary_zh": "免费法学硕士业务的代理技能 — ① 每月调查从主要来源捕获新的免费模型、等级变更和关闭 · ② 固定美国"
     }
   ],
   "held": []
