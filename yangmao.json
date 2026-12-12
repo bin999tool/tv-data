@@ -1,8 +1,50 @@
 {
-  "version": 77,
-  "updatedAt": "2026-12-13T02:25:56+08:00",
-  "fingerprint": "2cdae25d6aa6ed8e59a0a37ea7b88e97e6193fa8ebae94480d481dc47db455d1",
+  "version": 78,
+  "updatedAt": "2026-12-13T03:46:48+08:00",
+  "fingerprint": "e39697e68a2f60cf63b35417576f9440a2ef686eb511784cb273356be375fcaa",
   "items": [
+    {
+      "id": "d0249b524cbc",
+      "title": "I tried stripping out my Python scoring engine to let an LLM freestyle. I was wrong.",
+      "url": "https://dev.to/rudolfblodstrupmoen/i-tried-stripping-out-my-python-scoring-engine-to-let-an-llm-freestyle-i-was-wrong-2p56",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797104522,
+      "fetched_at": 1797104761,
+      "summary": "Honestly, I almost gutted half my Python engine today. For the last few months I have been building a Windows overlay for League of Legends",
+      "summary_zh": "老实说，今天我几乎毁掉了一半的 Python 引擎。在过去的几个月里，我一直在为英雄联盟构建 Windows 覆盖层",
+      "title_zh": "我尝试剥离我的 Python 评分引擎，让 LLM 自由发挥。我错了。"
+    },
+    {
+      "id": "34898ecd1b80",
+      "title": "China’s \"Free to Download\" Quantum OS (Origin Pilot): What It Actually Does Under the Hood",
+      "url": "https://dev.to/looplia/chinas-free-to-download-quantum-os-origin-pilot-what-it-actually-does-under-the-hood-19bk",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797103892,
+      "fetched_at": 1797104761,
+      "summary": "You’ve probably seen the viral claim making the rounds: \"China released the world's first open-source Quantum Operating System, and anyone c",
+      "summary_zh": "您可能已经看到了病毒式传播的说法：“中国发布了世界上第一个开源量子操作系统，任何人都可以使用它。”",
+      "title_zh": "中国的“免费下载”量子操作系统（Origin Pilot）：它实际上是做什么的"
+    },
+    {
+      "id": "2306669c6ae3",
+      "title": "Floodlight",
+      "url": "https://www.producthunt.com/products/floodlight",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797103350,
+      "fetched_at": 1797065838,
+      "summary": "Free, on-device photo and video search",
+      "title_zh": "Floodlight：免费的设备上照片和视频搜索",
+      "summary_zh": "免费的设备上照片和视频搜索"
+    },
     {
       "id": "da85b821db1a",
       "title": "I built a free, zero-dependency EU AI Act scoping worksheet for LLM developers",
@@ -28,22 +70,8 @@
       "ts": 1797098423,
       "fetched_at": 1797099890,
       "summary": "TL;DR: Muse Ember 1.1 delivers 1,048,576-token context on OpenRouter free tier; Flint 1.1 and LFM3-1.7B cap at 262,144 tokens. LFM3-1.7B lis",
-      "summary_zh": "TL;DR：Muse Ember 1.1 在 OpenRouter 免费套餐上提供 1,048,576 个代币上下文； Flint 1.1 和 LFM3-1.7B 上限为 262,144 个代币。 LFM3-1.7B Lis",
-      "title_zh": "OpenRouter 免费套餐：Muse Ember 1.1、Flint 1.1、LFM3-1.7B 基准测试"
-    },
-    {
-      "id": "2306669c6ae3",
-      "title": "Floodlight",
-      "url": "https://www.producthunt.com/products/floodlight",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797097745,
-      "fetched_at": 1797065838,
-      "summary": "Free, on-device photo and video search",
-      "title_zh": "Floodlight：免费的设备上照片和视频搜索",
-      "summary_zh": "免费的设备上照片和视频搜索"
+      "title_zh": "OpenRouter 免费套餐：Muse Ember 1.1、Flint 1.1、LFM3-1.7B 基准测试",
+      "summary_zh": "TL;DR：Muse Ember 1.1 在 OpenRouter 免费套餐上提供 1,048,576 个代币上下文； Flint 1.1 和 LFM3-1.7B 上限为 262,144 个代币。 LFM3-1.7B Lis"
     },
     {
       "id": "c2dcf2279e47",
@@ -306,34 +334,6 @@
       "summary": "If you've ever looked for freelance work on r/forhire or r/hiring, you know the problem. Most posts aren't jobs. It's people advertising the",
       "summary_zh": "如果您曾经在 r/forhire 或 r/hiring 上寻找自由职业，您就会知道这个问题。大多数职位不是工作。是人家打广告的",
       "title_zh": "Reddit 工作子版块上只有 43% 的帖子正在招聘。我用法学硕士过滤掉剩下的"
-    },
-    {
-      "id": "5247cee48548",
-      "title": "Natbox 256 MB trial review: a capable NAT node, limited from China by latency",
-      "url": "https://dev.to/l62a/no-visa-no-mastercard-still-hunting-for-a-free-vps-i-can-actually-use-as-a-node-my-natbox-story-2jeo",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797072595,
-      "fetched_at": 1797074916,
-      "summary": "Written for the natbox contest (entries 1–15 December 2026; the ten best entries win a Box for a year, and every accepted entry gets a free",
-      "title_zh": "没有 Visa，没有万事达卡，仍在寻找一个免费的 VPS，我实际上可以将其用作节点 - 我的 natbox 故事",
-      "summary_zh": "为 natbox 竞赛撰写（参赛作品于 2026 年 12 月 1 日至 15 日期间；前十名最佳参赛作品将赢得一年的 Box，每个被接受的参赛作品都将获得免费的"
-    },
-    {
-      "id": "b549a6a98dc1",
-      "title": "GLM 5.3 Flash free and paid access: model IDs, rate limits, and API formats",
-      "url": "https://dev.to/mamadou_hurbourg_797b27d3/glm-53-flash-free-and-paid-access-model-ids-rate-limits-and-api-formats-5ai7",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797071674,
-      "fetched_at": 1797074916,
-      "summary": "BeatAPI lists two model IDs for the same Z.ai model. Paid access uses glm-5.3-flash . A limited-time free option uses glm-5.3-flash-free . T",
-      "summary_zh": "BeatAPI 列出了同一 Z.ai 模型的两个模型 ID。付费访问使用 glm-5.3-flash 。限时免费选项使用 glm-5.3-flash-free 。时间",
-      "title_zh": "GLM 5.3 Flash 免费和付费访问：模型 ID、速率限制和 API 格式"
     },
     {
       "id": "1dad12d74461",
