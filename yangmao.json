@@ -1,8 +1,105 @@
 {
-  "version": 79,
-  "updatedAt": "2026-12-13T04:50:17+08:00",
-  "fingerprint": "98c3784d21577a15b731be38b296348c92912a75784dba0c358eb24e9b1b19fe",
+  "version": 80,
+  "updatedAt": "2026-12-13T05:53:40+08:00",
+  "fingerprint": "fd511c86cd07a330acde6d600e71f55949cf9fcf9f7cf1a229f31ac93dac1d01",
   "items": [
+    {
+      "id": "2e3f453268ff",
+      "title": "Stop Paying for TeamViewer & Loom: 4 Free Open-Source Desktop Tools (RustDesk, OBS, ShareX, ScreenToGif)",
+      "url": "https://dev.to/aa8601213213/stop-paying-for-teamviewer-loom-4-free-open-source-desktop-tools-rustdesk-obs-sharex-1b13",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797110155,
+      "fetched_at": 1797112371,
+      "summary": "Subscription creep hits desktop utilities harder than almost any other category. You try to help a family member over TeamViewer and get hit",
+      "summary_zh": "订阅蔓延对桌面实用程序的打击比几乎任何其他类别都严重。您尝试通过 TeamViewer 帮助家庭成员并遭到打击",
+      "title_zh": "停止支付 TeamViewer 和 Loom：4 个免费开源桌面工具（RustDesk、OBS、ShareX、ScreenToGif）"
+    },
+    {
+      "id": "2306669c6ae3",
+      "title": "Floodlight",
+      "url": "https://www.producthunt.com/products/floodlight",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797110147,
+      "fetched_at": 1797065838,
+      "summary": "Free, on-device photo and video search",
+      "title_zh": "Floodlight：免费的设备上照片和视频搜索",
+      "summary_zh": "免费的设备上照片和视频搜索"
+    },
+    {
+      "id": "b2fd04d892d6",
+      "title": "A free 49-lesson investing course with practice trading",
+      "url": "https://learn-investing-free.netlify.app",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797109952,
+      "fetched_at": 1797112371,
+      "summary": "",
+      "title_zh": "包含 49 课时的免费投资课程和练习交易"
+    },
+    {
+      "id": "3dabefd0e9ff",
+      "title": "Send 10GB Files Free With Zero Compression: LocalSend vs PairDrop vs Wormhole (2026)",
+      "url": "https://dev.to/aa8601213213/send-10gb-files-free-with-zero-compression-localsend-vs-pairdrop-vs-wormhole-2026-5dac",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797109800,
+      "fetched_at": 1797112371,
+      "summary": "Moving a large file between devices should be a solved problem in 2026—yet most people still get stuck in one of three annoying loops: Sendi",
+      "summary_zh": "在设备之间移动大文件应该是 2026 年解决的问题，但大多数人仍然陷入三个恼人的循环之一： Sendi",
+      "title_zh": "零压缩免费发送 10GB 文件：LocalSend、PairDrop 与 Wormhole (2026)"
+    },
+    {
+      "id": "c3024c06ae1c",
+      "title": "Stop Paying $19.99/mo for Adobe Acrobat: 3 Free Offline PDF Tools Compared (2026)",
+      "url": "https://dev.to/aa8601213213/stop-paying-1999mo-for-adobe-acrobat-3-free-offline-pdf-tools-compared-2026-27b0",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797109620,
+      "fetched_at": 1797112371,
+      "summary": "Paying $19.99 a month—nearly $240 a year—just to merge invoices, redact a contract, or compress a slide deck is one of the most absurd subsc",
+      "summary_zh": "每月支付 19.99 美元（每年近 240 美元）只是为了合并发票、编辑合同或压缩幻灯片，这是最荒谬的子计划之一",
+      "title_zh": "停止支付 19.99 美元/月的 Adob​​e Acrobat：3 个免费离线 PDF 工具比较 (2026)"
+    },
+    {
+      "id": "d468a7a271ea",
+      "title": "PostgreSQL backup tool Databasus release 3.79.0: mandatory WAL retention limit, file and SQLite backups",
+      "url": "https://dev.to/rostislav_dugin/postgresql-backup-tool-databasus-release-3790-mandatory-wal-retention-limit-file-and-sqlite-4572",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797109613,
+      "fetched_at": 1797112371,
+      "summary": "A quick recap for those new to the project. Databasus is a free, open source and self-hosted PostgreSQL backup tool with restore verificatio",
+      "summary_zh": "对于刚接触该项目的人来说，快速回顾一下。 Databasus 是一款免费、开源、自托管的 PostgreSQL 备份工具，具有恢复验证功能",
+      "title_zh": "PostgreSQL备份工具Databasus发布3.79.0：强制WAL保留限制、文件和SQLite备份"
+    },
+    {
+      "id": "7775f23256b5",
+      "title": "22 GB free, and the gate still said no: three limits, and only the quiet ones bite",
+      "url": "https://dev.to/ilya_mozerov_867dbdd91feb/22-gb-free-and-the-gate-still-said-no-three-limits-and-only-the-quiet-ones-bite-38cf",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797109453,
+      "fetched_at": 1797112371,
+      "summary": "A gate that decides whether another large model may load has three limits. One is about how much memory is free. The other two are about pre",
+      "summary_zh": "决定是否可以加载另一个大型模型的门具有三个限制。一是关于有多少内存是可用的。另外两个是关于预",
+      "title_zh": "22 GB 免费，但大门仍然拒绝：三个限制，只有安静的人才会咬人"
+    },
     {
       "id": "f3c94cceb5a1",
       "title": "Better subtitles in Kodi and Stremio with one free API key",
@@ -14,8 +111,8 @@
       "ts": 1797108387,
       "fetched_at": 1797108538,
       "summary": "Disclosure: I build Wyzie Subs, the service behind both add-ons below. A free key works; the paid parts are marked. If a Kodi or Stremio sub",
-      "summary_zh": "披露：我构建了 Wyzie Subs，这是下面两个附加组件背后的服务。免费钥匙即可使用；付费部分已标记。如果 Kodi 或 Stremio 子系统",
-      "title_zh": "使用一个免费 API 密钥在 Kodi 和 Stremio 中提供更好的字幕"
+      "title_zh": "使用一个免费 API 密钥在 Kodi 和 Stremio 中提供更好的字幕",
+      "summary_zh": "披露：我构建了 Wyzie Subs，这是下面两个附加组件背后的服务。免费钥匙即可使用；付费部分已标记。如果 Kodi 或 Stremio 子系统"
     },
     {
       "id": "1f8bb3cd68da",
@@ -85,20 +182,6 @@
       "summary": "You’ve probably seen the viral claim making the rounds: \"China released the world's first open-source Quantum Operating System, and anyone c",
       "summary_zh": "您可能已经看到了病毒式传播的说法：“中国发布了世界上第一个开源量子操作系统，任何人都可以使用它。”",
       "title_zh": "中国的“免费下载”量子操作系统（Origin Pilot）：它实际上是做什么的"
-    },
-    {
-      "id": "2306669c6ae3",
-      "title": "Floodlight",
-      "url": "https://www.producthunt.com/products/floodlight",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797103350,
-      "fetched_at": 1797065838,
-      "summary": "Free, on-device photo and video search",
-      "title_zh": "Floodlight：免费的设备上照片和视频搜索",
-      "summary_zh": "免费的设备上照片和视频搜索"
     },
     {
       "id": "da85b821db1a",
@@ -171,20 +254,6 @@
       "title_zh": "Muse邀请码5534M5：获得10亿免费代币（以及如何及时兑换）"
     },
     {
-      "id": "99c8e038c8c2",
-      "title": "7,949 Lines of Verified AI & ESP32 Robotics Code (Free on Kindle Dec 12–16)",
-      "url": "https://dev.to/nikhil_soni_4646fa6b4172b/7949-lines-of-verified-ai-esp32-robotics-code-free-on-kindle-dec-12-16-4alf",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797090104,
-      "fetched_at": 1797092016,
-      "summary": "I just made the Kindle edition of Master AI, Robotics & Frontier Systems Omnibus free for 5 days ( December 12–16, 2026 ). Instead of abstra",
-      "title_zh": "7,949 行经过验证的 AI 和 ESP32 机器人代码（Kindle 12 月 12 日至 16 日免费）",
-      "summary_zh": "我刚刚将 Master AI、Robotics & Frontier Systems Omnibus 的 Kindle 版免费提供 5 天（2026 年 12 月 12 日至 16 日）。而不是abstra"
-    },
-    {
       "id": "8fdcf45b5bc0",
       "title": "免费服务清单更新：Removed Replit because it is no longer free",
       "url": "https://github.com/ripienaar/free-for-dev/commit/6c45615a95268fb026126b2257bb8b200975835a",
@@ -210,20 +279,6 @@
       "fetched_at": 1797087770,
       "summary": "最近发现一个叫 CADCraft 的开源 CAD 项目，定位是免费的 AutoCAD 风格 2D 绘图工具。 它使用 Rust 开发，支持 Windows、macOS、Linux 和浏览器在线运行，不需要安装软件就能开始绘图。 主要功能包括： 2D 绘图： 支持 LINE、CIR",
       "summary_zh": "最近发现一个叫 CADCraft 的开源 CAD 项目，定位是免费的 AutoCAD 风格 2D 绘图工具。 它使用 Rust 开发，支持 Windows、macOS、Linux 和浏览器在线运行，不需要安装软件就能开始绘图。 主要功能包括： 2D 绘图： 支持 LINE、CIR"
-    },
-    {
-      "id": "56cfca7a3a8d",
-      "title": "7 Free Mac Apps Reddit Won't Stop Recommending (December 2026)",
-      "url": "https://dev.to/ryee/7-free-mac-apps-reddit-wont-stop-recommending-december-2026-16k8",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797085559,
-      "fetched_at": 1797087770,
-      "summary": "There is a running joke on r/macapps. Someone posts a new utility, and the top comment says \"Vorssaint already does that.\" A meme about it p",
-      "summary_zh": "r/macapps 上有一个流行的笑话。有人发布了一个新实用程序，最热门的评论是“Vorssaint 已经这样做了”。一个关于它的模因 p",
-      "title_zh": "Reddit 不断推荐的 7 个免费 Mac 应用（2026 年 12 月）"
     },
     {
       "id": "3f0d45c6c215",
@@ -267,34 +322,6 @@
       "summary_zh": "橙色VPS |我们正在庆祝 12.12！三重奖励、更多转账额度、额外优惠——一举多得！ * 2 个月免费 – 获取分机"
     },
     {
-      "id": "991b324d97a9",
-      "title": "I built a tool that reads Arabic freelance contracts, and the hard part was not the model",
-      "url": "https://dev.to/ahmed_talaat/i-built-a-tool-that-reads-arabic-freelance-contracts-and-the-hard-part-was-not-the-model-34of",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797082115,
-      "fetched_at": 1797083946,
-      "summary": "I don't have paid clients yet. I'm an AI engineer in Egypt, early in my career, and most work I see comes through Egyptian freelance groups:",
-      "summary_zh": "我还没有付费客户。我是埃及的一名人工智能工程师，处于职业生涯的早期，我看到的大多数工作都来自埃及自由职业团体：",
-      "title_zh": "我构建了一个可以读取阿拉伯自由职业合同的工具，最困难的部分不是模型"
-    },
-    {
-      "id": "b7bdf098745d",
-      "title": "Building a Zero-Egress EU E-Invoice Validator (XRechnung, Factur-X, KSeF) & MCP-Ready Apify Actors",
-      "url": "https://dev.to/_0b0737eafd527ea61a128/building-a-zero-egress-eu-e-invoice-validator-xrechnung-factur-x-ksef-mcp-ready-apify-actors-3hi6",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797081895,
-      "fetched_at": 1797083946,
-      "summary": "Small businesses and freelancers across Europe are heading into mandatory B2B e-invoicing: Germany's XRechnung / ZUGFeRD rollout, France's F",
-      "summary_zh": "欧洲各地的小型企业和自由职业者正在转向强制 B2B 电子发票：德国推出 XRechnung / ZUGFeRD，法国推出 F",
-      "title_zh": "构建零出口欧盟电子发票验证器（XRechnung、Factur-X、KSeF）和 MCP 就绪 Apify Actor"
-    },
-    {
       "id": "3d790f083a0e",
       "title": "Apple Store Employees Sign Customers Up for Auto-Renewing Subscription Trials Without Consent",
       "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
@@ -320,20 +347,6 @@
       "fetched_at": 1797083946,
       "summary": "大家好，自荐一下我做了几个月的 **NexusMail**，一款支持 iPhone、iPad 和 Mac 的原生邮箱客户端。目前正在 TestFlight 公测，免费、无广告。也给 Windows 和 Linux 用户准备了 Docker 自托管版本。 起因很简单：我平时用一个",
       "summary_zh": "大家好，自荐一下我做了几个月的 **NexusMail**，一款支持 iPhone、iPad 和 Mac 的原生邮箱客户端。目前正在 TestFlight 公测，免费、无广告。也给 Windows 和 Linux 用户准备了 Docker 自托管版本。 起因很简单：我平时用一个"
-    },
-    {
-      "id": "f245d47625e7",
-      "title": "Self-hosting Traccar: the costs that are not in the README",
-      "url": "https://dev.to/synergyah/self-hosting-traccar-the-costs-that-are-not-in-the-readme-519a",
-      "source": "Dev.to",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797078551,
-      "fetched_at": 1797078737,
-      "summary": "\"Traccar is free\" is the sentence that starts most bad GPS tracking projects. The software is Apache 2.0 and installs in an afternoon; the b",
-      "title_zh": "自托管 Traccar：自述文件中未包含的成本",
-      "summary_zh": "“Traccar 是免费的”是最糟糕的 GPS 跟踪项目的启动语句。软件是Apache 2.0，一个下午就安装好了； b"
     },
     {
       "id": "2481ca12de7b",
@@ -796,19 +809,6 @@
       "fetched_at": 1796992321,
       "summary": "最近自己捣鼓了一个面向跑团 DM、奇幻小说作者和世界观设定爱好者的免费浏览器制图工具 **Civika**：https://civika.io ### 为什么不用生成式 AI 做地图？ 试过用 AI 生图画奇幻地图的朋友应该都有同感： - 地名经常乱码，改一个字就得整张重画； -",
       "summary_zh": "最近自己捣鼓了一个面向跑团 DM、奇幻小说作者和世界观设定爱好者的免费浏览器制图工具 **Civika**： ### 为什么不用生成式 AI 做地图？ 试过用 AI 生图画奇幻地图的朋友应该都有同感： - 地名经常乱码，改一个字就得整张重画； -"
-    },
-    {
-      "id": "4aa9963a0c3d",
-      "title": "WSP MCP Free MCP Plugin for WordPress: Simplifying AI-Powered Website Management",
-      "url": "https://github.com/bilalnaseer/wsp-wordpress-mcp",
-      "source": "Hacker News",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796986365,
-      "fetched_at": 1796986849,
-      "summary": "",
-      "title_zh": "WSP MCP 适用于 WordPress 的免费 MCP 插件：简化 AI 驱动的网站管理"
     },
     {
       "id": "df6da9e416f0",
