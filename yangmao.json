@@ -1,8 +1,90 @@
 {
-  "version": 73,
-  "updatedAt": "2026-12-12T21:59:52+08:00",
-  "fingerprint": "828e4fa65a23325a8b914d2ed0d203ab4c3832f0e3b22d6a2c10bfd2ec984ac0",
+  "version": 74,
+  "updatedAt": "2026-12-12T23:03:23+08:00",
+  "fingerprint": "b0a61b045cf2191f9a7e58759f900410c8e1a53456f1dcaee2a4e1413bfe6a7b",
   "items": [
+    {
+      "id": "2306669c6ae3",
+      "title": "Floodlight",
+      "url": "https://www.producthunt.com/products/floodlight",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797087568,
+      "fetched_at": 1797065838,
+      "summary": "Free, on-device photo and video search",
+      "title_zh": "Floodlight：免费的设备上照片和视频搜索",
+      "summary_zh": "免费的设备上照片和视频搜索"
+    },
+    {
+      "id": "422d1e01a4b8",
+      "title": "分享一个开源的 AutoCAD 风格 CAD 工具，支持浏览器在线使用和 AI Agent 自动化",
+      "url": "https://www.v2ex.com/t/1264192",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797086374,
+      "fetched_at": 1797087770,
+      "summary": "最近发现一个叫 CADCraft 的开源 CAD 项目，定位是免费的 AutoCAD 风格 2D 绘图工具。 它使用 Rust 开发，支持 Windows、macOS、Linux 和浏览器在线运行，不需要安装软件就能开始绘图。 主要功能包括： 2D 绘图： 支持 LINE、CIR",
+      "summary_zh": "最近发现一个叫 CADCraft 的开源 CAD 项目，定位是免费的 AutoCAD 风格 2D 绘图工具。 它使用 Rust 开发，支持 Windows、macOS、Linux 和浏览器在线运行，不需要安装软件就能开始绘图。 主要功能包括： 2D 绘图： 支持 LINE、CIR"
+    },
+    {
+      "id": "56cfca7a3a8d",
+      "title": "7 Free Mac Apps Reddit Won't Stop Recommending (December 2026)",
+      "url": "https://dev.to/ryee/7-free-mac-apps-reddit-wont-stop-recommending-december-2026-16k8",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797085559,
+      "fetched_at": 1797087770,
+      "summary": "There is a running joke on r/macapps. Someone posts a new utility, and the top comment says \"Vorssaint already does that.\" A meme about it p",
+      "summary_zh": "r/macapps 上有一个流行的笑话。有人发布了一个新实用程序，最热门的评论是“Vorssaint 已经这样做了”。一个关于它的模因 p",
+      "title_zh": "Reddit 不断推荐的 7 个免费 Mac 应用（2026 年 12 月）"
+    },
+    {
+      "id": "3f0d45c6c215",
+      "title": "Play Small Magic Game Free Online",
+      "url": "https://www.small-magic-game.com/",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797085207,
+      "fetched_at": 1797087770,
+      "summary": "",
+      "title_zh": "免费在线玩小魔法游戏"
+    },
+    {
+      "id": "0c184d475707",
+      "title": "Show HN: Kado–A free, ad-supported LLM API for consumer app developers",
+      "url": "https://kado.so",
+      "source": "Hacker News",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797085056,
+      "fetched_at": 1797087770,
+      "summary": "Hey HN! Vaishnav here again. We posted Kado here a few months ago when we were building free search. We learned that people who want free se",
+      "summary_zh": "嘿，HN！瓦什纳夫又来了。几个月前，当我们构建免费搜索时，我们在这里发布了 Kado。我们了解到，想要免费服务的人",
+      "title_zh": "Show HN：Kado – 面向消费者应用程序开发人员的免费、支持广告的 LLM API"
+    },
+    {
+      "id": "b7709b5b7caa",
+      "title": "OrangeVPS | Promo VPS 12.12 | Double Transfer Data | 24% OFF | Claim Free Extra 2 Months!",
+      "url": "https://lowendtalk.com/discussion/224951/orangevps-promo-vps-12-12-double-transfer-data-24-off-claim-free-extra-2-months",
+      "source": "LowEndTalk",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797084625,
+      "fetched_at": 1797087770,
+      "summary": "OrangeVPS | We're celebrating 12.12! Three rewards, more transfer quota, and extra savings – all in one promotion! * 2 Months FREE – Get ext",
+      "summary_zh": "橙色VPS |我们正在庆祝 12.12！三重奖励、更多转账额度、额外优惠——一举多得！ * 2 个月免费 – 获取分机",
+      "title_zh": "橙色VPS |促销 VPS 12.12 |双传输数据 | 24% 折扣 |索取免费额外 2 个月！"
+    },
     {
       "id": "991b324d97a9",
       "title": "I built a tool that reads Arabic freelance contracts, and the hard part was not the model",
@@ -30,20 +112,6 @@
       "summary": "Small businesses and freelancers across Europe are heading into mandatory B2B e-invoicing: Germany's XRechnung / ZUGFeRD rollout, France's F",
       "summary_zh": "欧洲各地的小型企业和自由职业者正在转向强制 B2B 电子发票：德国推出 XRechnung / ZUGFeRD，法国推出 F",
       "title_zh": "构建零出口欧盟电子发票验证器（XRechnung、Factur-X、KSeF）和 MCP 就绪 Apify Actor"
-    },
-    {
-      "id": "2306669c6ae3",
-      "title": "Floodlight",
-      "url": "https://www.producthunt.com/products/floodlight",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797081893,
-      "fetched_at": 1797065838,
-      "summary": "Free, on-device photo and video search",
-      "title_zh": "Floodlight：免费的设备上照片和视频搜索",
-      "summary_zh": "免费的设备上照片和视频搜索"
     },
     {
       "id": "3d790f083a0e",
@@ -292,20 +360,6 @@
       "fetched_at": 1797065838,
       "summary": "这个和我以前开源的翻译插件不一样，这个是用于后端的，以前那个翻译插件是前端翻译。 插件本来是属于启灵商业生态的插件，因为最近在调整，所以这个插件也转为 github 开源的了。 插件内置了基础的多语言 URL 路由重写规则（默认涵盖了 zh、en、jp、fr、de、es、ko、r",
       "summary_zh": "这个和我以前开源的翻译插件不一样，这个是用于后端的，以前那个翻译插件是前端翻译。 插件本来是属于启灵商业生态的插件，因为最近在调整，所以这个插件也转为 github 开源的了。 插件内置了基础的多语言 URL 路由重写规则（默认涵盖了 zh、en、jp、fr、de、es、ko、r"
-    },
-    {
-      "id": "d713e4de3d66",
-      "title": "Gemini 3.8 Flash Doubles in 20 Days (Jan 1, 2027): Real Cost Math Across 12 LLM APIs, Prompt Caching & GPU Breakeven",
-      "url": "https://dev.to/addictor_dev/gemini-38-flash-doubles-in-20-days-jan-1-2027-real-cost-math-across-12-llm-apis-prompt-1h7j",
-      "source": "Dev.to",
-      "category": "GPU算力",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797061835,
-      "fetched_at": 1797065838,
-      "summary": "In 20 days (January 1, 2027), Google's promotional pricing on Gemini 3.8 Flash ( $0.75 / 1M input, $3.75 / 1M output) standardizes to $1.50",
-      "summary_zh": "20 天后（2027 年 1 月 1 日），Google 对 Gemini 3.8 Flash 的促销价格（0.75 美元/100 万输入，3.75 美元/100 万输出）标准化为 1.50 美元",
-      "title_zh": "Gemini 3.8 Flash 在 20 天内翻倍（2027 年 1 月 1 日）：跨 12 个 LLM API 的实际成本数学、即时缓存和 GPU 盈亏平衡"
     },
     {
       "id": "007bb2d2009b",
@@ -743,32 +797,6 @@
       "summary_zh": "用于生成未经审查的图像和视频的人工智能工具！免费获取 - https://top-nsfw-ai.pages.dev/"
     },
     {
-      "id": "5db836668b9c",
-      "title": "Show HN: Free social API for YouTube, TikTok and Reddit",
-      "url": "https://monid.ai/lp/free-social-api",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796982016,
-      "fetched_at": 1796986849,
-      "summary": "",
-      "title_zh": "Show HN：适用于 YouTube、TikTok 和 Reddit 的免费社交 API"
-    },
-    {
-      "id": "635a23f7de44",
-      "title": "Show HN: I turned 350 pet import routes into a free, daily-updated dataset",
-      "url": "https://github.com/petimportguide/pet-import-guide-data",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796978796,
-      "fetched_at": 1796980725,
-      "summary": "",
-      "title_zh": "Show HN：我将 350 条宠物进口路线转化为每日更新的免费数据集"
-    },
-    {
       "id": "858847341e84",
       "title": "[开源] 做了个免费、零修改 Antigravity 的实时看额度 macOS 应用，求个 Star",
       "url": "https://www.v2ex.com/t/1263933",
@@ -1123,19 +1151,6 @@
       "summary": "Hey LET, Liam from Trivox here. We run our own network (AS216078) in Amsterdam, NorthC and Databarn, since 2023. First offer on here, so kee",
       "title_zh": "Trivox | AMS AS216078 | 10G Dedis €159.99/月 | KVM €24.99/年 |免费经销商 API | 3x VPS 赠品",
       "summary_zh": "嘿，请让，这里是来自 Trivox 的 Liam。自 2023 年起，我们在阿姆斯特丹、NorthC 和 Databarn 运行我们自己的网络 (AS216078)。这里是第一个报价，所以请关注"
-    },
-    {
-      "id": "d5a9efbd1309",
-      "title": "这个月才 10 号用了 4 张重置卡了，额度还是不够用。Tibo 赶紧重置吧。",
-      "url": "https://www.v2ex.com/t/1263603",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796882258,
-      "fetched_at": 1796948913,
-      "summary": "A➗真的牛逼，免费账号 on hold, 申请人工 review 直接封号。",
-      "summary_zh": "A➗真的牛逼，免费账号 on hold, 申请人工 review 直接封号。"
     },
     {
       "id": "8f1d34d837c7",
