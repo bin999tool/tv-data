@@ -1,8 +1,50 @@
 {
-  "version": 66,
-  "updatedAt": "2026-12-12T12:14:47+08:00",
-  "fingerprint": "271cea081e555848b2241c8a5a5ceae03635cde7e2625d30f1abbe2461d30b60",
+  "version": 67,
+  "updatedAt": "2026-12-12T13:54:02+08:00",
+  "fingerprint": "72d3b431145a44c47ba687c84b253c606000b83a64b5479933d6cfe2685e4170",
   "items": [
+    {
+      "id": "4a16a0670310",
+      "title": "Practise for an Oral Exam with Free Voice AI: A 5-Day Speaking Plan",
+      "url": "https://dev.to/techaiguide/practise-for-an-oral-exam-with-free-voice-ai-a-5-day-speaking-plan-4hde",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797053745,
+      "fetched_at": 1797054798,
+      "summary": "Reading your notes quietly feels like studying. But an oral exam tests something else: explaining an idea out loud, in order, while someone",
+      "summary_zh": "安静地阅读你的笔记就像学习一样。但是口语考试测试的是其他东西：按顺序大声解释一个想法，而某人",
+      "title_zh": "使用免费语音 AI 练习口语考试：5 天口语计划"
+    },
+    {
+      "id": "007bb2d2009b",
+      "title": "camelRun by camelAI",
+      "url": "https://www.producthunt.com/products/camelai",
+      "source": "Product Hunt",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797051272,
+      "fetched_at": 1796893639,
+      "summary": "Spin up reliable AI agents fast. Any model. $0 when idle.",
+      "title_zh": "camelRun by camelAI：快速启动可靠的人工智能代理。任何型号。闲置时 0 美元。",
+      "summary_zh": "快速启动可靠的人工智能代理。任何型号。闲置时 0 美元。"
+    },
+    {
+      "id": "b7e98b59aa72",
+      "title": "Perplexity Decider Lands on NVIDIA NIM: Free Hosted v1.3, Self-Hosted v1.2",
+      "url": "https://dev.to/paullovelace/perplexity-decider-lands-on-nvidia-nim-free-hosted-v13-self-hosted-v12-1h5e",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797049984,
+      "fetched_at": 1797054798,
+      "summary": "NVIDIA announced on December 12, 2026 that Perplexity's first model on NVIDIA NIM is here, and it is not another chatbot. pplx-decider is a",
+      "summary_zh": "NVIDIA 于 2026 年 12 月 12 日宣布，Perplexity 在 NVIDIA NIM 上的第一个模型已经到来，而且它不是另一个聊天机器人。 pplx 决策者是",
+      "title_zh": "Perplexity Decider 登陆 NVIDIA NIM：免费托管 v1.3、自托管 v1.2"
+    },
     {
       "id": "a1ac7144c975",
       "title": "腾讯云的xyz域名抢的好快",
@@ -55,8 +97,8 @@
       "ts": 1797048021,
       "fetched_at": 1797048826,
       "summary": "I wanted a no-signup calendar printer that gets holidays right and exports to editable files. It has monthly, yearly and weekly layouts, 12",
-      "summary_zh": "我想要一台无需注册的日历打印机，它可以正确处理假期并导出到可编辑的文件。它有每月、每年和每周的布局，12",
-      "title_zh": "Show HN：Aiocalendar – 免费打印假期日历（PDF、Word、Excel）"
+      "title_zh": "Show HN：Aiocalendar – 免费打印假期日历（PDF、Word、Excel）",
+      "summary_zh": "我想要一台无需注册的日历打印机，它可以正确处理假期并导出到可编辑的文件。它有每月、每年和每周的布局，12"
     },
     {
       "id": "e619843af168",
@@ -83,8 +125,8 @@
       "ts": 1797046437,
       "fetched_at": 1797048826,
       "summary": "Self-hosting software for free doesn't remove the vulnerabilities in it; it just moves who has to fix them from the vendor to you. What n8n'",
-      "summary_zh": "免费的自托管软件并不能消除其中的漏洞；它只是将必须修复它们的人从供应商转移到您身上。什么n8n'",
-      "title_zh": "自托管 n8n 和无人应用的补丁"
+      "title_zh": "自托管 n8n 和无人应用的补丁",
+      "summary_zh": "免费的自托管软件并不能消除其中的漏洞；它只是将必须修复它们的人从供应商转移到您身上。什么n8n'"
     },
     {
       "id": "54dace0d845a",
@@ -97,8 +139,8 @@
       "ts": 1797046391,
       "fetched_at": 1797048826,
       "summary": "Chatwoot handles live chat, email and social messages in one inbox, the same job Zendesk or Intercom do, without the per-agent monthly fee,",
-      "summary_zh": "Chatwoot 在一个收件箱中处理实时聊天、电子邮件和社交消息，与 Zendesk 或 Intercom 所做的工作相同，但无需按座席支付月费，",
-      "title_zh": "自托管 Chatwoot 作为免费 Zendesk 替代方案：它实际需要什么"
+      "title_zh": "自托管 Chatwoot 作为免费 Zendesk 替代方案：它实际需要什么",
+      "summary_zh": "Chatwoot 在一个收件箱中处理实时聊天、电子邮件和社交消息，与 Zendesk 或 Intercom 所做的工作相同，但无需按座席支付月费，"
     },
     {
       "id": "1d43a13ac348",
@@ -206,19 +248,6 @@
       "fetched_at": 1797036433,
       "summary": "怎么没有显示始终免费的",
       "summary_zh": "怎么没有显示始终免费的"
-    },
-    {
-      "id": "2a8468165010",
-      "title": "ChatGPT 6.3 Astra 发布了！曾经的天才少年回归了！",
-      "url": "https://www.v2ex.com/t/1264047",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "",
-      "expiry": "",
-      "ts": 1797034937,
-      "fetched_at": 1797036433,
-      "summary": "GPT6.3 Astra 模型发布了，比预期的晚了一天，但是，在 X 上好多博主都在反馈，这次真的可以。直接眩晕瘫坐，原地起飞！ https://i.imgur.com/RTymoNJ.jpeg 为了让大家体验 S6.3 模型，额度翻了 3 倍。 https://i.imgur.",
-      "summary_zh": "GPT6.3 Astra 模型发布了，比预期的晚了一天，但是，在 X 上好多博主都在反馈，这次真的可以。直接眩晕瘫坐，原地起飞！ 为了让大家体验 S6.3 模型，额度翻了 3 倍。"
     },
     {
       "id": "da7faded9159",
@@ -368,20 +397,6 @@
       "summary": "Hi everyone, I'm looking for a VPS in Turkey. If you have any available offers, please feel free to share them here or send me a PM. Thanks!",
       "title_zh": "寻找土耳其的VPS",
       "summary_zh": "大家好，我正在土耳其寻找 VPS。如果您有任何可用的优惠，请随时在这里分享或给我发私信。谢谢！"
-    },
-    {
-      "id": "a08384830f3d",
-      "title": "Apple's free on-device model as a Strands agent backend: CLI, Python and Rust",
-      "url": "https://dev.to/aws-heroes/apples-free-on-device-model-as-a-strands-agent-backend-cli-python-and-rust-19i3",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797020612,
-      "fetched_at": 1797024519,
-      "summary": "macOS 27 ships fm serve , a local server for Apple's on-device model. It speaks the Chat Completions API with tool calls, with no API key an",
-      "summary_zh": "macOS 27 附带了 fmserve ，这是 Apple 设备上模型的本地服务器。它通过工具调用来使用聊天完成 API，无需 API 密钥",
-      "title_zh": "Apple 的免费设备模型作为 Strands 代理后端：CLI、Python 和 Rust"
     },
     {
       "id": "aecceae25797",
@@ -555,20 +570,6 @@
       "summary_zh": "- **简体中文主站（星入幻境）** [ - **英文主站（XEROSH）** ["
     },
     {
-      "id": "4cee10124419",
-      "title": "CosyVoice 3: Clone a Voice in 9 Languages for Free — Open-Source Guide",
-      "url": "https://dev.to/haroonch_rashid_72f1d7e31/cosyvoice-3-clone-a-voice-in-9-languages-for-free-open-source-guide-4bbl",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797003391,
-      "fetched_at": 1797004713,
-      "summary": "CosyVoice 3 is a free, open-source voice cloning and text-to-speech model from Alibaba's FunAudioLLM team. It clones a voice in 9 languages",
-      "summary_zh": "CosyVoice 3是来自阿里巴巴FunAudioLLM团队的免费开源语音克隆和文本转语音模型。它克隆了 9 种语言的声音",
-      "title_zh": "CosyVoice 3：免费克隆 9 种语言的声音 — 开源指南"
-    },
-    {
       "id": "66f2daef15d0",
       "title": "Patched – free, open-source Mac app updater, Homebrew, Sparkle, Electron",
       "url": "https://patched.im/",
@@ -632,20 +633,6 @@
       "fetched_at": 1796992321,
       "summary": "最近自己捣鼓了一个面向跑团 DM、奇幻小说作者和世界观设定爱好者的免费浏览器制图工具 **Civika**：https://civika.io ### 为什么不用生成式 AI 做地图？ 试过用 AI 生图画奇幻地图的朋友应该都有同感： - 地名经常乱码，改一个字就得整张重画； -",
       "summary_zh": "最近自己捣鼓了一个面向跑团 DM、奇幻小说作者和世界观设定爱好者的免费浏览器制图工具 **Civika**： ### 为什么不用生成式 AI 做地图？ 试过用 AI 生图画奇幻地图的朋友应该都有同感： - 地名经常乱码，改一个字就得整张重画； -"
-    },
-    {
-      "id": "007bb2d2009b",
-      "title": "camelRun by camelAI",
-      "url": "https://www.producthunt.com/products/camelai",
-      "source": "Product Hunt",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796988300,
-      "fetched_at": 1796893639,
-      "summary": "Spin up reliable AI agents fast. Any model. $0 when idle.",
-      "title_zh": "camelRun by camelAI：快速启动可靠的人工智能代理。任何型号。闲置时 0 美元。",
-      "summary_zh": "快速启动可靠的人工智能代理。任何型号。闲置时 0 美元。"
     },
     {
       "id": "4aa9963a0c3d",
@@ -1056,20 +1043,6 @@
       "summary_zh": "很多人应该都跟我一样，读英文材料的时候，一个词查过好几次，换个地方再碰到，还是得查。 后来发现是查完就把窗口关了。这个词在哪句话里遇到的、当时怎么理解的，什么都没留下。也用了很多背单词的 APP，最后发现该忘的还是忘。 收集生词到自己的生词本可能是不少人的选择，但收集到生词本这个"
     },
     {
-      "id": "4f78edac0d2a",
-      "title": "jhonwalter119/ai-generaror：Best AI Generating Free Video and Images! Get For Free - https://tinyurl.com/best-free-ai-gen",
-      "url": "https://github.com/jhonwalter119/ai-generaror",
-      "source": "GitHub",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796891244,
-      "fetched_at": 1796948913,
-      "summary": "Best AI Generating Free Video and Images! Get For Free - https://tinyurl.com/best-free-ai-generator",
-      "title_zh": "jhonwalter119/ai-generaror：最佳AI免费生成视频和图片，免费获取",
-      "summary_zh": "最佳AI免费生成视频和图片，免费获取（链接见原帖）。"
-    },
-    {
       "id": "f2a9f7b5781c",
       "title": "Trivox | AMS AS216078 | 10G Dedis €159.99/mo | KVM €24.99/yr | Free Reseller API | 3x VPS Giveaway",
       "url": "https://lowendtalk.com/discussion/224815/trivox-ams-as216078-10g-dedis-159-99-mo-kvm-24-99-yr-free-reseller-api-3x-vps-giveaway",
@@ -1135,6 +1108,19 @@
       "fetched_at": 1796948913,
       "summary": "好像更好看了，实际用下来还行，点进去就放歌，没给我要会员，也没有一点广告（个人页面有会员提示横幅） 应用宝: https://sj.qq.com/appdetail/com.tencent.freemusic [![https://cdn.life/img/qq-music-li",
       "summary_zh": "好像更好看了，实际用下来还行，点进去就放歌，没给我要会员，也没有一点广告（个人页面有会员提示横幅） 应用宝: ["
+    },
+    {
+      "id": "dbb063ae73b5",
+      "title": "115 网盘现在可以领免费空间（非推广）",
+      "url": "https://www.v2ex.com/t/1263525",
+      "source": "V2EX",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796868882,
+      "fetched_at": 1797054798,
+      "summary": "每注册一年=5tb 空间 是个限时活动，登录以后就能看见 https://115.com/storage/endorse",
+      "summary_zh": "每注册一年=5tb 空间 是个限时活动，登录以后就能看见"
     },
     {
       "id": "647431107858",
@@ -1232,6 +1218,20 @@
       "summary": "Agent skill for free-LLM operations — ① Monthly survey catches new free models, tier changes & shutdowns from primary sources · ② Pinned usa",
       "title_zh": "tadshino/free-model-rotation-skill-for-ai-agents：免费法学硕士业务的代理技能 — ① 每月调查从主要来源捕获新的免费模型、等级变更和关闭 · ② 固定美国",
       "summary_zh": "免费法学硕士业务的代理技能 — ① 每月调查从主要来源捕获新的免费模型、等级变更和关闭 · ② 固定美国"
+    },
+    {
+      "id": "d4fd3bd82e8f",
+      "title": "zeroLR/colab-llm-playground：Colab CLI open-source LLM playground scripts, Google Drive symlink-free model cache, researc",
+      "url": "https://github.com/zeroLR/colab-llm-playground",
+      "source": "GitHub",
+      "category": "GPU算力",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796525386,
+      "fetched_at": 1797054798,
+      "summary": "Colab CLI open-source LLM playground scripts, Google Drive symlink-free model cache, research report, and Antigravity Colab GPU Monitor plug",
+      "title_zh": "zeroLR/colab-llm-playground：Colab CLI 开源 LLM 游乐场脚本、Google Drive 无符号链接模型缓存、研究报告和 Antigravity Colab GPU 监视器插件",
+      "summary_zh": "Colab CLI 开源 LLM 游乐场脚本、Google Drive 无符号链接模型缓存、研究报告和 Antigravity Colab GPU 监视器插件"
     }
   ],
   "held": []
