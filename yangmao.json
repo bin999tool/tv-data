@@ -1,8 +1,36 @@
 {
-  "version": 81,
-  "updatedAt": "2026-12-13T06:56:51+08:00",
-  "fingerprint": "4ddb3bbf8e857532187206b2617ca33a210a942821abb9ffc2dff9f421448ea0",
+  "version": 82,
+  "updatedAt": "2026-12-13T07:58:02+08:00",
+  "fingerprint": "dde6a4dba7ed6a6fe2ca07aa05fda77318c2d1b973ffe3f63332783d3a5963bd",
   "items": [
+    {
+      "id": "2b1fdfa814aa",
+      "title": "Automating Print-on-Demand Supplier Price & Margin Checks with a Free OpenAPI & 31-Tool Remote MCP Server",
+      "url": "https://dev.to/bestprintondemand/automating-print-on-demand-supplier-price-margin-checks-with-a-free-openapi-31-tool-remote-mcp-4443",
+      "source": "Dev.to",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797118680,
+      "fetched_at": 1797119829,
+      "summary": "Building a profitable Etsy, Shopify, or TikTok Shop print-on-demand catalog in 2027 requires checking delivered costs (base blank + print +",
+      "summary_zh": "在 2027 年构建盈利的 Etsy、Shopify 或 TikTok Shop 按需打印目录需要检查交付成本（基本空白 + 打印 +",
+      "title_zh": "使用免费的 OpenAPI 和 31 工具远程 MCP 服务器自动执行按需打印供应商价格和利润检查"
+    },
+    {
+      "id": "1e63b718e21e",
+      "title": "Cheap or free HTTP/Socks proxy with US IP",
+      "url": "https://lowendtalk.com/discussion/224964/cheap-or-free-http-socks-proxy-with-us-ip",
+      "source": "LowEndTalk",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797116359,
+      "fetched_at": 1797119829,
+      "summary": "I need a cheap or free US proxy for streaming. It just needs to be a US IP (I use a VPS for it which is really low end) but I really want to",
+      "summary_zh": "我需要一个便宜或免费的美国流媒体代理。它只需要是一个美国 IP（我使用的是 VPS，这确实是低端的），但我真的很想要",
+      "title_zh": "具有美国 IP 的廉价或免费 HTTP/Socks 代理"
+    },
     {
       "id": "2306669c6ae3",
       "title": "Floodlight",
@@ -28,8 +56,8 @@
       "ts": 1797112417,
       "fetched_at": 1797116167,
       "summary": "I built a free browser card game with the same 90 cards and two-player setup as Splendor, and trained its AI opponent purely by self-play. T",
-      "summary_zh": "我制作了一款免费的浏览器卡牌游戏，与 Splendor 相同，有 90 张卡牌和两人设置，并纯粹通过自我对弈来训练它的 AI 对手。时间",
-      "title_zh": "我用 PPO 自玩训练了 Splendor 风格的棋盘游戏 AI。它学会了忽视贵族。"
+      "title_zh": "我用 PPO 自玩训练了 Splendor 风格的棋盘游戏 AI。它学会了忽视贵族。",
+      "summary_zh": "我制作了一款免费的浏览器卡牌游戏，与 Splendor 相同，有 90 张卡牌和两人设置，并纯粹通过自我对弈来训练它的 AI 对手。时间"
     },
     {
       "id": "2e3f453268ff",
@@ -240,20 +268,6 @@
       "title_zh": "AI FDE 之路 #48：分块基础知识"
     },
     {
-      "id": "8172331ab8c8",
-      "title": "The path to AI FDE #47: Loading and parsing documents",
-      "url": "https://dev.to/dhanushkumarsivaji/the-path-to-ai-fde-47-loading-and-parsing-documents-4i82",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797095531,
-      "fetched_at": 1797096510,
-      "summary": "Originally published on my newsletter, The Path to AI FDE. Subscribe free to get each issue by email. RAG answers from the text you feed it",
-      "summary_zh": "最初发表在我的时事通讯《AI FDE 之路》上。免费订阅，通过电子邮件获取每一期。 RAG 根据您提供的文本给出答案",
-      "title_zh": "AI FDE 之路 #47：加载和解析文档"
-    },
-    {
       "id": "8fdcf45b5bc0",
       "title": "免费服务清单更新：Removed Replit because it is no longer free",
       "url": "https://github.com/ripienaar/free-for-dev/commit/6c45615a95268fb026126b2257bb8b200975835a",
@@ -320,6 +334,20 @@
       "summary": "OrangeVPS | We're celebrating 12.12! Three rewards, more transfer quota, and extra savings – all in one promotion! * 2 Months FREE – Get ext",
       "title_zh": "橙色VPS |促销 VPS 12.12 |双传输数据 | 24% 折扣 |索取免费额外 2 个月！",
       "summary_zh": "橙色VPS |我们正在庆祝 12.12！三重奖励、更多转账额度、额外优惠——一举多得！ * 2 个月免费 – 获取分机"
+    },
+    {
+      "id": "57930e49e298",
+      "title": "kmkarakaya/qwen-subagent-for-claude：Let a local, free model (Qwen Code) write real code in your repo while Claude plans ",
+      "url": "https://github.com/kmkarakaya/qwen-subagent-for-claude",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797083339,
+      "fetched_at": 1797119829,
+      "summary": "Let a local, free model (Qwen Code) write real code in your repo while Claude plans each task and checks the result",
+      "title_zh": "kmkarakaya/qwen-subagent-for-claude：让本地免费模型（Qwen Code）在您的存储库中编写真实代码，而 Claude 计划每个任务并检查结果",
+      "summary_zh": "让本地免费模型（Qwen Code）在您的存储库中编写真实代码，而 Claude 计划每个任务并检查结果"
     },
     {
       "id": "3d790f083a0e",
@@ -1056,20 +1084,6 @@
       "summary": "Netflix Premium is Netflix's top-tier subscription plan that provides ad-free streaming in Ultra HD (4K) with HDR and spatial audio across u",
       "title_zh": "Cyclopsdrocairn/netflix-premium：Netflix Premium 是 Netflix 的顶级订阅计划，提供无广告的超高清 (4K) 流媒体服务，支持 HDR 和空间音频。",
       "summary_zh": "Netflix Premium 是 Netflix 的顶级订阅计划，提供无广告的超高清 (4K) 流媒体服务，支持 HDR 和空间音频。"
-    },
-    {
-      "id": "a315435e8aa8",
-      "title": "Ultimateplusoul/vegas-pro-free-2026：Vegas Pro Free 2026 refers to unauthorized patched installers, keygens, and pre-acti",
-      "url": "https://github.com/Ultimateplusoul/vegas-pro-free-2026",
-      "source": "GitHub",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796918029,
-      "fetched_at": 1797019857,
-      "summary": "Vegas Pro Free 2026 refers to unauthorized patched installers, keygens, and pre-activated distributions of MAGIX's non-linear video editing",
-      "title_zh": "Ultimateplusoul/vegas-pro-free-2026：Vegas Pro Free 2026 指未经授权的修补安装程序、注册机和 MAGIX 非线性视频编辑的预激活发行版",
-      "summary_zh": "Vegas Pro Free 2026 指未经授权的修补安装程序、注册机和 MAGIX 非线性视频编辑的预激活发行版"
     },
     {
       "id": "107db3e6f6e4",
