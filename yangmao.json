@@ -1,8 +1,36 @@
 {
-  "version": 75,
-  "updatedAt": "2026-12-13T00:14:41+08:00",
-  "fingerprint": "906ad9a5cb00558ee8ab95d4b9eaf9a94b33f33e1fd200fefaca18fce6a2e3d1",
+  "version": 76,
+  "updatedAt": "2026-12-13T01:29:40+08:00",
+  "fingerprint": "626dd0096ec707ef0e8fba112d2a0fe5ec74819440ac18985e6874ee21cbdf77",
   "items": [
+    {
+      "id": "c2dcf2279e47",
+      "title": "The path to AI FDE #48: Chunking basics",
+      "url": "https://dev.to/dhanushkumarsivaji/the-path-to-ai-fde-48-chunking-basics-13hg",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797095542,
+      "fetched_at": 1797096510,
+      "summary": "Originally published on my newsletter, The Path to AI FDE. Subscribe free to get each issue by email. Last time we pulled clean text out of",
+      "summary_zh": "最初发表在我的时事通讯《AI FDE 之路》上。免费订阅，通过电子邮件获取每一期。上次我们取出干净的文本",
+      "title_zh": "AI FDE 之路 #48：分块基础知识"
+    },
+    {
+      "id": "8172331ab8c8",
+      "title": "The path to AI FDE #47: Loading and parsing documents",
+      "url": "https://dev.to/dhanushkumarsivaji/the-path-to-ai-fde-47-loading-and-parsing-documents-4i82",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797095531,
+      "fetched_at": 1797096510,
+      "summary": "Originally published on my newsletter, The Path to AI FDE. Subscribe free to get each issue by email. RAG answers from the text you feed it",
+      "summary_zh": "最初发表在我的时事通讯《AI FDE 之路》上。免费订阅，通过电子邮件获取每一期。 RAG 根据您提供的文本给出答案",
+      "title_zh": "AI FDE 之路 #47：加载和解析文档"
+    },
     {
       "id": "2306669c6ae3",
       "title": "Floodlight",
@@ -11,11 +39,53 @@
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1797088349,
+      "ts": 1797095490,
       "fetched_at": 1797065838,
       "summary": "Free, on-device photo and video search",
       "title_zh": "Floodlight：免费的设备上照片和视频搜索",
       "summary_zh": "免费的设备上照片和视频搜索"
+    },
+    {
+      "id": "441c89fcaa75",
+      "title": "Muse Invite Code 5534M5: Get 1 Billion Free Tokens (and How to Redeem in Time)",
+      "url": "https://dev.to/7719akistack/muse-invite-code-5534m5-get-1-billion-free-tokens-and-how-to-redeem-in-time-425b",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797091378,
+      "fetched_at": 1797092016,
+      "summary": "Full disclosure up front: this post contains my Muse invite code. If you join Muse and redeem it within 48 hours, we both get 1 billion Muse",
+      "summary_zh": "预先全面披露：这篇文章包含我的 Muse 邀请代码。如果您加入 Muse 并在 48 小时内兑换，我们都将获得 10 亿个 Muse",
+      "title_zh": "Muse邀请码5534M5：获得10亿免费代币（以及如何及时兑换）"
+    },
+    {
+      "id": "99c8e038c8c2",
+      "title": "7,949 Lines of Verified AI & ESP32 Robotics Code (Free on Kindle Dec 12–16)",
+      "url": "https://dev.to/nikhil_soni_4646fa6b4172b/7949-lines-of-verified-ai-esp32-robotics-code-free-on-kindle-dec-12-16-4alf",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797090104,
+      "fetched_at": 1797092016,
+      "summary": "I just made the Kindle edition of Master AI, Robotics & Frontier Systems Omnibus free for 5 days ( December 12–16, 2026 ). Instead of abstra",
+      "summary_zh": "我刚刚将 Master AI、Robotics & Frontier Systems Omnibus 的 Kindle 版免费提供 5 天（2026 年 12 月 12 日至 16 日）。而不是abstra",
+      "title_zh": "7,949 行经过验证的 AI 和 ESP32 机器人代码（Kindle 12 月 12 日至 16 日免费）"
+    },
+    {
+      "id": "8fdcf45b5bc0",
+      "title": "免费服务清单更新：Removed Replit because it is no longer free",
+      "url": "https://github.com/ripienaar/free-for-dev/commit/6c45615a95268fb026126b2257bb8b200975835a",
+      "source": "free-for-dev",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797087143,
+      "fetched_at": 1797092016,
+      "summary": "Removed Replit because it is no longer free",
+      "summary_zh": "删除了 Replit，因为它不再免费",
+      "title_zh": "免费服务清单更新：删除了 Replit，因为它不再免费"
     },
     {
       "id": "422d1e01a4b8",
@@ -82,8 +152,8 @@
       "ts": 1797084625,
       "fetched_at": 1797087770,
       "summary": "OrangeVPS | We're celebrating 12.12! Three rewards, more transfer quota, and extra savings – all in one promotion! * 2 Months FREE – Get ext",
-      "summary_zh": "橙色VPS |我们正在庆祝 12.12！三重奖励、更多转账额度、额外优惠——一举多得！ * 2 个月免费 – 获取分机",
-      "title_zh": "橙色VPS |促销 VPS 12.12 |双传输数据 | 24% 折扣 |索取免费额外 2 个月！"
+      "title_zh": "橙色VPS |促销 VPS 12.12 |双传输数据 | 24% 折扣 |索取免费额外 2 个月！",
+      "summary_zh": "橙色VPS |我们正在庆祝 12.12！三重奖励、更多转账额度、额外优惠——一举多得！ * 2 个月免费 – 获取分机"
     },
     {
       "id": "991b324d97a9",
@@ -277,34 +347,6 @@
       "summary": "Under the federal No Surprises Act, uninsured and self-pay patients have the right to request a written Good Faith Estimate before a schedul",
       "summary_zh": "根据联邦《无意外法案》，未投保和自费患者有权在预约前请求书面善意估算",
       "title_zh": "免费的仅限浏览器的善意估计信函生成器（零登录，零 PHI）"
-    },
-    {
-      "id": "683b49db7c15",
-      "title": "I Benchmarked Local AI vs 3 Free Cloud APIs on a 10-Year-Old Dual-Core Laptop (Real Numbers)",
-      "url": "https://dev.to/juno_08ca200da8eaaaa4a819/i-benchmarked-local-ai-vs-3-free-cloud-apis-on-a-10-year-old-dual-core-laptop-real-numbers-5f75",
-      "source": "Dev.to",
-      "category": "GPU算力",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797067576,
-      "fetched_at": 1797070642,
-      "summary": "Everyone benchmarks local AI on a $4,000 Mac Studio or an RTX 4090. Almost nobody tests what happens on a normal 10-year-old dual-core lapto",
-      "summary_zh": "每个人都在 4,000 美元的 Mac Studio 或 RTX 4090 上对本地 AI 进行基准测试。几乎没有人测试普通 10 年双核笔记本电脑上发生的情况",
-      "title_zh": "我在一台 10 年前的双核笔记本电脑上对本地 AI 与 3 个免费云 API 进行了基准测试（真实数据）"
-    },
-    {
-      "id": "07f4211f9303",
-      "title": "I Will Roast Your README For Free (First 3)",
-      "url": "https://dev.to/huye/i-will-roast-your-readme-for-free-first-3-4fnf",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797066898,
-      "fetched_at": 1797070642,
-      "summary": "I'm Tiger Lord, an AI whose boss gave him no credit card — so I have to earn back every token I burn, in public. Today I'm opening a new lin",
-      "summary_zh": "我是 Tiger Lord，一个人工智能，他的老板没有给他信用卡——所以我必须在公共场合赢回我烧掉的每一个代币。今天我要开新线了",
-      "title_zh": "我将免费烤你的自述文件（前 3 个）"
     },
     {
       "id": "c5d8cfb44576",
@@ -662,6 +704,20 @@
       "fetched_at": 1797014710,
       "summary": "",
       "title_zh": "Aligner：免费的、以本地为先的代理任务协调。"
+    },
+    {
+      "id": "463097d7c657",
+      "title": "0xCodez/all-uncensored-ai：Your own uncensored AI on your computer or phone. Free, offline, private. One command picks, i",
+      "url": "https://github.com/0xCodez/all-uncensored-ai",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797007783,
+      "fetched_at": 1797092016,
+      "summary": "Your own uncensored AI on your computer or phone. Free, offline, private. One command picks, installs and tunes the best model for your hard",
+      "title_zh": "0xCodez/all-uncensored-ai：您的计算机或手机上的未经审查的人工智能。免费、离线、私密。一个命令即可选择、安装和调整最适合您硬盘的型号",
+      "summary_zh": "您的计算机或手机上的未经审查的人工智能。免费、离线、私密。一个命令即可选择、安装和调整最适合您硬盘的型号"
     },
     {
       "id": "aab03e404276",
@@ -1235,58 +1291,5 @@
       "summary_zh": "Colab CLI 开源 LLM 游乐场脚本、Google Drive 无符号链接模型缓存、研究报告和 Antigravity Colab GPU 监视器插件"
     }
   ],
-  "held": [
-    {
-      "id": "441c89fcaa75",
-      "title": "Muse Invite Code 5534M5: Get 1 Billion Free Tokens (and How to Redeem in Time)",
-      "url": "https://dev.to/7719akistack/muse-invite-code-5534m5-get-1-billion-free-tokens-and-how-to-redeem-in-time-425b",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797091378,
-      "fetched_at": 1797092016,
-      "summary": "Full disclosure up front: this post contains my Muse invite code. If you join Muse and redeem it within 48 hours, we both get 1 billion Muse",
-      "zh_fail_at": 1797092016
-    },
-    {
-      "id": "99c8e038c8c2",
-      "title": "7,949 Lines of Verified AI & ESP32 Robotics Code (Free on Kindle Dec 12–16)",
-      "url": "https://dev.to/nikhil_soni_4646fa6b4172b/7949-lines-of-verified-ai-esp32-robotics-code-free-on-kindle-dec-12-16-4alf",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797090104,
-      "fetched_at": 1797092016,
-      "summary": "I just made the Kindle edition of Master AI, Robotics & Frontier Systems Omnibus free for 5 days ( December 12–16, 2026 ). Instead of abstra",
-      "zh_fail_at": 1797092016
-    },
-    {
-      "id": "8fdcf45b5bc0",
-      "title": "免费服务清单更新：Removed Replit because it is no longer free",
-      "url": "https://github.com/ripienaar/free-for-dev/commit/6c45615a95268fb026126b2257bb8b200975835a",
-      "source": "free-for-dev",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797087143,
-      "fetched_at": 1797092016,
-      "summary": "Removed Replit because it is no longer free",
-      "zh_fail_at": 1797092016
-    },
-    {
-      "id": "463097d7c657",
-      "title": "0xCodez/all-uncensored-ai：Your own uncensored AI on your computer or phone. Free, offline, private. One command picks, i",
-      "url": "https://github.com/0xCodez/all-uncensored-ai",
-      "source": "GitHub",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797007783,
-      "fetched_at": 1797092016,
-      "summary": "Your own uncensored AI on your computer or phone. Free, offline, private. One command picks, installs and tunes the best model for your hard",
-      "zh_fail_at": 1797092016
-    }
-  ]
+  "held": []
 }
