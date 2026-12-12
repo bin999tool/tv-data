@@ -1,8 +1,50 @@
 {
-  "version": 76,
-  "updatedAt": "2026-12-13T01:29:40+08:00",
-  "fingerprint": "626dd0096ec707ef0e8fba112d2a0fe5ec74819440ac18985e6874ee21cbdf77",
+  "version": 77,
+  "updatedAt": "2026-12-13T02:25:56+08:00",
+  "fingerprint": "2cdae25d6aa6ed8e59a0a37ea7b88e97e6193fa8ebae94480d481dc47db455d1",
   "items": [
+    {
+      "id": "da85b821db1a",
+      "title": "I built a free, zero-dependency EU AI Act scoping worksheet for LLM developers",
+      "url": "https://dev.to/trouvaillxxc/i-built-a-free-zero-dependency-eu-ai-act-scoping-worksheet-for-llm-developers-3mln",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797098930,
+      "fetched_at": 1797099890,
+      "summary": "With Regulation (EU) 2024/1689 (The EU Artificial Intelligence Act) coming into force, many developers building with OpenAI, Anthropic, or o",
+      "summary_zh": "随着法规 (EU) 2024/1689（欧盟人工智能法案）的生效，许多开发人员使用 OpenAI、Anthropic 或 o",
+      "title_zh": "我为 LLM 开发人员构建了一个免费、零依赖的欧盟人工智能法案范围界定工作表"
+    },
+    {
+      "id": "a988c0294822",
+      "title": "OpenRouter Free Tier: Muse Ember 1.1, Flint 1.1, LFM3-1.7B Benchmarks",
+      "url": "https://dev.to/pyvrenblog/openrouter-free-tier-muse-ember-11-flint-11-lfm3-17b-benchmarks-23j4",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797098423,
+      "fetched_at": 1797099890,
+      "summary": "TL;DR: Muse Ember 1.1 delivers 1,048,576-token context on OpenRouter free tier; Flint 1.1 and LFM3-1.7B cap at 262,144 tokens. LFM3-1.7B lis",
+      "summary_zh": "TL;DR：Muse Ember 1.1 在 OpenRouter 免费套餐上提供 1,048,576 个代币上下文； Flint 1.1 和 LFM3-1.7B 上限为 262,144 个代币。 LFM3-1.7B Lis",
+      "title_zh": "OpenRouter 免费套餐：Muse Ember 1.1、Flint 1.1、LFM3-1.7B 基准测试"
+    },
+    {
+      "id": "2306669c6ae3",
+      "title": "Floodlight",
+      "url": "https://www.producthunt.com/products/floodlight",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797097745,
+      "fetched_at": 1797065838,
+      "summary": "Free, on-device photo and video search",
+      "title_zh": "Floodlight：免费的设备上照片和视频搜索",
+      "summary_zh": "免费的设备上照片和视频搜索"
+    },
     {
       "id": "c2dcf2279e47",
       "title": "The path to AI FDE #48: Chunking basics",
@@ -32,20 +74,6 @@
       "title_zh": "AI FDE 之路 #47：加载和解析文档"
     },
     {
-      "id": "2306669c6ae3",
-      "title": "Floodlight",
-      "url": "https://www.producthunt.com/products/floodlight",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797095490,
-      "fetched_at": 1797065838,
-      "summary": "Free, on-device photo and video search",
-      "title_zh": "Floodlight：免费的设备上照片和视频搜索",
-      "summary_zh": "免费的设备上照片和视频搜索"
-    },
-    {
       "id": "441c89fcaa75",
       "title": "Muse Invite Code 5534M5: Get 1 Billion Free Tokens (and How to Redeem in Time)",
       "url": "https://dev.to/7719akistack/muse-invite-code-5534m5-get-1-billion-free-tokens-and-how-to-redeem-in-time-425b",
@@ -70,8 +98,8 @@
       "ts": 1797090104,
       "fetched_at": 1797092016,
       "summary": "I just made the Kindle edition of Master AI, Robotics & Frontier Systems Omnibus free for 5 days ( December 12–16, 2026 ). Instead of abstra",
-      "summary_zh": "我刚刚将 Master AI、Robotics & Frontier Systems Omnibus 的 Kindle 版免费提供 5 天（2026 年 12 月 12 日至 16 日）。而不是abstra",
-      "title_zh": "7,949 行经过验证的 AI 和 ESP32 机器人代码（Kindle 12 月 12 日至 16 日免费）"
+      "title_zh": "7,949 行经过验证的 AI 和 ESP32 机器人代码（Kindle 12 月 12 日至 16 日免费）",
+      "summary_zh": "我刚刚将 Master AI、Robotics & Frontier Systems Omnibus 的 Kindle 版免费提供 5 天（2026 年 12 月 12 日至 16 日）。而不是abstra"
     },
     {
       "id": "8fdcf45b5bc0",
@@ -84,8 +112,8 @@
       "ts": 1797087143,
       "fetched_at": 1797092016,
       "summary": "Removed Replit because it is no longer free",
-      "summary_zh": "删除了 Replit，因为它不再免费",
-      "title_zh": "免费服务清单更新：删除了 Replit，因为它不再免费"
+      "title_zh": "免费服务清单更新：删除了 Replit，因为它不再免费",
+      "summary_zh": "删除了 Replit，因为它不再免费"
     },
     {
       "id": "422d1e01a4b8",
@@ -319,34 +347,6 @@
       "fetched_at": 1797070642,
       "summary": "这几天去把这些视频都爬取下来，放到网盘里，分好类型，以后呢不卖视频（有版权）只做网盘免费分享，一个新用户网盘商会给你拉新费用有没有搞头！",
       "summary_zh": "这几天去把这些视频都爬取下来，放到网盘里，分好类型，以后呢不卖视频（有版权）只做网盘免费分享，一个新用户网盘商会给你拉新费用有没有搞头！"
-    },
-    {
-      "id": "fc7fd2afeeaa",
-      "title": "15 LLM APIs, one workload: the same 1M tokens cost $0.23 or $18",
-      "url": "https://dev.to/llmpricing_hub/15-llm-apis-one-workload-the-same-1m-tokens-cost-023-or-18-4m5",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797069125,
-      "fetched_at": 1797070642,
-      "summary": "Disclosure up front, because dev.to has enough silent ads: I build LLM Pricing Hub , a free calculator that runs the arithmetic in this post",
-      "title_zh": "15 个 LLM API，一个工作负载：相同的 100 万个代币成本为 0.23 美元或 18 美元",
-      "summary_zh": "预先披露，因为 dev.to 有足够多的无声广告：我构建了 LLM Pricing Hub，这是一个运行本文中算术的免费计算器"
-    },
-    {
-      "id": "037a1cca2635",
-      "title": "Free Browser-Only Good Faith Estimate Letter Generator (Zero Login, Zero PHI)",
-      "url": "https://dev.to/clinicpath/free-browser-only-good-faith-estimate-letter-generator-zero-login-zero-phi-2h9g",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797067791,
-      "fetched_at": 1797070642,
-      "summary": "Under the federal No Surprises Act, uninsured and self-pay patients have the right to request a written Good Faith Estimate before a schedul",
-      "summary_zh": "根据联邦《无意外法案》，未投保和自费患者有权在预约前请求书面善意估算",
-      "title_zh": "免费的仅限浏览器的善意估计信函生成器（零登录，零 PHI）"
     },
     {
       "id": "c5d8cfb44576",
