@@ -1,8 +1,63 @@
 {
-  "version": 78,
-  "updatedAt": "2026-12-13T03:46:48+08:00",
-  "fingerprint": "e39697e68a2f60cf63b35417576f9440a2ef686eb511784cb273356be375fcaa",
+  "version": 79,
+  "updatedAt": "2026-12-13T04:50:17+08:00",
+  "fingerprint": "98c3784d21577a15b731be38b296348c92912a75784dba0c358eb24e9b1b19fe",
   "items": [
+    {
+      "id": "f3c94cceb5a1",
+      "title": "Better subtitles in Kodi and Stremio with one free API key",
+      "url": "https://dev.to/sudoflix/better-subtitles-in-kodi-and-stremio-with-one-free-api-key-2j2p",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797108387,
+      "fetched_at": 1797108538,
+      "summary": "Disclosure: I build Wyzie Subs, the service behind both add-ons below. A free key works; the paid parts are marked. If a Kodi or Stremio sub",
+      "summary_zh": "披露：我构建了 Wyzie Subs，这是下面两个附加组件背后的服务。免费钥匙即可使用；付费部分已标记。如果 Kodi 或 Stremio 子系统",
+      "title_zh": "使用一个免费 API 密钥在 Kodi 和 Stremio 中提供更好的字幕"
+    },
+    {
+      "id": "1f8bb3cd68da",
+      "title": "awesome-free-ai-apis Maps 89 Providers and 458 Free Routes",
+      "url": "https://dev.to/dd8888/awesome-free-ai-apis-maps-89-providers-and-458-free-routes-2b6f",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797107978,
+      "fetched_at": 1797108538,
+      "summary": "The public GitHub repository awesome-free-ai-apis catalogues 89 AI API providers and 458 free model routes across 263 distinct models. Its p",
+      "summary_zh": "公共 GitHub 存储库 Awesome-free-ai-apis 收录了 89 个 AI API 提供商和 263 个不同模型的 458 个免费模型路线。其 p",
+      "title_zh": "Awesome-free-ai-apis 地图 89 个提供商和 458 条免费路线"
+    },
+    {
+      "id": "bf30433a8654",
+      "title": "OpenPing – self-hosted Slack alternative, SSO/SIEM/compliance included free",
+      "url": "https://github.com/abdullaabdullazade/openping",
+      "source": "Hacker News",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797106066,
+      "fetched_at": 1797108538,
+      "summary": "",
+      "title_zh": "OpenPing – 自托管 Slack 替代方案，免费提供 SSO/SIEM/合规性"
+    },
+    {
+      "id": "538eede15e26",
+      "title": "12 Free Open-Source Tools That Replaced My Paid Subscriptions in 2026",
+      "url": "https://dev.to/aa8601213213/12-free-open-source-tools-that-replaced-my-paid-subscriptions-in-2026-3de3",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797105283,
+      "fetched_at": 1797108538,
+      "summary": "If you audit your monthly bank statement as a developer or power user in 2026, you will probably spot a familiar pattern: utility subscripti",
+      "summary_zh": "如果您在 2026 年以开发人员或高级用户的身份审核每月的银行对账单，您可能会发现一个熟悉的模式：实用程序下标",
+      "title_zh": "2026 年取代我付费订阅的 12 个免费开源工具"
+    },
     {
       "id": "d0249b524cbc",
       "title": "I tried stripping out my Python scoring engine to let an LLM freestyle. I was wrong.",
@@ -281,34 +336,6 @@
       "summary_zh": "“Traccar 是免费的”是最糟糕的 GPS 跟踪项目的启动语句。软件是Apache 2.0，一个下午就安装好了； b"
     },
     {
-      "id": "554acf1a6d5b",
-      "title": "A free LLM API tier is worth 2 to 29 cents a day. You run out of requests, not money",
-      "url": "https://dev.to/altrouter/a-free-llm-api-tier-is-worth-2-to-29-cents-a-day-you-run-out-of-requests-not-money-1mjd",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797076802,
-      "fetched_at": 1797078737,
-      "summary": "\"Which LLM API is free?\" is usually the first question when you start a side project. There are real answers with real numbers, and once you",
-      "summary_zh": "“哪个 LLM API 是免费的？”通常是您开始业余项目时的第一个问题。有真实数字的真实答案，一旦你",
-      "title_zh": "免费的 LLM API 等级每天价值 2 到 29 美分。你用完了请求，而不是钱"
-    },
-    {
-      "id": "fb670660eb71",
-      "title": "False Banners V1.0 Release",
-      "url": "https://dev.to/rahul_s_f40cee43f54a2f60a/false-banners-v10-release-2je6",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797076267,
-      "fetched_at": 1797078737,
-      "summary": "I just released False Banners , a free hex war board game for 2 to 7 players where every move you announce can be a lie. The hardest part to",
-      "summary_zh": "我刚刚发布了 False Banners ，这是一款适合 2 到 7 名玩家的免费六角战争棋盘游戏，您宣布的每一个举动都可能是谎言。最难的部分",
-      "title_zh": "虚假横幅V1.0发布"
-    },
-    {
       "id": "2481ca12de7b",
       "title": "[Muse] 在飞书，qq和微信之间选择了手机短信 这样就可以给老年机用ai了？",
       "url": "https://www.nodeseek.com/post-1124678-1",
@@ -320,20 +347,6 @@
       "fetched_at": 1797074916,
       "summary": "无聊整了一个Muse接入手机短信我和朋友之间本身有亲情号我和我自己的卡之间也有所以发短信是免费的闲得无聊把我一直在用的短信转发器改了下给Muse了一个接口让muse可以收发短信他现在可以把我的邮件转发到手机短信短信作为手机上比较强的提醒方式可以更好的提醒到如果重要事情不回复的话还",
       "summary_zh": "无聊整了一个Muse接入手机短信我和朋友之间本身有亲情号我和我自己的卡之间也有所以发短信是免费的闲得无聊把我一直在用的短信转发器改了下给Muse了一个接口让muse可以收发短信他现在可以把我的邮件转发到手机短信短信作为手机上比较强的提醒方式可以更好的提醒到如果重要事情不回复的话还"
-    },
-    {
-      "id": "453dd1afca42",
-      "title": "Only 43% of posts on Reddit's job subreddits are hiring. I filter out the rest with an LLM",
-      "url": "https://dev.to/hassan_aziz_88b11714fef8b/only-43-of-posts-on-reddits-job-subreddits-are-hiring-i-filter-out-the-rest-with-an-llm-3lfc",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797074481,
-      "fetched_at": 1797074916,
-      "summary": "If you've ever looked for freelance work on r/forhire or r/hiring, you know the problem. Most posts aren't jobs. It's people advertising the",
-      "summary_zh": "如果您曾经在 r/forhire 或 r/hiring 上寻找自由职业，您就会知道这个问题。大多数职位不是工作。是人家打广告的",
-      "title_zh": "Reddit 工作子版块上只有 43% 的帖子正在招聘。我用法学硕士过滤掉剩下的"
     },
     {
       "id": "1dad12d74461",
@@ -796,19 +809,6 @@
       "fetched_at": 1796986849,
       "summary": "",
       "title_zh": "WSP MCP 适用于 WordPress 的免费 MCP 插件：简化 AI 驱动的网站管理"
-    },
-    {
-      "id": "821bb1c0fb36",
-      "title": "Big Walk dev says Free Palestine, calls for Xbox boycott at Game Awards",
-      "url": "https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796986119,
-      "fetched_at": 1796986849,
-      "summary": "",
-      "title_zh": "Big Walk 开发者称“自由巴勒斯坦”，并呼吁在游戏颁奖典礼上抵制 Xbox"
     },
     {
       "id": "df6da9e416f0",
