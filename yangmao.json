@@ -1,7 +1,7 @@
 {
-  "version": 70,
-  "updatedAt": "2026-12-12T18:18:21+08:00",
-  "fingerprint": "e17a0c009add4e01b9bf325d4f927038cc4ec7e6c9259ef05a3f6df7eedcede1",
+  "version": 71,
+  "updatedAt": "2026-12-12T19:29:31+08:00",
+  "fingerprint": "93424a8e5a46a9184012d8f5f871f7c18413d7df3a05f44ba054a53b9ba2bce1",
   "items": [
     {
       "id": "2306669c6ae3",
@@ -11,11 +11,66 @@
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1797070632,
+      "ts": 1797074884,
       "fetched_at": 1797065838,
       "summary": "Free, on-device photo and video search",
       "title_zh": "Floodlight：免费的设备上照片和视频搜索",
       "summary_zh": "免费的设备上照片和视频搜索"
+    },
+    {
+      "id": "2481ca12de7b",
+      "title": "[Muse] 在飞书，qq和微信之间选择了手机短信 这样就可以给老年机用ai了？",
+      "url": "https://www.nodeseek.com/post-1124678-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797074582,
+      "fetched_at": 1797074916,
+      "summary": "无聊整了一个Muse接入手机短信我和朋友之间本身有亲情号我和我自己的卡之间也有所以发短信是免费的闲得无聊把我一直在用的短信转发器改了下给Muse了一个接口让muse可以收发短信他现在可以把我的邮件转发到手机短信短信作为手机上比较强的提醒方式可以更好的提醒到如果重要事情不回复的话还",
+      "summary_zh": "无聊整了一个Muse接入手机短信我和朋友之间本身有亲情号我和我自己的卡之间也有所以发短信是免费的闲得无聊把我一直在用的短信转发器改了下给Muse了一个接口让muse可以收发短信他现在可以把我的邮件转发到手机短信短信作为手机上比较强的提醒方式可以更好的提醒到如果重要事情不回复的话还"
+    },
+    {
+      "id": "453dd1afca42",
+      "title": "Only 43% of posts on Reddit's job subreddits are hiring. I filter out the rest with an LLM",
+      "url": "https://dev.to/hassan_aziz_88b11714fef8b/only-43-of-posts-on-reddits-job-subreddits-are-hiring-i-filter-out-the-rest-with-an-llm-3lfc",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797074481,
+      "fetched_at": 1797074916,
+      "summary": "If you've ever looked for freelance work on r/forhire or r/hiring, you know the problem. Most posts aren't jobs. It's people advertising the",
+      "summary_zh": "如果您曾经在 r/forhire 或 r/hiring 上寻找自由职业，您就会知道这个问题。大多数职位不是工作。是人家打广告的",
+      "title_zh": "Reddit 工作子版块上只有 43% 的帖子正在招聘。我用法学硕士过滤掉剩下的"
+    },
+    {
+      "id": "5247cee48548",
+      "title": "No Visa, no Mastercard, still hunting for a free VPS I can actually use as a node — my natbox story",
+      "url": "https://dev.to/l62a/no-visa-no-mastercard-still-hunting-for-a-free-vps-i-can-actually-use-as-a-node-my-natbox-story-2jeo",
+      "source": "Dev.to",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797072595,
+      "fetched_at": 1797074916,
+      "summary": "Written for the natbox contest (entries 1–15 December 2026; the ten best entries win a Box for a year, and every accepted entry gets a free",
+      "summary_zh": "为 natbox 竞赛撰写（参赛作品于 2026 年 12 月 1 日至 15 日期间；前十名最佳参赛作品将赢得一年的 Box，每个被接受的参赛作品都将获得免费的",
+      "title_zh": "没有 Visa，没有万事达卡，仍在寻找一个免费的 VPS，我实际上可以将其用作节点 - 我的 natbox 故事"
+    },
+    {
+      "id": "b549a6a98dc1",
+      "title": "GLM 5.3 Flash free and paid access: model IDs, rate limits, and API formats",
+      "url": "https://dev.to/mamadou_hurbourg_797b27d3/glm-53-flash-free-and-paid-access-model-ids-rate-limits-and-api-formats-5ai7",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797071674,
+      "fetched_at": 1797074916,
+      "summary": "BeatAPI lists two model IDs for the same Z.ai model. Paid access uses glm-5.3-flash . A limited-time free option uses glm-5.3-flash-free . T",
+      "summary_zh": "BeatAPI 列出了同一 Z.ai 模型的两个模型 ID。付费访问使用 glm-5.3-flash 。限时免费选项使用 glm-5.3-flash-free 。时间",
+      "title_zh": "GLM 5.3 Flash 免费和付费访问：模型 ID、速率限制和 API 格式"
     },
     {
       "id": "1dad12d74461",
@@ -41,8 +96,8 @@
       "ts": 1797069125,
       "fetched_at": 1797070642,
       "summary": "Disclosure up front, because dev.to has enough silent ads: I build LLM Pricing Hub , a free calculator that runs the arithmetic in this post",
-      "summary_zh": "预先披露，因为 dev.to 有足够多的无声广告：我构建了 LLM Pricing Hub，这是一个运行本文中算术的免费计算器",
-      "title_zh": "15 个 LLM API，一个工作负载：相同的 100 万个代币成本为 0.23 美元或 18 美元"
+      "title_zh": "15 个 LLM API，一个工作负载：相同的 100 万个代币成本为 0.23 美元或 18 美元",
+      "summary_zh": "预先披露，因为 dev.to 有足够多的无声广告：我构建了 LLM Pricing Hub，这是一个运行本文中算术的免费计算器"
     },
     {
       "id": "037a1cca2635",
@@ -111,8 +166,8 @@
       "ts": 1797065803,
       "fetched_at": 1797070642,
       "summary": "Sharing a few practical lessons after deploying lightweight Go services on several 256 MB RAM free/low-end containers recently: * Set GOMEML",
-      "summary_zh": "分享最近在几个 256 MB RAM 免费/低端容器上部署轻量级 Go 服务后的一些实践经验： * 设置 GOMEML",
-      "title_zh": "在严格的 256 MB RAM 容器上可靠运行 Go 服务的技巧（OOM 和 DNS 陷阱）"
+      "title_zh": "在严格的 256 MB RAM 容器上可靠运行 Go 服务的技巧（OOM 和 DNS 陷阱）",
+      "summary_zh": "分享最近在几个 256 MB RAM 免费/低端容器上部署轻量级 Go 服务后的一些实践经验： * 设置 GOMEML"
     },
     {
       "id": "9f8281b92a0c",
@@ -253,20 +308,6 @@
       "title_zh": "一个免费的 Claude Code 钩子，可以阻止 rm -rf、强制推送和卷曲 |嘘"
     },
     {
-      "id": "22ddef02d8ff",
-      "title": "Open-Sourcing Verified 2026/2027 Calculation Engines in Python (NMFTA Freight Density, German §32a EStG & US Overtime Ta",
-      "url": "https://dev.to/chentaoyu199557/open-sourcing-verified-20262027-calculation-engines-in-python-nmfta-freight-density-german-ss32a-5ajj",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797048177,
-      "fetched_at": 1797048826,
-      "summary": "Many free online calculators still rely on outdated 2023–2025 tables or hidden approximations. Over the past month, we audited official late",
-      "summary_zh": "许多免费在线计算器仍然依赖于过时的 2023-2025 年表格或隐藏的近似值。近一个月来，我们审核官方较晚",
-      "title_zh": "Python 中经过开源验证的 2026/2027 计算引擎（NMFTA 货运密度、德国 §32a EStG 和美国加班 Ta"
-    },
-    {
       "id": "01eccacd820d",
       "title": "Show HN: Aiocalendar – Free printable calendars with holidays (PDF, Word, Excel)",
       "url": "https://aiocalendar.com/",
@@ -279,34 +320,6 @@
       "summary": "I wanted a no-signup calendar printer that gets holidays right and exports to editable files. It has monthly, yearly and weekly layouts, 12",
       "title_zh": "Show HN：Aiocalendar – 免费打印假期日历（PDF、Word、Excel）",
       "summary_zh": "我想要一台无需注册的日历打印机，它可以正确处理假期并导出到可编辑的文件。它有每月、每年和每周的布局，12"
-    },
-    {
-      "id": "e619843af168",
-      "title": "I Built 200+ Free Browser-Based PDF, SEO & Developer Tools (No Sign-Up)",
-      "url": "https://dev.to/deepak_chavan_612016e2419/i-built-200-free-browser-based-pdf-seo-developer-tools-no-sign-up-54ac",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797047340,
-      "fetched_at": 1797048826,
-      "summary": "Finding simple online utilities without sign-ups, watermarks, or daily limits can be frustrating. To solve this, I built PDF SEO Tools — a c",
-      "summary_zh": "寻找没有注册、水印或每日限制的简单在线实用程序可能会令人沮丧。为了解决这个问题，我构建了 PDF SEO 工具 - 一个 c",
-      "title_zh": "我构建了 200 多个免费的基于浏览器的 PDF、SEO 和开发人员工具（无需注册）"
-    },
-    {
-      "id": "e9e6c1ce77ed",
-      "title": "Self-Hosted n8n and the Patches Nobody Applies",
-      "url": "https://dev.to/ahmedashrafmemon/self-hosted-n8n-and-the-patches-nobody-applies-4nop",
-      "source": "Dev.to",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797046437,
-      "fetched_at": 1797048826,
-      "summary": "Self-hosting software for free doesn't remove the vulnerabilities in it; it just moves who has to fix them from the vendor to you. What n8n'",
-      "title_zh": "自托管 n8n 和无人应用的补丁",
-      "summary_zh": "免费的自托管软件并不能消除其中的漏洞；它只是将必须修复它们的人从供应商转移到您身上。什么n8n'"
     },
     {
       "id": "1f7ba05dbf41",
@@ -648,19 +661,6 @@
       "fetched_at": 1797024519,
       "summary": "awesome-free-ai-apis 的中文翻译版",
       "summary_zh": "awesome-free-ai-apis 的中文翻译版（原作者 @RitOnchain）"
-    },
-    {
-      "id": "f63687799b94",
-      "title": "免费的ai模型调用，可以调用Claude，OpenAI， DeepSeek、Kimi、智谱 GLM、MiniMax",
-      "url": "https://www.nodeseek.com/post-1122881-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796998745,
-      "fetched_at": 1796999148,
-      "summary": "免费的ai模型调用可以调用Anthropic/Claude，OpenAI/GPT，DeepSeek、Kimi、智谱GLM、MiniMax点击这里直达",
-      "summary_zh": "免费的ai模型调用可以调用Anthropic/Claude，OpenAI/GPT，DeepSeek、Kimi、智谱GLM、MiniMax点击这里直达"
     },
     {
       "id": "14895112d8a5",
