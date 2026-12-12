@@ -1,8 +1,36 @@
 {
-  "version": 80,
-  "updatedAt": "2026-12-13T05:53:40+08:00",
-  "fingerprint": "fd511c86cd07a330acde6d600e71f55949cf9fcf9f7cf1a229f31ac93dac1d01",
+  "version": 81,
+  "updatedAt": "2026-12-13T06:56:51+08:00",
+  "fingerprint": "4ddb3bbf8e857532187206b2617ca33a210a942821abb9ffc2dff9f421448ea0",
   "items": [
+    {
+      "id": "2306669c6ae3",
+      "title": "Floodlight",
+      "url": "https://www.producthunt.com/products/floodlight",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797115352,
+      "fetched_at": 1797065838,
+      "summary": "Free, on-device photo and video search",
+      "title_zh": "Floodlight：免费的设备上照片和视频搜索",
+      "summary_zh": "免费的设备上照片和视频搜索"
+    },
+    {
+      "id": "70ff9c37e726",
+      "title": "I trained a Splendor-style board game AI with PPO self-play. It learned to ignore nobles.",
+      "url": "https://dev.to/plok5308/i-trained-a-splendor-style-board-game-ai-with-ppo-self-play-it-learned-to-ignore-nobles-h8i",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797112417,
+      "fetched_at": 1797116167,
+      "summary": "I built a free browser card game with the same 90 cards and two-player setup as Splendor, and trained its AI opponent purely by self-play. T",
+      "summary_zh": "我制作了一款免费的浏览器卡牌游戏，与 Splendor 相同，有 90 张卡牌和两人设置，并纯粹通过自我对弈来训练它的 AI 对手。时间",
+      "title_zh": "我用 PPO 自玩训练了 Splendor 风格的棋盘游戏 AI。它学会了忽视贵族。"
+    },
     {
       "id": "2e3f453268ff",
       "title": "Stop Paying for TeamViewer & Loom: 4 Free Open-Source Desktop Tools (RustDesk, OBS, ShareX, ScreenToGif)",
@@ -16,20 +44,6 @@
       "summary": "Subscription creep hits desktop utilities harder than almost any other category. You try to help a family member over TeamViewer and get hit",
       "summary_zh": "订阅蔓延对桌面实用程序的打击比几乎任何其他类别都严重。您尝试通过 TeamViewer 帮助家庭成员并遭到打击",
       "title_zh": "停止支付 TeamViewer 和 Loom：4 个免费开源桌面工具（RustDesk、OBS、ShareX、ScreenToGif）"
-    },
-    {
-      "id": "2306669c6ae3",
-      "title": "Floodlight",
-      "url": "https://www.producthunt.com/products/floodlight",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797110147,
-      "fetched_at": 1797065838,
-      "summary": "Free, on-device photo and video search",
-      "title_zh": "Floodlight：免费的设备上照片和视频搜索",
-      "summary_zh": "免费的设备上照片和视频搜索"
     },
     {
       "id": "b2fd04d892d6",
@@ -240,20 +254,6 @@
       "title_zh": "AI FDE 之路 #47：加载和解析文档"
     },
     {
-      "id": "441c89fcaa75",
-      "title": "Muse Invite Code 5534M5: Get 1 Billion Free Tokens (and How to Redeem in Time)",
-      "url": "https://dev.to/7719akistack/muse-invite-code-5534m5-get-1-billion-free-tokens-and-how-to-redeem-in-time-425b",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797091378,
-      "fetched_at": 1797092016,
-      "summary": "Full disclosure up front: this post contains my Muse invite code. If you join Muse and redeem it within 48 hours, we both get 1 billion Muse",
-      "summary_zh": "预先全面披露：这篇文章包含我的 Muse 邀请代码。如果您加入 Muse 并在 48 小时内兑换，我们都将获得 10 亿个 Muse",
-      "title_zh": "Muse邀请码5534M5：获得10亿免费代币（以及如何及时兑换）"
-    },
-    {
       "id": "8fdcf45b5bc0",
       "title": "免费服务清单更新：Removed Replit because it is no longer free",
       "url": "https://github.com/ripienaar/free-for-dev/commit/6c45615a95268fb026126b2257bb8b200975835a",
@@ -347,6 +347,20 @@
       "fetched_at": 1797083946,
       "summary": "大家好，自荐一下我做了几个月的 **NexusMail**，一款支持 iPhone、iPad 和 Mac 的原生邮箱客户端。目前正在 TestFlight 公测，免费、无广告。也给 Windows 和 Linux 用户准备了 Docker 自托管版本。 起因很简单：我平时用一个",
       "summary_zh": "大家好，自荐一下我做了几个月的 **NexusMail**，一款支持 iPhone、iPad 和 Mac 的原生邮箱客户端。目前正在 TestFlight 公测，免费、无广告。也给 Windows 和 Linux 用户准备了 Docker 自托管版本。 起因很简单：我平时用一个"
+    },
+    {
+      "id": "88a43c19211f",
+      "title": "Ngln01ennn/unbanned：Run Claude Code, Codex, Cline, and Cursor for $0 on free AI API tiers with automatic failover.",
+      "url": "https://github.com/Ngln01ennn/unbanned",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797076110,
+      "fetched_at": 1797116167,
+      "summary": "Run Claude Code, Codex, Cline, and Cursor for $0 on free AI API tiers with automatic failover.",
+      "title_zh": "Ngln01ennn/unbanned：在免费的 AI API 层上以 0 美元的价格运行 Claude Code、Codex、Cline 和 Cursor，并具有自动故障转移功能。",
+      "summary_zh": "在免费的 AI API 层上以 0 美元的价格运行 Claude Code、Codex、Cline 和 Cursor，并具有自动故障转移功能。"
     },
     {
       "id": "2481ca12de7b",
@@ -1056,20 +1070,6 @@
       "summary": "Vegas Pro Free 2026 refers to unauthorized patched installers, keygens, and pre-activated distributions of MAGIX's non-linear video editing",
       "title_zh": "Ultimateplusoul/vegas-pro-free-2026：Vegas Pro Free 2026 指未经授权的修补安装程序、注册机和 MAGIX 非线性视频编辑的预激活发行版",
       "summary_zh": "Vegas Pro Free 2026 指未经授权的修补安装程序、注册机和 MAGIX 非线性视频编辑的预激活发行版"
-    },
-    {
-      "id": "2d1c2975a202",
-      "title": "Quarkniproduce/free-api-proxy：Free API Proxy is a lightweight network middleware utility that provides automated access ",
-      "url": "https://github.com/Quarkniproduce/free-api-proxy",
-      "source": "GitHub",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796917172,
-      "fetched_at": 1796973593,
-      "summary": "Free API Proxy is a lightweight network middleware utility that provides automated access to rotating HTTP, HTTPS, SOCKS4, and SOCKS5 proxy",
-      "title_zh": "Quarkniproduce/free-api-proxy：免费 API 代理是一种轻量级网络中间件实用程序，可自动访问旋转 HTTP、HTTPS、SOCKS4 和 SOCKS5 代理",
-      "summary_zh": "免费 API 代理是一种轻量级网络中间件实用程序，可自动访问旋转 HTTP、HTTPS、SOCKS4 和 SOCKS5 代理"
     },
     {
       "id": "107db3e6f6e4",
