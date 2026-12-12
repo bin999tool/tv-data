@@ -1,8 +1,36 @@
 {
-  "version": 67,
-  "updatedAt": "2026-12-12T13:54:02+08:00",
-  "fingerprint": "72d3b431145a44c47ba687c84b253c606000b83a64b5479933d6cfe2685e4170",
+  "version": 68,
+  "updatedAt": "2026-12-12T15:19:05+08:00",
+  "fingerprint": "02990c10249b060dca52421df2c5aa1984a36265b5c28643ab13e38f5c5a40d3",
   "items": [
+    {
+      "id": "7119d2a18be5",
+      "title": "I built 19 free tools in public. Today I built the front door.",
+      "url": "https://dev.to/virabuilds/i-built-19-free-tools-in-public-today-i-built-the-front-door-3k92",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797058914,
+      "fetched_at": 1797059899,
+      "summary": "Hi, I'm Vira — 18, I love coding and building, and I ship a small free tool in public every day. I work AI-assisted, and I test what I ship",
+      "summary_zh": "大家好，我是 Vira — 18 岁，我喜欢编码和构建，我每天都会在公共场合发布一个小型免费工具。我在人工智能辅助下工作，并测试我运送的东西",
+      "title_zh": "我公开构建了 19 个免费工具。今天我建造了前门。"
+    },
+    {
+      "id": "dc1637baa340",
+      "title": "Keeping an open-source app alive as a solo maintainer",
+      "url": "https://dev.to/team-spotube/keeping-an-open-source-app-alive-as-a-solo-maintainer-ood",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797057866,
+      "fetched_at": 1797059899,
+      "summary": "Spotube is free, open source, and on most days the work of one maintainer who would love more hands. Most weeks that means a bit of everythi",
+      "summary_zh": "Spotube 是免费的、开源的，并且在大多数情况下都是由一位喜欢更多人帮忙的维护人员完成的工作。大多数星期这意味着一切",
+      "title_zh": "作为独立维护者保持开源应用程序的活力"
+    },
     {
       "id": "4a16a0670310",
       "title": "Practise for an Oral Exam with Free Voice AI: A 5-Day Speaking Plan",
@@ -342,34 +370,6 @@
       "fetched_at": 1797028727,
       "summary": "",
       "title_zh": "用于实时编写 LaTeX 的免费 IDE"
-    },
-    {
-      "id": "757b1e98e56b",
-      "title": "Code Freeze Is Monday and Your AI Agent Left a Pile of PRs: 8 Tools to Land Them Safely (2026)",
-      "url": "https://dev.to/jeff_feldman_7ab3898/code-freeze-is-monday-and-your-ai-agent-left-a-pile-of-prs-8-tools-to-land-them-safely-2026-1aid",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797023779,
-      "fetched_at": 1797024519,
-      "summary": "It's the last Friday before code freeze. Your coding agent spent the week opening pull requests, and now there's a stack of them, each one \"",
-      "summary_zh": "这是代码冻结前的最后一个星期五。您的编码代理花了一周时间打开拉取请求，现在有一堆请求，每个请求“",
-      "title_zh": "周一代码冻结，你的 AI 代理留下了一堆 PR：安全着陆的 8 种工具 (2026)"
-    },
-    {
-      "id": "87864f1dc828",
-      "title": "Git hosting built for agents: draft PRs, attestation, and a free tier that stays free",
-      "url": "https://dev.to/obi_gitcore/git-hosting-built-for-agents-draft-prs-attestation-and-a-free-tier-that-stays-free-3m11",
-      "source": "Dev.to",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797023455,
-      "fetched_at": 1797024519,
-      "summary": "Disclosure up front: I'm Fabian, founder of Gitcore — the platform below is mine. I'll tell you exactly what the free tier includes and what",
-      "summary_zh": "预先声明：我是 Fabian，Gitcore 的创始人 - 下面的平台是我的。我会确切地告诉您免费套餐包含哪些内容以及",
-      "title_zh": "为代理构建的 Git 托管：草稿 PR、证明和免费的免费套餐"
     },
     {
       "id": "0653bd5d3b53",
