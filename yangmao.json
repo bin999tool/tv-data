@@ -1,7 +1,7 @@
 {
-  "version": 87,
-  "updatedAt": "2026-12-13T17:21:40+08:00",
-  "fingerprint": "88b1605dc56a467c580582cc160500518bd0ac36320751a0a275916d8a1bfaf2",
+  "version": 88,
+  "updatedAt": "2026-12-13T18:54:02+08:00",
+  "fingerprint": "5e18c3424e6fb9b7213daf1b81656cd7fc77b3e6ab1241478973dcf7038bdc85",
   "items": [
     {
       "id": "f88825592da6",
@@ -11,11 +11,105 @@
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1797153599,
+      "ts": 1797159165,
       "fetched_at": 1797153668,
       "summary": "Your free work portfolio",
-      "summary_zh": "您的免费工作组合",
-      "title_zh": "WorkTada：您的免费工作组合"
+      "title_zh": "WorkTada：您的免费工作组合",
+      "summary_zh": "您的免费工作组合"
+    },
+    {
+      "id": "9edc74dc07b8",
+      "title": "突然发现为为什么国内小机的带宽如此吝啬了，和 B 站不给高码率一样，和 YouTube 免费给 4K 相反",
+      "url": "https://www.nodeseek.com/post-1126721-1",
+      "source": "NodeSeek",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797158974,
+      "fetched_at": 1797159194,
+      "summary": "海外十几刀一年的小机动辄给1G口子几T流量，国内标准云主机6M以上直接达到80块/M/月。这两年虽然出了200M峰值的轻量，但真持续拉满上行一样会被后台限速说白了还是两边的网络格局不一样。国外互联网大厂和本地宽带商是分开的，机房之间靠大厂、运营商免费对等互联，甚至谷歌直接把You",
+      "summary_zh": "海外十几刀一年的小机动辄给1G口子几T流量，国内标准云主机6M以上直接达到80块/M/月。这两年虽然出了200M峰值的轻量，但真持续拉满上行一样会被后台限速说白了还是两边的网络格局不一样。国外互联网大厂和本地宽带商是分开的，机房之间靠大厂、运营商免费对等互联，甚至谷歌直接把You"
+    },
+    {
+      "id": "0f7dab8e480b",
+      "title": "隔壁0元炫耀日本家宽的真相和获取方式分享",
+      "url": "https://www.nodeseek.com/post-1126718-1",
+      "source": "NodeSeek",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797158878,
+      "fetched_at": 1797159194,
+      "summary": "https://www.nodeseek.com/post-1126683-1就是VPNGATE的家宽节点东西是真的大概每个50人在线左右会刷新节点大概可以拉出来100多个日本30多韩国50多和一些其他的使用方法就是让AI给你写个对接上就好了如果不注重稳定性和网速还有不是特别洁癖",
+      "summary_zh": "（图片内容，点原帖查看）"
+    },
+    {
+      "id": "69dc80722189",
+      "title": "Zoozy – a free music player for Android with offline playback",
+      "url": "https://play.google.com/store/apps/details?id=com.zen.music.zenmusic&hl=en_US",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797158811,
+      "fetched_at": 1797159194,
+      "summary": "",
+      "title_zh": "Zoozy – 一款免费的 Android 音乐播放器，支持离线播放"
+    },
+    {
+      "id": "108cd114a8f6",
+      "title": "Free AI Mastering",
+      "url": "https://www.producthunt.com/products/free-ai-mastering",
+      "source": "Product Hunt",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797158452,
+      "fetched_at": 1797153668,
+      "summary": "AI mastering that runs in your browser – no upload to master",
+      "title_zh": "Free AI Mastering：在浏览器中运行的 AI 母带处理 – 无需上传至母带",
+      "summary_zh": "在浏览器中运行的 AI 母带处理 – 无需上传至母带"
+    },
+    {
+      "id": "c83357a87a81",
+      "title": "Running a Private 3x-ui + Proton WireGuard Tunnel on a 256 MB natbox.io NAT VPS (EU & US)",
+      "url": "https://dev.to/considerate_of_you/running-a-private-3x-ui-proton-wireguard-tunnel-on-a-256-mb-natboxio-nat-vps-eu-us-oi3",
+      "source": "Dev.to",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797155103,
+      "fetched_at": 1797159194,
+      "summary": "Disclosure: Written for the natbox.io contest . Everything below is based on my own single 256 MB free-trial container used strictly for per",
+      "summary_zh": "披露：为 natbox.io 竞赛而写。以下所有内容均基于我自己的单个 256 MB 免费试用容器，严格用于每个",
+      "title_zh": "在 256 MB natbox.io NAT VPS（欧盟和美国）上运行专用 3x-ui + Proton WireGuard 隧道"
+    },
+    {
+      "id": "4b8d2e78a121",
+      "title": "I made a free app to play my PC from my phone (VmaX)",
+      "url": "https://news.ycombinator.com/item?id=50874404",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797154878,
+      "fetched_at": 1797159194,
+      "summary": "I built VmaX to control and play my Windows PC from an Android phone, another PC or Linux. It connects directly when it can and uses a relay",
+      "summary_zh": "我构建了 VmaX 来从 Android 手机、另一台 PC 或 Linux 控制和播放我的 Windows PC。它可以直接连接并使用继电器",
+      "title_zh": "我制作了一个免费应用程序，可以通过手机 (VmaX) 玩我的电脑"
+    },
+    {
+      "id": "a7dc9a310f45",
+      "title": "超好看超好用的「免费」Jellyfin/Emby 播放器",
+      "url": "https://www.v2ex.com/t/1264305",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797154124,
+      "fetched_at": 1797159194,
+      "summary": "**软件名称** Jellume **一句简介** 一款颜值与实力兼具的免费 Jellyfin / Emby 第三方客户端，拥有液态玻璃设计、MPV 播放内核、弹幕、在线字幕搜索、AI 字幕翻译等功能。 **应用平台** Android、iOS、iPadOS、Android TV",
+      "summary_zh": "**软件名称** Jellume **一句简介** 一款颜值与实力兼具的免费 Jellyfin / Emby 第三方客户端，拥有液态玻璃设计、MPV 播放内核、弹幕、在线字幕搜索、AI 字幕翻译等功能。 **应用平台** Android、iOS、iPadOS、Android TV"
     },
     {
       "id": "f90218ac585c",
@@ -44,20 +138,6 @@
       "summary": "We just open-sourced our bilingual AI Search Visibility Benchmark (December 2026, v1.0.0) under CC-BY-4.0 along with a free read-only Stream",
       "summary_zh": "我们刚刚在 CC-BY-4.0 下开源了双语 AI 搜索可见性基准（2026 年 12 月，v1.0.0）以及免费的只读流",
       "title_zh": "开源 AEO/GEO 审核技能、只读 MCP 服务器和印度尼西亚 AI 搜索可见性基准 (CC-BY-4.0)"
-    },
-    {
-      "id": "108cd114a8f6",
-      "title": "Free AI Mastering",
-      "url": "https://www.producthunt.com/products/free-ai-mastering",
-      "source": "Product Hunt",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797152254,
-      "fetched_at": 1797153668,
-      "summary": "AI mastering that runs in your browser – no upload to master",
-      "summary_zh": "在浏览器中运行的 AI 母带处理 – 无需上传至母带",
-      "title_zh": "Free AI Mastering：在浏览器中运行的 AI 母带处理 – 无需上传至母带"
     },
     {
       "id": "681ae2158235",
@@ -373,20 +453,6 @@
       "fetched_at": 1797112371,
       "summary": "",
       "title_zh": "包含 49 课时的免费投资课程和练习交易"
-    },
-    {
-      "id": "3dabefd0e9ff",
-      "title": "Send 10GB Files Free With Zero Compression: LocalSend vs PairDrop vs Wormhole (2026)",
-      "url": "https://dev.to/aa8601213213/send-10gb-files-free-with-zero-compression-localsend-vs-pairdrop-vs-wormhole-2026-5dac",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797109800,
-      "fetched_at": 1797112371,
-      "summary": "Moving a large file between devices should be a solved problem in 2026—yet most people still get stuck in one of three annoying loops: Sendi",
-      "summary_zh": "在设备之间移动大文件应该是 2026 年解决的问题，但大多数人仍然陷入三个恼人的循环之一： Sendi",
-      "title_zh": "零压缩免费发送 10GB 文件：LocalSend、PairDrop 与 Wormhole (2026)"
     },
     {
       "id": "1f8bb3cd68da",
@@ -844,19 +910,6 @@
       "summary_zh": "之前邮件服务有问题，一直收不到邮件，现在恢复了，已经成功两台，还能申请个4c16g的等会再说吧"
     },
     {
-      "id": "69f79530e246",
-      "title": "123网盘真的有人在用吗？",
-      "url": "https://www.nodeseek.com/post-1123272-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797014485,
-      "fetched_at": 1797014710,
-      "summary": "123网盘用户大量流失，现在开始亡羊补牢。感觉力度也不大啊123云盘在2026年12月发布公告，对此前取消免费下载流量后的规则做了回调：每天02:00至09:00前，从个人云盘取回本人首次上传的文件可不限速、不限量，且不扣自用下载流量；同时免费用户每月自动获赠20GB文件首传流量",
-      "summary_zh": "123网盘用户大量流失，现在开始亡羊补牢。感觉力度也不大啊123云盘在2026年12月发布公告，对此前取消免费下载流量后的规则做了回调：每天02:00至09:00前，从个人云盘取回本人首次上传的文件可不限速、不限量，且不扣自用下载流量；同时免费用户每月自动获赠20GB文件首传流量"
-    },
-    {
       "id": "45ed8347328a",
       "title": "Show HN: HeadStart – Webcam head tracking for 100+ non-simulator games",
       "url": "https://headstart.decoupled.cam/announcement/",
@@ -871,19 +924,6 @@
       "summary_zh": "大家好，HeadStart是一款免费应用程序，可为Windows和Linux上的100多款游戏添加头部追踪功能。它可与普通网络摄像头（或任何"
     },
     {
-      "id": "f6770654b430",
-      "title": "muse最新可用免费30亿token，速度去领",
-      "url": "https://www.nodeseek.com/post-1123271-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797014303,
-      "fetched_at": 1797014710,
-      "summary": "https://t.me/masktai_bot?start=-OcYIwa7USgbaXl3",
-      "summary_zh": "（图片内容，点原帖查看）"
-    },
-    {
       "id": "475aab19b499",
       "title": "Brussels wants to hand Europeans' private data to US AI giants for free",
       "url": "https://www.opendemocracy.net/brussels-wants-to-hand-europeans-private-data-to-us-ai-giants-for-free/",
@@ -895,32 +935,6 @@
       "fetched_at": 1797014710,
       "summary": "",
       "title_zh": "布鲁塞尔希望免费将欧洲人的个人数据交给美国人工智能巨头"
-    },
-    {
-      "id": "7c4bb9dec5a8",
-      "title": "HumanWare BrailleNote Apex and FreeBSD via Bluetooth",
-      "url": "https://alfonsosiciliano.gitlab.io/posts/2026-12-03-freebsd-apex-bluetooth.html",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797012786,
-      "fetched_at": 1797014710,
-      "summary": "",
-      "title_zh": "通过蓝牙连接HumanWare BrailleNote Apex和FreeBSD"
-    },
-    {
-      "id": "6aa340a81dd8",
-      "title": "Aligner: Free, local-first agentic task coordination.",
-      "url": "https://xaido.com/aligner",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797010502,
-      "fetched_at": 1797014710,
-      "summary": "",
-      "title_zh": "Aligner：免费的、以本地为先的代理任务协调。"
     },
     {
       "id": "463097d7c657",
@@ -1084,19 +1098,6 @@
       "summary_zh": "适用于 Ubuntu 22.04 和 24.04 的免费开源 VPS 自动脚本 - Xray VMess VLESS 木马 Shadowsocks、Hysteria2、DNSTT、SSH WebSocket 负载、Ope"
     },
     {
-      "id": "cc4881e19c21",
-      "title": "Roost v1.0.0：iOS 第三方 X 客户端，开源、免费、原生、无广告",
-      "url": "https://www.v2ex.com/t/1263764",
-      "source": "V2EX",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796947405,
-      "fetched_at": 1796948913,
-      "summary": "最近刷 X 刷得越来越多，深感广告和 Bot 号越发污染时间线；另外也想验证下跨 Provider Agent 协作工作流，于是有了这款 Fable 规划，Neon 编写，Astra 审查的客户端。 [![首页时间线](https://i.imgur.com/6rA91zql.j",
-      "summary_zh": "最近刷 X 刷得越来越多，深感广告和 Bot 号越发污染时间线；另外也想验证下跨 Provider Agent 协作工作流，于是有了这款 Fable 规划，Neon 编写，Astra 审查的客户端。 [![首页时间线]("
-    },
-    {
       "id": "c5b642372236",
       "title": "Fencer Intel",
       "url": "https://www.producthunt.com/products/fencer-intel",
@@ -1179,6 +1180,20 @@
       "summary": "Disney+ Premium is Disney's top-tier subscription plan that provides ad-free streaming in up to 4K Ultra HD with HDR10, Dolby Vision, and Do",
       "title_zh": "ColonyMizukageFoster/disney-plus-premium：Disney+ Premium 是迪士尼的顶级订阅计划，可提供高达 4K 超高清的无广告流媒体，支持 HDR10、杜比视界和 Do",
       "summary_zh": "Disney+ Premium 是迪士尼的顶级订阅计划，可提供高达 4K 超高清的无广告流媒体，支持 HDR10、杜比视界和 Do"
+    },
+    {
+      "id": "04b3acfac0df",
+      "title": "Cyclopsdrocairn/netflix-premium：Netflix Premium is Netflix's top-tier subscription plan that provides ad-free streaming ",
+      "url": "https://github.com/Cyclopsdrocairn/netflix-premium",
+      "source": "GitHub",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796918328,
+      "fetched_at": 1797159194,
+      "summary": "Netflix Premium is Netflix's top-tier subscription plan that provides ad-free streaming in Ultra HD (4K) with HDR and spatial audio across u",
+      "title_zh": "Cyclopsdrocairn/netflix-premium：Netflix Premium 是 Netflix 的顶级订阅计划，提供无广告的超高清 (4K) 流媒体服务，支持 HDR 和空间音频。",
+      "summary_zh": "Netflix Premium 是 Netflix 的顶级订阅计划，提供无广告的超高清 (4K) 流媒体服务，支持 HDR 和空间音频。"
     },
     {
       "id": "107db3e6f6e4",
@@ -1331,20 +1346,6 @@
       "summary": "Hey LET, Got tired of clicking through dozens of WHMCS order pages just to see which budget / Asia-optimized VPS plans are actually in stock",
       "title_zh": "[工具] 构建 ebbr.dev — 库存 VPS 目录 + 免费免登录 MCP（Claude/Grok 机器人）",
       "summary_zh": "嘿，让我们厌倦了点击数十个 WHMCS 订单页面只是为了查看哪些预算/亚洲优化的 VPS 计划实际上有库存"
-    },
-    {
-      "id": "ca68d064fc53",
-      "title": "tadshino/free-model-rotation-skill-for-ai-agents：Agent skill for free-LLM operations — ① Monthly survey catches new free",
-      "url": "https://github.com/tadshino/free-model-rotation-skill-for-ai-agents",
-      "source": "GitHub",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796549739,
-      "fetched_at": 1797036433,
-      "summary": "Agent skill for free-LLM operations — ① Monthly survey catches new free models, tier changes & shutdowns from primary sources · ② Pinned usa",
-      "title_zh": "tadshino/free-model-rotation-skill-for-ai-agents：免费法学硕士业务的代理技能 — ① 每月调查从主要来源捕获新的免费模型、等级变更和关闭 · ② 固定美国",
-      "summary_zh": "免费法学硕士业务的代理技能 — ① 每月调查从主要来源捕获新的免费模型、等级变更和关闭 · ② 固定美国"
     }
   ],
   "held": []
