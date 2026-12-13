@@ -1,8 +1,117 @@
 {
-  "version": 85,
-  "updatedAt": "2026-12-13T13:38:55+08:00",
-  "fingerprint": "b67284d0db70d9944b71682cdd5f519c7fbfa3ed2b03d45167985e78314fd116",
+  "version": 86,
+  "updatedAt": "2026-12-13T15:29:49+08:00",
+  "fingerprint": "900edc0fb89d22f1970fe3c58734f9b768c38f782c0ab2cf359a964e8d6851cd",
   "items": [
+    {
+      "id": "2306669c6ae3",
+      "title": "Floodlight (Beta)",
+      "url": "https://www.producthunt.com/products/floodlight",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797146211,
+      "fetched_at": 1797065838,
+      "summary": "Free, on-device photo and video search",
+      "title_zh": "Floodlight：免费的设备上照片和视频搜索",
+      "summary_zh": "免费的设备上照片和视频搜索"
+    },
+    {
+      "id": "b633c7f23b1e",
+      "title": "Best Free Portfolio & Personal Website Templates in 2026 (With Live Demos)",
+      "url": "https://dev.to/qiangshen_wang_2c2a1ab03f/best-free-portfolio-personal-website-templates-in-2026-with-live-demos-9ni",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797144872,
+      "fetched_at": 1797146942,
+      "summary": "TL;DR: Looking for a clean, responsive portfolio template you can customize and deploy without paywalls or sign-up gates? Themedown offers 7",
+      "summary_zh": "TL;DR：正在寻找一个干净、响应灵敏的投资组合模板，您可以自定义和部署而无需付费专区或注册门槛？ Themedown 优惠 7",
+      "title_zh": "2026 年最佳免费作品集和个人网站模板（带现场演示）"
+    },
+    {
+      "id": "7995665ca868",
+      "title": "The 24px icon grid, in numbers (plus 12 free files)",
+      "url": "https://dev.to/kele8studio/the-24px-icon-grid-in-numbers-plus-12-free-files-4jak",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797144050,
+      "fetched_at": 1797146942,
+      "summary": "The 24px icon grid, in numbers (plus 12 free files) Icon sets go wrong in ways that are easy to avoid if you fix four numbers before drawing",
+      "summary_zh": "24px 图标网格，以数字表示（加上 12 个免费文件） 图标集出错的方式很容易避免，如果您在绘制之前修复四个数字",
+      "title_zh": "24px 图标网格，以数字表示（加上 12 个免费文件）"
+    },
+    {
+      "id": "59eee9f76fb9",
+      "title": "Watching competitor pricing pages without a database: a 6-hour n8n diff job",
+      "url": "https://dev.to/ukei/watching-competitor-pricing-pages-without-a-database-a-6-hour-n8n-diff-job-27je",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797143935,
+      "fetched_at": 1797146942,
+      "summary": "Pricing pages change quietly. A plan disappears, a free tier gets a new limit, a \"starting at\" number moves 20%. If you find out from a cust",
+      "summary_zh": "定价页面悄然变化。计划消失，免费套餐获得新的限制，“起始”数字移动 20%。如果您从客户处得知",
+      "title_zh": "在没有数据库的情况下查看竞争对手的定价页面：6 小时的 n8n diff 工作"
+    },
+    {
+      "id": "4d82fcfe812d",
+      "title": "免费服务清单更新：Add Mapricot to geocoding services list",
+      "url": "https://github.com/ripienaar/free-for-dev/commit/dffe1b3b0fbe5385c8554e372cead5fff6217e23",
+      "source": "free-for-dev",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797142228,
+      "fetched_at": 1797146942,
+      "summary": "Add Mapricot to geocoding services list",
+      "summary_zh": "将 Mapricot 添加到地理编码服务列表",
+      "title_zh": "免费服务清单更新：将 Mapricot 添加到地理编码服务列表"
+    },
+    {
+      "id": "0aa9a8047f15",
+      "title": "Show HN: Agent Routines, a free library of 72 copy-paste AI agent routines",
+      "url": "https://agentroutines.si/r",
+      "source": "Hacker News",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797141944,
+      "fetched_at": 1797146942,
+      "summary": "",
+      "title_zh": "Show HN：代理例程，一个包含 72 个复制粘贴 AI 代理例程的免费库"
+    },
+    {
+      "id": "f5ae04fb46da",
+      "title": "Valve 取消 2 月 Steam 新品节后，我花 10 天亲测全球 20 个游戏平台，整理了 68 篇免费开放发行知识库（附 AI Agent 提示词）",
+      "url": "https://www.v2ex.com/t/1264276",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797141271,
+      "fetched_at": 1797146942,
+      "summary": "本来我们自研的游戏卡着 2027 年春节档准备冲 2 月 Steam 新品节，结果 Valve 突然把 2 月新品节取消了，排期直接被打乱。 现在 AI 让做游戏快了很多，Steam 一周能涌上去上千款新游，单押一个平台确实走不通。过去 10 天我拿自己的游戏，把国内 8 个和海",
+      "summary_zh": "本来我们自研的游戏卡着 2027 年春节档准备冲 2 月 Steam 新品节，结果 Valve 突然把 2 月新品节取消了，排期直接被打乱。 现在 AI 让做游戏快了很多，Steam 一周能涌上去上千款新游，单押一个平台确实走不通。过去 10 天我拿自己的游戏，把国内 8 个和海"
+    },
+    {
+      "id": "7c1459865ca3",
+      "title": "做了个免费的 AI 测面相年龄网站",
+      "url": "https://www.v2ex.com/t/1264275",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797141257,
+      "fetched_at": 1797146942,
+      "summary": "做了个小网站，传张照片，让 AI 评估一下你大概多少岁 https://howolddoilook.dev/",
+      "summary_zh": "做了个小网站，传张照片，让 AI 评估一下你大概多少岁"
+    },
     {
       "id": "7c8c031b3517",
       "title": "Querying 2027 US Biomarker Blood-Panel & Longevity Clinic Prices via Free Remote MCP and CC BY 4.0 Open Data",
@@ -29,20 +138,6 @@
       "fetched_at": 1797140295,
       "summary": "1、muse的词元跟本身的免费额度是一个东西吗？2、下面这个bot说是签到够了给300亿词元，我先探探路。我到手了会给各位分享结果。邀请好友·免费领300亿Token（满300亿起兑）━━━━━━━━━━━━━🎁免费兑换规则（必须满300亿才可兑换）：•📅额度获取：进店送30亿（",
       "summary_zh": "1、muse的词元跟本身的免费额度是一个东西吗？2、下面这个bot说是签到够了给300亿词元，我先探探路。我到手了会给各位分享结果。邀请好友·免费领300亿Token（满300亿起兑）━━━━━━━━━━━━━🎁免费兑换规则（必须满300亿才可兑换）：•📅额度获取：进店送30亿（"
-    },
-    {
-      "id": "2306669c6ae3",
-      "title": "Floodlight",
-      "url": "https://www.producthunt.com/products/floodlight",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797136825,
-      "fetched_at": 1797065838,
-      "summary": "Free, on-device photo and video search",
-      "title_zh": "Floodlight：免费的设备上照片和视频搜索",
-      "summary_zh": "免费的设备上照片和视频搜索"
     },
     {
       "id": "2ecde6261aa3",
@@ -166,8 +261,8 @@
       "ts": 1797116314,
       "fetched_at": 1797140295,
       "summary": "Add app.page to Design and UI section Added a new entry for app.page in the Design and UI section.",
-      "summary_zh": "将 app.page 添加到设计和 UI 部分 在设计和 UI 部分添加了 app.page 的新条目。",
-      "title_zh": "免费服务清单更新：将 app.page 添加到设计和 UI 部分 在设计和 UI 部分添加了 ap"
+      "title_zh": "免费服务清单更新：将 app.page 添加到设计和 UI 部分 在设计和 UI 部分添加了 ap",
+      "summary_zh": "将 app.page 添加到设计和 UI 部分 在设计和 UI 部分添加了 app.page 的新条目。"
     },
     {
       "id": "70ff9c37e726",
@@ -253,34 +348,6 @@
       "title_zh": "PostgreSQL备份工具Databasus发布3.79.0：强制WAL保留限制、文件和SQLite备份"
     },
     {
-      "id": "7775f23256b5",
-      "title": "22 GB free, and the gate still said no: three limits, and only the quiet ones bite",
-      "url": "https://dev.to/ilya_mozerov_867dbdd91feb/22-gb-free-and-the-gate-still-said-no-three-limits-and-only-the-quiet-ones-bite-38cf",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797109453,
-      "fetched_at": 1797112371,
-      "summary": "A gate that decides whether another large model may load has three limits. One is about how much memory is free. The other two are about pre",
-      "summary_zh": "决定是否可以加载另一个大型模型的门具有三个限制。一是关于有多少内存是可用的。另外两个是关于预",
-      "title_zh": "22 GB 免费，但大门仍然拒绝：三个限制，只有安静的人才会咬人"
-    },
-    {
-      "id": "f3c94cceb5a1",
-      "title": "Better subtitles in Kodi and Stremio with one free API key",
-      "url": "https://dev.to/sudoflix/better-subtitles-in-kodi-and-stremio-with-one-free-api-key-2j2p",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797108387,
-      "fetched_at": 1797108538,
-      "summary": "Disclosure: I build Wyzie Subs, the service behind both add-ons below. A free key works; the paid parts are marked. If a Kodi or Stremio sub",
-      "title_zh": "使用一个免费 API 密钥在 Kodi 和 Stremio 中提供更好的字幕",
-      "summary_zh": "披露：我构建了 Wyzie Subs，这是下面两个附加组件背后的服务。免费钥匙即可使用；付费部分已标记。如果 Kodi 或 Stremio 子系统"
-    },
-    {
       "id": "1f8bb3cd68da",
       "title": "awesome-free-ai-apis Maps 89 Providers and 458 Free Routes",
       "url": "https://dev.to/dd8888/awesome-free-ai-apis-maps-89-providers-and-458-free-routes-2b6f",
@@ -308,20 +375,6 @@
       "title_zh": "OpenPing – 自托管 Slack 替代方案，免费提供 SSO/SIEM/合规性"
     },
     {
-      "id": "538eede15e26",
-      "title": "12 Free Open-Source Tools That Replaced My Paid Subscriptions in 2026",
-      "url": "https://dev.to/aa8601213213/12-free-open-source-tools-that-replaced-my-paid-subscriptions-in-2026-3de3",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797105283,
-      "fetched_at": 1797108538,
-      "summary": "If you audit your monthly bank statement as a developer or power user in 2026, you will probably spot a familiar pattern: utility subscripti",
-      "summary_zh": "如果您在 2026 年以开发人员或高级用户的身份审核每月的银行对账单，您可能会发现一个熟悉的模式：实用程序下标",
-      "title_zh": "2026 年取代我付费订阅的 12 个免费开源工具"
-    },
-    {
       "id": "edca14d85445",
       "title": "STARMEXXX/rip-gpt-6.3-astra：openai wants $500/mo for astra. this runs the strongest free model your computer can handle.",
       "url": "https://github.com/STARMEXXX/rip-gpt-6.3-astra",
@@ -337,7 +390,7 @@
     },
     {
       "id": "5442d14cfa1d",
-      "title": "OpenVFXStudio/Open-VFX-Studio：Free, open-source AI video editor and local AI video generator. Your own agent (Claude Cod",
+      "title": "OpenVFXStudio/Open-VFX-Studio：Make AI videos for free and edit them with your own agent. Open-source Hugging Face models",
       "url": "https://github.com/OpenVFXStudio/Open-VFX-Studio",
       "source": "GitHub",
       "category": "AI额度与工具",
@@ -345,7 +398,7 @@
       "expiry": "",
       "ts": 1797089222,
       "fetched_at": 1797132217,
-      "summary": "Free, open-source AI video editor and local AI video generator. Your own agent (Claude Code, Codex, Gemini) edits through MCP; open-source i",
+      "summary": "Make AI videos for free and edit them with your own agent. Open-source Hugging Face models for video, image, music and voice run on your PC,",
       "title_zh": "OpenVFXStudio/Open-VFX-Studio：免费、开源的 AI 视频编辑器和本地 AI 视频生成器。您自己的代理（Claude Code、Codex、Gemini）通过 MCP 进行编辑；开源我",
       "summary_zh": "免费、开源的 AI 视频编辑器和本地 AI 视频生成器。您自己的代理（Claude Code、Codex、Gemini）通过 MCP 进行编辑；开源我"
     },
@@ -750,20 +803,6 @@
       "summary_zh": "之前邮件服务有问题，一直收不到邮件，现在恢复了，已经成功两台，还能申请个4c16g的等会再说吧"
     },
     {
-      "id": "f43dd818b6df",
-      "title": "免费服务清单更新：Add Ravenstash to Artifact Repos",
-      "url": "https://github.com/ripienaar/free-for-dev/commit/284d3475f819933cf7143f4d71ce64328050ec6f",
-      "source": "free-for-dev",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797015590,
-      "fetched_at": 1797019857,
-      "summary": "Add Ravenstash to Artifact Repos",
-      "title_zh": "免费服务清单更新：将 Ravenstash 添加到 Artifact 存储库",
-      "summary_zh": "将 Ravenstash 添加到 Artifact 存储库"
-    },
-    {
       "id": "69f79530e246",
       "title": "123网盘真的有人在用吗？",
       "url": "https://www.nodeseek.com/post-1123272-1",
@@ -881,19 +920,6 @@
       "fetched_at": 1797004713,
       "summary": "- **简体中文主站（星入幻境）** [https://www.xrhshui.com/zh/](https://www.xrhshui.com/zh/) - **英文主站（XEROSH）** [https://www.xrhshui.com/](https://www.xrhs",
       "summary_zh": "- **简体中文主站（星入幻境）** [ - **英文主站（XEROSH）** ["
-    },
-    {
-      "id": "66f2daef15d0",
-      "title": "Patched – free, open-source Mac app updater, Homebrew, Sparkle, Electron",
-      "url": "https://patched.im/",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797001037,
-      "fetched_at": 1797004713,
-      "summary": "",
-      "title_zh": "已修补 – 免费、开源 Mac 应用程序更新程序、Homebrew、Sparkle、Electron"
     },
     {
       "id": "aef8d2ed63a3",
@@ -1141,19 +1167,6 @@
       "summary_zh": "每个免费 AI API 的精选工厂：89 个经过验证的提供商、458 个免费模型以及每月多达 200,000 个免费请求。"
     },
     {
-      "id": "ad326e01c075",
-      "title": "做了两个免安装的免费网页小工具 + 开源 6 大行业评论区问价词库（小红书 / 抖音运营避坑）",
-      "url": "https://www.v2ex.com/t/1263730",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796905807,
-      "fetched_at": 1796913063,
-      "summary": "平时在做小红书和抖音的桌面运营工具，发现很多做本地门店、家装、摄影和 B2B 的朋友，一上来并不是缺工具，而是根本不知道「评论区包含词 / 排除词」该怎么配——最常见的翻车就是把“多少钱”单独设成包含词，结果筛出一堆“这也太贵了多少钱啊”的吐槽评论。 为了方便大家不用装任何东西就",
-      "summary_zh": "平时在做小红书和抖音的桌面运营工具，发现很多做本地门店、家装、摄影和 B2B 的朋友，一上来并不是缺工具，而是根本不知道「评论区包含词 / 排除词」该怎么配——最常见的翻车就是把“多少钱”单独设成包含词，结果筛出一堆“这也太贵了多少钱啊”的吐槽评论。 为了方便大家不用装任何东西就"
-    },
-    {
       "id": "5047f01a23de",
       "title": "NolimitHost Budget Sale│Offers from €12.99/year! | NVMe KVM VPS | Freebie | DE, NL, CHI",
       "url": "https://lowendtalk.com/discussion/224819/nolimithost-budget-sale-offers-from-12-99-year-nvme-kvm-vps-freebie-de-nl-chi",
@@ -1207,19 +1220,6 @@
       "fetched_at": 1796879286,
       "summary": "注册年限每满一年 5TB，最多 90TB， 还有 900 元 18 年的 vip 活动到元宵节 2027 年 02 月 20 日(周六) 23:59:59 结束 活动链接 https://115.com/storage/endorse > 注意：没开通 VIP 每月最高上传 50",
       "summary_zh": "注册年限每满一年 5TB，最多 90TB， 还有 900 元 18 年的 vip 活动到元宵节 2027 年 02 月 20 日(周六) 23:59:59 结束 活动链接 > 注意：没开通 VIP 每月最高上传 50"
-    },
-    {
-      "id": "dbb063ae73b5",
-      "title": "115 网盘现在可以领免费空间（非推广）",
-      "url": "https://www.v2ex.com/t/1263525",
-      "source": "V2EX",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796868882,
-      "fetched_at": 1797140295,
-      "summary": "每注册一年=5tb 空间 是个限时活动，登录以后就能看见 https://115.com/storage/endorse",
-      "summary_zh": "每注册一年=5tb 空间 是个限时活动，登录以后就能看见"
     },
     {
       "id": "647431107858",
