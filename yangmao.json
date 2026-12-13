@@ -1,8 +1,75 @@
 {
-  "version": 92,
-  "updatedAt": "2026-12-13T23:50:53+08:00",
-  "fingerprint": "f293619a4bc52ace38dab39b25df2b07b2193f1c9d9f6afc71c1cce2c854a93d",
+  "version": 93,
+  "updatedAt": "2026-12-14T00:51:31+08:00",
+  "fingerprint": "8fe7565c7a4a9fe7c49fdff7a107113405502e8de2126fba69ff264f90bd4786",
   "items": [
+    {
+      "id": "ed38608af8d4",
+      "title": "实测 Dot 确实有每日限额",
+      "url": "https://www.nodeseek.com/post-1127612-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797180602,
+      "fetched_at": 1797180642,
+      "summary": "蹬了一下午和晚上，做玩具项目用免费的token还是很舒服的",
+      "summary_zh": "蹬了一下午和晚上，做玩具项目用免费的token还是很舒服的"
+    },
+    {
+      "id": "50ea56c296e5",
+      "title": "[存档]Niihost 美国精品 VPS $0.99/M 秒杀",
+      "url": "https://www.nodeseek.com/post-1127611-1",
+      "source": "NodeSeek",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797180584,
+      "fetched_at": 1797180642,
+      "summary": "🇺🇸美国洛杉矶·三网优化CPU2Core内存1GB硬盘10GBNVMe带宽100Mbps流量100GB💻基本信息++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[1m硬",
+      "summary_zh": "🇺🇸美国洛杉矶·三网优化CPU2Core内存1GB硬盘10GBNVMe带宽100Mbps流量100GB💻基本信息++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[1m硬"
+    },
+    {
+      "id": "2306669c6ae3",
+      "title": "Floodlight (Beta)",
+      "url": "https://www.producthunt.com/products/floodlight",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797180482,
+      "fetched_at": 1797065838,
+      "summary": "Free, on-device photo and video search",
+      "title_zh": "Floodlight：免费的设备上照片和视频搜索",
+      "summary_zh": "免费的设备上照片和视频搜索"
+    },
+    {
+      "id": "f88825592da6",
+      "title": "WorkTada",
+      "url": "https://www.producthunt.com/products/worktada",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797178115,
+      "fetched_at": 1797153668,
+      "summary": "Your free work portfolio",
+      "title_zh": "WorkTada：您的免费工作组合",
+      "summary_zh": "您的免费工作组合"
+    },
+    {
+      "id": "b28d6be99e36",
+      "title": "做了个网页表格转 Excel 的 Chrome 扩展，保留 SKU 前导零和长订单号，想找库存/采购场景实测",
+      "url": "https://www.v2ex.com/t/1264369",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797177467,
+      "fetched_at": 1797180642,
+      "summary": "开发者自荐：GridSail 是我做的一个小工具，主要面向需要从网页整理库存、供应商价格表、研究数据的人。当前扩展功能免费，无需账号，表格在本机处理。 ## 想解决的具体问题 - `000042` 这样的 SKU 导出后变成 `42`； - 长订单号进 Excel 后被科学计数法",
+      "summary_zh": "开发者自荐：GridSail 是我做的一个小工具，主要面向需要从网页整理库存、供应商价格表、研究数据的人。当前扩展功能免费，无需账号，表格在本机处理。 ## 想解决的具体问题 - `000042` 这样的 SKU 导出后变成 `42`； - 长订单号进 Excel 后被科学计数法"
+    },
     {
       "id": "9bd73054d3a0",
       "title": "最近免费GPT中转怎么这么多 又注册个能爽蹬的",
@@ -45,20 +112,6 @@
       "summary_zh": "在浏览器中运行的 AI 母带处理 – 无需上传至母带"
     },
     {
-      "id": "f88825592da6",
-      "title": "WorkTada",
-      "url": "https://www.producthunt.com/products/worktada",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797174841,
-      "fetched_at": 1797153668,
-      "summary": "Your free work portfolio",
-      "title_zh": "WorkTada：您的免费工作组合",
-      "summary_zh": "您的免费工作组合"
-    },
-    {
       "id": "87f499b7b9d1",
       "title": "Same-Photo AI Image-to-Video Test (2026): Unedited 5s MP4s, Label Preservation & Watermark Placement Proof",
       "url": "https://dev.to/lion_zhanl_74eb3870e22a92/same-photo-ai-image-to-video-test-2026-unedited-5s-mp4s-label-preservation-watermark-3ee6",
@@ -83,8 +136,8 @@
       "ts": 1797174060,
       "fetched_at": 1797176991,
       "summary": "Hi HN, Prismio is a compiled systems language where you write ordinary code and the compiler decides how each allocation is managed: stack,",
-      "summary_zh": "您好，HN，Prismio 是一种编译系统语言，您可以在其中编写普通代码，编译器决定如何管理每个分配：堆栈、",
-      "title_zh": "Show HN：Prismio，一种没有 GC、free() 或生命周期注释的系统语言"
+      "title_zh": "Show HN：Prismio，一种没有 GC、free() 或生命周期注释的系统语言",
+      "summary_zh": "您好，HN，Prismio 是一种编译系统语言，您可以在其中编写普通代码，编译器决定如何管理每个分配：堆栈、"
     },
     {
       "id": "d0b575203400",
@@ -151,8 +204,8 @@
       "ts": 1797169996,
       "fetched_at": 1797176991,
       "summary": "CentrixNodes | NEW $7/YR VPS! | $0.75/mo VPS | IPv4 from $15/yr | 30TB + FREE 5TB BW | 10Gbps Dedis $0.75 VPS!!! Hello LowEndTalk, We've exp",
-      "summary_zh": "Centrix 节点 |新的 7 美元/年 VPS！ | VPS 0.75 美元/月 | IPv4 起 15 美元/年 | 30TB + 免费 5TB 带宽 | 10Gbps Dedis 0.75 美元 VPS！！！你好 LowEndTalk，我们已经体验过了",
-      "title_zh": "Centrix 节点 |新的 7 美元/年 VPS！ | VPS 0.75 美元/月 | IPv4 起 15 美元/年 | 30TB + 免费 5TB 带宽 | 10Gbps 德迪"
+      "title_zh": "Centrix 节点 |新的 7 美元/年 VPS！ | VPS 0.75 美元/月 | IPv4 起 15 美元/年 | 30TB + 免费 5TB 带宽 | 10Gbps 德迪",
+      "summary_zh": "Centrix 节点 |新的 7 美元/年 VPS！ | VPS 0.75 美元/月 | IPv4 起 15 美元/年 | 30TB + 免费 5TB 带宽 | 10Gbps Dedis 0.75 美元 VPS！！！你好 LowEndTalk，我们已经体验过了"
     },
     {
       "id": "3339837c913b",
@@ -412,20 +465,6 @@
       "fetched_at": 1797153668,
       "summary": "",
       "title_zh": "Snapshot.news – 免费、无限的新闻作为人工智能代理的一张图片"
-    },
-    {
-      "id": "2306669c6ae3",
-      "title": "Floodlight (Beta)",
-      "url": "https://www.producthunt.com/products/floodlight",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797146211,
-      "fetched_at": 1797065838,
-      "summary": "Free, on-device photo and video search",
-      "title_zh": "Floodlight：免费的设备上照片和视频搜索",
-      "summary_zh": "免费的设备上照片和视频搜索"
     },
     {
       "id": "b633c7f23b1e",
@@ -955,32 +994,6 @@
       "summary_zh": "怎么没有显示始终免费的"
     },
     {
-      "id": "9908748d22c0",
-      "title": "甲骨文PAYG的免费额度到底是2h12g还是4h24g",
-      "url": "https://www.nodeseek.com/post-1123400-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797032274,
-      "fetched_at": 1797032570,
-      "summary": "升级后额度是不是变成4h24g了？到底去哪里看？",
-      "summary_zh": "升级后额度是不是变成4h24g了？到底去哪里看？"
-    },
-    {
-      "id": "0653bd5d3b53",
-      "title": "NamesLink的免费.xyz活动改成0.01刀了",
-      "url": "https://www.nodeseek.com/post-1123348-1",
-      "source": "NodeSeek",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797022685,
-      "fetched_at": 1797024519,
-      "summary": "rt，可能是防止滥用薅羊毛毕竟前几天的ola.cv已经被薅秃了，开始删域名了活动地址：https://www.nameslink.com/zh/promotion/freedomain#offers试了试它们的Ai建站，感觉这个一套workflow有点东西，就是不知道以后会不会开",
-      "summary_zh": "rt，可能是防止滥用薅羊毛毕竟前几天的ola.cv已经被薅秃了，开始删域名了活动地址："
-    },
-    {
       "id": "efac3497c73a",
       "title": "Looking for VPS in Turkey",
       "url": "https://lowendtalk.com/discussion/224921/looking-for-vps-in-turkey",
@@ -1100,19 +1113,6 @@
       "fetched_at": 1796973593,
       "summary": "上海联通，打电话或者联通 app 联系 客服 说： “我要办理上海联通 0 元 70G 流量业务” 短信验证后，每个月 70g 通用流量",
       "summary_zh": "上海联通，打电话或者联通 app 联系 客服 说： “我要办理上海联通 0 元 70G 流量业务” 短信验证后，每个月 70g 通用流量"
-    },
-    {
-      "id": "62117f327d97",
-      "title": "给 macOS 造了个毫无“存在感”的效率玩具 FlickPill，公测免费求拍砖",
-      "url": "https://www.v2ex.com/t/1263875",
-      "source": "V2EX",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796967029,
-      "fetched_at": 1796967972,
-      "summary": "先放 3 分钟演示视频，用 Google Neon + Gemini tts 做的： https://www.bilibili.com/video/BV1aBCWz2EzY/ 最近几天又写了个叫 FlickPill 的小玩具，设计原则就一条：平时毫无存在感。 主要动机就是，我现在",
-      "summary_zh": "先放 3 分钟演示视频，用 Google Neon + Gemini tts 做的： 最近几天又写了个叫 FlickPill 的小玩具，设计原则就一条：平时毫无存在感。 主要动机就是，我现在"
     },
     {
       "id": "c19a4509da48",
