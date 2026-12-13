@@ -1,8 +1,91 @@
 {
-  "version": 91,
-  "updatedAt": "2026-12-13T22:40:55+08:00",
-  "fingerprint": "ec8961a03ab10affea642c60110c1823c68c077d59870e811d6bb04db578b8f9",
+  "version": 92,
+  "updatedAt": "2026-12-13T23:50:53+08:00",
+  "fingerprint": "f293619a4bc52ace38dab39b25df2b07b2193f1c9d9f6afc71c1cce2c854a93d",
   "items": [
+    {
+      "id": "9bd73054d3a0",
+      "title": "最近免费GPT中转怎么这么多 又注册个能爽蹬的",
+      "url": "https://www.nodeseek.com/post-1127482-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797176592,
+      "fetched_at": 1797176991,
+      "summary": "之前一直用星驰的但是星驰限制有点多刚才朋友又发我一个注册了看下能爽蹬注册地址点击直达含AFF介意可自行去掉余额每天签到越用越多并发限制40后面不知道会不会改当前可用模型如下图",
+      "summary_zh": "之前一直用星驰的但是星驰限制有点多刚才朋友又发我一个注册了看下能爽蹬注册地址点击直达含AFF介意可自行去掉余额每天签到越用越多并发限制40后面不知道会不会改当前可用模型如下图"
+    },
+    {
+      "id": "5676d974e3a5",
+      "title": "FluentVoice Pro 1.6.9: Polish voices, and the release I pulled within the hour",
+      "url": "https://dev.to/nickotmazgin/fluentvoice-pro-169-polish-voices-and-the-release-i-pulled-within-the-hour-397a",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797176026,
+      "fetched_at": 1797176991,
+      "summary": "FluentVoice Pro is my free, open-source text-to-speech app for Windows: select or copy text anywhere, press a hotkey, and it reads it aloud",
+      "summary_zh": "FluentVoice Pro 是我的免费开源文本转语音应用程序，适用于 Windows：在任意位置选择或复制文本，按热键，它就会大声朗读",
+      "title_zh": "FluentVoice Pro 1.6.9：优化声音，以及我在一小时内发布的版本"
+    },
+    {
+      "id": "108cd114a8f6",
+      "title": "Free AI Mastering",
+      "url": "https://www.producthunt.com/products/free-ai-mastering",
+      "source": "Product Hunt",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797174965,
+      "fetched_at": 1797153668,
+      "summary": "AI mastering that runs in your browser – no upload to master",
+      "title_zh": "Free AI Mastering：在浏览器中运行的 AI 母带处理 – 无需上传至母带",
+      "summary_zh": "在浏览器中运行的 AI 母带处理 – 无需上传至母带"
+    },
+    {
+      "id": "f88825592da6",
+      "title": "WorkTada",
+      "url": "https://www.producthunt.com/products/worktada",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797174841,
+      "fetched_at": 1797153668,
+      "summary": "Your free work portfolio",
+      "title_zh": "WorkTada：您的免费工作组合",
+      "summary_zh": "您的免费工作组合"
+    },
+    {
+      "id": "87f499b7b9d1",
+      "title": "Same-Photo AI Image-to-Video Test (2026): Unedited 5s MP4s, Label Preservation & Watermark Placement Proof",
+      "url": "https://dev.to/lion_zhanl_74eb3870e22a92/same-photo-ai-image-to-video-test-2026-unedited-5s-mp4s-label-preservation-watermark-3ee6",
+      "source": "Dev.to",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797174444,
+      "fetched_at": 1797176991,
+      "summary": "Disclosure: Published by the independent engineering team behind Generator AI Free ( https://generatoraifree.com ), a 38-model browser AI vi",
+      "summary_zh": "披露：由 Generator AI Free ( ) 背后的独立工程团队发布，这是一个 38 模型浏览器 AI vi",
+      "title_zh": "同照片 AI 图像转视频测试 (2026)：未经编辑的 5s MP4、标签保留和水印放置证明"
+    },
+    {
+      "id": "f4657b22d163",
+      "title": "Show HN: Prismio, a systems language with no GC, free() or lifetime annotations",
+      "url": "https://prismio.org",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797174060,
+      "fetched_at": 1797176991,
+      "summary": "Hi HN, Prismio is a compiled systems language where you write ordinary code and the compiler decides how each allocation is managed: stack,",
+      "summary_zh": "您好，HN，Prismio 是一种编译系统语言，您可以在其中编写普通代码，编译器决定如何管理每个分配：堆栈、",
+      "title_zh": "Show HN：Prismio，一种没有 GC、free() 或生命周期注释的系统语言"
+    },
     {
       "id": "d0b575203400",
       "title": "龟壳非主区免费吗？",
@@ -44,34 +127,6 @@
       "title_zh": "显示 HN：Emuly，一个在 GitHub Codespace 中运行的免费 Android 模拟器"
     },
     {
-      "id": "108cd114a8f6",
-      "title": "Free AI Mastering",
-      "url": "https://www.producthunt.com/products/free-ai-mastering",
-      "source": "Product Hunt",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797171131,
-      "fetched_at": 1797153668,
-      "summary": "AI mastering that runs in your browser – no upload to master",
-      "title_zh": "Free AI Mastering：在浏览器中运行的 AI 母带处理 – 无需上传至母带",
-      "summary_zh": "在浏览器中运行的 AI 母带处理 – 无需上传至母带"
-    },
-    {
-      "id": "f88825592da6",
-      "title": "WorkTada",
-      "url": "https://www.producthunt.com/products/worktada",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797170966,
-      "fetched_at": 1797153668,
-      "summary": "Your free work portfolio",
-      "title_zh": "WorkTada：您的免费工作组合",
-      "summary_zh": "您的免费工作组合"
-    },
-    {
       "id": "bfb7cc484338",
       "title": "Can a small, local AI hack? Part 3: how to defend yourself",
       "url": "https://dev.to/aikahub/can-a-small-local-ai-hack-part-3-how-to-defend-yourself-3coe",
@@ -82,8 +137,22 @@
       "ts": 1797170703,
       "fetched_at": 1797172824,
       "summary": "In the first two parts ( the escape test , what it finds valuable ) we watched what a small, free, uncensored model manages on a home machin",
-      "summary_zh": "在前两部分（逃脱测试，它发现有价值的东西）中，我们观察了一个小型的、免费的、未经审查的模型在家用机器上的管理情况。",
-      "title_zh": "小型本地人工智能可以破解吗？第三部分：如何保护自己"
+      "title_zh": "小型本地人工智能可以破解吗？第三部分：如何保护自己",
+      "summary_zh": "在前两部分（逃脱测试，它发现有价值的东西）中，我们观察了一个小型的、免费的、未经审查的模型在家用机器上的管理情况。"
+    },
+    {
+      "id": "12803262ac12",
+      "title": "CentrixNodes | NEW $7/YR VPS! | $0.75/mo VPS | IPv4 from $15/yr | 30TB + FREE 5TB BW | 10Gbps Dedi",
+      "url": "https://lowendtalk.com/discussion/224989/centrixnodes-new-7-yr-vps-0-75-mo-vps-ipv4-from-15-yr-30tb-free-5tb-bw-10gbps-dedi",
+      "source": "LowEndTalk",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797169996,
+      "fetched_at": 1797176991,
+      "summary": "CentrixNodes | NEW $7/YR VPS! | $0.75/mo VPS | IPv4 from $15/yr | 30TB + FREE 5TB BW | 10Gbps Dedis $0.75 VPS!!! Hello LowEndTalk, We've exp",
+      "summary_zh": "Centrix 节点 |新的 7 美元/年 VPS！ | VPS 0.75 美元/月 | IPv4 起 15 美元/年 | 30TB + 免费 5TB 带宽 | 10Gbps Dedis 0.75 美元 VPS！！！你好 LowEndTalk，我们已经体验过了",
+      "title_zh": "Centrix 节点 |新的 7 美元/年 VPS！ | VPS 0.75 美元/月 | IPv4 起 15 美元/年 | 30TB + 免费 5TB 带宽 | 10Gbps 德迪"
     },
     {
       "id": "3339837c913b",
@@ -165,8 +234,8 @@
       "ts": 1797166028,
       "fetched_at": 1797167896,
       "summary": "Dewlance® is a trusted hosting company with 17 years of experience. We offer NAT VPS and Linux VPS. We provide ready-to-use Linux NAT VPS so",
-      "summary_zh": "Dewlance® 是一家值得信赖的托管公司，拥有 17 年的经验。我们提供 NAT VPS 和 Linux VPS。我们提供即用型 Linux NAT VPS，因此",
-      "title_zh": "NAT VPS - 西班牙-20 个端口 + SSH |端口映射 | 30 多个应用程序和 10 个操作系统 |每年 11 美元赠品 - Dewlance"
+      "title_zh": "NAT VPS - 西班牙-20 个端口 + SSH |端口映射 | 30 多个应用程序和 10 个操作系统 |每年 11 美元赠品 - Dewlance",
+      "summary_zh": "Dewlance® 是一家值得信赖的托管公司，拥有 17 年的经验。我们提供 NAT VPS 和 Linux VPS。我们提供即用型 Linux NAT VPS，因此"
     },
     {
       "id": "b66f02e40be5",
@@ -481,20 +550,6 @@
       "summary_zh": "1、muse的词元跟本身的免费额度是一个东西吗？2、下面这个bot说是签到够了给300亿词元，我先探探路。我到手了会给各位分享结果。邀请好友·免费领300亿Token（满300亿起兑）━━━━━━━━━━━━━🎁免费兑换规则（必须满300亿才可兑换）：•📅额度获取：进店送30亿（"
     },
     {
-      "id": "2ecde6261aa3",
-      "title": "I published every 2027 daylight saving change as an open dataset. Here is what building a time-zone tool taught me",
-      "url": "https://dev.to/sharjeel6430star/i-published-every-2027-daylight-saving-change-as-an-open-dataset-here-is-what-building-a-time-zone-b13",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797136022,
-      "fetched_at": 1797140295,
-      "summary": "Quick disclosure before anything else: I run ZoneBridge, a free time-zone converter and meeting planner, and AI assisted with drafting this",
-      "summary_zh": "首先快速披露一下：我运行 ZoneBridge，一个免费的时区转换器和会议策划器，人工智能协助起草了这份文件",
-      "title_zh": "我将 2027 年夏令时的每一次变化发布为开放数据集。这是构建时区工具教会我的"
-    },
-    {
       "id": "906bf797be7a",
       "title": "**Title: Oracle Cloud Free Tier Signup – Recent Experiences and ABC Errors**",
       "url": "https://lowendtalk.com/discussion/224966/title-oracle-cloud-free-tier-signup-recent-experiences-and-abc-errors",
@@ -507,20 +562,6 @@
       "summary": "Hi everyone, I'm trying to sign up for Oracle Cloud Free Tier, but the account creation process keeps failing with an ABC error. I'm based i",
       "title_zh": "**标题：Oracle 云免费套餐注册 – 近期体验和 ABC 错误**",
       "summary_zh": "大家好，我正在尝试注册 Oracle Cloud 免费套餐，但帐户创建过程不断失败，并出现 ABC 错误。我立足于我"
-    },
-    {
-      "id": "693ec6e119fd",
-      "title": "Upscayl Not Working? Vulkan, GPU ID and the Settings That Actually Fix It",
-      "url": "https://dev.to/_gary_f8a5c9d66a48f501/upscayl-not-working-vulkan-gpu-id-and-the-settings-that-actually-fix-it-169j",
-      "source": "Dev.to",
-      "category": "GPU算力",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797130800,
-      "fetched_at": 1797132217,
-      "summary": "Upscayl is a free, open-source desktop app that upscales low-resolution images with Real-ESRGAN models. Most guides stop at \"pick an image,",
-      "summary_zh": "Upscayl 是一款免费的开源桌面应用程序，可使用 Real-ESRGAN 模型升级低分辨率图像。大多数指南停留在“选择一张图像，",
-      "title_zh": "Upscayl 不工作？ Vulkan、GPU ID 以及实际修复它的设置"
     },
     {
       "id": "aec673cbba01",
@@ -927,19 +968,6 @@
       "summary_zh": "升级后额度是不是变成4h24g了？到底去哪里看？"
     },
     {
-      "id": "4abf196c2b27",
-      "title": "FreeBSD Receives $450k+ USD for Work on AI-Assisted Vulnerability Discovery",
-      "url": "https://www.phoronix.com/news/FreeBSD-450k-AI-Bug-Discovery",
-      "source": "Hacker News",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797029898,
-      "fetched_at": 1797032570,
-      "summary": "",
-      "title_zh": "FreeBSD 因人工智能辅助漏洞发现工作获得超过 45 万美元的奖励"
-    },
-    {
       "id": "0653bd5d3b53",
       "title": "NamesLink的免费.xyz活动改成0.01刀了",
       "url": "https://www.nodeseek.com/post-1123348-1",
@@ -965,19 +993,6 @@
       "summary": "Hi everyone, I'm looking for a VPS in Turkey. If you have any available offers, please feel free to share them here or send me a PM. Thanks!",
       "title_zh": "寻找土耳其的VPS",
       "summary_zh": "大家好，我正在土耳其寻找 VPS。如果您有任何可用的优惠，请随时在这里分享或给我发私信。谢谢！"
-    },
-    {
-      "id": "aecceae25797",
-      "title": "Netcup的免费EOS羊毛配置出来后，感觉甲骨文暂时不香了。但...就怕被EOS反撸。",
-      "url": "https://www.nodeseek.com/post-1123322-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797019635,
-      "fetched_at": 1797019857,
-      "summary": "应该不会被反撸吧？也没让填写什么付款信息绑卡什么的。就是不知能用到2027什么时候。但是免费配置真的很能打，暂时把甲骨文比下去了。",
-      "summary_zh": "应该不会被反撸吧？也没让填写什么付款信息绑卡什么的。就是不知能用到2027什么时候。但是免费配置真的很能打，暂时把甲骨文比下去了。"
     },
     {
       "id": "463097d7c657",
