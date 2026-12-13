@@ -1,8 +1,63 @@
 {
-  "version": 88,
-  "updatedAt": "2026-12-13T18:54:02+08:00",
-  "fingerprint": "5e18c3424e6fb9b7213daf1b81656cd7fc77b3e6ab1241478973dcf7038bdc85",
+  "version": 89,
+  "updatedAt": "2026-12-13T20:00:29+08:00",
+  "fingerprint": "971ac30099c8c3d32df6bb45ea6ae4b9fac83f755576691af819f5b04f96845e",
   "items": [
+    {
+      "id": "d84c1f638ef7",
+      "title": "Background removal in the browser with transformers.js: what worked and what didn't",
+      "url": "https://dev.to/peach_s_fed4210b5fb3df7ad/background-removal-in-the-browser-with-transformersjs-what-worked-and-what-didnt-1ac3",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797163028,
+      "fetched_at": 1797163165,
+      "summary": "Background removers are one of the most-searched \"free AI tools\", and almost all of them upload your photo to a server and charge credits fo",
+      "summary_zh": "背景去除器是搜索次数最多的“免费人工智能工具”之一，几乎所有这些工具都会将您的照片上传到服务器并收取积分",
+      "title_zh": "使用 Transformers.js 在浏览器中去除背景：哪些有效，哪些无效"
+    },
+    {
+      "id": "897750d5c867",
+      "title": "Show HN: I built a fast, distraction-free LingQ alternative Rust and Python NLP",
+      "url": "https://shumok.app/",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797162932,
+      "fetched_at": 1797163165,
+      "summary": "I've been juggling a few tools like LingQ, Readlang, and even Lute (I like the idea of word linking), so I built my own reader. It's called",
+      "summary_zh": "我一直在使用一些工具，比如 LingQ、Readlang，甚至 Lute（我喜欢单词链接的想法），所以我构建了自己的阅读器。它被称为",
+      "title_zh": "Show HN：我构建了一个快速、无干扰的 LingQ 替代 Rust 和 Python NLP"
+    },
+    {
+      "id": "4fba3b08fb5c",
+      "title": "魔搭免费GPU跑开源9B大模型，服务都起来了，浏览器打不开聊天页面，求大佬指路",
+      "url": "https://www.nodeseek.com/post-1126852-1",
+      "source": "NodeSeek",
+      "category": "GPU算力",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797162844,
+      "fetched_at": 1797163165,
+      "summary": "新人请教，我在魔搭免费GPU实例里跑一个开源9BGGUF模型，现在卡在最后一步。已经完成的：模型文件下载和校验成功，llama.cpp编译成功。llama-server已经启动，实例里面访问8080端口，健康检查返回正常。OpenWebUI聊天页面已经装好，实例里面访问3000端",
+      "summary_zh": "新人请教，我在魔搭免费GPU实例里跑一个开源9BGGUF模型，现在卡在最后一步。已经完成的：模型文件下载和校验成功，llama.cpp编译成功。llama-server已经启动，实例里面访问8080端口，健康检查返回正常。OpenWebUI聊天页面已经装好，实例里面访问3000端"
+    },
+    {
+      "id": "108cd114a8f6",
+      "title": "Free AI Mastering",
+      "url": "https://www.producthunt.com/products/free-ai-mastering",
+      "source": "Product Hunt",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797162755,
+      "fetched_at": 1797153668,
+      "summary": "AI mastering that runs in your browser – no upload to master",
+      "title_zh": "Free AI Mastering：在浏览器中运行的 AI 母带处理 – 无需上传至母带",
+      "summary_zh": "在浏览器中运行的 AI 母带处理 – 无需上传至母带"
+    },
     {
       "id": "f88825592da6",
       "title": "WorkTada",
@@ -11,7 +66,7 @@
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1797159165,
+      "ts": 1797162732,
       "fetched_at": 1797153668,
       "summary": "Your free work portfolio",
       "title_zh": "WorkTada：您的免费工作组合",
@@ -57,20 +112,6 @@
       "title_zh": "Zoozy – 一款免费的 Android 音乐播放器，支持离线播放"
     },
     {
-      "id": "108cd114a8f6",
-      "title": "Free AI Mastering",
-      "url": "https://www.producthunt.com/products/free-ai-mastering",
-      "source": "Product Hunt",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797158452,
-      "fetched_at": 1797153668,
-      "summary": "AI mastering that runs in your browser – no upload to master",
-      "title_zh": "Free AI Mastering：在浏览器中运行的 AI 母带处理 – 无需上传至母带",
-      "summary_zh": "在浏览器中运行的 AI 母带处理 – 无需上传至母带"
-    },
-    {
       "id": "c83357a87a81",
       "title": "Running a Private 3x-ui + Proton WireGuard Tunnel on a 256 MB natbox.io NAT VPS (EU & US)",
       "url": "https://dev.to/considerate_of_you/running-a-private-3x-ui-proton-wireguard-tunnel-on-a-256-mb-natboxio-nat-vps-eu-us-oi3",
@@ -81,8 +122,8 @@
       "ts": 1797155103,
       "fetched_at": 1797159194,
       "summary": "Disclosure: Written for the natbox.io contest . Everything below is based on my own single 256 MB free-trial container used strictly for per",
-      "summary_zh": "披露：为 natbox.io 竞赛而写。以下所有内容均基于我自己的单个 256 MB 免费试用容器，严格用于每个",
-      "title_zh": "在 256 MB natbox.io NAT VPS（欧盟和美国）上运行专用 3x-ui + Proton WireGuard 隧道"
+      "title_zh": "在 256 MB natbox.io NAT VPS（欧盟和美国）上运行专用 3x-ui + Proton WireGuard 隧道",
+      "summary_zh": "披露：为 natbox.io 竞赛而写。以下所有内容均基于我自己的单个 256 MB 免费试用容器，严格用于每个"
     },
     {
       "id": "4b8d2e78a121",
@@ -95,8 +136,8 @@
       "ts": 1797154878,
       "fetched_at": 1797159194,
       "summary": "I built VmaX to control and play my Windows PC from an Android phone, another PC or Linux. It connects directly when it can and uses a relay",
-      "summary_zh": "我构建了 VmaX 来从 Android 手机、另一台 PC 或 Linux 控制和播放我的 Windows PC。它可以直接连接并使用继电器",
-      "title_zh": "我制作了一个免费应用程序，可以通过手机 (VmaX) 玩我的电脑"
+      "title_zh": "我制作了一个免费应用程序，可以通过手机 (VmaX) 玩我的电脑",
+      "summary_zh": "我构建了 VmaX 来从 Android 手机、另一台 PC 或 Linux 控制和播放我的 Windows PC。它可以直接连接并使用继电器"
     },
     {
       "id": "a7dc9a310f45",
@@ -426,20 +467,6 @@
       "summary": "I built a free browser card game with the same 90 cards and two-player setup as Splendor, and trained its AI opponent purely by self-play. T",
       "title_zh": "我用 PPO 自玩训练了 Splendor 风格的棋盘游戏 AI。它学会了忽视贵族。",
       "summary_zh": "我制作了一款免费的浏览器卡牌游戏，与 Splendor 相同，有 90 张卡牌和两人设置，并纯粹通过自我对弈来训练它的 AI 对手。时间"
-    },
-    {
-      "id": "2e3f453268ff",
-      "title": "Stop Paying for TeamViewer & Loom: 4 Free Open-Source Desktop Tools (RustDesk, OBS, ShareX, ScreenToGif)",
-      "url": "https://dev.to/aa8601213213/stop-paying-for-teamviewer-loom-4-free-open-source-desktop-tools-rustdesk-obs-sharex-1b13",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797110155,
-      "fetched_at": 1797112371,
-      "summary": "Subscription creep hits desktop utilities harder than almost any other category. You try to help a family member over TeamViewer and get hit",
-      "summary_zh": "订阅蔓延对桌面实用程序的打击比几乎任何其他类别都严重。您尝试通过 TeamViewer 帮助家庭成员并遭到打击",
-      "title_zh": "停止支付 TeamViewer 和 Loom：4 个免费开源桌面工具（RustDesk、OBS、ShareX、ScreenToGif）"
     },
     {
       "id": "b2fd04d892d6",
@@ -897,19 +924,6 @@
       "summary_zh": "各位佬好，分享一个自己维护的音乐站。起因很简单：听首歌要在网易云、QQ、酷我之间来回切，这个没版权、那个要会员。干脆自己做了一个网页版，四源聚合，一个搜索框全搞定。功能：网易云/QQ/酷我/JOOX四源，自动找最佳音质，播不了自动换源无损音质，歌词同步每日推荐+站长精选等25个混"
     },
     {
-      "id": "430d4d77346d",
-      "title": "Netcup EOS 免费机 邮件领取修好了",
-      "url": "https://www.nodeseek.com/post-1123308-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797018187,
-      "fetched_at": 1797019857,
-      "summary": "之前邮件服务有问题，一直收不到邮件，现在恢复了，已经成功两台，还能申请个4c16g的等会再说吧",
-      "summary_zh": "之前邮件服务有问题，一直收不到邮件，现在恢复了，已经成功两台，还能申请个4c16g的等会再说吧"
-    },
-    {
       "id": "45ed8347328a",
       "title": "Show HN: HeadStart – Webcam head tracking for 100+ non-simulator games",
       "url": "https://headstart.decoupled.cam/announcement/",
@@ -922,19 +936,6 @@
       "summary": "Hi all, HeadStart is a free app that adds head tracking to 100+ games on Windows and Linux. It works with a normal webcam (or anything that",
       "title_zh": "Show HN：HeadStart – 适用于100多款非模拟器的游戏的摄像头头部追踪",
       "summary_zh": "大家好，HeadStart是一款免费应用程序，可为Windows和Linux上的100多款游戏添加头部追踪功能。它可与普通网络摄像头（或任何"
-    },
-    {
-      "id": "475aab19b499",
-      "title": "Brussels wants to hand Europeans' private data to US AI giants for free",
-      "url": "https://www.opendemocracy.net/brussels-wants-to-hand-europeans-private-data-to-us-ai-giants-for-free/",
-      "source": "Hacker News",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797013119,
-      "fetched_at": 1797014710,
-      "summary": "",
-      "title_zh": "布鲁塞尔希望免费将欧洲人的个人数据交给美国人工智能巨头"
     },
     {
       "id": "463097d7c657",
