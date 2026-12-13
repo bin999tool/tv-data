@@ -1,8 +1,35 @@
 {
-  "version": 82,
-  "updatedAt": "2026-12-13T07:58:02+08:00",
-  "fingerprint": "dde6a4dba7ed6a6fe2ca07aa05fda77318c2d1b973ffe3f63332783d3a5963bd",
+  "version": 83,
+  "updatedAt": "2026-12-13T09:34:29+08:00",
+  "fingerprint": "4a8a4bee5640106da8d915b9323f5253b6465297f7b35a389a1feaa8ae15bc8a",
   "items": [
+    {
+      "id": "2306669c6ae3",
+      "title": "Floodlight",
+      "url": "https://www.producthunt.com/products/floodlight",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797121625,
+      "fetched_at": 1797065838,
+      "summary": "Free, on-device photo and video search",
+      "title_zh": "Floodlight：免费的设备上照片和视频搜索",
+      "summary_zh": "免费的设备上照片和视频搜索"
+    },
+    {
+      "id": "5f243b7dc504",
+      "title": "我开发了一个实时换脸播放器 App，内置浏览器换脸。送 20 个兑换码。先到先得。",
+      "url": "https://www.v2ex.com/t/1264221",
+      "source": "V2EX",
+      "category": "建站与域名",
+      "price": "",
+      "expiry": "",
+      "ts": 1797121192,
+      "fetched_at": 1797125606,
+      "summary": "我开发了一个苹果的 App，实时换脸播放器，内置浏览器，只需一张照片，实时替换视频人脸！本地影片、浏览器视频，多人换脸，边看边换。全程手机本地处理，绝对隐私，任何视频换任何脸孔。（你懂得） https://apps.apple.com/app/id6803730452 先送 5",
+      "summary_zh": "我开发了一个苹果的 App，实时换脸播放器，内置浏览器，只需一张照片，实时替换视频人脸！本地影片、浏览器视频，多人换脸，边看边换。全程手机本地处理，绝对隐私，任何视频换任何脸孔。（你懂得） 先送 5"
+    },
     {
       "id": "2b1fdfa814aa",
       "title": "Automating Print-on-Demand Supplier Price & Margin Checks with a Free OpenAPI & 31-Tool Remote MCP Server",
@@ -28,22 +55,8 @@
       "ts": 1797116359,
       "fetched_at": 1797119829,
       "summary": "I need a cheap or free US proxy for streaming. It just needs to be a US IP (I use a VPS for it which is really low end) but I really want to",
-      "summary_zh": "我需要一个便宜或免费的美国流媒体代理。它只需要是一个美国 IP（我使用的是 VPS，这确实是低端的），但我真的很想要",
-      "title_zh": "具有美国 IP 的廉价或免费 HTTP/Socks 代理"
-    },
-    {
-      "id": "2306669c6ae3",
-      "title": "Floodlight",
-      "url": "https://www.producthunt.com/products/floodlight",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797115352,
-      "fetched_at": 1797065838,
-      "summary": "Free, on-device photo and video search",
-      "title_zh": "Floodlight：免费的设备上照片和视频搜索",
-      "summary_zh": "免费的设备上照片和视频搜索"
+      "title_zh": "具有美国 IP 的廉价或免费 HTTP/Socks 代理",
+      "summary_zh": "我需要一个便宜或免费的美国流媒体代理。它只需要是一个美国 IP（我使用的是 VPS，这确实是低端的），但我真的很想要"
     },
     {
       "id": "70ff9c37e726",
@@ -1138,19 +1151,6 @@
       "fetched_at": 1796899833,
       "summary": "作为 10 年+Android 开发，失业好几个月了，在运营 X、做自己的产品，想尝试借助 AI 走出新路 --- 已经 12 月了，26 年要结束了，X 也运营了几个月了。所以想着总结一波，于是借助 AI 搞了一个免费且纯前端运行的 X 总结工具，来总结下这几个月的运行情况。下",
       "summary_zh": "作为 10 年+Android 开发，失业好几个月了，在运营 X、做自己的产品，想尝试借助 AI 走出新路 --- 已经 12 月了，26 年要结束了，X 也运营了几个月了。所以想着总结一波，于是借助 AI 搞了一个免费且纯前端运行的 X 总结工具，来总结下这几个月的运行情况。下"
-    },
-    {
-      "id": "935e3649dec3",
-      "title": "[macOS/iOS] 做了个可以带原文例句复习英语单词的 App (送 30 个 PRO 版 免费兑换码)",
-      "url": "https://www.v2ex.com/t/1263679",
-      "source": "V2EX",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796892833,
-      "fetched_at": 1796893639,
-      "summary": "很多人应该都跟我一样，读英文材料的时候，一个词查过好几次，换个地方再碰到，还是得查。 后来发现是查完就把窗口关了。这个词在哪句话里遇到的、当时怎么理解的，什么都没留下。也用了很多背单词的 APP，最后发现该忘的还是忘。 收集生词到自己的生词本可能是不少人的选择，但收集到生词本这个",
-      "summary_zh": "很多人应该都跟我一样，读英文材料的时候，一个词查过好几次，换个地方再碰到，还是得查。 后来发现是查完就把窗口关了。这个词在哪句话里遇到的、当时怎么理解的，什么都没留下。也用了很多背单词的 APP，最后发现该忘的还是忘。 收集生词到自己的生词本可能是不少人的选择，但收集到生词本这个"
     },
     {
       "id": "f2a9f7b5781c",
