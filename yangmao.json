@@ -1,8 +1,78 @@
 {
-  "version": 93,
-  "updatedAt": "2026-12-14T00:51:31+08:00",
-  "fingerprint": "8fe7565c7a4a9fe7c49fdff7a107113405502e8de2126fba69ff264f90bd4786",
+  "version": 94,
+  "updatedAt": "2026-12-14T01:59:16+08:00",
+  "fingerprint": "6bf69559ce75ecc6e3a960e7c7eb543cea96a5475aeea5c77bf9c123dfc74d52",
   "items": [
+    {
+      "id": "f88825592da6",
+      "title": "WorkTada",
+      "url": "https://www.producthunt.com/products/worktada",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797184355,
+      "fetched_at": 1797153668,
+      "summary": "Your free work portfolio",
+      "title_zh": "WorkTada：您的免费工作组合",
+      "summary_zh": "您的免费工作组合"
+    },
+    {
+      "id": "e983c748a63f",
+      "title": "Open-Sourcing an Arabic 9-Species Avian Egg Incubation Dataset & Building Free Breeding Tools for Saudi Arabia",
+      "url": "https://dev.to/__ee257ba9a7482/open-sourcing-an-arabic-9-species-avian-egg-incubation-dataset-building-free-breeding-tools-for-3e79",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797183540,
+      "fetched_at": 1797184683,
+      "summary": "When building vertical platforms for specialized communities, generic English datasets rarely fit local workflows. While developing Raho ( h",
+      "summary_zh": "在为专业社区构建垂直平台时，通用英语数据集很少适合本地工作流程。在开发 Raho ( h",
+      "title_zh": "开源阿拉伯 9 种禽蛋孵化数据集并为沙特阿拉伯构建免费育种工具"
+    },
+    {
+      "id": "0e96b20264b3",
+      "title": "[US - Dallas] PrivateByte End-of-Year Sale | Unmetered KVM from $1.99/mo or $18.99/yr | +1 Mo Free",
+      "url": "https://lowendtalk.com/discussion/224996/us-dallas-privatebyte-end-of-year-sale-unmetered-kvm-from-1-99-mo-or-18-99-yr-1-mo-free",
+      "source": "LowEndTalk",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797183461,
+      "fetched_at": 1797184683,
+      "summary": "Hi LET, We're wrapping up December with fresh Dallas, TX capacity and our End-of-Year KVM VPS lineup — instant automated provisioning, dedic",
+      "summary_zh": "大家好，让我们来结束 12 月，我们将以德克萨斯州达拉斯市的新容量和我们的年终 KVM VPS 系列来结束 12 月 — 即时自动配置、专用",
+      "title_zh": "[美国 - 达拉斯] PrivateByte 年终促销 |不限流量 KVM 低至 1.99 美元/月或 18.99 美元/年 | +1 莫免费"
+    },
+    {
+      "id": "14ec6763c91a",
+      "title": "Edge-TTS vs OpenAI TTS vs ElevenLabs Multilingual in 2026: Real Latency, Cost & Naturalness Benchmarks",
+      "url": "https://dev.to/dutran_ai/edge-tts-vs-openai-tts-vs-elevenlabs-multilingual-in-2026-real-latency-cost-naturalness-doh",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797183450,
+      "fetched_at": 1797184683,
+      "summary": "You are building a real-time AI voice assistant or an automated video localization pipeline. Your first proof-of-concept uses a free, scrapi",
+      "summary_zh": "您正在构建实时 AI 语音助手或自动视频本地化管道。您的第一个概念验证使用免费的 scrapi",
+      "title_zh": "2026 年 Edge-TTS 与 OpenAI TTS 与 ElevenLabs Multilingual：真实延迟、成本和自然度基准"
+    },
+    {
+      "id": "68ada989b94d",
+      "title": "Open 2025 Dataset: Net Profit per Employee across 97 Chinese Manufacturers (+ Free Offline N+1 Severance Calculator)",
+      "url": "https://dev.to/coolkidhugh1/open-2025-dataset-net-profit-per-employee-across-97-chinese-manufacturers-free-offline-n1-e0",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797183392,
+      "fetched_at": 1797184683,
+      "summary": "When US, European, or Japanese headquarters run a manufacturing plant in China (Shenzhen, Dongguan, Suzhou, or Foshan), two operational ques",
+      "summary_zh": "当美国、欧洲或日本总部在中国（深圳、东莞、苏州或佛山）运营制造工厂时，有两个运营问题",
+      "title_zh": "打开2025年数据集：97家中国制造商的人均净利润（+免费离线N+1遣散费计算器）"
+    },
     {
       "id": "ed38608af8d4",
       "title": "实测 Dot 确实有每日限额",
@@ -42,20 +112,6 @@
       "summary": "Free, on-device photo and video search",
       "title_zh": "Floodlight：免费的设备上照片和视频搜索",
       "summary_zh": "免费的设备上照片和视频搜索"
-    },
-    {
-      "id": "f88825592da6",
-      "title": "WorkTada",
-      "url": "https://www.producthunt.com/products/worktada",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797178115,
-      "fetched_at": 1797153668,
-      "summary": "Your free work portfolio",
-      "title_zh": "WorkTada：您的免费工作组合",
-      "summary_zh": "您的免费工作组合"
     },
     {
       "id": "b28d6be99e36",
@@ -481,34 +537,6 @@
       "title_zh": "2026 年最佳免费作品集和个人网站模板（带现场演示）"
     },
     {
-      "id": "7995665ca868",
-      "title": "The 24px icon grid, in numbers (plus 12 free files)",
-      "url": "https://dev.to/kele8studio/the-24px-icon-grid-in-numbers-plus-12-free-files-4jak",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797144050,
-      "fetched_at": 1797146942,
-      "summary": "The 24px icon grid, in numbers (plus 12 free files) Icon sets go wrong in ways that are easy to avoid if you fix four numbers before drawing",
-      "summary_zh": "24px 图标网格，以数字表示（加上 12 个免费文件） 图标集出错的方式很容易避免，如果您在绘制之前修复四个数字",
-      "title_zh": "24px 图标网格，以数字表示（加上 12 个免费文件）"
-    },
-    {
-      "id": "59eee9f76fb9",
-      "title": "Watching competitor pricing pages without a database: a 6-hour n8n diff job",
-      "url": "https://dev.to/ukei/watching-competitor-pricing-pages-without-a-database-a-6-hour-n8n-diff-job-27je",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797143935,
-      "fetched_at": 1797146942,
-      "summary": "Pricing pages change quietly. A plan disappears, a free tier gets a new limit, a \"starting at\" number moves 20%. If you find out from a cust",
-      "summary_zh": "定价页面悄然变化。计划消失，免费套餐获得新的限制，“起始”数字移动 20%。如果您从客户处得知",
-      "title_zh": "在没有数据库的情况下查看竞争对手的定价页面：6 小时的 n8n diff 工作"
-    },
-    {
       "id": "4d82fcfe812d",
       "title": "免费服务清单更新：Add Mapricot to geocoding services list",
       "url": "https://github.com/ripienaar/free-for-dev/commit/dffe1b3b0fbe5385c8554e372cead5fff6217e23",
@@ -560,20 +588,6 @@
       "fetched_at": 1797146942,
       "summary": "做了个小网站，传张照片，让 AI 评估一下你大概多少岁 https://howolddoilook.dev/",
       "summary_zh": "做了个小网站，传张照片，让 AI 评估一下你大概多少岁"
-    },
-    {
-      "id": "7c8c031b3517",
-      "title": "Querying 2027 US Biomarker Blood-Panel & Longevity Clinic Prices via Free Remote MCP and CC BY 4.0 Open Data",
-      "url": "https://dev.to/longevityreview/querying-2027-us-biomarker-blood-panel-longevity-clinic-prices-via-free-remote-mcp-and-cc-by-40-12km",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797139724,
-      "fetched_at": 1797140295,
-      "summary": "Most Americans paying cash for preventive bloodwork (ApoB, Lp(a), hs-CRP, HbA1c, fasting insulin, or the 9 routine biomarkers needed for the",
-      "summary_zh": "大多数美国人支付现金进行预防性血液检查（ApoB、Lp(a)、hs-CRP、HbA1c、空腹胰岛素或 9 种常规生物标记物）",
-      "title_zh": "通过免费远程 MCP 和 CC BY 4.0 开放数据查询 2027 年美国生物标志物血液检测和长寿诊所价格"
     },
     {
       "id": "3f55fc18e840",
@@ -1155,20 +1169,6 @@
       "summary": "Find exploited vulnerabilities in your dependencies, free",
       "title_zh": "Fencer Intel：免费查找依赖项中被利用的漏洞",
       "summary_zh": "免费查找依赖项中被利用的漏洞"
-    },
-    {
-      "id": "b3f413293709",
-      "title": "VPS with Win Server 2022 trial evaluation ok too",
-      "url": "https://lowendtalk.com/discussion/224831/vps-with-win-server-2022-trial-evaluation-ok-too",
-      "source": "LowEndTalk",
-      "category": "服务器与容器",
-      "price": "",
-      "expiry": "",
-      "ts": 1796929169,
-      "fetched_at": 1796948913,
-      "summary": "hello i'm looking for an offer Windows VPS: -AMD processor Epyc/Ryzen -6/8 GB RAM -40/50GB NVME Raid-1 -Windows server 2022 evaluation 180 d",
-      "title_zh": "求购带Win Server 2022试用版的VPS，评估版也可以",
-      "summary_zh": "大家好，我在找一台Windows VPS：AMD Epyc/Ryzen处理器、6/8GB内存、40/50GB NVME RAID-1、Windows Server 2022评估版180天……"
     },
     {
       "id": "a70508ac5ca8",
