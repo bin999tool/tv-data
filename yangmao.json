@@ -1,8 +1,77 @@
 {
-  "version": 86,
-  "updatedAt": "2026-12-13T15:29:49+08:00",
-  "fingerprint": "900edc0fb89d22f1970fe3c58734f9b768c38f782c0ab2cf359a964e8d6851cd",
+  "version": 87,
+  "updatedAt": "2026-12-13T17:21:40+08:00",
+  "fingerprint": "88b1605dc56a467c580582cc160500518bd0ac36320751a0a275916d8a1bfaf2",
   "items": [
+    {
+      "id": "f88825592da6",
+      "title": "WorkTada",
+      "url": "https://www.producthunt.com/products/worktada",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797153599,
+      "fetched_at": 1797153668,
+      "summary": "Your free work portfolio",
+      "summary_zh": "您的免费工作组合",
+      "title_zh": "WorkTada：您的免费工作组合"
+    },
+    {
+      "id": "f90218ac585c",
+      "title": "I Monitored 108 Official AI Pricing Pages Across 50 Labs — Here's What's Still Truly Free Without a Credit Card (Late 20",
+      "url": "https://dev.to/nicholas_teng_6e69ea4fb0d/i-monitored-108-official-ai-pricing-pages-across-50-labs-heres-whats-still-truly-free-without-a-j3k",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797152884,
+      "fetched_at": 1797153668,
+      "summary": "When prototyping AI apps or coding agents, the biggest time sink is rarely the code—it is wading through outdated \"free AI API\" blog posts t",
+      "summary_zh": "在制作人工智能应用程序或编码代理的原型时，最大的时间消耗很少不是代码——而是费力地浏览过时的“免费人工智能 API”博客文章",
+      "title_zh": "我监控了 50 个实验室的 108 个官方 AI 定价页面——以下是无需信用卡即可真正免费的内容（20 世纪末）"
+    },
+    {
+      "id": "d809e758ae05",
+      "title": "Open-Source AEO/GEO Audit Skill, Read-Only MCP Server & Indonesia AI Search Visibility Benchmark (CC-BY-4.0)",
+      "url": "https://dev.to/yudistiraashadi/open-source-aeogeo-audit-skill-read-only-mcp-server-indonesia-ai-search-visibility-benchmark-3d8n",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797152714,
+      "fetched_at": 1797153668,
+      "summary": "We just open-sourced our bilingual AI Search Visibility Benchmark (December 2026, v1.0.0) under CC-BY-4.0 along with a free read-only Stream",
+      "summary_zh": "我们刚刚在 CC-BY-4.0 下开源了双语 AI 搜索可见性基准（2026 年 12 月，v1.0.0）以及免费的只读流",
+      "title_zh": "开源 AEO/GEO 审核技能、只读 MCP 服务器和印度尼西亚 AI 搜索可见性基准 (CC-BY-4.0)"
+    },
+    {
+      "id": "108cd114a8f6",
+      "title": "Free AI Mastering",
+      "url": "https://www.producthunt.com/products/free-ai-mastering",
+      "source": "Product Hunt",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797152254,
+      "fetched_at": 1797153668,
+      "summary": "AI mastering that runs in your browser – no upload to master",
+      "summary_zh": "在浏览器中运行的 AI 母带处理 – 无需上传至母带",
+      "title_zh": "Free AI Mastering：在浏览器中运行的 AI 母带处理 – 无需上传至母带"
+    },
+    {
+      "id": "681ae2158235",
+      "title": "Snapshot.news – free, unlimited news as one image for AI agents",
+      "url": "https://snapshot.news/",
+      "source": "Hacker News",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797149536,
+      "fetched_at": 1797153668,
+      "summary": "",
+      "title_zh": "Snapshot.news – 免费、无限的新闻作为人工智能代理的一张图片"
+    },
     {
       "id": "2306669c6ae3",
       "title": "Floodlight (Beta)",
@@ -70,8 +139,8 @@
       "ts": 1797142228,
       "fetched_at": 1797146942,
       "summary": "Add Mapricot to geocoding services list",
-      "summary_zh": "将 Mapricot 添加到地理编码服务列表",
-      "title_zh": "免费服务清单更新：将 Mapricot 添加到地理编码服务列表"
+      "title_zh": "免费服务清单更新：将 Mapricot 添加到地理编码服务列表",
+      "summary_zh": "将 Mapricot 添加到地理编码服务列表"
     },
     {
       "id": "0aa9a8047f15",
@@ -318,34 +387,6 @@
       "summary": "Moving a large file between devices should be a solved problem in 2026—yet most people still get stuck in one of three annoying loops: Sendi",
       "summary_zh": "在设备之间移动大文件应该是 2026 年解决的问题，但大多数人仍然陷入三个恼人的循环之一： Sendi",
       "title_zh": "零压缩免费发送 10GB 文件：LocalSend、PairDrop 与 Wormhole (2026)"
-    },
-    {
-      "id": "c3024c06ae1c",
-      "title": "Stop Paying $19.99/mo for Adobe Acrobat: 3 Free Offline PDF Tools Compared (2026)",
-      "url": "https://dev.to/aa8601213213/stop-paying-1999mo-for-adobe-acrobat-3-free-offline-pdf-tools-compared-2026-27b0",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797109620,
-      "fetched_at": 1797112371,
-      "summary": "Paying $19.99 a month—nearly $240 a year—just to merge invoices, redact a contract, or compress a slide deck is one of the most absurd subsc",
-      "summary_zh": "每月支付 19.99 美元（每年近 240 美元）只是为了合并发票、编辑合同或压缩幻灯片，这是最荒谬的子计划之一",
-      "title_zh": "停止支付 19.99 美元/月的 Adob​​e Acrobat：3 个免费离线 PDF 工具比较 (2026)"
-    },
-    {
-      "id": "d468a7a271ea",
-      "title": "PostgreSQL backup tool Databasus release 3.79.0: mandatory WAL retention limit, file and SQLite backups",
-      "url": "https://dev.to/rostislav_dugin/postgresql-backup-tool-databasus-release-3790-mandatory-wal-retention-limit-file-and-sqlite-4572",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797109613,
-      "fetched_at": 1797112371,
-      "summary": "A quick recap for those new to the project. Databasus is a free, open source and self-hosted PostgreSQL backup tool with restore verificatio",
-      "summary_zh": "对于刚接触该项目的人来说，快速回顾一下。 Databasus 是一款免费、开源、自托管的 PostgreSQL 备份工具，具有恢复验证功能",
-      "title_zh": "PostgreSQL备份工具Databasus发布3.79.0：强制WAL保留限制、文件和SQLite备份"
     },
     {
       "id": "1f8bb3cd68da",
@@ -894,19 +935,6 @@
       "summary": "Your own uncensored AI on your computer or phone. Free, offline, private. One command picks, installs and tunes the best model for your hard",
       "title_zh": "0xCodez/all-uncensored-ai：您的计算机或手机上的未经审查的人工智能。免费、离线、私密。一个命令即可选择、安装和调整最适合您硬盘的型号",
       "summary_zh": "您的计算机或手机上的未经审查的人工智能。免费、离线、私密。一个命令即可选择、安装和调整最适合您硬盘的型号"
-    },
-    {
-      "id": "aab03e404276",
-      "title": "Free credits for AI tokens, GPUs and Agentic tools",
-      "url": "https://www.aicredits.space/",
-      "source": "Hacker News",
-      "category": "GPU算力",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797004138,
-      "fetched_at": 1797004713,
-      "summary": "",
-      "title_zh": "为 AI 代币、GPU 和代理工具构建免费积分目录"
     },
     {
       "id": "e1a073945356",
