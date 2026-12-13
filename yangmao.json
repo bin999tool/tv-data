@@ -1,8 +1,103 @@
 {
-  "version": 96,
-  "updatedAt": "2026-12-14T04:25:05+08:00",
-  "fingerprint": "1aa9af65e9ffde07f10f10248a57cdde2c4499e36fe2d87e1e47fb477e5a3f5f",
+  "version": 97,
+  "updatedAt": "2026-12-14T05:32:04+08:00",
+  "fingerprint": "986ac5df9da7a68e05d873fb28428aa0029613debb848cf3950aed6bd207f971",
   "items": [
+    {
+      "id": "efb811cdde26",
+      "title": "Branches in Branch-Free Code",
+      "url": "https://00f.net/2026/10/09/llvm-compiles-branch-free-code-into-branches-on-risc-v/",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797197239,
+      "fetched_at": 1797197499,
+      "summary": "",
+      "title_zh": "无分支代码中的分支"
+    },
+    {
+      "id": "f88825592da6",
+      "title": "WorkTada",
+      "url": "https://www.producthunt.com/products/worktada",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797195863,
+      "fetched_at": 1797153668,
+      "summary": "Your free work portfolio",
+      "title_zh": "WorkTada：您的免费工作组合",
+      "summary_zh": "您的免费工作组合"
+    },
+    {
+      "id": "fe467a7dd8c8",
+      "title": "I built TinyRTE, a free rich text editor for JavaScript and React",
+      "url": "https://dev.to/giridharans1729/i-built-tinyrte-a-free-rich-text-editor-for-javascript-and-react-b5p",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797195377,
+      "fetched_at": 1797197499,
+      "summary": "A comment box and a blog editor need very different toolbars. I built TinyRTE so I could use the same editor for both. Try the playground .",
+      "summary_zh": "评论框和博客编辑器需要非常不同的工具栏。我构建了 TinyRTE，这样我就可以对两者使用相同的编辑器。尝试游乐场。",
+      "title_zh": "我构建了 TinyRTE，一个用于 JavaScript 和 React 的免费富文本编辑器"
+    },
+    {
+      "id": "7a173a5fe4ee",
+      "title": "Point-and-click hacking is here: what free AI tools can and can't do",
+      "url": "https://aiweekly.co/issues/point-and-click-hacking-is-here-what-free-ai-tools-can-and",
+      "source": "Hacker News",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797195022,
+      "fetched_at": 1797197499,
+      "summary": "",
+      "title_zh": "点击式黑客攻击就在这里：免费人工智能工具能做什么和不能做什么"
+    },
+    {
+      "id": "b5613e5308fb",
+      "title": "免费领muse额度的电报机器人",
+      "url": "https://www.nodeseek.com/post-1127745-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797194860,
+      "fetched_at": 1797197499,
+      "summary": "免费刷muse10亿的电报bot机器人，第一个可以领取10亿账号https://t.me/Sheeridvf8_bot?start=ref6701937210https://t.me/sondevstorebot?start=ref_6701937210https://t.me/",
+      "summary_zh": "免费刷muse10亿的电报bot机器人，第一个可以领取10亿账号"
+    },
+    {
+      "id": "34ea14a39137",
+      "title": "I Built a Zero-Cost, 5-Language Free Games, Udemy Coupons & AI Tools Tracker on Cloudflare Workers",
+      "url": "https://dev.to/sefa_doan_6601b9c2146889/i-built-a-zero-cost-5-language-free-games-udemy-coupons-ai-tools-tracker-on-cloudflare-workers-2h6g",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797194819,
+      "fetched_at": 1797197499,
+      "summary": "I wanted a lightweight, 24/7 tracker that automatically aggregates 100% free Steam/Epic Games giveaways, verified 100% off Udemy course coup",
+      "summary_zh": "我想要一个轻量级的 24/7 跟踪器，可以自动聚合 100% 免费的 Steam/Epic Games 赠品，经验证 100% 折扣 Udemy 当然妙招",
+      "title_zh": "我在 Cloudflare Workers 上构建了一个零成本、5 种语言的免费游戏、Udemy 优惠券和 AI 工具跟踪器"
+    },
+    {
+      "id": "108cd114a8f6",
+      "title": "Free AI Mastering",
+      "url": "https://www.producthunt.com/products/free-ai-mastering",
+      "source": "Product Hunt",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797194659,
+      "fetched_at": 1797153668,
+      "summary": "AI mastering that runs in your browser – no upload to master",
+      "title_zh": "Free AI Mastering：在浏览器中运行的 AI 母带处理 – 无需上传至母带",
+      "summary_zh": "在浏览器中运行的 AI 母带处理 – 无需上传至母带"
+    },
     {
       "id": "4e2912ef4e5a",
       "title": "Stop Paying for PC Security & Cleaners: 5 Best Free Windows Utilities in 2026",
@@ -102,20 +197,6 @@
       "summary_zh": "我如何为统计和运筹研究构建 RAG 助手有关免费基础设施的笔记，以及教会我最多的问题"
     },
     {
-      "id": "f88825592da6",
-      "title": "WorkTada",
-      "url": "https://www.producthunt.com/products/worktada",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797187252,
-      "fetched_at": 1797153668,
-      "summary": "Your free work portfolio",
-      "title_zh": "WorkTada：您的免费工作组合",
-      "summary_zh": "您的免费工作组合"
-    },
-    {
       "id": "70d4877bc428",
       "title": "Free GPU consumption doubled down at Kaggle in the past few months",
       "url": "https://www.kaggle.com/discussions/product-feedback/766456",
@@ -141,20 +222,6 @@
       "summary": "I opened a pull request with a deliberate bug: tax rounded down instead of to the nearest cent. The end-to-end tests failed, as they should.",
       "summary_zh": "我打开了一个带有故意错误的拉取请求：税收四舍五入而不是四舍五入到最接近的美分。端到端测试失败了，正如他们应该的那样。",
       "title_zh": "我的 AI 测试分类器现在可以免费评论拉取请求"
-    },
-    {
-      "id": "108cd114a8f6",
-      "title": "Free AI Mastering",
-      "url": "https://www.producthunt.com/products/free-ai-mastering",
-      "source": "Product Hunt",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797185064,
-      "fetched_at": 1797153668,
-      "summary": "AI mastering that runs in your browser – no upload to master",
-      "title_zh": "Free AI Mastering：在浏览器中运行的 AI 母带处理 – 无需上传至母带",
-      "summary_zh": "在浏览器中运行的 AI 母带处理 – 无需上传至母带"
     },
     {
       "id": "e983c748a63f",
@@ -334,20 +401,6 @@
       "summary_zh": "龟壳撬开了，主区域是新加坡，已绑卡升级，如果在东京开机器（4核24G内）是否免费？问了几个AI，答案都不一样，有试过的兄弟吗？muse回答：不免费，不管是否绑卡升级，免费的CPU和内存额度只能用于主区域，其他区域都是付费的gemini回答：免费，免费的CPU和内存额度能用于所有区"
     },
     {
-      "id": "b5b9c549cfea",
-      "title": "Muse Invite Code DO0E6F: How to Claim 1 Billion Free Tokens",
-      "url": "https://dev.to/alextech/muse-invite-code-do0e6f-how-to-claim-1-billion-free-tokens-2nfl",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797172254,
-      "fetched_at": 1797172824,
-      "summary": "Most AI assistants answer questions. Muse is built to finish tasks: it has its own computer and browser, connects to your apps, and keeps wo",
-      "summary_zh": "大多数人工智能助手都会回答问题。 Muse 专为完成任务而设计：它有自己的计算机和浏览器，连接到您的应用程序，并让您保持工作状态",
-      "title_zh": "Muse 邀请码 DO0E6F：如何领取 10 亿免费代币"
-    },
-    {
       "id": "cc2e1241a596",
       "title": "Show HN: Emuly, a free Android emulator that runs in your GitHub Codespace",
       "url": "https://emuly.xyz",
@@ -359,20 +412,6 @@
       "fetched_at": 1797172824,
       "summary": "",
       "title_zh": "显示 HN：Emuly，一个在 GitHub Codespace 中运行的免费 Android 模拟器"
-    },
-    {
-      "id": "bfb7cc484338",
-      "title": "Can a small, local AI hack? Part 3: how to defend yourself",
-      "url": "https://dev.to/aikahub/can-a-small-local-ai-hack-part-3-how-to-defend-yourself-3coe",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797170703,
-      "fetched_at": 1797172824,
-      "summary": "In the first two parts ( the escape test , what it finds valuable ) we watched what a small, free, uncensored model manages on a home machin",
-      "title_zh": "小型本地人工智能可以破解吗？第三部分：如何保护自己",
-      "summary_zh": "在前两部分（逃脱测试，它发现有价值的东西）中，我们观察了一个小型的、免费的、未经审查的模型在家用机器上的管理情况。"
     },
     {
       "id": "12803262ac12",
@@ -807,20 +846,6 @@
       "title_zh": "免费在线玩小魔法游戏"
     },
     {
-      "id": "0c184d475707",
-      "title": "Show HN: Kado–A free, ad-supported LLM API for consumer app developers",
-      "url": "https://kado.so",
-      "source": "Hacker News",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797085056,
-      "fetched_at": 1797087770,
-      "summary": "Hey HN! Vaishnav here again. We posted Kado here a few months ago when we were building free search. We learned that people who want free se",
-      "title_zh": "Show HN：Kado – 面向消费者应用程序开发人员的免费、支持广告的 LLM API",
-      "summary_zh": "嘿，HN！瓦什纳夫又来了。几个月前，当我们构建免费搜索时，我们在这里发布了 Kado。我们了解到，想要免费服务的人"
-    },
-    {
       "id": "b7709b5b7caa",
       "title": "OrangeVPS | Promo VPS 12.12 | Double Transfer Data | 24% OFF | Claim Free Extra 2 Months!",
       "url": "https://lowendtalk.com/discussion/224951/orangevps-promo-vps-12-12-double-transfer-data-24-off-claim-free-extra-2-months",
@@ -984,20 +1009,6 @@
       "summary_zh": "腾讯云12.12的0元xyz域名抢的好快刷新1，2分钟就显示抢光了？是不是又被上脚本了"
     },
     {
-      "id": "01eccacd820d",
-      "title": "Show HN: Aiocalendar – Free printable calendars with holidays (PDF, Word, Excel)",
-      "url": "https://aiocalendar.com/",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797048021,
-      "fetched_at": 1797048826,
-      "summary": "I wanted a no-signup calendar printer that gets holidays right and exports to editable files. It has monthly, yearly and weekly layouts, 12",
-      "title_zh": "Show HN：Aiocalendar – 免费打印假期日历（PDF、Word、Excel）",
-      "summary_zh": "我想要一台无需注册的日历打印机，它可以正确处理假期并导出到可编辑的文件。它有每月、每年和每周的布局，12"
-    },
-    {
       "id": "c67663f98072",
       "title": "前俩天认证通过gemini，昨晚反重力跑了个音乐播放工具",
       "url": "https://www.nodeseek.com/post-1123654-1",
@@ -1035,19 +1046,6 @@
       "fetched_at": 1797036433,
       "summary": "18周年庆，本来是免费领的空间，结果不是会员好像领不到啊，看到会员是18年900，折合每年50，每年的价格倒是不贵，但是总价不便宜啊，而且不知道能撑到啥时候",
       "summary_zh": "18周年庆，本来是免费领的空间，结果不是会员好像领不到啊，看到会员是18年900，折合每年50，每年的价格倒是不贵，但是总价不便宜啊，而且不知道能撑到啥时候"
-    },
-    {
-      "id": "dd19ea818ea8",
-      "title": "帮我看看甲骨文是不是开错了",
-      "url": "https://www.nodeseek.com/post-1123434-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797034960,
-      "fetched_at": 1797036433,
-      "summary": "怎么没有显示始终免费的",
-      "summary_zh": "怎么没有显示始终免费的"
     },
     {
       "id": "efac3497c73a",
