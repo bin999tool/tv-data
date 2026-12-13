@@ -1,8 +1,75 @@
 {
-  "version": 97,
-  "updatedAt": "2026-12-14T05:32:04+08:00",
-  "fingerprint": "986ac5df9da7a68e05d873fb28428aa0029613debb848cf3950aed6bd207f971",
+  "version": 98,
+  "updatedAt": "2026-12-14T06:41:44+08:00",
+  "fingerprint": "dd68a126001ca4176bc24b7dc848326ddf4fc296d5ff855ab29f0ce3b5f7f781",
   "items": [
+    {
+      "id": "108cd114a8f6",
+      "title": "Free AI Mastering",
+      "url": "https://www.producthunt.com/products/free-ai-mastering",
+      "source": "Product Hunt",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797201178,
+      "fetched_at": 1797153668,
+      "summary": "AI mastering that runs in your browser – no upload to master",
+      "title_zh": "Free AI Mastering：在浏览器中运行的 AI 母带处理 – 无需上传至母带",
+      "summary_zh": "在浏览器中运行的 AI 母带处理 – 无需上传至母带"
+    },
+    {
+      "id": "2306669c6ae3",
+      "title": "Floodlight (Beta)",
+      "url": "https://www.producthunt.com/products/floodlight",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797201016,
+      "fetched_at": 1797065838,
+      "summary": "Free, on-device photo and video search",
+      "title_zh": "Floodlight：免费的设备上照片和视频搜索",
+      "summary_zh": "免费的设备上照片和视频搜索"
+    },
+    {
+      "id": "6356604a4e0f",
+      "title": "Solare免费服务器体验：1核5G跑轻量中转够用吗",
+      "url": "https://www.nodeseek.com/post-1127760-1",
+      "source": "NodeSeek",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797200011,
+      "fetched_at": 1797201659,
+      "summary": "最近试了下Solare的免费服务器，简单记录下体验，给想拿来跑轻量服务的人参考。免费档配置是1核、5G内存、25G硬盘。拿来跑轻量中转是够用的，日常小服务压力不大。面板自带文件管理，改文件、看目录都比较方便，不用每次都开终端。缺点也比较明显：一是没有root权限，很多需要系统级权",
+      "summary_zh": "最近试了下Solare的免费服务器，简单记录下体验，给想拿来跑轻量服务的人参考。免费档配置是1核、5G内存、25G硬盘。拿来跑轻量中转是够用的，日常小服务压力不大。面板自带文件管理，改文件、看目录都比较方便，不用每次都开终端。缺点也比较明显：一是没有root权限，很多需要系统级权"
+    },
+    {
+      "id": "e1a9e0d494e9",
+      "title": "solare 免费机跑了几天，说说实际感受",
+      "url": "https://www.nodeseek.com/post-1127758-1",
+      "source": "NodeSeek",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797199289,
+      "fetched_at": 1797201659,
+      "summary": "最近领了一台solare免费机，配置是5G内存、30G硬盘，每天签到还能升级配置。我主要拿它跑一个文件转存中转服务。实际感受是：免费机不能只看配置，稳定性、控制台是否好用、任务中断后能不能恢复，比跑分更重要。我的服务做了断点状态保存和失败重试，这样服务器重启后不用从头来。目前结论",
+      "summary_zh": "最近领了一台solare免费机，配置是5G内存、30G硬盘，每天签到还能升级配置。我主要拿它跑一个文件转存中转服务。实际感受是：免费机不能只看配置，稳定性、控制台是否好用、任务中断后能不能恢复，比跑分更重要。我的服务做了断点状态保存和失败重试，这样服务器重启后不用从头来。目前结论"
+    },
+    {
+      "id": "fea6b29f4649",
+      "title": "做了个在线音视频转文字工具 Transcribe 1，支持导出 SRT",
+      "url": "https://www.v2ex.com/t/1264385",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797198307,
+      "fetched_at": 1797201659,
+      "summary": "做了个网页工具，用来把手头的录音或视频转成文字。访谈录音想整理成稿，或者想给视频配字幕时，可以直接上传文件，转完后在网页里看文字，也可以导出 SRT 字幕。 转写用的是 Gemini Transcribe 1，支持中文、英语、日语等 93 种语言，目前可以免费试用。 地址：htt",
+      "summary_zh": "做了个网页工具，用来把手头的录音或视频转成文字。访谈录音想整理成稿，或者想给视频配字幕时，可以直接上传文件，转完后在网页里看文字，也可以导出 SRT 字幕。 转写用的是 Gemini Transcribe 1，支持中文、英语、日语等 93 种语言，目前可以免费试用。 地址：htt"
+    },
     {
       "id": "efb811cdde26",
       "title": "Branches in Branch-Free Code",
@@ -83,20 +150,6 @@
       "summary": "I wanted a lightweight, 24/7 tracker that automatically aggregates 100% free Steam/Epic Games giveaways, verified 100% off Udemy course coup",
       "summary_zh": "我想要一个轻量级的 24/7 跟踪器，可以自动聚合 100% 免费的 Steam/Epic Games 赠品，经验证 100% 折扣 Udemy 当然妙招",
       "title_zh": "我在 Cloudflare Workers 上构建了一个零成本、5 种语言的免费游戏、Udemy 优惠券和 AI 工具跟踪器"
-    },
-    {
-      "id": "108cd114a8f6",
-      "title": "Free AI Mastering",
-      "url": "https://www.producthunt.com/products/free-ai-mastering",
-      "source": "Product Hunt",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797194659,
-      "fetched_at": 1797153668,
-      "summary": "AI mastering that runs in your browser – no upload to master",
-      "title_zh": "Free AI Mastering：在浏览器中运行的 AI 母带处理 – 无需上传至母带",
-      "summary_zh": "在浏览器中运行的 AI 母带处理 – 无需上传至母带"
     },
     {
       "id": "4e2912ef4e5a",
@@ -304,20 +357,6 @@
       "fetched_at": 1797180642,
       "summary": "🇺🇸美国洛杉矶·三网优化CPU2Core内存1GB硬盘10GBNVMe带宽100Mbps流量100GB💻基本信息++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[1m硬",
       "summary_zh": "🇺🇸美国洛杉矶·三网优化CPU2Core内存1GB硬盘10GBNVMe带宽100Mbps流量100GB💻基本信息++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[1m硬"
-    },
-    {
-      "id": "2306669c6ae3",
-      "title": "Floodlight (Beta)",
-      "url": "https://www.producthunt.com/products/floodlight",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797180482,
-      "fetched_at": 1797065838,
-      "summary": "Free, on-device photo and video search",
-      "title_zh": "Floodlight：免费的设备上照片和视频搜索",
-      "summary_zh": "免费的设备上照片和视频搜索"
     },
     {
       "id": "b28d6be99e36",
@@ -1022,32 +1061,6 @@
       "summary_zh": "购买过程：1、开始添加美区支付方式，支付了0元那个；2、增加了日区支付方式删除掉美区支付方式，付款的时候买错成1400日元那款了；3、重新购买730日元那款，下个月生效；4、退款1400那个，昨天收到邮件退款失败，难受；5、防止被google白嫖，搜了反重力，跑了一个音乐播放工具"
     },
     {
-      "id": "dbbc186d734d",
-      "title": "TG 免费机器人刷的Muse 额度 邀请和数量对不上有些直接吞了，这免费的也不要求自行车了够了",
-      "url": "https://www.nodeseek.com/post-1123643-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797042862,
-      "fetched_at": 1797043158,
-      "summary": "感觉这个比较好用给的额度也多4个都充上了有些tg的额度消耗量充不上tokenKeyCraftShopBot：https://t.me/KeyCraftShopBot?start=REF-894420D4新人+4B，邀请好友每位再+5B，无上限。",
-      "summary_zh": "感觉这个比较好用给的额度也多4个都充上了有些tg的额度消耗量充不上tokenKeyCraftShopBot："
-    },
-    {
-      "id": "8b5e624a3899",
-      "title": "115网盘18年900，值得买嘛",
-      "url": "https://www.nodeseek.com/post-1123449-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797036116,
-      "fetched_at": 1797036433,
-      "summary": "18周年庆，本来是免费领的空间，结果不是会员好像领不到啊，看到会员是18年900，折合每年50，每年的价格倒是不贵，但是总价不便宜啊，而且不知道能撑到啥时候",
-      "summary_zh": "18周年庆，本来是免费领的空间，结果不是会员好像领不到啊，看到会员是18年900，折合每年50，每年的价格倒是不贵，但是总价不便宜啊，而且不知道能撑到啥时候"
-    },
-    {
       "id": "efac3497c73a",
       "title": "Looking for VPS in Turkey",
       "url": "https://lowendtalk.com/discussion/224921/looking-for-vps-in-turkey",
@@ -1154,19 +1167,6 @@
       "summary": "65 video looks for AI agents, each with a proof frame, plus nine showcase videos. Free and open.",
       "title_zh": "satyaxbt/reel-skills：65 个寻找 AI 代理的视频，每个视频都有一个证明框架，以及 9 个展示视频。免费且开放。",
       "summary_zh": "65 个寻找 AI 代理的视频，每个视频都有一个证明框架，以及 9 个展示视频。免费且开放。"
-    },
-    {
-      "id": "a4f543da21e0",
-      "title": "上海联通 免费领取 0 元 70G/月 通用流量",
-      "url": "https://www.v2ex.com/t/1263909",
-      "source": "V2EX",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796972066,
-      "fetched_at": 1796973593,
-      "summary": "上海联通，打电话或者联通 app 联系 客服 说： “我要办理上海联通 0 元 70G 流量业务” 短信验证后，每个月 70g 通用流量",
-      "summary_zh": "上海联通，打电话或者联通 app 联系 客服 说： “我要办理上海联通 0 元 70G 流量业务” 短信验证后，每个月 70g 通用流量"
     },
     {
       "id": "c19a4509da48",
