@@ -1,8 +1,50 @@
 {
-  "version": 94,
-  "updatedAt": "2026-12-14T01:59:16+08:00",
-  "fingerprint": "6bf69559ce75ecc6e3a960e7c7eb543cea96a5475aeea5c77bf9c123dfc74d52",
+  "version": 95,
+  "updatedAt": "2026-12-14T03:06:58+08:00",
+  "fingerprint": "b19712605764425ab3d6b1042d793139ab6952108dda3a9957892309a4cbf12d",
   "items": [
+    {
+      "id": "2a8c927fadeb",
+      "title": "Proxmox Backups That Stopped Saving: Free the Storage, Clear the Stuck vzdump Snapshot",
+      "url": "https://dev.to/echakiri/proxmox-backups-that-stopped-saving-free-the-storage-clear-the-stuck-vzdump-snapshot-46al",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797188403,
+      "fetched_at": 1797188760,
+      "summary": "TL;DR Proxmox VE backup is the scheduled vzdump job that writes a complete copy of a virtual machine or a container, configuration included,",
+      "summary_zh": "TL;DR Proxmox VE 备份是计划的 vzdump 作业，它写入虚拟机或容器的完整副本，包括配置，",
+      "title_zh": "停止保存的 Proxmox 备份：释放存储，清除卡住的 vzdump 快照"
+    },
+    {
+      "id": "a429e2f1bf38",
+      "title": "Your team now opens PR's faster than it can read them",
+      "url": "https://dev.to/adversary/your-team-now-opens-prs-faster-than-it-can-read-them-59ci",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797188243,
+      "fetched_at": 1797188760,
+      "summary": "Full disclosure: I work on AdversaryPR, a free Claude skill. The first half of this post needs no tool at all, so stick around even if you n",
+      "summary_zh": "全面披露：我从事 AdversaryPR 工作，这是一项免费的克劳德技能。这篇文章的前半部分根本不需要任何工具，所以即使你不知道，也要坚持下去",
+      "title_zh": "您的团队现在打开 PR 的速度比阅读它们的速度还要快"
+    },
+    {
+      "id": "521b18a3062b",
+      "title": "Building a Study Assistant That Refuses to Make Things Up!",
+      "url": "https://dev.to/vkumind_90fc10fcad74c5252/building-a-study-assistant-that-refuses-to-make-things-up-4n47",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797188205,
+      "fetched_at": 1797188760,
+      "summary": "How I built a RAG assistant for Statistics & Operations Research notes on free-tier infrastructure, and the problems that taught me the most",
+      "summary_zh": "我如何为统计和运筹研究构建 RAG 助手有关免费基础设施的笔记，以及教会我最多的问题",
+      "title_zh": "打造一个拒绝编造的学习助手！"
+    },
     {
       "id": "f88825592da6",
       "title": "WorkTada",
@@ -11,11 +53,52 @@
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1797184355,
+      "ts": 1797187252,
       "fetched_at": 1797153668,
       "summary": "Your free work portfolio",
       "title_zh": "WorkTada：您的免费工作组合",
       "summary_zh": "您的免费工作组合"
+    },
+    {
+      "id": "70d4877bc428",
+      "title": "Free GPU consumption doubled down at Kaggle in the past few months",
+      "url": "https://www.kaggle.com/discussions/product-feedback/766456",
+      "source": "Hacker News",
+      "category": "GPU算力",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797186684,
+      "fetched_at": 1797188760,
+      "summary": "",
+      "title_zh": "过去几个月 Kaggle 的免费 G​​PU 消耗量翻了一番"
+    },
+    {
+      "id": "048b63232f1e",
+      "title": "My AI test triager now comments on pull requests, for free",
+      "url": "https://dev.to/asif_naeem_bd5842be56bfcd/my-ai-test-triager-now-comments-on-pull-requests-for-free-1aoi",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797185748,
+      "fetched_at": 1797188760,
+      "summary": "I opened a pull request with a deliberate bug: tax rounded down instead of to the nearest cent. The end-to-end tests failed, as they should.",
+      "summary_zh": "我打开了一个带有故意错误的拉取请求：税收四舍五入而不是四舍五入到最接近的美分。端到端测试失败了，正如他们应该的那样。",
+      "title_zh": "我的 AI 测试分类器现在可以免费评论拉取请求"
+    },
+    {
+      "id": "108cd114a8f6",
+      "title": "Free AI Mastering",
+      "url": "https://www.producthunt.com/products/free-ai-mastering",
+      "source": "Product Hunt",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797185064,
+      "fetched_at": 1797153668,
+      "summary": "AI mastering that runs in your browser – no upload to master",
+      "title_zh": "Free AI Mastering：在浏览器中运行的 AI 母带处理 – 无需上传至母带",
+      "summary_zh": "在浏览器中运行的 AI 母带处理 – 无需上传至母带"
     },
     {
       "id": "e983c748a63f",
@@ -42,8 +125,8 @@
       "ts": 1797183461,
       "fetched_at": 1797184683,
       "summary": "Hi LET, We're wrapping up December with fresh Dallas, TX capacity and our End-of-Year KVM VPS lineup — instant automated provisioning, dedic",
-      "summary_zh": "大家好，让我们来结束 12 月，我们将以德克萨斯州达拉斯市的新容量和我们的年终 KVM VPS 系列来结束 12 月 — 即时自动配置、专用",
-      "title_zh": "[美国 - 达拉斯] PrivateByte 年终促销 |不限流量 KVM 低至 1.99 美元/月或 18.99 美元/年 | +1 莫免费"
+      "title_zh": "[美国 - 达拉斯] PrivateByte 年终促销 |不限流量 KVM 低至 1.99 美元/月或 18.99 美元/年 | +1 莫免费",
+      "summary_zh": "大家好，让我们来结束 12 月，我们将以德克萨斯州达拉斯市的新容量和我们的年终 KVM VPS 系列来结束 12 月 — 即时自动配置、专用"
     },
     {
       "id": "14ec6763c91a",
@@ -152,20 +235,6 @@
       "summary": "FluentVoice Pro is my free, open-source text-to-speech app for Windows: select or copy text anywhere, press a hotkey, and it reads it aloud",
       "summary_zh": "FluentVoice Pro 是我的免费开源文本转语音应用程序，适用于 Windows：在任意位置选择或复制文本，按热键，它就会大声朗读",
       "title_zh": "FluentVoice Pro 1.6.9：优化声音，以及我在一小时内发布的版本"
-    },
-    {
-      "id": "108cd114a8f6",
-      "title": "Free AI Mastering",
-      "url": "https://www.producthunt.com/products/free-ai-mastering",
-      "source": "Product Hunt",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797174965,
-      "fetched_at": 1797153668,
-      "summary": "AI mastering that runs in your browser – no upload to master",
-      "title_zh": "Free AI Mastering：在浏览器中运行的 AI 母带处理 – 无需上传至母带",
-      "summary_zh": "在浏览器中运行的 AI 母带处理 – 无需上传至母带"
     },
     {
       "id": "87f499b7b9d1",
@@ -441,20 +510,6 @@
       "title_zh": "Zoozy – 一款免费的 Android 音乐播放器，支持离线播放"
     },
     {
-      "id": "c83357a87a81",
-      "title": "Running a Private 3x-ui + Proton WireGuard Tunnel on a 256 MB natbox.io NAT VPS (EU & US)",
-      "url": "https://dev.to/considerate_of_you/running-a-private-3x-ui-proton-wireguard-tunnel-on-a-256-mb-natboxio-nat-vps-eu-us-oi3",
-      "source": "Dev.to",
-      "category": "服务器与容器",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797155103,
-      "fetched_at": 1797159194,
-      "summary": "Disclosure: Written for the natbox.io contest . Everything below is based on my own single 256 MB free-trial container used strictly for per",
-      "title_zh": "在 256 MB natbox.io NAT VPS（欧盟和美国）上运行专用 3x-ui + Proton WireGuard 隧道",
-      "summary_zh": "披露：为 natbox.io 竞赛而写。以下所有内容均基于我自己的单个 256 MB 免费试用容器，严格用于每个"
-    },
-    {
       "id": "4b8d2e78a121",
       "title": "I made a free app to play my PC from my phone (VmaX)",
       "url": "https://news.ycombinator.com/item?id=50874404",
@@ -482,34 +537,6 @@
       "summary_zh": "**软件名称** Jellume **一句简介** 一款颜值与实力兼具的免费 Jellyfin / Emby 第三方客户端，拥有液态玻璃设计、MPV 播放内核、弹幕、在线字幕搜索、AI 字幕翻译等功能。 **应用平台** Android、iOS、iPadOS、Android TV"
     },
     {
-      "id": "f90218ac585c",
-      "title": "I Monitored 108 Official AI Pricing Pages Across 50 Labs — Here's What's Still Truly Free Without a Credit Card (Late 20",
-      "url": "https://dev.to/nicholas_teng_6e69ea4fb0d/i-monitored-108-official-ai-pricing-pages-across-50-labs-heres-whats-still-truly-free-without-a-j3k",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797152884,
-      "fetched_at": 1797153668,
-      "summary": "When prototyping AI apps or coding agents, the biggest time sink is rarely the code—it is wading through outdated \"free AI API\" blog posts t",
-      "summary_zh": "在制作人工智能应用程序或编码代理的原型时，最大的时间消耗很少不是代码——而是费力地浏览过时的“免费人工智能 API”博客文章",
-      "title_zh": "我监控了 50 个实验室的 108 个官方 AI 定价页面——以下是无需信用卡即可真正免费的内容（20 世纪末）"
-    },
-    {
-      "id": "d809e758ae05",
-      "title": "Open-Source AEO/GEO Audit Skill, Read-Only MCP Server & Indonesia AI Search Visibility Benchmark (CC-BY-4.0)",
-      "url": "https://dev.to/yudistiraashadi/open-source-aeogeo-audit-skill-read-only-mcp-server-indonesia-ai-search-visibility-benchmark-3d8n",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797152714,
-      "fetched_at": 1797153668,
-      "summary": "We just open-sourced our bilingual AI Search Visibility Benchmark (December 2026, v1.0.0) under CC-BY-4.0 along with a free read-only Stream",
-      "summary_zh": "我们刚刚在 CC-BY-4.0 下开源了双语 AI 搜索可见性基准（2026 年 12 月，v1.0.0）以及免费的只读流",
-      "title_zh": "开源 AEO/GEO 审核技能、只读 MCP 服务器和印度尼西亚 AI 搜索可见性基准 (CC-BY-4.0)"
-    },
-    {
       "id": "681ae2158235",
       "title": "Snapshot.news – free, unlimited news as one image for AI agents",
       "url": "https://snapshot.news/",
@@ -521,20 +548,6 @@
       "fetched_at": 1797153668,
       "summary": "",
       "title_zh": "Snapshot.news – 免费、无限的新闻作为人工智能代理的一张图片"
-    },
-    {
-      "id": "b633c7f23b1e",
-      "title": "Best Free Portfolio & Personal Website Templates in 2026 (With Live Demos)",
-      "url": "https://dev.to/qiangshen_wang_2c2a1ab03f/best-free-portfolio-personal-website-templates-in-2026-with-live-demos-9ni",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797144872,
-      "fetched_at": 1797146942,
-      "summary": "TL;DR: Looking for a clean, responsive portfolio template you can customize and deploy without paywalls or sign-up gates? Themedown offers 7",
-      "summary_zh": "TL;DR：正在寻找一个干净、响应灵敏的投资组合模板，您可以自定义和部署而无需付费专区或注册门槛？ Themedown 优惠 7",
-      "title_zh": "2026 年最佳免费作品集和个人网站模板（带现场演示）"
     },
     {
       "id": "4d82fcfe812d",
@@ -684,6 +697,20 @@
       "title_zh": "OpenPing – 自托管 Slack 替代方案，免费提供 SSO/SIEM/合规性"
     },
     {
+      "id": "576ac6ba3ff3",
+      "title": "whxxyu/OCI-MonitorAnything：Self-hosted monitoring, Always Free cost guard, and Telegram bot for Oracle Cloud (OCI).",
+      "url": "https://github.com/whxxyu/OCI-MonitorAnything",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797098741,
+      "fetched_at": 1797188760,
+      "summary": "Self-hosted monitoring, Always Free cost guard, and Telegram bot for Oracle Cloud (OCI).",
+      "title_zh": "whxxyu/OCI-MonitorAnything：适用于 Oracle Cloud (OCI) 的自托管监控、Always Free 成本保护和 Telegram 机器人。",
+      "summary_zh": "适用于 Oracle Cloud (OCI) 的自托管监控、Always Free 成本保护和 Telegram 机器人。"
+    },
+    {
       "id": "edca14d85445",
       "title": "STARMEXXX/rip-gpt-6.3-astra：openai wants $500/mo for astra. this runs the strongest free model your computer can handle.",
       "url": "https://github.com/STARMEXXX/rip-gpt-6.3-astra",
@@ -738,6 +765,20 @@
       "summary": "Removed Replit because it is no longer free",
       "title_zh": "免费服务清单更新：删除了 Replit，因为它不再免费",
       "summary_zh": "删除了 Replit，因为它不再免费"
+    },
+    {
+      "id": "b8a232abe138",
+      "title": "RitOnchain/awesome-gpt-6.3-astra-trading：Curated AI list to trade smarter with GPT-6.3 Astra: 37 skills, 109 one-click p",
+      "url": "https://github.com/RitOnchain/awesome-gpt-6.3-astra-trading",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797086713,
+      "fetched_at": 1797188760,
+      "summary": "Curated AI list to trade smarter with GPT-6.3 Astra: 37 skills, 109 one-click prompts, 1,100+ MCP servers & 1,050+ free tools.",
+      "title_zh": "RitOnchain/awesome-gpt-6.3-astra-trading：精心策划的 AI 列表，可利用 GPT-6.3 Astra 进行更智能的交易：37 种技能、109 个一键提示、1,100 多个 MCP 服务器和 1,050",
+      "summary_zh": "精心策划的 AI 列表，可利用 GPT-6.3 Astra 进行更智能的交易：37 种技能、109 个一键提示、1,100 多个 MCP 服务器和 1,050 多个免费工具。"
     },
     {
       "id": "422d1e01a4b8",
@@ -941,19 +982,6 @@
       "summary": "I wanted a no-signup calendar printer that gets holidays right and exports to editable files. It has monthly, yearly and weekly layouts, 12",
       "title_zh": "Show HN：Aiocalendar – 免费打印假期日历（PDF、Word、Excel）",
       "summary_zh": "我想要一台无需注册的日历打印机，它可以正确处理假期并导出到可编辑的文件。它有每月、每年和每周的布局，12"
-    },
-    {
-      "id": "1f7ba05dbf41",
-      "title": "Show HN: Free check – which AI shopping answers leave out your brand",
-      "url": "https://recommendgap.com",
-      "source": "Hacker News",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797043677,
-      "fetched_at": 1797048826,
-      "summary": "",
-      "title_zh": "Show HN：免费检查 – 哪些人工智能购物答案遗漏了您的品牌"
     },
     {
       "id": "c67663f98072",
@@ -1185,20 +1213,6 @@
       "summary_zh": "为团队和代理提供免费、开源的 Miro 替代方案"
     },
     {
-      "id": "5f9d8d877ed4",
-      "title": "parvez1521/opendm：Open-source Instagram & Facebook comment-to-DM automation. Self-host free, or use hosted OpenDM.",
-      "url": "https://github.com/parvez1521/opendm",
-      "source": "GitHub",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796924525,
-      "fetched_at": 1797019857,
-      "summary": "Open-source Instagram & Facebook comment-to-DM automation. Self-host free, or use hosted OpenDM.",
-      "title_zh": "parvez1521/opendm：开源 Instagram 和 Facebook 评论到 DM 自动化。免费自托管，或使用托管 OpenDM。",
-      "summary_zh": "开源 Instagram 和 Facebook 评论到 DM 自动化。免费自托管，或使用托管 OpenDM。"
-    },
-    {
       "id": "73cd9108430f",
       "title": "Career Visibility Report by Trove",
       "url": "https://www.producthunt.com/products/career-visibility-report-by-trove",
@@ -1211,20 +1225,6 @@
       "summary": "See what AI tells people about you for free",
       "title_zh": "Career Visibility Report by Trove：免费查看人工智能如何告诉人们有关您的信息",
       "summary_zh": "免费查看人工智能如何告诉人们有关您的信息"
-    },
-    {
-      "id": "02d7a174a096",
-      "title": "ColonyMizukageFoster/disney-plus-premium：Disney+ Premium is Disney's top-tier subscription plan that provides ad-free st",
-      "url": "https://github.com/ColonyMizukageFoster/disney-plus-premium",
-      "source": "GitHub",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796918387,
-      "fetched_at": 1796973593,
-      "summary": "Disney+ Premium is Disney's top-tier subscription plan that provides ad-free streaming in up to 4K Ultra HD with HDR10, Dolby Vision, and Do",
-      "title_zh": "ColonyMizukageFoster/disney-plus-premium：Disney+ Premium 是迪士尼的顶级订阅计划，可提供高达 4K 超高清的无广告流媒体，支持 HDR10、杜比视界和 Do",
-      "summary_zh": "Disney+ Premium 是迪士尼的顶级订阅计划，可提供高达 4K 超高清的无广告流媒体，支持 HDR10、杜比视界和 Do"
     },
     {
       "id": "107db3e6f6e4",
