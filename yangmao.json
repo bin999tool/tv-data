@@ -1,8 +1,103 @@
 {
-  "version": 90,
-  "updatedAt": "2026-12-13T21:19:32+08:00",
-  "fingerprint": "06fc27863aa2db54825f2e9f1ce54416831cd56869714330a92ed771f32c2d68",
+  "version": 91,
+  "updatedAt": "2026-12-13T22:40:55+08:00",
+  "fingerprint": "ec8961a03ab10affea642c60110c1823c68c077d59870e811d6bb04db578b8f9",
   "items": [
+    {
+      "id": "d0b575203400",
+      "title": "龟壳非主区免费吗？",
+      "url": "https://www.nodeseek.com/post-1127327-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797172685,
+      "fetched_at": 1797172824,
+      "summary": "龟壳撬开了，主区域是新加坡，已绑卡升级，如果在东京开机器（4核24G内）是否免费？问了几个AI，答案都不一样，有试过的兄弟吗？muse回答：不免费，不管是否绑卡升级，免费的CPU和内存额度只能用于主区域，其他区域都是付费的gemini回答：免费，免费的CPU和内存额度能用于所有区",
+      "summary_zh": "龟壳撬开了，主区域是新加坡，已绑卡升级，如果在东京开机器（4核24G内）是否免费？问了几个AI，答案都不一样，有试过的兄弟吗？muse回答：不免费，不管是否绑卡升级，免费的CPU和内存额度只能用于主区域，其他区域都是付费的gemini回答：免费，免费的CPU和内存额度能用于所有区"
+    },
+    {
+      "id": "b5b9c549cfea",
+      "title": "Muse Invite Code DO0E6F: How to Claim 1 Billion Free Tokens",
+      "url": "https://dev.to/alextech/muse-invite-code-do0e6f-how-to-claim-1-billion-free-tokens-2nfl",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797172254,
+      "fetched_at": 1797172824,
+      "summary": "Most AI assistants answer questions. Muse is built to finish tasks: it has its own computer and browser, connects to your apps, and keeps wo",
+      "summary_zh": "大多数人工智能助手都会回答问题。 Muse 专为完成任务而设计：它有自己的计算机和浏览器，连接到您的应用程序，并让您保持工作状态",
+      "title_zh": "Muse 邀请码 DO0E6F：如何领取 10 亿免费代币"
+    },
+    {
+      "id": "cc2e1241a596",
+      "title": "Show HN: Emuly, a free Android emulator that runs in your GitHub Codespace",
+      "url": "https://emuly.xyz",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797171342,
+      "fetched_at": 1797172824,
+      "summary": "",
+      "title_zh": "显示 HN：Emuly，一个在 GitHub Codespace 中运行的免费 Android 模拟器"
+    },
+    {
+      "id": "108cd114a8f6",
+      "title": "Free AI Mastering",
+      "url": "https://www.producthunt.com/products/free-ai-mastering",
+      "source": "Product Hunt",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797171131,
+      "fetched_at": 1797153668,
+      "summary": "AI mastering that runs in your browser – no upload to master",
+      "title_zh": "Free AI Mastering：在浏览器中运行的 AI 母带处理 – 无需上传至母带",
+      "summary_zh": "在浏览器中运行的 AI 母带处理 – 无需上传至母带"
+    },
+    {
+      "id": "f88825592da6",
+      "title": "WorkTada",
+      "url": "https://www.producthunt.com/products/worktada",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797170966,
+      "fetched_at": 1797153668,
+      "summary": "Your free work portfolio",
+      "title_zh": "WorkTada：您的免费工作组合",
+      "summary_zh": "您的免费工作组合"
+    },
+    {
+      "id": "bfb7cc484338",
+      "title": "Can a small, local AI hack? Part 3: how to defend yourself",
+      "url": "https://dev.to/aikahub/can-a-small-local-ai-hack-part-3-how-to-defend-yourself-3coe",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797170703,
+      "fetched_at": 1797172824,
+      "summary": "In the first two parts ( the escape test , what it finds valuable ) we watched what a small, free, uncensored model manages on a home machin",
+      "summary_zh": "在前两部分（逃脱测试，它发现有价值的东西）中，我们观察了一个小型的、免费的、未经审查的模型在家用机器上的管理情况。",
+      "title_zh": "小型本地人工智能可以破解吗？第三部分：如何保护自己"
+    },
+    {
+      "id": "3339837c913b",
+      "title": "做了一个面向程序员面试与外企求职的实时桌面 AI 搭档 Interview AiMate（同时免费开放了 2808 道双语 LeetCode 模式库 + 20 个 MCP 接口）",
+      "url": "https://www.v2ex.com/t/1264352",
+      "source": "V2EX",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797169699,
+      "fetched_at": 1797172824,
+      "summary": "大家好，最近把打磨了很久的独立项目 **Interview AiMate** 正式上线了： https://interviewaimate.com/zh?utm_source=v2ex&utm_medium=community&utm_campaign=v1_launch 起因是",
+      "summary_zh": "大家好，最近把打磨了很久的独立项目 **Interview AiMate** 正式上线了： 起因是"
+    },
     {
       "id": "d2c407173c6e",
       "title": "Built With AI? Make It Load Fast: 7 Free Fixes",
@@ -32,20 +127,6 @@
       "title_zh": "速率限制是产品决定，而不是基础设施设置"
     },
     {
-      "id": "108cd114a8f6",
-      "title": "Free AI Mastering",
-      "url": "https://www.producthunt.com/products/free-ai-mastering",
-      "source": "Product Hunt",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797166647,
-      "fetched_at": 1797153668,
-      "summary": "AI mastering that runs in your browser – no upload to master",
-      "title_zh": "Free AI Mastering：在浏览器中运行的 AI 母带处理 – 无需上传至母带",
-      "summary_zh": "在浏览器中运行的 AI 母带处理 – 无需上传至母带"
-    },
-    {
       "id": "1ca13eb96d39",
       "title": "Show HN: I let an AI agent submit site to startup directories",
       "url": "https://atkachenko.com/tools/directories",
@@ -56,8 +137,8 @@
       "ts": 1797166459,
       "fetched_at": 1797167896,
       "summary": "Free CSV data and text prompt to submit to directories",
-      "summary_zh": "免费 CSV 数据和文本提示提交到目录",
-      "title_zh": "Show HN：我让 AI 代理将站点提交到启动目录"
+      "title_zh": "Show HN：我让 AI 代理将站点提交到启动目录",
+      "summary_zh": "免费 CSV 数据和文本提示提交到目录"
     },
     {
       "id": "a255c346ee83",
@@ -70,22 +151,8 @@
       "ts": 1797166381,
       "fetched_at": 1797167896,
       "summary": "Most \"free for students\" lists are written for American students with a .edu email. Half those offers never open in India, and the other hal",
-      "summary_zh": "大多数“学生免费”列表都是为使用 .edu 电子邮件的美国学生编写的。其中一半的优惠从未在印度开放，另一半",
-      "title_zh": "印度学生免费：19 个实际上接受印度大学 ID 的录取通知书"
-    },
-    {
-      "id": "f88825592da6",
-      "title": "WorkTada",
-      "url": "https://www.producthunt.com/products/worktada",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797166255,
-      "fetched_at": 1797153668,
-      "summary": "Your free work portfolio",
-      "title_zh": "WorkTada：您的免费工作组合",
-      "summary_zh": "您的免费工作组合"
+      "title_zh": "印度学生免费：19 个实际上接受印度大学 ID 的录取通知书",
+      "summary_zh": "大多数“学生免费”列表都是为使用 .edu 电子邮件的美国学生编写的。其中一半的优惠从未在印度开放，另一半"
     },
     {
       "id": "8ecd7eb79176",
@@ -112,8 +179,8 @@
       "ts": 1797164441,
       "fetched_at": 1797167896,
       "summary": "Greetings HN! Periodicium is an interactive periodic system I've been building since this summer. It is completely free and without ads. I t",
-      "summary_zh": "问候 HN！ periodicium 是我从今年夏天以来一直在构建的交互式周期系统。它完全免费且没有广告。它",
-      "title_zh": "Show HN：Periodicium – 具有可验证来源的交互式周期系统"
+      "title_zh": "Show HN：Periodicium – 具有可验证来源的交互式周期系统",
+      "summary_zh": "问候 HN！ periodicium 是我从今年夏天以来一直在构建的交互式周期系统。它完全免费且没有广告。它"
     },
     {
       "id": "d84c1f638ef7",
@@ -456,20 +523,6 @@
       "title_zh": "Upscayl 不工作？ Vulkan、GPU ID 以及实际修复它的设置"
     },
     {
-      "id": "5e423bae2e53",
-      "title": "I Automated Checking for a Free NatBox VPS Every Hour. Here's What Actually Happens.",
-      "url": "https://dev.to/tyngsun23/i-automated-checking-for-a-free-natbox-vps-every-hour-heres-what-actually-happens-1d1l",
-      "source": "Dev.to",
-      "category": "服务器与容器",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797129656,
-      "fetched_at": 1797132217,
-      "summary": "This post is my entry for the NatBox writing contest (Dec 1–15). Everything below is my real experience — including the part where I still h",
-      "title_zh": "我每小时自动检查是否有免费的 NatBox VPS。这是实际发生的情况。",
-      "summary_zh": "这篇文章是我参加 NatBox 写作比赛（12 月 1 日至 15 日）的参赛作品。下面的一切都是我的真实经历——包括我仍然在意的部分"
-    },
-    {
       "id": "aec673cbba01",
       "title": "做了一个免费的拼豆图纸生成器，图片一键转拼豆，欢迎 V 友体验",
       "url": "https://www.v2ex.com/t/1264232",
@@ -481,20 +534,6 @@
       "fetched_at": 1797132217,
       "summary": "# 做了一个免费的拼豆图纸生成器，图片一键转拼豆，欢迎 V 友体验 大家好，最近做了一个免费的在线拼豆图纸生成工具，分享给大家。 **体验地址：https://pindou.easydown.cn/** ## 为什么做这个工具？ 最近发现玩拼豆的人越来越多，但是网上现成的图纸比较",
       "summary_zh": "# 做了一个免费的拼豆图纸生成器，图片一键转拼豆，欢迎 V 友体验 大家好，最近做了一个免费的在线拼豆图纸生成工具，分享给大家。 **体验地址： ## 为什么做这个工具？ 最近发现玩拼豆的人越来越多，但是网上现成的图纸比较"
-    },
-    {
-      "id": "ac96bad1d6f5",
-      "title": "Open-vocabulary detection on an iPhone",
-      "url": "https://dev.to/ry_yoshida/open-vocabulary-detection-on-an-iphone-gbk",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797125659,
-      "fetched_at": 1797132217,
-      "summary": "I built OVD , a free iOS / iPadOS app that finds any object you describe in words or with an example image, on the device, and exports the l",
-      "summary_zh": "我构建了 OVD，这是一个免费的 iOS / iPadOS 应用程序，它可以在设备上查找您用文字或示例图像描述的任何对象，并导出 l",
-      "title_zh": "iPhone 上的开放词汇检测"
     },
     {
       "id": "1e63b718e21e",
@@ -901,19 +940,6 @@
       "title_zh": "FreeBSD 因人工智能辅助漏洞发现工作获得超过 45 万美元的奖励"
     },
     {
-      "id": "37dd094cdbf3",
-      "title": "Show HN: Cut-the-grass, a free, fun, multiplayer incremental game",
-      "url": "https://cut-the-grass.pages.dev",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797027853,
-      "fetched_at": 1797028727,
-      "summary": "",
-      "title_zh": "Show HN：割草，一款免费、有趣的多人增量游戏"
-    },
-    {
       "id": "0653bd5d3b53",
       "title": "NamesLink的免费.xyz活动改成0.01刀了",
       "url": "https://www.nodeseek.com/post-1123348-1",
@@ -952,19 +978,6 @@
       "fetched_at": 1797019857,
       "summary": "应该不会被反撸吧？也没让填写什么付款信息绑卡什么的。就是不知能用到2027什么时候。但是免费配置真的很能打，暂时把甲骨文比下去了。",
       "summary_zh": "应该不会被反撸吧？也没让填写什么付款信息绑卡什么的。就是不知能用到2027什么时候。但是免费配置真的很能打，暂时把甲骨文比下去了。"
-    },
-    {
-      "id": "00c326133996",
-      "title": "自己做了个四源聚合音乐站，免费开放，欢迎来听",
-      "url": "https://www.nodeseek.com/post-1123311-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797018457,
-      "fetched_at": 1797019857,
-      "summary": "各位佬好，分享一个自己维护的音乐站。起因很简单：听首歌要在网易云、QQ、酷我之间来回切，这个没版权、那个要会员。干脆自己做了一个网页版，四源聚合，一个搜索框全搞定。功能：网易云/QQ/酷我/JOOX四源，自动找最佳音质，播不了自动换源无损音质，歌词同步每日推荐+站长精选等25个混",
-      "summary_zh": "各位佬好，分享一个自己维护的音乐站。起因很简单：听首歌要在网易云、QQ、酷我之间来回切，这个没版权、那个要会员。干脆自己做了一个网页版，四源聚合，一个搜索框全搞定。功能：网易云/QQ/酷我/JOOX四源，自动找最佳音质，播不了自动换源无损音质，歌词同步每日推荐+站长精选等25个混"
     },
     {
       "id": "463097d7c657",
@@ -1085,19 +1098,6 @@
       "fetched_at": 1796967972,
       "summary": "先放 3 分钟演示视频，用 Google Neon + Gemini tts 做的： https://www.bilibili.com/video/BV1aBCWz2EzY/ 最近几天又写了个叫 FlickPill 的小玩具，设计原则就一条：平时毫无存在感。 主要动机就是，我现在",
       "summary_zh": "先放 3 分钟演示视频，用 Google Neon + Gemini tts 做的： 最近几天又写了个叫 FlickPill 的小玩具，设计原则就一条：平时毫无存在感。 主要动机就是，我现在"
-    },
-    {
-      "id": "aa6f3c090e06",
-      "title": "开源了本地优先 AI 播客客户端与知识库 PodLocal（Apple Silicon 75 倍速转写 + 免费 iOS TestFlight + 导出 Obsidian/Notion）",
-      "url": "https://www.v2ex.com/t/1263872",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796966392,
-      "fetched_at": 1796967972,
-      "summary": "平时听英文技术播客和小宇宙节目比较多，之前一直用 Podwise / Snipd 这类云端 AI 播客 App ，但有两个痛点受不了： 1. 每月 $20 订阅费太贵，而且所有高光、字幕、笔记全锁在云端闭源网页里； 2. 很多工具需要自己折腾云端转写 API 或 HuggingF",
-      "summary_zh": "平时听英文技术播客和小宇宙节目比较多，之前一直用 Podwise / Snipd 这类云端 AI 播客 App ，但有两个痛点受不了： 1. 每月 $20 订阅费太贵，而且所有高光、字幕、笔记全锁在云端闭源网页里； 2. 很多工具需要自己折腾云端转写 API 或 HuggingF"
     },
     {
       "id": "c19a4509da48",
