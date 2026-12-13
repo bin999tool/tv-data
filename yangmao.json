@@ -1,8 +1,63 @@
 {
-  "version": 84,
-  "updatedAt": "2026-12-13T11:24:55+08:00",
-  "fingerprint": "fede81f19af38ccf465e984e7e06f5e77c0b0e0e7fbb4c4c2b390e2aab1f767c",
+  "version": 85,
+  "updatedAt": "2026-12-13T13:38:55+08:00",
+  "fingerprint": "b67284d0db70d9944b71682cdd5f519c7fbfa3ed2b03d45167985e78314fd116",
   "items": [
+    {
+      "id": "7c8c031b3517",
+      "title": "Querying 2027 US Biomarker Blood-Panel & Longevity Clinic Prices via Free Remote MCP and CC BY 4.0 Open Data",
+      "url": "https://dev.to/longevityreview/querying-2027-us-biomarker-blood-panel-longevity-clinic-prices-via-free-remote-mcp-and-cc-by-40-12km",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797139724,
+      "fetched_at": 1797140295,
+      "summary": "Most Americans paying cash for preventive bloodwork (ApoB, Lp(a), hs-CRP, HbA1c, fasting insulin, or the 9 routine biomarkers needed for the",
+      "summary_zh": "大多数美国人支付现金进行预防性血液检查（ApoB、Lp(a)、hs-CRP、HbA1c、空腹胰岛素或 9 种常规生物标记物）",
+      "title_zh": "通过免费远程 MCP 和 CC BY 4.0 开放数据查询 2027 年美国生物标志物血液检测和长寿诊所价格"
+    },
+    {
+      "id": "3f55fc18e840",
+      "title": "关于muse词元的疑惑",
+      "url": "https://www.nodeseek.com/post-1126042-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797139389,
+      "fetched_at": 1797140295,
+      "summary": "1、muse的词元跟本身的免费额度是一个东西吗？2、下面这个bot说是签到够了给300亿词元，我先探探路。我到手了会给各位分享结果。邀请好友·免费领300亿Token（满300亿起兑）━━━━━━━━━━━━━🎁免费兑换规则（必须满300亿才可兑换）：•📅额度获取：进店送30亿（",
+      "summary_zh": "1、muse的词元跟本身的免费额度是一个东西吗？2、下面这个bot说是签到够了给300亿词元，我先探探路。我到手了会给各位分享结果。邀请好友·免费领300亿Token（满300亿起兑）━━━━━━━━━━━━━🎁免费兑换规则（必须满300亿才可兑换）：•📅额度获取：进店送30亿（"
+    },
+    {
+      "id": "2306669c6ae3",
+      "title": "Floodlight",
+      "url": "https://www.producthunt.com/products/floodlight",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797136825,
+      "fetched_at": 1797065838,
+      "summary": "Free, on-device photo and video search",
+      "title_zh": "Floodlight：免费的设备上照片和视频搜索",
+      "summary_zh": "免费的设备上照片和视频搜索"
+    },
+    {
+      "id": "2ecde6261aa3",
+      "title": "I published every 2027 daylight saving change as an open dataset. Here is what building a time-zone tool taught me",
+      "url": "https://dev.to/sharjeel6430star/i-published-every-2027-daylight-saving-change-as-an-open-dataset-here-is-what-building-a-time-zone-b13",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797136022,
+      "fetched_at": 1797140295,
+      "summary": "Quick disclosure before anything else: I run ZoneBridge, a free time-zone converter and meeting planner, and AI assisted with drafting this",
+      "summary_zh": "首先快速披露一下：我运行 ZoneBridge，一个免费的时区转换器和会议策划器，人工智能协助起草了这份文件",
+      "title_zh": "我将 2027 年夏令时的每一次变化发布为开放数据集。这是构建时区工具教会我的"
+    },
     {
       "id": "906bf797be7a",
       "title": "**Title: Oracle Cloud Free Tier Signup – Recent Experiences and ABC Errors**",
@@ -14,8 +69,8 @@
       "ts": 1797131224,
       "fetched_at": 1797132217,
       "summary": "Hi everyone, I'm trying to sign up for Oracle Cloud Free Tier, but the account creation process keeps failing with an ABC error. I'm based i",
-      "summary_zh": "大家好，我正在尝试注册 Oracle Cloud 免费套餐，但帐户创建过程不断失败，并出现 ABC 错误。我立足于我",
-      "title_zh": "**标题：Oracle 云免费套餐注册 – 近期体验和 ABC 错误**"
+      "title_zh": "**标题：Oracle 云免费套餐注册 – 近期体验和 ABC 错误**",
+      "summary_zh": "大家好，我正在尝试注册 Oracle Cloud 免费套餐，但帐户创建过程不断失败，并出现 ABC 错误。我立足于我"
     },
     {
       "id": "693ec6e119fd",
@@ -42,22 +97,8 @@
       "ts": 1797129656,
       "fetched_at": 1797132217,
       "summary": "This post is my entry for the NatBox writing contest (Dec 1–15). Everything below is my real experience — including the part where I still h",
-      "summary_zh": "这篇文章是我参加 NatBox 写作比赛（12 月 1 日至 15 日）的参赛作品。下面的一切都是我的真实经历——包括我仍然在意的部分",
-      "title_zh": "我每小时自动检查是否有免费的 NatBox VPS。这是实际发生的情况。"
-    },
-    {
-      "id": "2306669c6ae3",
-      "title": "Floodlight",
-      "url": "https://www.producthunt.com/products/floodlight",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797129618,
-      "fetched_at": 1797065838,
-      "summary": "Free, on-device photo and video search",
-      "title_zh": "Floodlight：免费的设备上照片和视频搜索",
-      "summary_zh": "免费的设备上照片和视频搜索"
+      "title_zh": "我每小时自动检查是否有免费的 NatBox VPS。这是实际发生的情况。",
+      "summary_zh": "这篇文章是我参加 NatBox 写作比赛（12 月 1 日至 15 日）的参赛作品。下面的一切都是我的真实经历——包括我仍然在意的部分"
     },
     {
       "id": "aec673cbba01",
@@ -87,19 +128,6 @@
       "title_zh": "iPhone 上的开放词汇检测"
     },
     {
-      "id": "5f243b7dc504",
-      "title": "我开发了一个实时换脸播放器 App，内置浏览器换脸。送 20 个兑换码。先到先得。",
-      "url": "https://www.v2ex.com/t/1264221",
-      "source": "V2EX",
-      "category": "建站与域名",
-      "price": "",
-      "expiry": "",
-      "ts": 1797121192,
-      "fetched_at": 1797125606,
-      "summary": "我开发了一个苹果的 App，实时换脸播放器，内置浏览器，只需一张照片，实时替换视频人脸！本地影片、浏览器视频，多人换脸，边看边换。全程手机本地处理，绝对隐私，任何视频换任何脸孔。（你懂得） https://apps.apple.com/app/id6803730452 先送 5",
-      "summary_zh": "我开发了一个苹果的 App，实时换脸播放器，内置浏览器，只需一张照片，实时替换视频人脸！本地影片、浏览器视频，多人换脸，边看边换。全程手机本地处理，绝对隐私，任何视频换任何脸孔。（你懂得） 先送 5"
-    },
-    {
       "id": "2b1fdfa814aa",
       "title": "Automating Print-on-Demand Supplier Price & Margin Checks with a Free OpenAPI & 31-Tool Remote MCP Server",
       "url": "https://dev.to/bestprintondemand/automating-print-on-demand-supplier-price-margin-checks-with-a-free-openapi-31-tool-remote-mcp-4443",
@@ -126,6 +154,20 @@
       "summary": "I need a cheap or free US proxy for streaming. It just needs to be a US IP (I use a VPS for it which is really low end) but I really want to",
       "title_zh": "具有美国 IP 的廉价或免费 HTTP/Socks 代理",
       "summary_zh": "我需要一个便宜或免费的美国流媒体代理。它只需要是一个美国 IP（我使用的是 VPS，这确实是低端的），但我真的很想要"
+    },
+    {
+      "id": "9410482ce3ea",
+      "title": "免费服务清单更新：Add app.page to Design and UI section",
+      "url": "https://github.com/ripienaar/free-for-dev/commit/34e3446043e10ac83c7add98d7eef3b89c91f78b",
+      "source": "free-for-dev",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797116314,
+      "fetched_at": 1797140295,
+      "summary": "Add app.page to Design and UI section Added a new entry for app.page in the Design and UI section.",
+      "summary_zh": "将 app.page 添加到设计和 UI 部分 在设计和 UI 部分添加了 app.page 的新条目。",
+      "title_zh": "免费服务清单更新：将 app.page 添加到设计和 UI 部分 在设计和 UI 部分添加了 ap"
     },
     {
       "id": "70ff9c37e726",
@@ -280,34 +322,6 @@
       "title_zh": "2026 年取代我付费订阅的 12 个免费开源工具"
     },
     {
-      "id": "d0249b524cbc",
-      "title": "I tried stripping out my Python scoring engine to let an LLM freestyle. I was wrong.",
-      "url": "https://dev.to/rudolfblodstrupmoen/i-tried-stripping-out-my-python-scoring-engine-to-let-an-llm-freestyle-i-was-wrong-2p56",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797104522,
-      "fetched_at": 1797104761,
-      "summary": "Honestly, I almost gutted half my Python engine today. For the last few months I have been building a Windows overlay for League of Legends",
-      "summary_zh": "老实说，今天我几乎毁掉了一半的 Python 引擎。在过去的几个月里，我一直在为英雄联盟构建 Windows 覆盖层",
-      "title_zh": "我尝试剥离我的 Python 评分引擎，让 LLM 自由发挥。我错了。"
-    },
-    {
-      "id": "34898ecd1b80",
-      "title": "China’s \"Free to Download\" Quantum OS (Origin Pilot): What It Actually Does Under the Hood",
-      "url": "https://dev.to/looplia/chinas-free-to-download-quantum-os-origin-pilot-what-it-actually-does-under-the-hood-19bk",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797103892,
-      "fetched_at": 1797104761,
-      "summary": "You’ve probably seen the viral claim making the rounds: \"China released the world's first open-source Quantum Operating System, and anyone c",
-      "summary_zh": "您可能已经看到了病毒式传播的说法：“中国发布了世界上第一个开源量子操作系统，任何人都可以使用它。”",
-      "title_zh": "中国的“免费下载”量子操作系统（Origin Pilot）：它实际上是做什么的"
-    },
-    {
       "id": "edca14d85445",
       "title": "STARMEXXX/rip-gpt-6.3-astra：openai wants $500/mo for astra. this runs the strongest free model your computer can handle.",
       "url": "https://github.com/STARMEXXX/rip-gpt-6.3-astra",
@@ -320,6 +334,20 @@
       "summary": "openai wants $500/mo for astra. this runs the strongest free model your computer can handle. one command, offline, no limits, no refusals.",
       "title_zh": "STARMEXXX/rip-gpt-6.3-astra：openai 想要 500 美元/月购买 astra。这运行您的计算机可以处理的最强大的免费模型。一个命令，离线，没有限制，没有拒绝。",
       "summary_zh": "openai 想要 500 美元/月购买 astra。这运行您的计算机可以处理的最强大的免费模型。一个命令，离线，没有限制，没有拒绝。"
+    },
+    {
+      "id": "5442d14cfa1d",
+      "title": "OpenVFXStudio/Open-VFX-Studio：Free, open-source AI video editor and local AI video generator. Your own agent (Claude Cod",
+      "url": "https://github.com/OpenVFXStudio/Open-VFX-Studio",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797089222,
+      "fetched_at": 1797132217,
+      "summary": "Free, open-source AI video editor and local AI video generator. Your own agent (Claude Code, Codex, Gemini) edits through MCP; open-source i",
+      "title_zh": "OpenVFXStudio/Open-VFX-Studio：免费、开源的 AI 视频编辑器和本地 AI 视频生成器。您自己的代理（Claude Code、Codex、Gemini）通过 MCP 进行编辑；开源我",
+      "summary_zh": "免费、开源的 AI 视频编辑器和本地 AI 视频生成器。您自己的代理（Claude Code、Codex、Gemini）通过 MCP 进行编辑；开源我"
     },
     {
       "id": "8fdcf45b5bc0",
@@ -776,19 +804,6 @@
       "summary_zh": "（图片内容，点原帖查看）"
     },
     {
-      "id": "846e48eb6a19",
-      "title": "115开始疯狂的赠送空间了，完全免费!",
-      "url": "https://www.nodeseek.com/post-1123270-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797014288,
-      "fetched_at": 1797014710,
-      "summary": "好险之前没有花60多块钱去买它一个T，也没有续充会员!这是下面115核算的空间赠送:我在115生活已经16年了。我领到了84TB长期空间。领长期空间·好运天天见抽长期VIP(高级版)·老乡星期五抽现金，头奖18000元(税前)欢迎扫码看看，符合条件的老乡可以免费领空间。活动到元宵",
-      "summary_zh": "好险之前没有花60多块钱去买它一个T，也没有续充会员!这是下面115核算的空间赠送:我在115生活已经16年了。我领到了84TB长期空间。领长期空间·好运天天见抽长期VIP(高级版)·老乡星期五抽现金，头奖18000元(税前)欢迎扫码看看，符合条件的老乡可以免费领空间。活动到元宵"
-    },
-    {
       "id": "475aab19b499",
       "title": "Brussels wants to hand Europeans' private data to US AI giants for free",
       "url": "https://www.opendemocracy.net/brussels-wants-to-hand-europeans-private-data-to-us-ai-giants-for-free/",
@@ -1042,20 +1057,6 @@
       "summary_zh": "免费查找依赖项中被利用的漏洞"
     },
     {
-      "id": "0cc8e493d8a5",
-      "title": "免费服务清单更新：Update specgit free tier limit to 5 publishes to main/week",
-      "url": "https://github.com/ripienaar/free-for-dev/commit/483efbc775b6abf087cf76c92a1984e1520b880f",
-      "source": "free-for-dev",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796936125,
-      "fetched_at": 1797019857,
-      "summary": "Update specgit free tier limit to 5 publishes to main/week",
-      "title_zh": "免费服务清单更新：将 Specgit 免费层限制更新为每周 5 次发布到主版本",
-      "summary_zh": "将 Specgit 免费层限制更新为每周 5 次发布到主版本"
-    },
-    {
       "id": "b3f413293709",
       "title": "VPS with Win Server 2022 trial evaluation ok too",
       "url": "https://lowendtalk.com/discussion/224831/vps-with-win-server-2022-trial-evaluation-ok-too",
@@ -1208,6 +1209,19 @@
       "summary_zh": "注册年限每满一年 5TB，最多 90TB， 还有 900 元 18 年的 vip 活动到元宵节 2027 年 02 月 20 日(周六) 23:59:59 结束 活动链接 > 注意：没开通 VIP 每月最高上传 50"
     },
     {
+      "id": "dbb063ae73b5",
+      "title": "115 网盘现在可以领免费空间（非推广）",
+      "url": "https://www.v2ex.com/t/1263525",
+      "source": "V2EX",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796868882,
+      "fetched_at": 1797140295,
+      "summary": "每注册一年=5tb 空间 是个限时活动，登录以后就能看见 https://115.com/storage/endorse",
+      "summary_zh": "每注册一年=5tb 空间 是个限时活动，登录以后就能看见"
+    },
+    {
       "id": "647431107858",
       "title": "[GIVEAWAY] Infrawire: 10x FREE NVMe VPS (4GB RAM, 25TB) – NEW Canada location + choose yours",
       "url": "https://lowendtalk.com/discussion/224787/giveaway-infrawire-10x-free-nvme-vps-4gb-ram-25tb-new-canada-location-choose-yours",
@@ -1305,20 +1319,5 @@
       "summary_zh": "免费法学硕士业务的代理技能 — ① 每月调查从主要来源捕获新的免费模型、等级变更和关闭 · ② 固定美国"
     }
   ],
-  "held": [
-    {
-      "id": "5442d14cfa1d",
-      "title": "OpenVFXStudio/Open-VFX-Studio：Free, open-source AI video editor and local AI video generator. Your own agent (Claude Cod",
-      "url": "https://github.com/OpenVFXStudio/Open-VFX-Studio",
-      "source": "GitHub",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797089222,
-      "fetched_at": 1797132217,
-      "summary": "Free, open-source AI video editor and local AI video generator. Your own agent (Claude Code, Codex, Gemini) edits through MCP; open-source i",
-      "title_zh": "OpenVFXStudio/Open-VFX-Studio：Free, open-source AI video editor and local AI video generator. Your own agent (Claude Cod",
-      "summary_zh": "Free, open-source AI video editor and local AI video generator. Your own agent (Claude Code, Codex, Gemini) edits through MCP;开源我"
-    }
-  ]
+  "held": []
 }
