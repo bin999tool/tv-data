@@ -1,8 +1,120 @@
 {
-  "version": 89,
-  "updatedAt": "2026-12-13T20:00:29+08:00",
-  "fingerprint": "971ac30099c8c3d32df6bb45ea6ae4b9fac83f755576691af819f5b04f96845e",
+  "version": 90,
+  "updatedAt": "2026-12-13T21:19:32+08:00",
+  "fingerprint": "06fc27863aa2db54825f2e9f1ce54416831cd56869714330a92ed771f32c2d68",
   "items": [
+    {
+      "id": "d2c407173c6e",
+      "title": "Built With AI? Make It Load Fast: 7 Free Fixes",
+      "url": "https://dev.to/hafizwaleedahmed5/built-with-ai-make-it-load-fast-7-free-fixes-oj4",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797167519,
+      "fetched_at": 1797167896,
+      "summary": "AI website builders can turn a typed request into a live site in minutes. That is great for getting started. But a site that is fast to buil",
+      "summary_zh": "人工智能网站建设者可以在几分钟内将输入的请求转变为实时网站。这对于入门来说非常有用。但建设速度很快的网站",
+      "title_zh": "用人工智能构建？使其加载速度更快：7 个免费修复"
+    },
+    {
+      "id": "566101ab3097",
+      "title": "Rate limits are a product decision, not an infra setting",
+      "url": "https://dev.to/vvvvking/rate-limits-are-a-product-decision-not-an-infra-setting-5l2",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797166817,
+      "fetched_at": 1797167896,
+      "summary": "Most teams set their free-tier limits the way they set timeouts: pick a number that feels safe, ship it, and never look again. Then they won",
+      "summary_zh": "大多数团队以设置超时的方式设置免费套餐限制：选择一个感觉安全的数字，发送它，然后不再查看。然后他们赢了",
+      "title_zh": "速率限制是产品决定，而不是基础设施设置"
+    },
+    {
+      "id": "108cd114a8f6",
+      "title": "Free AI Mastering",
+      "url": "https://www.producthunt.com/products/free-ai-mastering",
+      "source": "Product Hunt",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797166647,
+      "fetched_at": 1797153668,
+      "summary": "AI mastering that runs in your browser – no upload to master",
+      "title_zh": "Free AI Mastering：在浏览器中运行的 AI 母带处理 – 无需上传至母带",
+      "summary_zh": "在浏览器中运行的 AI 母带处理 – 无需上传至母带"
+    },
+    {
+      "id": "1ca13eb96d39",
+      "title": "Show HN: I let an AI agent submit site to startup directories",
+      "url": "https://atkachenko.com/tools/directories",
+      "source": "Hacker News",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797166459,
+      "fetched_at": 1797167896,
+      "summary": "Free CSV data and text prompt to submit to directories",
+      "summary_zh": "免费 CSV 数据和文本提示提交到目录",
+      "title_zh": "Show HN：我让 AI 代理将站点提交到启动目录"
+    },
+    {
+      "id": "a255c346ee83",
+      "title": "Free for Students in India: 19 Offers That Actually Accept Indian College IDs",
+      "url": "https://dev.to/sh20raj/free-for-students-in-india-19-offers-that-actually-accept-indian-college-ids-2627",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797166381,
+      "fetched_at": 1797167896,
+      "summary": "Most \"free for students\" lists are written for American students with a .edu email. Half those offers never open in India, and the other hal",
+      "summary_zh": "大多数“学生免费”列表都是为使用 .edu 电子邮件的美国学生编写的。其中一半的优惠从未在印度开放，另一半",
+      "title_zh": "印度学生免费：19 个实际上接受印度大学 ID 的录取通知书"
+    },
+    {
+      "id": "f88825592da6",
+      "title": "WorkTada",
+      "url": "https://www.producthunt.com/products/worktada",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797166255,
+      "fetched_at": 1797153668,
+      "summary": "Your free work portfolio",
+      "title_zh": "WorkTada：您的免费工作组合",
+      "summary_zh": "您的免费工作组合"
+    },
+    {
+      "id": "8ecd7eb79176",
+      "title": "NAT VPS - Spain -20 Ports + SSH | Port Mapping | 30+ Apps & 10 OS | $11/Year Giveaway - Dewlance",
+      "url": "https://lowendtalk.com/discussion/224988/nat-vps-spain-20-ports-ssh-port-mapping-30-apps-10-os-11-year-giveaway-dewlance",
+      "source": "LowEndTalk",
+      "category": "建站与域名",
+      "price": "$11",
+      "expiry": "",
+      "ts": 1797166028,
+      "fetched_at": 1797167896,
+      "summary": "Dewlance® is a trusted hosting company with 17 years of experience. We offer NAT VPS and Linux VPS. We provide ready-to-use Linux NAT VPS so",
+      "summary_zh": "Dewlance® 是一家值得信赖的托管公司，拥有 17 年的经验。我们提供 NAT VPS 和 Linux VPS。我们提供即用型 Linux NAT VPS，因此",
+      "title_zh": "NAT VPS - 西班牙-20 个端口 + SSH |端口映射 | 30 多个应用程序和 10 个操作系统 |每年 11 美元赠品 - Dewlance"
+    },
+    {
+      "id": "b66f02e40be5",
+      "title": "Show HN: Periodicium – an interactive periodic system with verifiable sources",
+      "url": "https://periodicium.com/en/",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797164441,
+      "fetched_at": 1797167896,
+      "summary": "Greetings HN! Periodicium is an interactive periodic system I've been building since this summer. It is completely free and without ads. I t",
+      "summary_zh": "问候 HN！ periodicium 是我从今年夏天以来一直在构建的交互式周期系统。它完全免费且没有广告。它",
+      "title_zh": "Show HN：Periodicium – 具有可验证来源的交互式周期系统"
+    },
     {
       "id": "d84c1f638ef7",
       "title": "Background removal in the browser with transformers.js: what worked and what didn't",
@@ -14,8 +126,8 @@
       "ts": 1797163028,
       "fetched_at": 1797163165,
       "summary": "Background removers are one of the most-searched \"free AI tools\", and almost all of them upload your photo to a server and charge credits fo",
-      "summary_zh": "背景去除器是搜索次数最多的“免费人工智能工具”之一，几乎所有这些工具都会将您的照片上传到服务器并收取积分",
-      "title_zh": "使用 Transformers.js 在浏览器中去除背景：哪些有效，哪些无效"
+      "title_zh": "使用 Transformers.js 在浏览器中去除背景：哪些有效，哪些无效",
+      "summary_zh": "背景去除器是搜索次数最多的“免费人工智能工具”之一，几乎所有这些工具都会将您的照片上传到服务器并收取积分"
     },
     {
       "id": "897750d5c867",
@@ -28,8 +140,8 @@
       "ts": 1797162932,
       "fetched_at": 1797163165,
       "summary": "I've been juggling a few tools like LingQ, Readlang, and even Lute (I like the idea of word linking), so I built my own reader. It's called",
-      "summary_zh": "我一直在使用一些工具，比如 LingQ、Readlang，甚至 Lute（我喜欢单词链接的想法），所以我构建了自己的阅读器。它被称为",
-      "title_zh": "Show HN：我构建了一个快速、无干扰的 LingQ 替代 Rust 和 Python NLP"
+      "title_zh": "Show HN：我构建了一个快速、无干扰的 LingQ 替代 Rust 和 Python NLP",
+      "summary_zh": "我一直在使用一些工具，比如 LingQ、Readlang，甚至 Lute（我喜欢单词链接的想法），所以我构建了自己的阅读器。它被称为"
     },
     {
       "id": "4fba3b08fb5c",
@@ -43,34 +155,6 @@
       "fetched_at": 1797163165,
       "summary": "新人请教，我在魔搭免费GPU实例里跑一个开源9BGGUF模型，现在卡在最后一步。已经完成的：模型文件下载和校验成功，llama.cpp编译成功。llama-server已经启动，实例里面访问8080端口，健康检查返回正常。OpenWebUI聊天页面已经装好，实例里面访问3000端",
       "summary_zh": "新人请教，我在魔搭免费GPU实例里跑一个开源9BGGUF模型，现在卡在最后一步。已经完成的：模型文件下载和校验成功，llama.cpp编译成功。llama-server已经启动，实例里面访问8080端口，健康检查返回正常。OpenWebUI聊天页面已经装好，实例里面访问3000端"
-    },
-    {
-      "id": "108cd114a8f6",
-      "title": "Free AI Mastering",
-      "url": "https://www.producthunt.com/products/free-ai-mastering",
-      "source": "Product Hunt",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797162755,
-      "fetched_at": 1797153668,
-      "summary": "AI mastering that runs in your browser – no upload to master",
-      "title_zh": "Free AI Mastering：在浏览器中运行的 AI 母带处理 – 无需上传至母带",
-      "summary_zh": "在浏览器中运行的 AI 母带处理 – 无需上传至母带"
-    },
-    {
-      "id": "f88825592da6",
-      "title": "WorkTada",
-      "url": "https://www.producthunt.com/products/worktada",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797162732,
-      "fetched_at": 1797153668,
-      "summary": "Your free work portfolio",
-      "title_zh": "WorkTada：您的免费工作组合",
-      "summary_zh": "您的免费工作组合"
     },
     {
       "id": "9edc74dc07b8",
@@ -413,20 +497,6 @@
       "title_zh": "iPhone 上的开放词汇检测"
     },
     {
-      "id": "2b1fdfa814aa",
-      "title": "Automating Print-on-Demand Supplier Price & Margin Checks with a Free OpenAPI & 31-Tool Remote MCP Server",
-      "url": "https://dev.to/bestprintondemand/automating-print-on-demand-supplier-price-margin-checks-with-a-free-openapi-31-tool-remote-mcp-4443",
-      "source": "Dev.to",
-      "category": "服务器与容器",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797118680,
-      "fetched_at": 1797119829,
-      "summary": "Building a profitable Etsy, Shopify, or TikTok Shop print-on-demand catalog in 2027 requires checking delivered costs (base blank + print +",
-      "summary_zh": "在 2027 年构建盈利的 Etsy、Shopify 或 TikTok Shop 按需打印目录需要检查交付成本（基本空白 + 打印 +",
-      "title_zh": "使用免费的 OpenAPI 和 31 工具远程 MCP 服务器自动执行按需打印供应商价格和利润检查"
-    },
-    {
       "id": "1e63b718e21e",
       "title": "Cheap or free HTTP/Socks proxy with US IP",
       "url": "https://lowendtalk.com/discussion/224964/cheap-or-free-http-socks-proxy-with-us-ip",
@@ -455,20 +525,6 @@
       "summary_zh": "将 app.page 添加到设计和 UI 部分 在设计和 UI 部分添加了 app.page 的新条目。"
     },
     {
-      "id": "70ff9c37e726",
-      "title": "I trained a Splendor-style board game AI with PPO self-play. It learned to ignore nobles.",
-      "url": "https://dev.to/plok5308/i-trained-a-splendor-style-board-game-ai-with-ppo-self-play-it-learned-to-ignore-nobles-h8i",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797112417,
-      "fetched_at": 1797116167,
-      "summary": "I built a free browser card game with the same 90 cards and two-player setup as Splendor, and trained its AI opponent purely by self-play. T",
-      "title_zh": "我用 PPO 自玩训练了 Splendor 风格的棋盘游戏 AI。它学会了忽视贵族。",
-      "summary_zh": "我制作了一款免费的浏览器卡牌游戏，与 Splendor 相同，有 90 张卡牌和两人设置，并纯粹通过自我对弈来训练它的 AI 对手。时间"
-    },
-    {
       "id": "b2fd04d892d6",
       "title": "A free 49-lesson investing course with practice trading",
       "url": "https://learn-investing-free.netlify.app",
@@ -480,20 +536,6 @@
       "fetched_at": 1797112371,
       "summary": "",
       "title_zh": "包含 49 课时的免费投资课程和练习交易"
-    },
-    {
-      "id": "1f8bb3cd68da",
-      "title": "awesome-free-ai-apis Maps 89 Providers and 458 Free Routes",
-      "url": "https://dev.to/dd8888/awesome-free-ai-apis-maps-89-providers-and-458-free-routes-2b6f",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797107978,
-      "fetched_at": 1797108538,
-      "summary": "The public GitHub repository awesome-free-ai-apis catalogues 89 AI API providers and 458 free model routes across 263 distinct models. Its p",
-      "summary_zh": "公共 GitHub 存储库 Awesome-free-ai-apis 收录了 89 个 AI API 提供商和 263 个不同模型的 458 个免费模型路线。其 p",
-      "title_zh": "Awesome-free-ai-apis 地图 89 个提供商和 458 条免费路线"
     },
     {
       "id": "bf30433a8654",
@@ -535,6 +577,20 @@
       "summary": "Make AI videos for free and edit them with your own agent. Open-source Hugging Face models for video, image, music and voice run on your PC,",
       "title_zh": "OpenVFXStudio/Open-VFX-Studio：免费、开源的 AI 视频编辑器和本地 AI 视频生成器。您自己的代理（Claude Code、Codex、Gemini）通过 MCP 进行编辑；开源我",
       "summary_zh": "免费、开源的 AI 视频编辑器和本地 AI 视频生成器。您自己的代理（Claude Code、Codex、Gemini）通过 MCP 进行编辑；开源我"
+    },
+    {
+      "id": "7636c14caae3",
+      "title": "zamansheikh/smolflock：Your own AI, free and private. Chat and work with AI on your own phones and computers.",
+      "url": "https://github.com/zamansheikh/smolflock",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797089014,
+      "fetched_at": 1797167896,
+      "summary": "Your own AI, free and private. Chat and work with AI on your own phones and computers.",
+      "title_zh": "zamansheikh/smolflock：您自己的人工智能，免费且私密。在您自己的手机和计算机上与 AI 聊天和工作。",
+      "summary_zh": "您自己的人工智能，免费且私密。在您自己的手机和计算机上与 AI 聊天和工作。"
     },
     {
       "id": "8fdcf45b5bc0",
@@ -858,19 +914,6 @@
       "title_zh": "Show HN：割草，一款免费、有趣的多人增量游戏"
     },
     {
-      "id": "20af92c149d5",
-      "title": "A free IDE for writing LaTeX live",
-      "url": "https://literati.ai/",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797026971,
-      "fetched_at": 1797028727,
-      "summary": "",
-      "title_zh": "用于实时编写 LaTeX 的免费 IDE"
-    },
-    {
       "id": "0653bd5d3b53",
       "title": "NamesLink的免费.xyz活动改成0.01刀了",
       "url": "https://www.nodeseek.com/post-1123348-1",
@@ -922,20 +965,6 @@
       "fetched_at": 1797019857,
       "summary": "各位佬好，分享一个自己维护的音乐站。起因很简单：听首歌要在网易云、QQ、酷我之间来回切，这个没版权、那个要会员。干脆自己做了一个网页版，四源聚合，一个搜索框全搞定。功能：网易云/QQ/酷我/JOOX四源，自动找最佳音质，播不了自动换源无损音质，歌词同步每日推荐+站长精选等25个混",
       "summary_zh": "各位佬好，分享一个自己维护的音乐站。起因很简单：听首歌要在网易云、QQ、酷我之间来回切，这个没版权、那个要会员。干脆自己做了一个网页版，四源聚合，一个搜索框全搞定。功能：网易云/QQ/酷我/JOOX四源，自动找最佳音质，播不了自动换源无损音质，歌词同步每日推荐+站长精选等25个混"
-    },
-    {
-      "id": "45ed8347328a",
-      "title": "Show HN: HeadStart – Webcam head tracking for 100+ non-simulator games",
-      "url": "https://headstart.decoupled.cam/announcement/",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797014389,
-      "fetched_at": 1797014710,
-      "summary": "Hi all, HeadStart is a free app that adds head tracking to 100+ games on Windows and Linux. It works with a normal webcam (or anything that",
-      "title_zh": "Show HN：HeadStart – 适用于100多款非模拟器的游戏的摄像头头部追踪",
-      "summary_zh": "大家好，HeadStart是一款免费应用程序，可为Windows和Linux上的100多款游戏添加头部追踪功能。它可与普通网络摄像头（或任何"
     },
     {
       "id": "463097d7c657",
@@ -1181,20 +1210,6 @@
       "summary": "Disney+ Premium is Disney's top-tier subscription plan that provides ad-free streaming in up to 4K Ultra HD with HDR10, Dolby Vision, and Do",
       "title_zh": "ColonyMizukageFoster/disney-plus-premium：Disney+ Premium 是迪士尼的顶级订阅计划，可提供高达 4K 超高清的无广告流媒体，支持 HDR10、杜比视界和 Do",
       "summary_zh": "Disney+ Premium 是迪士尼的顶级订阅计划，可提供高达 4K 超高清的无广告流媒体，支持 HDR10、杜比视界和 Do"
-    },
-    {
-      "id": "04b3acfac0df",
-      "title": "Cyclopsdrocairn/netflix-premium：Netflix Premium is Netflix's top-tier subscription plan that provides ad-free streaming ",
-      "url": "https://github.com/Cyclopsdrocairn/netflix-premium",
-      "source": "GitHub",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796918328,
-      "fetched_at": 1797159194,
-      "summary": "Netflix Premium is Netflix's top-tier subscription plan that provides ad-free streaming in Ultra HD (4K) with HDR and spatial audio across u",
-      "title_zh": "Cyclopsdrocairn/netflix-premium：Netflix Premium 是 Netflix 的顶级订阅计划，提供无广告的超高清 (4K) 流媒体服务，支持 HDR 和空间音频。",
-      "summary_zh": "Netflix Premium 是 Netflix 的顶级订阅计划，提供无广告的超高清 (4K) 流媒体服务，支持 HDR 和空间音频。"
     },
     {
       "id": "107db3e6f6e4",
