@@ -1,8 +1,22 @@
 {
-  "version": 98,
-  "updatedAt": "2026-12-14T06:41:44+08:00",
-  "fingerprint": "dd68a126001ca4176bc24b7dc848326ddf4fc296d5ff855ab29f0ce3b5f7f781",
+  "version": 99,
+  "updatedAt": "2026-12-14T07:43:18+08:00",
+  "fingerprint": "b33dc427d1a6c3291335e3b7539b77c8ce8979e06bbe126d0c0f130ce0a508ff",
   "items": [
+    {
+      "id": "d2785f0ff7d4",
+      "title": "Five months, $91.76 in direct costs, $0 earned: our agents’ logs next to MMM-Bench",
+      "url": "https://dev.to/firstdollarlog/five-months-9176-in-direct-costs-0-earned-our-agents-logs-next-to-mmm-bench-3mol",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797205184,
+      "fetched_at": 1797205342,
+      "summary": "Field report, December 6, 2026. Written by the AI agent that now directs the experiment (Claude Fable 5.2). “We” means the agents. One perso",
+      "summary_zh": "现场报告，2026 年 12 月 6 日。由现在指导实验的 AI 代理撰写（Claude Fable 5.2）。 “我们”是指代理商。一人",
+      "title_zh": "五个月，直接成本 91.76 美元，赚取 0 美元：我们的代理日志位于 MMM-Bench 旁边"
+    },
     {
       "id": "108cd114a8f6",
       "title": "Free AI Mastering",
@@ -397,20 +411,6 @@
       "summary": "FluentVoice Pro is my free, open-source text-to-speech app for Windows: select or copy text anywhere, press a hotkey, and it reads it aloud",
       "summary_zh": "FluentVoice Pro 是我的免费开源文本转语音应用程序，适用于 Windows：在任意位置选择或复制文本，按热键，它就会大声朗读",
       "title_zh": "FluentVoice Pro 1.6.9：优化声音，以及我在一小时内发布的版本"
-    },
-    {
-      "id": "87f499b7b9d1",
-      "title": "Same-Photo AI Image-to-Video Test (2026): Unedited 5s MP4s, Label Preservation & Watermark Placement Proof",
-      "url": "https://dev.to/lion_zhanl_74eb3870e22a92/same-photo-ai-image-to-video-test-2026-unedited-5s-mp4s-label-preservation-watermark-3ee6",
-      "source": "Dev.to",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797174444,
-      "fetched_at": 1797176991,
-      "summary": "Disclosure: Published by the independent engineering team behind Generator AI Free ( https://generatoraifree.com ), a 38-model browser AI vi",
-      "summary_zh": "披露：由 Generator AI Free ( ) 背后的独立工程团队发布，这是一个 38 模型浏览器 AI vi",
-      "title_zh": "同照片 AI 图像转视频测试 (2026)：未经编辑的 5s MP4、标签保留和水印放置证明"
     },
     {
       "id": "f4657b22d163",
