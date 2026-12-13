@@ -1,8 +1,64 @@
 {
-  "version": 95,
-  "updatedAt": "2026-12-14T03:06:58+08:00",
-  "fingerprint": "b19712605764425ab3d6b1042d793139ab6952108dda3a9957892309a4cbf12d",
+  "version": 96,
+  "updatedAt": "2026-12-14T04:25:05+08:00",
+  "fingerprint": "1aa9af65e9ffde07f10f10248a57cdde2c4499e36fe2d87e1e47fb477e5a3f5f",
   "items": [
+    {
+      "id": "4e2912ef4e5a",
+      "title": "Stop Paying for PC Security & Cleaners: 5 Best Free Windows Utilities in 2026",
+      "url": "https://dev.to/juliyankelly66/stop-paying-for-pc-security-cleaners-5-best-free-windows-utilities-in-2026-1506",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797189973,
+      "fetched_at": 1797193453,
+      "summary": "Paying recurring annual fees for CCleaner Pro, paid password managers, and heavy antivirus suites can easily cost over $150 every year—while",
+      "summary_zh": "每年为 CCleaner Pro、付费密码管理器和重型防病毒套件支付定期年费很容易超过 150 美元，而",
+      "title_zh": "停止为 PC 安全和清理程序付费：2026 年 5 款最佳免费 Windows 实用程序"
+    },
+    {
+      "id": "ca1213a96502",
+      "title": "Google Colab runs your notebook on a GPU in Google's cloud",
+      "url": "https://dev.to/dalby/google-colab-runs-your-notebook-on-a-gpu-in-googles-cloud-3ncp",
+      "source": "Dev.to",
+      "category": "GPU算力",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797189491,
+      "fetched_at": 1797193453,
+      "summary": "Originally published as a Technical Brief on dalby.md . Google Colab runs Python notebooks on Google's computers, free within limits, with a",
+      "summary_zh": "最初作为技术简介发布在 dalby.md 上。 Google Colab 在 Google 的计算机上运行 Python 笔记本，在一定范围内免费，并且",
+      "title_zh": "Google Colab 在 Google 云中的 GPU 上运行您的笔记本"
+    },
+    {
+      "id": "eb079bc1c76a",
+      "title": "Free 2D game assets that actually match each other — 21 icons, tiles and 9-slice widgets, commercial use included",
+      "url": "https://dev.to/scaleandleafpress/free-2d-game-assets-that-actually-match-each-other-21-icons-tiles-and-9-slice-widgets-1aop",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797189366,
+      "fetched_at": 1797193453,
+      "summary": "Every indie project starts the same way: you grab a free pack for the trees, another for the UI, a third for the tiles, and the game looks l",
+      "summary_zh": "每个独立项目都以相同的方式开始：你获取一个免费的树木包，另一个用于用户界面，第三个用于瓷砖，游戏看起来就像",
+      "title_zh": "真正相互匹配的免费 2D 游戏资产 — 21 个图标、图块和 9 切片小部件，包括商业用途"
+    },
+    {
+      "id": "85aa6362862c",
+      "title": "A free n8n workflow that turns one day of orders into a sales briefing (no API keys, no credentials)",
+      "url": "https://dev.to/scaleandleafpress/a-free-n8n-workflow-that-turns-one-day-of-orders-into-a-sales-briefing-no-api-keys-no-credentials-pj7",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797189356,
+      "fetched_at": 1797193453,
+      "summary": "Small stores run their day out of a marketplace back office and a spreadsheet. Everything is in there — orders, refunds, which channel earne",
+      "summary_zh": "小型商店通过市场后台和电子表格来开展日常工作。一切都在那里——订单、退款、哪个渠道赚钱",
+      "title_zh": "一个免费的 n8n 工作流程，可将一天的订单转变为销售简报（无需 API 密钥，无需凭据）"
+    },
     {
       "id": "2a8c927fadeb",
       "title": "Proxmox Backups That Stopped Saving: Free the Storage, Clear the Stuck vzdump Snapshot",
@@ -42,8 +98,8 @@
       "ts": 1797188205,
       "fetched_at": 1797188760,
       "summary": "How I built a RAG assistant for Statistics & Operations Research notes on free-tier infrastructure, and the problems that taught me the most",
-      "summary_zh": "我如何为统计和运筹研究构建 RAG 助手有关免费基础设施的笔记，以及教会我最多的问题",
-      "title_zh": "打造一个拒绝编造的学习助手！"
+      "title_zh": "打造一个拒绝编造的学习助手！",
+      "summary_zh": "我如何为统计和运筹研究构建 RAG 助手有关免费基础设施的笔记，以及教会我最多的问题"
     },
     {
       "id": "f88825592da6",
@@ -346,34 +402,6 @@
       "summary_zh": "大家好，最近把打磨了很久的独立项目 **Interview AiMate** 正式上线了： 起因是"
     },
     {
-      "id": "d2c407173c6e",
-      "title": "Built With AI? Make It Load Fast: 7 Free Fixes",
-      "url": "https://dev.to/hafizwaleedahmed5/built-with-ai-make-it-load-fast-7-free-fixes-oj4",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797167519,
-      "fetched_at": 1797167896,
-      "summary": "AI website builders can turn a typed request into a live site in minutes. That is great for getting started. But a site that is fast to buil",
-      "summary_zh": "人工智能网站建设者可以在几分钟内将输入的请求转变为实时网站。这对于入门来说非常有用。但建设速度很快的网站",
-      "title_zh": "用人工智能构建？使其加载速度更快：7 个免费修复"
-    },
-    {
-      "id": "566101ab3097",
-      "title": "Rate limits are a product decision, not an infra setting",
-      "url": "https://dev.to/vvvvking/rate-limits-are-a-product-decision-not-an-infra-setting-5l2",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797166817,
-      "fetched_at": 1797167896,
-      "summary": "Most teams set their free-tier limits the way they set timeouts: pick a number that feels safe, ship it, and never look again. Then they won",
-      "summary_zh": "大多数团队以设置超时的方式设置免费套餐限制：选择一个感觉安全的数字，发送它，然后不再查看。然后他们赢了",
-      "title_zh": "速率限制是产品决定，而不是基础设施设置"
-    },
-    {
       "id": "1ca13eb96d39",
       "title": "Show HN: I let an AI agent submit site to startup directories",
       "url": "https://atkachenko.com/tools/directories",
@@ -386,20 +414,6 @@
       "summary": "Free CSV data and text prompt to submit to directories",
       "title_zh": "Show HN：我让 AI 代理将站点提交到启动目录",
       "summary_zh": "免费 CSV 数据和文本提示提交到目录"
-    },
-    {
-      "id": "a255c346ee83",
-      "title": "Free for Students in India: 19 Offers That Actually Accept Indian College IDs",
-      "url": "https://dev.to/sh20raj/free-for-students-in-india-19-offers-that-actually-accept-indian-college-ids-2627",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797166381,
-      "fetched_at": 1797167896,
-      "summary": "Most \"free for students\" lists are written for American students with a .edu email. Half those offers never open in India, and the other hal",
-      "title_zh": "印度学生免费：19 个实际上接受印度大学 ID 的录取通知书",
-      "summary_zh": "大多数“学生免费”列表都是为使用 .edu 电子邮件的美国学生编写的。其中一半的优惠从未在印度开放，另一半"
     },
     {
       "id": "8ecd7eb79176",
@@ -428,20 +442,6 @@
       "summary": "Greetings HN! Periodicium is an interactive periodic system I've been building since this summer. It is completely free and without ads. I t",
       "title_zh": "Show HN：Periodicium – 具有可验证来源的交互式周期系统",
       "summary_zh": "问候 HN！ periodicium 是我从今年夏天以来一直在构建的交互式周期系统。它完全免费且没有广告。它"
-    },
-    {
-      "id": "d84c1f638ef7",
-      "title": "Background removal in the browser with transformers.js: what worked and what didn't",
-      "url": "https://dev.to/peach_s_fed4210b5fb3df7ad/background-removal-in-the-browser-with-transformersjs-what-worked-and-what-didnt-1ac3",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797163028,
-      "fetched_at": 1797163165,
-      "summary": "Background removers are one of the most-searched \"free AI tools\", and almost all of them upload your photo to a server and charge credits fo",
-      "title_zh": "使用 Transformers.js 在浏览器中去除背景：哪些有效，哪些无效",
-      "summary_zh": "背景去除器是搜索次数最多的“免费人工智能工具”之一，几乎所有这些工具都会将您的照片上传到服务器并收取积分"
     },
     {
       "id": "897750d5c867",
@@ -930,6 +930,20 @@
       "summary_zh": "分享最近在几个 256 MB RAM 免费/低端容器上部署轻量级 Go 服务后的一些实践经验： * 设置 GOMEML"
     },
     {
+      "id": "54d3903e1158",
+      "title": "RitOnchain/awesome-uncensored-ai-apis：Curated factory of every free Uncensored AI API's on Internet: 1,636 abliterated, ",
+      "url": "https://github.com/RitOnchain/awesome-uncensored-ai-apis",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797064436,
+      "fetched_at": 1797193453,
+      "summary": "Curated factory of every free Uncensored AI API's on Internet: 1,636 abliterated, uncensored models, playground and local setups.",
+      "title_zh": "RitOnchain/awesome-uncensored-ai-apis：互联网上每个免费的未经审查的人工智能 API 的策划工厂：1,636 个删节的、未经审查的模型、游乐场和本地设置。",
+      "summary_zh": "互联网上每个免费的未经审查的人工智能 API 的策划工厂：1,636 个删节的、未经审查的模型、游乐场和本地设置。"
+    },
+    {
       "id": "60b5b48158b4",
       "title": "开源免费的 WordPress AI 多语言后端翻译插件",
       "url": "https://www.v2ex.com/t/1264125",
@@ -1169,20 +1183,6 @@
       "summary": "Agent skills for making games people click on, built on Intelfy's free game data API. First up: Roblox thumbnails and icons from what the to",
       "title_zh": "Intelfy-Co/virality-skills：用于制作人们点击的游戏的代理技能，基于 Intelfy 的免费游戏数据 API 构建。首先：Roblox 缩略图和图标从什么到",
       "summary_zh": "用于制作人们点击的游戏的代理技能，基于 Intelfy 的免费游戏数据 API 构建。首先：Roblox 缩略图和图标从什么到"
-    },
-    {
-      "id": "ddafbe185130",
-      "title": "techclin/vps-autoscript：Free open-source VPS autoscript for Ubuntu 22.04 & 24.04 - Xray VMess VLESS Trojan Shadowsocks, ",
-      "url": "https://github.com/techclin/vps-autoscript",
-      "source": "GitHub",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796965761,
-      "fetched_at": 1797019857,
-      "summary": "Free open-source VPS autoscript for Ubuntu 22.04 & 24.04 - Xray VMess VLESS Trojan Shadowsocks, Hysteria2, DNSTT, SSH WebSocket payload, Ope",
-      "title_zh": "techclin/vps-autoscript：适用于 Ubuntu 22.04 和 24.04 的免费开源 VPS 自动脚本 - Xray VMess VLESS 木马 Shadowsocks、Hysteria2、DNSTT、SSH We",
-      "summary_zh": "适用于 Ubuntu 22.04 和 24.04 的免费开源 VPS 自动脚本 - Xray VMess VLESS 木马 Shadowsocks、Hysteria2、DNSTT、SSH WebSocket 负载、Ope"
     },
     {
       "id": "c5b642372236",
