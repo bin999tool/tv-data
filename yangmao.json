@@ -1,8 +1,48 @@
 {
-  "version": 109,
-  "updatedAt": "2026-12-15T02:28:08+08:00",
-  "fingerprint": "482b34e650bca393158676959678d4bf71b045a85ccff311b472212b0a3f99f4",
+  "version": 110,
+  "updatedAt": "2026-12-15T03:54:41+08:00",
+  "fingerprint": "9a63bb917a628003c211ae5607b2a7c0e8121a6967814ed5cc08ff4486194ac1",
   "items": [
+    {
+      "id": "9f8b7bd911a8",
+      "title": "Filament",
+      "url": "https://www.producthunt.com/products/filament-3",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797277851,
+      "fetched_at": 1797240702,
+      "summary": "The free group chat for friends and their agents",
+      "title_zh": "Filament：朋友及其代理人的免费群聊",
+      "summary_zh": "朋友及其代理人的免费群聊"
+    },
+    {
+      "id": "b8c87ab105b5",
+      "title": "Free Google Trends MCP",
+      "url": "https://trendsmcp.app/",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797276338,
+      "fetched_at": 1797278034,
+      "summary": "",
+      "title_zh": "免费 Google 趋势 MCP"
+    },
+    {
+      "id": "3eebb7012506",
+      "title": "Panel: Emacs, LLMs, and Free Software",
+      "url": "https://emacsconf.org/2026/talks/llms/",
+      "source": "Hacker News",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797275179,
+      "fetched_at": 1797278034,
+      "summary": "",
+      "title_zh": "小组讨论：Emacs、法学硕士和自由软件"
+    },
     {
       "id": "bdb81458ba15",
       "title": "A free MCP server that answers Jira and Confluence how-to questions (and checks your JQL)",
@@ -16,20 +56,6 @@
       "summary": "Ask an AI assistant how to do something in Jira Cloud and you often get steps for a menu that moved two years ago, or a feature that only ex",
       "summary_zh": "询问 AI 助手如何在 Jira Cloud 中执行某些操作，您经常会得到两年前移动的菜单的步骤，或者仅过去的功能的步骤。",
       "title_zh": "免费的 MCP 服务器，可回答 Jira 和 Confluence 操作方法问题（并检查您的 JQL）"
-    },
-    {
-      "id": "9f8b7bd911a8",
-      "title": "Filament",
-      "url": "https://www.producthunt.com/products/filament-3",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797271475,
-      "fetched_at": 1797240702,
-      "summary": "The free group chat for friends and their agents",
-      "title_zh": "Filament：朋友及其代理人的免费群聊",
-      "summary_zh": "朋友及其代理人的免费群聊"
     },
     {
       "id": "0ea3d6d24e83",
@@ -755,32 +781,6 @@
       "title_zh": "无分支代码中的分支"
     },
     {
-      "id": "b2fd04d892d6",
-      "title": "Update to my free investing course – index funds, final exam, teacher worksheets",
-      "url": "https://learn-investing-free.netlify.app",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797196671,
-      "fetched_at": 1797248082,
-      "summary": "",
-      "title_zh": "更新我的免费投资课程 – 指数基金、期末考试、教师作业表"
-    },
-    {
-      "id": "7a173a5fe4ee",
-      "title": "Point-and-click hacking is here: what free AI tools can and can't do",
-      "url": "https://aiweekly.co/issues/point-and-click-hacking-is-here-what-free-ai-tools-can-and",
-      "source": "Hacker News",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797195022,
-      "fetched_at": 1797197499,
-      "summary": "",
-      "title_zh": "点击式黑客攻击就在这里：免费人工智能工具能做什么和不能做什么"
-    },
-    {
       "id": "b5613e5308fb",
       "title": "免费领muse额度的电报机器人",
       "url": "https://www.nodeseek.com/post-1127745-1",
@@ -1394,7 +1394,7 @@
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1797272683,
+      "ts": 1797277578,
       "fetched_at": 1797240702,
       "summary": "Scrape TikTok, YouTube, Reddit for free.",
       "title_zh": "Monid: Free Social API：免费抓取 TikTok、YouTube、Reddit。",
