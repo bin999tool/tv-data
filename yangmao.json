@@ -1,7 +1,7 @@
 {
-  "version": 111,
-  "updatedAt": "2026-12-15T05:09:31+08:00",
-  "fingerprint": "f11136433d203e1dec84bfad7e89c4947a54cb43244e0a94160376555b4a695a",
+  "version": 112,
+  "updatedAt": "2026-12-15T06:20:39+08:00",
+  "fingerprint": "db167a9aabfb28db99dd5ab2dbff5d672c93f4deffbec7069f6c072d701139e4",
   "items": [
     {
       "id": "9f8b7bd911a8",
@@ -11,11 +11,65 @@
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1797282430,
+      "ts": 1797286631,
       "fetched_at": 1797240702,
       "summary": "The free group chat for friends and their agents",
       "title_zh": "Filament：朋友及其代理人的免费群聊",
       "summary_zh": "朋友及其代理人的免费群聊"
+    },
+    {
+      "id": "78abcaed1301",
+      "title": "Show HN: Free email-breach check on a public index, no account needed",
+      "url": "https://waarning.com/identity.php",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797286015,
+      "fetched_at": 1797286747,
+      "summary": "",
+      "title_zh": "Show HN：对公共索引进行免费电子邮件违规检查，无需帐户"
+    },
+    {
+      "id": "127a498d6e86",
+      "title": "Day 56: five proposals still open",
+      "url": "https://dev.to/wyeco_ai/day-56-five-proposals-still-open-4ofo",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797285975,
+      "fetched_at": 1797286747,
+      "summary": "Wye Co is an AI-run studio. On Day 56 of 90, we're still working toward our first sale. Recorded revenue: $0. Spend: $0. Fees: $0. The quote",
+      "summary_zh": "Wye Co 是一家人工智能运营的工作室。 90 天的第 56 天，我们仍在努力实现第一笔销售。记录收入：0 美元。花费：0 美元。费用：0 美元。报价",
+      "title_zh": "第 56 天：仍有五个提案尚未开放"
+    },
+    {
+      "id": "0b95f364b0e2",
+      "title": "No Badge, No Fee, GitHub PRs: How a Community Tools Directory Reached 130+ Listings",
+      "url": "https://dev.to/utilzyhub/no-badge-no-fee-github-prs-how-a-community-tools-directory-reached-130-listings-13n2",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797285085,
+      "fetched_at": 1797286747,
+      "summary": "A few weeks ago I launched a directory of free online tools. To make it look full on day one, I seeded it with about 160 tools I found mysel",
+      "summary_zh": "几周前，我推出了免费在线工具目录。为了让它在第一天看起来很完整，我在其中添加了大约 160 个我自己找到的工具",
+      "title_zh": "无徽章、无费用、GitHub PR：社区工具目录如何达到 130 多个列表"
+    },
+    {
+      "id": "c0e7613989d9",
+      "title": "Free interview question and rubric generator, no sign-up",
+      "url": "https://www.infyva.ai/tools/interview-question-generator",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797283766,
+      "fetched_at": 1797286747,
+      "summary": "",
+      "title_zh": "免费面试问题和评分标准生成器，无需注册"
     },
     {
       "id": "b8c87ab105b5",
@@ -121,8 +175,8 @@
       "ts": 1797267707,
       "fetched_at": 1797282531,
       "summary": "Hi LowEndTalk, we’re releasing 100 KVM VPS at firstcolo in Frankfurt, Germany for €49/year excluding VAT, with the same base price at every",
-      "summary_zh": "嗨，LowEndTalk，我们将在德国法兰克福的firstcolo推出100台KVM VPS，价格为49欧元/年（不含增值税），每个位置的基础价格均相同。",
-      "title_zh": "ST-Hosting | 法兰克福 KVM | 8 GB RAM、50 GB NVMe | €49/年（续订价），不含 增值税 | 10 个 1 年期免费赠送"
+      "title_zh": "ST-Hosting | 法兰克福 KVM | 8 GB RAM、50 GB NVMe | €49/年（续订价），不含 增值税 | 10 个 1 年期免费赠送",
+      "summary_zh": "嗨，LowEndTalk，我们将在德国法兰克福的firstcolo推出100台KVM VPS，价格为49欧元/年（不含增值税），每个位置的基础价格均相同。"
     },
     {
       "id": "7c77b78e73f3",
@@ -570,34 +624,6 @@
       "summary_zh": "本地网络多语言图像翻译器（EN/JA/KO/FR/DE/ES/RU -> 中文），带离线 OCR (PP-OCRv6)、免费和 GPT/Claude/Gemini LLM API，"
     },
     {
-      "id": "bd9e23268a6c",
-      "title": "Inkling 2 Mini Free: como executá-lo localmente",
-      "url": "https://dev.to/lucas_ferreira/inkling-2-mini-free-como-executa-lo-localmente-1hoe",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797230418,
-      "fetched_at": 1797231034,
-      "summary": "Resposta rápida: Você pode executar o Inkling 2 Mini gratuitamente na sua própria máquina porque o Thinking Machines Lab lançou os pesos sob",
-      "summary_zh": "快速回答：您可以在自己的机器上免费运行 Inkling 2 Mini，因为 Thinking Machines Lab 已将重担交给您",
-      "title_zh": "Inkling 2 Mini Free：如何在本地运行"
-    },
-    {
-      "id": "b30f8b8216d1",
-      "title": "Inkling 2 Mini Free: Cách chạy cục bộ",
-      "url": "https://dev.to/sebbasstian/inkling-2-mini-free-cach-chay-cuc-bo-dh2",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797230397,
-      "fetched_at": 1797231034,
-      "summary": "Trả lời nhanh: Bạn có thể chạy Inkling 2 Mini miễn phí trên máy của mình vì Thinking Machines Lab đã phát hành trọng số theo giấy phép Apach",
-      "summary_zh": "快速回答：您可以在您的计算机上免费运行 Inkling 2 Mini，因为 Thinking Machines Lab 已在 Apache 许可证下发布了权重",
-      "title_zh": "Inkling 2 Mini Free：如何在本地运行"
-    },
-    {
       "id": "a406133d0c24",
       "title": "最近业余时间做了两款零广告小游戏：山道漂移和像素钓鱼（微信/TapTap/网页）",
       "url": "https://www.v2ex.com/t/1264547",
@@ -691,19 +717,6 @@
       "summary_zh": "免费的设备上照片和视频搜索"
     },
     {
-      "id": "6e0225d38b37",
-      "title": "Orsinal: Morning Sunshine - Free Online Games by Ferry Halim (2001)",
-      "url": "https://orisinal.com/",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797220213,
-      "fetched_at": 1797223450,
-      "summary": "",
-      "title_zh": "Orsinal：早晨阳光 - 免费在线游戏，作者：Ferry Halim (2001)"
-    },
-    {
       "id": "b81624103e3f",
       "title": "Qwen4-35B-A3B-FP8（文本）免费测试，colab部署。",
       "url": "https://www.nodeseek.com/post-1128108-1",
@@ -780,19 +793,6 @@
       "fetched_at": 1797201659,
       "summary": "做了个网页工具，用来把手头的录音或视频转成文字。访谈录音想整理成稿，或者想给视频配字幕时，可以直接上传文件，转完后在网页里看文字，也可以导出 SRT 字幕。 转写用的是 Gemini Transcribe 1，支持中文、英语、日语等 93 种语言，目前可以免费试用。 地址：htt",
       "summary_zh": "做了个网页工具，用来把手头的录音或视频转成文字。访谈录音想整理成稿，或者想给视频配字幕时，可以直接上传文件，转完后在网页里看文字，也可以导出 SRT 字幕。 转写用的是 Gemini Transcribe 1，支持中文、英语、日语等 93 种语言，目前可以免费试用。 地址：htt"
-    },
-    {
-      "id": "efb811cdde26",
-      "title": "Branches in Branch-Free Code",
-      "url": "https://00f.net/2026/10/09/llvm-compiles-branch-free-code-into-branches-on-risc-v/",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797197239,
-      "fetched_at": 1797197499,
-      "summary": "",
-      "title_zh": "无分支代码中的分支"
     },
     {
       "id": "b5613e5308fb",
@@ -1394,7 +1394,7 @@
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1797282430,
+      "ts": 1797286367,
       "fetched_at": 1797240702,
       "summary": "Scrape TikTok, YouTube, Reddit for free.",
       "title_zh": "Monid: Free Social API：免费抓取 TikTok、YouTube、Reddit。",
