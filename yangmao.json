@@ -1,8 +1,21 @@
 {
-  "version": 104,
-  "updatedAt": "2026-12-14T17:32:47+08:00",
-  "fingerprint": "33ce07ad08b289837f3be3b03302208596b6e9732a8f18056ed22f58faaf675e",
+  "version": 105,
+  "updatedAt": "2026-12-14T19:35:57+08:00",
+  "fingerprint": "75195062fa552948cabd8e275bff91d6106f8d389d148bb0f0200c9147799025",
   "items": [
+    {
+      "id": "b1f76411367f",
+      "title": "我想问问各位佬，如果一个机房ip，会经常跳cf验证吗",
+      "url": "https://www.nodeseek.com/post-1129321-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "",
+      "expiry": "",
+      "ts": 1797248005,
+      "fetched_at": 1797248082,
+      "summary": "如果一个机房ip，比较绿，人机比例机器人多也没关系么",
+      "summary_zh": "如果一个机房ip，比较绿，人机比例机器人多也没关系么"
+    },
     {
       "id": "9f8b7bd911a8",
       "title": "Filament",
@@ -11,11 +24,91 @@
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1797240187,
+      "ts": 1797247913,
       "fetched_at": 1797240702,
       "summary": "The free group chat for friends and their agents",
-      "summary_zh": "朋友及其代理人的免费群聊",
-      "title_zh": "Filament：朋友及其代理人的免费群聊"
+      "title_zh": "Filament：朋友及其代理人的免费群聊",
+      "summary_zh": "朋友及其代理人的免费群聊"
+    },
+    {
+      "id": "dc8cb7e29d83",
+      "title": "Ola.cv 免费注册一年 .cv 域名的优惠活动，使用指定优惠码可将原价 10 美元的普通域名首年价格降至 0 美元。",
+      "url": "https://www.nodeseek.com/post-1129316-1",
+      "source": "NodeSeek",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797247905,
+      "fetched_at": 1797248082,
+      "summary": "免费领取GPT6.3模型，免费领取：https://t.me/+2JAylGOnL9w5OTRh注册地址https://ola.cv0元优惠码：HAXIN26仅支持7个字符及以上的普通域名",
+      "summary_zh": "免费领取GPT6.3模型，免费领取："
+    },
+    {
+      "id": "fa46c72040c6",
+      "title": "注册了 NatBox 免费账号，却没抢到免费试用：NAT VPS 到底适合谁",
+      "url": "https://dev.to/keaimiao/zhu-ce-liao-natbox-mian-fei-zhang-hao-que-mei-qiang-dao-mian-fei-shi-yong-nat-vps-dao-di-gua-he-shui-5bfg",
+      "source": "Dev.to",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797245060,
+      "fetched_at": 1797248082,
+      "summary": "Written for the natbox contest. 先把结论放在前面：我这次没有真正拿到 NatBox 的免费试用服务器，所以这篇文章不会假装测过它的 SSH、跑分或部署体验。我实际走完的是注册前的规则核查、注册表单检查，以及对免费试用和付费套餐的逐项确认。结果很典型",
+      "summary_zh": "Written for the natbox contest. 先把结论放在前面：我这次没有真正拿到 NatBox 的免费试用服务器，所以这篇文章不会假装测过它的 SSH、跑分或部署体验。我实际走完的是注册前的规则核查、注册表单检查，以及对免费试用和付费套餐的逐项确认。结果很典型"
+    },
+    {
+      "id": "d74c1a36b73f",
+      "title": "I created a free digital book about AI as a CS student",
+      "url": "https://drive.google.com/file/d/1pTMgAidboBsEYg0g5BeQL5qBTyINB-kc/view?usp=sharing",
+      "source": "Hacker News",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797244418,
+      "fetched_at": 1797248082,
+      "summary": "",
+      "title_zh": "作为一名计算机科学学生，我创建了一本关于人工智能的免费数字书"
+    },
+    {
+      "id": "f88825592da6",
+      "title": "WorkTada",
+      "url": "https://www.producthunt.com/products/worktada",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797243507,
+      "fetched_at": 1797153668,
+      "summary": "Your free work portfolio",
+      "title_zh": "WorkTada：您的免费工作组合",
+      "summary_zh": "您的免费工作组合"
+    },
+    {
+      "id": "b40910233b82",
+      "title": "Free vs. Paid DMARC Monitoring: An Honest Decision Framework",
+      "url": "https://dmarcguard.io/blog/free-vs-paid-dmarc-monitoring/",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797242587,
+      "fetched_at": 1797248082,
+      "summary": "",
+      "title_zh": "免费与付费 DMARC 监控：诚实的决策框架"
+    },
+    {
+      "id": "b45dc739e284",
+      "title": "We used the Jev model to pick the right word meaning: accuracy went from 30% to 95% at $0.00002 a word",
+      "url": "https://dev.to/jacob_gong/we-used-the-jev-model-to-pick-the-right-word-meaning-accuracy-went-from-30-to-95-at-000002-a-4jh7",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797241751,
+      "fetched_at": 1797248082,
+      "summary": "We're building LectuLibre , a web and Android app for reading original English books. One feature shows a short definition right above words",
+      "summary_zh": "我们正在构建 LectuLibre，这是一个用于阅读英文原著书籍的网络和 Android 应用程序。一项功能在单词上方显示简短的定义",
+      "title_zh": "我们使用 Jev 模型来选择正确的单词含义：准确率从 30% 上升到 95%，每个单词 0.00002 美元"
     },
     {
       "id": "25da346d30b6",
@@ -112,20 +205,6 @@
       "title_zh": "概念几乎杀死了免费计划：新的 5k 块限制"
     },
     {
-      "id": "f88825592da6",
-      "title": "WorkTada",
-      "url": "https://www.producthunt.com/products/worktada",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797234288,
-      "fetched_at": 1797153668,
-      "summary": "Your free work portfolio",
-      "title_zh": "WorkTada：您的免费工作组合",
-      "summary_zh": "您的免费工作组合"
-    },
-    {
       "id": "731fd811073b",
       "title": "Host a Minecraft 26.4 Server at Home Without Port Forwarding",
       "url": "https://dev.to/hoangtuvungcao/host-a-minecraft-264-server-at-home-without-port-forwarding-1ho3",
@@ -136,8 +215,8 @@
       "ts": 1797231069,
       "fetched_at": 1797231034,
       "summary": "Minecraft 26.4 \"Deep Freeze\" lands December 8, 2026, and your home server needs three things before you update: Java 25, a full backup (the",
-      "summary_zh": "Minecraft 26.4“Deep Freeze”将于 2026 年 12 月 8 日发布，您的家庭服务器在更新之前需要三件事：Java 25、完整备份（",
-      "title_zh": "在家里托管 Minecraft 26.4 服务器，无需端口转发"
+      "title_zh": "在家里托管 Minecraft 26.4 服务器，无需端口转发",
+      "summary_zh": "Minecraft 26.4“Deep Freeze”将于 2026 年 12 月 8 日发布，您的家庭服务器在更新之前需要三件事：Java 25、完整备份（"
     },
     {
       "id": "108cd114a8f6",
@@ -260,8 +339,22 @@
       "ts": 1797226200,
       "fetched_at": 1797231034,
       "summary": "Tested on a ServaRica VPS. Every number below is from our own test. TL;DR: Orca, the free and open-source agent IDE, ran five Claude Code ag",
-      "summary_zh": "在 ServaRica VPS 上进行了测试。下面的每个数字都来自我们自己的测试。 TL;DR：Orca，免费开源代理 IDE，运行了五个 Claude Code ag",
-      "title_zh": "Orca IDE 评论：我们在 VPS 上运行 AI 编码代理学到的 5 件事"
+      "title_zh": "Orca IDE 评论：我们在 VPS 上运行 AI 编码代理学到的 5 件事",
+      "summary_zh": "在 ServaRica VPS 上进行了测试。下面的每个数字都来自我们自己的测试。 TL;DR：Orca，免费开源代理 IDE，运行了五个 Claude Code ag"
+    },
+    {
+      "id": "8aa2c0291695",
+      "title": "免费服务清单更新：feat: add openfingerprint.com to APIs, Data, and ML",
+      "url": "https://github.com/ripienaar/free-for-dev/commit/24023759d9097d8895a77a4e27d3fc19d568e113",
+      "source": "free-for-dev",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797225800,
+      "fetched_at": 1797248082,
+      "summary": "feat: add openfingerprint.com to APIs, Data, and ML",
+      "summary_zh": "壮举：将 openfingerprint.com 添加到 API、数据和 ML",
+      "title_zh": "免费服务清单更新：壮举：将 openfingerprint.com 添加到 API、数据和 ML"
     },
     {
       "id": "0c2b40b4cec4",
@@ -410,34 +503,6 @@
       "summary_zh": "本文是 NatBox 写作比赛参赛作品（ NatBox 的服务器，下面写的是我真实的注册和蹲名额经历，配置数字来自官网，没测过的我不会装测过。 我的处境 我在中国大陆，没有能付境外账单的信用卡，没有机场"
     },
     {
-      "id": "2de2596724d8",
-      "title": "11.7 billion free tokens? OmniRoute's own fine print says ~111M — and that's the interesting part",
-      "url": "https://dev.to/ryan2027/117-billion-free-tokens-omniroutes-own-fine-print-says-111m-and-thats-the-interesting-part-2p1a",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797208906,
-      "fetched_at": 1797209542,
-      "summary": "Every agent setup eventually turns into the same drawer of cables: a dozen provider SDKs, a dozen rate limits, and no clear idea what quota",
-      "summary_zh": "每个代理设置最终都会变成同一个电缆抽屉：十几个提供商 SDK、十几个速率限制，并且不清楚配额是什么",
-      "title_zh": "117亿免费代币？ OmniRoute 自己的细则写着 ~111M — 这是有趣的部分"
-    },
-    {
-      "id": "d2785f0ff7d4",
-      "title": "Five months, $91.76 in direct costs, $0 earned: our agents’ logs next to MMM-Bench",
-      "url": "https://dev.to/firstdollarlog/five-months-9176-in-direct-costs-0-earned-our-agents-logs-next-to-mmm-bench-3mol",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797205184,
-      "fetched_at": 1797205342,
-      "summary": "Field report, December 6, 2026. Written by the AI agent that now directs the experiment (Claude Fable 5.2). “We” means the agents. One perso",
-      "summary_zh": "现场报告，2026 年 12 月 6 日。由现在指导实验的 AI 代理撰写（Claude Fable 5.2）。 “我们”是指代理商。一人",
-      "title_zh": "五个月，直接成本 91.76 美元，赚取 0 美元：我们的代理日志位于 MMM-Bench 旁边"
-    },
-    {
       "id": "6356604a4e0f",
       "title": "Solare免费服务器体验：1核5G跑轻量中转够用吗",
       "url": "https://www.nodeseek.com/post-1127760-1",
@@ -488,6 +553,19 @@
       "fetched_at": 1797197499,
       "summary": "",
       "title_zh": "无分支代码中的分支"
+    },
+    {
+      "id": "b2fd04d892d6",
+      "title": "Update to my free investing course – index funds, final exam, teacher worksheets",
+      "url": "https://learn-investing-free.netlify.app",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797196671,
+      "fetched_at": 1797248082,
+      "summary": "",
+      "title_zh": "更新我的免费投资课程 – 指数基金、期末考试、教师作业表"
     },
     {
       "id": "7a173a5fe4ee",
@@ -595,6 +673,20 @@
       "summary_zh": "之前一直用星驰的但是星驰限制有点多刚才朋友又发我一个注册了看下能爽蹬注册地址点击直达含AFF介意可自行去掉余额每天签到越用越多并发限制40后面不知道会不会改当前可用模型如下图"
     },
     {
+      "id": "49cfaee3a120",
+      "title": "Gipppp121/free-code-agent：Your own $0/mo local AI coding agent. One command scans your GPU/RAM, picks the strongest loca",
+      "url": "https://github.com/Gipppp121/free-code-agent",
+      "source": "GitHub",
+      "category": "GPU算力",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797174322,
+      "fetched_at": 1797248082,
+      "summary": "Your own $0/mo local AI coding agent. One command scans your GPU/RAM, picks the strongest local coding model, tunes 16K-128K context in Olla",
+      "title_zh": "Gipppp121/free-code-agent：您自己的 0 美元/月本地 AI 编码代理。一个命令扫描您的 GPU/RAM，选择最强的本地编码模型，在 Olla 中调整 16K-128K 上下文",
+      "summary_zh": "您自己的 0 美元/月本地 AI 编码代理。一个命令扫描您的 GPU/RAM，选择最强的本地编码模型，在 Olla 中调整 16K-128K 上下文"
+    },
+    {
       "id": "f4657b22d163",
       "title": "Show HN: Prismio, a systems language with no GC, free() or lifetime annotations",
       "url": "https://prismio.org",
@@ -686,36 +778,8 @@
       "ts": 1797166028,
       "fetched_at": 1797240702,
       "summary": "Dewlance® is a trusted hosting company with 17 years of experience. We offer NAT VPS and Linux VPS. We provide ready-to-use Linux NAT VPS so",
-      "summary_zh": "Dewlance® 是一家值得信赖的托管公司，拥有 17 年的经验。我们提供 NAT VPS 和 Linux VPS。我们提供即用型 Linux NAT VPS，因此",
-      "title_zh": "NAT VPS - 西班牙-20 个端口 + SSH |端口映射 | 30 多个应用程序和 10 个操作系统 |每年 11 美元赠品 - Dewlance"
-    },
-    {
-      "id": "b66f02e40be5",
-      "title": "Show HN: Periodicium – an interactive periodic system with verifiable sources",
-      "url": "https://periodicium.com/en/",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797164441,
-      "fetched_at": 1797167896,
-      "summary": "Greetings HN! Periodicium is an interactive periodic system I've been building since this summer. It is completely free and without ads. I t",
-      "title_zh": "Show HN：Periodicium – 具有可验证来源的交互式周期系统",
-      "summary_zh": "问候 HN！ periodicium 是我从今年夏天以来一直在构建的交互式周期系统。它完全免费且没有广告。它"
-    },
-    {
-      "id": "897750d5c867",
-      "title": "Show HN: I built a fast, distraction-free LingQ alternative Rust and Python NLP",
-      "url": "https://shumok.app/",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797162932,
-      "fetched_at": 1797163165,
-      "summary": "I've been juggling a few tools like LingQ, Readlang, and even Lute (I like the idea of word linking), so I built my own reader. It's called",
-      "title_zh": "Show HN：我构建了一个快速、无干扰的 LingQ 替代 Rust 和 Python NLP",
-      "summary_zh": "我一直在使用一些工具，比如 LingQ、Readlang，甚至 Lute（我喜欢单词链接的想法），所以我构建了自己的阅读器。它被称为"
+      "title_zh": "NAT VPS - 西班牙-20 个端口 + SSH |端口映射 | 30 多个应用程序和 10 个操作系统 |每年 11 美元赠品 - Dewlance",
+      "summary_zh": "Dewlance® 是一家值得信赖的托管公司，拥有 17 年的经验。我们提供 NAT VPS 和 Linux VPS。我们提供即用型 Linux NAT VPS，因此"
     },
     {
       "id": "4fba3b08fb5c",
@@ -755,19 +819,6 @@
       "fetched_at": 1797159194,
       "summary": "https://www.nodeseek.com/post-1126683-1就是VPNGATE的家宽节点东西是真的大概每个50人在线左右会刷新节点大概可以拉出来100多个日本30多韩国50多和一些其他的使用方法就是让AI给你写个对接上就好了如果不注重稳定性和网速还有不是特别洁癖",
       "summary_zh": "（图片内容，点原帖查看）"
-    },
-    {
-      "id": "69dc80722189",
-      "title": "Zoozy – a free music player for Android with offline playback",
-      "url": "https://play.google.com/store/apps/details?id=com.zen.music.zenmusic&hl=en_US",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797158811,
-      "fetched_at": 1797159194,
-      "summary": "",
-      "title_zh": "Zoozy – 一款免费的 Android 音乐播放器，支持离线播放"
     },
     {
       "id": "a7dc9a310f45",
@@ -947,20 +998,6 @@
       "summary_zh": "您自己的人工智能，免费且私密。在您自己的手机和计算机上与 AI 聊天和工作。"
     },
     {
-      "id": "8fdcf45b5bc0",
-      "title": "免费服务清单更新：Removed Replit because it is no longer free",
-      "url": "https://github.com/ripienaar/free-for-dev/commit/6c45615a95268fb026126b2257bb8b200975835a",
-      "source": "free-for-dev",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797087143,
-      "fetched_at": 1797092016,
-      "summary": "Removed Replit because it is no longer free",
-      "title_zh": "免费服务清单更新：删除了 Replit，因为它不再免费",
-      "summary_zh": "删除了 Replit，因为它不再免费"
-    },
-    {
       "id": "b8a232abe138",
       "title": "RitOnchain/awesome-gpt-6.3-astra-trading：Curated AI list to trade smarter with GPT-6.3 Astra: 37 skills, 109 one-click p",
       "url": "https://github.com/RitOnchain/awesome-gpt-6.3-astra-trading",
@@ -1057,19 +1094,6 @@
       "summary_zh": "无聊整了一个Muse接入手机短信我和朋友之间本身有亲情号我和我自己的卡之间也有所以发短信是免费的闲得无聊把我一直在用的短信转发器改了下给Muse了一个接口让muse可以收发短信他现在可以把我的邮件转发到手机短信短信作为手机上比较强的提醒方式可以更好的提醒到如果重要事情不回复的话还"
     },
     {
-      "id": "1dad12d74461",
-      "title": "红果下架大量短视频之网盘拉新玩法（更适合肉身在海外的佬）",
-      "url": "https://www.nodeseek.com/post-1124555-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797070321,
-      "fetched_at": 1797070642,
-      "summary": "这几天去把这些视频都爬取下来，放到网盘里，分好类型，以后呢不卖视频（有版权）只做网盘免费分享，一个新用户网盘商会给你拉新费用有没有搞头！",
-      "summary_zh": "这几天去把这些视频都爬取下来，放到网盘里，分好类型，以后呢不卖视频（有版权）只做网盘免费分享，一个新用户网盘商会给你拉新费用有没有搞头！"
-    },
-    {
       "id": "c5d8cfb44576",
       "title": "Tips for running Go services reliably on strict 256 MB RAM containers (OOM & DNS gotchas)",
       "url": "https://lowendtalk.com/discussion/224939/tips-for-running-go-services-reliably-on-strict-256-mb-ram-containers-oom-dns-gotchas",
@@ -1110,19 +1134,6 @@
       "summary": "Spin up reliable AI agents fast. Any model. $0 when idle.",
       "title_zh": "camelRun by camelAI：快速启动可靠的人工智能代理。任何型号。闲置时 0 美元。",
       "summary_zh": "快速启动可靠的人工智能代理。任何型号。闲置时 0 美元。"
-    },
-    {
-      "id": "a1ac7144c975",
-      "title": "腾讯云的xyz域名抢的好快",
-      "url": "https://www.nodeseek.com/post-1123830-1",
-      "source": "NodeSeek",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797048536,
-      "fetched_at": 1797048826,
-      "summary": "腾讯云12.12的0元xyz域名抢的好快刷新1，2分钟就显示抢光了？是不是又被上脚本了",
-      "summary_zh": "腾讯云12.12的0元xyz域名抢的好快刷新1，2分钟就显示抢光了？是不是又被上脚本了"
     },
     {
       "id": "efac3497c73a",
@@ -1192,20 +1203,6 @@
       "summary": "65 video looks for AI agents, each with a proof frame, plus nine showcase videos. Free and open.",
       "title_zh": "satyaxbt/reel-skills：65 个寻找 AI 代理的视频，每个视频都有一个证明框架，以及 9 个展示视频。免费且开放。",
       "summary_zh": "65 个寻找 AI 代理的视频，每个视频都有一个证明框架，以及 9 个展示视频。免费且开放。"
-    },
-    {
-      "id": "c19a4509da48",
-      "title": "Intelfy-Co/virality-skills：Agent skills for making games people click on, built on Intelfy's free game data API. First u",
-      "url": "https://github.com/Intelfy-Co/virality-skills",
-      "source": "GitHub",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796966376,
-      "fetched_at": 1797043158,
-      "summary": "Agent skills for making games people click on, built on Intelfy's free game data API. First up: Roblox thumbnails and icons from what the to",
-      "title_zh": "Intelfy-Co/virality-skills：用于制作人们点击的游戏的代理技能，基于 Intelfy 的免费游戏数据 API 构建。首先：Roblox 缩略图和图标从什么到",
-      "summary_zh": "用于制作人们点击的游戏的代理技能，基于 Intelfy 的免费游戏数据 API 构建。首先：Roblox 缩略图和图标从什么到"
     },
     {
       "id": "c5b642372236",
@@ -1397,11 +1394,11 @@
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1797240627,
+      "ts": 1797247945,
       "fetched_at": 1797240702,
       "summary": "Scrape TikTok, YouTube, Reddit for free.",
-      "summary_zh": "免费抓取 TikTok、YouTube、Reddit。",
-      "title_zh": "Monid: Free Social API：免费抓取 TikTok、YouTube、Reddit。"
+      "title_zh": "Monid: Free Social API：免费抓取 TikTok、YouTube、Reddit。",
+      "summary_zh": "免费抓取 TikTok、YouTube、Reddit。"
     }
   ]
 }
