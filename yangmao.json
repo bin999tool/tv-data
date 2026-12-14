@@ -1,8 +1,88 @@
 {
-  "version": 102,
-  "updatedAt": "2026-12-14T12:45:05+08:00",
-  "fingerprint": "1fd634d0bd59b50b6363e3859b28bbdfa6b9cb070eb1f488dbaa6f51ff6c3b16",
+  "version": 103,
+  "updatedAt": "2026-12-14T14:52:27+08:00",
+  "fingerprint": "0400d06eca1cc496a7eb2df9bfe0e48716ec4f94b165d835098b0fc3032b4ef2",
   "items": [
+    {
+      "id": "108cd114a8f6",
+      "title": "Free AI Mastering",
+      "url": "https://www.producthunt.com/products/free-ai-mastering",
+      "source": "Product Hunt",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797230712,
+      "fetched_at": 1797153668,
+      "summary": "AI mastering that runs in your browser – no upload to master",
+      "title_zh": "Free AI Mastering：在浏览器中运行的 AI 母带处理 – 无需上传至母带",
+      "summary_zh": "在浏览器中运行的 AI 母带处理 – 无需上传至母带"
+    },
+    {
+      "id": "a406133d0c24",
+      "title": "最近业余时间做了两款零广告小游戏：山道漂移和像素钓鱼（微信/TapTap/网页）",
+      "url": "https://www.v2ex.com/t/1264547",
+      "source": "V2EX",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797229912,
+      "fetched_at": 1797231034,
+      "summary": "最近业余时间借助多 Agent 工作流做了两款免费小游戏，目前都没有加广告，发出来分享一下。 一、排水渠车神 用原生 Three.js 写的 3D 山道漂移，首屏资源 1.6MB（全量 6MB），三条山道，支持俯视和追尾视角切换。玩法上做了内轮贴进排水渠双倍集气和仪表台水杯晃动，",
+      "summary_zh": "最近业余时间借助多 Agent 工作流做了两款免费小游戏，目前都没有加广告，发出来分享一下。 一、排水渠车神 用原生 Three.js 写的 3D 山道漂移，首屏资源 1.6MB（全量 6MB），三条山道，支持俯视和追尾视角切换。玩法上做了内轮贴进排水渠双倍集气和仪表台水杯晃动，"
+    },
+    {
+      "id": "16fc77c2cf7a",
+      "title": "做了一个免费的视频解析下载工具，支持抖音、小红书、红果短剧、微信视频号等多个平台",
+      "url": "https://www.v2ex.com/t/1264538",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797228935,
+      "fetched_at": 1797231034,
+      "summary": "# 做了一个免费的视频解析下载工具，支持抖音、小红书、红果短剧、微信视频号等多个平台 大家好，分享一下自己开发的视频解析下载工具 **EasyDown（无迹工具）**。 平时下载视频素材，经常需要在不同的解析网站之间切换，有些网站广告比较多，有些还需要安装软件，于是自己开发了一个",
+      "summary_zh": "# 做了一个免费的视频解析下载工具，支持抖音、小红书、红果短剧、微信视频号等多个平台 大家好，分享一下自己开发的视频解析下载工具 **EasyDown（无迹工具）**。 平时下载视频素材，经常需要在不同的解析网站之间切换，有些网站广告比较多，有些还需要安装软件，于是自己开发了一个"
+    },
+    {
+      "id": "f88825592da6",
+      "title": "WorkTada",
+      "url": "https://www.producthunt.com/products/worktada",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797227689,
+      "fetched_at": 1797153668,
+      "summary": "Your free work portfolio",
+      "title_zh": "WorkTada：您的免费工作组合",
+      "summary_zh": "您的免费工作组合"
+    },
+    {
+      "id": "0c2b40b4cec4",
+      "title": "做了个可以用剪刀的方块消除小游戏，第一关 40 分你几步能过？",
+      "url": "https://www.v2ex.com/t/1264515",
+      "source": "V2EX",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797225589,
+      "fetched_at": 1797231034,
+      "summary": "最近做了个免费的网页小游戏，叫 Block Puzzle Torture。玩法是把纸片方块塞进小棋盘，凑满一行或一列就消掉。最有意思的是，手里的块差一格塞不进去时，可以用剪刀剪掉一格。剪之前能预览，但剪刀次数有限，前面用顺手了，后面就开始后悔 😂 ![纸片方块消除玩法演示](ht",
+      "summary_zh": "最近做了个免费的网页小游戏，叫 Block Puzzle Torture。玩法是把纸片方块塞进小棋盘，凑满一行或一列就消掉。最有意思的是，手里的块差一格塞不进去时，可以用剪刀剪掉一格。剪之前能预览，但剪刀次数有限，前面用顺手了，后面就开始后悔 😂 ![纸片方块消除玩法演示](ht"
+    },
+    {
+      "id": "536a31f1f768",
+      "title": "做了个免费的圣诞头像生成器，照片全程在浏览器本地处理，不上传",
+      "url": "https://www.v2ex.com/t/1264511",
+      "source": "V2EX",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797224895,
+      "fetched_at": 1797231034,
+      "summary": "临近圣诞，想给 Discord、TikTok、Instagram 换个头像，但很多工具要么把照片传到服务器，要么导出带水印，要么帽子是扁平贴纸，贴在照片上很假。所以做了 Christmas PFP(https://christmaspfp.net/) 。 地址：https://c",
+      "summary_zh": "临近圣诞，想给 Discord、TikTok、Instagram 换个头像，但很多工具要么把照片传到服务器，要么导出带水印，要么帽子是扁平贴纸，贴在照片上很假。所以做了 Christmas PFP( 。 地址："
+    },
     {
       "id": "fa0a53aab18f",
       "title": "Googu Gaaga: a free voice assistant for the Mac, built for my daughter",
@@ -16,20 +96,6 @@
       "summary": "My daughter asked me for an Alexa. I'm not from a technical background, so I thought: why not try building one? That became Googu Gaaga (GG)",
       "summary_zh": "我女儿向我要了 Alexa。我没有技术背景，所以我想：为什么不尝试构建一个呢？这变成了 Googu Gaaga (GG)",
       "title_zh": "Googu Gaaga：Mac 上的免费语音助手，专为我女儿打造"
-    },
-    {
-      "id": "108cd114a8f6",
-      "title": "Free AI Mastering",
-      "url": "https://www.producthunt.com/products/free-ai-mastering",
-      "source": "Product Hunt",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797221774,
-      "fetched_at": 1797153668,
-      "summary": "AI mastering that runs in your browser – no upload to master",
-      "title_zh": "Free AI Mastering：在浏览器中运行的 AI 母带处理 – 无需上传至母带",
-      "summary_zh": "在浏览器中运行的 AI 母带处理 – 无需上传至母带"
     },
     {
       "id": "2306669c6ae3",
@@ -57,20 +123,6 @@
       "fetched_at": 1797223450,
       "summary": "",
       "title_zh": "Orsinal：早晨阳光 - 免费在线游戏，作者：Ferry Halim (2001)"
-    },
-    {
-      "id": "f88825592da6",
-      "title": "WorkTada",
-      "url": "https://www.producthunt.com/products/worktada",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797217557,
-      "fetched_at": 1797153668,
-      "summary": "Your free work portfolio",
-      "title_zh": "WorkTada：您的免费工作组合",
-      "summary_zh": "您的免费工作组合"
     },
     {
       "id": "b81624103e3f",
@@ -287,90 +339,6 @@
       "title_zh": "停止为 PC 安全和清理程序付费：2026 年 5 款最佳免费 Windows 实用程序"
     },
     {
-      "id": "ca1213a96502",
-      "title": "Google Colab runs your notebook on a GPU in Google's cloud",
-      "url": "https://dev.to/dalby/google-colab-runs-your-notebook-on-a-gpu-in-googles-cloud-3ncp",
-      "source": "Dev.to",
-      "category": "GPU算力",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797189491,
-      "fetched_at": 1797193453,
-      "summary": "Originally published as a Technical Brief on dalby.md . Google Colab runs Python notebooks on Google's computers, free within limits, with a",
-      "summary_zh": "最初作为技术简介发布在 dalby.md 上。 Google Colab 在 Google 的计算机上运行 Python 笔记本，在一定范围内免费，并且",
-      "title_zh": "Google Colab 在 Google 云中的 GPU 上运行您的笔记本"
-    },
-    {
-      "id": "eb079bc1c76a",
-      "title": "Free 2D game assets that actually match each other — 21 icons, tiles and 9-slice widgets, commercial use included",
-      "url": "https://dev.to/scaleandleafpress/free-2d-game-assets-that-actually-match-each-other-21-icons-tiles-and-9-slice-widgets-1aop",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797189366,
-      "fetched_at": 1797193453,
-      "summary": "Every indie project starts the same way: you grab a free pack for the trees, another for the UI, a third for the tiles, and the game looks l",
-      "summary_zh": "每个独立项目都以相同的方式开始：你获取一个免费的树木包，另一个用于用户界面，第三个用于瓷砖，游戏看起来就像",
-      "title_zh": "真正相互匹配的免费 2D 游戏资产 — 21 个图标、图块和 9 切片小部件，包括商业用途"
-    },
-    {
-      "id": "85aa6362862c",
-      "title": "A free n8n workflow that turns one day of orders into a sales briefing (no API keys, no credentials)",
-      "url": "https://dev.to/scaleandleafpress/a-free-n8n-workflow-that-turns-one-day-of-orders-into-a-sales-briefing-no-api-keys-no-credentials-pj7",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797189356,
-      "fetched_at": 1797193453,
-      "summary": "Small stores run their day out of a marketplace back office and a spreadsheet. Everything is in there — orders, refunds, which channel earne",
-      "summary_zh": "小型商店通过市场后台和电子表格来开展日常工作。一切都在那里——订单、退款、哪个渠道赚钱",
-      "title_zh": "一个免费的 n8n 工作流程，可将一天的订单转变为销售简报（无需 API 密钥，无需凭据）"
-    },
-    {
-      "id": "2a8c927fadeb",
-      "title": "Proxmox Backups That Stopped Saving: Free the Storage, Clear the Stuck vzdump Snapshot",
-      "url": "https://dev.to/echakiri/proxmox-backups-that-stopped-saving-free-the-storage-clear-the-stuck-vzdump-snapshot-46al",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797188403,
-      "fetched_at": 1797188760,
-      "summary": "TL;DR Proxmox VE backup is the scheduled vzdump job that writes a complete copy of a virtual machine or a container, configuration included,",
-      "summary_zh": "TL;DR Proxmox VE 备份是计划的 vzdump 作业，它写入虚拟机或容器的完整副本，包括配置，",
-      "title_zh": "停止保存的 Proxmox 备份：释放存储，清除卡住的 vzdump 快照"
-    },
-    {
-      "id": "a429e2f1bf38",
-      "title": "Your team now opens PR's faster than it can read them",
-      "url": "https://dev.to/adversary/your-team-now-opens-prs-faster-than-it-can-read-them-59ci",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797188243,
-      "fetched_at": 1797188760,
-      "summary": "Full disclosure: I work on AdversaryPR, a free Claude skill. The first half of this post needs no tool at all, so stick around even if you n",
-      "summary_zh": "全面披露：我从事 AdversaryPR 工作，这是一项免费的克劳德技能。这篇文章的前半部分根本不需要任何工具，所以即使你不知道，也要坚持下去",
-      "title_zh": "您的团队现在打开 PR 的速度比阅读它们的速度还要快"
-    },
-    {
-      "id": "521b18a3062b",
-      "title": "Building a Study Assistant That Refuses to Make Things Up!",
-      "url": "https://dev.to/vkumind_90fc10fcad74c5252/building-a-study-assistant-that-refuses-to-make-things-up-4n47",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797188205,
-      "fetched_at": 1797188760,
-      "summary": "How I built a RAG assistant for Statistics & Operations Research notes on free-tier infrastructure, and the problems that taught me the most",
-      "title_zh": "打造一个拒绝编造的学习助手！",
-      "summary_zh": "我如何为统计和运筹研究构建 RAG 助手有关免费基础设施的笔记，以及教会我最多的问题"
-    },
-    {
       "id": "70d4877bc428",
       "title": "Free GPU consumption doubled down at Kaggle in the past few months",
       "url": "https://www.kaggle.com/discussions/product-feedback/766456",
@@ -382,20 +350,6 @@
       "fetched_at": 1797188760,
       "summary": "",
       "title_zh": "过去几个月 Kaggle 的免费 G​​PU 消耗量翻了一番"
-    },
-    {
-      "id": "048b63232f1e",
-      "title": "My AI test triager now comments on pull requests, for free",
-      "url": "https://dev.to/asif_naeem_bd5842be56bfcd/my-ai-test-triager-now-comments-on-pull-requests-for-free-1aoi",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797185748,
-      "fetched_at": 1797188760,
-      "summary": "I opened a pull request with a deliberate bug: tax rounded down instead of to the nearest cent. The end-to-end tests failed, as they should.",
-      "summary_zh": "我打开了一个带有故意错误的拉取请求：税收四舍五入而不是四舍五入到最接近的美分。端到端测试失败了，正如他们应该的那样。",
-      "title_zh": "我的 AI 测试分类器现在可以免费评论拉取请求"
     },
     {
       "id": "0e96b20264b3",
@@ -799,19 +753,6 @@
       "title_zh": "包含 49 课时的免费投资课程和练习交易"
     },
     {
-      "id": "bf30433a8654",
-      "title": "OpenPing – self-hosted Slack alternative, SSO/SIEM/compliance included free",
-      "url": "https://github.com/abdullaabdullazade/openping",
-      "source": "Hacker News",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797106066,
-      "fetched_at": 1797108538,
-      "summary": "",
-      "title_zh": "OpenPing – 自托管 Slack 替代方案，免费提供 SSO/SIEM/合规性"
-    },
-    {
       "id": "576ac6ba3ff3",
       "title": "whxxyu/OCI-MonitorAnything：Self-hosted monitoring, Always Free cost guard, and Telegram bot for Oracle Cloud (OCI).",
       "url": "https://github.com/whxxyu/OCI-MonitorAnything",
@@ -1032,19 +973,6 @@
       "summary_zh": "互联网上每个免费的未经审查的人工智能 API 的策划工厂：1,636 个删节的、未经审查的模型、游乐场和本地设置。"
     },
     {
-      "id": "60b5b48158b4",
-      "title": "开源免费的 WordPress AI 多语言后端翻译插件",
-      "url": "https://www.v2ex.com/t/1264125",
-      "source": "V2EX",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797063706,
-      "fetched_at": 1797065838,
-      "summary": "这个和我以前开源的翻译插件不一样，这个是用于后端的，以前那个翻译插件是前端翻译。 插件本来是属于启灵商业生态的插件，因为最近在调整，所以这个插件也转为 github 开源的了。 插件内置了基础的多语言 URL 路由重写规则（默认涵盖了 zh、en、jp、fr、de、es、ko、r",
-      "summary_zh": "这个和我以前开源的翻译插件不一样，这个是用于后端的，以前那个翻译插件是前端翻译。 插件本来是属于启灵商业生态的插件，因为最近在调整，所以这个插件也转为 github 开源的了。 插件内置了基础的多语言 URL 路由重写规则（默认涵盖了 zh、en、jp、fr、de、es、ko、r"
-    },
-    {
       "id": "007bb2d2009b",
       "title": "camelRun by camelAI",
       "url": "https://www.producthunt.com/products/camelai",
@@ -1100,19 +1028,6 @@
       "summary_zh": "您的计算机或手机上的未经审查的人工智能。免费、离线、私密。一个命令即可选择、安装和调整最适合您硬盘的型号"
     },
     {
-      "id": "e1a073945356",
-      "title": "发现一个打开就能玩的网页游戏站：60+ 款免费游戏，还能拉朋友联机",
-      "url": "https://www.v2ex.com/t/1264023",
-      "source": "V2EX",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797003500,
-      "fetched_at": 1797004713,
-      "summary": "- **简体中文主站（星入幻境）** [https://www.xrhshui.com/zh/](https://www.xrhshui.com/zh/) - **英文主站（XEROSH）** [https://www.xrhshui.com/](https://www.xrhs",
-      "summary_zh": "- **简体中文主站（星入幻境）** [ - **英文主站（XEROSH）** ["
-    },
-    {
       "id": "aef8d2ed63a3",
       "title": "GreatSawyer/awesome-free-ai-apis-zh：awesome-free-ai-apis 的中文翻译版",
       "url": "https://github.com/GreatSawyer/awesome-free-ai-apis-zh",
@@ -1124,19 +1039,6 @@
       "fetched_at": 1797024519,
       "summary": "awesome-free-ai-apis 的中文翻译版",
       "summary_zh": "awesome-free-ai-apis 的中文翻译版（原作者 @RitOnchain）"
-    },
-    {
-      "id": "14895112d8a5",
-      "title": "不用生成式 AI，我用纯前端确定性算法做了个免登录奇幻地图生成器 Civika（支持分层 SVG 导出）",
-      "url": "https://www.v2ex.com/t/1263987",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796988532,
-      "fetched_at": 1796992321,
-      "summary": "最近自己捣鼓了一个面向跑团 DM、奇幻小说作者和世界观设定爱好者的免费浏览器制图工具 **Civika**：https://civika.io ### 为什么不用生成式 AI 做地图？ 试过用 AI 生图画奇幻地图的朋友应该都有同感： - 地名经常乱码，改一个字就得整张重画； -",
-      "summary_zh": "最近自己捣鼓了一个面向跑团 DM、奇幻小说作者和世界观设定爱好者的免费浏览器制图工具 **Civika**： ### 为什么不用生成式 AI 做地图？ 试过用 AI 生图画奇幻地图的朋友应该都有同感： - 地名经常乱码，改一个字就得整张重画； -"
     },
     {
       "id": "df6da9e416f0",
@@ -1306,19 +1208,6 @@
       "summary_zh": "你好，让社区！ 👋 为了庆祝我们出现在 LowEndTalk，Infrawire 将赠送 1 个月的 10 倍 VPS 条目，以及您的位置"
     },
     {
-      "id": "306996847fec",
-      "title": "115 周年庆福利，免费领取几十 T 空间，我领了 60T",
-      "url": "https://www.v2ex.com/t/1263466",
-      "source": "V2EX",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "2027-02-20",
-      "ts": 1796833786,
-      "fetched_at": 1797028727,
-      "summary": "https://i.imgur.com/zhyCQ4n.png 14 年注册的了，领到了 60T 活动到元宵节 2027 年 02 月 20 日 结束。 领取链接：https://115.com/storage/endorse 看看你们能领到多少",
-      "summary_zh": "14 年注册的了，领到了 60T 活动到元宵节 2027 年 02 月 20 日 结束。 领取链接： 看看你们能领到多少"
-    },
-    {
       "id": "76bf4db25ab3",
       "title": "Intel Xeon E5 V3/V4 Dedicated Servers – Starting at $183/Month | Free Trial Available",
       "url": "https://lowendtalk.com/discussion/224776/intel-xeon-e5-v3-v4-dedicated-servers-starting-at-183-month-free-trial-available",
@@ -1375,5 +1264,110 @@
       "summary_zh": "嘿，让我们厌倦了点击数十个 WHMCS 订单页面只是为了查看哪些预算/亚洲优化的 VPS 计划实际上有库存"
     }
   ],
-  "held": []
+  "held": [
+    {
+      "id": "731fd811073b",
+      "title": "Host a Minecraft 26.4 Server at Home Without Port Forwarding",
+      "url": "https://dev.to/hoangtuvungcao/host-a-minecraft-264-server-at-home-without-port-forwarding-1ho3",
+      "source": "Dev.to",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797231069,
+      "fetched_at": 1797231034,
+      "summary": "Minecraft 26.4 \"Deep Freeze\" lands December 8, 2026, and your home server needs three things before you update: Java 25, a full backup (the",
+      "zh_fail_at": 1797231034
+    },
+    {
+      "id": "bd9e23268a6c",
+      "title": "Inkling 2 Mini Free: como executá-lo localmente",
+      "url": "https://dev.to/lucas_ferreira/inkling-2-mini-free-como-executa-lo-localmente-1hoe",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797230418,
+      "fetched_at": 1797231034,
+      "summary": "Resposta rápida: Você pode executar o Inkling 2 Mini gratuitamente na sua própria máquina porque o Thinking Machines Lab lançou os pesos sob",
+      "zh_fail_at": 1797231034
+    },
+    {
+      "id": "b30f8b8216d1",
+      "title": "Inkling 2 Mini Free: Cách chạy cục bộ",
+      "url": "https://dev.to/sebbasstian/inkling-2-mini-free-cach-chay-cuc-bo-dh2",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797230397,
+      "fetched_at": 1797231034,
+      "summary": "Trả lời nhanh: Bạn có thể chạy Inkling 2 Mini miễn phí trên máy của mình vì Thinking Machines Lab đã phát hành trọng số theo giấy phép Apach",
+      "zh_fail_at": 1797231034
+    },
+    {
+      "id": "65f19efc6b0f",
+      "title": "Inkling 2 Mini Free: كيفية تشغيله محليًا",
+      "url": "https://dev.to/yusuf_khalidd/inkling-2-mini-free-kyfy-tshgylh-mhlyan-lik",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797230392,
+      "fetched_at": 1797231034,
+      "summary": "إجابة سريعة: يمكنك تشغيل Inkling 2 Mini مجانًا على جهازك لأن Thinking Machines Lab أصدرت الأوزان تحت ترخيص Apache 2.0. ثبّت llama.cpp وشغّل",
+      "zh_fail_at": 1797231034
+    },
+    {
+      "id": "163ab81008ef",
+      "title": "Static vs Dynamic QR Codes in 2026: Why \"Free\" QR Trials Break After 14 Days",
+      "url": "https://dev.to/web_humans_ad54fa77b364fc/static-vs-dynamic-qr-codes-in-2026-why-free-qr-trials-break-after-14-days-49f1",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797230369,
+      "fetched_at": 1797231034,
+      "summary": "Every week, hundreds of cafés, event organizers, and small businesses print 500 table tents or flyers using a \"free QR code generator\" — onl",
+      "zh_fail_at": 1797231034
+    },
+    {
+      "id": "615ba1d70a39",
+      "title": "Inkling 2 Mini Free lokal ausführen: So geht’s",
+      "url": "https://dev.to/emree_demir/inkling-2-mini-free-lokal-ausfuhren-so-gehts-1c3c",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797230357,
+      "fetched_at": 1797231034,
+      "summary": "Kurzantwort: Du kannst Inkling 2 Mini kostenlos auf deiner eigenen Maschine ausführen, weil Thinking Machines Lab die Gewichte unter Apache",
+      "zh_fail_at": 1797231034
+    },
+    {
+      "id": "fd0e3772919b",
+      "title": "Orca IDE Review: 5 Things We Learned Running AI Coding Agents on a VPS",
+      "url": "https://dev.to/gkbuilds_ai/orca-ide-review-5-things-we-learned-running-ai-coding-agents-on-a-vps-3b4f",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797226200,
+      "fetched_at": 1797231034,
+      "summary": "Tested on a ServaRica VPS. Every number below is from our own test. TL;DR: Orca, the free and open-source agent IDE, ran five Claude Code ag",
+      "zh_fail_at": 1797231034
+    },
+    {
+      "id": "0c26ac617413",
+      "title": "Show HN: BassLab Free Bass transcription with interactive fretboard visualizaton",
+      "url": "https://basslab.io/",
+      "source": "Hacker News",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797225422,
+      "fetched_at": 1797231034,
+      "summary": "",
+      "zh_fail_at": 1797231034
+    }
+  ]
 }
