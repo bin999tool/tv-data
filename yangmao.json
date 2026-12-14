@@ -1,7 +1,7 @@
 {
-  "version": 110,
-  "updatedAt": "2026-12-15T03:54:41+08:00",
-  "fingerprint": "9a63bb917a628003c211ae5607b2a7c0e8121a6967814ed5cc08ff4486194ac1",
+  "version": 111,
+  "updatedAt": "2026-12-15T05:09:31+08:00",
+  "fingerprint": "f11136433d203e1dec84bfad7e89c4947a54cb43244e0a94160376555b4a695a",
   "items": [
     {
       "id": "9f8b7bd911a8",
@@ -11,7 +11,7 @@
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1797277851,
+      "ts": 1797282430,
       "fetched_at": 1797240702,
       "summary": "The free group chat for friends and their agents",
       "title_zh": "Filament：朋友及其代理人的免费群聊",
@@ -109,6 +109,20 @@
       "fetched_at": 1797268006,
       "summary": "这几天多谢大家指点，总算搞定家里群晖NAS装虚拟机再装openwrt做旁路由，安装openclash管理科学上网分流，外出使用WireGuard一键回家使用openclash分流，唯一不足的是走家里上传速度，没那么快。感觉clash分流配置好难，大神们有没有好用的配置规则分享下",
       "summary_zh": "这几天多谢大家指点，总算搞定家里群晖NAS装虚拟机再装openwrt做旁路由，安装openclash管理科学上网分流，外出使用WireGuard一键回家使用openclash分流，唯一不足的是走家里上传速度，没那么快。感觉clash分流配置好难，大神们有没有好用的配置规则分享下"
+    },
+    {
+      "id": "512535b863f5",
+      "title": "ST-Hosting | Frankfurt KVM | 8 GB RAM, 50 GB NVMe | €49/yr recurring excl. VAT | 10× 1-year giveaway",
+      "url": "https://lowendtalk.com/discussion/225045/st-hosting-frankfurt-kvm-8-gb-ram-50-gb-nvme-49-yr-recurring-excl-vat-10-1-year-giveaway",
+      "source": "LowEndTalk",
+      "category": "建站与域名",
+      "price": "",
+      "expiry": "",
+      "ts": 1797267707,
+      "fetched_at": 1797282531,
+      "summary": "Hi LowEndTalk, we’re releasing 100 KVM VPS at firstcolo in Frankfurt, Germany for €49/year excluding VAT, with the same base price at every",
+      "summary_zh": "嗨，LowEndTalk，我们将在德国法兰克福的firstcolo推出100台KVM VPS，价格为49欧元/年（不含增值税），每个位置的基础价格均相同。",
+      "title_zh": "ST-Hosting | 法兰克福 KVM | 8 GB RAM、50 GB NVMe | €49/年（续订价），不含 增值税 | 10 个 1 年期免费赠送"
     },
     {
       "id": "7c77b78e73f3",
@@ -1369,20 +1383,6 @@
       "summary": "A gateway that keeps coding agents running on free models, and the tools that decide which free model is used",
       "title_zh": "ange007/free-llm：一个让编码代理在免费模型上运行的网关，以及决定使用哪个免费模型的工具",
       "summary_zh": "一个让编码代理在免费模型上运行的网关，以及决定使用哪个免费模型的工具"
-    },
-    {
-      "id": "e1a95767bbe8",
-      "title": "Free ISP IPv6 Proxy (Testing / Feedback) - IPYE.com",
-      "url": "https://lowendtalk.com/discussion/224699/free-isp-ipv6-proxy-testing-feedback-ipye-com",
-      "source": "LowEndTalk",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796673577,
-      "fetched_at": 1797028727,
-      "summary": "Hi, Running a quick test on IPYE.com with free ISP IPv6 proxies for up to a month (or until the test ends). Mainly doing this to stress-test",
-      "title_zh": "免费 ISP IPv6 代理（测试/反馈）- IPYE.com",
-      "summary_zh": "您好，使用免费 ISP IPv6 代理在 IPYE.com 上运行长达一个月的快速测试（或直到测试结束）。这样做主要是为了压力测试"
     }
   ],
   "held": [
@@ -1394,7 +1394,7 @@
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1797277578,
+      "ts": 1797282430,
       "fetched_at": 1797240702,
       "summary": "Scrape TikTok, YouTube, Reddit for free.",
       "title_zh": "Monid: Free Social API：免费抓取 TikTok、YouTube、Reddit。",
