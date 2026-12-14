@@ -1,8 +1,102 @@
 {
-  "version": 100,
-  "updatedAt": "2026-12-14T08:52:46+08:00",
-  "fingerprint": "1844af16b42a24965c51021f8d5bd4062be4ed46370b9a2d501379d1f105400b",
+  "version": 101,
+  "updatedAt": "2026-12-14T10:52:59+08:00",
+  "fingerprint": "e7d95b14637f27d5e80b3b5106477d69518882e5bdd546a1782f85a1128e4825",
   "items": [
+    {
+      "id": "f88825592da6",
+      "title": "WorkTada",
+      "url": "https://www.producthunt.com/products/worktada",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797216750,
+      "fetched_at": 1797153668,
+      "summary": "Your free work portfolio",
+      "title_zh": "WorkTada：您的免费工作组合",
+      "summary_zh": "您的免费工作组合"
+    },
+    {
+      "id": "b81624103e3f",
+      "title": "Qwen4-35B-A3B-FP8（文本）免费测试，colab部署。",
+      "url": "https://www.nodeseek.com/post-1128108-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797216701,
+      "fetched_at": 1797216707,
+      "summary": ""
+    },
+    {
+      "id": "7ec12407f94c",
+      "title": "做了个去 ELK 的轻量级边界 IDS/IPS「靖界」：内存不到 1G，双容器 5 分钟跑起来，社区版永久免费",
+      "url": "https://www.v2ex.com/t/1264453",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797216566,
+      "fetched_at": 1797216707,
+      "summary": "一直想给中小机房和自己的 HomeLab 找一个顺手的边界入侵检测/防御工具，但市面上的方案普遍两头不讨好： - 传统商业硬件盒子动辄十几万起步，中小团队和个人用不起； - 自己拿开源引擎搭 ELK 套件，光内存就要吃掉 16G~32G，装完满屏英文告警和误报，查个对应流量切 P",
+      "summary_zh": "一直想给中小机房和自己的 HomeLab 找一个顺手的边界入侵检测/防御工具，但市面上的方案普遍两头不讨好： - 传统商业硬件盒子动辄十几万起步，中小团队和个人用不起； - 自己拿开源引擎搭 ELK 套件，光内存就要吃掉 16G~32G，装完满屏英文告警和误报，查个对应流量切 P"
+    },
+    {
+      "id": "108cd114a8f6",
+      "title": "Free AI Mastering",
+      "url": "https://www.producthunt.com/products/free-ai-mastering",
+      "source": "Product Hunt",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797216076,
+      "fetched_at": 1797153668,
+      "summary": "AI mastering that runs in your browser – no upload to master",
+      "title_zh": "Free AI Mastering：在浏览器中运行的 AI 母带处理 – 无需上传至母带",
+      "summary_zh": "在浏览器中运行的 AI 母带处理 – 无需上传至母带"
+    },
+    {
+      "id": "e20a83eab623",
+      "title": "NiceNIC | .COM $12.99 1st Year / $16.99 Renewal (VIP) | $0-Deposit VIP Resellers Match",
+      "url": "https://lowendtalk.com/discussion/225015/nicenic-com-12-99-1st-year-16-99-renewal-vip-0-deposit-vip-resellers-match",
+      "source": "LowEndTalk",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797213130,
+      "fetched_at": 1797216707,
+      "summary": "Hi LET, We are NiceNIC. The NiceNIC brand was established in 2006. Our current Hong Kong entity, NICENIC INTERNATIONAL GROUP CO., LIMITED, w",
+      "summary_zh": "嗨，让我们来吧，我们是 NiceNIC。 NiceNIC品牌成立于2006年。我们目前的香港实体NICENIC INTERNATIONAL GROUP CO., LIMITED，拥有",
+      "title_zh": "尼斯NIC | .COM 第一年 12.99 美元/续订 16.99 美元（VIP）| 0 美元存款 VIP 经销商匹配"
+    },
+    {
+      "id": "474ab102b3a7",
+      "title": "AI Voice Agent Cost Per Minute (2026): Vapi, Retell & OpenAI",
+      "url": "https://dev.to/so_mo_912916eaad5389ead0a/ai-voice-agent-cost-per-minute-2026-vapi-retell-openai-352m",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797211439,
+      "fetched_at": 1797216707,
+      "summary": "Quick Takeaway: In 2026, a production AI phone voice agent costs $0.07 to $0.31 per connected minute all-in—never just the headline $0.05 pl",
+      "summary_zh": "要点：到 2026 年，生产型 AI 电话语音代理每连接分钟的总成本为 0.07 至 0.31 美元，而不仅仅是标题中的 0.05 美元",
+      "title_zh": "AI 语音代理每分钟成本 (2026)：Vapi、Retell 和 OpenAI"
+    },
+    {
+      "id": "f9575316e19e",
+      "title": "没卡、没境外机器，我为什么盯上了 NatBox 的免费 NAT 小鸡",
+      "url": "https://dev.to/hzw1688/mei-qia-mei-jing-wai-ji-qi-wo-wei-shi-yao-cheng-shang-liao-natbox-de-mian-fei-nat-xiao-ji-9g5",
+      "source": "Dev.to",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797211112,
+      "fetched_at": 1797216707,
+      "summary": "本文是 NatBox 写作比赛参赛作品（ https://natbox.io/contest）。先说清楚：我还没有拿到 NatBox 的服务器，下面写的是我真实的注册和蹲名额经历，配置数字来自官网，没测过的我不会装测过。 我的处境 我在中国大陆，没有能付境外账单的信用卡，没有机场",
+      "summary_zh": "本文是 NatBox 写作比赛参赛作品（ NatBox 的服务器，下面写的是我真实的注册和蹲名额经历，配置数字来自官网，没测过的我不会装测过。 我的处境 我在中国大陆，没有能付境外账单的信用卡，没有机场"
+    },
     {
       "id": "2de2596724d8",
       "title": "11.7 billion free tokens? OmniRoute's own fine print says ~111M — and that's the interesting part",
@@ -16,20 +110,6 @@
       "summary": "Every agent setup eventually turns into the same drawer of cables: a dozen provider SDKs, a dozen rate limits, and no clear idea what quota",
       "summary_zh": "每个代理设置最终都会变成同一个电缆抽屉：十几个提供商 SDK、十几个速率限制，并且不清楚配额是什么",
       "title_zh": "117亿免费代币？ OmniRoute 自己的细则写着 ~111M — 这是有趣的部分"
-    },
-    {
-      "id": "108cd114a8f6",
-      "title": "Free AI Mastering",
-      "url": "https://www.producthunt.com/products/free-ai-mastering",
-      "source": "Product Hunt",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797206515,
-      "fetched_at": 1797153668,
-      "summary": "AI mastering that runs in your browser – no upload to master",
-      "title_zh": "Free AI Mastering：在浏览器中运行的 AI 母带处理 – 无需上传至母带",
-      "summary_zh": "在浏览器中运行的 AI 母带处理 – 无需上传至母带"
     },
     {
       "id": "d2785f0ff7d4",
@@ -110,20 +190,6 @@
       "fetched_at": 1797197499,
       "summary": "",
       "title_zh": "无分支代码中的分支"
-    },
-    {
-      "id": "f88825592da6",
-      "title": "WorkTada",
-      "url": "https://www.producthunt.com/products/worktada",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797195863,
-      "fetched_at": 1797153668,
-      "summary": "Your free work portfolio",
-      "title_zh": "WorkTada：您的免费工作组合",
-      "summary_zh": "您的免费工作组合"
     },
     {
       "id": "fe467a7dd8c8",
@@ -333,34 +399,6 @@
       "summary_zh": "大家好，让我们来结束 12 月，我们将以德克萨斯州达拉斯市的新容量和我们的年终 KVM VPS 系列来结束 12 月 — 即时自动配置、专用"
     },
     {
-      "id": "14ec6763c91a",
-      "title": "Edge-TTS vs OpenAI TTS vs ElevenLabs Multilingual in 2026: Real Latency, Cost & Naturalness Benchmarks",
-      "url": "https://dev.to/dutran_ai/edge-tts-vs-openai-tts-vs-elevenlabs-multilingual-in-2026-real-latency-cost-naturalness-doh",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797183450,
-      "fetched_at": 1797184683,
-      "summary": "You are building a real-time AI voice assistant or an automated video localization pipeline. Your first proof-of-concept uses a free, scrapi",
-      "summary_zh": "您正在构建实时 AI 语音助手或自动视频本地化管道。您的第一个概念验证使用免费的 scrapi",
-      "title_zh": "2026 年 Edge-TTS 与 OpenAI TTS 与 ElevenLabs Multilingual：真实延迟、成本和自然度基准"
-    },
-    {
-      "id": "68ada989b94d",
-      "title": "Open 2025 Dataset: Net Profit per Employee across 97 Chinese Manufacturers (+ Free Offline N+1 Severance Calculator)",
-      "url": "https://dev.to/coolkidhugh1/open-2025-dataset-net-profit-per-employee-across-97-chinese-manufacturers-free-offline-n1-e0",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797183392,
-      "fetched_at": 1797184683,
-      "summary": "When US, European, or Japanese headquarters run a manufacturing plant in China (Shenzhen, Dongguan, Suzhou, or Foshan), two operational ques",
-      "summary_zh": "当美国、欧洲或日本总部在中国（深圳、东莞、苏州或佛山）运营制造工厂时，有两个运营问题",
-      "title_zh": "打开2025年数据集：97家中国制造商的人均净利润（+免费离线N+1遣散费计算器）"
-    },
-    {
       "id": "ed38608af8d4",
       "title": "实测 Dot 确实有每日限额",
       "url": "https://www.nodeseek.com/post-1127612-1",
@@ -492,20 +530,6 @@
       "summary": "Free CSV data and text prompt to submit to directories",
       "title_zh": "Show HN：我让 AI 代理将站点提交到启动目录",
       "summary_zh": "免费 CSV 数据和文本提示提交到目录"
-    },
-    {
-      "id": "8ecd7eb79176",
-      "title": "NAT VPS - Spain -20 Ports + SSH | Port Mapping | 30+ Apps & 10 OS | $11/Year Giveaway - Dewlance",
-      "url": "https://lowendtalk.com/discussion/224988/nat-vps-spain-20-ports-ssh-port-mapping-30-apps-10-os-11-year-giveaway-dewlance",
-      "source": "LowEndTalk",
-      "category": "建站与域名",
-      "price": "$11",
-      "expiry": "",
-      "ts": 1797166028,
-      "fetched_at": 1797167896,
-      "summary": "Dewlance® is a trusted hosting company with 17 years of experience. We offer NAT VPS and Linux VPS. We provide ready-to-use Linux NAT VPS so",
-      "title_zh": "NAT VPS - 西班牙-20 个端口 + SSH |端口映射 | 30 多个应用程序和 10 个操作系统 |每年 11 美元赠品 - Dewlance",
-      "summary_zh": "Dewlance® 是一家值得信赖的托管公司，拥有 17 年的经验。我们提供 NAT VPS 和 Linux VPS。我们提供即用型 Linux NAT VPS，因此"
     },
     {
       "id": "b66f02e40be5",
@@ -1048,19 +1072,6 @@
       "summary_zh": "腾讯云12.12的0元xyz域名抢的好快刷新1，2分钟就显示抢光了？是不是又被上脚本了"
     },
     {
-      "id": "c67663f98072",
-      "title": "前俩天认证通过gemini，昨晚反重力跑了个音乐播放工具",
-      "url": "https://www.nodeseek.com/post-1123654-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797042981,
-      "fetched_at": 1797043158,
-      "summary": "购买过程：1、开始添加美区支付方式，支付了0元那个；2、增加了日区支付方式删除掉美区支付方式，付款的时候买错成1400日元那款了；3、重新购买730日元那款，下个月生效；4、退款1400那个，昨天收到邮件退款失败，难受；5、防止被google白嫖，搜了反重力，跑了一个音乐播放工具",
-      "summary_zh": "购买过程：1、开始添加美区支付方式，支付了0元那个；2、增加了日区支付方式删除掉美区支付方式，付款的时候买错成1400日元那款了；3、重新购买730日元那款，下个月生效；4、退款1400那个，昨天收到邮件退款失败，难受；5、防止被google白嫖，搜了反重力，跑了一个音乐播放工具"
-    },
-    {
       "id": "efac3497c73a",
       "title": "Looking for VPS in Turkey",
       "url": "https://lowendtalk.com/discussion/224921/looking-for-vps-in-turkey",
@@ -1140,19 +1151,6 @@
       "summary": "AI tool for generating uncensored images and videos! Get For Free - https://top-nsfw-ai.pages.dev/",
       "title_zh": "LightningTruss/Uncensored-AI-Generation：用于生成未经审查的图像和视频的人工智能工具！免费获取 - https://top-nsfw-ai.pages.dev/",
       "summary_zh": "用于生成未经审查的图像和视频的人工智能工具！免费获取 - https://top-nsfw-ai.pages.dev/"
-    },
-    {
-      "id": "858847341e84",
-      "title": "[开源] 做了个免费、零修改 Antigravity 的实时看额度 macOS 应用，求个 Star",
-      "url": "https://www.v2ex.com/t/1263933",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796976085,
-      "fetched_at": 1796980725,
-      "summary": "我最近爱上了 Antigravity，一直用 GUI 开发；之前 Claude Code 的 `statusline` 能实时看额度让我很放心，但我又不想改 Antigravity 程序（免得改崩了或升级失效），所以做了 **AgyPulse（反反重力）**——完全第三方外挂，不",
-      "summary_zh": "我最近爱上了 Antigravity，一直用 GUI 开发；之前 Claude Code 的 `statusline` 能实时看额度让我很放心，但我又不想改 Antigravity 程序（免得改崩了或升级失效），所以做了 **AgyPulse（反反重力）**——完全第三方外挂，不"
     },
     {
       "id": "c495c1a4d5d1",
