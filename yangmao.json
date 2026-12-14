@@ -1,8 +1,76 @@
 {
-  "version": 108,
-  "updatedAt": "2026-12-15T01:07:49+08:00",
-  "fingerprint": "7666dfaa08c7e3a2657f07bfeb9bc519c7ca78074ecacb9334eab5aafa65df23",
+  "version": 109,
+  "updatedAt": "2026-12-15T02:28:08+08:00",
+  "fingerprint": "482b34e650bca393158676959678d4bf71b045a85ccff311b472212b0a3f99f4",
   "items": [
+    {
+      "id": "bdb81458ba15",
+      "title": "A free MCP server that answers Jira and Confluence how-to questions (and checks your JQL)",
+      "url": "https://dev.to/ritompuzari/a-free-mcp-server-that-answers-jira-and-confluence-how-to-questions-and-checks-your-jql-4mk0",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797271993,
+      "fetched_at": 1797272837,
+      "summary": "Ask an AI assistant how to do something in Jira Cloud and you often get steps for a menu that moved two years ago, or a feature that only ex",
+      "summary_zh": "询问 AI 助手如何在 Jira Cloud 中执行某些操作，您经常会得到两年前移动的菜单的步骤，或者仅过去的功能的步骤。",
+      "title_zh": "免费的 MCP 服务器，可回答 Jira 和 Confluence 操作方法问题（并检查您的 JQL）"
+    },
+    {
+      "id": "9f8b7bd911a8",
+      "title": "Filament",
+      "url": "https://www.producthunt.com/products/filament-3",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797271475,
+      "fetched_at": 1797240702,
+      "summary": "The free group chat for friends and their agents",
+      "title_zh": "Filament：朋友及其代理人的免费群聊",
+      "summary_zh": "朋友及其代理人的免费群聊"
+    },
+    {
+      "id": "0ea3d6d24e83",
+      "title": "Google 在 Gemini Live 推出免费智能体能力，覆盖 70+ 语言",
+      "url": "https://www.nodeseek.com/post-1130013-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797271213,
+      "fetched_at": 1797272837,
+      "summary": "Google宣布在Android和iOS的GeminiLive中推出新的智能体能力，面向70+语言免费开放。用户可指向摄像头或共享屏幕将所见内容转为Docs、Sheets或愿望清单，用自然语音交办多项事务、中途停顿或改变方向，并可在挂断电话后由Gemini继续代办。全文：http",
+      "summary_zh": "Google宣布在Android和iOS的GeminiLive中推出新的智能体能力，面向70+语言免费开放。用户可指向摄像头或共享屏幕将所见内容转为Docs、Sheets或愿望清单，用自然语音交办多项事务、中途停顿或改变方向，并可在挂断电话后由Gemini继续代办。全文：http"
+    },
+    {
+      "id": "55da30a43b25",
+      "title": "Gemini 智能体功能上线：持续会话、多任务委派与免费 Gemini Live 更新",
+      "url": "https://www.nodeseek.com/post-1130004-1",
+      "source": "NodeSeek",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797270305,
+      "fetched_at": 1797272837,
+      "summary": "GoogleGemini宣布新的智能体功能开始推出：支持单一持续会话、晨间简报与紧急事项提醒，并可同时委派多个任务（如查找优惠、致电本地商家、用GooglePay结账），实时查看进度并随时接手。全文：https://aicove.net/news/20261215-aa75f8c",
+      "summary_zh": "GoogleGemini宣布新的智能体功能开始推出：支持单一持续会话、晨间简报与紧急事项提醒，并可同时委派多个任务（如查找优惠、致电本地商家、用GooglePay结账），实时查看进度并随时接手。全文："
+    },
+    {
+      "id": "76d37772e2b8",
+      "title": "Cloudflare Workers AI (10,000 Free Neurons/Day) vs NVIDIA NIM vs Vercel AI Gateway (2026)",
+      "url": "https://dev.to/thepraticalstack/cloudflare-workers-ai-10000-free-neuronsday-vs-nvidia-nim-vs-vercel-ai-gateway-2026-63n",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797269460,
+      "fetched_at": 1797272837,
+      "summary": "By The Practical Stack Research Desk — a condensed companion to our full guide: Cloudflare Workers AI (10,000 Free Neurons/Day) vs NVIDIA NI",
+      "summary_zh": "作者：The Practical Stack Research Desk — 我们完整指南的精简版：Cloudflare Workers AI（10,000 个免费神经元/天）与 NVIDIA NI",
+      "title_zh": "Cloudflare Workers AI（10,000 个免费神经元/天）与 NVIDIA NIM 与 Vercel AI Gateway (2026)"
+    },
     {
       "id": "0b2eaff3b754",
       "title": "0元改造家里群晖NAS装虚拟机装openwrt做旁路由",
@@ -15,20 +83,6 @@
       "fetched_at": 1797268006,
       "summary": "这几天多谢大家指点，总算搞定家里群晖NAS装虚拟机再装openwrt做旁路由，安装openclash管理科学上网分流，外出使用WireGuard一键回家使用openclash分流，唯一不足的是走家里上传速度，没那么快。感觉clash分流配置好难，大神们有没有好用的配置规则分享下",
       "summary_zh": "这几天多谢大家指点，总算搞定家里群晖NAS装虚拟机再装openwrt做旁路由，安装openclash管理科学上网分流，外出使用WireGuard一键回家使用openclash分流，唯一不足的是走家里上传速度，没那么快。感觉clash分流配置好难，大神们有没有好用的配置规则分享下"
-    },
-    {
-      "id": "9f8b7bd911a8",
-      "title": "Filament",
-      "url": "https://www.producthunt.com/products/filament-3",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797267772,
-      "fetched_at": 1797240702,
-      "summary": "The free group chat for friends and their agents",
-      "title_zh": "Filament：朋友及其代理人的免费群聊",
-      "summary_zh": "朋友及其代理人的免费群聊"
     },
     {
       "id": "7c77b78e73f3",
@@ -81,8 +135,8 @@
       "ts": 1797263342,
       "fetched_at": 1797268006,
       "summary": "Hi LET, I'm Levente, co-managing director of SystemLock Kft., a small Hungarian hosting company. We built SysLock Agent to look after our ow",
-      "summary_zh": "大家好，LET，我是 Levente，是一家匈牙利小型托管公司 SystemLock Kft. 的联席董事总经理。我们构建了 SysLock 代理来管理我们的流程",
-      "title_zh": "SysLock Agent – AI 辅助 Linux 服务器监控 – 免费计划（0 美元/月，5 台服务器） – 公开测试版"
+      "title_zh": "SysLock Agent – AI 辅助 Linux 服务器监控 – 免费计划（0 美元/月，5 台服务器） – 公开测试版",
+      "summary_zh": "大家好，LET，我是 Levente，是一家匈牙利小型托管公司 SystemLock Kft. 的联席董事总经理。我们构建了 SysLock 代理来管理我们的流程"
     },
     {
       "id": "8a21d34b5700",
@@ -504,34 +558,6 @@
       "title_zh": "Inkling 2 Mini Free：如何在本地运行"
     },
     {
-      "id": "65f19efc6b0f",
-      "title": "Inkling 2 Mini Free: كيفية تشغيله محليًا",
-      "url": "https://dev.to/yusuf_khalidd/inkling-2-mini-free-kyfy-tshgylh-mhlyan-lik",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797230392,
-      "fetched_at": 1797231034,
-      "summary": "إجابة سريعة: يمكنك تشغيل Inkling 2 Mini مجانًا على جهازك لأن Thinking Machines Lab أصدرت الأوزان تحت ترخيص Apache 2.0. ثبّت llama.cpp وشغّل",
-      "summary_zh": "快速回答：您可以在您的计算机上免费运行 Inkling 2 Mini，因为 Thinking Machines Lab 已在 Apache 2.0 许可证下发布了权重。安装llama.cpp并运行",
-      "title_zh": "Inkling 2 Mini Free：如何在本地运行"
-    },
-    {
-      "id": "163ab81008ef",
-      "title": "Static vs Dynamic QR Codes in 2026: Why \"Free\" QR Trials Break After 14 Days",
-      "url": "https://dev.to/web_humans_ad54fa77b364fc/static-vs-dynamic-qr-codes-in-2026-why-free-qr-trials-break-after-14-days-49f1",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797230369,
-      "fetched_at": 1797231034,
-      "summary": "Every week, hundreds of cafés, event organizers, and small businesses print 500 table tents or flyers using a \"free QR code generator\" — onl",
-      "summary_zh": "每周，数百家咖啡馆、活动组织者和小型企业都会使用“免费二维码生成器”打印 500 个桌帐篷或传单 - 仅",
-      "title_zh": "2026 年静态 QR 码与动态 QR 码：为什么“免费”QR 试用在 14 天后就失败了"
-    },
-    {
       "id": "a406133d0c24",
       "title": "最近业余时间做了两款零广告小游戏：山道漂移和像素钓鱼（微信/TapTap/网页）",
       "url": "https://www.v2ex.com/t/1264547",
@@ -914,19 +940,6 @@
       "summary_zh": "海外十几刀一年的小机动辄给1G口子几T流量，国内标准云主机6M以上直接达到80块/M/月。这两年虽然出了200M峰值的轻量，但真持续拉满上行一样会被后台限速说白了还是两边的网络格局不一样。国外互联网大厂和本地宽带商是分开的，机房之间靠大厂、运营商免费对等互联，甚至谷歌直接把You"
     },
     {
-      "id": "0f7dab8e480b",
-      "title": "隔壁0元炫耀日本家宽的真相和获取方式分享",
-      "url": "https://www.nodeseek.com/post-1126718-1",
-      "source": "NodeSeek",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797158878,
-      "fetched_at": 1797159194,
-      "summary": "https://www.nodeseek.com/post-1126683-1就是VPNGATE的家宽节点东西是真的大概每个50人在线左右会刷新节点大概可以拉出来100多个日本30多韩国50多和一些其他的使用方法就是让AI给你写个对接上就好了如果不注重稳定性和网速还有不是特别洁癖",
-      "summary_zh": "（图片内容，点原帖查看）"
-    },
-    {
       "id": "a7dc9a310f45",
       "title": "超好看超好用的「免费」Jellyfin/Emby 播放器",
       "url": "https://www.v2ex.com/t/1264305",
@@ -965,19 +978,6 @@
       "fetched_at": 1797146942,
       "summary": "本来我们自研的游戏卡着 2027 年春节档准备冲 2 月 Steam 新品节，结果 Valve 突然把 2 月新品节取消了，排期直接被打乱。 现在 AI 让做游戏快了很多，Steam 一周能涌上去上千款新游，单押一个平台确实走不通。过去 10 天我拿自己的游戏，把国内 8 个和海",
       "summary_zh": "本来我们自研的游戏卡着 2027 年春节档准备冲 2 月 Steam 新品节，结果 Valve 突然把 2 月新品节取消了，排期直接被打乱。 现在 AI 让做游戏快了很多，Steam 一周能涌上去上千款新游，单押一个平台确实走不通。过去 10 天我拿自己的游戏，把国内 8 个和海"
-    },
-    {
-      "id": "3f55fc18e840",
-      "title": "关于muse词元的疑惑",
-      "url": "https://www.nodeseek.com/post-1126042-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797139389,
-      "fetched_at": 1797140295,
-      "summary": "1、muse的词元跟本身的免费额度是一个东西吗？2、下面这个bot说是签到够了给300亿词元，我先探探路。我到手了会给各位分享结果。邀请好友·免费领300亿Token（满300亿起兑）━━━━━━━━━━━━━🎁免费兑换规则（必须满300亿才可兑换）：•📅额度获取：进店送30亿（",
-      "summary_zh": "1、muse的词元跟本身的免费额度是一个东西吗？2、下面这个bot说是签到够了给300亿词元，我先探探路。我到手了会给各位分享结果。邀请好友·免费领300亿Token（满300亿起兑）━━━━━━━━━━━━━🎁免费兑换规则（必须满300亿才可兑换）：•📅额度获取：进店送30亿（"
     },
     {
       "id": "906bf797be7a",
@@ -1394,7 +1394,7 @@
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1797267890,
+      "ts": 1797272683,
       "fetched_at": 1797240702,
       "summary": "Scrape TikTok, YouTube, Reddit for free.",
       "title_zh": "Monid: Free Social API：免费抓取 TikTok、YouTube、Reddit。",
