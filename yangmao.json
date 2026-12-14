@@ -1,7 +1,7 @@
 {
-  "version": 112,
-  "updatedAt": "2026-12-15T06:20:39+08:00",
-  "fingerprint": "db167a9aabfb28db99dd5ab2dbff5d672c93f4deffbec7069f6c072d701139e4",
+  "version": 113,
+  "updatedAt": "2026-12-15T07:42:00+08:00",
+  "fingerprint": "bfe4b5e11dbf373381ac4b07e9b93918db5e5be0f3bb74ad9fb2bf41cbd04fe8",
   "items": [
     {
       "id": "9f8b7bd911a8",
@@ -11,11 +11,37 @@
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1797286631,
+      "ts": 1797290789,
       "fetched_at": 1797240702,
       "summary": "The free group chat for friends and their agents",
       "title_zh": "Filament：朋友及其代理人的免费群聊",
       "summary_zh": "朋友及其代理人的免费群聊"
+    },
+    {
+      "id": "cedf18354ab7",
+      "title": "Show HN: Free ASO score for App Store and Google Play listings, no signup",
+      "url": "https://useapogee.app/free-aso-score/",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797289356,
+      "fetched_at": 1797291674,
+      "summary": "",
+      "title_zh": "显示 HN：App Store 和 Google Play 列表的免费 ASO 分数，无需注册"
+    },
+    {
+      "id": "a127a77d4fd1",
+      "title": "VGPU on Nvidia Free at Last: Open-IOV Virtual GPU System Processor",
+      "url": "https://vgpu.io/blog/open-iov-vgsp/",
+      "source": "Hacker News",
+      "category": "GPU算力",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797287611,
+      "fetched_at": 1797291674,
+      "summary": "",
+      "title_zh": "Nvidia 上的 VGPU 终于免费了：开放式 IOV 虚拟 GPU 系统处理器"
     },
     {
       "id": "78abcaed1301",
@@ -70,6 +96,20 @@
       "fetched_at": 1797286747,
       "summary": "",
       "title_zh": "免费面试问题和评分标准生成器，无需注册"
+    },
+    {
+      "id": "f88825592da6",
+      "title": "WorkTada",
+      "url": "https://www.producthunt.com/products/worktada",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797279231,
+      "fetched_at": 1797153668,
+      "summary": "Your free work portfolio",
+      "title_zh": "WorkTada：您的免费工作组合",
+      "summary_zh": "您的免费工作组合"
     },
     {
       "id": "b8c87ab105b5",
@@ -245,20 +285,6 @@
       "summary": "Most browser utilities for indie devs and streamers throw paywalls or watermarks at you just to slice a spritesheet, preview a dungeon tilem",
       "summary_zh": "大多数独立开发者和主播的浏览器实用程序都会向您抛出付费墙或水印，只是为了切片精灵表、预览地下城瓷砖",
       "title_zh": "我为独立开发者构建了 15 个免费浏览器工具和 60 多个非 AI CC0 游戏资源（零注册）"
-    },
-    {
-      "id": "f88825592da6",
-      "title": "WorkTada",
-      "url": "https://www.producthunt.com/products/worktada",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797259133,
-      "fetched_at": 1797153668,
-      "summary": "Your free work portfolio",
-      "title_zh": "WorkTada：您的免费工作组合",
-      "summary_zh": "您的免费工作组合"
     },
     {
       "id": "386ca207cdfa",
@@ -583,19 +609,6 @@
       "title_zh": "显示 HN：快速、免费的 GTA 6 互动地图和每日街头猜测器"
     },
     {
-      "id": "a0dcc70b2bd2",
-      "title": "Notion Just Killed the Free Plan Almost: The New 5k Block Limit",
-      "url": "https://olsnotion.com/blog/notion-just-killed-the-free-plan-(almost)-the-new-5-000-block-limit",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797235225,
-      "fetched_at": 1797240702,
-      "summary": "",
-      "title_zh": "概念几乎杀死了免费计划：新的 5k 块限制"
-    },
-    {
       "id": "731fd811073b",
       "title": "Host a Minecraft 26.4 Server at Home Without Port Forwarding",
       "url": "https://dev.to/hoangtuvungcao/host-a-minecraft-264-server-at-home-without-port-forwarding-1ho3",
@@ -675,19 +688,6 @@
       "fetched_at": 1797231034,
       "summary": "最近做了个免费的网页小游戏，叫 Block Puzzle Torture。玩法是把纸片方块塞进小棋盘，凑满一行或一列就消掉。最有意思的是，手里的块差一格塞不进去时，可以用剪刀剪掉一格。剪之前能预览，但剪刀次数有限，前面用顺手了，后面就开始后悔 😂 ![纸片方块消除玩法演示](ht",
       "summary_zh": "最近做了个免费的网页小游戏，叫 Block Puzzle Torture。玩法是把纸片方块塞进小棋盘，凑满一行或一列就消掉。最有意思的是，手里的块差一格塞不进去时，可以用剪刀剪掉一格。剪之前能预览，但剪刀次数有限，前面用顺手了，后面就开始后悔 😂 ![纸片方块消除玩法演示](ht"
-    },
-    {
-      "id": "0c26ac617413",
-      "title": "Show HN: BassLab Free Bass transcription with interactive fretboard visualizaton",
-      "url": "https://basslab.io/",
-      "source": "Hacker News",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797225422,
-      "fetched_at": 1797231034,
-      "summary": "",
-      "title_zh": "显示 HN：带有交互式指板可视化的 BassLab 免费低音转录"
     },
     {
       "id": "536a31f1f768",
@@ -1394,7 +1394,7 @@
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1797286367,
+      "ts": 1797291530,
       "fetched_at": 1797240702,
       "summary": "Scrape TikTok, YouTube, Reddit for free.",
       "title_zh": "Monid: Free Social API：免费抓取 TikTok、YouTube、Reddit。",
