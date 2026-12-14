@@ -1,8 +1,130 @@
 {
-  "version": 106,
-  "updatedAt": "2026-12-14T21:20:15+08:00",
-  "fingerprint": "0d6560b06b91bc38fac1c58b78095e7d0fe1c23456f493815c8020597d48562d",
+  "version": 107,
+  "updatedAt": "2026-12-14T23:22:13+08:00",
+  "fingerprint": "728d0b86f0ed033081d19d59b583360f36a1361501d7357375ee0577d8013c85",
   "items": [
+    {
+      "id": "9f8b7bd911a8",
+      "title": "Filament",
+      "url": "https://www.producthunt.com/products/filament-3",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797261505,
+      "fetched_at": 1797240702,
+      "summary": "The free group chat for friends and their agents",
+      "title_zh": "Filament：朋友及其代理人的免费群聊",
+      "summary_zh": "朋友及其代理人的免费群聊"
+    },
+    {
+      "id": "8a21d34b5700",
+      "title": "I Built 15 Free Browser Tools & 60+ No-AI CC0 Game Assets for Indie Devs (Zero Sign-Up)",
+      "url": "https://dev.to/oscarinusz/i-built-15-free-browser-tools-60-no-ai-cc0-game-assets-for-indie-devs-zero-sign-up-1238",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797260614,
+      "fetched_at": 1797261681,
+      "summary": "Most browser utilities for indie devs and streamers throw paywalls or watermarks at you just to slice a spritesheet, preview a dungeon tilem",
+      "summary_zh": "大多数独立开发者和主播的浏览器实用程序都会向您抛出付费墙或水印，只是为了切片精灵表、预览地下城瓷砖",
+      "title_zh": "我为独立开发者构建了 15 个免费浏览器工具和 60 多个非 AI CC0 游戏资源（零注册）"
+    },
+    {
+      "id": "f88825592da6",
+      "title": "WorkTada",
+      "url": "https://www.producthunt.com/products/worktada",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797259133,
+      "fetched_at": 1797153668,
+      "summary": "Your free work portfolio",
+      "title_zh": "WorkTada：您的免费工作组合",
+      "summary_zh": "您的免费工作组合"
+    },
+    {
+      "id": "386ca207cdfa",
+      "title": "Wireless Giants Say Demanding Accurate Coverage Maps Violates Free Speech Rights",
+      "url": "http://www.techdirt.com/2026/12/14/wireless-giants-says-demanding-they-provide-accurate-coverage-maps-violates-their-free-speech-rights/",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797259077,
+      "fetched_at": 1797261681,
+      "summary": "",
+      "title_zh": "无线巨头称要求准确的覆盖地图侵犯了言论自由权"
+    },
+    {
+      "id": "f04101978a6b",
+      "title": "做了个免费的预测小孩长相的网站",
+      "url": "https://www.v2ex.com/t/1264678",
+      "source": "V2EX",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797257318,
+      "fetched_at": 1797261681,
+      "summary": "无聊做了个好玩的 上传父母的照片，预测你孩子会长什么样 https://babygenerator.dev/",
+      "summary_zh": "无聊做了个好玩的 上传父母的照片，预测你孩子会长什么样"
+    },
+    {
+      "id": "01a0453ddeec",
+      "title": "This week in AI: OpenAI's sales to companies ran 42% under plan. Free usage instead.",
+      "url": "https://dev.to/technicdev/this-week-in-ai-openais-sales-to-companies-ran-42-under-plan-free-usage-instead-350b",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797256804,
+      "fetched_at": 1797261681,
+      "summary": "Every morning technic.dev sends one short AI briefing for people who build and lead, with every section checked against the sources it cites",
+      "summary_zh": "每天早上 technic.dev 都会向构建和领导者发送一份简短的 AI 简报，每个部分都会根据其引用的来源进行检查",
+      "title_zh": "本周人工智能领域：OpenAI 对企业的销售额比计划低 42%。免费使用。"
+    },
+    {
+      "id": "77cd0739c576",
+      "title": "Turn on free HTTPS for your site",
+      "url": "https://dev.to/amirapanel/turn-on-free-https-for-your-site-49hm",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797256800,
+      "fetched_at": 1797261681,
+      "summary": "I work on Amira Panel. This tutorial was drafted with AI help from our fact-checked video script. In this tutorial, we turn on free HTTPS fo",
+      "summary_zh": "我在阿米拉小组工作。本教程是在我们经过事实核查的视频脚本的人工智能帮助下起草的。在本教程中，我们打开免费的 HTTPS",
+      "title_zh": "为您的网站启用免费 HTTPS"
+    },
+    {
+      "id": "263510a9a386",
+      "title": "一句话，让你的 Agent 直接调用 Nano Banana 3 生图！",
+      "url": "https://www.v2ex.com/t/1264677",
+      "source": "V2EX",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797256521,
+      "fetched_at": 1797261681,
+      "summary": "只需一段提示词，让你的 Agent 直接调用 Nano Banana 3，也拥有生图能力🥳 我的是 PRO 账号，免费的不太清楚。 我已经在 Antigravity, Codex 和 Hermes 上都安装好了。 你只要跟他说：“帮我安装一下 github 上的 gflow-cl",
+      "summary_zh": "只需一段提示词，让你的 Agent 直接调用 Nano Banana 3，也拥有生图能力🥳 我的是 PRO 账号，免费的不太清楚。 我已经在 Antigravity, Codex 和 Hermes 上都安装好了。 你只要跟他说：“帮我安装一下 github 上的 gflow-cl"
+    },
+    {
+      "id": "8a96fb985f93",
+      "title": "做了一个面向海外的免费 AI 12 季个人色彩分析工具，本地实时虚拟试色，求 V 友挑刺",
+      "url": "https://www.v2ex.com/t/1264671",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797254634,
+      "fetched_at": 1797261681,
+      "summary": "最近折腾出海小工具，发现海外「个人色彩分析（Personal Color Analysis / 12-Season）」搜量不小，但市面上不少同类站要么测完锁付费墙、要么藏着每周自动扣款的订阅坑。 所以自己做了个干干净净的纯网页版：**Color Season Check** 网址",
+      "summary_zh": "最近折腾出海小工具，发现海外「个人色彩分析（Personal Color Analysis / 12-Season）」搜量不小，但市面上不少同类站要么测完锁付费墙、要么藏着每周自动扣款的订阅坑。 所以自己做了个干干净净的纯网页版：**Color Season Check** 网址"
+    },
     {
       "id": "9825c3863d17",
       "title": "笑死我了，”挂“一个人，是个大佬",
@@ -42,34 +164,6 @@
       "summary": "Most searches for an \"OpenRouter alternative\" surface free or open-source options. That framing hides the decision that matters more: do you",
       "summary_zh": "大多数人搜索“OpenRouter 替代品”表面免费或开源选项。这个框架隐藏了更重要的决定：你",
       "title_zh": "OpenRouter 替代方案：与价格无关的决定"
-    },
-    {
-      "id": "f88825592da6",
-      "title": "WorkTada",
-      "url": "https://www.producthunt.com/products/worktada",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797253452,
-      "fetched_at": 1797153668,
-      "summary": "Your free work portfolio",
-      "title_zh": "WorkTada：您的免费工作组合",
-      "summary_zh": "您的免费工作组合"
-    },
-    {
-      "id": "9f8b7bd911a8",
-      "title": "Filament",
-      "url": "https://www.producthunt.com/products/filament-3",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797253225,
-      "fetched_at": 1797240702,
-      "summary": "The free group chat for friends and their agents",
-      "title_zh": "Filament：朋友及其代理人的免费群聊",
-      "summary_zh": "朋友及其代理人的免费群聊"
     },
     {
       "id": "32b2c6018d41",
@@ -122,8 +216,8 @@
       "ts": 1797249191,
       "fetched_at": 1797254362,
       "summary": "Lots of amateur teams film with a Veo now, but the stats (heatmaps, passes, tracking) cost an extra 57 euros a month. So I made a free versi",
-      "summary_zh": "现在许多业余球队都使用 Veo 进行拍摄，但统计数据（热图、传球、跟踪）每月要额外花费 57 欧元。所以我做了一个免费版本",
-      "title_zh": "Show HN：Gegen，通过一个视频对业余足球进行免费本地比赛分析"
+      "title_zh": "Show HN：Gegen，通过一个视频对业余足球进行免费本地比赛分析",
+      "summary_zh": "现在许多业余球队都使用 Veo 进行拍摄，但统计数据（热图、传球、跟踪）每月要额外花费 57 欧元。所以我做了一个免费版本"
     },
     {
       "id": "b1f76411367f",
@@ -313,6 +407,20 @@
       "summary_zh": "Minecraft 26.4“Deep Freeze”将于 2026 年 12 月 8 日发布，您的家庭服务器在更新之前需要三件事：Java 25、完整备份（"
     },
     {
+      "id": "c0860f32be5c",
+      "title": "wengweng-git/image-translator：Local Web multilingual image translator (EN/JA/KO/FR/DE/ES/RU -> Chinese) with offline OCR",
+      "url": "https://github.com/wengweng-git/image-translator",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797231010,
+      "fetched_at": 1797261681,
+      "summary": "Local Web multilingual image translator (EN/JA/KO/FR/DE/ES/RU -> Chinese) with offline OCR (PP-OCRv6), free & GPT/Claude/Gemini LLM APIs, an",
+      "title_zh": "wengweng-git/image-translator：本地网络多语言图像翻译器（EN/JA/KO/FR/DE/ES/RU -> 中文），带离线 OCR (PP-OCRv6)、免费和 GPT/Claude/Gemini LLM API，",
+      "summary_zh": "本地网络多语言图像翻译器（EN/JA/KO/FR/DE/ES/RU -> 中文），带离线 OCR (PP-OCRv6)、免费和 GPT/Claude/Gemini LLM API，"
+    },
+    {
       "id": "bd9e23268a6c",
       "title": "Inkling 2 Mini Free: como executá-lo localmente",
       "url": "https://dev.to/lucas_ferreira/inkling-2-mini-free-como-executa-lo-localmente-1hoe",
@@ -409,20 +517,6 @@
       "summary_zh": "# 做了一个免费的视频解析下载工具，支持抖音、小红书、红果短剧、微信视频号等多个平台 大家好，分享一下自己开发的视频解析下载工具 **EasyDown（无迹工具）**。 平时下载视频素材，经常需要在不同的解析网站之间切换，有些网站广告比较多，有些还需要安装软件，于是自己开发了一个"
     },
     {
-      "id": "fd0e3772919b",
-      "title": "Orca IDE Review: 5 Things We Learned Running AI Coding Agents on a VPS",
-      "url": "https://dev.to/gkbuilds_ai/orca-ide-review-5-things-we-learned-running-ai-coding-agents-on-a-vps-3b4f",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797226200,
-      "fetched_at": 1797231034,
-      "summary": "Tested on a ServaRica VPS. Every number below is from our own test. TL;DR: Orca, the free and open-source agent IDE, ran five Claude Code ag",
-      "title_zh": "Orca IDE 评论：我们在 VPS 上运行 AI 编码代理学到的 5 件事",
-      "summary_zh": "在 ServaRica VPS 上进行了测试。下面的每个数字都来自我们自己的测试。 TL;DR：Orca，免费开源代理 IDE，运行了五个 Claude Code ag"
-    },
-    {
       "id": "8aa2c0291695",
       "title": "免费服务清单更新：feat: add openfingerprint.com to APIs, Data, and ML",
       "url": "https://github.com/ripienaar/free-for-dev/commit/24023759d9097d8895a77a4e27d3fc19d568e113",
@@ -474,20 +568,6 @@
       "fetched_at": 1797231034,
       "summary": "临近圣诞，想给 Discord、TikTok、Instagram 换个头像，但很多工具要么把照片传到服务器，要么导出带水印，要么帽子是扁平贴纸，贴在照片上很假。所以做了 Christmas PFP(https://christmaspfp.net/) 。 地址：https://c",
       "summary_zh": "临近圣诞，想给 Discord、TikTok、Instagram 换个头像，但很多工具要么把照片传到服务器，要么导出带水印，要么帽子是扁平贴纸，贴在照片上很假。所以做了 Christmas PFP( 。 地址："
-    },
-    {
-      "id": "fa0a53aab18f",
-      "title": "Googu Gaaga: a free voice assistant for the Mac, built for my daughter",
-      "url": "https://dev.to/npedagadi/googu-gaaga-a-free-voice-assistant-for-the-mac-built-for-my-daughter-42p5",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797222600,
-      "fetched_at": 1797223450,
-      "summary": "My daughter asked me for an Alexa. I'm not from a technical background, so I thought: why not try building one? That became Googu Gaaga (GG)",
-      "summary_zh": "我女儿向我要了 Alexa。我没有技术背景，所以我想：为什么不尝试构建一个呢？这变成了 Googu Gaaga (GG)",
-      "title_zh": "Googu Gaaga：Mac 上的免费语音助手，专为我女儿打造"
     },
     {
       "id": "2306669c6ae3",
@@ -554,20 +634,6 @@
       "summary": "Hi LET, We are NiceNIC. The NiceNIC brand was established in 2006. Our current Hong Kong entity, NICENIC INTERNATIONAL GROUP CO., LIMITED, w",
       "title_zh": "尼斯NIC | .COM 第一年 12.99 美元/续订 16.99 美元（VIP）| 0 美元存款 VIP 经销商匹配",
       "summary_zh": "嗨，让我们来吧，我们是 NiceNIC。 NiceNIC品牌成立于2006年。我们目前的香港实体NICENIC INTERNATIONAL GROUP CO., LIMITED，拥有"
-    },
-    {
-      "id": "474ab102b3a7",
-      "title": "AI Voice Agent Cost Per Minute (2026): Vapi, Retell & OpenAI",
-      "url": "https://dev.to/so_mo_912916eaad5389ead0a/ai-voice-agent-cost-per-minute-2026-vapi-retell-openai-352m",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797211439,
-      "fetched_at": 1797216707,
-      "summary": "Quick Takeaway: In 2026, a production AI phone voice agent costs $0.07 to $0.31 per connected minute all-in—never just the headline $0.05 pl",
-      "summary_zh": "要点：到 2026 年，生产型 AI 电话语音代理每连接分钟的总成本为 0.07 至 0.31 美元，而不仅仅是标题中的 0.05 美元",
-      "title_zh": "AI 语音代理每分钟成本 (2026)：Vapi、Retell 和 OpenAI"
     },
     {
       "id": "6356604a4e0f",
@@ -754,20 +820,6 @@
       "summary_zh": "您自己的 0 美元/月本地 AI 编码代理。一个命令扫描您的 GPU/RAM，选择最强的本地编码模型，在 Olla 中调整 16K-128K 上下文"
     },
     {
-      "id": "f4657b22d163",
-      "title": "Show HN: Prismio, a systems language with no GC, free() or lifetime annotations",
-      "url": "https://prismio.org",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797174060,
-      "fetched_at": 1797176991,
-      "summary": "Hi HN, Prismio is a compiled systems language where you write ordinary code and the compiler decides how each allocation is managed: stack,",
-      "title_zh": "Show HN：Prismio，一种没有 GC、free() 或生命周期注释的系统语言",
-      "summary_zh": "您好，HN，Prismio 是一种编译系统语言，您可以在其中编写普通代码，编译器决定如何管理每个分配：堆栈、"
-    },
-    {
       "id": "d0b575203400",
       "title": "龟壳非主区免费吗？",
       "url": "https://www.nodeseek.com/post-1127327-1",
@@ -901,19 +953,6 @@
       "summary_zh": "本来我们自研的游戏卡着 2027 年春节档准备冲 2 月 Steam 新品节，结果 Valve 突然把 2 月新品节取消了，排期直接被打乱。 现在 AI 让做游戏快了很多，Steam 一周能涌上去上千款新游，单押一个平台确实走不通。过去 10 天我拿自己的游戏，把国内 8 个和海"
     },
     {
-      "id": "7c1459865ca3",
-      "title": "做了个免费的 AI 测面相年龄网站",
-      "url": "https://www.v2ex.com/t/1264275",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797141257,
-      "fetched_at": 1797146942,
-      "summary": "做了个小网站，传张照片，让 AI 评估一下你大概多少岁 https://howolddoilook.dev/",
-      "summary_zh": "做了个小网站，传张照片，让 AI 评估一下你大概多少岁"
-    },
-    {
       "id": "3f55fc18e840",
       "title": "关于muse词元的疑惑",
       "url": "https://www.nodeseek.com/post-1126042-1",
@@ -939,19 +978,6 @@
       "summary": "Hi everyone, I'm trying to sign up for Oracle Cloud Free Tier, but the account creation process keeps failing with an ABC error. I'm based i",
       "title_zh": "**标题：Oracle 云免费套餐注册 – 近期体验和 ABC 错误**",
       "summary_zh": "大家好，我正在尝试注册 Oracle Cloud 免费套餐，但帐户创建过程不断失败，并出现 ABC 错误。我立足于我"
-    },
-    {
-      "id": "aec673cbba01",
-      "title": "做了一个免费的拼豆图纸生成器，图片一键转拼豆，欢迎 V 友体验",
-      "url": "https://www.v2ex.com/t/1264232",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797127271,
-      "fetched_at": 1797132217,
-      "summary": "# 做了一个免费的拼豆图纸生成器，图片一键转拼豆，欢迎 V 友体验 大家好，最近做了一个免费的在线拼豆图纸生成工具，分享给大家。 **体验地址：https://pindou.easydown.cn/** ## 为什么做这个工具？ 最近发现玩拼豆的人越来越多，但是网上现成的图纸比较",
-      "summary_zh": "# 做了一个免费的拼豆图纸生成器，图片一键转拼豆，欢迎 V 友体验 大家好，最近做了一个免费的在线拼豆图纸生成工具，分享给大家。 **体验地址： ## 为什么做这个工具？ 最近发现玩拼豆的人越来越多，但是网上现成的图纸比较"
     },
     {
       "id": "1e63b718e21e",
@@ -1205,20 +1231,6 @@
       "summary_zh": "用于生成未经审查的图像和视频的人工智能工具！免费获取 - https://top-nsfw-ai.pages.dev/"
     },
     {
-      "id": "c495c1a4d5d1",
-      "title": "satyaxbt/reel-skills：65 video looks for AI agents, each with a proof frame, plus nine showcase videos. Free and open.",
-      "url": "https://github.com/satyaxbt/reel-skills",
-      "source": "GitHub",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796975686,
-      "fetched_at": 1797078737,
-      "summary": "65 video looks for AI agents, each with a proof frame, plus nine showcase videos. Free and open.",
-      "title_zh": "satyaxbt/reel-skills：65 个寻找 AI 代理的视频，每个视频都有一个证明框架，以及 9 个展示视频。免费且开放。",
-      "summary_zh": "65 个寻找 AI 代理的视频，每个视频都有一个证明框架，以及 9 个展示视频。免费且开放。"
-    },
-    {
       "id": "c5b642372236",
       "title": "Fencer Intel",
       "url": "https://www.producthunt.com/products/fencer-intel",
@@ -1317,19 +1329,6 @@
       "summary_zh": "你好，让！错过了我们的黑色星期五特价吗？我们将把它们带回来进行另一轮，这一次我们将投入双 NVMe 存储"
     },
     {
-      "id": "5f9b1a6a3b37",
-      "title": "115 网盘又送空间了，免费领取最高 90tb",
-      "url": "https://www.v2ex.com/t/1263582",
-      "source": "V2EX",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "2027-02-20",
-      "ts": 1796876134,
-      "fetched_at": 1796879286,
-      "summary": "注册年限每满一年 5TB，最多 90TB， 还有 900 元 18 年的 vip 活动到元宵节 2027 年 02 月 20 日(周六) 23:59:59 结束 活动链接 https://115.com/storage/endorse > 注意：没开通 VIP 每月最高上传 50",
-      "summary_zh": "注册年限每满一年 5TB，最多 90TB， 还有 900 元 18 年的 vip 活动到元宵节 2027 年 02 月 20 日(周六) 23:59:59 结束 活动链接 > 注意：没开通 VIP 每月最高上传 50"
-    },
-    {
       "id": "647431107858",
       "title": "[GIVEAWAY] Infrawire: 10x FREE NVMe VPS (4GB RAM, 25TB) – NEW Canada location + choose yours",
       "url": "https://lowendtalk.com/discussion/224787/giveaway-infrawire-10x-free-nvme-vps-4gb-ram-25tb-new-canada-location-choose-yours",
@@ -1395,7 +1394,7 @@
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1797254369,
+      "ts": 1797261402,
       "fetched_at": 1797240702,
       "summary": "Scrape TikTok, YouTube, Reddit for free.",
       "title_zh": "Monid: Free Social API：免费抓取 TikTok、YouTube、Reddit。",
