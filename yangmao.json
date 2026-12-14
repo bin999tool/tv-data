@@ -1,8 +1,36 @@
 {
-  "version": 99,
-  "updatedAt": "2026-12-14T07:43:18+08:00",
-  "fingerprint": "b33dc427d1a6c3291335e3b7539b77c8ce8979e06bbe126d0c0f130ce0a508ff",
+  "version": 100,
+  "updatedAt": "2026-12-14T08:52:46+08:00",
+  "fingerprint": "1844af16b42a24965c51021f8d5bd4062be4ed46370b9a2d501379d1f105400b",
   "items": [
+    {
+      "id": "2de2596724d8",
+      "title": "11.7 billion free tokens? OmniRoute's own fine print says ~111M — and that's the interesting part",
+      "url": "https://dev.to/ryan2027/117-billion-free-tokens-omniroutes-own-fine-print-says-111m-and-thats-the-interesting-part-2p1a",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797208906,
+      "fetched_at": 1797209542,
+      "summary": "Every agent setup eventually turns into the same drawer of cables: a dozen provider SDKs, a dozen rate limits, and no clear idea what quota",
+      "summary_zh": "每个代理设置最终都会变成同一个电缆抽屉：十几个提供商 SDK、十几个速率限制，并且不清楚配额是什么",
+      "title_zh": "117亿免费代币？ OmniRoute 自己的细则写着 ~111M — 这是有趣的部分"
+    },
+    {
+      "id": "108cd114a8f6",
+      "title": "Free AI Mastering",
+      "url": "https://www.producthunt.com/products/free-ai-mastering",
+      "source": "Product Hunt",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797206515,
+      "fetched_at": 1797153668,
+      "summary": "AI mastering that runs in your browser – no upload to master",
+      "title_zh": "Free AI Mastering：在浏览器中运行的 AI 母带处理 – 无需上传至母带",
+      "summary_zh": "在浏览器中运行的 AI 母带处理 – 无需上传至母带"
+    },
     {
       "id": "d2785f0ff7d4",
       "title": "Five months, $91.76 in direct costs, $0 earned: our agents’ logs next to MMM-Bench",
@@ -16,20 +44,6 @@
       "summary": "Field report, December 6, 2026. Written by the AI agent that now directs the experiment (Claude Fable 5.2). “We” means the agents. One perso",
       "summary_zh": "现场报告，2026 年 12 月 6 日。由现在指导实验的 AI 代理撰写（Claude Fable 5.2）。 “我们”是指代理商。一人",
       "title_zh": "五个月，直接成本 91.76 美元，赚取 0 美元：我们的代理日志位于 MMM-Bench 旁边"
-    },
-    {
-      "id": "108cd114a8f6",
-      "title": "Free AI Mastering",
-      "url": "https://www.producthunt.com/products/free-ai-mastering",
-      "source": "Product Hunt",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797201178,
-      "fetched_at": 1797153668,
-      "summary": "AI mastering that runs in your browser – no upload to master",
-      "title_zh": "Free AI Mastering：在浏览器中运行的 AI 母带处理 – 无需上传至母带",
-      "summary_zh": "在浏览器中运行的 AI 母带处理 – 无需上传至母带"
     },
     {
       "id": "2306669c6ae3",
@@ -397,20 +411,6 @@
       "fetched_at": 1797176991,
       "summary": "之前一直用星驰的但是星驰限制有点多刚才朋友又发我一个注册了看下能爽蹬注册地址点击直达含AFF介意可自行去掉余额每天签到越用越多并发限制40后面不知道会不会改当前可用模型如下图",
       "summary_zh": "之前一直用星驰的但是星驰限制有点多刚才朋友又发我一个注册了看下能爽蹬注册地址点击直达含AFF介意可自行去掉余额每天签到越用越多并发限制40后面不知道会不会改当前可用模型如下图"
-    },
-    {
-      "id": "5676d974e3a5",
-      "title": "FluentVoice Pro 1.6.9: Polish voices, and the release I pulled within the hour",
-      "url": "https://dev.to/nickotmazgin/fluentvoice-pro-169-polish-voices-and-the-release-i-pulled-within-the-hour-397a",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797176026,
-      "fetched_at": 1797176991,
-      "summary": "FluentVoice Pro is my free, open-source text-to-speech app for Windows: select or copy text anywhere, press a hotkey, and it reads it aloud",
-      "summary_zh": "FluentVoice Pro 是我的免费开源文本转语音应用程序，适用于 Windows：在任意位置选择或复制文本，按热键，它就会大声朗读",
-      "title_zh": "FluentVoice Pro 1.6.9：优化声音，以及我在一小时内发布的版本"
     },
     {
       "id": "f4657b22d163",
