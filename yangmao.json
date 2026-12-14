@@ -1,8 +1,63 @@
 {
-  "version": 101,
-  "updatedAt": "2026-12-14T10:52:59+08:00",
-  "fingerprint": "e7d95b14637f27d5e80b3b5106477d69518882e5bdd546a1782f85a1128e4825",
+  "version": 102,
+  "updatedAt": "2026-12-14T12:45:05+08:00",
+  "fingerprint": "1fd634d0bd59b50b6363e3859b28bbdfa6b9cb070eb1f488dbaa6f51ff6c3b16",
   "items": [
+    {
+      "id": "fa0a53aab18f",
+      "title": "Googu Gaaga: a free voice assistant for the Mac, built for my daughter",
+      "url": "https://dev.to/npedagadi/googu-gaaga-a-free-voice-assistant-for-the-mac-built-for-my-daughter-42p5",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797222600,
+      "fetched_at": 1797223450,
+      "summary": "My daughter asked me for an Alexa. I'm not from a technical background, so I thought: why not try building one? That became Googu Gaaga (GG)",
+      "summary_zh": "我女儿向我要了 Alexa。我没有技术背景，所以我想：为什么不尝试构建一个呢？这变成了 Googu Gaaga (GG)",
+      "title_zh": "Googu Gaaga：Mac 上的免费语音助手，专为我女儿打造"
+    },
+    {
+      "id": "108cd114a8f6",
+      "title": "Free AI Mastering",
+      "url": "https://www.producthunt.com/products/free-ai-mastering",
+      "source": "Product Hunt",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797221774,
+      "fetched_at": 1797153668,
+      "summary": "AI mastering that runs in your browser – no upload to master",
+      "title_zh": "Free AI Mastering：在浏览器中运行的 AI 母带处理 – 无需上传至母带",
+      "summary_zh": "在浏览器中运行的 AI 母带处理 – 无需上传至母带"
+    },
+    {
+      "id": "2306669c6ae3",
+      "title": "Floodlight (Beta)",
+      "url": "https://www.producthunt.com/products/floodlight",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797221500,
+      "fetched_at": 1797065838,
+      "summary": "Free, on-device photo and video search",
+      "title_zh": "Floodlight：免费的设备上照片和视频搜索",
+      "summary_zh": "免费的设备上照片和视频搜索"
+    },
+    {
+      "id": "6e0225d38b37",
+      "title": "Orsinal: Morning Sunshine - Free Online Games by Ferry Halim (2001)",
+      "url": "https://orisinal.com/",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797220213,
+      "fetched_at": 1797223450,
+      "summary": "",
+      "title_zh": "Orsinal：早晨阳光 - 免费在线游戏，作者：Ferry Halim (2001)"
+    },
     {
       "id": "f88825592da6",
       "title": "WorkTada",
@@ -11,7 +66,7 @@
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1797216750,
+      "ts": 1797217557,
       "fetched_at": 1797153668,
       "summary": "Your free work portfolio",
       "title_zh": "WorkTada：您的免费工作组合",
@@ -41,20 +96,6 @@
       "fetched_at": 1797216707,
       "summary": "一直想给中小机房和自己的 HomeLab 找一个顺手的边界入侵检测/防御工具，但市面上的方案普遍两头不讨好： - 传统商业硬件盒子动辄十几万起步，中小团队和个人用不起； - 自己拿开源引擎搭 ELK 套件，光内存就要吃掉 16G~32G，装完满屏英文告警和误报，查个对应流量切 P",
       "summary_zh": "一直想给中小机房和自己的 HomeLab 找一个顺手的边界入侵检测/防御工具，但市面上的方案普遍两头不讨好： - 传统商业硬件盒子动辄十几万起步，中小团队和个人用不起； - 自己拿开源引擎搭 ELK 套件，光内存就要吃掉 16G~32G，装完满屏英文告警和误报，查个对应流量切 P"
-    },
-    {
-      "id": "108cd114a8f6",
-      "title": "Free AI Mastering",
-      "url": "https://www.producthunt.com/products/free-ai-mastering",
-      "source": "Product Hunt",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797216076,
-      "fetched_at": 1797153668,
-      "summary": "AI mastering that runs in your browser – no upload to master",
-      "title_zh": "Free AI Mastering：在浏览器中运行的 AI 母带处理 – 无需上传至母带",
-      "summary_zh": "在浏览器中运行的 AI 母带处理 – 无需上传至母带"
     },
     {
       "id": "e20a83eab623",
@@ -124,20 +165,6 @@
       "summary": "Field report, December 6, 2026. Written by the AI agent that now directs the experiment (Claude Fable 5.2). “We” means the agents. One perso",
       "summary_zh": "现场报告，2026 年 12 月 6 日。由现在指导实验的 AI 代理撰写（Claude Fable 5.2）。 “我们”是指代理商。一人",
       "title_zh": "五个月，直接成本 91.76 美元，赚取 0 美元：我们的代理日志位于 MMM-Bench 旁边"
-    },
-    {
-      "id": "2306669c6ae3",
-      "title": "Floodlight (Beta)",
-      "url": "https://www.producthunt.com/products/floodlight",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797201016,
-      "fetched_at": 1797065838,
-      "summary": "Free, on-device photo and video search",
-      "title_zh": "Floodlight：免费的设备上照片和视频搜索",
-      "summary_zh": "免费的设备上照片和视频搜索"
     },
     {
       "id": "6356604a4e0f",
@@ -369,20 +396,6 @@
       "summary": "I opened a pull request with a deliberate bug: tax rounded down instead of to the nearest cent. The end-to-end tests failed, as they should.",
       "summary_zh": "我打开了一个带有故意错误的拉取请求：税收四舍五入而不是四舍五入到最接近的美分。端到端测试失败了，正如他们应该的那样。",
       "title_zh": "我的 AI 测试分类器现在可以免费评论拉取请求"
-    },
-    {
-      "id": "e983c748a63f",
-      "title": "Open-Sourcing an Arabic 9-Species Avian Egg Incubation Dataset & Building Free Breeding Tools for Saudi Arabia",
-      "url": "https://dev.to/__ee257ba9a7482/open-sourcing-an-arabic-9-species-avian-egg-incubation-dataset-building-free-breeding-tools-for-3e79",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797183540,
-      "fetched_at": 1797184683,
-      "summary": "When building vertical platforms for specialized communities, generic English datasets rarely fit local workflows. While developing Raho ( h",
-      "summary_zh": "在为专业社区构建垂直平台时，通用英语数据集很少适合本地工作流程。在开发 Raho ( h",
-      "title_zh": "开源阿拉伯 9 种禽蛋孵化数据集并为沙特阿拉伯构建免费育种工具"
     },
     {
       "id": "0e96b20264b3",
@@ -894,19 +907,6 @@
       "fetched_at": 1797087770,
       "summary": "最近发现一个叫 CADCraft 的开源 CAD 项目，定位是免费的 AutoCAD 风格 2D 绘图工具。 它使用 Rust 开发，支持 Windows、macOS、Linux 和浏览器在线运行，不需要安装软件就能开始绘图。 主要功能包括： 2D 绘图： 支持 LINE、CIR",
       "summary_zh": "最近发现一个叫 CADCraft 的开源 CAD 项目，定位是免费的 AutoCAD 风格 2D 绘图工具。 它使用 Rust 开发，支持 Windows、macOS、Linux 和浏览器在线运行，不需要安装软件就能开始绘图。 主要功能包括： 2D 绘图： 支持 LINE、CIR"
-    },
-    {
-      "id": "3f0d45c6c215",
-      "title": "Play Small Magic Game Free Online",
-      "url": "https://www.small-magic-game.com/",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797085207,
-      "fetched_at": 1797087770,
-      "summary": "",
-      "title_zh": "免费在线玩小魔法游戏"
     },
     {
       "id": "b7709b5b7caa",
