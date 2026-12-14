@@ -1,8 +1,144 @@
 {
-  "version": 103,
-  "updatedAt": "2026-12-14T14:52:27+08:00",
-  "fingerprint": "0400d06eca1cc496a7eb2df9bfe0e48716ec4f94b165d835098b0fc3032b4ef2",
+  "version": 104,
+  "updatedAt": "2026-12-14T17:32:47+08:00",
+  "fingerprint": "33ce07ad08b289837f3be3b03302208596b6e9732a8f18056ed22f58faaf675e",
   "items": [
+    {
+      "id": "9f8b7bd911a8",
+      "title": "Filament",
+      "url": "https://www.producthunt.com/products/filament-3",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797240187,
+      "fetched_at": 1797240702,
+      "summary": "The free group chat for friends and their agents",
+      "summary_zh": "朋友及其代理人的免费群聊",
+      "title_zh": "Filament：朋友及其代理人的免费群聊"
+    },
+    {
+      "id": "25da346d30b6",
+      "title": "Building a Zero-Tracking, Static Embeddable Calculator Widget for Blogs & Stores",
+      "url": "https://dev.to/akasha_ahmed/building-a-zero-tracking-static-embeddable-calculator-widget-for-blogs-stores-48cb",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797239982,
+      "fetched_at": 1797240702,
+      "summary": "Most free embeddable widgets on the web come with a catch: heavy JavaScript bundles, third-party analytics trackers, cookie banners, or forc",
+      "summary_zh": "网络上大多数免费的嵌入式小部件都带有一个陷阱：大量 JavaScript 捆绑包、第三方分析跟踪器、cookie 横幅或强制",
+      "title_zh": "为博客和商店构建零跟踪、静态可嵌入计算器小部件"
+    },
+    {
+      "id": "0c5e25d9b005",
+      "title": "A free AI code editor that runs on your own models",
+      "url": "https://github.com/AlexOfTheForest/glazecode",
+      "source": "Hacker News",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797239446,
+      "fetched_at": 1797240702,
+      "summary": "",
+      "title_zh": "在您自己的模型上运行的免费 AI 代码编辑器"
+    },
+    {
+      "id": "5c0674241534",
+      "title": "South Korea Gives Every Citizen a Free AI Agent: Certificates, Train Tickets and Benefits, on Weaker Domestic Models",
+      "url": "https://dev.to/paullovelace/south-korea-gives-every-citizen-a-free-ai-agent-certificates-train-tickets-and-benefits-on-mcj",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797237380,
+      "fetched_at": 1797240702,
+      "summary": "South Korea is about to do something no other country has tried at this scale: give every citizen a free AI agent, backed by the government,",
+      "summary_zh": "韩国即将做其他国家从未尝试过的事情：在政府的支持下，为每个公民提供免费的人工智能代理，",
+      "title_zh": "韩国为每位公民提供免费人工智能代理：针对较弱的国内模式提供证书、火车票和福利"
+    },
+    {
+      "id": "f93c7278c961",
+      "title": "South Korea to give all 51M citizens their own free homegrown AI agents tomorrow",
+      "url": "https://www.reuters.com/business/media-telecom/south-korea-launch-free-homegrown-ai-service-challenge-foreign-rivals-2026-12-14/",
+      "source": "Hacker News",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797237201,
+      "fetched_at": 1797240702,
+      "summary": "",
+      "title_zh": "韩国明天将为所有 5100 万公民提供免费的本土人工智能代理"
+    },
+    {
+      "id": "b2c29decfc51",
+      "title": "Zero-Hallucination Year-End Engineering Reviews with Claude Desktop: Evidence-Linked SKILL.md & Token Cost Breakdown",
+      "url": "https://dev.to/boqiangclaudeu/zero-hallucination-year-end-engineering-reviews-with-claude-desktop-evidence-linked-skillmd--2h5l",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797237149,
+      "fetched_at": 1797240702,
+      "summary": "Every December, engineers bookmark dozens of \"ultimate year-end review prompts\"—and still freeze in front of a blank doc. The real bottlenec",
+      "summary_zh": "每年 12 月，工程师们都会为数十个“最终年终回顾提示”添加书签，但仍然在空白文档面前僵住。真正的瓶颈",
+      "title_zh": "使用 Claude Desktop 进行零幻觉年终工程审查：证据相关的 SKILL.md 和代币成本细分"
+    },
+    {
+      "id": "2154a4f86584",
+      "title": "Show HN: Fast, paywall-free GTA 6 interactive map and daily street guesser",
+      "url": "https://gta6streets.com/",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797235506,
+      "fetched_at": 1797240702,
+      "summary": "",
+      "title_zh": "显示 HN：快速、免费的 GTA 6 互动地图和每日街头猜测器"
+    },
+    {
+      "id": "a0dcc70b2bd2",
+      "title": "Notion Just Killed the Free Plan Almost: The New 5k Block Limit",
+      "url": "https://olsnotion.com/blog/notion-just-killed-the-free-plan-(almost)-the-new-5-000-block-limit",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797235225,
+      "fetched_at": 1797240702,
+      "summary": "",
+      "title_zh": "概念几乎杀死了免费计划：新的 5k 块限制"
+    },
+    {
+      "id": "f88825592da6",
+      "title": "WorkTada",
+      "url": "https://www.producthunt.com/products/worktada",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797234288,
+      "fetched_at": 1797153668,
+      "summary": "Your free work portfolio",
+      "title_zh": "WorkTada：您的免费工作组合",
+      "summary_zh": "您的免费工作组合"
+    },
+    {
+      "id": "731fd811073b",
+      "title": "Host a Minecraft 26.4 Server at Home Without Port Forwarding",
+      "url": "https://dev.to/hoangtuvungcao/host-a-minecraft-264-server-at-home-without-port-forwarding-1ho3",
+      "source": "Dev.to",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797231069,
+      "fetched_at": 1797231034,
+      "summary": "Minecraft 26.4 \"Deep Freeze\" lands December 8, 2026, and your home server needs three things before you update: Java 25, a full backup (the",
+      "summary_zh": "Minecraft 26.4“Deep Freeze”将于 2026 年 12 月 8 日发布，您的家庭服务器在更新之前需要三件事：Java 25、完整备份（",
+      "title_zh": "在家里托管 Minecraft 26.4 服务器，无需端口转发"
+    },
     {
       "id": "108cd114a8f6",
       "title": "Free AI Mastering",
@@ -16,6 +152,76 @@
       "summary": "AI mastering that runs in your browser – no upload to master",
       "title_zh": "Free AI Mastering：在浏览器中运行的 AI 母带处理 – 无需上传至母带",
       "summary_zh": "在浏览器中运行的 AI 母带处理 – 无需上传至母带"
+    },
+    {
+      "id": "bd9e23268a6c",
+      "title": "Inkling 2 Mini Free: como executá-lo localmente",
+      "url": "https://dev.to/lucas_ferreira/inkling-2-mini-free-como-executa-lo-localmente-1hoe",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797230418,
+      "fetched_at": 1797231034,
+      "summary": "Resposta rápida: Você pode executar o Inkling 2 Mini gratuitamente na sua própria máquina porque o Thinking Machines Lab lançou os pesos sob",
+      "summary_zh": "快速回答：您可以在自己的机器上免费运行 Inkling 2 Mini，因为 Thinking Machines Lab 已将重担交给您",
+      "title_zh": "Inkling 2 Mini Free：如何在本地运行"
+    },
+    {
+      "id": "b30f8b8216d1",
+      "title": "Inkling 2 Mini Free: Cách chạy cục bộ",
+      "url": "https://dev.to/sebbasstian/inkling-2-mini-free-cach-chay-cuc-bo-dh2",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797230397,
+      "fetched_at": 1797231034,
+      "summary": "Trả lời nhanh: Bạn có thể chạy Inkling 2 Mini miễn phí trên máy của mình vì Thinking Machines Lab đã phát hành trọng số theo giấy phép Apach",
+      "summary_zh": "快速回答：您可以在您的计算机上免费运行 Inkling 2 Mini，因为 Thinking Machines Lab 已在 Apache 许可证下发布了权重",
+      "title_zh": "Inkling 2 Mini Free：如何在本地运行"
+    },
+    {
+      "id": "65f19efc6b0f",
+      "title": "Inkling 2 Mini Free: كيفية تشغيله محليًا",
+      "url": "https://dev.to/yusuf_khalidd/inkling-2-mini-free-kyfy-tshgylh-mhlyan-lik",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797230392,
+      "fetched_at": 1797231034,
+      "summary": "إجابة سريعة: يمكنك تشغيل Inkling 2 Mini مجانًا على جهازك لأن Thinking Machines Lab أصدرت الأوزان تحت ترخيص Apache 2.0. ثبّت llama.cpp وشغّل",
+      "summary_zh": "快速回答：您可以在您的计算机上免费运行 Inkling 2 Mini，因为 Thinking Machines Lab 已在 Apache 2.0 许可证下发布了权重。安装llama.cpp并运行",
+      "title_zh": "Inkling 2 Mini Free：如何在本地运行"
+    },
+    {
+      "id": "163ab81008ef",
+      "title": "Static vs Dynamic QR Codes in 2026: Why \"Free\" QR Trials Break After 14 Days",
+      "url": "https://dev.to/web_humans_ad54fa77b364fc/static-vs-dynamic-qr-codes-in-2026-why-free-qr-trials-break-after-14-days-49f1",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797230369,
+      "fetched_at": 1797231034,
+      "summary": "Every week, hundreds of cafés, event organizers, and small businesses print 500 table tents or flyers using a \"free QR code generator\" — onl",
+      "summary_zh": "每周，数百家咖啡馆、活动组织者和小型企业都会使用“免费二维码生成器”打印 500 个桌帐篷或传单 - 仅",
+      "title_zh": "2026 年静态 QR 码与动态 QR 码：为什么“免费”QR 试用在 14 天后就失败了"
+    },
+    {
+      "id": "615ba1d70a39",
+      "title": "Inkling 2 Mini Free lokal ausführen: So geht’s",
+      "url": "https://dev.to/emree_demir/inkling-2-mini-free-lokal-ausfuhren-so-gehts-1c3c",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797230357,
+      "fetched_at": 1797231034,
+      "summary": "Kurzantwort: Du kannst Inkling 2 Mini kostenlos auf deiner eigenen Maschine ausführen, weil Thinking Machines Lab die Gewichte unter Apache",
+      "summary_zh": "简短回答：您可以在自己的机器上免费运行 Inkling 2 Mini，因为 Thinking Machines Lab 支持 Apache 下的权重",
+      "title_zh": "在本地运行 Inkling 2 Mini Free：操作方法如下"
     },
     {
       "id": "a406133d0c24",
@@ -44,18 +250,18 @@
       "summary_zh": "# 做了一个免费的视频解析下载工具，支持抖音、小红书、红果短剧、微信视频号等多个平台 大家好，分享一下自己开发的视频解析下载工具 **EasyDown（无迹工具）**。 平时下载视频素材，经常需要在不同的解析网站之间切换，有些网站广告比较多，有些还需要安装软件，于是自己开发了一个"
     },
     {
-      "id": "f88825592da6",
-      "title": "WorkTada",
-      "url": "https://www.producthunt.com/products/worktada",
-      "source": "Product Hunt",
-      "category": "其他免费",
+      "id": "fd0e3772919b",
+      "title": "Orca IDE Review: 5 Things We Learned Running AI Coding Agents on a VPS",
+      "url": "https://dev.to/gkbuilds_ai/orca-ide-review-5-things-we-learned-running-ai-coding-agents-on-a-vps-3b4f",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
       "price": "免费",
       "expiry": "",
-      "ts": 1797227689,
-      "fetched_at": 1797153668,
-      "summary": "Your free work portfolio",
-      "title_zh": "WorkTada：您的免费工作组合",
-      "summary_zh": "您的免费工作组合"
+      "ts": 1797226200,
+      "fetched_at": 1797231034,
+      "summary": "Tested on a ServaRica VPS. Every number below is from our own test. TL;DR: Orca, the free and open-source agent IDE, ran five Claude Code ag",
+      "summary_zh": "在 ServaRica VPS 上进行了测试。下面的每个数字都来自我们自己的测试。 TL;DR：Orca，免费开源代理 IDE，运行了五个 Claude Code ag",
+      "title_zh": "Orca IDE 评论：我们在 VPS 上运行 AI 编码代理学到的 5 件事"
     },
     {
       "id": "0c2b40b4cec4",
@@ -69,6 +275,19 @@
       "fetched_at": 1797231034,
       "summary": "最近做了个免费的网页小游戏，叫 Block Puzzle Torture。玩法是把纸片方块塞进小棋盘，凑满一行或一列就消掉。最有意思的是，手里的块差一格塞不进去时，可以用剪刀剪掉一格。剪之前能预览，但剪刀次数有限，前面用顺手了，后面就开始后悔 😂 ![纸片方块消除玩法演示](ht",
       "summary_zh": "最近做了个免费的网页小游戏，叫 Block Puzzle Torture。玩法是把纸片方块塞进小棋盘，凑满一行或一列就消掉。最有意思的是，手里的块差一格塞不进去时，可以用剪刀剪掉一格。剪之前能预览，但剪刀次数有限，前面用顺手了，后面就开始后悔 😂 ![纸片方块消除玩法演示](ht"
+    },
+    {
+      "id": "0c26ac617413",
+      "title": "Show HN: BassLab Free Bass transcription with interactive fretboard visualizaton",
+      "url": "https://basslab.io/",
+      "source": "Hacker News",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797225422,
+      "fetched_at": 1797231034,
+      "summary": "",
+      "title_zh": "显示 HN：带有交互式指板可视化的 BassLab 免费低音转录"
     },
     {
       "id": "536a31f1f768",
@@ -160,8 +379,8 @@
       "ts": 1797213130,
       "fetched_at": 1797216707,
       "summary": "Hi LET, We are NiceNIC. The NiceNIC brand was established in 2006. Our current Hong Kong entity, NICENIC INTERNATIONAL GROUP CO., LIMITED, w",
-      "summary_zh": "嗨，让我们来吧，我们是 NiceNIC。 NiceNIC品牌成立于2006年。我们目前的香港实体NICENIC INTERNATIONAL GROUP CO., LIMITED，拥有",
-      "title_zh": "尼斯NIC | .COM 第一年 12.99 美元/续订 16.99 美元（VIP）| 0 美元存款 VIP 经销商匹配"
+      "title_zh": "尼斯NIC | .COM 第一年 12.99 美元/续订 16.99 美元（VIP）| 0 美元存款 VIP 经销商匹配",
+      "summary_zh": "嗨，让我们来吧，我们是 NiceNIC。 NiceNIC品牌成立于2006年。我们目前的香港实体NICENIC INTERNATIONAL GROUP CO., LIMITED，拥有"
     },
     {
       "id": "474ab102b3a7",
@@ -271,20 +490,6 @@
       "title_zh": "无分支代码中的分支"
     },
     {
-      "id": "fe467a7dd8c8",
-      "title": "I built TinyRTE, a free rich text editor for JavaScript and React",
-      "url": "https://dev.to/giridharans1729/i-built-tinyrte-a-free-rich-text-editor-for-javascript-and-react-b5p",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797195377,
-      "fetched_at": 1797197499,
-      "summary": "A comment box and a blog editor need very different toolbars. I built TinyRTE so I could use the same editor for both. Try the playground .",
-      "summary_zh": "评论框和博客编辑器需要非常不同的工具栏。我构建了 TinyRTE，这样我就可以对两者使用相同的编辑器。尝试游乐场。",
-      "title_zh": "我构建了 TinyRTE，一个用于 JavaScript 和 React 的免费富文本编辑器"
-    },
-    {
       "id": "7a173a5fe4ee",
       "title": "Point-and-click hacking is here: what free AI tools can and can't do",
       "url": "https://aiweekly.co/issues/point-and-click-hacking-is-here-what-free-ai-tools-can-and",
@@ -309,34 +514,6 @@
       "fetched_at": 1797197499,
       "summary": "免费刷muse10亿的电报bot机器人，第一个可以领取10亿账号https://t.me/Sheeridvf8_bot?start=ref6701937210https://t.me/sondevstorebot?start=ref_6701937210https://t.me/",
       "summary_zh": "免费刷muse10亿的电报bot机器人，第一个可以领取10亿账号"
-    },
-    {
-      "id": "34ea14a39137",
-      "title": "I Built a Zero-Cost, 5-Language Free Games, Udemy Coupons & AI Tools Tracker on Cloudflare Workers",
-      "url": "https://dev.to/sefa_doan_6601b9c2146889/i-built-a-zero-cost-5-language-free-games-udemy-coupons-ai-tools-tracker-on-cloudflare-workers-2h6g",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797194819,
-      "fetched_at": 1797197499,
-      "summary": "I wanted a lightweight, 24/7 tracker that automatically aggregates 100% free Steam/Epic Games giveaways, verified 100% off Udemy course coup",
-      "summary_zh": "我想要一个轻量级的 24/7 跟踪器，可以自动聚合 100% 免费的 Steam/Epic Games 赠品，经验证 100% 折扣 Udemy 当然妙招",
-      "title_zh": "我在 Cloudflare Workers 上构建了一个零成本、5 种语言的免费游戏、Udemy 优惠券和 AI 工具跟踪器"
-    },
-    {
-      "id": "4e2912ef4e5a",
-      "title": "Stop Paying for PC Security & Cleaners: 5 Best Free Windows Utilities in 2026",
-      "url": "https://dev.to/juliyankelly66/stop-paying-for-pc-security-cleaners-5-best-free-windows-utilities-in-2026-1506",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797189973,
-      "fetched_at": 1797193453,
-      "summary": "Paying recurring annual fees for CCleaner Pro, paid password managers, and heavy antivirus suites can easily cost over $150 every year—while",
-      "summary_zh": "每年为 CCleaner Pro、付费密码管理器和重型防病毒套件支付定期年费很容易超过 150 美元，而",
-      "title_zh": "停止为 PC 安全和清理程序付费：2026 年 5 款最佳免费 Windows 实用程序"
     },
     {
       "id": "70d4877bc428",
@@ -499,6 +676,20 @@
       "summary_zh": "免费 CSV 数据和文本提示提交到目录"
     },
     {
+      "id": "8ecd7eb79176",
+      "title": "NAT VPS - Spain -20 Ports + SSH | Port Mapping | 30+ Apps & 10 OS | $11/Year Giveaway - Dewlance",
+      "url": "https://lowendtalk.com/discussion/224988/nat-vps-spain-20-ports-ssh-port-mapping-30-apps-10-os-11-year-giveaway-dewlance",
+      "source": "LowEndTalk",
+      "category": "建站与域名",
+      "price": "$11",
+      "expiry": "",
+      "ts": 1797166028,
+      "fetched_at": 1797240702,
+      "summary": "Dewlance® is a trusted hosting company with 17 years of experience. We offer NAT VPS and Linux VPS. We provide ready-to-use Linux NAT VPS so",
+      "summary_zh": "Dewlance® 是一家值得信赖的托管公司，拥有 17 年的经验。我们提供 NAT VPS 和 Linux VPS。我们提供即用型 Linux NAT VPS，因此",
+      "title_zh": "NAT VPS - 西班牙-20 个端口 + SSH |端口映射 | 30 多个应用程序和 10 个操作系统 |每年 11 美元赠品 - Dewlance"
+    },
+    {
       "id": "b66f02e40be5",
       "title": "Show HN: Periodicium – an interactive periodic system with verifiable sources",
       "url": "https://periodicium.com/en/",
@@ -579,20 +770,6 @@
       "title_zh": "Zoozy – 一款免费的 Android 音乐播放器，支持离线播放"
     },
     {
-      "id": "4b8d2e78a121",
-      "title": "I made a free app to play my PC from my phone (VmaX)",
-      "url": "https://news.ycombinator.com/item?id=50874404",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797154878,
-      "fetched_at": 1797159194,
-      "summary": "I built VmaX to control and play my Windows PC from an Android phone, another PC or Linux. It connects directly when it can and uses a relay",
-      "title_zh": "我制作了一个免费应用程序，可以通过手机 (VmaX) 玩我的电脑",
-      "summary_zh": "我构建了 VmaX 来从 Android 手机、另一台 PC 或 Linux 控制和播放我的 Windows PC。它可以直接连接并使用继电器"
-    },
-    {
       "id": "a7dc9a310f45",
       "title": "超好看超好用的「免费」Jellyfin/Emby 播放器",
       "url": "https://www.v2ex.com/t/1264305",
@@ -604,19 +781,6 @@
       "fetched_at": 1797159194,
       "summary": "**软件名称** Jellume **一句简介** 一款颜值与实力兼具的免费 Jellyfin / Emby 第三方客户端，拥有液态玻璃设计、MPV 播放内核、弹幕、在线字幕搜索、AI 字幕翻译等功能。 **应用平台** Android、iOS、iPadOS、Android TV",
       "summary_zh": "**软件名称** Jellume **一句简介** 一款颜值与实力兼具的免费 Jellyfin / Emby 第三方客户端，拥有液态玻璃设计、MPV 播放内核、弹幕、在线字幕搜索、AI 字幕翻译等功能。 **应用平台** Android、iOS、iPadOS、Android TV"
-    },
-    {
-      "id": "681ae2158235",
-      "title": "Snapshot.news – free, unlimited news as one image for AI agents",
-      "url": "https://snapshot.news/",
-      "source": "Hacker News",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797149536,
-      "fetched_at": 1797153668,
-      "summary": "",
-      "title_zh": "Snapshot.news – 免费、无限的新闻作为人工智能代理的一张图片"
     },
     {
       "id": "4d82fcfe812d",
@@ -631,19 +795,6 @@
       "summary": "Add Mapricot to geocoding services list",
       "title_zh": "免费服务清单更新：将 Mapricot 添加到地理编码服务列表",
       "summary_zh": "将 Mapricot 添加到地理编码服务列表"
-    },
-    {
-      "id": "0aa9a8047f15",
-      "title": "Show HN: Agent Routines, a free library of 72 copy-paste AI agent routines",
-      "url": "https://agentroutines.si/r",
-      "source": "Hacker News",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797141944,
-      "fetched_at": 1797146942,
-      "summary": "",
-      "title_zh": "Show HN：代理例程，一个包含 72 个复制粘贴 AI 代理例程的免费库"
     },
     {
       "id": "f5ae04fb46da",
@@ -738,19 +889,6 @@
       "summary": "Add app.page to Design and UI section Added a new entry for app.page in the Design and UI section.",
       "title_zh": "免费服务清单更新：将 app.page 添加到设计和 UI 部分 在设计和 UI 部分添加了 ap",
       "summary_zh": "将 app.page 添加到设计和 UI 部分 在设计和 UI 部分添加了 app.page 的新条目。"
-    },
-    {
-      "id": "b2fd04d892d6",
-      "title": "A free 49-lesson investing course with practice trading",
-      "url": "https://learn-investing-free.netlify.app",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797109952,
-      "fetched_at": 1797112371,
-      "summary": "",
-      "title_zh": "包含 49 课时的免费投资课程和练习交易"
     },
     {
       "id": "576ac6ba3ff3",
@@ -890,19 +1028,6 @@
       "summary": "Comments",
       "summary_zh": "评论",
       "title_zh": "Apple Store 员工在未经同意的情况下为客户注册自动续订订阅试用"
-    },
-    {
-      "id": "15e416859002",
-      "title": "[开源自荐] NexusMail：macOS 和 iOS 原生邮箱客户端，邮件验证码自动复制、一键填入，支持 Apple 原生消息通道（APNs）",
-      "url": "https://www.v2ex.com/t/1264164",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797078848,
-      "fetched_at": 1797083946,
-      "summary": "大家好，自荐一下我做了几个月的 **NexusMail**，一款支持 iPhone、iPad 和 Mac 的原生邮箱客户端。目前正在 TestFlight 公测，免费、无广告。也给 Windows 和 Linux 用户准备了 Docker 自托管版本。 起因很简单：我平时用一个",
-      "summary_zh": "大家好，自荐一下我做了几个月的 **NexusMail**，一款支持 iPhone、iPad 和 Mac 的原生邮箱客户端。目前正在 TestFlight 公测，免费、无广告。也给 Windows 和 Linux 用户准备了 Docker 自托管版本。 起因很简单：我平时用一个"
     },
     {
       "id": "88a43c19211f",
@@ -1208,6 +1333,19 @@
       "summary_zh": "你好，让社区！ 👋 为了庆祝我们出现在 LowEndTalk，Infrawire 将赠送 1 个月的 10 倍 VPS 条目，以及您的位置"
     },
     {
+      "id": "306996847fec",
+      "title": "115 周年庆福利，免费领取几十 T 空间，我领了 60T",
+      "url": "https://www.v2ex.com/t/1263466",
+      "source": "V2EX",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "2027-02-20",
+      "ts": 1796833786,
+      "fetched_at": 1797240702,
+      "summary": "https://i.imgur.com/zhyCQ4n.png 14 年注册的了，领到了 60T 活动到元宵节 2027 年 02 月 20 日 结束。 领取链接：https://115.com/storage/endorse 看看你们能领到多少",
+      "summary_zh": "14 年注册的了，领到了 60T 活动到元宵节 2027 年 02 月 20 日 结束。 领取链接： 看看你们能领到多少"
+    },
+    {
       "id": "76bf4db25ab3",
       "title": "Intel Xeon E5 V3/V4 Dedicated Servers – Starting at $183/Month | Free Trial Available",
       "url": "https://lowendtalk.com/discussion/224776/intel-xeon-e5-v3-v4-dedicated-servers-starting-at-183-month-free-trial-available",
@@ -1248,126 +1386,22 @@
       "summary": "Hi, Running a quick test on IPYE.com with free ISP IPv6 proxies for up to a month (or until the test ends). Mainly doing this to stress-test",
       "title_zh": "免费 ISP IPv6 代理（测试/反馈）- IPYE.com",
       "summary_zh": "您好，使用免费 ISP IPv6 代理在 IPYE.com 上运行长达一个月的快速测试（或直到测试结束）。这样做主要是为了压力测试"
-    },
-    {
-      "id": "e747fae49b91",
-      "title": "[Tool] Built ebbr.dev — in-stock VPS catalog + free no-login MCP (Claude/Grok bot)",
-      "url": "https://lowendtalk.com/discussion/224665/tool-built-ebbr-dev-in-stock-vps-catalog-free-no-login-mcp-claude-grok-bot",
-      "source": "LowEndTalk",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796627752,
-      "fetched_at": 1796986849,
-      "summary": "Hey LET, Got tired of clicking through dozens of WHMCS order pages just to see which budget / Asia-optimized VPS plans are actually in stock",
-      "title_zh": "[工具] 构建 ebbr.dev — 库存 VPS 目录 + 免费免登录 MCP（Claude/Grok 机器人）",
-      "summary_zh": "嘿，让我们厌倦了点击数十个 WHMCS 订单页面只是为了查看哪些预算/亚洲优化的 VPS 计划实际上有库存"
     }
   ],
   "held": [
     {
-      "id": "731fd811073b",
-      "title": "Host a Minecraft 26.4 Server at Home Without Port Forwarding",
-      "url": "https://dev.to/hoangtuvungcao/host-a-minecraft-264-server-at-home-without-port-forwarding-1ho3",
-      "source": "Dev.to",
-      "category": "服务器与容器",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797231069,
-      "fetched_at": 1797231034,
-      "summary": "Minecraft 26.4 \"Deep Freeze\" lands December 8, 2026, and your home server needs three things before you update: Java 25, a full backup (the",
-      "zh_fail_at": 1797231034
-    },
-    {
-      "id": "bd9e23268a6c",
-      "title": "Inkling 2 Mini Free: como executá-lo localmente",
-      "url": "https://dev.to/lucas_ferreira/inkling-2-mini-free-como-executa-lo-localmente-1hoe",
-      "source": "Dev.to",
+      "id": "d3fd83f3802f",
+      "title": "Monid: Free Social API",
+      "url": "https://www.producthunt.com/products/monid",
+      "source": "Product Hunt",
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1797230418,
-      "fetched_at": 1797231034,
-      "summary": "Resposta rápida: Você pode executar o Inkling 2 Mini gratuitamente na sua própria máquina porque o Thinking Machines Lab lançou os pesos sob",
-      "zh_fail_at": 1797231034
-    },
-    {
-      "id": "b30f8b8216d1",
-      "title": "Inkling 2 Mini Free: Cách chạy cục bộ",
-      "url": "https://dev.to/sebbasstian/inkling-2-mini-free-cach-chay-cuc-bo-dh2",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797230397,
-      "fetched_at": 1797231034,
-      "summary": "Trả lời nhanh: Bạn có thể chạy Inkling 2 Mini miễn phí trên máy của mình vì Thinking Machines Lab đã phát hành trọng số theo giấy phép Apach",
-      "zh_fail_at": 1797231034
-    },
-    {
-      "id": "65f19efc6b0f",
-      "title": "Inkling 2 Mini Free: كيفية تشغيله محليًا",
-      "url": "https://dev.to/yusuf_khalidd/inkling-2-mini-free-kyfy-tshgylh-mhlyan-lik",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797230392,
-      "fetched_at": 1797231034,
-      "summary": "إجابة سريعة: يمكنك تشغيل Inkling 2 Mini مجانًا على جهازك لأن Thinking Machines Lab أصدرت الأوزان تحت ترخيص Apache 2.0. ثبّت llama.cpp وشغّل",
-      "zh_fail_at": 1797231034
-    },
-    {
-      "id": "163ab81008ef",
-      "title": "Static vs Dynamic QR Codes in 2026: Why \"Free\" QR Trials Break After 14 Days",
-      "url": "https://dev.to/web_humans_ad54fa77b364fc/static-vs-dynamic-qr-codes-in-2026-why-free-qr-trials-break-after-14-days-49f1",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797230369,
-      "fetched_at": 1797231034,
-      "summary": "Every week, hundreds of cafés, event organizers, and small businesses print 500 table tents or flyers using a \"free QR code generator\" — onl",
-      "zh_fail_at": 1797231034
-    },
-    {
-      "id": "615ba1d70a39",
-      "title": "Inkling 2 Mini Free lokal ausführen: So geht’s",
-      "url": "https://dev.to/emree_demir/inkling-2-mini-free-lokal-ausfuhren-so-gehts-1c3c",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797230357,
-      "fetched_at": 1797231034,
-      "summary": "Kurzantwort: Du kannst Inkling 2 Mini kostenlos auf deiner eigenen Maschine ausführen, weil Thinking Machines Lab die Gewichte unter Apache",
-      "zh_fail_at": 1797231034
-    },
-    {
-      "id": "fd0e3772919b",
-      "title": "Orca IDE Review: 5 Things We Learned Running AI Coding Agents on a VPS",
-      "url": "https://dev.to/gkbuilds_ai/orca-ide-review-5-things-we-learned-running-ai-coding-agents-on-a-vps-3b4f",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797226200,
-      "fetched_at": 1797231034,
-      "summary": "Tested on a ServaRica VPS. Every number below is from our own test. TL;DR: Orca, the free and open-source agent IDE, ran five Claude Code ag",
-      "zh_fail_at": 1797231034
-    },
-    {
-      "id": "0c26ac617413",
-      "title": "Show HN: BassLab Free Bass transcription with interactive fretboard visualizaton",
-      "url": "https://basslab.io/",
-      "source": "Hacker News",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797225422,
-      "fetched_at": 1797231034,
-      "summary": "",
-      "zh_fail_at": 1797231034
+      "ts": 1797240627,
+      "fetched_at": 1797240702,
+      "summary": "Scrape TikTok, YouTube, Reddit for free.",
+      "summary_zh": "免费抓取 TikTok、YouTube、Reddit。",
+      "title_zh": "Monid: Free Social API：免费抓取 TikTok、YouTube、Reddit。"
     }
   ]
 }
