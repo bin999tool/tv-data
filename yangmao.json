@@ -1,8 +1,130 @@
 {
-  "version": 105,
-  "updatedAt": "2026-12-14T19:35:57+08:00",
-  "fingerprint": "75195062fa552948cabd8e275bff91d6106f8d389d148bb0f0200c9147799025",
+  "version": 106,
+  "updatedAt": "2026-12-14T21:20:15+08:00",
+  "fingerprint": "0d6560b06b91bc38fac1c58b78095e7d0fe1c23456f493815c8020597d48562d",
   "items": [
+    {
+      "id": "9825c3863d17",
+      "title": "笑死我了，”挂“一个人，是个大佬",
+      "url": "https://www.nodeseek.com/post-1129543-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "",
+      "expiry": "",
+      "ts": 1797254011,
+      "fetched_at": 1797254362,
+      "summary": "没有恶意，引号的“挂”已经有技术大佬，能做到机器人混入社区，发帖，回复，私信，甚至交易等操作了，不知道是不是真的交易，还是说单纯主人的命令刷经验@xiaoqingwanga",
+      "summary_zh": "没有恶意，引号的“挂”已经有技术大佬，能做到机器人混入社区，发帖，回复，私信，甚至交易等操作了，不知道是不是真的交易，还是说单纯主人的命令刷经验@xiaoqingwanga"
+    },
+    {
+      "id": "60f740578444",
+      "title": "建了个 TG 频道投稿审核 bot，才发现 AI 的强大。",
+      "url": "https://www.v2ex.com/t/1264668",
+      "source": "V2EX",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797253846,
+      "fetched_at": 1797254362,
+      "summary": "原本就是代码小白，如今 AI 时代，各位都是大师了。 TG 频道投稿审核 bot，已开源 MIT：https://github.com/7685857/toolchecklab-bot 跑在 Cloudflare Workers + D1 免费额度，不用服务器、不用 Docker",
+      "summary_zh": "原本就是代码小白，如今 AI 时代，各位都是大师了。 TG 频道投稿审核 bot，已开源 MIT： 跑在 Cloudflare Workers + D1 免费额度，不用服务器、不用 Docker"
+    },
+    {
+      "id": "8cbda75db170",
+      "title": "OpenRouter alternative: the decision that is not about price",
+      "url": "https://dev.to/kuaiapi/openrouter-alternative-the-decision-that-is-not-about-price-n11",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797253645,
+      "fetched_at": 1797254362,
+      "summary": "Most searches for an \"OpenRouter alternative\" surface free or open-source options. That framing hides the decision that matters more: do you",
+      "summary_zh": "大多数人搜索“OpenRouter 替代品”表面免费或开源选项。这个框架隐藏了更重要的决定：你",
+      "title_zh": "OpenRouter 替代方案：与价格无关的决定"
+    },
+    {
+      "id": "f88825592da6",
+      "title": "WorkTada",
+      "url": "https://www.producthunt.com/products/worktada",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797253452,
+      "fetched_at": 1797153668,
+      "summary": "Your free work portfolio",
+      "title_zh": "WorkTada：您的免费工作组合",
+      "summary_zh": "您的免费工作组合"
+    },
+    {
+      "id": "9f8b7bd911a8",
+      "title": "Filament",
+      "url": "https://www.producthunt.com/products/filament-3",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797253225,
+      "fetched_at": 1797240702,
+      "summary": "The free group chat for friends and their agents",
+      "title_zh": "Filament：朋友及其代理人的免费群聊",
+      "summary_zh": "朋友及其代理人的免费群聊"
+    },
+    {
+      "id": "32b2c6018d41",
+      "title": "Find the encryption a quantum computer will break, and fix it. Free",
+      "url": "https://github.com/miteshpant/rewrap",
+      "source": "Hacker News",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797253219,
+      "fetched_at": 1797254362,
+      "summary": "",
+      "title_zh": "找到量子计算机将破解的加密并修复它。自由的"
+    },
+    {
+      "id": "6d36b91da667",
+      "title": "做了个在线 AI 改图文字 / 修 AI 生图错字的小工具，免登录每天免费试 2 次，欢迎拍砖",
+      "url": "https://www.v2ex.com/t/1264665",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797252745,
+      "fetched_at": 1797254362,
+      "summary": "最近在用 Midjourney / Flux 生图或者改一些旧海报、商品图时，经常遇到没有 PSD 源文件、或者 AI 把英文单词拼错/多打字母的问题，重新生图又会把原本满意的构图全毁了。 干脆自己做了个垂直小工具 Fix Text in Image： 首页（通用改图文字 / 替",
+      "summary_zh": "最近在用 Midjourney / Flux 生图或者改一些旧海报、商品图时，经常遇到没有 PSD 源文件、或者 AI 把英文单词拼错/多打字母的问题，重新生图又会把原本满意的构图全毁了。 干脆自己做了个垂直小工具 Fix Text in Image： 首页（通用改图文字 / 替"
+    },
+    {
+      "id": "108cd114a8f6",
+      "title": "Free AI Mastering",
+      "url": "https://www.producthunt.com/products/free-ai-mastering",
+      "source": "Product Hunt",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797250293,
+      "fetched_at": 1797153668,
+      "summary": "AI mastering that runs in your browser – no upload to master",
+      "title_zh": "Free AI Mastering：在浏览器中运行的 AI 母带处理 – 无需上传至母带",
+      "summary_zh": "在浏览器中运行的 AI 母带处理 – 无需上传至母带"
+    },
+    {
+      "id": "f8ebfd804abd",
+      "title": "Show HN: Gegen, free local match analysis for amateur football from one video",
+      "url": "https://github.com/fattymango/gegen",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797249191,
+      "fetched_at": 1797254362,
+      "summary": "Lots of amateur teams film with a Veo now, but the stats (heatmaps, passes, tracking) cost an extra 57 euros a month. So I made a free versi",
+      "summary_zh": "现在许多业余球队都使用 Veo 进行拍摄，但统计数据（热图、传球、跟踪）每月要额外花费 57 欧元。所以我做了一个免费版本",
+      "title_zh": "Show HN：Gegen，通过一个视频对业余足球进行免费本地比赛分析"
+    },
     {
       "id": "b1f76411367f",
       "title": "我想问问各位佬，如果一个机房ip，会经常跳cf验证吗",
@@ -15,20 +137,6 @@
       "fetched_at": 1797248082,
       "summary": "如果一个机房ip，比较绿，人机比例机器人多也没关系么",
       "summary_zh": "如果一个机房ip，比较绿，人机比例机器人多也没关系么"
-    },
-    {
-      "id": "9f8b7bd911a8",
-      "title": "Filament",
-      "url": "https://www.producthunt.com/products/filament-3",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797247913,
-      "fetched_at": 1797240702,
-      "summary": "The free group chat for friends and their agents",
-      "title_zh": "Filament：朋友及其代理人的免费群聊",
-      "summary_zh": "朋友及其代理人的免费群聊"
     },
     {
       "id": "dc8cb7e29d83",
@@ -68,20 +176,6 @@
       "fetched_at": 1797248082,
       "summary": "",
       "title_zh": "作为一名计算机科学学生，我创建了一本关于人工智能的免费数字书"
-    },
-    {
-      "id": "f88825592da6",
-      "title": "WorkTada",
-      "url": "https://www.producthunt.com/products/worktada",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797243507,
-      "fetched_at": 1797153668,
-      "summary": "Your free work portfolio",
-      "title_zh": "WorkTada：您的免费工作组合",
-      "summary_zh": "您的免费工作组合"
     },
     {
       "id": "b40910233b82",
@@ -219,20 +313,6 @@
       "summary_zh": "Minecraft 26.4“Deep Freeze”将于 2026 年 12 月 8 日发布，您的家庭服务器在更新之前需要三件事：Java 25、完整备份（"
     },
     {
-      "id": "108cd114a8f6",
-      "title": "Free AI Mastering",
-      "url": "https://www.producthunt.com/products/free-ai-mastering",
-      "source": "Product Hunt",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797230712,
-      "fetched_at": 1797153668,
-      "summary": "AI mastering that runs in your browser – no upload to master",
-      "title_zh": "Free AI Mastering：在浏览器中运行的 AI 母带处理 – 无需上传至母带",
-      "summary_zh": "在浏览器中运行的 AI 母带处理 – 无需上传至母带"
-    },
-    {
       "id": "bd9e23268a6c",
       "title": "Inkling 2 Mini Free: como executá-lo localmente",
       "url": "https://dev.to/lucas_ferreira/inkling-2-mini-free-como-executa-lo-localmente-1hoe",
@@ -353,8 +433,8 @@
       "ts": 1797225800,
       "fetched_at": 1797248082,
       "summary": "feat: add openfingerprint.com to APIs, Data, and ML",
-      "summary_zh": "壮举：将 openfingerprint.com 添加到 API、数据和 ML",
-      "title_zh": "免费服务清单更新：壮举：将 openfingerprint.com 添加到 API、数据和 ML"
+      "title_zh": "免费服务清单更新：壮举：将 openfingerprint.com 添加到 API、数据和 ML",
+      "summary_zh": "壮举：将 openfingerprint.com 添加到 API、数据和 ML"
     },
     {
       "id": "0c2b40b4cec4",
@@ -488,19 +568,6 @@
       "summary": "Quick Takeaway: In 2026, a production AI phone voice agent costs $0.07 to $0.31 per connected minute all-in—never just the headline $0.05 pl",
       "summary_zh": "要点：到 2026 年，生产型 AI 电话语音代理每连接分钟的总成本为 0.07 至 0.31 美元，而不仅仅是标题中的 0.05 美元",
       "title_zh": "AI 语音代理每分钟成本 (2026)：Vapi、Retell 和 OpenAI"
-    },
-    {
-      "id": "f9575316e19e",
-      "title": "没卡、没境外机器，我为什么盯上了 NatBox 的免费 NAT 小鸡",
-      "url": "https://dev.to/hzw1688/mei-qia-mei-jing-wai-ji-qi-wo-wei-shi-yao-cheng-shang-liao-natbox-de-mian-fei-nat-xiao-ji-9g5",
-      "source": "Dev.to",
-      "category": "服务器与容器",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797211112,
-      "fetched_at": 1797216707,
-      "summary": "本文是 NatBox 写作比赛参赛作品（ https://natbox.io/contest）。先说清楚：我还没有拿到 NatBox 的服务器，下面写的是我真实的注册和蹲名额经历，配置数字来自官网，没测过的我不会装测过。 我的处境 我在中国大陆，没有能付境外账单的信用卡，没有机场",
-      "summary_zh": "本文是 NatBox 写作比赛参赛作品（ NatBox 的服务器，下面写的是我真实的注册和蹲名额经历，配置数字来自官网，没测过的我不会装测过。 我的处境 我在中国大陆，没有能付境外账单的信用卡，没有机场"
     },
     {
       "id": "6356604a4e0f",
@@ -714,19 +781,6 @@
       "summary_zh": "龟壳撬开了，主区域是新加坡，已绑卡升级，如果在东京开机器（4核24G内）是否免费？问了几个AI，答案都不一样，有试过的兄弟吗？muse回答：不免费，不管是否绑卡升级，免费的CPU和内存额度只能用于主区域，其他区域都是付费的gemini回答：免费，免费的CPU和内存额度能用于所有区"
     },
     {
-      "id": "cc2e1241a596",
-      "title": "Show HN: Emuly, a free Android emulator that runs in your GitHub Codespace",
-      "url": "https://emuly.xyz",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797171342,
-      "fetched_at": 1797172824,
-      "summary": "",
-      "title_zh": "显示 HN：Emuly，一个在 GitHub Codespace 中运行的免费 Android 模拟器"
-    },
-    {
       "id": "12803262ac12",
       "title": "CentrixNodes | NEW $7/YR VPS! | $0.75/mo VPS | IPv4 from $15/yr | 30TB + FREE 5TB BW | 10Gbps Dedi",
       "url": "https://lowendtalk.com/discussion/224989/centrixnodes-new-7-yr-vps-0-75-mo-vps-ipv4-from-15-yr-30tb-free-5tb-bw-10gbps-dedi",
@@ -752,20 +806,6 @@
       "fetched_at": 1797172824,
       "summary": "大家好，最近把打磨了很久的独立项目 **Interview AiMate** 正式上线了： https://interviewaimate.com/zh?utm_source=v2ex&utm_medium=community&utm_campaign=v1_launch 起因是",
       "summary_zh": "大家好，最近把打磨了很久的独立项目 **Interview AiMate** 正式上线了： 起因是"
-    },
-    {
-      "id": "1ca13eb96d39",
-      "title": "Show HN: I let an AI agent submit site to startup directories",
-      "url": "https://atkachenko.com/tools/directories",
-      "source": "Hacker News",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797166459,
-      "fetched_at": 1797167896,
-      "summary": "Free CSV data and text prompt to submit to directories",
-      "title_zh": "Show HN：我让 AI 代理将站点提交到启动目录",
-      "summary_zh": "免费 CSV 数据和文本提示提交到目录"
     },
     {
       "id": "8ecd7eb79176",
@@ -1012,19 +1052,6 @@
       "summary_zh": "精心策划的 AI 列表，可利用 GPT-6.3 Astra 进行更智能的交易：37 种技能、109 个一键提示、1,100 多个 MCP 服务器和 1,050 多个免费工具。"
     },
     {
-      "id": "422d1e01a4b8",
-      "title": "分享一个开源的 AutoCAD 风格 CAD 工具，支持浏览器在线使用和 AI Agent 自动化",
-      "url": "https://www.v2ex.com/t/1264192",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797086374,
-      "fetched_at": 1797087770,
-      "summary": "最近发现一个叫 CADCraft 的开源 CAD 项目，定位是免费的 AutoCAD 风格 2D 绘图工具。 它使用 Rust 开发，支持 Windows、macOS、Linux 和浏览器在线运行，不需要安装软件就能开始绘图。 主要功能包括： 2D 绘图： 支持 LINE、CIR",
-      "summary_zh": "最近发现一个叫 CADCraft 的开源 CAD 项目，定位是免费的 AutoCAD 风格 2D 绘图工具。 它使用 Rust 开发，支持 Windows、macOS、Linux 和浏览器在线运行，不需要安装软件就能开始绘图。 主要功能包括： 2D 绘图： 支持 LINE、CIR"
-    },
-    {
       "id": "b7709b5b7caa",
       "title": "OrangeVPS | Promo VPS 12.12 | Double Transfer Data | 24% OFF | Claim Free Extra 2 Months!",
       "url": "https://lowendtalk.com/discussion/224951/orangevps-promo-vps-12-12-double-transfer-data-24-off-claim-free-extra-2-months",
@@ -1079,19 +1106,6 @@
       "summary": "Run Claude Code, Codex, Cline, and Cursor for $0 on free AI API tiers with automatic failover.",
       "title_zh": "Ngln01ennn/unbanned：在免费的 AI API 层上以 0 美元的价格运行 Claude Code、Codex、Cline 和 Cursor，并具有自动故障转移功能。",
       "summary_zh": "在免费的 AI API 层上以 0 美元的价格运行 Claude Code、Codex、Cline 和 Cursor，并具有自动故障转移功能。"
-    },
-    {
-      "id": "2481ca12de7b",
-      "title": "[Muse] 在飞书，qq和微信之间选择了手机短信 这样就可以给老年机用ai了？",
-      "url": "https://www.nodeseek.com/post-1124678-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797074582,
-      "fetched_at": 1797074916,
-      "summary": "无聊整了一个Muse接入手机短信我和朋友之间本身有亲情号我和我自己的卡之间也有所以发短信是免费的闲得无聊把我一直在用的短信转发器改了下给Muse了一个接口让muse可以收发短信他现在可以把我的邮件转发到手机短信短信作为手机上比较强的提醒方式可以更好的提醒到如果重要事情不回复的话还",
-      "summary_zh": "无聊整了一个Muse接入手机短信我和朋友之间本身有亲情号我和我自己的卡之间也有所以发短信是免费的闲得无聊把我一直在用的短信转发器改了下给Muse了一个接口让muse可以收发短信他现在可以把我的邮件转发到手机短信短信作为手机上比较强的提醒方式可以更好的提醒到如果重要事情不回复的话还"
     },
     {
       "id": "c5d8cfb44576",
@@ -1330,19 +1344,6 @@
       "summary_zh": "你好，让社区！ 👋 为了庆祝我们出现在 LowEndTalk，Infrawire 将赠送 1 个月的 10 倍 VPS 条目，以及您的位置"
     },
     {
-      "id": "306996847fec",
-      "title": "115 周年庆福利，免费领取几十 T 空间，我领了 60T",
-      "url": "https://www.v2ex.com/t/1263466",
-      "source": "V2EX",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "2027-02-20",
-      "ts": 1796833786,
-      "fetched_at": 1797240702,
-      "summary": "https://i.imgur.com/zhyCQ4n.png 14 年注册的了，领到了 60T 活动到元宵节 2027 年 02 月 20 日 结束。 领取链接：https://115.com/storage/endorse 看看你们能领到多少",
-      "summary_zh": "14 年注册的了，领到了 60T 活动到元宵节 2027 年 02 月 20 日 结束。 领取链接： 看看你们能领到多少"
-    },
-    {
       "id": "76bf4db25ab3",
       "title": "Intel Xeon E5 V3/V4 Dedicated Servers – Starting at $183/Month | Free Trial Available",
       "url": "https://lowendtalk.com/discussion/224776/intel-xeon-e5-v3-v4-dedicated-servers-starting-at-183-month-free-trial-available",
@@ -1394,7 +1395,7 @@
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1797247945,
+      "ts": 1797254369,
       "fetched_at": 1797240702,
       "summary": "Scrape TikTok, YouTube, Reddit for free.",
       "title_zh": "Monid: Free Social API：免费抓取 TikTok、YouTube、Reddit。",
