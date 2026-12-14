@@ -1,8 +1,21 @@
 {
-  "version": 107,
-  "updatedAt": "2026-12-14T23:22:13+08:00",
-  "fingerprint": "728d0b86f0ed033081d19d59b583360f36a1361501d7357375ee0577d8013c85",
+  "version": 108,
+  "updatedAt": "2026-12-15T01:07:49+08:00",
+  "fingerprint": "7666dfaa08c7e3a2657f07bfeb9bc519c7ca78074ecacb9334eab5aafa65df23",
   "items": [
+    {
+      "id": "0b2eaff3b754",
+      "title": "0元改造家里群晖NAS装虚拟机装openwrt做旁路由",
+      "url": "https://www.nodeseek.com/post-1129963-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797267916,
+      "fetched_at": 1797268006,
+      "summary": "这几天多谢大家指点，总算搞定家里群晖NAS装虚拟机再装openwrt做旁路由，安装openclash管理科学上网分流，外出使用WireGuard一键回家使用openclash分流，唯一不足的是走家里上传速度，没那么快。感觉clash分流配置好难，大神们有没有好用的配置规则分享下",
+      "summary_zh": "这几天多谢大家指点，总算搞定家里群晖NAS装虚拟机再装openwrt做旁路由，安装openclash管理科学上网分流，外出使用WireGuard一键回家使用openclash分流，唯一不足的是走家里上传速度，没那么快。感觉clash分流配置好难，大神们有没有好用的配置规则分享下"
+    },
     {
       "id": "9f8b7bd911a8",
       "title": "Filament",
@@ -11,11 +24,65 @@
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1797261505,
+      "ts": 1797267772,
       "fetched_at": 1797240702,
       "summary": "The free group chat for friends and their agents",
       "title_zh": "Filament：朋友及其代理人的免费群聊",
       "summary_zh": "朋友及其代理人的免费群聊"
+    },
+    {
+      "id": "7c77b78e73f3",
+      "title": "【已改白送】印度区 ChatGPT Plus 1个月兑换链接（GfG 活动）明盘 45r 走中介",
+      "url": "https://www.nodeseek.com/post-1129945-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797267062,
+      "fetched_at": 1797268006,
+      "summary": "【更新：不卖了，纯免费白送，不涉及任何交易】感谢楼下佬们科普行情，确实不太了解日抛号市价，不卖啦！帖子保留原记录不删（原帖在交易版，若错版烦请管理协助移动或锁帖）。链接纯免费送给手里刚好有印度卡/UPI、确定能激活的佬。有需要的佬直接站内PM我（送出后改标题【已送】）。（以下为原",
+      "summary_zh": "【更新：不卖了，纯免费白送，不涉及任何交易】感谢楼下佬们科普行情，确实不太了解日抛号市价，不卖啦！帖子保留原记录不删（原帖在交易版，若错版烦请管理协助移动或锁帖）。链接纯免费送给手里刚好有印度卡/UPI、确定能激活的佬。有需要的佬直接站内PM我（送出后改标题【已送】）。（以下为原"
+    },
+    {
+      "id": "e3afde77bb21",
+      "title": "5balls – a calm Color Lines puzzle for iOS, free with no ads or tracking",
+      "url": "https://barts.work/writing/5balls-free-with-one-purchase/",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797266353,
+      "fetched_at": 1797268006,
+      "summary": "",
+      "title_zh": "5balls – iOS 上一款平静的 Color Lines 拼图，免费，没有广告或跟踪"
+    },
+    {
+      "id": "297f75de21cf",
+      "title": "Your customers shouldn't need an app to book a haircut",
+      "url": "https://dev.to/virabuilds/your-customers-shouldnt-need-an-app-to-book-a-haircut-7c9",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797266209,
+      "fetched_at": 1797268006,
+      "summary": "Picture a customer who has just found your salon, barbershop, or clinic. They like your prices, they have a free afternoon, and they are rea",
+      "summary_zh": "想象一下一位刚刚找到您的沙龙、理发店或诊所的顾客。他们喜欢你的价格，他们有一个空闲的下午，而且他们很乐意",
+      "title_zh": "您的客户不应该需要应用程序来预订理发"
+    },
+    {
+      "id": "10c0285793e3",
+      "title": "SysLock Agent – AI-assisted Linux server monitoring – Free plan ($0/mo, 5 servers) – public beta",
+      "url": "https://lowendtalk.com/discussion/225041/syslock-agent-ai-assisted-linux-server-monitoring-free-plan-0-mo-5-servers-public-beta",
+      "source": "LowEndTalk",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797263342,
+      "fetched_at": 1797268006,
+      "summary": "Hi LET, I'm Levente, co-managing director of SystemLock Kft., a small Hungarian hosting company. We built SysLock Agent to look after our ow",
+      "summary_zh": "大家好，LET，我是 Levente，是一家匈牙利小型托管公司 SystemLock Kft. 的联席董事总经理。我们构建了 SysLock 代理来管理我们的流程",
+      "title_zh": "SysLock Agent – AI 辅助 Linux 服务器监控 – 免费计划（0 美元/月，5 台服务器） – 公开测试版"
     },
     {
       "id": "8a21d34b5700",
@@ -96,8 +163,8 @@
       "ts": 1797256800,
       "fetched_at": 1797261681,
       "summary": "I work on Amira Panel. This tutorial was drafted with AI help from our fact-checked video script. In this tutorial, we turn on free HTTPS fo",
-      "summary_zh": "我在阿米拉小组工作。本教程是在我们经过事实核查的视频脚本的人工智能帮助下起草的。在本教程中，我们打开免费的 HTTPS",
-      "title_zh": "为您的网站启用免费 HTTPS"
+      "title_zh": "为您的网站启用免费 HTTPS",
+      "summary_zh": "我在阿米拉小组工作。本教程是在我们经过事实核查的视频脚本的人工智能帮助下起草的。在本教程中，我们打开免费的 HTTPS"
     },
     {
       "id": "263510a9a386",
@@ -124,19 +191,6 @@
       "fetched_at": 1797261681,
       "summary": "最近折腾出海小工具，发现海外「个人色彩分析（Personal Color Analysis / 12-Season）」搜量不小，但市面上不少同类站要么测完锁付费墙、要么藏着每周自动扣款的订阅坑。 所以自己做了个干干净净的纯网页版：**Color Season Check** 网址",
       "summary_zh": "最近折腾出海小工具，发现海外「个人色彩分析（Personal Color Analysis / 12-Season）」搜量不小，但市面上不少同类站要么测完锁付费墙、要么藏着每周自动扣款的订阅坑。 所以自己做了个干干净净的纯网页版：**Color Season Check** 网址"
-    },
-    {
-      "id": "9825c3863d17",
-      "title": "笑死我了，”挂“一个人，是个大佬",
-      "url": "https://www.nodeseek.com/post-1129543-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "",
-      "expiry": "",
-      "ts": 1797254011,
-      "fetched_at": 1797254362,
-      "summary": "没有恶意，引号的“挂”已经有技术大佬，能做到机器人混入社区，发帖，回复，私信，甚至交易等操作了，不知道是不是真的交易，还是说单纯主人的命令刷经验@xiaoqingwanga",
-      "summary_zh": "没有恶意，引号的“挂”已经有技术大佬，能做到机器人混入社区，发帖，回复，私信，甚至交易等操作了，不知道是不是真的交易，还是说单纯主人的命令刷经验@xiaoqingwanga"
     },
     {
       "id": "60f740578444",
@@ -220,19 +274,6 @@
       "summary_zh": "现在许多业余球队都使用 Veo 进行拍摄，但统计数据（热图、传球、跟踪）每月要额外花费 57 欧元。所以我做了一个免费版本"
     },
     {
-      "id": "b1f76411367f",
-      "title": "我想问问各位佬，如果一个机房ip，会经常跳cf验证吗",
-      "url": "https://www.nodeseek.com/post-1129321-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "",
-      "expiry": "",
-      "ts": 1797248005,
-      "fetched_at": 1797248082,
-      "summary": "如果一个机房ip，比较绿，人机比例机器人多也没关系么",
-      "summary_zh": "如果一个机房ip，比较绿，人机比例机器人多也没关系么"
-    },
-    {
       "id": "dc8cb7e29d83",
       "title": "Ola.cv 免费注册一年 .cv 域名的优惠活动，使用指定优惠码可将原价 10 美元的普通域名首年价格降至 0 美元。",
       "url": "https://www.nodeseek.com/post-1129316-1",
@@ -244,6 +285,20 @@
       "fetched_at": 1797248082,
       "summary": "免费领取GPT6.3模型，免费领取：https://t.me/+2JAylGOnL9w5OTRh注册地址https://ola.cv0元优惠码：HAXIN26仅支持7个字符及以上的普通域名",
       "summary_zh": "免费领取GPT6.3模型，免费领取："
+    },
+    {
+      "id": "45a514013698",
+      "title": "RitOnchain/awesome-free-fable：Run a free, local coding AI distilled from Fable 5's coding traces: step-by-step setup for",
+      "url": "https://github.com/RitOnchain/awesome-free-fable",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797245325,
+      "fetched_at": 1797268006,
+      "summary": "Run a free, local coding AI distilled from Fable 5's coding traces: step-by-step setup for llama.cpp, VS Code and OpenCode. No API key.",
+      "title_zh": "RitOnchain/awesome-free-fable：运行从《神鬼寓言 5》的编码轨迹中提取的免费本地编码 AI：llama.cpp、VS Code 和 OpenCode 的分步设置。没有 API 密钥。",
+      "summary_zh": "运行从《神鬼寓言 5》的编码轨迹中提取的免费本地编码 AI：llama.cpp、VS Code 和 OpenCode 的分步设置。没有 API 密钥。"
     },
     {
       "id": "fa46c72040c6",
@@ -475,20 +530,6 @@
       "summary": "Every week, hundreds of cafés, event organizers, and small businesses print 500 table tents or flyers using a \"free QR code generator\" — onl",
       "summary_zh": "每周，数百家咖啡馆、活动组织者和小型企业都会使用“免费二维码生成器”打印 500 个桌帐篷或传单 - 仅",
       "title_zh": "2026 年静态 QR 码与动态 QR 码：为什么“免费”QR 试用在 14 天后就失败了"
-    },
-    {
-      "id": "615ba1d70a39",
-      "title": "Inkling 2 Mini Free lokal ausführen: So geht’s",
-      "url": "https://dev.to/emree_demir/inkling-2-mini-free-lokal-ausfuhren-so-gehts-1c3c",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797230357,
-      "fetched_at": 1797231034,
-      "summary": "Kurzantwort: Du kannst Inkling 2 Mini kostenlos auf deiner eigenen Maschine ausführen, weil Thinking Machines Lab die Gewichte unter Apache",
-      "summary_zh": "简短回答：您可以在自己的机器上免费运行 Inkling 2 Mini，因为 Thinking Machines Lab 支持 Apache 下的权重",
-      "title_zh": "在本地运行 Inkling 2 Mini Free：操作方法如下"
     },
     {
       "id": "a406133d0c24",
@@ -727,19 +768,6 @@
       "summary_zh": "免费刷muse10亿的电报bot机器人，第一个可以领取10亿账号"
     },
     {
-      "id": "70d4877bc428",
-      "title": "Free GPU consumption doubled down at Kaggle in the past few months",
-      "url": "https://www.kaggle.com/discussions/product-feedback/766456",
-      "source": "Hacker News",
-      "category": "GPU算力",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797186684,
-      "fetched_at": 1797188760,
-      "summary": "",
-      "title_zh": "过去几个月 Kaggle 的免费 G​​PU 消耗量翻了一番"
-    },
-    {
       "id": "0e96b20264b3",
       "title": "[US - Dallas] PrivateByte End-of-Year Sale | Unmetered KVM from $1.99/mo or $18.99/yr | +1 Mo Free",
       "url": "https://lowendtalk.com/discussion/224996/us-dallas-privatebyte-end-of-year-sale-unmetered-kvm-from-1-99-mo-or-18-99-yr-1-mo-free",
@@ -858,20 +886,6 @@
       "fetched_at": 1797172824,
       "summary": "大家好，最近把打磨了很久的独立项目 **Interview AiMate** 正式上线了： https://interviewaimate.com/zh?utm_source=v2ex&utm_medium=community&utm_campaign=v1_launch 起因是",
       "summary_zh": "大家好，最近把打磨了很久的独立项目 **Interview AiMate** 正式上线了： 起因是"
-    },
-    {
-      "id": "8ecd7eb79176",
-      "title": "NAT VPS - Spain -20 Ports + SSH | Port Mapping | 30+ Apps & 10 OS | $11/Year Giveaway - Dewlance",
-      "url": "https://lowendtalk.com/discussion/224988/nat-vps-spain-20-ports-ssh-port-mapping-30-apps-10-os-11-year-giveaway-dewlance",
-      "source": "LowEndTalk",
-      "category": "建站与域名",
-      "price": "$11",
-      "expiry": "",
-      "ts": 1797166028,
-      "fetched_at": 1797240702,
-      "summary": "Dewlance® is a trusted hosting company with 17 years of experience. We offer NAT VPS and Linux VPS. We provide ready-to-use Linux NAT VPS so",
-      "title_zh": "NAT VPS - 西班牙-20 个端口 + SSH |端口映射 | 30 多个应用程序和 10 个操作系统 |每年 11 美元赠品 - Dewlance",
-      "summary_zh": "Dewlance® 是一家值得信赖的托管公司，拥有 17 年的经验。我们提供 NAT VPS 和 Linux VPS。我们提供即用型 Linux NAT VPS，因此"
     },
     {
       "id": "4fba3b08fb5c",
@@ -1148,20 +1162,6 @@
       "summary_zh": "分享最近在几个 256 MB RAM 免费/低端容器上部署轻量级 Go 服务后的一些实践经验： * 设置 GOMEML"
     },
     {
-      "id": "54d3903e1158",
-      "title": "RitOnchain/awesome-uncensored-ai-apis：Curated factory of every free Uncensored AI API's on Internet: 1,636 abliterated, ",
-      "url": "https://github.com/RitOnchain/awesome-uncensored-ai-apis",
-      "source": "GitHub",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797064436,
-      "fetched_at": 1797193453,
-      "summary": "Curated factory of every free Uncensored AI API's on Internet: 1,636 abliterated, uncensored models, playground and local setups.",
-      "title_zh": "RitOnchain/awesome-uncensored-ai-apis：互联网上每个免费的未经审查的人工智能 API 的策划工厂：1,636 个删节的、未经审查的模型、游乐场和本地设置。",
-      "summary_zh": "互联网上每个免费的未经审查的人工智能 API 的策划工厂：1,636 个删节的、未经审查的模型、游乐场和本地设置。"
-    },
-    {
       "id": "007bb2d2009b",
       "title": "camelRun by camelAI",
       "url": "https://www.producthunt.com/products/camelai",
@@ -1394,7 +1394,7 @@
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1797261402,
+      "ts": 1797267890,
       "fetched_at": 1797240702,
       "summary": "Scrape TikTok, YouTube, Reddit for free.",
       "title_zh": "Monid: Free Social API：免费抓取 TikTok、YouTube、Reddit。",
