@@ -1,8 +1,90 @@
 {
-  "version": 114,
-  "updatedAt": "2026-12-15T08:56:45+08:00",
-  "fingerprint": "35387258e0eb1f88459917e8290e0df0e4e1efc4ebd00c2365b2286daa1f69c8",
+  "version": 115,
+  "updatedAt": "2026-12-15T10:39:13+08:00",
+  "fingerprint": "fad96491af51f825165f1664459125471f833765a17b82a4085515f86ed2b77a",
   "items": [
+    {
+      "id": "3413097c57b9",
+      "title": "Preventing False-Positive GPU Failovers and Phantom Charges on Large-Image Browser-to-Edge Uploads",
+      "url": "https://dev.to/szp2005/preventing-false-positive-gpu-failovers-and-phantom-charges-on-large-image-browser-to-edge-uploads-4mfb",
+      "source": "Dev.to",
+      "category": "GPU算力",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797301601,
+      "fetched_at": 1797302278,
+      "summary": "remove.ac is an independent dual-engine AI background removal platform pairing a free on-device WebAssembly browser studio (up to 50 images",
+      "summary_zh": "remove.ac 是一个独立的双引擎 AI 背景去除平台，与免费的设备上 WebAssembly 浏览器工作室配对（最多 50 张图像）",
+      "title_zh": "防止大图像浏览器到边缘上传的误报 GPU 故障转移和幻像收费"
+    },
+    {
+      "id": "9f8b7bd911a8",
+      "title": "Filament",
+      "url": "https://www.producthunt.com/products/filament-3",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797301569,
+      "fetched_at": 1797240702,
+      "summary": "The free group chat for friends and their agents",
+      "title_zh": "Filament：朋友及其代理人的免费群聊",
+      "summary_zh": "朋友及其代理人的免费群聊"
+    },
+    {
+      "id": "e60d7362cbb5",
+      "title": "Sakana Open-Sourced Its Coding Agent — and the Harness Beat Codex at $0.33 a Task",
+      "url": "https://dev.to/peng_zhou_502d2d972ff7418/sakana-open-sourced-its-coding-agent-and-the-harness-beat-codex-at-033-a-task-1a3m",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797301120,
+      "fetched_at": 1797302278,
+      "summary": "Most coding-agent launches ask you to judge a model. Sakana AI's December 15 release asks you to judge something else: the loop around the m",
+      "summary_zh": "大多数编码代理启动时都会要求您判断模型。 Sakana AI 12 月 15 日发布的版本要求你判断其他事情：围绕 m 的循环",
+      "title_zh": "Sakana 开源了其编码代理——Harness Beat Codex 每项任务 0.33 美元"
+    },
+    {
+      "id": "0e7dba13e4f0",
+      "title": "Paper 2 v1.1 ($0.00 on 8 GB Laptop): Breached in 9s via Enumeration Narrowing — 60-Rule Whitelist EREC-v2 & 24 Blind A/B",
+      "url": "https://dev.to/cangminghaizuzhi/paper-2-v11-000-on-8-gb-laptop-breached-in-9s-via-enumeration-narrowing-60-rule-whitelist-3l9e",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797300030,
+      "fetched_at": 1797302278,
+      "summary": "Full Paper Title: Anatomy of Micro-Failures & Whitelist Closed-Set External Recursive Error Compilation in Long-Horizon LLM Engineering: Rul",
+      "summary_zh": "论文全文标题：远景法学硕士工程中微故障和白名单闭集外部递归错误编译的剖析：Rul",
+      "title_zh": "Paper 2 v1.1（在 8 GB 笔记本电脑上为 0.00 美元）：通过枚举缩小在 9 秒内突破 - 60 规则白名单 EREC-v2 和 24 Blind A/B"
+    },
+    {
+      "id": "6e86ad3960f2",
+      "title": "Play Block Puzzle Torture Game Free Online",
+      "url": "https://www.blockpuzzletorturegame.net/",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797296528,
+      "fetched_at": 1797302278,
+      "summary": "",
+      "title_zh": "免费在线玩块拼图酷刑游戏"
+    },
+    {
+      "id": "eeb3bb8d537a",
+      "title": "Show HN: ChalkPair – a real-time meeting room in Phoenix LiveView, $0/month",
+      "url": "https://github.com/guihubie/chalkpair-liveview",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797296285,
+      "fetched_at": 1797302278,
+      "summary": "",
+      "title_zh": "Show HN：ChalkPair – Phoenix LiveView 中的实时会议室，0 美元/月"
+    },
     {
       "id": "8e95e79c1834",
       "title": "bero的套路",
@@ -31,20 +113,6 @@
       "title_zh": "第一周从 5,950 星的开源 Web 应用程序到 100 多名付费 iOS 用户：来自美国、澳大利亚和日本的真实漏斗经验教训"
     },
     {
-      "id": "9f8b7bd911a8",
-      "title": "Filament",
-      "url": "https://www.producthunt.com/products/filament-3",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797294156,
-      "fetched_at": 1797240702,
-      "summary": "The free group chat for friends and their agents",
-      "title_zh": "Filament：朋友及其代理人的免费群聊",
-      "summary_zh": "朋友及其代理人的免费群聊"
-    },
-    {
       "id": "bab83ecb73b9",
       "title": "Sub-Second Voice AI Agents in Vapi, Retell & LiveKit at 1,500 tok/s with $0.06/1M Prefix Caching",
       "url": "https://dev.to/luka_3f773b010e03a19a242a/sub-second-voice-ai-agents-in-vapi-retell-livekit-at-1500-toks-with-0061m-prefix-caching-1669",
@@ -71,6 +139,20 @@
       "summary": "Glazecode building a bakery site with qwen2.5-coder 7B on my own PC. The real run took about eight minutes; the GIF is sped up. I'm a studen",
       "summary_zh": "Glazecode 在我自己的 PC 上使用 qwen2.5-coder 7B 构建了一个面包店网站。真正的跑步大约需要八分钟； GIF 已加速。我是一名学生",
       "title_zh": "我为小型本地模型构建了一个免费的人工智能代码编辑器。这是我学到的。"
+    },
+    {
+      "id": "b3e2e463e3f2",
+      "title": "walidboulanouar/freefall：The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for mac",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797293015,
+      "fetched_at": 1797302278,
+      "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "title_zh": "walidboulanouar/freefall：OpenAI Skydive 的排名第一的开源替代品。说话，咔哒一声。适用于 macOS 的语音 + 屏幕代理，适用于任何型号。",
+      "summary_zh": "OpenAI Skydive 的排名第一的开源替代品。说话，咔哒一声。适用于 macOS 的语音 + 屏幕代理，适用于任何型号。"
     },
     {
       "id": "f88825592da6",
@@ -204,6 +286,20 @@
       "fetched_at": 1797278034,
       "summary": "",
       "title_zh": "小组讨论：Emacs、法学硕士和自由软件"
+    },
+    {
+      "id": "108cd114a8f6",
+      "title": "Free AI Mastering",
+      "url": "https://www.producthunt.com/products/free-ai-mastering",
+      "source": "Product Hunt",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797274147,
+      "fetched_at": 1797153668,
+      "summary": "AI mastering that runs in your browser – no upload to master",
+      "title_zh": "Free AI Mastering：在浏览器中运行的 AI 母带处理 – 无需上传至母带",
+      "summary_zh": "在浏览器中运行的 AI 母带处理 – 无需上传至母带"
     },
     {
       "id": "bdb81458ba15",
@@ -488,20 +584,6 @@
       "summary_zh": "最近在用 Midjourney / Flux 生图或者改一些旧海报、商品图时，经常遇到没有 PSD 源文件、或者 AI 把英文单词拼错/多打字母的问题，重新生图又会把原本满意的构图全毁了。 干脆自己做了个垂直小工具 Fix Text in Image： 首页（通用改图文字 / 替"
     },
     {
-      "id": "108cd114a8f6",
-      "title": "Free AI Mastering",
-      "url": "https://www.producthunt.com/products/free-ai-mastering",
-      "source": "Product Hunt",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797250293,
-      "fetched_at": 1797153668,
-      "summary": "AI mastering that runs in your browser – no upload to master",
-      "title_zh": "Free AI Mastering：在浏览器中运行的 AI 母带处理 – 无需上传至母带",
-      "summary_zh": "在浏览器中运行的 AI 母带处理 – 无需上传至母带"
-    },
-    {
       "id": "f8ebfd804abd",
       "title": "Show HN: Gegen, free local match analysis for amateur football from one video",
       "url": "https://github.com/fattymango/gegen",
@@ -543,19 +625,6 @@
       "summary_zh": "运行从《神鬼寓言 5》的编码轨迹中提取的免费本地编码 AI：llama.cpp、VS Code 和 OpenCode 的分步设置。没有 API 密钥。"
     },
     {
-      "id": "fa46c72040c6",
-      "title": "注册了 NatBox 免费账号，却没抢到免费试用：NAT VPS 到底适合谁",
-      "url": "https://dev.to/keaimiao/zhu-ce-liao-natbox-mian-fei-zhang-hao-que-mei-qiang-dao-mian-fei-shi-yong-nat-vps-dao-di-gua-he-shui-5bfg",
-      "source": "Dev.to",
-      "category": "服务器与容器",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797245060,
-      "fetched_at": 1797248082,
-      "summary": "Written for the natbox contest. 先把结论放在前面：我这次没有真正拿到 NatBox 的免费试用服务器，所以这篇文章不会假装测过它的 SSH、跑分或部署体验。我实际走完的是注册前的规则核查、注册表单检查，以及对免费试用和付费套餐的逐项确认。结果很典型",
-      "summary_zh": "Written for the natbox contest. 先把结论放在前面：我这次没有真正拿到 NatBox 的免费试用服务器，所以这篇文章不会假装测过它的 SSH、跑分或部署体验。我实际走完的是注册前的规则核查、注册表单检查，以及对免费试用和付费套餐的逐项确认。结果很典型"
-    },
-    {
       "id": "d74c1a36b73f",
       "title": "I created a free digital book about AI as a CS student",
       "url": "https://drive.google.com/file/d/1pTMgAidboBsEYg0g5BeQL5qBTyINB-kc/view?usp=sharing",
@@ -582,34 +651,6 @@
       "title_zh": "免费与付费 DMARC 监控：诚实的决策框架"
     },
     {
-      "id": "b45dc739e284",
-      "title": "We used the Jev model to pick the right word meaning: accuracy went from 30% to 95% at $0.00002 a word",
-      "url": "https://dev.to/jacob_gong/we-used-the-jev-model-to-pick-the-right-word-meaning-accuracy-went-from-30-to-95-at-000002-a-4jh7",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797241751,
-      "fetched_at": 1797248082,
-      "summary": "We're building LectuLibre , a web and Android app for reading original English books. One feature shows a short definition right above words",
-      "summary_zh": "我们正在构建 LectuLibre，这是一个用于阅读英文原著书籍的网络和 Android 应用程序。一项功能在单词上方显示简短的定义",
-      "title_zh": "我们使用 Jev 模型来选择正确的单词含义：准确率从 30% 上升到 95%，每个单词 0.00002 美元"
-    },
-    {
-      "id": "25da346d30b6",
-      "title": "Building a Zero-Tracking, Static Embeddable Calculator Widget for Blogs & Stores",
-      "url": "https://dev.to/akasha_ahmed/building-a-zero-tracking-static-embeddable-calculator-widget-for-blogs-stores-48cb",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797239982,
-      "fetched_at": 1797240702,
-      "summary": "Most free embeddable widgets on the web come with a catch: heavy JavaScript bundles, third-party analytics trackers, cookie banners, or forc",
-      "summary_zh": "网络上大多数免费的嵌入式小部件都带有一个陷阱：大量 JavaScript 捆绑包、第三方分析跟踪器、cookie 横幅或强制",
-      "title_zh": "为博客和商店构建零跟踪、静态可嵌入计算器小部件"
-    },
-    {
       "id": "0c5e25d9b005",
       "title": "A free AI code editor that runs on your own models",
       "url": "https://github.com/AlexOfTheForest/glazecode",
@@ -621,32 +662,6 @@
       "fetched_at": 1797240702,
       "summary": "",
       "title_zh": "在您自己的模型上运行的免费 AI 代码编辑器"
-    },
-    {
-      "id": "f93c7278c961",
-      "title": "South Korea to give all 51M citizens their own free homegrown AI agents tomorrow",
-      "url": "https://www.reuters.com/business/media-telecom/south-korea-launch-free-homegrown-ai-service-challenge-foreign-rivals-2026-12-14/",
-      "source": "Hacker News",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797237201,
-      "fetched_at": 1797240702,
-      "summary": "",
-      "title_zh": "韩国明天将为所有 5100 万公民提供免费的本土人工智能代理"
-    },
-    {
-      "id": "2154a4f86584",
-      "title": "Show HN: Fast, paywall-free GTA 6 interactive map and daily street guesser",
-      "url": "https://gta6streets.com/",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797235506,
-      "fetched_at": 1797240702,
-      "summary": "",
-      "title_zh": "显示 HN：快速、免费的 GTA 6 互动地图和每日街头猜测器"
     },
     {
       "id": "c0860f32be5c",
@@ -1231,20 +1246,6 @@
       "summary_zh": "awesome-free-ai-apis 的中文翻译版（原作者 @RitOnchain）"
     },
     {
-      "id": "df6da9e416f0",
-      "title": "LightningTruss/Uncensored-AI-Generation：AI tool for generating uncensored images and videos! Get For Free - https://top-",
-      "url": "https://github.com/LightningTruss/Uncensored-AI-Generation",
-      "source": "GitHub",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796984931,
-      "fetched_at": 1797019857,
-      "summary": "AI tool for generating uncensored images and videos! Get For Free - https://top-nsfw-ai.pages.dev/",
-      "title_zh": "LightningTruss/Uncensored-AI-Generation：用于生成未经审查的图像和视频的人工智能工具！免费获取 - https://top-nsfw-ai.pages.dev/",
-      "summary_zh": "用于生成未经审查的图像和视频的人工智能工具！免费获取 - https://top-nsfw-ai.pages.dev/"
-    },
-    {
       "id": "c5b642372236",
       "title": "Fencer Intel",
       "url": "https://www.producthunt.com/products/fencer-intel",
@@ -1394,7 +1395,7 @@
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1797295653,
+      "ts": 1797302331,
       "fetched_at": 1797240702,
       "summary": "Scrape TikTok, YouTube, Reddit for free.",
       "title_zh": "Monid: Free Social API：免费抓取 TikTok、YouTube、Reddit。",
