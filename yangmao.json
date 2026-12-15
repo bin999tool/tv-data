@@ -1,8 +1,117 @@
 {
-  "version": 120,
-  "updatedAt": "2026-12-15T19:40:04+08:00",
-  "fingerprint": "3166ed282cd89b439a46f76c130fa72c234dd3eec1a598724e0c43dd5f1c5349",
+  "version": 121,
+  "updatedAt": "2026-12-15T21:07:32+08:00",
+  "fingerprint": "8b92e194cb32c69473eb7fd7c6839ebb9cf81c68963489c4825895c54587aae5",
   "items": [
+    {
+      "id": "fd498e0b4d30",
+      "title": "免费送 3 个 DMIT LAX.AS3.Pro.TINY 账单，给 outlook 原邮",
+      "url": "https://www.nodeseek.com/post-1132188-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797339961,
+      "fetched_at": 1797339973,
+      "summary": ""
+    },
+    {
+      "id": "9f8b7bd911a8",
+      "title": "Filament",
+      "url": "https://www.producthunt.com/products/filament-3",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797339772,
+      "fetched_at": 1797240702,
+      "summary": "The free group chat for friends and their agents",
+      "title_zh": "Filament：朋友及其代理人的免费群聊",
+      "summary_zh": "朋友及其代理人的免费群聊"
+    },
+    {
+      "id": "17ca6e4e46ed",
+      "title": "AI agents: automating repetitive work to free up expertise",
+      "url": "https://dev.to/surmoncloud/ai-agents-automating-repetitive-work-to-free-up-expertise-491i",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797339600,
+      "fetched_at": 1797339973,
+      "summary": "Originally published in French on surmon.cloud . Specialized AI agents turn the execution of repetitive tasks into smooth, optimized process",
+      "summary_zh": "最初在 surmon.cloud 上以法语发布。专业的人工智能代理将重复任务的执行变成流畅、优化的流程",
+      "title_zh": "人工智能代理：自动化重复性工作以释放专业知识"
+    },
+    {
+      "id": "3b153d50c7bd",
+      "title": "Looking for affiliates for my new PostQuantum VPN service!",
+      "url": "https://lowendtalk.com/discussion/225075/looking-for-affiliates-for-my-new-postquantum-vpn-service",
+      "source": "LowEndTalk",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797339510,
+      "fetched_at": 1797339973,
+      "summary": "Hi LET, I've just launched PostQPN (PostQuantum Private Network) - https://postqpn.com: a free, open-source (MIT) VPN that people host thems",
+      "summary_zh": "大家好，让我们来看看，我刚刚推出了 PostQPN（PostQuantum 专用网络）——一个由人们托管的免费开源 (MIT) VPN",
+      "title_zh": "正在为我的新 PostQuantum VPN 服务寻找附属机构！"
+    },
+    {
+      "id": "19cabb02484b",
+      "title": "Tabbit",
+      "url": "https://www.producthunt.com/products/tabbit-3",
+      "source": "Product Hunt",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797338828,
+      "fetched_at": 1797328732,
+      "summary": "Free AI autocomplete for every app on your Mac",
+      "title_zh": "Tabbit：适用于 Mac 上每个应用程序的免费 AI 自动完成功能",
+      "summary_zh": "适用于 Mac 上每个应用程序的免费 AI 自动完成功能"
+    },
+    {
+      "id": "0291828bb365",
+      "title": "I Run My Personal AI Agent on an Old ThinkPad for $0. Here's the Whole Setup.",
+      "url": "https://dev.to/merlinwang/i-run-my-personal-ai-agent-on-an-old-thinkpad-for-0-heres-the-whole-setup-4mdc",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797338249,
+      "fetched_at": 1797339973,
+      "summary": "Most \"AI agent\" tutorials assume a Mac mini on your desk or a $20/month subscription for every tool. I wanted the opposite: an assistant tha",
+      "summary_zh": "大多数“AI 代理”教程都假设您的办公桌上有一台 Mac mini，或者每个工具的订阅费为每月 20 美元。我想要相反的：一个助理",
+      "title_zh": "我以 0 美元的价格在旧 ThinkPad 上运行我的个人 AI 代理。这是整个设置。"
+    },
+    {
+      "id": "00aae4024219",
+      "title": "[Release] CoreHostCP – Free open-source Linux control panel with 1-click update rollbacks & built-in",
+      "url": "https://lowendtalk.com/discussion/225072/release-corehostcp-free-open-source-linux-control-panel-with-1-click-update-rollbacks-built-in",
+      "source": "LowEndTalk",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797337731,
+      "fetched_at": 1797339973,
+      "summary": "Hi everyone, After a lot of building and testing on 12 different Linux systems, I want to share CoreHostCP — a free, open-source (GPL-3.0) h",
+      "summary_zh": "大家好，在 12 个不同的 Linux 系统上进行了大量的构建和测试之后，我想分享 CoreHostCP——一个免费的开源 (GPL-3.0) h",
+      "title_zh": "[发布] CoreHostCP – 免费开源 Linux 控制面板，具有一键更新回滚和内置功能"
+    },
+    {
+      "id": "eb4bdd7d432d",
+      "title": "做了个圣诞丑毛衣投票小游戏，没毛衣也能派一只戴墨镜的鹅参赛",
+      "url": "https://www.v2ex.com/t/1264987",
+      "source": "V2EX",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797337456,
+      "fetched_at": 1797339973,
+      "summary": "圣诞聚会玩丑毛衣比赛，如果有人在办公室，有人在家，还有人压根没买毛衣，怎么凑齐一局？ 我做了个英文网页小游戏 [Ugly Sweater Challenge](https://uglysweaterchallenge.com/)，手机浏览器就能玩，免费，不用注册。 我给没毛衣的人",
+      "summary_zh": "圣诞聚会玩丑毛衣比赛，如果有人在办公室，有人在家，还有人压根没买毛衣，怎么凑齐一局？ 我做了个英文网页小游戏 [Ugly Sweater Challenge]( 我给没毛衣的人"
+    },
     {
       "id": "8534daa6154e",
       "title": "Best LLM for Writing in 2026: ChatGPT vs Claude vs Gemini for Drafts, Edits and Long-Form",
@@ -16,20 +125,6 @@
       "summary": "As a freelance developer, a surprising share of my week is writing rather than code: client proposals, READMEs, docs and the posts on my blo",
       "summary_zh": "作为一名自由开发人员，令人惊讶的是，我一周的大部分时间都在写作而不是代码：客户提案、自述文件、文档和我博客上的帖子",
       "title_zh": "2026 年最佳写作法学硕士：ChatGPT、Claude 与 Gemini（草稿、编辑和长篇）"
-    },
-    {
-      "id": "19cabb02484b",
-      "title": "Tabbit",
-      "url": "https://www.producthunt.com/products/tabbit-3",
-      "source": "Product Hunt",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797334662,
-      "fetched_at": 1797328732,
-      "summary": "Free AI autocomplete for every app on your Mac",
-      "title_zh": "Tabbit：适用于 Mac 上每个应用程序的免费 AI 自动完成功能",
-      "summary_zh": "适用于 Mac 上每个应用程序的免费 AI 自动完成功能"
     },
     {
       "id": "1232681174fc",
@@ -57,20 +152,6 @@
       "fetched_at": 1797334750,
       "summary": "一款用药提醒+药箱管理的 APP 1.使用手册 https://mecare.scond.me/guide 2.为什么做这个 app https://mp.weixin.qq.com/s/FT6z2yxKKY9XCrdUfnV87A 3.免费 1 个月 Pro 会员，限时免费送",
       "summary_zh": "一款用药提醒+药箱管理的 APP 1.使用手册 2.为什么做这个 app 3.免费 1 个月 Pro 会员，限时免费送"
-    },
-    {
-      "id": "9f8b7bd911a8",
-      "title": "Filament",
-      "url": "https://www.producthunt.com/products/filament-3",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797333336,
-      "fetched_at": 1797240702,
-      "summary": "The free group chat for friends and their agents",
-      "title_zh": "Filament：朋友及其代理人的免费群聊",
-      "summary_zh": "朋友及其代理人的免费群聊"
     },
     {
       "id": "1a3f53a48b93",
@@ -449,34 +530,6 @@
       "summary_zh": "分享一个持续打磨中的免费原创网页游戏站 **星入幻境（XEROSH）**，所有游戏打开浏览器就能玩，电脑、平板和手机都可以，**免下载、免注册、无弹窗广告**，每次打开默认静音。 - 中文版： - English: https"
     },
     {
-      "id": "3413097c57b9",
-      "title": "Preventing False-Positive GPU Failovers and Phantom Charges on Large-Image Browser-to-Edge Uploads",
-      "url": "https://dev.to/szp2005/preventing-false-positive-gpu-failovers-and-phantom-charges-on-large-image-browser-to-edge-uploads-4mfb",
-      "source": "Dev.to",
-      "category": "GPU算力",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797301601,
-      "fetched_at": 1797302278,
-      "summary": "remove.ac is an independent dual-engine AI background removal platform pairing a free on-device WebAssembly browser studio (up to 50 images",
-      "summary_zh": "remove.ac 是一个独立的双引擎 AI 背景去除平台，与免费的设备上 WebAssembly 浏览器工作室配对（最多 50 张图像）",
-      "title_zh": "防止大图像浏览器到边缘上传的误报 GPU 故障转移和幻像收费"
-    },
-    {
-      "id": "e60d7362cbb5",
-      "title": "Sakana Open-Sourced Its Coding Agent — and the Harness Beat Codex at $0.33 a Task",
-      "url": "https://dev.to/peng_zhou_502d2d972ff7418/sakana-open-sourced-its-coding-agent-and-the-harness-beat-codex-at-033-a-task-1a3m",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797301120,
-      "fetched_at": 1797302278,
-      "summary": "Most coding-agent launches ask you to judge a model. Sakana AI's December 15 release asks you to judge something else: the loop around the m",
-      "summary_zh": "大多数编码代理启动时都会要求您判断模型。 Sakana AI 12 月 15 日发布的版本要求你判断其他事情：围绕 m 的循环",
-      "title_zh": "Sakana 开源了其编码代理——Harness Beat Codex 每项任务 0.33 美元"
-    },
-    {
       "id": "6e86ad3960f2",
       "title": "Play Block Puzzle Torture Game Free Online",
       "url": "https://www.blockpuzzletorturegame.net/",
@@ -556,6 +609,20 @@
       "summary": "Free Tools Landing Page: Node.js API client. A landing page for free image tools. FaceOnLive face recognition and liveness across platforms",
       "title_zh": "imgoing2killzyou/free-tools-js：免费工具登陆页面：Node.js API 客户端。免费图像工具的登陆页面。 FaceOnLive 人脸识别和跨平台活跃度",
       "summary_zh": "免费工具登陆页面：Node.js API 客户端。免费图像工具的登陆页面。 FaceOnLive 人脸识别和跨平台活跃度"
+    },
+    {
+      "id": "b3b740269afa",
+      "title": "38Muhammed/free-tools-server：Free Tools Landing Page. A landing page for free image tools. It embeds the face search wid",
+      "url": "https://github.com/38Muhammed/free-tools-server",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797291808,
+      "fetched_at": 1797339973,
+      "summary": "Free Tools Landing Page. A landing page for free image tools. It embeds the face search widget and ai and deepfake detector widget. FaceOnLi",
+      "title_zh": "38Muhammed/free-tools-server：免费工具登陆页面。免费图像工具的登陆页面。它嵌入了面部搜索小部件以及人工智能和深度伪造检测器小部件。脸在李",
+      "summary_zh": "免费工具登陆页面。免费图像工具的登陆页面。它嵌入了面部搜索小部件以及人工智能和深度伪造检测器小部件。脸在李"
     },
     {
       "id": "59bb11357e6f",
@@ -686,20 +753,6 @@
       "fetched_at": 1797268006,
       "summary": "这几天多谢大家指点，总算搞定家里群晖NAS装虚拟机再装openwrt做旁路由，安装openclash管理科学上网分流，外出使用WireGuard一键回家使用openclash分流，唯一不足的是走家里上传速度，没那么快。感觉clash分流配置好难，大神们有没有好用的配置规则分享下",
       "summary_zh": "这几天多谢大家指点，总算搞定家里群晖NAS装虚拟机再装openwrt做旁路由，安装openclash管理科学上网分流，外出使用WireGuard一键回家使用openclash分流，唯一不足的是走家里上传速度，没那么快。感觉clash分流配置好难，大神们有没有好用的配置规则分享下"
-    },
-    {
-      "id": "512535b863f5",
-      "title": "ST-Hosting | Frankfurt KVM | 8 GB RAM, 50 GB NVMe | €49/yr recurring excl. VAT | 10× 1-year giveaway",
-      "url": "https://lowendtalk.com/discussion/225045/st-hosting-frankfurt-kvm-8-gb-ram-50-gb-nvme-49-yr-recurring-excl-vat-10-1-year-giveaway",
-      "source": "LowEndTalk",
-      "category": "建站与域名",
-      "price": "",
-      "expiry": "",
-      "ts": 1797267707,
-      "fetched_at": 1797282531,
-      "summary": "Hi LowEndTalk, we’re releasing 100 KVM VPS at firstcolo in Frankfurt, Germany for €49/year excluding VAT, with the same base price at every",
-      "title_zh": "ST-Hosting | 法兰克福 KVM | 8 GB RAM、50 GB NVMe | €49/年（续订价），不含 增值税 | 10 个 1 年期免费赠送",
-      "summary_zh": "嗨，LowEndTalk，我们将在德国法兰克福的firstcolo推出100台KVM VPS，价格为49欧元/年（不含增值税），每个位置的基础价格均相同。"
     },
     {
       "id": "7c77b78e73f3",
@@ -874,19 +927,6 @@
       "summary_zh": "最近业余时间借助多 Agent 工作流做了两款免费小游戏，目前都没有加广告，发出来分享一下。 一、排水渠车神 用原生 Three.js 写的 3D 山道漂移，首屏资源 1.6MB（全量 6MB），三条山道，支持俯视和追尾视角切换。玩法上做了内轮贴进排水渠双倍集气和仪表台水杯晃动，"
     },
     {
-      "id": "16fc77c2cf7a",
-      "title": "做了一个免费的视频解析下载工具，支持抖音、小红书、红果短剧、微信视频号等多个平台",
-      "url": "https://www.v2ex.com/t/1264538",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797228935,
-      "fetched_at": 1797231034,
-      "summary": "# 做了一个免费的视频解析下载工具，支持抖音、小红书、红果短剧、微信视频号等多个平台 大家好，分享一下自己开发的视频解析下载工具 **EasyDown（无迹工具）**。 平时下载视频素材，经常需要在不同的解析网站之间切换，有些网站广告比较多，有些还需要安装软件，于是自己开发了一个",
-      "summary_zh": "# 做了一个免费的视频解析下载工具，支持抖音、小红书、红果短剧、微信视频号等多个平台 大家好，分享一下自己开发的视频解析下载工具 **EasyDown（无迹工具）**。 平时下载视频素材，经常需要在不同的解析网站之间切换，有些网站广告比较多，有些还需要安装软件，于是自己开发了一个"
-    },
-    {
       "id": "8aa2c0291695",
       "title": "免费服务清单更新：feat: add openfingerprint.com to APIs, Data, and ML",
       "url": "https://github.com/ripienaar/free-for-dev/commit/24023759d9097d8895a77a4e27d3fc19d568e113",
@@ -992,19 +1032,6 @@
       "summary": "Hi LET, We're wrapping up December with fresh Dallas, TX capacity and our End-of-Year KVM VPS lineup — instant automated provisioning, dedic",
       "title_zh": "[美国 - 达拉斯] PrivateByte 年终促销 |不限流量 KVM 低至 1.99 美元/月或 18.99 美元/年 | +1 莫免费",
       "summary_zh": "大家好，让我们来结束 12 月，我们将以德克萨斯州达拉斯市的新容量和我们的年终 KVM VPS 系列来结束 12 月 — 即时自动配置、专用"
-    },
-    {
-      "id": "ed38608af8d4",
-      "title": "实测 Dot 确实有每日限额",
-      "url": "https://www.nodeseek.com/post-1127612-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797180602,
-      "fetched_at": 1797180642,
-      "summary": "蹬了一下午和晚上，做玩具项目用免费的token还是很舒服的",
-      "summary_zh": "蹬了一下午和晚上，做玩具项目用免费的token还是很舒服的"
     },
     {
       "id": "49cfaee3a120",
@@ -1203,20 +1230,6 @@
       "title_zh": "Apple Store 员工在未经同意的情况下为客户注册自动续订订阅试用"
     },
     {
-      "id": "88a43c19211f",
-      "title": "Ngln01ennn/unbanned：Run Claude Code, Codex, Cline, and Cursor for $0 on free AI API tiers with automatic failover.",
-      "url": "https://github.com/Ngln01ennn/unbanned",
-      "source": "GitHub",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797076110,
-      "fetched_at": 1797116167,
-      "summary": "Run Claude Code, Codex, Cline, and Cursor for $0 on free AI API tiers with automatic failover.",
-      "title_zh": "Ngln01ennn/unbanned：在免费的 AI API 层上以 0 美元的价格运行 Claude Code、Codex、Cline 和 Cursor，并具有自动故障转移功能。",
-      "summary_zh": "在免费的 AI API 层上以 0 美元的价格运行 Claude Code、Codex、Cline 和 Cursor，并具有自动故障转移功能。"
-    },
-    {
       "id": "c5d8cfb44576",
       "title": "Tips for running Go services reliably on strict 256 MB RAM containers (OOM & DNS gotchas)",
       "url": "https://lowendtalk.com/discussion/224939/tips-for-running-go-services-reliably-on-strict-256-mb-ram-containers-oom-dns-gotchas",
@@ -1371,20 +1384,6 @@
       "summary_zh": "你好，让社区！ 👋 为了庆祝我们出现在 LowEndTalk，Infrawire 将赠送 1 个月的 10 倍 VPS 条目，以及您的位置"
     },
     {
-      "id": "76bf4db25ab3",
-      "title": "Intel Xeon E5 V3/V4 Dedicated Servers – Starting at $183/Month | Free Trial Available",
-      "url": "https://lowendtalk.com/discussion/224776/intel-xeon-e5-v3-v4-dedicated-servers-starting-at-183-month-free-trial-available",
-      "source": "LowEndTalk",
-      "category": "服务器与容器",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796812210,
-      "fetched_at": 1796818269,
-      "summary": "Hello LowEndTalk! Looking for a reliable dedicated server with powerful Intel Xeon processors, flexible RAM and high-speed SSD/NVMe storage?",
-      "title_zh": "Intel Xeon E5 V3/V4 专用服务器 – 起价 183 美元/月 |提供免费试用",
-      "summary_zh": "你好低端谈话！正在寻找配备强大 Intel Xeon 处理器、灵活 RAM 和高速 SSD/NVMe 存储的可靠专用服务器？"
-    },
-    {
       "id": "4d071f131b19",
       "title": "ange007/free-llm：A gateway that keeps coding agents running on free models, and the tools that decide which free model i",
       "url": "https://github.com/ange007/free-llm",
@@ -1408,7 +1407,7 @@
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1797328614,
+      "ts": 1797339102,
       "fetched_at": 1797240702,
       "summary": "Scrape TikTok, YouTube, Reddit for free.",
       "title_zh": "Monid: Free Social API：免费抓取 TikTok、YouTube、Reddit。",
