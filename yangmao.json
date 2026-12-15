@@ -1,8 +1,103 @@
 {
-  "version": 115,
-  "updatedAt": "2026-12-15T10:39:13+08:00",
-  "fingerprint": "fad96491af51f825165f1664459125471f833765a17b82a4085515f86ed2b77a",
+  "version": 116,
+  "updatedAt": "2026-12-15T12:15:17+08:00",
+  "fingerprint": "a85cc553ba5b12f758e63f45230d66523d64f9431d6edf33c7577cb0e2d820ca",
   "items": [
+    {
+      "id": "f235baa4cae5",
+      "title": "Expose Localhost to the Internet with One Command — A Free ngrok Alternative",
+      "url": "https://dev.to/hoangtuvungcao/expose-localhost-to-the-internet-with-one-command-a-free-ngrok-alternative-381i",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797308076,
+      "fetched_at": 1797308079,
+      "summary": "The \"send me a demo link\" problem You just finished a feature and your client asks: \"Send me a demo link so I can check it on my phone.\" But",
+      "summary_zh": "“向我发送演示链接”问题您刚刚完成一项功能，您的客户询问：“向我发送演示链接，以便我可以在手机上查看它。”但",
+      "title_zh": "使用一个命令将本地主机公开到 Internet — 一种免费的 ngrok 替代方案"
+    },
+    {
+      "id": "9f8b7bd911a8",
+      "title": "Filament",
+      "url": "https://www.producthunt.com/products/filament-3",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797307859,
+      "fetched_at": 1797240702,
+      "summary": "The free group chat for friends and their agents",
+      "title_zh": "Filament：朋友及其代理人的免费群聊",
+      "summary_zh": "朋友及其代理人的免费群聊"
+    },
+    {
+      "id": "8c72ffcc3edb",
+      "title": "Introducing The Lattice Way",
+      "url": "https://dev.to/gd-tech-guru/introducing-the-lattice-way-63c",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797306854,
+      "fetched_at": 1797308079,
+      "summary": "A free, open source capability framework for TypeScript apps that people and AI can both use. The Lattice Way is now open source under the A",
+      "summary_zh": "一个免费的开源功能框架，适用于人类和人工智能都可以使用的 TypeScript 应用程序。 Lattice Way 现已在 A 下开源",
+      "title_zh": "格子方式简介"
+    },
+    {
+      "id": "f88825592da6",
+      "title": "WorkTada",
+      "url": "https://www.producthunt.com/products/worktada",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797306717,
+      "fetched_at": 1797153668,
+      "summary": "Your free work portfolio",
+      "title_zh": "WorkTada：您的免费工作组合",
+      "summary_zh": "您的免费工作组合"
+    },
+    {
+      "id": "29d77570e453",
+      "title": "[开源免费]字幕求索：搜索和播放字幕的效率工具",
+      "url": "https://www.v2ex.com/t/1264792",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797306313,
+      "fetched_at": 1797308079,
+      "summary": "历时 7 个多月每天高强度开发打磨，macOS 原生（系统要求 13.0+，只支持 Apple Silicon）。 核心流程很简单：添加包含同名视频和字幕的文件夹并索引 - 搜索字幕 - 进入全部搜索结果的队列并观看。本地测试，几百个动漫字幕，搜索の，返回 78000 个结果，页",
+      "summary_zh": "历时 7 个多月每天高强度开发打磨，macOS 原生（系统要求 13.0+，只支持 Apple Silicon）。 核心流程很简单：添加包含同名视频和字幕的文件夹并索引 - 搜索字幕 - 进入全部搜索结果的队列并观看。本地测试，几百个动漫字幕，搜索の，返回 78000 个结果，页"
+    },
+    {
+      "id": "1697cd99a37e",
+      "title": "Deploying NixOS to Oracle Cloud Free Tier ARM Instances (2025)",
+      "url": "https://erikparawell.com/oracle-cloud-nixos.html",
+      "source": "Hacker News",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797305584,
+      "fetched_at": 1797308079,
+      "summary": "",
+      "title_zh": "将 NixOS 部署到 Oracle Cloud 免费层级 ARM 实例 (2025)"
+    },
+    {
+      "id": "b20ff230270b",
+      "title": "分享一个免费免登录的原创网页游戏站 XEROSH / 星入幻境（62 款自研游戏，含 3D、好友联机与排行榜）",
+      "url": "https://www.v2ex.com/t/1264775",
+      "source": "V2EX",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797304240,
+      "fetched_at": 1797308079,
+      "summary": "分享一个持续打磨中的免费原创网页游戏站 **星入幻境（XEROSH）**，所有游戏打开浏览器就能玩，电脑、平板和手机都可以，**免下载、免注册、无弹窗广告**，每次打开默认静音。 - 中文版：https://www.xrhshui.com/zh/ - English: https",
+      "summary_zh": "分享一个持续打磨中的免费原创网页游戏站 **星入幻境（XEROSH）**，所有游戏打开浏览器就能玩，电脑、平板和手机都可以，**免下载、免注册、无弹窗广告**，每次打开默认静音。 - 中文版： - English: https"
+    },
     {
       "id": "3413097c57b9",
       "title": "Preventing False-Positive GPU Failovers and Phantom Charges on Large-Image Browser-to-Edge Uploads",
@@ -16,20 +111,6 @@
       "summary": "remove.ac is an independent dual-engine AI background removal platform pairing a free on-device WebAssembly browser studio (up to 50 images",
       "summary_zh": "remove.ac 是一个独立的双引擎 AI 背景去除平台，与免费的设备上 WebAssembly 浏览器工作室配对（最多 50 张图像）",
       "title_zh": "防止大图像浏览器到边缘上传的误报 GPU 故障转移和幻像收费"
-    },
-    {
-      "id": "9f8b7bd911a8",
-      "title": "Filament",
-      "url": "https://www.producthunt.com/products/filament-3",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797301569,
-      "fetched_at": 1797240702,
-      "summary": "The free group chat for friends and their agents",
-      "title_zh": "Filament：朋友及其代理人的免费群聊",
-      "summary_zh": "朋友及其代理人的免费群聊"
     },
     {
       "id": "e60d7362cbb5",
@@ -56,8 +137,8 @@
       "ts": 1797300030,
       "fetched_at": 1797302278,
       "summary": "Full Paper Title: Anatomy of Micro-Failures & Whitelist Closed-Set External Recursive Error Compilation in Long-Horizon LLM Engineering: Rul",
-      "summary_zh": "论文全文标题：远景法学硕士工程中微故障和白名单闭集外部递归错误编译的剖析：Rul",
-      "title_zh": "Paper 2 v1.1（在 8 GB 笔记本电脑上为 0.00 美元）：通过枚举缩小在 9 秒内突破 - 60 规则白名单 EREC-v2 和 24 Blind A/B"
+      "title_zh": "Paper 2 v1.1（在 8 GB 笔记本电脑上为 0.00 美元）：通过枚举缩小在 9 秒内突破 - 60 规则白名单 EREC-v2 和 24 Blind A/B",
+      "summary_zh": "论文全文标题：远景法学硕士工程中微故障和白名单闭集外部递归错误编译的剖析：Rul"
     },
     {
       "id": "6e86ad3960f2",
@@ -153,20 +234,6 @@
       "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
       "title_zh": "walidboulanouar/freefall：OpenAI Skydive 的排名第一的开源替代品。说话，咔哒一声。适用于 macOS 的语音 + 屏幕代理，适用于任何型号。",
       "summary_zh": "OpenAI Skydive 的排名第一的开源替代品。说话，咔哒一声。适用于 macOS 的语音 + 屏幕代理，适用于任何型号。"
-    },
-    {
-      "id": "f88825592da6",
-      "title": "WorkTada",
-      "url": "https://www.producthunt.com/products/worktada",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797292207,
-      "fetched_at": 1797153668,
-      "summary": "Your free work portfolio",
-      "title_zh": "WorkTada：您的免费工作组合",
-      "summary_zh": "您的免费工作组合"
     },
     {
       "id": "59bb11357e6f",
@@ -491,20 +558,6 @@
       "title_zh": "本周人工智能领域：OpenAI 对企业的销售额比计划低 42%。免费使用。"
     },
     {
-      "id": "77cd0739c576",
-      "title": "Turn on free HTTPS for your site",
-      "url": "https://dev.to/amirapanel/turn-on-free-https-for-your-site-49hm",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797256800,
-      "fetched_at": 1797261681,
-      "summary": "I work on Amira Panel. This tutorial was drafted with AI help from our fact-checked video script. In this tutorial, we turn on free HTTPS fo",
-      "title_zh": "为您的网站启用免费 HTTPS",
-      "summary_zh": "我在阿米拉小组工作。本教程是在我们经过事实核查的视频脚本的人工智能帮助下起草的。在本教程中，我们打开免费的 HTTPS"
-    },
-    {
       "id": "263510a9a386",
       "title": "一句话，让你的 Agent 直接调用 Nano Banana 3 生图！",
       "url": "https://www.v2ex.com/t/1264677",
@@ -542,20 +595,6 @@
       "fetched_at": 1797254362,
       "summary": "原本就是代码小白，如今 AI 时代，各位都是大师了。 TG 频道投稿审核 bot，已开源 MIT：https://github.com/7685857/toolchecklab-bot 跑在 Cloudflare Workers + D1 免费额度，不用服务器、不用 Docker",
       "summary_zh": "原本就是代码小白，如今 AI 时代，各位都是大师了。 TG 频道投稿审核 bot，已开源 MIT： 跑在 Cloudflare Workers + D1 免费额度，不用服务器、不用 Docker"
-    },
-    {
-      "id": "8cbda75db170",
-      "title": "OpenRouter alternative: the decision that is not about price",
-      "url": "https://dev.to/kuaiapi/openrouter-alternative-the-decision-that-is-not-about-price-n11",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797253645,
-      "fetched_at": 1797254362,
-      "summary": "Most searches for an \"OpenRouter alternative\" surface free or open-source options. That framing hides the decision that matters more: do you",
-      "summary_zh": "大多数人搜索“OpenRouter 替代品”表面免费或开源选项。这个框架隐藏了更重要的决定：你",
-      "title_zh": "OpenRouter 替代方案：与价格无关的决定"
     },
     {
       "id": "32b2c6018d41",
@@ -649,19 +688,6 @@
       "fetched_at": 1797248082,
       "summary": "",
       "title_zh": "免费与付费 DMARC 监控：诚实的决策框架"
-    },
-    {
-      "id": "0c5e25d9b005",
-      "title": "A free AI code editor that runs on your own models",
-      "url": "https://github.com/AlexOfTheForest/glazecode",
-      "source": "Hacker News",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797239446,
-      "fetched_at": 1797240702,
-      "summary": "",
-      "title_zh": "在您自己的模型上运行的免费 AI 代码编辑器"
     },
     {
       "id": "c0860f32be5c",
@@ -956,19 +982,6 @@
       "summary_zh": "Centrix 节点 |新的 7 美元/年 VPS！ | VPS 0.75 美元/月 | IPv4 起 15 美元/年 | 30TB + 免费 5TB 带宽 | 10Gbps Dedis 0.75 美元 VPS！！！你好 LowEndTalk，我们已经体验过了"
     },
     {
-      "id": "3339837c913b",
-      "title": "做了一个面向程序员面试与外企求职的实时桌面 AI 搭档 Interview AiMate（同时免费开放了 2808 道双语 LeetCode 模式库 + 20 个 MCP 接口）",
-      "url": "https://www.v2ex.com/t/1264352",
-      "source": "V2EX",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797169699,
-      "fetched_at": 1797172824,
-      "summary": "大家好，最近把打磨了很久的独立项目 **Interview AiMate** 正式上线了： https://interviewaimate.com/zh?utm_source=v2ex&utm_medium=community&utm_campaign=v1_launch 起因是",
-      "summary_zh": "大家好，最近把打磨了很久的独立项目 **Interview AiMate** 正式上线了： 起因是"
-    },
-    {
       "id": "4fba3b08fb5c",
       "title": "魔搭免费GPU跑开源9B大模型，服务都起来了，浏览器打不开聊天页面，求大佬指路",
       "url": "https://www.nodeseek.com/post-1126852-1",
@@ -980,19 +993,6 @@
       "fetched_at": 1797163165,
       "summary": "新人请教，我在魔搭免费GPU实例里跑一个开源9BGGUF模型，现在卡在最后一步。已经完成的：模型文件下载和校验成功，llama.cpp编译成功。llama-server已经启动，实例里面访问8080端口，健康检查返回正常。OpenWebUI聊天页面已经装好，实例里面访问3000端",
       "summary_zh": "新人请教，我在魔搭免费GPU实例里跑一个开源9BGGUF模型，现在卡在最后一步。已经完成的：模型文件下载和校验成功，llama.cpp编译成功。llama-server已经启动，实例里面访问8080端口，健康检查返回正常。OpenWebUI聊天页面已经装好，实例里面访问3000端"
-    },
-    {
-      "id": "a7dc9a310f45",
-      "title": "超好看超好用的「免费」Jellyfin/Emby 播放器",
-      "url": "https://www.v2ex.com/t/1264305",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797154124,
-      "fetched_at": 1797159194,
-      "summary": "**软件名称** Jellume **一句简介** 一款颜值与实力兼具的免费 Jellyfin / Emby 第三方客户端，拥有液态玻璃设计、MPV 播放内核、弹幕、在线字幕搜索、AI 字幕翻译等功能。 **应用平台** Android、iOS、iPadOS、Android TV",
-      "summary_zh": "**软件名称** Jellume **一句简介** 一款颜值与实力兼具的免费 Jellyfin / Emby 第三方客户端，拥有液态玻璃设计、MPV 播放内核、弹幕、在线字幕搜索、AI 字幕翻译等功能。 **应用平台** Android、iOS、iPadOS、Android TV"
     },
     {
       "id": "4d82fcfe812d",
@@ -1395,7 +1395,7 @@
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1797302331,
+      "ts": 1797307888,
       "fetched_at": 1797240702,
       "summary": "Scrape TikTok, YouTube, Reddit for free.",
       "title_zh": "Monid: Free Social API：免费抓取 TikTok、YouTube、Reddit。",
