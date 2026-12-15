@@ -1,8 +1,35 @@
 {
-  "version": 113,
-  "updatedAt": "2026-12-15T07:42:00+08:00",
-  "fingerprint": "bfe4b5e11dbf373381ac4b07e9b93918db5e5be0f3bb74ad9fb2bf41cbd04fe8",
+  "version": 114,
+  "updatedAt": "2026-12-15T08:56:45+08:00",
+  "fingerprint": "35387258e0eb1f88459917e8290e0df0e4e1efc4ebd00c2365b2286daa1f69c8",
   "items": [
+    {
+      "id": "8e95e79c1834",
+      "title": "bero的套路",
+      "url": "https://www.nodeseek.com/post-1130153-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797296023,
+      "fetched_at": 1797296135,
+      "summary": "先让你打折续费，甚至免费赠送时间。到期时间变长后，再让你花更多的钱付费升级。圣诞再打折续费，元旦再让你付费升级。最终目的是让你升级到最高套餐，续费3-5年，套牢。",
+      "summary_zh": "先让你打折续费，甚至免费赠送时间。到期时间变长后，再让你花更多的钱付费升级。圣诞再打折续费，元旦再让你付费升级。最终目的是让你升级到最高套餐，续费3-5年，套牢。"
+    },
+    {
+      "id": "d1f644a0736f",
+      "title": "From a 5,950-Star Open-Source Web App to 100+ Paid iOS Users in Week 1: Real Funnel Lessons from US, Australia & Japan",
+      "url": "https://dev.to/ciguang_app/from-a-5950-star-open-source-web-app-to-100-paid-ios-users-in-week-1-real-funnel-lessons-from-3hf6",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797295937,
+      "fetched_at": 1797296135,
+      "summary": "One week ago I shipped a native iOS companion ( Ciguang / Word Atlas ) for my free open-source illustrated IELTS vocabulary web app ( github",
+      "summary_zh": "一周前，我为我的免费开源插图雅思词汇网络应用程序（github）发布了一个原生 iOS 伴侣（Ciguang / Word Atlas）",
+      "title_zh": "第一周从 5,950 星的开源 Web 应用程序到 100 多名付费 iOS 用户：来自美国、澳大利亚和日本的真实漏斗经验教训"
+    },
     {
       "id": "9f8b7bd911a8",
       "title": "Filament",
@@ -11,11 +38,66 @@
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1797290789,
+      "ts": 1797294156,
       "fetched_at": 1797240702,
       "summary": "The free group chat for friends and their agents",
       "title_zh": "Filament：朋友及其代理人的免费群聊",
       "summary_zh": "朋友及其代理人的免费群聊"
+    },
+    {
+      "id": "bab83ecb73b9",
+      "title": "Sub-Second Voice AI Agents in Vapi, Retell & LiveKit at 1,500 tok/s with $0.06/1M Prefix Caching",
+      "url": "https://dev.to/luka_3f773b010e03a19a242a/sub-second-voice-ai-agents-in-vapi-retell-livekit-at-1500-toks-with-0061m-prefix-caching-1669",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797293899,
+      "fetched_at": 1797296135,
+      "summary": "In production voice agents (Vapi, Retell AI, LiveKit Agents, Pipecat), turn-taking latency is almost entirely LLM TTFT + generation time . O",
+      "summary_zh": "在生产语音代理（Vapi、Retell AI、LiveKit Agents、Pipecat）中，轮流延迟几乎完全是 LLM TTFT + 生成时间。氧",
+      "title_zh": "Vapi、Retell 和 LiveKit 中的亚秒级语音 AI 代理速度为 1,500 tok/s，前缀缓存为 0.06 美元/100 万美元"
+    },
+    {
+      "id": "8d69e2438ca1",
+      "title": "I built a free AI code editor for small local models. Here's what I learned.",
+      "url": "https://dev.to/alexoftheforest/i-built-a-free-ai-code-editor-for-small-local-models-heres-what-i-learned-4ake",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797293186,
+      "fetched_at": 1797296135,
+      "summary": "Glazecode building a bakery site with qwen2.5-coder 7B on my own PC. The real run took about eight minutes; the GIF is sped up. I'm a studen",
+      "summary_zh": "Glazecode 在我自己的 PC 上使用 qwen2.5-coder 7B 构建了一个面包店网站。真正的跑步大约需要八分钟； GIF 已加速。我是一名学生",
+      "title_zh": "我为小型本地模型构建了一个免费的人工智能代码编辑器。这是我学到的。"
+    },
+    {
+      "id": "f88825592da6",
+      "title": "WorkTada",
+      "url": "https://www.producthunt.com/products/worktada",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797292207,
+      "fetched_at": 1797153668,
+      "summary": "Your free work portfolio",
+      "title_zh": "WorkTada：您的免费工作组合",
+      "summary_zh": "您的免费工作组合"
+    },
+    {
+      "id": "59bb11357e6f",
+      "title": "用 Rust + Tauri 写了个免费文字转语音工具，5MB，支持 Markdown 洗正文和点击跳播",
+      "url": "https://www.v2ex.com/t/1264710",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797291743,
+      "fetched_at": 1797296135,
+      "summary": "写了个免费开源的文字转语音桌面端 Text to Voice Studio（MIT），Tauri 2.0 + 纯 Rust，macOS 安装包 5MB 左右，也打了 Windows、Linux 和 Android 的包。 平时用 edge-tts 给文章和视频配音，要装 Pyth",
+      "summary_zh": "写了个免费开源的文字转语音桌面端 Text to Voice Studio（MIT），Tauri 2.0 + 纯 Rust，macOS 安装包 5MB 左右，也打了 Windows、Linux 和 Android 的包。 平时用 edge-tts 给文章和视频配音，要装 Pyth"
     },
     {
       "id": "cedf18354ab7",
@@ -96,20 +178,6 @@
       "fetched_at": 1797286747,
       "summary": "",
       "title_zh": "免费面试问题和评分标准生成器，无需注册"
-    },
-    {
-      "id": "f88825592da6",
-      "title": "WorkTada",
-      "url": "https://www.producthunt.com/products/worktada",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797279231,
-      "fetched_at": 1797153668,
-      "summary": "Your free work portfolio",
-      "title_zh": "WorkTada：您的免费工作组合",
-      "summary_zh": "您的免费工作组合"
     },
     {
       "id": "b8c87ab105b5",
@@ -555,20 +623,6 @@
       "title_zh": "在您自己的模型上运行的免费 AI 代码编辑器"
     },
     {
-      "id": "5c0674241534",
-      "title": "South Korea Gives Every Citizen a Free AI Agent: Certificates, Train Tickets and Benefits, on Weaker Domestic Models",
-      "url": "https://dev.to/paullovelace/south-korea-gives-every-citizen-a-free-ai-agent-certificates-train-tickets-and-benefits-on-mcj",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797237380,
-      "fetched_at": 1797240702,
-      "summary": "South Korea is about to do something no other country has tried at this scale: give every citizen a free AI agent, backed by the government,",
-      "summary_zh": "韩国即将做其他国家从未尝试过的事情：在政府的支持下，为每个公民提供免费的人工智能代理，",
-      "title_zh": "韩国为每位公民提供免费人工智能代理：针对较弱的国内模式提供证书、火车票和福利"
-    },
-    {
       "id": "f93c7278c961",
       "title": "South Korea to give all 51M citizens their own free homegrown AI agents tomorrow",
       "url": "https://www.reuters.com/business/media-telecom/south-korea-launch-free-homegrown-ai-service-challenge-foreign-rivals-2026-12-14/",
@@ -582,20 +636,6 @@
       "title_zh": "韩国明天将为所有 5100 万公民提供免费的本土人工智能代理"
     },
     {
-      "id": "b2c29decfc51",
-      "title": "Zero-Hallucination Year-End Engineering Reviews with Claude Desktop: Evidence-Linked SKILL.md & Token Cost Breakdown",
-      "url": "https://dev.to/boqiangclaudeu/zero-hallucination-year-end-engineering-reviews-with-claude-desktop-evidence-linked-skillmd--2h5l",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797237149,
-      "fetched_at": 1797240702,
-      "summary": "Every December, engineers bookmark dozens of \"ultimate year-end review prompts\"—and still freeze in front of a blank doc. The real bottlenec",
-      "summary_zh": "每年 12 月，工程师们都会为数十个“最终年终回顾提示”添加书签，但仍然在空白文档面前僵住。真正的瓶颈",
-      "title_zh": "使用 Claude Desktop 进行零幻觉年终工程审查：证据相关的 SKILL.md 和代币成本细分"
-    },
-    {
       "id": "2154a4f86584",
       "title": "Show HN: Fast, paywall-free GTA 6 interactive map and daily street guesser",
       "url": "https://gta6streets.com/",
@@ -607,20 +647,6 @@
       "fetched_at": 1797240702,
       "summary": "",
       "title_zh": "显示 HN：快速、免费的 GTA 6 互动地图和每日街头猜测器"
-    },
-    {
-      "id": "731fd811073b",
-      "title": "Host a Minecraft 26.4 Server at Home Without Port Forwarding",
-      "url": "https://dev.to/hoangtuvungcao/host-a-minecraft-264-server-at-home-without-port-forwarding-1ho3",
-      "source": "Dev.to",
-      "category": "服务器与容器",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797231069,
-      "fetched_at": 1797231034,
-      "summary": "Minecraft 26.4 \"Deep Freeze\" lands December 8, 2026, and your home server needs three things before you update: Java 25, a full backup (the",
-      "title_zh": "在家里托管 Minecraft 26.4 服务器，无需端口转发",
-      "summary_zh": "Minecraft 26.4“Deep Freeze”将于 2026 年 12 月 8 日发布，您的家庭服务器在更新之前需要三件事：Java 25、完整备份（"
     },
     {
       "id": "c0860f32be5c",
@@ -941,19 +967,6 @@
       "summary_zh": "新人请教，我在魔搭免费GPU实例里跑一个开源9BGGUF模型，现在卡在最后一步。已经完成的：模型文件下载和校验成功，llama.cpp编译成功。llama-server已经启动，实例里面访问8080端口，健康检查返回正常。OpenWebUI聊天页面已经装好，实例里面访问3000端"
     },
     {
-      "id": "9edc74dc07b8",
-      "title": "突然发现为为什么国内小机的带宽如此吝啬了，和 B 站不给高码率一样，和 YouTube 免费给 4K 相反",
-      "url": "https://www.nodeseek.com/post-1126721-1",
-      "source": "NodeSeek",
-      "category": "服务器与容器",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797158974,
-      "fetched_at": 1797159194,
-      "summary": "海外十几刀一年的小机动辄给1G口子几T流量，国内标准云主机6M以上直接达到80块/M/月。这两年虽然出了200M峰值的轻量，但真持续拉满上行一样会被后台限速说白了还是两边的网络格局不一样。国外互联网大厂和本地宽带商是分开的，机房之间靠大厂、运营商免费对等互联，甚至谷歌直接把You",
-      "summary_zh": "海外十几刀一年的小机动辄给1G口子几T流量，国内标准云主机6M以上直接达到80块/M/月。这两年虽然出了200M峰值的轻量，但真持续拉满上行一样会被后台限速说白了还是两边的网络格局不一样。国外互联网大厂和本地宽带商是分开的，机房之间靠大厂、运营商免费对等互联，甚至谷歌直接把You"
-    },
-    {
       "id": "a7dc9a310f45",
       "title": "超好看超好用的「免费」Jellyfin/Emby 播放器",
       "url": "https://www.v2ex.com/t/1264305",
@@ -979,19 +992,6 @@
       "summary": "Add Mapricot to geocoding services list",
       "title_zh": "免费服务清单更新：将 Mapricot 添加到地理编码服务列表",
       "summary_zh": "将 Mapricot 添加到地理编码服务列表"
-    },
-    {
-      "id": "f5ae04fb46da",
-      "title": "Valve 取消 2 月 Steam 新品节后，我花 10 天亲测全球 20 个游戏平台，整理了 68 篇免费开放发行知识库（附 AI Agent 提示词）",
-      "url": "https://www.v2ex.com/t/1264276",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797141271,
-      "fetched_at": 1797146942,
-      "summary": "本来我们自研的游戏卡着 2027 年春节档准备冲 2 月 Steam 新品节，结果 Valve 突然把 2 月新品节取消了，排期直接被打乱。 现在 AI 让做游戏快了很多，Steam 一周能涌上去上千款新游，单押一个平台确实走不通。过去 10 天我拿自己的游戏，把国内 8 个和海",
-      "summary_zh": "本来我们自研的游戏卡着 2027 年春节档准备冲 2 月 Steam 新品节，结果 Valve 突然把 2 月新品节取消了，排期直接被打乱。 现在 AI 让做游戏快了很多，Steam 一周能涌上去上千款新游，单押一个平台确实走不通。过去 10 天我拿自己的游戏，把国内 8 个和海"
     },
     {
       "id": "906bf797be7a",
@@ -1394,7 +1394,7 @@
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1797291530,
+      "ts": 1797295653,
       "fetched_at": 1797240702,
       "summary": "Scrape TikTok, YouTube, Reddit for free.",
       "title_zh": "Monid: Free Social API：免费抓取 TikTok、YouTube、Reddit。",
