@@ -1,8 +1,103 @@
 {
-  "version": 123,
-  "updatedAt": "2026-12-16T00:34:33+08:00",
-  "fingerprint": "da6cf8b535fb74979a93597dcd9fe1cea0d8f3a47ac4c1ae05b54343fdc6ba25",
+  "version": 124,
+  "updatedAt": "2026-12-16T02:03:10+08:00",
+  "fingerprint": "c8e989025787ead3f4cd60ae824139a5833f0e3de5d8c24574fb141f98654a78",
   "items": [
+    {
+      "id": "c44d24da5c13",
+      "title": "The Minute-7 Math That Separates L4 From L6 in AI System Design Interviews",
+      "url": "https://dev.to/juanimarchese/the-minute-7-math-that-separates-l4-from-l6-in-ai-system-design-interviews-359m",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797356649,
+      "fetched_at": 1797357614,
+      "summary": "System design interviews split in half over the last two years. Candidates who breeze through a URL shortener freeze when asked to size int8",
+      "summary_zh": "过去两年，系统设计面试分成了两半。当被要求调整 int8 的大小时，轻松通过 URL 缩短程序的候选人会冻结",
+      "title_zh": "AI 系统设计面试中区分 L4 和 L6 的 7 分钟数学"
+    },
+    {
+      "id": "dee36d3bac39",
+      "title": "泰山计划,自有万钧之力",
+      "url": "https://www.nodeseek.com/post-1132769-1",
+      "source": "NodeSeek",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797356273,
+      "fetched_at": 1797357614,
+      "summary": "0.02x不降智,免费Fast93%-97%缓存https://ai.vpsnat.com/taishan-plan",
+      "summary_zh": "0.02x不降智,免费Fast93%-97%缓存"
+    },
+    {
+      "id": "65f82e7cd6da",
+      "title": "Free AI Video Editor for Mac, Linux and Windows: MiniVidCut",
+      "url": "https://minividcut.vercel.app/blog/minividcut-macos-linux/",
+      "source": "Hacker News",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797355675,
+      "fetched_at": 1797357614,
+      "summary": "",
+      "title_zh": "适用于 Mac、Linux 和 Windows 的免费 AI 视频编辑器：MiniVidCut"
+    },
+    {
+      "id": "19cabb02484b",
+      "title": "Tabbit",
+      "url": "https://www.producthunt.com/products/tabbit-3",
+      "source": "Product Hunt",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797355438,
+      "fetched_at": 1797328732,
+      "summary": "Free AI autocomplete for every app on your Mac",
+      "title_zh": "Tabbit：适用于 Mac 上每个应用程序的免费 AI 自动完成功能",
+      "summary_zh": "适用于 Mac 上每个应用程序的免费 AI 自动完成功能"
+    },
+    {
+      "id": "54c49d9e7c69",
+      "title": "Filament",
+      "url": "https://www.producthunt.com/products/filament-chat",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797355339,
+      "fetched_at": 1797357614,
+      "summary": "The free group chat for friends and their agents",
+      "summary_zh": "朋友及其代理人的免费群聊",
+      "title_zh": "Filament：朋友及其代理人的免费群聊"
+    },
+    {
+      "id": "fc611029b15e",
+      "title": "I built a Windows 11-inspired desktop for Linux from scratch in C++/Qt6",
+      "url": "https://dev.to/yorresaerens/i-built-a-windows-11-inspired-desktop-for-linux-from-scratch-in-cqt6-4h4a",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797355319,
+      "fetched_at": 1797357614,
+      "summary": "Hi everyone, I'm Yorre, a solo developer from Belgium. For the past months I've been building Arento OS : a free, open-source (GPLv3), Windo",
+      "summary_zh": "大家好，我是 Yorre，来自比利时的独立开发者。在过去的几个月里，我一直在构建 Arento 操作系统：一个免费、开源 (GPLv3) 的 Windo",
+      "title_zh": "我用 C++/Qt6 从头开始​​为 Linux 构建了一个受 Windows 11 启发的桌面"
+    },
+    {
+      "id": "1be1a150ed3d",
+      "title": "分享一个挺上头的 WebGL 3D 印度集市骑摩托网页游戏",
+      "url": "https://www.v2ex.com/t/1265026",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797354606,
+      "fetched_at": 1797357614,
+      "summary": "最近刷到一个独立作者刚上的 3D 浏览器小游戏 Gali Gali：在印度集市窄巷里骑踏板摩托钻缝、按喇叭清路、接快递单，还能下车（X）找路边摊主（E）跟 AI NPC 聊天，走远了按 H 吹口哨把车叫回来。 原版按键和 4 个模式（Free Roam / Rush 120s /",
+      "summary_zh": "最近刷到一个独立作者刚上的 3D 浏览器小游戏 Gali Gali：在印度集市窄巷里骑踏板摩托钻缝、按喇叭清路、接快递单，还能下车（X）找路边摊主（E）跟 AI NPC 聊天，走远了按 H 吹口哨把车叫回来。 原版按键和 4 个模式（Free Roam / Rush 120s /"
+    },
     {
       "id": "45979cde46c2",
       "title": "Cost to Hire an AI Agent Developer in 2026",
@@ -28,8 +123,8 @@
       "ts": 1797349683,
       "fetched_at": 1797352408,
       "summary": "Hi, This project offers a free set of QR and barcode generators. The tool is completely free to use, as it's browser based application we ar",
-      "summary_zh": "您好，这个项目提供了一套免费的 QR 和条形码生成器。该工具完全免费使用，因为它是我们基于浏览器的应用程序",
-      "title_zh": "Show HN：带有标签和指南的通用代码生成器、QR 和条形码生成器"
+      "title_zh": "Show HN：带有标签和指南的通用代码生成器、QR 和条形码生成器",
+      "summary_zh": "您好，这个项目提供了一套免费的 QR 和条形码生成器。该工具完全免费使用，因为它是我们基于浏览器的应用程序"
     },
     {
       "id": "68b6b24a1845",
@@ -42,22 +137,8 @@
       "ts": 1797349426,
       "fetched_at": 1797352408,
       "summary": "I made NOTE as the instrument I always wanted: easy to use, open to a variety of playing styles, and something you can make your own. With 1",
-      "summary_zh": "我将NOTE作为我一直想要的乐器：易于使用，适合各种演奏风格，并且您可以自己制作。与 1",
-      "title_zh": "Show HN：Note，一款适用于 Mac 的免费开源乐器"
-    },
-    {
-      "id": "19cabb02484b",
-      "title": "Tabbit",
-      "url": "https://www.producthunt.com/products/tabbit-3",
-      "source": "Product Hunt",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797346368,
-      "fetched_at": 1797328732,
-      "summary": "Free AI autocomplete for every app on your Mac",
-      "title_zh": "Tabbit：适用于 Mac 上每个应用程序的免费 AI 自动完成功能",
-      "summary_zh": "适用于 Mac 上每个应用程序的免费 AI 自动完成功能"
+      "title_zh": "Show HN：Note，一款适用于 Mac 的免费开源乐器",
+      "summary_zh": "我将NOTE作为我一直想要的乐器：易于使用，适合各种演奏风格，并且您可以自己制作。与 1"
     },
     {
       "id": "c31e6d7209c8",
@@ -99,20 +180,6 @@
       "fetched_at": 1797346598,
       "summary": "《复仇者联盟 5：毁灭之日》（Avengers: Doomsday）北美这周五（12 月 18 日）就要上映了，趁着上映前夕顺手做了个面向海外漫威影迷的免费、免登录、零付费墙趣味测验站：Avengers Doomsday Quiz（英文站）。 体验地址：[Avengers Doo",
       "summary_zh": "《复仇者联盟 5：毁灭之日》（Avengers: Doomsday）北美这周五（12 月 18 日）就要上映了，趁着上映前夕顺手做了个面向海外漫威影迷的免费、免登录、零付费墙趣味测验站：Avengers Doomsday Quiz（英文站）。 体验地址：[Avengers Doo"
-    },
-    {
-      "id": "9f8b7bd911a8",
-      "title": "Filament",
-      "url": "https://www.producthunt.com/products/filament-3",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797343944,
-      "fetched_at": 1797240702,
-      "summary": "The free group chat for friends and their agents",
-      "title_zh": "Filament：朋友及其代理人的免费群聊",
-      "summary_zh": "朋友及其代理人的免费群聊"
     },
     {
       "id": "6dd392e8909a",
@@ -180,6 +247,20 @@
       "ts": 1797339961,
       "fetched_at": 1797339973,
       "summary": ""
+    },
+    {
+      "id": "d2d543505f32",
+      "title": "caralhoa5de5-blip/Gemini-Canvas-Proxy：Free unlimited Gemini API for any OpenAI-compatible app",
+      "url": "https://github.com/caralhoa5de5-blip/Gemini-Canvas-Proxy",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797339946,
+      "fetched_at": 1797357614,
+      "summary": "Free unlimited Gemini API for any OpenAI-compatible app",
+      "title_zh": "caralhoa5de5-blip/Gemini-Canvas-Proxy：适用于任何 OpenAI 兼容应用程序的免费无限 Gemini API",
+      "summary_zh": "适用于任何 OpenAI 兼容应用程序的免费无限 Gemini API"
     },
     {
       "id": "17ca6e4e46ed",
@@ -438,6 +519,20 @@
       "summary_zh": "1M上下文是标配，Fast默认开启，两项都不加价。VTIAstra6.3默认提供100万Token的上下文窗口。无论是1万Token的对话，还是50万Token的长文档，都按实际用量计费，Token单价不随上下文长度分档上调。Fast模式沿用普通模式的单价，不另收加速费。活动期间"
     },
     {
+      "id": "6162bc358df7",
+      "title": "kendrekaran/freefall：Open-source real-time Mac control by voice or text. Works with Claude Code, DeepSeek, Kimi, OpenRou",
+      "url": "https://github.com/kendrekaran/freefall",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797319974,
+      "fetched_at": 1797357614,
+      "summary": "Open-source real-time Mac control by voice or text. Works with Claude Code, DeepSeek, Kimi, OpenRouter, OpenAI, Gemini, Groq, MiniMax, Ollam",
+      "title_zh": "kendrekaran/freefall：通过语音或文本进行开源实时 Mac 控制。适用于 Claude Code、DeepSeek、Kimi、OpenRouter、OpenAI、Gemini、Groq、MiniMax、Ollam",
+      "summary_zh": "通过语音或文本进行开源实时 Mac 控制。适用于 Claude Code、DeepSeek、Kimi、OpenRouter、OpenAI、Gemini、Groq、MiniMax、Ollam"
+    },
+    {
       "id": "93a57ae09023",
       "title": "ACE Music V1 Flash: Chạy cục bộ miễn phí",
       "url": "https://dev.to/sebbasstian/ace-music-v1-flash-chay-cuc-bo-mien-phi-52od",
@@ -503,34 +598,6 @@
       "summary": "For years, remove.bg was the default answer to one small job: drop a photo, get a clean cut-out. If your listing workflow, slide deck or thu",
       "summary_zh": "多年来，remove.bg 一直是一项小工作的默认答案：放下一张照片，进行干净的剪切。如果您的列表工作流程、幻灯片或周四",
       "title_zh": "关闭remove.bg后的后台删除：免费路线比较"
-    },
-    {
-      "id": "d43f47332dc3",
-      "title": "DiscordiumShop: a free, open-source web shop bridge for Paper & Folia servers",
-      "url": "https://dev.to/discordiumdev/discordiumshop-a-free-open-source-web-shop-bridge-for-paper-folia-servers-5a4i",
-      "source": "Dev.to",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797313992,
-      "fetched_at": 1797314538,
-      "summary": "Running a Minecraft server often means selling ranks, kits or cosmetics to cover hosting. Most store plugins are closed-source or tied to pa",
-      "summary_zh": "运行 Minecraft 服务器通常意味着出售排名、套件或化妆品来支付托管费用。大多数商店插件都是闭源的或与 pa 捆绑在一起",
-      "title_zh": "DiscordiumShop：用于 Paper 和 Folia 服务器的免费开源网络商店桥"
-    },
-    {
-      "id": "2d494ba69dfe",
-      "title": "The file renamed successfully. Why did my Rust app still freeze?",
-      "url": "https://dev.to/masihmoafi/the-file-renamed-successfully-why-did-my-rust-app-still-freeze-2meh",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797313383,
-      "fetched_at": 1797314538,
-      "summary": "A Linux user reported two problems in Rustidian, my Markdown editor. Renaming a note failed, and the window froze for several seconds. After",
-      "summary_zh": "一位 Linux 用户报告了我的 Markdown 编辑器 Rustidian 中的两个问题。重命名笔记失败，窗口冻结了几秒钟。后",
-      "title_zh": "文件重命名成功。为什么我的 Rust 应用程序仍然冻结？"
     },
     {
       "id": "fef66b750bde",
@@ -773,19 +840,6 @@
       "title_zh": "Show HN：对公共索引进行免费电子邮件违规检查，无需帐户"
     },
     {
-      "id": "c0e7613989d9",
-      "title": "Free interview question and rubric generator, no sign-up",
-      "url": "https://www.infyva.ai/tools/interview-question-generator",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797283766,
-      "fetched_at": 1797286747,
-      "summary": "",
-      "title_zh": "免费面试问题和评分标准生成器，无需注册"
-    },
-    {
       "id": "0ea3d6d24e83",
       "title": "Google 在 Gemini Live 推出免费智能体能力，覆盖 70+ 语言",
       "url": "https://www.nodeseek.com/post-1130013-1",
@@ -889,19 +943,6 @@
       "fetched_at": 1797261681,
       "summary": "最近折腾出海小工具，发现海外「个人色彩分析（Personal Color Analysis / 12-Season）」搜量不小，但市面上不少同类站要么测完锁付费墙、要么藏着每周自动扣款的订阅坑。 所以自己做了个干干净净的纯网页版：**Color Season Check** 网址",
       "summary_zh": "最近折腾出海小工具，发现海外「个人色彩分析（Personal Color Analysis / 12-Season）」搜量不小，但市面上不少同类站要么测完锁付费墙、要么藏着每周自动扣款的订阅坑。 所以自己做了个干干净净的纯网页版：**Color Season Check** 网址"
-    },
-    {
-      "id": "60f740578444",
-      "title": "建了个 TG 频道投稿审核 bot，才发现 AI 的强大。",
-      "url": "https://www.v2ex.com/t/1264668",
-      "source": "V2EX",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797253846,
-      "fetched_at": 1797254362,
-      "summary": "原本就是代码小白，如今 AI 时代，各位都是大师了。 TG 频道投稿审核 bot，已开源 MIT：https://github.com/7685857/toolchecklab-bot 跑在 Cloudflare Workers + D1 免费额度，不用服务器、不用 Docker",
-      "summary_zh": "原本就是代码小白，如今 AI 时代，各位都是大师了。 TG 频道投稿审核 bot，已开源 MIT： 跑在 Cloudflare Workers + D1 免费额度，不用服务器、不用 Docker"
     },
     {
       "id": "dc8cb7e29d83",
@@ -1023,19 +1064,6 @@
       "fetched_at": 1797201659,
       "summary": "最近领了一台solare免费机，配置是5G内存、30G硬盘，每天签到还能升级配置。我主要拿它跑一个文件转存中转服务。实际感受是：免费机不能只看配置，稳定性、控制台是否好用、任务中断后能不能恢复，比跑分更重要。我的服务做了断点状态保存和失败重试，这样服务器重启后不用从头来。目前结论",
       "summary_zh": "最近领了一台solare免费机，配置是5G内存、30G硬盘，每天签到还能升级配置。我主要拿它跑一个文件转存中转服务。实际感受是：免费机不能只看配置，稳定性、控制台是否好用、任务中断后能不能恢复，比跑分更重要。我的服务做了断点状态保存和失败重试，这样服务器重启后不用从头来。目前结论"
-    },
-    {
-      "id": "b5613e5308fb",
-      "title": "免费领muse额度的电报机器人",
-      "url": "https://www.nodeseek.com/post-1127745-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797194860,
-      "fetched_at": 1797197499,
-      "summary": "免费刷muse10亿的电报bot机器人，第一个可以领取10亿账号https://t.me/Sheeridvf8_bot?start=ref6701937210https://t.me/sondevstorebot?start=ref_6701937210https://t.me/",
-      "summary_zh": "免费刷muse10亿的电报bot机器人，第一个可以领取10亿账号"
     },
     {
       "id": "0e96b20264b3",
@@ -1176,34 +1204,6 @@
       "summary": "Make AI videos for free and edit them with your own agent. Open-source Hugging Face models for video, image, music and voice run on your PC,",
       "title_zh": "OpenVFXStudio/Open-VFX-Studio：免费、开源的 AI 视频编辑器和本地 AI 视频生成器。您自己的代理（Claude Code、Codex、Gemini）通过 MCP 进行编辑；开源我",
       "summary_zh": "免费、开源的 AI 视频编辑器和本地 AI 视频生成器。您自己的代理（Claude Code、Codex、Gemini）通过 MCP 进行编辑；开源我"
-    },
-    {
-      "id": "7636c14caae3",
-      "title": "zamansheikh/smolflock：Your own AI, free and private. Chat and work with AI on your own phones and computers.",
-      "url": "https://github.com/zamansheikh/smolflock",
-      "source": "GitHub",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797089014,
-      "fetched_at": 1797167896,
-      "summary": "Your own AI, free and private. Chat and work with AI on your own phones and computers.",
-      "title_zh": "zamansheikh/smolflock：您自己的人工智能，免费且私密。在您自己的手机和计算机上与 AI 聊天和工作。",
-      "summary_zh": "您自己的人工智能，免费且私密。在您自己的手机和计算机上与 AI 聊天和工作。"
-    },
-    {
-      "id": "b8a232abe138",
-      "title": "RitOnchain/awesome-gpt-6.3-astra-trading：Curated AI list to trade smarter with GPT-6.3 Astra: 37 skills, 109 one-click p",
-      "url": "https://github.com/RitOnchain/awesome-gpt-6.3-astra-trading",
-      "source": "GitHub",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797086713,
-      "fetched_at": 1797188760,
-      "summary": "Curated AI list to trade smarter with GPT-6.3 Astra: 37 skills, 109 one-click prompts, 1,100+ MCP servers & 1,050+ free tools.",
-      "title_zh": "RitOnchain/awesome-gpt-6.3-astra-trading：精心策划的 AI 列表，可利用 GPT-6.3 Astra 进行更智能的交易：37 种技能、109 个一键提示、1,100 多个 MCP 服务器和 1,050",
-      "summary_zh": "精心策划的 AI 列表，可利用 GPT-6.3 Astra 进行更智能的交易：37 种技能、109 个一键提示、1,100 多个 MCP 服务器和 1,050 多个免费工具。"
     },
     {
       "id": "b7709b5b7caa",
