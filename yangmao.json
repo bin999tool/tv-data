@@ -1,8 +1,63 @@
 {
-  "version": 124,
-  "updatedAt": "2026-12-16T02:03:10+08:00",
-  "fingerprint": "c8e989025787ead3f4cd60ae824139a5833f0e3de5d8c24574fb141f98654a78",
+  "version": 125,
+  "updatedAt": "2026-12-16T03:30:42+08:00",
+  "fingerprint": "33b13445a2f8079fe238aed1ba342fa11795a5cad20847cb6dd4f3786d1c4ef1",
   "items": [
+    {
+      "id": "19cabb02484b",
+      "title": "Tabbit",
+      "url": "https://www.producthunt.com/products/tabbit-3",
+      "source": "Product Hunt",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797362691,
+      "fetched_at": 1797328732,
+      "summary": "Free AI autocomplete for every app on your Mac",
+      "title_zh": "Tabbit：适用于 Mac 上每个应用程序的免费 AI 自动完成功能",
+      "summary_zh": "适用于 Mac 上每个应用程序的免费 AI 自动完成功能"
+    },
+    {
+      "id": "2bcb06bdf28b",
+      "title": "Run AI on Your Laptop for Free with Ollama: A Beginner Guide",
+      "url": "https://dev.to/mikramzafar777/run-ai-on-your-laptop-for-free-with-ollama-a-beginner-guide-4ok4",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797360917,
+      "fetched_at": 1797362951,
+      "summary": "Yes. Ollama is free, open-source software (MIT licence) that downloads open AI models and runs them on your own computer, on macOS, Windows",
+      "summary_zh": "是的。 Ollama 是免费的开源软件（MIT 许可证），可下载开放的 AI 模型并在您自己的计算机、macOS、Windows 上运行它们",
+      "title_zh": "使用 Ollama 在笔记本电脑上免费运行 AI：初学者指南"
+    },
+    {
+      "id": "8146b94bd452",
+      "title": "试了两天 Pickle，能直接语音通话+带浏览器干活的 AI 助理，放个邀请链接",
+      "url": "https://www.nodeseek.com/post-1132828-1",
+      "source": "NodeSeek",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797360802,
+      "fetched_at": 1797362951,
+      "summary": "像muse免费额度每天刷新：每天凌晨4点会自动重置当日使用额度。注册需要海外手机号收验证码（目前不支持国内+86）。官网下载和客户端都有：https://pickle.comWindows版。邀请连接https://pickle.com/i/KRP4SHDKZGFP",
+      "summary_zh": "像muse免费额度每天刷新：每天凌晨4点会自动重置当日使用额度。注册需要海外手机号收验证码（目前不支持国内+86）。官网下载和客户端都有："
+    },
+    {
+      "id": "8e82d083c1f0",
+      "title": "Show HN: JTWingman – Open-source JARVIS-like personal agent for macOS",
+      "url": "https://github.com/JingtianWu/jtwingman",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797358818,
+      "fetched_at": 1797362951,
+      "summary": "I started this in June in my free time, because I wanted to talk to my Mac the way Tony Stark talks to his house. It can use your computer,",
+      "summary_zh": "我在 6 月份的空闲时间开始了这个工作，因为我想像托尼·斯塔克 (Tony Stark) 与他的房子说话一样与我的 Mac 交谈。它可以使用您的计算机，",
+      "title_zh": "Show HN：JTWingman – 适用于 macOS 的类似 JARVIS 的开源个人代理"
+    },
     {
       "id": "c44d24da5c13",
       "title": "The Minute-7 Math That Separates L4 From L6 in AI System Design Interviews",
@@ -42,20 +97,6 @@
       "fetched_at": 1797357614,
       "summary": "",
       "title_zh": "适用于 Mac、Linux 和 Windows 的免费 AI 视频编辑器：MiniVidCut"
-    },
-    {
-      "id": "19cabb02484b",
-      "title": "Tabbit",
-      "url": "https://www.producthunt.com/products/tabbit-3",
-      "source": "Product Hunt",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797355438,
-      "fetched_at": 1797328732,
-      "summary": "Free AI autocomplete for every app on your Mac",
-      "title_zh": "Tabbit：适用于 Mac 上每个应用程序的免费 AI 自动完成功能",
-      "summary_zh": "适用于 Mac 上每个应用程序的免费 AI 自动完成功能"
     },
     {
       "id": "54c49d9e7c69",
@@ -586,20 +627,6 @@
       "summary_zh": "vibe出来的玩的，不指望赚钱，接下来应该会搞搞活动送点免费机器玩玩"
     },
     {
-      "id": "fa0488d191db",
-      "title": "Background removal after remove.bg closed: free routes compared",
-      "url": "https://dev.to/aiworkbenchnotes/background-removal-after-removebg-closed-free-routes-compared-2455",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797314097,
-      "fetched_at": 1797314538,
-      "summary": "For years, remove.bg was the default answer to one small job: drop a photo, get a clean cut-out. If your listing workflow, slide deck or thu",
-      "summary_zh": "多年来，remove.bg 一直是一项小工作的默认答案：放下一张照片，进行干净的剪切。如果您的列表工作流程、幻灯片或周四",
-      "title_zh": "关闭remove.bg后的后台删除：免费路线比较"
-    },
-    {
       "id": "fef66b750bde",
       "title": "翻了一圈海外免费塔罗站",
       "url": "https://www.v2ex.com/t/1264820",
@@ -827,19 +854,6 @@
       "title_zh": "Nvidia 上的 VGPU 终于免费了：开放式 IOV 虚拟 GPU 系统处理器"
     },
     {
-      "id": "78abcaed1301",
-      "title": "Show HN: Free email-breach check on a public index, no account needed",
-      "url": "https://waarning.com/identity.php",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797286015,
-      "fetched_at": 1797286747,
-      "summary": "",
-      "title_zh": "Show HN：对公共索引进行免费电子邮件违规检查，无需帐户"
-    },
-    {
       "id": "0ea3d6d24e83",
       "title": "Google 在 Gemini Live 推出免费智能体能力，覆盖 70+ 语言",
       "url": "https://www.nodeseek.com/post-1130013-1",
@@ -1051,19 +1065,6 @@
       "fetched_at": 1797201659,
       "summary": "最近试了下Solare的免费服务器，简单记录下体验，给想拿来跑轻量服务的人参考。免费档配置是1核、5G内存、25G硬盘。拿来跑轻量中转是够用的，日常小服务压力不大。面板自带文件管理，改文件、看目录都比较方便，不用每次都开终端。缺点也比较明显：一是没有root权限，很多需要系统级权",
       "summary_zh": "最近试了下Solare的免费服务器，简单记录下体验，给想拿来跑轻量服务的人参考。免费档配置是1核、5G内存、25G硬盘。拿来跑轻量中转是够用的，日常小服务压力不大。面板自带文件管理，改文件、看目录都比较方便，不用每次都开终端。缺点也比较明显：一是没有root权限，很多需要系统级权"
-    },
-    {
-      "id": "e1a9e0d494e9",
-      "title": "solare 免费机跑了几天，说说实际感受",
-      "url": "https://www.nodeseek.com/post-1127758-1",
-      "source": "NodeSeek",
-      "category": "服务器与容器",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797199289,
-      "fetched_at": 1797201659,
-      "summary": "最近领了一台solare免费机，配置是5G内存、30G硬盘，每天签到还能升级配置。我主要拿它跑一个文件转存中转服务。实际感受是：免费机不能只看配置，稳定性、控制台是否好用、任务中断后能不能恢复，比跑分更重要。我的服务做了断点状态保存和失败重试，这样服务器重启后不用从头来。目前结论",
-      "summary_zh": "最近领了一台solare免费机，配置是5G内存、30G硬盘，每天签到还能升级配置。我主要拿它跑一个文件转存中转服务。实际感受是：免费机不能只看配置，稳定性、控制台是否好用、任务中断后能不能恢复，比跑分更重要。我的服务做了断点状态保存和失败重试，这样服务器重启后不用从头来。目前结论"
     },
     {
       "id": "0e96b20264b3",
@@ -1425,7 +1426,7 @@
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1797351831,
+      "ts": 1797362004,
       "fetched_at": 1797240702,
       "summary": "Scrape TikTok, YouTube, Reddit for free.",
       "title_zh": "Monid: Free Social API：免费抓取 TikTok、YouTube、Reddit。",
