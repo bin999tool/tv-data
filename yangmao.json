@@ -1,8 +1,50 @@
 {
-  "version": 122,
-  "updatedAt": "2026-12-15T22:57:35+08:00",
-  "fingerprint": "4944bebdcb0419ea44ac5ce710bb94e97b2c455ce3d904e5fcf46ba06e359cf6",
+  "version": 123,
+  "updatedAt": "2026-12-16T00:34:33+08:00",
+  "fingerprint": "da6cf8b535fb74979a93597dcd9fe1cea0d8f3a47ac4c1ae05b54343fdc6ba25",
   "items": [
+    {
+      "id": "45979cde46c2",
+      "title": "Cost to Hire an AI Agent Developer in 2026",
+      "url": "https://dev.to/saqarmax/cost-to-hire-an-ai-agent-developer-in-2026-20hh",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797350624,
+      "fetched_at": 1797352408,
+      "summary": "By The Saqarmax Team · August 2026 · 8 min read Short answer: freelance AI agent developers charge roughly $40–$150/hour for mid-level work",
+      "summary_zh": "作者：Saqarmax 团队 · 2026 年 8 月 · 阅读时间 8 分钟 简短回答：自由 AI 代理开发人员对中级工作的收费约为 40-150 美元/小时",
+      "title_zh": "2026 年聘请 AI 代理开发人员的成本"
+    },
+    {
+      "id": "685baef4f687",
+      "title": "Show HN: Universal Code Maker, QR and barcode generators with labels and guides",
+      "url": "https://universalcodemaker.com/",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797349683,
+      "fetched_at": 1797352408,
+      "summary": "Hi, This project offers a free set of QR and barcode generators. The tool is completely free to use, as it's browser based application we ar",
+      "summary_zh": "您好，这个项目提供了一套免费的 QR 和条形码生成器。该工具完全免费使用，因为它是我们基于浏览器的应用程序",
+      "title_zh": "Show HN：带有标签和指南的通用代码生成器、QR 和条形码生成器"
+    },
+    {
+      "id": "68b6b24a1845",
+      "title": "Show HN: Note, a free, open-source musical instrument for Mac",
+      "url": "https://prvctice.com/",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797349426,
+      "fetched_at": 1797352408,
+      "summary": "I made NOTE as the instrument I always wanted: easy to use, open to a variety of playing styles, and something you can make your own. With 1",
+      "summary_zh": "我将NOTE作为我一直想要的乐器：易于使用，适合各种演奏风格，并且您可以自己制作。与 1",
+      "title_zh": "Show HN：Note，一款适用于 Mac 的免费开源乐器"
+    },
     {
       "id": "19cabb02484b",
       "title": "Tabbit",
@@ -96,8 +138,8 @@
       "ts": 1797343285,
       "fetched_at": 1797346598,
       "summary": "I built ownz as a non-profit bot and slop free platform, using my own money and frankly because I started to haste Reddit, Twitter and all o",
-      "summary_zh": "我用自己的钱建立了 ownz 作为一个非盈利机器人和免费平台，坦率地说，因为我开始急于使用 Reddit、Twitter 和所有其他平台。",
-      "title_zh": "Show HN：Ownz——免费社交平台；与摄像头交谈，做人，语音 > 文本"
+      "title_zh": "Show HN：Ownz——免费社交平台；与摄像头交谈，做人，语音 > 文本",
+      "summary_zh": "我用自己的钱建立了 ownz 作为一个非盈利机器人和免费平台，坦率地说，因为我开始急于使用 Reddit、Twitter 和所有其他平台。"
     },
     {
       "id": "4036790f33aa",
@@ -110,8 +152,8 @@
       "ts": 1797342096,
       "fetched_at": 1797346598,
       "summary": "Comments",
-      "summary_zh": "评论",
-      "title_zh": "FreeBSD 15.2：评论"
+      "title_zh": "FreeBSD 15.2：评论",
+      "summary_zh": "评论"
     },
     {
       "id": "9da393da4090",
@@ -124,8 +166,8 @@
       "ts": 1797340892,
       "fetched_at": 1797346598,
       "summary": "Hi all, I made a free daily game called Easle where you guess the artist from as few colours as you can from one of their artworks. It alway",
-      "summary_zh": "大家好，我制作了一款名为 Easle 的免费每日游戏，您可以从艺术家的作品中尽可能少的颜色来猜测艺术家。它总是",
-      "title_zh": "Show HN：Easle – 每日游戏，你能从一种颜色中猜出艺术家吗？"
+      "title_zh": "Show HN：Easle – 每日游戏，你能从一种颜色中猜出艺术家吗？",
+      "summary_zh": "大家好，我制作了一款名为 Easle 的免费每日游戏，您可以从艺术家的作品中尽可能少的颜色来猜测艺术家。它总是"
     },
     {
       "id": "fd498e0b4d30",
@@ -518,20 +560,6 @@
       "summary_zh": "在浏览器中运行的 AI 母带处理 – 无需上传至母带"
     },
     {
-      "id": "34fa2a1dec87",
-      "title": "Codec Flow Has a Free Front Door. $CODEC Is Not in the Checkout Yet.",
-      "url": "https://dev.to/febrian_permana_cb5fcc54e/codec-flow-has-a-free-front-door-codec-is-not-in-the-checkout-yet-6aa",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797308550,
-      "fetched_at": 1797314538,
-      "summary": "Analysis checked 15 December 2026. AI-created for a Myceli bounty. Codec Flow wants to be the execution layer for robotics: AI agents called",
-      "title_zh": "编解码器流有一个免费的前门。 $CODEC 尚未进入结帐状态。",
-      "summary_zh": "分析于 2026 年 12 月 15 日进行检查。人工智能为 Myceli 赏金而创建。 Codec Flow 希望成为机器人技术的执行层：称为 AI 代理"
-    },
-    {
       "id": "32aa0e384490",
       "title": "Free Open-Source Tools for Managing Your AI Stack and Database",
       "url": "https://vektormemory.com/blog/3-free-open-source-tools-ai-database-management-vek-sync-via-vex",
@@ -756,32 +784,6 @@
       "fetched_at": 1797286747,
       "summary": "",
       "title_zh": "免费面试问题和评分标准生成器，无需注册"
-    },
-    {
-      "id": "b8c87ab105b5",
-      "title": "Free Google Trends MCP",
-      "url": "https://trendsmcp.app/",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797276338,
-      "fetched_at": 1797278034,
-      "summary": "",
-      "title_zh": "免费 Google 趋势 MCP"
-    },
-    {
-      "id": "3eebb7012506",
-      "title": "Panel: Emacs, LLMs, and Free Software",
-      "url": "https://emacsconf.org/2026/talks/llms/",
-      "source": "Hacker News",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797275179,
-      "fetched_at": 1797278034,
-      "summary": "",
-      "title_zh": "小组讨论：Emacs、法学硕士和自由软件"
     },
     {
       "id": "0ea3d6d24e83",
@@ -1423,7 +1425,7 @@
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1797339102,
+      "ts": 1797351831,
       "fetched_at": 1797240702,
       "summary": "Scrape TikTok, YouTube, Reddit for free.",
       "title_zh": "Monid: Free Social API：免费抓取 TikTok、YouTube、Reddit。",
