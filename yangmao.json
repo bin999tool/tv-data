@@ -1,8 +1,132 @@
 {
-  "version": 121,
-  "updatedAt": "2026-12-15T21:07:32+08:00",
-  "fingerprint": "8b92e194cb32c69473eb7fd7c6839ebb9cf81c68963489c4825895c54587aae5",
+  "version": 122,
+  "updatedAt": "2026-12-15T22:57:35+08:00",
+  "fingerprint": "4944bebdcb0419ea44ac5ce710bb94e97b2c455ce3d904e5fcf46ba06e359cf6",
   "items": [
+    {
+      "id": "19cabb02484b",
+      "title": "Tabbit",
+      "url": "https://www.producthunt.com/products/tabbit-3",
+      "source": "Product Hunt",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797346368,
+      "fetched_at": 1797328732,
+      "summary": "Free AI autocomplete for every app on your Mac",
+      "title_zh": "Tabbit：适用于 Mac 上每个应用程序的免费 AI 自动完成功能",
+      "summary_zh": "适用于 Mac 上每个应用程序的免费 AI 自动完成功能"
+    },
+    {
+      "id": "c31e6d7209c8",
+      "title": "freehand-rs: a minimal Rust agent harness where the model decides, the harness executes",
+      "url": "https://dev.to/dkdf_ban_3a3cc1a478807d8a/freehand-rs-a-minimal-rust-agent-harness-where-the-model-decides-the-harness-executes-1lo2",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797346253,
+      "fetched_at": 1797346598,
+      "summary": "Most agent frameworks want to plan for you. freehand-rs takes the opposite bet: the harness does exactly three things — execute the tool cal",
+      "summary_zh": "大多数代理框架都希望为您进行规划。 freehand-rs 采取相反的赌注：线束只做三件事 - 执行工具 cal",
+      "title_zh": "freehand-rs：一个最小的 Rust 代理工具，由模型决定，工具执行"
+    },
+    {
+      "id": "16650a06801d",
+      "title": "My Zero-Cost AI Automation Stack (Free Tiers Only)",
+      "url": "https://dev.to/saanchit_kannsra_bbc5b7df/my-zero-cost-ai-automation-stack-free-tiers-only-2a88",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797346200,
+      "fetched_at": 1797346598,
+      "summary": "My Zero-Cost AI Automation Stack (Free Tiers Only) Running automation without spending money sounds like a gimmick until you actually map th",
+      "summary_zh": "我的零成本人工智能自动化堆栈（仅限免费套餐） 在不花钱的情况下运行自动化听起来像是一个噱头，直到您真正映射了",
+      "title_zh": "我的零成本 AI 自动化堆栈（仅限免费套餐）"
+    },
+    {
+      "id": "245f2ca1980d",
+      "title": "赶在《复联 5》上映前做了个免登录漫威趣味测验站 Avengers Doomsday Quiz（无剧透题库/角色阵营/生存模拟）",
+      "url": "https://www.v2ex.com/t/1265003",
+      "source": "V2EX",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "2026-12-18",
+      "ts": 1797343972,
+      "fetched_at": 1797346598,
+      "summary": "《复仇者联盟 5：毁灭之日》（Avengers: Doomsday）北美这周五（12 月 18 日）就要上映了，趁着上映前夕顺手做了个面向海外漫威影迷的免费、免登录、零付费墙趣味测验站：Avengers Doomsday Quiz（英文站）。 体验地址：[Avengers Doo",
+      "summary_zh": "《复仇者联盟 5：毁灭之日》（Avengers: Doomsday）北美这周五（12 月 18 日）就要上映了，趁着上映前夕顺手做了个面向海外漫威影迷的免费、免登录、零付费墙趣味测验站：Avengers Doomsday Quiz（英文站）。 体验地址：[Avengers Doo"
+    },
+    {
+      "id": "9f8b7bd911a8",
+      "title": "Filament",
+      "url": "https://www.producthunt.com/products/filament-3",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797343944,
+      "fetched_at": 1797240702,
+      "summary": "The free group chat for friends and their agents",
+      "title_zh": "Filament：朋友及其代理人的免费群聊",
+      "summary_zh": "朋友及其代理人的免费群聊"
+    },
+    {
+      "id": "6dd392e8909a",
+      "title": "给公司几百人写的 Antigravity 局部静态 IP 路由小工具，现在加上图形界面和两跳模式免费发出来（Mac / Win / Linux ）",
+      "url": "https://www.v2ex.com/t/1265000",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797343300,
+      "fetched_at": 1797346598,
+      "summary": "之前团队用 Google Antigravity（桌面端 + `agy` CLI）时经常碰上三个烦人的坑： 1. 开了共享代理还是提示 `region not supported` / 当前地区不可用； 2. 桌面端是 Electron 架构，配完代理经常黑屏或一直转圈（本机回环",
+      "summary_zh": "之前团队用 Google Antigravity（桌面端 + `agy` CLI）时经常碰上三个烦人的坑： 1. 开了共享代理还是提示 `region not supported` / 当前地区不可用； 2. 桌面端是 Electron 架构，配完代理经常黑屏或一直转圈（本机回环"
+    },
+    {
+      "id": "61e86e9808d6",
+      "title": "Show HN: Ownz – slop free social platform; speak to cam, be human, speech > text",
+      "url": "https://ownz.io",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797343285,
+      "fetched_at": 1797346598,
+      "summary": "I built ownz as a non-profit bot and slop free platform, using my own money and frankly because I started to haste Reddit, Twitter and all o",
+      "summary_zh": "我用自己的钱建立了 ownz 作为一个非盈利机器人和免费平台，坦率地说，因为我开始急于使用 Reddit、Twitter 和所有其他平台。",
+      "title_zh": "Show HN：Ownz——免费社交平台；与摄像头交谈，做人，语音 > 文本"
+    },
+    {
+      "id": "4036790f33aa",
+      "title": "FreeBSD 15.2",
+      "url": "https://www.freebsd.org/releases/15.2R/relnotes/",
+      "source": "Lobsters",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797342096,
+      "fetched_at": 1797346598,
+      "summary": "Comments",
+      "summary_zh": "评论",
+      "title_zh": "FreeBSD 15.2：评论"
+    },
+    {
+      "id": "9da393da4090",
+      "title": "Show HN: Easle – Daily game, can you guess the artist from 1 colour?",
+      "url": "https://easle.net/",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797340892,
+      "fetched_at": 1797346598,
+      "summary": "Hi all, I made a free daily game called Easle where you guess the artist from as few colours as you can from one of their artworks. It alway",
+      "summary_zh": "大家好，我制作了一款名为 Easle 的免费每日游戏，您可以从艺术家的作品中尽可能少的颜色来猜测艺术家。它总是",
+      "title_zh": "Show HN：Easle – 每日游戏，你能从一种颜色中猜出艺术家吗？"
+    },
     {
       "id": "fd498e0b4d30",
       "title": "免费送 3 个 DMIT LAX.AS3.Pro.TINY 账单，给 outlook 原邮",
@@ -16,20 +140,6 @@
       "summary": ""
     },
     {
-      "id": "9f8b7bd911a8",
-      "title": "Filament",
-      "url": "https://www.producthunt.com/products/filament-3",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797339772,
-      "fetched_at": 1797240702,
-      "summary": "The free group chat for friends and their agents",
-      "title_zh": "Filament：朋友及其代理人的免费群聊",
-      "summary_zh": "朋友及其代理人的免费群聊"
-    },
-    {
       "id": "17ca6e4e46ed",
       "title": "AI agents: automating repetitive work to free up expertise",
       "url": "https://dev.to/surmoncloud/ai-agents-automating-repetitive-work-to-free-up-expertise-491i",
@@ -40,8 +150,8 @@
       "ts": 1797339600,
       "fetched_at": 1797339973,
       "summary": "Originally published in French on surmon.cloud . Specialized AI agents turn the execution of repetitive tasks into smooth, optimized process",
-      "summary_zh": "最初在 surmon.cloud 上以法语发布。专业的人工智能代理将重复任务的执行变成流畅、优化的流程",
-      "title_zh": "人工智能代理：自动化重复性工作以释放专业知识"
+      "title_zh": "人工智能代理：自动化重复性工作以释放专业知识",
+      "summary_zh": "最初在 surmon.cloud 上以法语发布。专业的人工智能代理将重复任务的执行变成流畅、优化的流程"
     },
     {
       "id": "3b153d50c7bd",
@@ -54,22 +164,8 @@
       "ts": 1797339510,
       "fetched_at": 1797339973,
       "summary": "Hi LET, I've just launched PostQPN (PostQuantum Private Network) - https://postqpn.com: a free, open-source (MIT) VPN that people host thems",
-      "summary_zh": "大家好，让我们来看看，我刚刚推出了 PostQPN（PostQuantum 专用网络）——一个由人们托管的免费开源 (MIT) VPN",
-      "title_zh": "正在为我的新 PostQuantum VPN 服务寻找附属机构！"
-    },
-    {
-      "id": "19cabb02484b",
-      "title": "Tabbit",
-      "url": "https://www.producthunt.com/products/tabbit-3",
-      "source": "Product Hunt",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797338828,
-      "fetched_at": 1797328732,
-      "summary": "Free AI autocomplete for every app on your Mac",
-      "title_zh": "Tabbit：适用于 Mac 上每个应用程序的免费 AI 自动完成功能",
-      "summary_zh": "适用于 Mac 上每个应用程序的免费 AI 自动完成功能"
+      "title_zh": "正在为我的新 PostQuantum VPN 服务寻找附属机构！",
+      "summary_zh": "大家好，让我们来看看，我刚刚推出了 PostQPN（PostQuantum 专用网络）——一个由人们托管的免费开源 (MIT) VPN"
     },
     {
       "id": "0291828bb365",
@@ -96,8 +192,8 @@
       "ts": 1797337731,
       "fetched_at": 1797339973,
       "summary": "Hi everyone, After a lot of building and testing on 12 different Linux systems, I want to share CoreHostCP — a free, open-source (GPL-3.0) h",
-      "summary_zh": "大家好，在 12 个不同的 Linux 系统上进行了大量的构建和测试之后，我想分享 CoreHostCP——一个免费的开源 (GPL-3.0) h",
-      "title_zh": "[发布] CoreHostCP – 免费开源 Linux 控制面板，具有一键更新回滚和内置功能"
+      "title_zh": "[发布] CoreHostCP – 免费开源 Linux 控制面板，具有一键更新回滚和内置功能",
+      "summary_zh": "大家好，在 12 个不同的 Linux 系统上进行了大量的构建和测试之后，我想分享 CoreHostCP——一个免费的开源 (GPL-3.0) h"
     },
     {
       "id": "eb4bdd7d432d",
@@ -449,34 +545,6 @@
       "title_zh": "用于管理人工智能堆栈和数据库的免费开源工具"
     },
     {
-      "id": "f235baa4cae5",
-      "title": "Expose Localhost to the Internet with One Command — A Free ngrok Alternative",
-      "url": "https://dev.to/hoangtuvungcao/expose-localhost-to-the-internet-with-one-command-a-free-ngrok-alternative-381i",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797308076,
-      "fetched_at": 1797308079,
-      "summary": "The \"send me a demo link\" problem You just finished a feature and your client asks: \"Send me a demo link so I can check it on my phone.\" But",
-      "title_zh": "使用一个命令将本地主机公开到 Internet — 一种免费的 ngrok 替代方案",
-      "summary_zh": "“向我发送演示链接”问题您刚刚完成一项功能，您的客户询问：“向我发送演示链接，以便我可以在手机上查看它。”但"
-    },
-    {
-      "id": "8c72ffcc3edb",
-      "title": "Introducing The Lattice Way",
-      "url": "https://dev.to/gd-tech-guru/introducing-the-lattice-way-63c",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797306854,
-      "fetched_at": 1797308079,
-      "summary": "A free, open source capability framework for TypeScript apps that people and AI can both use. The Lattice Way is now open source under the A",
-      "summary_zh": "一个免费的开源功能框架，适用于人类和人工智能都可以使用的 TypeScript 应用程序。 Lattice Way 现已在 A 下开源",
-      "title_zh": "格子方式简介"
-    },
-    {
       "id": "f88825592da6",
       "title": "WorkTada",
       "url": "https://www.producthunt.com/products/worktada",
@@ -768,19 +836,6 @@
       "summary_zh": "【更新：不卖了，纯免费白送，不涉及任何交易】感谢楼下佬们科普行情，确实不太了解日抛号市价，不卖啦！帖子保留原记录不删（原帖在交易版，若错版烦请管理协助移动或锁帖）。链接纯免费送给手里刚好有印度卡/UPI、确定能激活的佬。有需要的佬直接站内PM我（送出后改标题【已送】）。（以下为原"
     },
     {
-      "id": "e3afde77bb21",
-      "title": "5balls – a calm Color Lines puzzle for iOS, free with no ads or tracking",
-      "url": "https://barts.work/writing/5balls-free-with-one-purchase/",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797266353,
-      "fetched_at": 1797268006,
-      "summary": "",
-      "title_zh": "5balls – iOS 上一款平静的 Color Lines 拼图，免费，没有广告或跟踪"
-    },
-    {
       "id": "10c0285793e3",
       "title": "SysLock Agent – AI-assisted Linux server monitoring – Free plan ($0/mo, 5 servers) – public beta",
       "url": "https://lowendtalk.com/discussion/225041/syslock-agent-ai-assisted-linux-server-monitoring-free-plan-0-mo-5-servers-public-beta",
@@ -793,19 +848,6 @@
       "summary": "Hi LET, I'm Levente, co-managing director of SystemLock Kft., a small Hungarian hosting company. We built SysLock Agent to look after our ow",
       "title_zh": "SysLock Agent – AI 辅助 Linux 服务器监控 – 免费计划（0 美元/月，5 台服务器） – 公开测试版",
       "summary_zh": "大家好，LET，我是 Levente，是一家匈牙利小型托管公司 SystemLock Kft. 的联席董事总经理。我们构建了 SysLock 代理来管理我们的流程"
-    },
-    {
-      "id": "386ca207cdfa",
-      "title": "Wireless Giants Say Demanding Accurate Coverage Maps Violates Free Speech Rights",
-      "url": "http://www.techdirt.com/2026/12/14/wireless-giants-says-demanding-they-provide-accurate-coverage-maps-violates-their-free-speech-rights/",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797259077,
-      "fetched_at": 1797261681,
-      "summary": "",
-      "title_zh": "无线巨头称要求准确的覆盖地图侵犯了言论自由权"
     },
     {
       "id": "f04101978a6b",
@@ -860,19 +902,6 @@
       "summary_zh": "原本就是代码小白，如今 AI 时代，各位都是大师了。 TG 频道投稿审核 bot，已开源 MIT： 跑在 Cloudflare Workers + D1 免费额度，不用服务器、不用 Docker"
     },
     {
-      "id": "6d36b91da667",
-      "title": "做了个在线 AI 改图文字 / 修 AI 生图错字的小工具，免登录每天免费试 2 次，欢迎拍砖",
-      "url": "https://www.v2ex.com/t/1264665",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797252745,
-      "fetched_at": 1797254362,
-      "summary": "最近在用 Midjourney / Flux 生图或者改一些旧海报、商品图时，经常遇到没有 PSD 源文件、或者 AI 把英文单词拼错/多打字母的问题，重新生图又会把原本满意的构图全毁了。 干脆自己做了个垂直小工具 Fix Text in Image： 首页（通用改图文字 / 替",
-      "summary_zh": "最近在用 Midjourney / Flux 生图或者改一些旧海报、商品图时，经常遇到没有 PSD 源文件、或者 AI 把英文单词拼错/多打字母的问题，重新生图又会把原本满意的构图全毁了。 干脆自己做了个垂直小工具 Fix Text in Image： 首页（通用改图文字 / 替"
-    },
-    {
       "id": "dc8cb7e29d83",
       "title": "Ola.cv 免费注册一年 .cv 域名的优惠活动，使用指定优惠码可将原价 10 美元的普通域名首年价格降至 0 美元。",
       "url": "https://www.nodeseek.com/post-1129316-1",
@@ -912,19 +941,6 @@
       "summary": "Local Web multilingual image translator (EN/JA/KO/FR/DE/ES/RU -> Chinese) with offline OCR (PP-OCRv6), free & GPT/Claude/Gemini LLM APIs, an",
       "title_zh": "wengweng-git/image-translator：本地网络多语言图像翻译器（EN/JA/KO/FR/DE/ES/RU -> 中文），带离线 OCR (PP-OCRv6)、免费和 GPT/Claude/Gemini LLM API，",
       "summary_zh": "本地网络多语言图像翻译器（EN/JA/KO/FR/DE/ES/RU -> 中文），带离线 OCR (PP-OCRv6)、免费和 GPT/Claude/Gemini LLM API，"
-    },
-    {
-      "id": "a406133d0c24",
-      "title": "最近业余时间做了两款零广告小游戏：山道漂移和像素钓鱼（微信/TapTap/网页）",
-      "url": "https://www.v2ex.com/t/1264547",
-      "source": "V2EX",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797229912,
-      "fetched_at": 1797231034,
-      "summary": "最近业余时间借助多 Agent 工作流做了两款免费小游戏，目前都没有加广告，发出来分享一下。 一、排水渠车神 用原生 Three.js 写的 3D 山道漂移，首屏资源 1.6MB（全量 6MB），三条山道，支持俯视和追尾视角切换。玩法上做了内轮贴进排水渠双倍集气和仪表台水杯晃动，",
-      "summary_zh": "最近业余时间借助多 Agent 工作流做了两款免费小游戏，目前都没有加广告，发出来分享一下。 一、排水渠车神 用原生 Three.js 写的 3D 山道漂移，首屏资源 1.6MB（全量 6MB），三条山道，支持俯视和追尾视角切换。玩法上做了内轮贴进排水渠双倍集气和仪表台水杯晃动，"
     },
     {
       "id": "8aa2c0291695",
