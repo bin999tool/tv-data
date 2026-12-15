@@ -1,8 +1,117 @@
 {
-  "version": 119,
-  "updatedAt": "2026-12-15T17:59:55+08:00",
-  "fingerprint": "0d615185116d0ed1af46b03aa87b4c21274862b66b4d3137ffaf0c9113f74cf8",
+  "version": 120,
+  "updatedAt": "2026-12-15T19:40:04+08:00",
+  "fingerprint": "3166ed282cd89b439a46f76c130fa72c234dd3eec1a598724e0c43dd5f1c5349",
   "items": [
+    {
+      "id": "8534daa6154e",
+      "title": "Best LLM for Writing in 2026: ChatGPT vs Claude vs Gemini for Drafts, Edits and Long-Form",
+      "url": "https://dev.to/nilesharma0108/best-llm-for-writing-in-2026-chatgpt-vs-claude-vs-gemini-for-drafts-edits-and-long-form-5dpn",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797334708,
+      "fetched_at": 1797334750,
+      "summary": "As a freelance developer, a surprising share of my week is writing rather than code: client proposals, READMEs, docs and the posts on my blo",
+      "summary_zh": "作为一名自由开发人员，令人惊讶的是，我一周的大部分时间都在写作而不是代码：客户提案、自述文件、文档和我博客上的帖子",
+      "title_zh": "2026 年最佳写作法学硕士：ChatGPT、Claude 与 Gemini（草稿、编辑和长篇）"
+    },
+    {
+      "id": "19cabb02484b",
+      "title": "Tabbit",
+      "url": "https://www.producthunt.com/products/tabbit-3",
+      "source": "Product Hunt",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797334662,
+      "fetched_at": 1797328732,
+      "summary": "Free AI autocomplete for every app on your Mac",
+      "title_zh": "Tabbit：适用于 Mac 上每个应用程序的免费 AI 自动完成功能",
+      "summary_zh": "适用于 Mac 上每个应用程序的免费 AI 自动完成功能"
+    },
+    {
+      "id": "1232681174fc",
+      "title": "South Korea's $190M \"AI for All\" Math: Can 2,000 Nvidia B200s Serve 51 Million Citizens Free AI Agents?",
+      "url": "https://dev.to/tomtoptomtop/south-koreas-190m-ai-for-all-math-can-2000-nvidia-b200s-serve-51-million-citizens-free-ai-744",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797334509,
+      "fetched_at": 1797334750,
+      "summary": "South Korea's Ministry of Science and ICT (MSIT) flipped the switch on \"AI for All\" ( 모두의 AI ) on December 15, 2026. Every one of roughly 51",
+      "summary_zh": "韩国科学与信息通信技术部 (MSIT) 于 2026 年 12 月 15 日开启了“全民人工智能”(모두의 AI)。大约 51 个国家中的每一个",
+      "title_zh": "韩国 1.9 亿美元的“全民人工智能”数学：2000 台 Nvidia B200 能否为 5100 万公民提供免费人工智能代理？"
+    },
+    {
+      "id": "169b99a29b18",
+      "title": "0 编程经验，人生第一个款 APP 上架 app store，免费送码：用药提醒+药箱功能",
+      "url": "https://www.v2ex.com/t/1264972",
+      "source": "V2EX",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797333608,
+      "fetched_at": 1797334750,
+      "summary": "一款用药提醒+药箱管理的 APP 1.使用手册 https://mecare.scond.me/guide 2.为什么做这个 app https://mp.weixin.qq.com/s/FT6z2yxKKY9XCrdUfnV87A 3.免费 1 个月 Pro 会员，限时免费送",
+      "summary_zh": "一款用药提醒+药箱管理的 APP 1.使用手册 2.为什么做这个 app 3.免费 1 个月 Pro 会员，限时免费送"
+    },
+    {
+      "id": "9f8b7bd911a8",
+      "title": "Filament",
+      "url": "https://www.producthunt.com/products/filament-3",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797333336,
+      "fetched_at": 1797240702,
+      "summary": "The free group chat for friends and their agents",
+      "title_zh": "Filament：朋友及其代理人的免费群聊",
+      "summary_zh": "朋友及其代理人的免费群聊"
+    },
+    {
+      "id": "1a3f53a48b93",
+      "title": "I fired 50 AI agent calls at a $0.05 budget. Here's what got through",
+      "url": "https://dev.to/rohit_rameshkaligitla_1c/i-fired-50-ai-agent-calls-at-a-005-budget-heres-what-got-through-1o6j",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797333304,
+      "fetched_at": 1797334750,
+      "summary": "Say you give an AI agent a budget of five cents. Before each model call, your code checks what has been spent so far. Under budget? Go ahead",
+      "summary_zh": "假设您给人工智能代理五美分的预算。在每次模型调用之前，您的代码都会检查到目前为止已花费的金额。低于预算？前进",
+      "title_zh": "我以 0.05 美元的预算拨打了 50 个人工智能代理电话。这是经历过的事情"
+    },
+    {
+      "id": "ab1fc10032ea",
+      "title": "做了个 Mac 菜单栏小工具 Knot，开源免费。",
+      "url": "https://www.v2ex.com/t/1264961",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797331705,
+      "fetched_at": 1797334750,
+      "summary": "做了个 Mac 菜单栏小工具 Knot，开源免费。 我用它替掉了 Ice、Hammerspoon、Karabiner、Bob：启动器、截图标注、录屏、划词/截图翻译（系统翻译离线免费）、剪贴板历史、两步验证码、问 AI，一个 App 全包。 原生 Swift 写的，不依赖第三方库",
+      "summary_zh": "做了个 Mac 菜单栏小工具 Knot，开源免费。 我用它替掉了 Ice、Hammerspoon、Karabiner、Bob：启动器、截图标注、录屏、划词/截图翻译（系统翻译离线免费）、剪贴板历史、两步验证码、问 AI，一个 App 全包。 原生 Swift 写的，不依赖第三方库"
+    },
+    {
+      "id": "0d79cc9e0a09",
+      "title": "OpenAI's Skydive reverse-engineers itself to create a free, open-source rival",
+      "url": "https://www.neowin.net/news/openais-skydive-reverse-engineers-itself-to-create-a-free-open-source-alternative/",
+      "source": "Hacker News",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797330392,
+      "fetched_at": 1797334750,
+      "summary": "",
+      "title_zh": "OpenAI 的 Skydive 对自身进行逆向工程，创建一个免费的开源竞争对手"
+    },
     {
       "id": "a6b1e7ba28e4",
       "title": "aws us的机器ip（Oregon）咋样，会被送中吗？",
@@ -15,20 +124,6 @@
       "fetched_at": 1797328732,
       "summary": "akko的ip总是送中，这个ip是给朋友用得，我自己套了落地的，但是我也不能自费给他套个落地吧，想着整个免费机器给他当落地了",
       "summary_zh": "akko的ip总是送中，这个ip是给朋友用得，我自己套了落地的，但是我也不能自费给他套个落地吧，想着整个免费机器给他当落地了"
-    },
-    {
-      "id": "19cabb02484b",
-      "title": "Tabbit",
-      "url": "https://www.producthunt.com/products/tabbit-3",
-      "source": "Product Hunt",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797328468,
-      "fetched_at": 1797328732,
-      "summary": "Free AI autocomplete for every app on your Mac",
-      "summary_zh": "适用于 Mac 上每个应用程序的免费 AI 自动完成功能",
-      "title_zh": "Tabbit：适用于 Mac 上每个应用程序的免费 AI 自动完成功能"
     },
     {
       "id": "c4f3e15db196",
@@ -83,20 +178,6 @@
       "fetched_at": 1797328732,
       "summary": "本文是 NatBox 写作比赛参赛作品（Written for the natbox contest， https://natbox.io/contest）。先说清楚：我还没有 NatBox 的服务器，下面是我真实的处境和核对过的官方规则，没测过的性能我不会装测过。 我这一年一直",
       "summary_zh": "本文是 NatBox 写作比赛参赛作品（Written for the natbox contest， NatBox 的服务器，下面是我真实的处境和核对过的官方规则，没测过的性能我不会装测过。 我这一年一直"
-    },
-    {
-      "id": "9f8b7bd911a8",
-      "title": "Filament",
-      "url": "https://www.producthunt.com/products/filament-3",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797321383,
-      "fetched_at": 1797240702,
-      "summary": "The free group chat for friends and their agents",
-      "title_zh": "Filament：朋友及其代理人的免费群聊",
-      "summary_zh": "朋友及其代理人的免费群聊"
     },
     {
       "id": "907eb373ea94",
@@ -396,20 +477,6 @@
       "title_zh": "Sakana 开源了其编码代理——Harness Beat Codex 每项任务 0.33 美元"
     },
     {
-      "id": "0e7dba13e4f0",
-      "title": "Paper 2 v1.1 ($0.00 on 8 GB Laptop): Breached in 9s via Enumeration Narrowing — 60-Rule Whitelist EREC-v2 & 24 Blind A/B",
-      "url": "https://dev.to/cangminghaizuzhi/paper-2-v11-000-on-8-gb-laptop-breached-in-9s-via-enumeration-narrowing-60-rule-whitelist-3l9e",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797300030,
-      "fetched_at": 1797302278,
-      "summary": "Full Paper Title: Anatomy of Micro-Failures & Whitelist Closed-Set External Recursive Error Compilation in Long-Horizon LLM Engineering: Rul",
-      "title_zh": "Paper 2 v1.1（在 8 GB 笔记本电脑上为 0.00 美元）：通过枚举缩小在 9 秒内突破 - 60 规则白名单 EREC-v2 和 24 Blind A/B",
-      "summary_zh": "论文全文标题：远景法学硕士工程中微故障和白名单闭集外部递归错误编译的剖析：Rul"
-    },
-    {
       "id": "6e86ad3960f2",
       "title": "Play Block Puzzle Torture Game Free Online",
       "url": "https://www.blockpuzzletorturegame.net/",
@@ -449,32 +516,18 @@
       "summary_zh": "先让你打折续费，甚至免费赠送时间。到期时间变长后，再让你花更多的钱付费升级。圣诞再打折续费，元旦再让你付费升级。最终目的是让你升级到最高套餐，续费3-5年，套牢。"
     },
     {
-      "id": "d1f644a0736f",
-      "title": "From a 5,950-Star Open-Source Web App to 100+ Paid iOS Users in Week 1: Real Funnel Lessons from US, Australia & Japan",
-      "url": "https://dev.to/ciguang_app/from-a-5950-star-open-source-web-app-to-100-paid-ios-users-in-week-1-real-funnel-lessons-from-3hf6",
-      "source": "Dev.to",
+      "id": "6135513c868e",
+      "title": "cipherwrites/osint-api-snippets-python-client：Free tools for image research. A curated page of tools for verifying photo",
+      "url": "https://github.com/cipherwrites/osint-api-snippets-python-client",
+      "source": "GitHub",
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1797295937,
-      "fetched_at": 1797296135,
-      "summary": "One week ago I shipped a native iOS companion ( Ciguang / Word Atlas ) for my free open-source illustrated IELTS vocabulary web app ( github",
-      "summary_zh": "一周前，我为我的免费开源插图雅思词汇网络应用程序（github）发布了一个原生 iOS 伴侣（Ciguang / Word Atlas）",
-      "title_zh": "第一周从 5,950 星的开源 Web 应用程序到 100 多名付费 iOS 用户：来自美国、澳大利亚和日本的真实漏斗经验教训"
-    },
-    {
-      "id": "bab83ecb73b9",
-      "title": "Sub-Second Voice AI Agents in Vapi, Retell & LiveKit at 1,500 tok/s with $0.06/1M Prefix Caching",
-      "url": "https://dev.to/luka_3f773b010e03a19a242a/sub-second-voice-ai-agents-in-vapi-retell-livekit-at-1500-toks-with-0061m-prefix-caching-1669",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797293899,
-      "fetched_at": 1797296135,
-      "summary": "In production voice agents (Vapi, Retell AI, LiveKit Agents, Pipecat), turn-taking latency is almost entirely LLM TTFT + generation time . O",
-      "summary_zh": "在生产语音代理（Vapi、Retell AI、LiveKit Agents、Pipecat）中，轮流延迟几乎完全是 LLM TTFT + 生成时间。氧",
-      "title_zh": "Vapi、Retell 和 LiveKit 中的亚秒级语音 AI 代理速度为 1,500 tok/s，前缀缓存为 0.06 美元/100 万美元"
+      "ts": 1797295915,
+      "fetched_at": 1797334750,
+      "summary": "Free tools for image research. A curated page of tools for verifying photos, with working demos. FaceOnLive face recognition and liveness ac",
+      "title_zh": "cipherwrites/osint-api-snippets-python-client：用于图像研究的免费工具。用于验证照片的工具的精选页面，以及工作演示。 FaceOnLive 人脸识别和活体交流",
+      "summary_zh": "用于图像研究的免费工具。用于验证照片的工具的精选页面，以及工作演示。 FaceOnLive 人脸识别和活体交流"
     },
     {
       "id": "b3e2e463e3f2",
@@ -754,19 +807,6 @@
       "summary_zh": "原本就是代码小白，如今 AI 时代，各位都是大师了。 TG 频道投稿审核 bot，已开源 MIT： 跑在 Cloudflare Workers + D1 免费额度，不用服务器、不用 Docker"
     },
     {
-      "id": "32b2c6018d41",
-      "title": "Find the encryption a quantum computer will break, and fix it. Free",
-      "url": "https://github.com/miteshpant/rewrap",
-      "source": "Hacker News",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797253219,
-      "fetched_at": 1797254362,
-      "summary": "",
-      "title_zh": "找到量子计算机将破解的加密并修复它。自由的"
-    },
-    {
       "id": "6d36b91da667",
       "title": "做了个在线 AI 改图文字 / 修 AI 生图错字的小工具，免登录每天免费试 2 次，欢迎拍砖",
       "url": "https://www.v2ex.com/t/1264665",
@@ -859,32 +899,6 @@
       "summary": "feat: add openfingerprint.com to APIs, Data, and ML",
       "title_zh": "免费服务清单更新：壮举：将 openfingerprint.com 添加到 API、数据和 ML",
       "summary_zh": "壮举：将 openfingerprint.com 添加到 API、数据和 ML"
-    },
-    {
-      "id": "0c2b40b4cec4",
-      "title": "做了个可以用剪刀的方块消除小游戏，第一关 40 分你几步能过？",
-      "url": "https://www.v2ex.com/t/1264515",
-      "source": "V2EX",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797225589,
-      "fetched_at": 1797231034,
-      "summary": "最近做了个免费的网页小游戏，叫 Block Puzzle Torture。玩法是把纸片方块塞进小棋盘，凑满一行或一列就消掉。最有意思的是，手里的块差一格塞不进去时，可以用剪刀剪掉一格。剪之前能预览，但剪刀次数有限，前面用顺手了，后面就开始后悔 😂 ![纸片方块消除玩法演示](ht",
-      "summary_zh": "最近做了个免费的网页小游戏，叫 Block Puzzle Torture。玩法是把纸片方块塞进小棋盘，凑满一行或一列就消掉。最有意思的是，手里的块差一格塞不进去时，可以用剪刀剪掉一格。剪之前能预览，但剪刀次数有限，前面用顺手了，后面就开始后悔 😂 ![纸片方块消除玩法演示](ht"
-    },
-    {
-      "id": "536a31f1f768",
-      "title": "做了个免费的圣诞头像生成器，照片全程在浏览器本地处理，不上传",
-      "url": "https://www.v2ex.com/t/1264511",
-      "source": "V2EX",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797224895,
-      "fetched_at": 1797231034,
-      "summary": "临近圣诞，想给 Discord、TikTok、Instagram 换个头像，但很多工具要么把照片传到服务器，要么导出带水印，要么帽子是扁平贴纸，贴在照片上很假。所以做了 Christmas PFP(https://christmaspfp.net/) 。 地址：https://c",
-      "summary_zh": "临近圣诞，想给 Discord、TikTok、Instagram 换个头像，但很多工具要么把照片传到服务器，要么导出带水印，要么帽子是扁平贴纸，贴在照片上很假。所以做了 Christmas PFP( 。 地址："
     },
     {
       "id": "2306669c6ae3",
@@ -1243,20 +1257,6 @@
       "summary": "Hi everyone, I'm looking for a VPS in Turkey. If you have any available offers, please feel free to share them here or send me a PM. Thanks!",
       "title_zh": "寻找土耳其的VPS",
       "summary_zh": "大家好，我正在土耳其寻找 VPS。如果您有任何可用的优惠，请随时在这里分享或给我发私信。谢谢！"
-    },
-    {
-      "id": "463097d7c657",
-      "title": "0xCodez/all-uncensored-ai：Your own uncensored AI on your computer or phone. Free, offline, private. One command picks, i",
-      "url": "https://github.com/0xCodez/all-uncensored-ai",
-      "source": "GitHub",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797007783,
-      "fetched_at": 1797092016,
-      "summary": "Your own uncensored AI on your computer or phone. Free, offline, private. One command picks, installs and tunes the best model for your hard",
-      "title_zh": "0xCodez/all-uncensored-ai：您的计算机或手机上的未经审查的人工智能。免费、离线、私密。一个命令即可选择、安装和调整最适合您硬盘的型号",
-      "summary_zh": "您的计算机或手机上的未经审查的人工智能。免费、离线、私密。一个命令即可选择、安装和调整最适合您硬盘的型号"
     },
     {
       "id": "c5b642372236",
