@@ -1,8 +1,22 @@
 {
-  "version": 127,
-  "updatedAt": "2026-12-16T05:55:03+08:00",
-  "fingerprint": "c54c86c525cfa82e47ebb491032d71db2510cf427d3cfa393c4b6fb6ac1c4a74",
+  "version": 128,
+  "updatedAt": "2026-12-16T07:07:36+08:00",
+  "fingerprint": "19c8709df5ca89bf7f8abb52de8623cde625a2bbd797dde57f10d5157eaf3f5e",
   "items": [
+    {
+      "id": "19cabb02484b",
+      "title": "Tabbit",
+      "url": "https://www.producthunt.com/products/tabbit-3",
+      "source": "Product Hunt",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797375671,
+      "fetched_at": 1797328732,
+      "summary": "Free AI autocomplete for every app on your Mac",
+      "title_zh": "Tabbit：适用于 Mac 上每个应用程序的免费 AI 自动完成功能",
+      "summary_zh": "适用于 Mac 上每个应用程序的免费 AI 自动完成功能"
+    },
     {
       "id": "278f95000683",
       "title": "Forks and Spoons: Uniting over AI Differences in Free Software",
@@ -27,8 +41,8 @@
       "ts": 1797370046,
       "fetched_at": 1797371648,
       "summary": "I built IRL proximity chat, that makes connections happen for you while you're hanging out! Works entirely offline, for free, using ultra-wi",
-      "summary_zh": "我构建了 IRL 近距离聊天，让您在闲逛时可以建立联系！使用超无线网络完全离线、免费工作",
-      "title_zh": "Show HN：Voxima - 离线近距离语音聊天，与 AI 代理 (iOS)"
+      "title_zh": "Show HN：Voxima - 离线近距离语音聊天，与 AI 代理 (iOS)",
+      "summary_zh": "我构建了 IRL 近距离聊天，让您在闲逛时可以建立联系！使用超无线网络完全离线、免费工作"
     },
     {
       "id": "54bc07e54ddb",
@@ -54,8 +68,8 @@
       "ts": 1797368859,
       "fetched_at": 1797371648,
       "summary": "If docker pull or docker run stops with \"disk quota exceeded\" while df still shows free space, check how many files your account may hold be",
-      "summary_zh": "如果 docker pull 或 docker run 因“超出磁盘配额”而停止，而 df 仍显示可用空间，请检查您的帐户可以保存多少个文件",
-      "title_zh": "docker pull 说“超出磁盘配额”：检查文件计数"
+      "title_zh": "docker pull 说“超出磁盘配额”：检查文件计数",
+      "summary_zh": "如果 docker pull 或 docker run 因“超出磁盘配额”而停止，而 df 仍显示可用空间，请检查您的帐户可以保存多少个文件"
     },
     {
       "id": "79b6a8abd488",
@@ -68,8 +82,8 @@
       "ts": 1797368779,
       "fetched_at": 1797371648,
       "summary": "LLM Cost Optimization: Caching, Batching, Model Selection, Quantization LLM API costs can spiral from $0 to $50,000/month without proper opt",
-      "summary_zh": "LLM 成本优化：缓存、批处理、模型选择、量化 如果没有适当的选择，LLM API 成本可能会从每月 0 美元上升到 50,000 美元",
-      "title_zh": "LLM 成本优化：缓存、批处理、模型选择、量化"
+      "title_zh": "LLM 成本优化：缓存、批处理、模型选择、量化",
+      "summary_zh": "LLM 成本优化：缓存、批处理、模型选择、量化 如果没有适当的选择，LLM API 成本可能会从每月 0 美元上升到 50,000 美元"
     },
     {
       "id": "c52d07f1404c",
@@ -83,20 +97,6 @@
       "fetched_at": 1797371648,
       "summary": "",
       "title_zh": "韩国推出免费的原生人工智能聊天机器人"
-    },
-    {
-      "id": "19cabb02484b",
-      "title": "Tabbit",
-      "url": "https://www.producthunt.com/products/tabbit-3",
-      "source": "Product Hunt",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797367392,
-      "fetched_at": 1797328732,
-      "summary": "Free AI autocomplete for every app on your Mac",
-      "title_zh": "Tabbit：适用于 Mac 上每个应用程序的免费 AI 自动完成功能",
-      "summary_zh": "适用于 Mac 上每个应用程序的免费 AI 自动完成功能"
     },
     {
       "id": "c6648b4e1260",
@@ -681,6 +681,20 @@
       "summary_zh": "通过语音或文本进行开源实时 Mac 控制。适用于 Claude Code、DeepSeek、Kimi、OpenRouter、OpenAI、Gemini、Groq、MiniMax、Ollam"
     },
     {
+      "id": "244dad2f49ff",
+      "title": "andyanthoine/LazyPoe2：Crafting overlay for Path of Exile 2: hover an item, press a key, and see its tiers, free affixes,",
+      "url": "https://github.com/andyanthoine/LazyPoe2",
+      "source": "GitHub",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797317372,
+      "fetched_at": 1797376008,
+      "summary": "Crafting overlay for Path of Exile 2: hover an item, press a key, and see its tiers, free affixes, the mods that can still roll and their ch",
+      "title_zh": "andyanthoine/LazyPoe2：流亡之路 2 的制作叠加层：悬停一个项目，按下一个键，然后查看它的等级、免费词缀、仍然可以滚动的 mod 及其 ch",
+      "summary_zh": "流亡之路 2 的制作叠加层：悬停一个项目，按下一个键，然后查看它的等级、免费词缀、仍然可以滚动的 mod 及其 ch"
+    },
+    {
       "id": "c45f0260c06a",
       "title": "自己撸了个零广告的桌游计分小程序「朋友局计分」",
       "url": "https://www.v2ex.com/t/1264861",
@@ -1194,20 +1208,6 @@
       "summary": "openai wants $500/mo for astra. this runs the strongest free model your computer can handle. one command, offline, no limits, no refusals.",
       "title_zh": "STARMEXXX/rip-gpt-6.3-astra：openai 想要 500 美元/月购买 astra。这运行您的计算机可以处理的最强大的免费模型。一个命令，离线，没有限制，没有拒绝。",
       "summary_zh": "openai 想要 500 美元/月购买 astra。这运行您的计算机可以处理的最强大的免费模型。一个命令，离线，没有限制，没有拒绝。"
-    },
-    {
-      "id": "5442d14cfa1d",
-      "title": "OpenVFXStudio/Open-VFX-Studio：Make AI videos for free and edit them with your own agent. Open-source Hugging Face models",
-      "url": "https://github.com/OpenVFXStudio/Open-VFX-Studio",
-      "source": "GitHub",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797089222,
-      "fetched_at": 1797132217,
-      "summary": "Make AI videos for free and edit them with your own agent. Open-source Hugging Face models for video, image, music and voice run on your PC,",
-      "title_zh": "OpenVFXStudio/Open-VFX-Studio：免费、开源的 AI 视频编辑器和本地 AI 视频生成器。您自己的代理（Claude Code、Codex、Gemini）通过 MCP 进行编辑；开源我",
-      "summary_zh": "免费、开源的 AI 视频编辑器和本地 AI 视频生成器。您自己的代理（Claude Code、Codex、Gemini）通过 MCP 进行编辑；开源我"
     },
     {
       "id": "b7709b5b7caa",
