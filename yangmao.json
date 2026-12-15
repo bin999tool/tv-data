@@ -1,8 +1,89 @@
 {
-  "version": 126,
-  "updatedAt": "2026-12-16T04:48:15+08:00",
-  "fingerprint": "0f395171d05bd66cfbdc594eb09e0a56e395beba35a808128a2a1ee813432471",
+  "version": 127,
+  "updatedAt": "2026-12-16T05:55:03+08:00",
+  "fingerprint": "c54c86c525cfa82e47ebb491032d71db2510cf427d3cfa393c4b6fb6ac1c4a74",
   "items": [
+    {
+      "id": "278f95000683",
+      "title": "Forks and Spoons: Uniting over AI Differences in Free Software",
+      "url": "https://www.oblomovka.com/wp/2026/11/16/forks-and-spoons-uniting-over-ai-differences-in-free-software/",
+      "source": "Hacker News",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797370176,
+      "fetched_at": 1797371648,
+      "summary": "",
+      "title_zh": "叉子和勺子：通过自由软件中的人工智能差异团结起来"
+    },
+    {
+      "id": "31709342200d",
+      "title": "Show HN: Voxima- offline proximity voice chat, with AI agents (iOS)",
+      "url": "https://apps.apple.com/us/app/voxima/id6831063666",
+      "source": "Hacker News",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797370046,
+      "fetched_at": 1797371648,
+      "summary": "I built IRL proximity chat, that makes connections happen for you while you're hanging out! Works entirely offline, for free, using ultra-wi",
+      "summary_zh": "我构建了 IRL 近距离聊天，让您在闲逛时可以建立联系！使用超无线网络完全离线、免费工作",
+      "title_zh": "Show HN：Voxima - 离线近距离语音聊天，与 AI 代理 (iOS)"
+    },
+    {
+      "id": "54bc07e54ddb",
+      "title": "Computer use in the Gemini app for Mac for free",
+      "url": "https://gemini.google/release-notes/",
+      "source": "Hacker News",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797368876,
+      "fetched_at": 1797371648,
+      "summary": "",
+      "title_zh": "免费在 Mac 版 Gemini 应用程序中使用计算机"
+    },
+    {
+      "id": "0d2b99a383d4",
+      "title": "docker pull says \"disk quota exceeded\": check the file count",
+      "url": "https://dev.to/vainamoinen/docker-pull-says-disk-quota-exceeded-check-the-file-count-1h29",
+      "source": "Dev.to",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797368859,
+      "fetched_at": 1797371648,
+      "summary": "If docker pull or docker run stops with \"disk quota exceeded\" while df still shows free space, check how many files your account may hold be",
+      "summary_zh": "如果 docker pull 或 docker run 因“超出磁盘配额”而停止，而 df 仍显示可用空间，请检查您的帐户可以保存多少个文件",
+      "title_zh": "docker pull 说“超出磁盘配额”：检查文件计数"
+    },
+    {
+      "id": "79b6a8abd488",
+      "title": "LLM Cost Optimization: Caching, Batching, Model Selection, Quantization",
+      "url": "https://dev.to/l_o_54c2eee843f12a844b051/llm-cost-optimization-caching-batching-model-selection-quantization-8ml",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797368779,
+      "fetched_at": 1797371648,
+      "summary": "LLM Cost Optimization: Caching, Batching, Model Selection, Quantization LLM API costs can spiral from $0 to $50,000/month without proper opt",
+      "summary_zh": "LLM 成本优化：缓存、批处理、模型选择、量化 如果没有适当的选择，LLM API 成本可能会从每月 0 美元上升到 50,000 美元",
+      "title_zh": "LLM 成本优化：缓存、批处理、模型选择、量化"
+    },
+    {
+      "id": "c52d07f1404c",
+      "title": "South Korea introduces free native AI chatbots",
+      "url": "https://www.dw.com/en/south-korea-introduces-free-native-ai-chatbots/a-80227535",
+      "source": "Hacker News",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797368671,
+      "fetched_at": 1797371648,
+      "summary": "",
+      "title_zh": "韩国推出免费的原生人工智能聊天机器人"
+    },
     {
       "id": "19cabb02484b",
       "title": "Tabbit",
@@ -30,6 +111,19 @@
       "summary": "Monomem is my free (MIT) MCP server that gives all your AI coding agents — Claude Code, Cursor, Codex, Gemini CLI, Claude Desktop — one shar",
       "summary_zh": "Monomem 是我的免费 (MIT) MCP 服务器，为您提供所有 AI 编码代理 — Claude Code、Cursor、Codex、Gemini CLI、Claude Desktop — 一个共享",
       "title_zh": "我让四个人工智能代理强化我的内存服务器。第五个人找到了他们挖的洞。"
+    },
+    {
+      "id": "7c30e44188c5",
+      "title": "🎉庆祝一下敲出了第二个龟壳",
+      "url": "https://www.nodeseek.com/post-1132861-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797366525,
+      "fetched_at": 1797371648,
+      "summary": "第一个敲的东京的，刚刚敲个圣何塞的。手上还有1张卡，思考思考撬哪里的p.s请教一下各位佬，现在升级号还是24gbram+4OCPU+200gb存储免费么",
+      "summary_zh": "第一个敲的东京的，刚刚敲个圣何塞的。手上还有1张卡，思考思考撬哪里的p.s请教一下各位佬，现在升级号还是24gbram+4OCPU+200gb存储免费么"
     },
     {
       "id": "c3b28deeb593",
@@ -482,20 +576,6 @@
       "summary_zh": "一款用药提醒+药箱管理的 APP 1.使用手册 2.为什么做这个 app 3.免费 1 个月 Pro 会员，限时免费送"
     },
     {
-      "id": "1a3f53a48b93",
-      "title": "I fired 50 AI agent calls at a $0.05 budget. Here's what got through",
-      "url": "https://dev.to/rohit_rameshkaligitla_1c/i-fired-50-ai-agent-calls-at-a-005-budget-heres-what-got-through-1o6j",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797333304,
-      "fetched_at": 1797334750,
-      "summary": "Say you give an AI agent a budget of five cents. Before each model call, your code checks what has been spent so far. Under budget? Go ahead",
-      "summary_zh": "假设您给人工智能代理五美分的预算。在每次模型调用之前，您的代码都会检查到目前为止已花费的金额。低于预算？前进",
-      "title_zh": "我以 0.05 美元的预算拨打了 50 个人工智能代理电话。这是经历过的事情"
-    },
-    {
       "id": "ab1fc10032ea",
       "title": "做了个 Mac 菜单栏小工具 Knot，开源免费。",
       "url": "https://www.v2ex.com/t/1264961",
@@ -533,20 +613,6 @@
       "fetched_at": 1797328732,
       "summary": "akko的ip总是送中，这个ip是给朋友用得，我自己套了落地的，但是我也不能自费给他套个落地吧，想着整个免费机器给他当落地了",
       "summary_zh": "akko的ip总是送中，这个ip是给朋友用得，我自己套了落地的，但是我也不能自费给他套个落地吧，想着整个免费机器给他当落地了"
-    },
-    {
-      "id": "c4f3e15db196",
-      "title": "Searching for Voice.ai alternatives? Which Voice.ai do you mean?",
-      "url": "https://dev.to/dograh/searching-for-voiceai-alternatives-which-voiceai-do-you-mean-2fp",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797327856,
-      "fetched_at": 1797328732,
-      "summary": "Searches for Voice.ai alternatives turn up muddled lists, and the reason is simple. Voice.ai is three products on one site. One is a free vo",
-      "summary_zh": "搜索 Voice.ai 替代品会出现混乱的列表，原因很简单。 Voice.ai 是一个网站上的三种产品。一种是免费语音",
-      "title_zh": "正在寻找 Voice.ai 替代品？您指的是哪个 Voice.ai？"
     },
     {
       "id": "9bb6d6061626",
@@ -721,19 +787,6 @@
       "summary_zh": "历时 7 个多月每天高强度开发打磨，macOS 原生（系统要求 13.0+，只支持 Apple Silicon）。 核心流程很简单：添加包含同名视频和字幕的文件夹并索引 - 搜索字幕 - 进入全部搜索结果的队列并观看。本地测试，几百个动漫字幕，搜索の，返回 78000 个结果，页"
     },
     {
-      "id": "1697cd99a37e",
-      "title": "Deploying NixOS to Oracle Cloud Free Tier ARM Instances (2025)",
-      "url": "https://erikparawell.com/oracle-cloud-nixos.html",
-      "source": "Hacker News",
-      "category": "服务器与容器",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797305584,
-      "fetched_at": 1797308079,
-      "summary": "",
-      "title_zh": "将 NixOS 部署到 Oracle Cloud 免费层级 ARM 实例 (2025)"
-    },
-    {
       "id": "b20ff230270b",
       "title": "分享一个免费免登录的原创网页游戏站 XEROSH / 星入幻境（62 款自研游戏，含 3D、好友联机与排行榜）",
       "url": "https://www.v2ex.com/t/1264775",
@@ -745,32 +798,6 @@
       "fetched_at": 1797308079,
       "summary": "分享一个持续打磨中的免费原创网页游戏站 **星入幻境（XEROSH）**，所有游戏打开浏览器就能玩，电脑、平板和手机都可以，**免下载、免注册、无弹窗广告**，每次打开默认静音。 - 中文版：https://www.xrhshui.com/zh/ - English: https",
       "summary_zh": "分享一个持续打磨中的免费原创网页游戏站 **星入幻境（XEROSH）**，所有游戏打开浏览器就能玩，电脑、平板和手机都可以，**免下载、免注册、无弹窗广告**，每次打开默认静音。 - 中文版： - English: https"
-    },
-    {
-      "id": "6e86ad3960f2",
-      "title": "Play Block Puzzle Torture Game Free Online",
-      "url": "https://www.blockpuzzletorturegame.net/",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797296528,
-      "fetched_at": 1797302278,
-      "summary": "",
-      "title_zh": "免费在线玩块拼图酷刑游戏"
-    },
-    {
-      "id": "eeb3bb8d537a",
-      "title": "Show HN: ChalkPair – a real-time meeting room in Phoenix LiveView, $0/month",
-      "url": "https://github.com/guihubie/chalkpair-liveview",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797296285,
-      "fetched_at": 1797302278,
-      "summary": "",
-      "title_zh": "Show HN：ChalkPair – Phoenix LiveView 中的实时会议室，0 美元/月"
     },
     {
       "id": "8e95e79c1834",
@@ -853,19 +880,6 @@
       "fetched_at": 1797296135,
       "summary": "写了个免费开源的文字转语音桌面端 Text to Voice Studio（MIT），Tauri 2.0 + 纯 Rust，macOS 安装包 5MB 左右，也打了 Windows、Linux 和 Android 的包。 平时用 edge-tts 给文章和视频配音，要装 Pyth",
       "summary_zh": "写了个免费开源的文字转语音桌面端 Text to Voice Studio（MIT），Tauri 2.0 + 纯 Rust，macOS 安装包 5MB 左右，也打了 Windows、Linux 和 Android 的包。 平时用 edge-tts 给文章和视频配音，要装 Pyth"
-    },
-    {
-      "id": "cedf18354ab7",
-      "title": "Show HN: Free ASO score for App Store and Google Play listings, no signup",
-      "url": "https://useapogee.app/free-aso-score/",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797289356,
-      "fetched_at": 1797291674,
-      "summary": "",
-      "title_zh": "显示 HN：App Store 和 Google Play 列表的免费 ASO 分数，无需注册"
     },
     {
       "id": "0ea3d6d24e83",
@@ -1040,18 +1054,6 @@
       "summary": "Free, on-device photo and video search",
       "title_zh": "Floodlight：免费的设备上照片和视频搜索",
       "summary_zh": "免费的设备上照片和视频搜索"
-    },
-    {
-      "id": "b81624103e3f",
-      "title": "Qwen4-35B-A3B-FP8（文本）免费测试，colab部署。",
-      "url": "https://www.nodeseek.com/post-1128108-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797216701,
-      "fetched_at": 1797216707,
-      "summary": ""
     },
     {
       "id": "e20a83eab623",
