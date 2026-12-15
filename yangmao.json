@@ -1,8 +1,144 @@
 {
-  "version": 116,
-  "updatedAt": "2026-12-15T12:15:17+08:00",
-  "fingerprint": "a85cc553ba5b12f758e63f45230d66523d64f9431d6edf33c7577cb0e2d820ca",
+  "version": 117,
+  "updatedAt": "2026-12-15T14:04:26+08:00",
+  "fingerprint": "949eddae074c5b6fece8df37eca5d4b25ca8dfa15998f2902b24620d09881573",
   "items": [
+    {
+      "id": "6aaedaea24b9",
+      "title": "A free, web-based spiderman-style swing-through-city game",
+      "url": "https://swingverse.app/",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797314365,
+      "fetched_at": 1797314538,
+      "summary": "",
+      "title_zh": "一款免费的、基于网络的蜘蛛侠风格的城市摇摆游戏"
+    },
+    {
+      "id": "dba46b5d5145",
+      "title": "【雷云】超低价图一乐nat vps服务商，试营业，送10台免费机器",
+      "url": "https://www.nodeseek.com/post-1130768-1",
+      "source": "NodeSeek",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797314238,
+      "fetched_at": 1797314538,
+      "summary": "vibe出来的玩的，不指望赚钱，接下来应该会搞搞活动送点免费机器玩玩https://www.thundervps.cloud/超廉价图一乐玩具小鸡便宜到像一杯奶茶，专为实验学习、Linux练手、挂探针与灵车收藏家准备。不保证SLA、不保证数据安全，但站长会尽量保证可用——超廉价产",
+      "summary_zh": "vibe出来的玩的，不指望赚钱，接下来应该会搞搞活动送点免费机器玩玩"
+    },
+    {
+      "id": "fa0488d191db",
+      "title": "Background removal after remove.bg closed: free routes compared",
+      "url": "https://dev.to/aiworkbenchnotes/background-removal-after-removebg-closed-free-routes-compared-2455",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797314097,
+      "fetched_at": 1797314538,
+      "summary": "For years, remove.bg was the default answer to one small job: drop a photo, get a clean cut-out. If your listing workflow, slide deck or thu",
+      "summary_zh": "多年来，remove.bg 一直是一项小工作的默认答案：放下一张照片，进行干净的剪切。如果您的列表工作流程、幻灯片或周四",
+      "title_zh": "关闭remove.bg后的后台删除：免费路线比较"
+    },
+    {
+      "id": "d43f47332dc3",
+      "title": "DiscordiumShop: a free, open-source web shop bridge for Paper & Folia servers",
+      "url": "https://dev.to/discordiumdev/discordiumshop-a-free-open-source-web-shop-bridge-for-paper-folia-servers-5a4i",
+      "source": "Dev.to",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797313992,
+      "fetched_at": 1797314538,
+      "summary": "Running a Minecraft server often means selling ranks, kits or cosmetics to cover hosting. Most store plugins are closed-source or tied to pa",
+      "summary_zh": "运行 Minecraft 服务器通常意味着出售排名、套件或化妆品来支付托管费用。大多数商店插件都是闭源的或与 pa 捆绑在一起",
+      "title_zh": "DiscordiumShop：用于 Paper 和 Folia 服务器的免费开源网络商店桥"
+    },
+    {
+      "id": "9f8b7bd911a8",
+      "title": "Filament",
+      "url": "https://www.producthunt.com/products/filament-3",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797313885,
+      "fetched_at": 1797240702,
+      "summary": "The free group chat for friends and their agents",
+      "title_zh": "Filament：朋友及其代理人的免费群聊",
+      "summary_zh": "朋友及其代理人的免费群聊"
+    },
+    {
+      "id": "2d494ba69dfe",
+      "title": "The file renamed successfully. Why did my Rust app still freeze?",
+      "url": "https://dev.to/masihmoafi/the-file-renamed-successfully-why-did-my-rust-app-still-freeze-2meh",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797313383,
+      "fetched_at": 1797314538,
+      "summary": "A Linux user reported two problems in Rustidian, my Markdown editor. Renaming a note failed, and the window froze for several seconds. After",
+      "summary_zh": "一位 Linux 用户报告了我的 Markdown 编辑器 Rustidian 中的两个问题。重命名笔记失败，窗口冻结了几秒钟。后",
+      "title_zh": "文件重命名成功。为什么我的 Rust 应用程序仍然冻结？"
+    },
+    {
+      "id": "fef66b750bde",
+      "title": "翻了一圈海外免费塔罗站",
+      "url": "https://www.v2ex.com/t/1264820",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797310988,
+      "fetched_at": 1797314538,
+      "summary": "最近调研海外小工具赛道，顺手逛了十几个排在 Google 前面的塔罗算命站点，几乎都是收费的，要不然就是一个对话框，没有什么参与感。 其实很多搜这类词的老外，压根不想找真人大师算命，就是半夜纠结一件事睡不着，想找个安静的地方抽几张牌理理思路。结果刚打开网页就被各种倒计时和付费墙追",
+      "summary_zh": "最近调研海外小工具赛道，顺手逛了十几个排在 Google 前面的塔罗算命站点，几乎都是收费的，要不然就是一个对话框，没有什么参与感。 其实很多搜这类词的老外，压根不想找真人大师算命，就是半夜纠结一件事睡不着，想找个安静的地方抽几张牌理理思路。结果刚打开网页就被各种倒计时和付费墙追"
+    },
+    {
+      "id": "108cd114a8f6",
+      "title": "Free AI Mastering",
+      "url": "https://www.producthunt.com/products/free-ai-mastering",
+      "source": "Product Hunt",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797310584,
+      "fetched_at": 1797153668,
+      "summary": "AI mastering that runs in your browser – no upload to master",
+      "title_zh": "Free AI Mastering：在浏览器中运行的 AI 母带处理 – 无需上传至母带",
+      "summary_zh": "在浏览器中运行的 AI 母带处理 – 无需上传至母带"
+    },
+    {
+      "id": "34fa2a1dec87",
+      "title": "Codec Flow Has a Free Front Door. $CODEC Is Not in the Checkout Yet.",
+      "url": "https://dev.to/febrian_permana_cb5fcc54e/codec-flow-has-a-free-front-door-codec-is-not-in-the-checkout-yet-6aa",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797308550,
+      "fetched_at": 1797314538,
+      "summary": "Analysis checked 15 December 2026. AI-created for a Myceli bounty. Codec Flow wants to be the execution layer for robotics: AI agents called",
+      "summary_zh": "分析于 2026 年 12 月 15 日进行检查。人工智能为 Myceli 赏金而创建。 Codec Flow 希望成为机器人技术的执行层：称为 AI 代理",
+      "title_zh": "编解码器流有一个免费的前门。 $CODEC 尚未进入结帐状态。"
+    },
+    {
+      "id": "32aa0e384490",
+      "title": "Free Open-Source Tools for Managing Your AI Stack and Database",
+      "url": "https://vektormemory.com/blog/3-free-open-source-tools-ai-database-management-vek-sync-via-vex",
+      "source": "Hacker News",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797308079,
+      "fetched_at": 1797314538,
+      "summary": "",
+      "title_zh": "用于管理人工智能堆栈和数据库的免费开源工具"
+    },
     {
       "id": "f235baa4cae5",
       "title": "Expose Localhost to the Internet with One Command — A Free ngrok Alternative",
@@ -14,22 +150,8 @@
       "ts": 1797308076,
       "fetched_at": 1797308079,
       "summary": "The \"send me a demo link\" problem You just finished a feature and your client asks: \"Send me a demo link so I can check it on my phone.\" But",
-      "summary_zh": "“向我发送演示链接”问题您刚刚完成一项功能，您的客户询问：“向我发送演示链接，以便我可以在手机上查看它。”但",
-      "title_zh": "使用一个命令将本地主机公开到 Internet — 一种免费的 ngrok 替代方案"
-    },
-    {
-      "id": "9f8b7bd911a8",
-      "title": "Filament",
-      "url": "https://www.producthunt.com/products/filament-3",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797307859,
-      "fetched_at": 1797240702,
-      "summary": "The free group chat for friends and their agents",
-      "title_zh": "Filament：朋友及其代理人的免费群聊",
-      "summary_zh": "朋友及其代理人的免费群聊"
+      "title_zh": "使用一个命令将本地主机公开到 Internet — 一种免费的 ngrok 替代方案",
+      "summary_zh": "“向我发送演示链接”问题您刚刚完成一项功能，您的客户询问：“向我发送演示链接，以便我可以在手机上查看它。”但"
     },
     {
       "id": "8c72ffcc3edb",
@@ -355,20 +477,6 @@
       "title_zh": "小组讨论：Emacs、法学硕士和自由软件"
     },
     {
-      "id": "108cd114a8f6",
-      "title": "Free AI Mastering",
-      "url": "https://www.producthunt.com/products/free-ai-mastering",
-      "source": "Product Hunt",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797274147,
-      "fetched_at": 1797153668,
-      "summary": "AI mastering that runs in your browser – no upload to master",
-      "title_zh": "Free AI Mastering：在浏览器中运行的 AI 母带处理 – 无需上传至母带",
-      "summary_zh": "在浏览器中运行的 AI 母带处理 – 无需上传至母带"
-    },
-    {
       "id": "bdb81458ba15",
       "title": "A free MCP server that answers Jira and Confluence how-to questions (and checks your JQL)",
       "url": "https://dev.to/ritompuzari/a-free-mcp-server-that-answers-jira-and-confluence-how-to-questions-and-checks-your-jql-4mk0",
@@ -407,20 +515,6 @@
       "fetched_at": 1797272837,
       "summary": "GoogleGemini宣布新的智能体功能开始推出：支持单一持续会话、晨间简报与紧急事项提醒，并可同时委派多个任务（如查找优惠、致电本地商家、用GooglePay结账），实时查看进度并随时接手。全文：https://aicove.net/news/20261215-aa75f8c",
       "summary_zh": "GoogleGemini宣布新的智能体功能开始推出：支持单一持续会话、晨间简报与紧急事项提醒，并可同时委派多个任务（如查找优惠、致电本地商家、用GooglePay结账），实时查看进度并随时接手。全文："
-    },
-    {
-      "id": "76d37772e2b8",
-      "title": "Cloudflare Workers AI (10,000 Free Neurons/Day) vs NVIDIA NIM vs Vercel AI Gateway (2026)",
-      "url": "https://dev.to/thepraticalstack/cloudflare-workers-ai-10000-free-neuronsday-vs-nvidia-nim-vs-vercel-ai-gateway-2026-63n",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797269460,
-      "fetched_at": 1797272837,
-      "summary": "By The Practical Stack Research Desk — a condensed companion to our full guide: Cloudflare Workers AI (10,000 Free Neurons/Day) vs NVIDIA NI",
-      "summary_zh": "作者：The Practical Stack Research Desk — 我们完整指南的精简版：Cloudflare Workers AI（10,000 个免费神经元/天）与 NVIDIA NI",
-      "title_zh": "Cloudflare Workers AI（10,000 个免费神经元/天）与 NVIDIA NIM 与 Vercel AI Gateway (2026)"
     },
     {
       "id": "0b2eaff3b754",
@@ -476,20 +570,6 @@
       "title_zh": "5balls – iOS 上一款平静的 Color Lines 拼图，免费，没有广告或跟踪"
     },
     {
-      "id": "297f75de21cf",
-      "title": "Your customers shouldn't need an app to book a haircut",
-      "url": "https://dev.to/virabuilds/your-customers-shouldnt-need-an-app-to-book-a-haircut-7c9",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797266209,
-      "fetched_at": 1797268006,
-      "summary": "Picture a customer who has just found your salon, barbershop, or clinic. They like your prices, they have a free afternoon, and they are rea",
-      "summary_zh": "想象一下一位刚刚找到您的沙龙、理发店或诊所的顾客。他们喜欢你的价格，他们有一个空闲的下午，而且他们很乐意",
-      "title_zh": "您的客户不应该需要应用程序来预订理发"
-    },
-    {
       "id": "10c0285793e3",
       "title": "SysLock Agent – AI-assisted Linux server monitoring – Free plan ($0/mo, 5 servers) – public beta",
       "url": "https://lowendtalk.com/discussion/225041/syslock-agent-ai-assisted-linux-server-monitoring-free-plan-0-mo-5-servers-public-beta",
@@ -502,20 +582,6 @@
       "summary": "Hi LET, I'm Levente, co-managing director of SystemLock Kft., a small Hungarian hosting company. We built SysLock Agent to look after our ow",
       "title_zh": "SysLock Agent – AI 辅助 Linux 服务器监控 – 免费计划（0 美元/月，5 台服务器） – 公开测试版",
       "summary_zh": "大家好，LET，我是 Levente，是一家匈牙利小型托管公司 SystemLock Kft. 的联席董事总经理。我们构建了 SysLock 代理来管理我们的流程"
-    },
-    {
-      "id": "8a21d34b5700",
-      "title": "I Built 15 Free Browser Tools & 60+ No-AI CC0 Game Assets for Indie Devs (Zero Sign-Up)",
-      "url": "https://dev.to/oscarinusz/i-built-15-free-browser-tools-60-no-ai-cc0-game-assets-for-indie-devs-zero-sign-up-1238",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797260614,
-      "fetched_at": 1797261681,
-      "summary": "Most browser utilities for indie devs and streamers throw paywalls or watermarks at you just to slice a spritesheet, preview a dungeon tilem",
-      "summary_zh": "大多数独立开发者和主播的浏览器实用程序都会向您抛出付费墙或水印，只是为了切片精灵表、预览地下城瓷砖",
-      "title_zh": "我为独立开发者构建了 15 个免费浏览器工具和 60 多个非 AI CC0 游戏资源（零注册）"
     },
     {
       "id": "386ca207cdfa",
@@ -542,20 +608,6 @@
       "fetched_at": 1797261681,
       "summary": "无聊做了个好玩的 上传父母的照片，预测你孩子会长什么样 https://babygenerator.dev/",
       "summary_zh": "无聊做了个好玩的 上传父母的照片，预测你孩子会长什么样"
-    },
-    {
-      "id": "01a0453ddeec",
-      "title": "This week in AI: OpenAI's sales to companies ran 42% under plan. Free usage instead.",
-      "url": "https://dev.to/technicdev/this-week-in-ai-openais-sales-to-companies-ran-42-under-plan-free-usage-instead-350b",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797256804,
-      "fetched_at": 1797261681,
-      "summary": "Every morning technic.dev sends one short AI briefing for people who build and lead, with every section checked against the sources it cites",
-      "summary_zh": "每天早上 technic.dev 都会向构建和领导者发送一份简短的 AI 简报，每个部分都会根据其引用的来源进行检查",
-      "title_zh": "本周人工智能领域：OpenAI 对企业的销售额比计划低 42%。免费使用。"
     },
     {
       "id": "263510a9a386",
@@ -662,32 +714,6 @@
       "summary": "Run a free, local coding AI distilled from Fable 5's coding traces: step-by-step setup for llama.cpp, VS Code and OpenCode. No API key.",
       "title_zh": "RitOnchain/awesome-free-fable：运行从《神鬼寓言 5》的编码轨迹中提取的免费本地编码 AI：llama.cpp、VS Code 和 OpenCode 的分步设置。没有 API 密钥。",
       "summary_zh": "运行从《神鬼寓言 5》的编码轨迹中提取的免费本地编码 AI：llama.cpp、VS Code 和 OpenCode 的分步设置。没有 API 密钥。"
-    },
-    {
-      "id": "d74c1a36b73f",
-      "title": "I created a free digital book about AI as a CS student",
-      "url": "https://drive.google.com/file/d/1pTMgAidboBsEYg0g5BeQL5qBTyINB-kc/view?usp=sharing",
-      "source": "Hacker News",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797244418,
-      "fetched_at": 1797248082,
-      "summary": "",
-      "title_zh": "作为一名计算机科学学生，我创建了一本关于人工智能的免费数字书"
-    },
-    {
-      "id": "b40910233b82",
-      "title": "Free vs. Paid DMARC Monitoring: An Honest Decision Framework",
-      "url": "https://dmarcguard.io/blog/free-vs-paid-dmarc-monitoring/",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797242587,
-      "fetched_at": 1797248082,
-      "summary": "",
-      "title_zh": "免费与付费 DMARC 监控：诚实的决策框架"
     },
     {
       "id": "c0860f32be5c",
@@ -915,19 +941,6 @@
       "summary_zh": "🇺🇸美国洛杉矶·三网优化CPU2Core内存1GB硬盘10GBNVMe带宽100Mbps流量100GB💻基本信息++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[1m硬"
     },
     {
-      "id": "b28d6be99e36",
-      "title": "做了个网页表格转 Excel 的 Chrome 扩展，保留 SKU 前导零和长订单号，想找库存/采购场景实测",
-      "url": "https://www.v2ex.com/t/1264369",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797177467,
-      "fetched_at": 1797180642,
-      "summary": "开发者自荐：GridSail 是我做的一个小工具，主要面向需要从网页整理库存、供应商价格表、研究数据的人。当前扩展功能免费，无需账号，表格在本机处理。 ## 想解决的具体问题 - `000042` 这样的 SKU 导出后变成 `42`； - 长订单号进 Excel 后被科学计数法",
-      "summary_zh": "开发者自荐：GridSail 是我做的一个小工具，主要面向需要从网页整理库存、供应商价格表、研究数据的人。当前扩展功能免费，无需账号，表格在本机处理。 ## 想解决的具体问题 - `000042` 这样的 SKU 导出后变成 `42`； - 长订单号进 Excel 后被科学计数法"
-    },
-    {
       "id": "9bd73054d3a0",
       "title": "最近免费GPT中转怎么这么多 又注册个能爽蹬的",
       "url": "https://www.nodeseek.com/post-1127482-1",
@@ -953,19 +966,6 @@
       "summary": "Your own $0/mo local AI coding agent. One command scans your GPU/RAM, picks the strongest local coding model, tunes 16K-128K context in Olla",
       "title_zh": "Gipppp121/free-code-agent：您自己的 0 美元/月本地 AI 编码代理。一个命令扫描您的 GPU/RAM，选择最强的本地编码模型，在 Olla 中调整 16K-128K 上下文",
       "summary_zh": "您自己的 0 美元/月本地 AI 编码代理。一个命令扫描您的 GPU/RAM，选择最强的本地编码模型，在 Olla 中调整 16K-128K 上下文"
-    },
-    {
-      "id": "d0b575203400",
-      "title": "龟壳非主区免费吗？",
-      "url": "https://www.nodeseek.com/post-1127327-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797172685,
-      "fetched_at": 1797172824,
-      "summary": "龟壳撬开了，主区域是新加坡，已绑卡升级，如果在东京开机器（4核24G内）是否免费？问了几个AI，答案都不一样，有试过的兄弟吗？muse回答：不免费，不管是否绑卡升级，免费的CPU和内存额度只能用于主区域，其他区域都是付费的gemini回答：免费，免费的CPU和内存额度能用于所有区",
-      "summary_zh": "龟壳撬开了，主区域是新加坡，已绑卡升级，如果在东京开机器（4核24G内）是否免费？问了几个AI，答案都不一样，有试过的兄弟吗？muse回答：不免费，不管是否绑卡升级，免费的CPU和内存额度只能用于主区域，其他区域都是付费的gemini回答：免费，免费的CPU和内存额度能用于所有区"
     },
     {
       "id": "12803262ac12",
@@ -1395,7 +1395,7 @@
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1797307888,
+      "ts": 1797314499,
       "fetched_at": 1797240702,
       "summary": "Scrape TikTok, YouTube, Reddit for free.",
       "title_zh": "Monid: Free Social API：免费抓取 TikTok、YouTube、Reddit。",
