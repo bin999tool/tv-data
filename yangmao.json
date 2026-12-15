@@ -1,8 +1,88 @@
 {
-  "version": 117,
-  "updatedAt": "2026-12-15T14:04:26+08:00",
-  "fingerprint": "949eddae074c5b6fece8df37eca5d4b25ca8dfa15998f2902b24620d09881573",
+  "version": 118,
+  "updatedAt": "2026-12-15T15:59:38+08:00",
+  "fingerprint": "5c6f89ed339a25672f65a7b5cca64f967002875e1724e7f7cb05c2d0920145bd",
   "items": [
+    {
+      "id": "9f8b7bd911a8",
+      "title": "Filament",
+      "url": "https://www.producthunt.com/products/filament-3",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797321383,
+      "fetched_at": 1797240702,
+      "summary": "The free group chat for friends and their agents",
+      "title_zh": "Filament：朋友及其代理人的免费群聊",
+      "summary_zh": "朋友及其代理人的免费群聊"
+    },
+    {
+      "id": "907eb373ea94",
+      "title": "Korea launches free AI agents nationwide",
+      "url": "https://www.koreajoongangdaily.com/business/korea-launches-free-ai-agents-nationwide/13023255",
+      "source": "Hacker News",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797321133,
+      "fetched_at": 1797321520,
+      "summary": "",
+      "title_zh": "韩国在全国范围内推出免费人工智能代理"
+    },
+    {
+      "id": "7afaee400d8a",
+      "title": "VIPCloud LAX-Pro.VPS.Linux-Free 第三月深度复测",
+      "url": "https://www.nodeseek.com/post-1131121-1",
+      "source": "NodeSeek",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797321106,
+      "fetched_at": 1797321520,
+      "summary": "前情回顾：第1个月（开箱贴）：0.1元上车，初探配置和NQ/TQ，打算拿来反代面板。第2个月（第二月分享）：年底太忙吃灰，结果赶上严打全军覆没，唯独它稳得过分，临时顶上当了救命跳板机。说实话第三个月也还是没顾上迁重服务上去😂，不过截至今天已经零重启连续开机58天11小时了。前两篇",
+      "summary_zh": "前情回顾：第1个月（开箱贴）：0.1元上车，初探配置和NQ/TQ，打算拿来反代面板。第2个月（第二月分享）：年底太忙吃灰，结果赶上严打全军覆没，唯独它稳得过分，临时顶上当了救命跳板机。说实话第三个月也还是没顾上迁重服务上去😂，不过截至今天已经零重启连续开机58天11小时了。前两篇"
+    },
+    {
+      "id": "b0e7bf875574",
+      "title": "【VT Intelligence】VTI Astra 6.3 模型上新，默认 1M 上下文无阶梯价 + 免费 Fast 模式，限时1折(0.1x)狠狠蹬！",
+      "url": "https://www.nodeseek.com/post-1131118-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797321027,
+      "fetched_at": 1797321520,
+      "summary": "1M上下文是标配，Fast默认开启，两项都不加价。VTIAstra6.3默认提供100万Token的上下文窗口。无论是1万Token的对话，还是50万Token的长文档，都按实际用量计费，Token单价不随上下文长度分档上调。Fast模式沿用普通模式的单价，不另收加速费。活动期间",
+      "summary_zh": "1M上下文是标配，Fast默认开启，两项都不加价。VTIAstra6.3默认提供100万Token的上下文窗口。无论是1万Token的对话，还是50万Token的长文档，都按实际用量计费，Token单价不随上下文长度分档上调。Fast模式沿用普通模式的单价，不另收加速费。活动期间"
+    },
+    {
+      "id": "93a57ae09023",
+      "title": "ACE Music V1 Flash: Chạy cục bộ miễn phí",
+      "url": "https://dev.to/sebbasstian/ace-music-v1-flash-chay-cuc-bo-mien-phi-52od",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797317965,
+      "fetched_at": 1797321520,
+      "summary": "Trả lời nhanh: ACE Music V1 Flash là mô hình text-to-song mã nguồn mở mà bạn có thể chạy trên máy của mình với chi phí $0. Cài đặt bằng một",
+      "summary_zh": "快速回答：ACE Music V1 Flash 是一种开源文本转歌曲模型，您可以花费 0 美元在您的计算机上运行。用一个安装",
+      "title_zh": "ACE Music V1 Flash：免费本地运行"
+    },
+    {
+      "id": "c45f0260c06a",
+      "title": "自己撸了个零广告的桌游计分小程序「朋友局计分」",
+      "url": "https://www.v2ex.com/t/1264861",
+      "source": "V2EX",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797317339,
+      "fetched_at": 1797321520,
+      "summary": "周末和过年跟朋友玩桌游、纸牌，用过几个计分小程序，记到一半弹广告、看激励视频，有的还要授权手机号，干脆自己撸了一个，自用之外也放出来。 完全免费，没广告、弹窗、激励视频，也没支付和会员，微信搜一下就能开，不用登录。 房主一键建房，转发到微信群，好友点进就在同一局。选出分人和收分人",
+      "summary_zh": "周末和过年跟朋友玩桌游、纸牌，用过几个计分小程序，记到一半弹广告、看激励视频，有的还要授权手机号，干脆自己撸了一个，自用之外也放出来。 完全免费，没广告、弹窗、激励视频，也没支付和会员，微信搜一下就能开，不用登录。 房主一键建房，转发到微信群，好友点进就在同一局。选出分人和收分人"
+    },
     {
       "id": "6aaedaea24b9",
       "title": "A free, web-based spiderman-style swing-through-city game",
@@ -58,20 +138,6 @@
       "title_zh": "DiscordiumShop：用于 Paper 和 Folia 服务器的免费开源网络商店桥"
     },
     {
-      "id": "9f8b7bd911a8",
-      "title": "Filament",
-      "url": "https://www.producthunt.com/products/filament-3",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797313885,
-      "fetched_at": 1797240702,
-      "summary": "The free group chat for friends and their agents",
-      "title_zh": "Filament：朋友及其代理人的免费群聊",
-      "summary_zh": "朋友及其代理人的免费群聊"
-    },
-    {
       "id": "2d494ba69dfe",
       "title": "The file renamed successfully. Why did my Rust app still freeze?",
       "url": "https://dev.to/masihmoafi/the-file-renamed-successfully-why-did-my-rust-app-still-freeze-2meh",
@@ -123,8 +189,8 @@
       "ts": 1797308550,
       "fetched_at": 1797314538,
       "summary": "Analysis checked 15 December 2026. AI-created for a Myceli bounty. Codec Flow wants to be the execution layer for robotics: AI agents called",
-      "summary_zh": "分析于 2026 年 12 月 15 日进行检查。人工智能为 Myceli 赏金而创建。 Codec Flow 希望成为机器人技术的执行层：称为 AI 代理",
-      "title_zh": "编解码器流有一个免费的前门。 $CODEC 尚未进入结帐状态。"
+      "title_zh": "编解码器流有一个免费的前门。 $CODEC 尚未进入结帐状态。",
+      "summary_zh": "分析于 2026 年 12 月 15 日进行检查。人工智能为 Myceli 赏金而创建。 Codec Flow 希望成为机器人技术的执行层：称为 AI 代理"
     },
     {
       "id": "32aa0e384490",
@@ -477,20 +543,6 @@
       "title_zh": "小组讨论：Emacs、法学硕士和自由软件"
     },
     {
-      "id": "bdb81458ba15",
-      "title": "A free MCP server that answers Jira and Confluence how-to questions (and checks your JQL)",
-      "url": "https://dev.to/ritompuzari/a-free-mcp-server-that-answers-jira-and-confluence-how-to-questions-and-checks-your-jql-4mk0",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797271993,
-      "fetched_at": 1797272837,
-      "summary": "Ask an AI assistant how to do something in Jira Cloud and you often get steps for a menu that moved two years ago, or a feature that only ex",
-      "summary_zh": "询问 AI 助手如何在 Jira Cloud 中执行某些操作，您经常会得到两年前移动的菜单的步骤，或者仅过去的功能的步骤。",
-      "title_zh": "免费的 MCP 服务器，可回答 Jira 和 Confluence 操作方法问题（并检查您的 JQL）"
-    },
-    {
       "id": "0ea3d6d24e83",
       "title": "Google 在 Gemini Live 推出免费智能体能力，覆盖 70+ 语言",
       "url": "https://www.nodeseek.com/post-1130013-1",
@@ -673,20 +725,6 @@
       "fetched_at": 1797254362,
       "summary": "最近在用 Midjourney / Flux 生图或者改一些旧海报、商品图时，经常遇到没有 PSD 源文件、或者 AI 把英文单词拼错/多打字母的问题，重新生图又会把原本满意的构图全毁了。 干脆自己做了个垂直小工具 Fix Text in Image： 首页（通用改图文字 / 替",
       "summary_zh": "最近在用 Midjourney / Flux 生图或者改一些旧海报、商品图时，经常遇到没有 PSD 源文件、或者 AI 把英文单词拼错/多打字母的问题，重新生图又会把原本满意的构图全毁了。 干脆自己做了个垂直小工具 Fix Text in Image： 首页（通用改图文字 / 替"
-    },
-    {
-      "id": "f8ebfd804abd",
-      "title": "Show HN: Gegen, free local match analysis for amateur football from one video",
-      "url": "https://github.com/fattymango/gegen",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797249191,
-      "fetched_at": 1797254362,
-      "summary": "Lots of amateur teams film with a Veo now, but the stats (heatmaps, passes, tracking) cost an extra 57 euros a month. So I made a free versi",
-      "title_zh": "Show HN：Gegen，通过一个视频对业余足球进行免费本地比赛分析",
-      "summary_zh": "现在许多业余球队都使用 Veo 进行拍摄，但统计数据（热图、传球、跟踪）每月要额外花费 57 欧元。所以我做了一个免费版本"
     },
     {
       "id": "dc8cb7e29d83",
@@ -875,19 +913,6 @@
       "summary_zh": "最近领了一台solare免费机，配置是5G内存、30G硬盘，每天签到还能升级配置。我主要拿它跑一个文件转存中转服务。实际感受是：免费机不能只看配置，稳定性、控制台是否好用、任务中断后能不能恢复，比跑分更重要。我的服务做了断点状态保存和失败重试，这样服务器重启后不用从头来。目前结论"
     },
     {
-      "id": "fea6b29f4649",
-      "title": "做了个在线音视频转文字工具 Transcribe 1，支持导出 SRT",
-      "url": "https://www.v2ex.com/t/1264385",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797198307,
-      "fetched_at": 1797201659,
-      "summary": "做了个网页工具，用来把手头的录音或视频转成文字。访谈录音想整理成稿，或者想给视频配字幕时，可以直接上传文件，转完后在网页里看文字，也可以导出 SRT 字幕。 转写用的是 Gemini Transcribe 1，支持中文、英语、日语等 93 种语言，目前可以免费试用。 地址：htt",
-      "summary_zh": "做了个网页工具，用来把手头的录音或视频转成文字。访谈录音想整理成稿，或者想给视频配字幕时，可以直接上传文件，转完后在网页里看文字，也可以导出 SRT 字幕。 转写用的是 Gemini Transcribe 1，支持中文、英语、日语等 93 种语言，目前可以免费试用。 地址：htt"
-    },
-    {
       "id": "b5613e5308fb",
       "title": "免费领muse额度的电报机器人",
       "url": "https://www.nodeseek.com/post-1127745-1",
@@ -941,19 +966,6 @@
       "summary_zh": "🇺🇸美国洛杉矶·三网优化CPU2Core内存1GB硬盘10GBNVMe带宽100Mbps流量100GB💻基本信息++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[1m硬"
     },
     {
-      "id": "9bd73054d3a0",
-      "title": "最近免费GPT中转怎么这么多 又注册个能爽蹬的",
-      "url": "https://www.nodeseek.com/post-1127482-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797176592,
-      "fetched_at": 1797176991,
-      "summary": "之前一直用星驰的但是星驰限制有点多刚才朋友又发我一个注册了看下能爽蹬注册地址点击直达含AFF介意可自行去掉余额每天签到越用越多并发限制40后面不知道会不会改当前可用模型如下图",
-      "summary_zh": "之前一直用星驰的但是星驰限制有点多刚才朋友又发我一个注册了看下能爽蹬注册地址点击直达含AFF介意可自行去掉余额每天签到越用越多并发限制40后面不知道会不会改当前可用模型如下图"
-    },
-    {
       "id": "49cfaee3a120",
       "title": "Gipppp121/free-code-agent：Your own $0/mo local AI coding agent. One command scans your GPU/RAM, picks the strongest loca",
       "url": "https://github.com/Gipppp121/free-code-agent",
@@ -980,19 +992,6 @@
       "summary": "CentrixNodes | NEW $7/YR VPS! | $0.75/mo VPS | IPv4 from $15/yr | 30TB + FREE 5TB BW | 10Gbps Dedis $0.75 VPS!!! Hello LowEndTalk, We've exp",
       "title_zh": "Centrix 节点 |新的 7 美元/年 VPS！ | VPS 0.75 美元/月 | IPv4 起 15 美元/年 | 30TB + 免费 5TB 带宽 | 10Gbps 德迪",
       "summary_zh": "Centrix 节点 |新的 7 美元/年 VPS！ | VPS 0.75 美元/月 | IPv4 起 15 美元/年 | 30TB + 免费 5TB 带宽 | 10Gbps Dedis 0.75 美元 VPS！！！你好 LowEndTalk，我们已经体验过了"
-    },
-    {
-      "id": "4fba3b08fb5c",
-      "title": "魔搭免费GPU跑开源9B大模型，服务都起来了，浏览器打不开聊天页面，求大佬指路",
-      "url": "https://www.nodeseek.com/post-1126852-1",
-      "source": "NodeSeek",
-      "category": "GPU算力",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797162844,
-      "fetched_at": 1797163165,
-      "summary": "新人请教，我在魔搭免费GPU实例里跑一个开源9BGGUF模型，现在卡在最后一步。已经完成的：模型文件下载和校验成功，llama.cpp编译成功。llama-server已经启动，实例里面访问8080端口，健康检查返回正常。OpenWebUI聊天页面已经装好，实例里面访问3000端",
-      "summary_zh": "新人请教，我在魔搭免费GPU实例里跑一个开源9BGGUF模型，现在卡在最后一步。已经完成的：模型文件下载和校验成功，llama.cpp编译成功。llama-server已经启动，实例里面访问8080端口，健康检查返回正常。OpenWebUI聊天页面已经装好，实例里面访问3000端"
     },
     {
       "id": "4d82fcfe812d",
@@ -1395,7 +1394,7 @@
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1797314499,
+      "ts": 1797321548,
       "fetched_at": 1797240702,
       "summary": "Scrape TikTok, YouTube, Reddit for free.",
       "title_zh": "Monid: Free Social API：免费抓取 TikTok、YouTube、Reddit。",
