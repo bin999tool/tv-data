@@ -1,7 +1,7 @@
 {
-  "version": 125,
-  "updatedAt": "2026-12-16T03:30:42+08:00",
-  "fingerprint": "33b13445a2f8079fe238aed1ba342fa11795a5cad20847cb6dd4f3786d1c4ef1",
+  "version": 126,
+  "updatedAt": "2026-12-16T04:48:15+08:00",
+  "fingerprint": "0f395171d05bd66cfbdc594eb09e0a56e395beba35a808128a2a1ee813432471",
   "items": [
     {
       "id": "19cabb02484b",
@@ -11,11 +11,79 @@
       "category": "AI额度与工具",
       "price": "免费",
       "expiry": "",
-      "ts": 1797362691,
+      "ts": 1797367392,
       "fetched_at": 1797328732,
       "summary": "Free AI autocomplete for every app on your Mac",
       "title_zh": "Tabbit：适用于 Mac 上每个应用程序的免费 AI 自动完成功能",
       "summary_zh": "适用于 Mac 上每个应用程序的免费 AI 自动完成功能"
+    },
+    {
+      "id": "c6648b4e1260",
+      "title": "I had four AI agents harden my memory server. The fifth one found the hole they made.",
+      "url": "https://dev.to/calasdansketch/i-had-four-ai-agents-harden-my-memory-server-the-fifth-one-found-the-hole-they-made-3o9e",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797366757,
+      "fetched_at": 1797367631,
+      "summary": "Monomem is my free (MIT) MCP server that gives all your AI coding agents — Claude Code, Cursor, Codex, Gemini CLI, Claude Desktop — one shar",
+      "summary_zh": "Monomem 是我的免费 (MIT) MCP 服务器，为您提供所有 AI 编码代理 — Claude Code、Cursor、Codex、Gemini CLI、Claude Desktop — 一个共享",
+      "title_zh": "我让四个人工智能代理强化我的内存服务器。第五个人找到了他们挖的洞。"
+    },
+    {
+      "id": "c3b28deeb593",
+      "title": "Freelancing with AI agents",
+      "url": "https://dev.to/saanchit_kannsra_bbc5b7df/freelancing-with-ai-agents-58lk",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797366525,
+      "fetched_at": 1797367631,
+      "summary": "Freelancing with AI agents How I Use AI Agents to Handle ~35% of My Freelance Workload Without Losing Clients I've been freelancing full-tim",
+      "summary_zh": "使用 AI 代理进行自由职业 我如何使用 AI 代理来处理大约 35% 的自由职业工作量而不失去客户 我一直是全职自由职业者",
+      "title_zh": "与人工智能代理一起自由职业"
+    },
+    {
+      "id": "d2c65f642c27",
+      "title": "由于我作息混乱，没有看到大妈补货，但是我最后还是得到了",
+      "url": "https://www.nodeseek.com/post-1132860-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797366271,
+      "fetched_at": 1797367631,
+      "summary": "它补货是下午的时候，我那会儿正好刚玩完gta6，躺床上美美睡觉去了起床一看tm天塌了，说是正价居然补货了，补货还只补了几个小时，急得我满地乱爬但是，转折来了，我寻思没办法了，收一个吧然后看到有个大佬说免费送一个未付款直接改邮出（@lanhai这位大佬）我赶紧私信他，问大佬怎么出，",
+      "summary_zh": "它补货是下午的时候，我那会儿正好刚玩完gta6，躺床上美美睡觉去了起床一看tm天塌了，说是正价居然补货了，补货还只补了几个小时，急得我满地乱爬但是，转折来了，我寻思没办法了，收一个吧然后看到有个大佬说免费送一个未付款直接改邮出（@lanhai这位大佬）我赶紧私信他，问大佬怎么出，"
+    },
+    {
+      "id": "d61832eb18c3",
+      "title": "Building a picture book generator with Gemma 4, FLUX.2 klein and a vision checker",
+      "url": "https://dev.to/boris_g_001ed173eab544097/building-a-picture-book-generator-with-gemma-4-flux2-klein-and-a-vision-checker-1bgf",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797366263,
+      "fetched_at": 1797367631,
+      "summary": "I built Litterbooks , a free site that turns three words into an illustrated children's story. Here is how the pipeline works and the proble",
+      "summary_zh": "我建立了 Litterbooks，这是一个免费网站，可以将三个单词变成一个带插图的儿童故事。这是管道的工作原理和问题",
+      "title_zh": "使用 Gemma 4、FLUX.2 klein 和视力检查器构建图画书生成器"
+    },
+    {
+      "id": "d8583ce4a8d7",
+      "title": "Show HN: Hubnx Video – Free, open-source editor for talking videos with local AI",
+      "url": "https://github.com/hubnx/video",
+      "source": "Hacker News",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797363690,
+      "fetched_at": 1797367631,
+      "summary": "",
+      "title_zh": "Show HN：Hubnx Video – 免费的开源编辑器，用于使用本地 AI 进行对话视频"
     },
     {
       "id": "2bcb06bdf28b",
@@ -55,8 +123,8 @@
       "ts": 1797358818,
       "fetched_at": 1797362951,
       "summary": "I started this in June in my free time, because I wanted to talk to my Mac the way Tony Stark talks to his house. It can use your computer,",
-      "summary_zh": "我在 6 月份的空闲时间开始了这个工作，因为我想像托尼·斯塔克 (Tony Stark) 与他的房子说话一样与我的 Mac 交谈。它可以使用您的计算机，",
-      "title_zh": "Show HN：JTWingman – 适用于 macOS 的类似 JARVIS 的开源个人代理"
+      "title_zh": "Show HN：JTWingman – 适用于 macOS 的类似 JARVIS 的开源个人代理",
+      "summary_zh": "我在 6 月份的空闲时间开始了这个工作，因为我想像托尼·斯塔克 (Tony Stark) 与他的房子说话一样与我的 Mac 交谈。它可以使用您的计算机，"
     },
     {
       "id": "c44d24da5c13",
@@ -481,20 +549,6 @@
       "title_zh": "正在寻找 Voice.ai 替代品？您指的是哪个 Voice.ai？"
     },
     {
-      "id": "b0592457559e",
-      "title": "Google AI Courses: Free and Paid Options Explained",
-      "url": "https://dev.to/cpntech/google-ai-courses-free-and-paid-options-explained-3471",
-      "source": "Dev.to",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797324109,
-      "fetched_at": 1797328732,
-      "summary": "Originally published on CPN Tech: https://www.cpntech.com/google-ai-courses/ By Ethan Parker Google AI courses are free and paid training pr",
-      "summary_zh": "最初发表于 CPN Tech：作者：Ethan Parker Google AI 课程是免费和付费培训项目",
-      "title_zh": "谷歌人工智能课程：免费和付费选项解释"
-    },
-    {
       "id": "9bb6d6061626",
       "title": "一个简单的图片拼接 app",
       "url": "https://www.v2ex.com/t/1264916",
@@ -506,19 +560,6 @@
       "fetched_at": 1797328732,
       "summary": "我（+ Claude）开发了一个简单的图片拼接 app，可以将照片、视频或者 Live Photo 拼起来，也支持一些简单的编辑。功能简单但够用，而且免费、无联网、无广告。 [App Store 下载 →](https://apps.apple.com/cn/app/collag",
       "summary_zh": "我（+ Claude）开发了一个简单的图片拼接 app，可以将照片、视频或者 Live Photo 拼起来，也支持一些简单的编辑。功能简单但够用，而且免费、无联网、无广告。 [App Store 下载 →]("
-    },
-    {
-      "id": "b3ad8a5357e1",
-      "title": "没国际卡、抢不到名额：我为什么还在盯 NatBox 的免费 NAT 小鸡",
-      "url": "https://dev.to/www789nkqdebug/mei-guo-ji-qia-qiang-bu-dao-ming-e-wo-wei-shi-yao-huan-zai-cheng-natbox-de-mian-fei-nat-xiao-ji-31k",
-      "source": "Dev.to",
-      "category": "服务器与容器",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797322129,
-      "fetched_at": 1797328732,
-      "summary": "本文是 NatBox 写作比赛参赛作品（Written for the natbox contest， https://natbox.io/contest）。先说清楚：我还没有 NatBox 的服务器，下面是我真实的处境和核对过的官方规则，没测过的性能我不会装测过。 我这一年一直",
-      "summary_zh": "本文是 NatBox 写作比赛参赛作品（Written for the natbox contest， NatBox 的服务器，下面是我真实的处境和核对过的官方规则，没测过的性能我不会装测过。 我这一年一直"
     },
     {
       "id": "907eb373ea94",
@@ -572,20 +613,6 @@
       "summary": "Open-source real-time Mac control by voice or text. Works with Claude Code, DeepSeek, Kimi, OpenRouter, OpenAI, Gemini, Groq, MiniMax, Ollam",
       "title_zh": "kendrekaran/freefall：通过语音或文本进行开源实时 Mac 控制。适用于 Claude Code、DeepSeek、Kimi、OpenRouter、OpenAI、Gemini、Groq、MiniMax、Ollam",
       "summary_zh": "通过语音或文本进行开源实时 Mac 控制。适用于 Claude Code、DeepSeek、Kimi、OpenRouter、OpenAI、Gemini、Groq、MiniMax、Ollam"
-    },
-    {
-      "id": "93a57ae09023",
-      "title": "ACE Music V1 Flash: Chạy cục bộ miễn phí",
-      "url": "https://dev.to/sebbasstian/ace-music-v1-flash-chay-cuc-bo-mien-phi-52od",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797317965,
-      "fetched_at": 1797321520,
-      "summary": "Trả lời nhanh: ACE Music V1 Flash là mô hình text-to-song mã nguồn mở mà bạn có thể chạy trên máy của mình với chi phí $0. Cài đặt bằng một",
-      "summary_zh": "快速回答：ACE Music V1 Flash 是一种开源文本转歌曲模型，您可以花费 0 美元在您的计算机上运行。用一个安装",
-      "title_zh": "ACE Music V1 Flash：免费本地运行"
     },
     {
       "id": "c45f0260c06a",
@@ -841,19 +868,6 @@
       "title_zh": "显示 HN：App Store 和 Google Play 列表的免费 ASO 分数，无需注册"
     },
     {
-      "id": "a127a77d4fd1",
-      "title": "VGPU on Nvidia Free at Last: Open-IOV Virtual GPU System Processor",
-      "url": "https://vgpu.io/blog/open-iov-vgsp/",
-      "source": "Hacker News",
-      "category": "GPU算力",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797287611,
-      "fetched_at": 1797291674,
-      "summary": "",
-      "title_zh": "Nvidia 上的 VGPU 终于免费了：开放式 IOV 虚拟 GPU 系统处理器"
-    },
-    {
       "id": "0ea3d6d24e83",
       "title": "Google 在 Gemini Live 推出免费智能体能力，覆盖 70+ 语言",
       "url": "https://www.nodeseek.com/post-1130013-1",
@@ -1052,19 +1066,6 @@
       "summary": "Hi LET, We are NiceNIC. The NiceNIC brand was established in 2006. Our current Hong Kong entity, NICENIC INTERNATIONAL GROUP CO., LIMITED, w",
       "title_zh": "尼斯NIC | .COM 第一年 12.99 美元/续订 16.99 美元（VIP）| 0 美元存款 VIP 经销商匹配",
       "summary_zh": "嗨，让我们来吧，我们是 NiceNIC。 NiceNIC品牌成立于2006年。我们目前的香港实体NICENIC INTERNATIONAL GROUP CO., LIMITED，拥有"
-    },
-    {
-      "id": "6356604a4e0f",
-      "title": "Solare免费服务器体验：1核5G跑轻量中转够用吗",
-      "url": "https://www.nodeseek.com/post-1127760-1",
-      "source": "NodeSeek",
-      "category": "服务器与容器",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797200011,
-      "fetched_at": 1797201659,
-      "summary": "最近试了下Solare的免费服务器，简单记录下体验，给想拿来跑轻量服务的人参考。免费档配置是1核、5G内存、25G硬盘。拿来跑轻量中转是够用的，日常小服务压力不大。面板自带文件管理，改文件、看目录都比较方便，不用每次都开终端。缺点也比较明显：一是没有root权限，很多需要系统级权",
-      "summary_zh": "最近试了下Solare的免费服务器，简单记录下体验，给想拿来跑轻量服务的人参考。免费档配置是1核、5G内存、25G硬盘。拿来跑轻量中转是够用的，日常小服务压力不大。面板自带文件管理，改文件、看目录都比较方便，不用每次都开终端。缺点也比较明显：一是没有root权限，很多需要系统级权"
     },
     {
       "id": "0e96b20264b3",
