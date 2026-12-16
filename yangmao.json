@@ -1,7 +1,7 @@
 {
-  "version": 128,
-  "updatedAt": "2026-12-16T07:07:36+08:00",
-  "fingerprint": "19c8709df5ca89bf7f8abb52de8623cde625a2bbd797dde57f10d5157eaf3f5e",
+  "version": 129,
+  "updatedAt": "2026-12-16T08:21:06+08:00",
+  "fingerprint": "5a994fa702147527cdfa49fd0b9e0400dcb0be3b2d673cc1df24fcccd52a72f2",
   "items": [
     {
       "id": "19cabb02484b",
@@ -11,11 +11,107 @@
       "category": "AI额度与工具",
       "price": "免费",
       "expiry": "",
-      "ts": 1797375671,
+      "ts": 1797380025,
       "fetched_at": 1797328732,
       "summary": "Free AI autocomplete for every app on your Mac",
       "title_zh": "Tabbit：适用于 Mac 上每个应用程序的免费 AI 自动完成功能",
       "summary_zh": "适用于 Mac 上每个应用程序的免费 AI 自动完成功能"
+    },
+    {
+      "id": "d1f1472f5e28",
+      "title": "有什么可以替代 Cloudflare R2 的方案",
+      "url": "https://www.nodeseek.com/post-1132934-1",
+      "source": "NodeSeek",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797379864,
+      "fetched_at": 1797380395,
+      "summary": "目前CloudflareR2免费额度为‌10GB存储+每月100万次写入+1000万次读取，出站流量完全免费‌。有没有相同类似的免费10G-30/50G每月写入/读取有一定限制额度，出站流量不用完全免费有个50-100G或者可以付费（较低）价格的。主要域名不用必须托管在某地方的。",
+      "summary_zh": "目前CloudflareR2免费额度为‌10GB存储+每月100万次写入+1000万次读取，出站流量完全免费‌。有没有相同类似的免费10G-30/50G每月写入/读取有一定限制额度，出站流量不用完全免费有个50-100G或者可以付费（较低）价格的。主要域名不用必须托管在某地方的。"
+    },
+    {
+      "id": "652cd4f0d4c5",
+      "title": "GCP永久免费vps",
+      "url": "https://www.nodeseek.com/post-1132928-1",
+      "source": "NodeSeek",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797379380,
+      "fetched_at": 1797380395,
+      "summary": "muse给我申请的GCP的vps实现了永久性免费，网上博主搭建时只说免费白嫖，并没有说免费多久，都哪些免费，为了流量真的是无所不用其极，忽悠粉丝，其实ipv4是单独收费的，每月大概3.6刀，muse规避了收费项真正实现的永久免费",
+      "summary_zh": "muse给我申请的GCP的vps实现了永久性免费，网上博主搭建时只说免费白嫖，并没有说免费多久，都哪些免费，为了流量真的是无所不用其极，忽悠粉丝，其实ipv4是单独收费的，每月大概3.6刀，muse规避了收费项真正实现的永久免费"
+    },
+    {
+      "id": "e8b52d4de5db",
+      "title": "Driving a whole PC workload with a 763B MoE on a $0.15 call — how I filmed it",
+      "url": "https://dev.to/imapphelp/driving-a-whole-pc-workload-with-a-763b-moe-on-a-015-call-how-i-filmed-it-mk2",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797379359,
+      "fetched_at": 1797380395,
+      "summary": "DeepSeek V4.1 763B is the kind of model everyone assumes needs a cluster, so when I saw the Flash flavor being priced like a small-toy endpo",
+      "summary_zh": "DeepSeek V4.1 763B 是那种每个人都认为需要集群的型号，所以当我看到 Flash 版本的定价就像一个小玩具终端机时",
+      "title_zh": "在 0.15 美元的通话中使用 763B MoE 驱动整个 PC 工作负载 — 我是如何拍摄的"
+    },
+    {
+      "id": "ef31bf7553f4",
+      "title": "Open 2026 JSON Dataset: Southeast Asia Visa-Free Days, Extensions & Overstay Fines",
+      "url": "https://dev.to/__9ca22bc8f/open-2026-json-dataset-southeast-asia-visa-free-days-extensions-overstay-fines-31d8",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797379028,
+      "fetched_at": 1797380395,
+      "summary": "Keeping track of entry stamps, extension deadlines, and overstay penalties across Southeast Asia gets messy fast—especially when rules shift",
+      "summary_zh": "跟踪整个东南亚的入境印章、延期期限和逾期居留处罚很快就会变得混乱，尤其是当规则发生变化时",
+      "title_zh": "打开 2026 JSON 数据集：东南亚免签天数、延期和逾期居留罚款"
+    },
+    {
+      "id": "296affbe1769",
+      "title": "Show HN: RS HashGentic-CLI Coding Agent, Built by Rust, Compatible with Ollama",
+      "url": "https://github.com/Hash-7777/HashGentic-CLI",
+      "source": "Hacker News",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797378838,
+      "fetched_at": 1797380395,
+      "summary": "I made my fully capable cli agent fully in rust and free open sourced MIT , compatible with OLLama and cloud providers with subagents and ex",
+      "summary_zh": "我用 Rust 和免费的开源 MIT 制作了功能齐全的 cli 代理，与 OLLama 和具有子代理和 ex 的云提供商兼容",
+      "title_zh": "Show HN：RS HashGentic-CLI 编码代理，由 Rust 构建，与 Ollama 兼容"
+    },
+    {
+      "id": "3a1009e96871",
+      "title": "I built a free read-only pre-check for AI agent skills — it never executes the code it scans",
+      "url": "https://dev.to/pipiradartw/i-built-a-free-read-only-pre-check-for-ai-agent-skills-it-never-executes-the-code-it-scans-1cn0",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797378250,
+      "fetched_at": 1797380395,
+      "summary": "Agent skills are instructions plus scripts that your agent runs with your permissions. Before installing one from a stranger, I wanted a qui",
+      "summary_zh": "代理技能是代理在您的权限下运行的指令和脚本。在安装陌生人的一个之前，我想要一个 qui",
+      "title_zh": "我为 AI 代理技能构建了一个免费的只读预检查 - 它从不执行它扫描的代码"
+    },
+    {
+      "id": "4b686a629f21",
+      "title": "298+ Free LLM APIs From 23 Providers, Explained Simply",
+      "url": "https://dev.to/usamaqadri/298-free-llm-apis-from-23-providers-explained-simply-4cg0",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797377108,
+      "fetched_at": 1797380395,
+      "summary": "Finding free LLM APIs usually means opening many websites and guessing which free tier still works. This updated directory solves that probl",
+      "summary_zh": "寻找免费的 LLM API 通常意味着打开许多网站并猜测哪个免费层仍然有效。这个更新的目录解决了这个问题",
+      "title_zh": "来自 23 个提供商的 298+ 个免费 LLM API，解释简单"
     },
     {
       "id": "278f95000683",
@@ -466,20 +562,6 @@
       "summary_zh": "适用于任何 OpenAI 兼容应用程序的免费无限 Gemini API"
     },
     {
-      "id": "17ca6e4e46ed",
-      "title": "AI agents: automating repetitive work to free up expertise",
-      "url": "https://dev.to/surmoncloud/ai-agents-automating-repetitive-work-to-free-up-expertise-491i",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797339600,
-      "fetched_at": 1797339973,
-      "summary": "Originally published in French on surmon.cloud . Specialized AI agents turn the execution of repetitive tasks into smooth, optimized process",
-      "title_zh": "人工智能代理：自动化重复性工作以释放专业知识",
-      "summary_zh": "最初在 surmon.cloud 上以法语发布。专业的人工智能代理将重复任务的执行变成流畅、优化的流程"
-    },
-    {
       "id": "3b153d50c7bd",
       "title": "Looking for affiliates for my new PostQuantum VPN service!",
       "url": "https://lowendtalk.com/discussion/225075/looking-for-affiliates-for-my-new-postquantum-vpn-service",
@@ -492,20 +574,6 @@
       "summary": "Hi LET, I've just launched PostQPN (PostQuantum Private Network) - https://postqpn.com: a free, open-source (MIT) VPN that people host thems",
       "title_zh": "正在为我的新 PostQuantum VPN 服务寻找附属机构！",
       "summary_zh": "大家好，让我们来看看，我刚刚推出了 PostQPN（PostQuantum 专用网络）——一个由人们托管的免费开源 (MIT) VPN"
-    },
-    {
-      "id": "0291828bb365",
-      "title": "I Run My Personal AI Agent on an Old ThinkPad for $0. Here's the Whole Setup.",
-      "url": "https://dev.to/merlinwang/i-run-my-personal-ai-agent-on-an-old-thinkpad-for-0-heres-the-whole-setup-4mdc",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797338249,
-      "fetched_at": 1797339973,
-      "summary": "Most \"AI agent\" tutorials assume a Mac mini on your desk or a $20/month subscription for every tool. I wanted the opposite: an assistant tha",
-      "summary_zh": "大多数“AI 代理”教程都假设您的办公桌上有一台 Mac mini，或者每个工具的订阅费为每月 20 美元。我想要相反的：一个助理",
-      "title_zh": "我以 0 美元的价格在旧 ThinkPad 上运行我的个人 AI 代理。这是整个设置。"
     },
     {
       "id": "00aae4024219",
@@ -533,34 +601,6 @@
       "fetched_at": 1797339973,
       "summary": "圣诞聚会玩丑毛衣比赛，如果有人在办公室，有人在家，还有人压根没买毛衣，怎么凑齐一局？ 我做了个英文网页小游戏 [Ugly Sweater Challenge](https://uglysweaterchallenge.com/)，手机浏览器就能玩，免费，不用注册。 我给没毛衣的人",
       "summary_zh": "圣诞聚会玩丑毛衣比赛，如果有人在办公室，有人在家，还有人压根没买毛衣，怎么凑齐一局？ 我做了个英文网页小游戏 [Ugly Sweater Challenge]( 我给没毛衣的人"
-    },
-    {
-      "id": "8534daa6154e",
-      "title": "Best LLM for Writing in 2026: ChatGPT vs Claude vs Gemini for Drafts, Edits and Long-Form",
-      "url": "https://dev.to/nilesharma0108/best-llm-for-writing-in-2026-chatgpt-vs-claude-vs-gemini-for-drafts-edits-and-long-form-5dpn",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797334708,
-      "fetched_at": 1797334750,
-      "summary": "As a freelance developer, a surprising share of my week is writing rather than code: client proposals, READMEs, docs and the posts on my blo",
-      "summary_zh": "作为一名自由开发人员，令人惊讶的是，我一周的大部分时间都在写作而不是代码：客户提案、自述文件、文档和我博客上的帖子",
-      "title_zh": "2026 年最佳写作法学硕士：ChatGPT、Claude 与 Gemini（草稿、编辑和长篇）"
-    },
-    {
-      "id": "1232681174fc",
-      "title": "South Korea's $190M \"AI for All\" Math: Can 2,000 Nvidia B200s Serve 51 Million Citizens Free AI Agents?",
-      "url": "https://dev.to/tomtoptomtop/south-koreas-190m-ai-for-all-math-can-2000-nvidia-b200s-serve-51-million-citizens-free-ai-744",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797334509,
-      "fetched_at": 1797334750,
-      "summary": "South Korea's Ministry of Science and ICT (MSIT) flipped the switch on \"AI for All\" ( 모두의 AI ) on December 15, 2026. Every one of roughly 51",
-      "summary_zh": "韩国科学与信息通信技术部 (MSIT) 于 2026 年 12 月 15 日开启了“全民人工智能”(모두의 AI)。大约 51 个国家中的每一个",
-      "title_zh": "韩国 1.9 亿美元的“全民人工智能”数学：2000 台 Nvidia B200 能否为 5100 万公民提供免费人工智能代理？"
     },
     {
       "id": "169b99a29b18",
@@ -761,19 +801,6 @@
       "summary_zh": "在浏览器中运行的 AI 母带处理 – 无需上传至母带"
     },
     {
-      "id": "32aa0e384490",
-      "title": "Free Open-Source Tools for Managing Your AI Stack and Database",
-      "url": "https://vektormemory.com/blog/3-free-open-source-tools-ai-database-management-vek-sync-via-vex",
-      "source": "Hacker News",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797308079,
-      "fetched_at": 1797314538,
-      "summary": "",
-      "title_zh": "用于管理人工智能堆栈和数据库的免费开源工具"
-    },
-    {
       "id": "f88825592da6",
       "title": "WorkTada",
       "url": "https://www.producthunt.com/products/worktada",
@@ -812,6 +839,20 @@
       "fetched_at": 1797308079,
       "summary": "分享一个持续打磨中的免费原创网页游戏站 **星入幻境（XEROSH）**，所有游戏打开浏览器就能玩，电脑、平板和手机都可以，**免下载、免注册、无弹窗广告**，每次打开默认静音。 - 中文版：https://www.xrhshui.com/zh/ - English: https",
       "summary_zh": "分享一个持续打磨中的免费原创网页游戏站 **星入幻境（XEROSH）**，所有游戏打开浏览器就能玩，电脑、平板和手机都可以，**免下载、免注册、无弹窗广告**，每次打开默认静音。 - 中文版： - English: https"
+    },
+    {
+      "id": "105411298a1f",
+      "title": "EschatiaLabs/localdive：The fully local, free and open source alternative to OpenAI Skydive: audio computer use for Mac, ",
+      "url": "https://github.com/EschatiaLabs/localdive",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797298206,
+      "fetched_at": 1797380395,
+      "summary": "The fully local, free and open source alternative to OpenAI Skydive: audio computer use for Mac, Windows and Linux, all on your machine. Tal",
+      "title_zh": "EschatiaLabs/localdive：OpenAI Skydive 的完全本地、免费和开源替代方案：适用于 Mac、Windows 和 Linux 的音频计算机，全部在您的计算机上。塔尔",
+      "summary_zh": "OpenAI Skydive 的完全本地、免费和开源替代方案：适用于 Mac、Windows 和 Linux 的音频计算机，全部在您的计算机上。塔尔"
     },
     {
       "id": "8e95e79c1834",
@@ -935,19 +976,6 @@
       "summary_zh": "这几天多谢大家指点，总算搞定家里群晖NAS装虚拟机再装openwrt做旁路由，安装openclash管理科学上网分流，外出使用WireGuard一键回家使用openclash分流，唯一不足的是走家里上传速度，没那么快。感觉clash分流配置好难，大神们有没有好用的配置规则分享下"
     },
     {
-      "id": "7c77b78e73f3",
-      "title": "【已改白送】印度区 ChatGPT Plus 1个月兑换链接（GfG 活动）明盘 45r 走中介",
-      "url": "https://www.nodeseek.com/post-1129945-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797267062,
-      "fetched_at": 1797268006,
-      "summary": "【更新：不卖了，纯免费白送，不涉及任何交易】感谢楼下佬们科普行情，确实不太了解日抛号市价，不卖啦！帖子保留原记录不删（原帖在交易版，若错版烦请管理协助移动或锁帖）。链接纯免费送给手里刚好有印度卡/UPI、确定能激活的佬。有需要的佬直接站内PM我（送出后改标题【已送】）。（以下为原",
-      "summary_zh": "【更新：不卖了，纯免费白送，不涉及任何交易】感谢楼下佬们科普行情，确实不太了解日抛号市价，不卖啦！帖子保留原记录不删（原帖在交易版，若错版烦请管理协助移动或锁帖）。链接纯免费送给手里刚好有印度卡/UPI、确定能激活的佬。有需要的佬直接站内PM我（送出后改标题【已送】）。（以下为原"
-    },
-    {
       "id": "10c0285793e3",
       "title": "SysLock Agent – AI-assisted Linux server monitoring – Free plan ($0/mo, 5 servers) – public beta",
       "url": "https://lowendtalk.com/discussion/225041/syslock-agent-ai-assisted-linux-server-monitoring-free-plan-0-mo-5-servers-public-beta",
@@ -999,19 +1027,6 @@
       "fetched_at": 1797261681,
       "summary": "最近折腾出海小工具，发现海外「个人色彩分析（Personal Color Analysis / 12-Season）」搜量不小，但市面上不少同类站要么测完锁付费墙、要么藏着每周自动扣款的订阅坑。 所以自己做了个干干净净的纯网页版：**Color Season Check** 网址",
       "summary_zh": "最近折腾出海小工具，发现海外「个人色彩分析（Personal Color Analysis / 12-Season）」搜量不小，但市面上不少同类站要么测完锁付费墙、要么藏着每周自动扣款的订阅坑。 所以自己做了个干干净净的纯网页版：**Color Season Check** 网址"
-    },
-    {
-      "id": "dc8cb7e29d83",
-      "title": "Ola.cv 免费注册一年 .cv 域名的优惠活动，使用指定优惠码可将原价 10 美元的普通域名首年价格降至 0 美元。",
-      "url": "https://www.nodeseek.com/post-1129316-1",
-      "source": "NodeSeek",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797247905,
-      "fetched_at": 1797248082,
-      "summary": "免费领取GPT6.3模型，免费领取：https://t.me/+2JAylGOnL9w5OTRh注册地址https://ola.cv0元优惠码：HAXIN26仅支持7个字符及以上的普通域名",
-      "summary_zh": "免费领取GPT6.3模型，免费领取："
     },
     {
       "id": "45a514013698",
@@ -1180,20 +1195,6 @@
       "summary": "Add app.page to Design and UI section Added a new entry for app.page in the Design and UI section.",
       "title_zh": "免费服务清单更新：将 app.page 添加到设计和 UI 部分 在设计和 UI 部分添加了 ap",
       "summary_zh": "将 app.page 添加到设计和 UI 部分 在设计和 UI 部分添加了 app.page 的新条目。"
-    },
-    {
-      "id": "576ac6ba3ff3",
-      "title": "whxxyu/OCI-MonitorAnything：Self-hosted monitoring, Always Free cost guard, and Telegram bot for Oracle Cloud (OCI).",
-      "url": "https://github.com/whxxyu/OCI-MonitorAnything",
-      "source": "GitHub",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797098741,
-      "fetched_at": 1797188760,
-      "summary": "Self-hosted monitoring, Always Free cost guard, and Telegram bot for Oracle Cloud (OCI).",
-      "title_zh": "whxxyu/OCI-MonitorAnything：适用于 Oracle Cloud (OCI) 的自托管监控、Always Free 成本保护和 Telegram 机器人。",
-      "summary_zh": "适用于 Oracle Cloud (OCI) 的自托管监控、Always Free 成本保护和 Telegram 机器人。"
     },
     {
       "id": "edca14d85445",
@@ -1429,7 +1430,7 @@
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1797362004,
+      "ts": 1797377843,
       "fetched_at": 1797240702,
       "summary": "Scrape TikTok, YouTube, Reddit for free.",
       "title_zh": "Monid: Free Social API：免费抓取 TikTok、YouTube、Reddit。",
