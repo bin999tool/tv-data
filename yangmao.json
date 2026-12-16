@@ -1,8 +1,75 @@
 {
-  "version": 148,
-  "updatedAt": "2026-12-17T00:30:15+08:00",
-  "fingerprint": "500716933ef5902af45d5f55c7c92c1ab4f8e32cfc7c9f8307531f19d23dca8a",
+  "version": 149,
+  "updatedAt": "2026-12-17T01:14:58+08:00",
+  "fingerprint": "b5aa76b6158ba35daeca0b7ed5e99472ac038535aabb8b3b64677492e5cdc868",
   "items": [
+    {
+      "id": "4e59a9e11565",
+      "title": "South Korea takes on ChatGPT with its own free AI service",
+      "url": "https://www.ft.com/content/afccdd30-4dc7-4f22-91e4-2749d60fc13e",
+      "source": "Hacker News",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797441149,
+      "fetched_at": 1797441240,
+      "summary": "",
+      "title_zh": "韩国推出免费人工智能服务挑战ChatGPT"
+    },
+    {
+      "id": "6581d3676ba1",
+      "title": "Freesolo Gym",
+      "url": "https://www.producthunt.com/products/freesolo-gym",
+      "source": "Product Hunt",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797440953,
+      "fetched_at": 1797410855,
+      "summary": "Turn your AI product into a model you own",
+      "title_zh": "Freesolo Gym：将您的人工智能产品变成您拥有的模型",
+      "summary_zh": "将您的人工智能产品变成您拥有的模型"
+    },
+    {
+      "id": "67f4f87899b8",
+      "title": "Open Guesser: a free open-source geography guessing game",
+      "url": "https://dev.to/unlockff/open-guesser-a-free-open-source-geography-guessing-game-1i1p",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797440604,
+      "fetched_at": 1797441240,
+      "summary": "Open Guesser is a free, open-source geography guessing game. You are dropped somewhere in the world and have to work out where you are from",
+      "summary_zh": "Open Guesser 是一款免费、开源的地理猜谜游戏。你被遗弃在世界的某个地方，必须弄清楚你来自哪里",
+      "title_zh": "Open Guesser：一款免费的开源地理猜谜游戏"
+    },
+    {
+      "id": "f22e0bb529f4",
+      "title": "我的deepl-free复活了",
+      "url": "https://www.nodeseek.com/post-1135181-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797440488,
+      "fetched_at": 1797441240,
+      "summary": "当初买了十几个deeplfreeapi账号前几周发贴卖了好几个刚好买家问能不能换绑自己的邮箱我建议不换然后自己去试了一下秒掉订阅发工单经过半个月的客服沟通给我的免费订阅恢复了并解释了为什么会掉———换绑的邮箱没有注册信息直接触发订阅验证然后以为没有绑卡直接取消了恢复完以前的绑卡也",
+      "summary_zh": "当初买了十几个deeplfreeapi账号前几周发贴卖了好几个刚好买家问能不能换绑自己的邮箱我建议不换然后自己去试了一下秒掉订阅发工单经过半个月的客服沟通给我的免费订阅恢复了并解释了为什么会掉———换绑的邮箱没有注册信息直接触发订阅验证然后以为没有绑卡直接取消了恢复完以前的绑卡也"
+    },
+    {
+      "id": "3c41ac28d9a3",
+      "title": "Show HN: Free Security Scanner for Model Context Protocol (MCP) Servers",
+      "url": "https://genesis-agent-tools.genesisagenttools.workers.dev/",
+      "source": "Hacker News",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797439963,
+      "fetched_at": 1797441240,
+      "summary": "",
+      "title_zh": "Show HN：模型上下文协议 (MCP) 服务器的免费安全扫描器"
+    },
     {
       "id": "1515248ff0a1",
       "title": "SpeakIt Panel: Hear Claude Code's replies in Claude's own voice",
@@ -46,19 +113,6 @@
       "title_zh": "我注册了 42 个免费云/GPU/AI 积分优惠并记录了实际到达的内容"
     },
     {
-      "id": "fb835e263c58",
-      "title": "警方在南加州追回价值超过2亿美金的NVIDIA芯片～",
-      "url": "https://www.nodeseek.com/post-1135125-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "",
-      "expiry": "",
-      "ts": 1797437878,
-      "fetched_at": 1797438548,
-      "summary": "直接偷了一整个牵引挂车的英伟达显卡～～～这玩意儿真是新时代的军火啊，2亿美元。",
-      "summary_zh": "直接偷了一整个牵引挂车的英伟达显卡～～～这玩意儿真是新时代的军火啊，2亿美元。"
-    },
-    {
       "id": "925e1e26a478",
       "title": "Counting my own backlinks for free with Common Crawl",
       "url": "https://dev.to/noonelite/counting-my-own-backlinks-for-free-with-common-crawl-528f",
@@ -85,20 +139,6 @@
       "summary": "I kept running into template sites where you have to create an account before you can get anywhere, or where the license terms are buried in",
       "summary_zh": "我不断遇到模板网站，您必须先创建一个帐户才能到达任何地方，或者隐藏许可条款",
       "title_zh": "免费 HTML 模板、MIT 许可证、无需注册 - 我构建了 KitBase"
-    },
-    {
-      "id": "6581d3676ba1",
-      "title": "Freesolo Gym",
-      "url": "https://www.producthunt.com/products/freesolo-gym",
-      "source": "Product Hunt",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797437304,
-      "fetched_at": 1797410855,
-      "summary": "Turn your AI product into a model you own",
-      "title_zh": "Freesolo Gym：将您的人工智能产品变成您拥有的模型",
-      "summary_zh": "将您的人工智能产品变成您拥有的模型"
     },
     {
       "id": "6de7b528a52c",
@@ -304,20 +344,6 @@
       "summary": "slight update on free plan desc",
       "title_zh": "免费服务清单更新：免费计划描述略有更新",
       "summary_zh": "免费计划描述略有更新"
-    },
-    {
-      "id": "83354f757610",
-      "title": "OpenBot on a VPS: a free team of AI agents that never sleeps",
-      "url": "https://dev.to/eqvps/openbot-on-a-vps-a-free-team-of-ai-agents-that-never-sleeps-5fa4",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797426002,
-      "fetched_at": 1797427279,
-      "summary": "OpenBot is an app for running a small team of AI agents. Each agent has its own chat, instructions and memory, and it can work on a schedule",
-      "title_zh": "VPS 上的 OpenBot：一个不眠不休的免费 AI 代理团队",
-      "summary_zh": "OpenBot 是一款用于运行 AI 代理小团队的应用程序。每个代理都有自己的聊天、指令和内存，并且可以按计划工作"
     },
     {
       "id": "e554ee46040c",
@@ -767,7 +793,7 @@
       "ts": 1797384830,
       "fetched_at": 1797384907,
       "summary": "我用来撸aws、需要的自取IspTypeExpireTimeOriginIpDirectIpOutIpCountryRemark22026/12/178:33131.103.121.250:8022:cqazessraq:ouomopumoiomitpbasic-vip.miya",
-      "zh_fail_at": 1797438548
+      "zh_fail_at": 1797441240
     },
     {
       "id": "22546e502dee",
@@ -852,19 +878,6 @@
       "summary_zh": "我构建了 IRL 近距离聊天，让您在闲逛时可以建立联系！使用超无线网络完全离线、免费工作"
     },
     {
-      "id": "54bc07e54ddb",
-      "title": "Computer use in the Gemini app for Mac for free",
-      "url": "https://gemini.google/release-notes/",
-      "source": "Hacker News",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797368876,
-      "fetched_at": 1797371648,
-      "summary": "",
-      "title_zh": "免费在 Mac 版 Gemini 应用程序中使用计算机"
-    },
-    {
       "id": "bc15166a7fe9",
       "title": "免费服务清单更新：Add CheckThatPhone",
       "url": "https://github.com/ripienaar/free-for-dev/commit/c73d351988fcdc2c5e4b91821977beb499f7b057",
@@ -877,19 +890,6 @@
       "summary": "Add CheckThatPhone",
       "title_zh": "免费服务清单更新：添加 CheckThatPhone",
       "summary_zh": "添加 CheckThatPhone"
-    },
-    {
-      "id": "c52d07f1404c",
-      "title": "South Korea introduces free native AI chatbots",
-      "url": "https://www.dw.com/en/south-korea-introduces-free-native-ai-chatbots/a-80227535",
-      "source": "Hacker News",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797368671,
-      "fetched_at": 1797371648,
-      "summary": "",
-      "title_zh": "韩国推出免费的原生人工智能聊天机器人"
     },
     {
       "id": "1be1a150ed3d",
