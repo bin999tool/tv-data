@@ -1,8 +1,22 @@
 {
-  "version": 157,
-  "updatedAt": "2026-12-17T06:33:53+08:00",
-  "fingerprint": "4e3d94b964337d42186a8947b9b6e332bda7bb4c886d74a1e8ef6d2cce07695b",
+  "version": 158,
+  "updatedAt": "2026-12-17T07:10:40+08:00",
+  "fingerprint": "a700a71db5fdc2522807743f12e227ef174c394764d0e59bd7ec5af780f18284",
   "items": [
+    {
+      "id": "5802ac77a774",
+      "title": "RunPod em reais: custo mensal de RTX 4090, A100 e H100 por hora de uso",
+      "url": "https://dev.to/sinalaberto/runpod-em-reais-custo-mensal-de-rtx-4090-a100-e-h100-por-hora-de-uso-1hjl",
+      "source": "Dev.to",
+      "category": "GPU算力",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797462584,
+      "fetched_at": 1797462543,
+      "summary": "Alugar uma RTX 4090 em Pod na RunPod custa US$ 0,89 por hora, ou R$ 5,33 com IOF, e 40 horas por mês saem R$ 213,06. Os preços são da página",
+      "summary_zh": "从 RunPod 租用 Pod 中的 RTX 4090 费用为每小时 0.89 美元，使用 IOF 则为 5.33 雷亚尔，每月 40 小时的费用为 213.06 雷亚尔。价格来自页面",
+      "title_zh": "RunPod（雷亚尔）：RTX 4090、A100 和 H100 每小时使用的每月费用"
+    },
     {
       "id": "b95f87ca2c04",
       "title": "Day 58: four free bids available",
@@ -373,20 +387,6 @@
       "summary_zh": "我看好像之前有人发过，没试过"
     },
     {
-      "id": "a637b518814c",
-      "title": "DeepSeek V4.1 Flash 1214: China's Open AI Now Uses Your Computer — and the Weights Are Free",
-      "url": "https://dev.to/haroonch_rashid_72f1d7e31/deepseek-v41-flash-1214-chinas-open-ai-now-uses-your-computer-and-the-weights-are-free-114",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797435555,
-      "fetched_at": 1797436213,
-      "summary": "China's DeepSeek has quietly upgraded the model behind its deepseek-flash API — and the upgrade is a big one. DeepSeek V4.1 Flash 1214, rele",
-      "summary_zh": "中国的 DeepSeek 已经悄然升级了其 deepseek-flash API 背后的模型，而且这次升级是一次重大升级。 DeepSeek V4.1 Flash 1214, rele",
-      "title_zh": "DeepSeek V4.1 Flash 1214：中国的开放人工智能现在使用你的电脑——而且权重是免费的"
-    },
-    {
       "id": "ac7dd52e6a6c",
       "title": "Tapping CNC Step Pulses at 10 KHz for Macro-Free Plasma Height Control",
       "url": "https://rotarycam.app/blog/active-corner-and-small-hole-tracking-in-hardware-thc/",
@@ -732,6 +732,20 @@
       "summary_zh": "几年前的免费账号都要KYC了？？？？"
     },
     {
+      "id": "44924d8d4b65",
+      "title": "olivia-1106/verified-free-credits：Verified free cloud, GPU and AI credits — landing-page claims vs what actually lands i",
+      "url": "https://github.com/olivia-1106/verified-free-credits",
+      "source": "GitHub",
+      "category": "GPU算力",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797399863,
+      "fetched_at": 1797462543,
+      "summary": "Verified free cloud, GPU and AI credits — landing-page claims vs what actually lands in your account, with card traps and region limits. 免费云",
+      "title_zh": "olivia-1106/verified-free-credits：经过验证的免费云、GPU 和 AI 积分 — 登陆页面声明与实际登陆您帐户的内容，以及卡陷阱和区域限制。 免费云",
+      "summary_zh": "经过验证的免费云、GPU 和 AI 积分 — 登陆页面声明与实际登陆您帐户的内容，以及卡陷阱和区域限制。 免费云"
+    },
+    {
       "id": "425012778113",
       "title": "Show HN: Free 100% offline auditor for Claude/Cursor MCP security configs",
       "url": "https://tranhoangtu-it.github.io/mcp-shield/",
@@ -847,7 +861,7 @@
       "ts": 1797384830,
       "fetched_at": 1797384907,
       "summary": "我用来撸aws、需要的自取IspTypeExpireTimeOriginIpDirectIpOutIpCountryRemark22026/12/178:33131.103.121.250:8022:cqazessraq:ouomopumoiomitpbasic-vip.miya",
-      "zh_fail_at": 1797460367
+      "zh_fail_at": 1797462543
     },
     {
       "id": "c7be69d35cc1",
@@ -1124,20 +1138,6 @@
       "summary": "Free tools for image research. A curated page of tools for verifying photos, with working demos. FaceOnLive face recognition and liveness ac",
       "title_zh": "cipherwrites/osint-api-snippets-python-client：用于图像研究的免费工具。用于验证照片的工具的精选页面，以及工作演示。 FaceOnLive 人脸识别和活体交流",
       "summary_zh": "用于图像研究的免费工具。用于验证照片的工具的精选页面，以及工作演示。 FaceOnLive 人脸识别和活体交流"
-    },
-    {
-      "id": "b3e2e463e3f2",
-      "title": "walidboulanouar/freefall：The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for mac",
-      "url": "https://github.com/walidboulanouar/freefall",
-      "source": "GitHub",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797293015,
-      "fetched_at": 1797302278,
-      "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-      "title_zh": "walidboulanouar/freefall：OpenAI Skydive 的排名第一的开源替代品。说话，咔哒一声。适用于 macOS 的语音 + 屏幕代理，适用于任何型号。",
-      "summary_zh": "OpenAI Skydive 的排名第一的开源替代品。说话，咔哒一声。适用于 macOS 的语音 + 屏幕代理，适用于任何型号。"
     },
     {
       "id": "10c0285793e3",
