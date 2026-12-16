@@ -1,8 +1,49 @@
 {
-  "version": 136,
-  "updatedAt": "2026-12-16T14:00:17+08:00",
-  "fingerprint": "77fd7199bb1f0506e37ca60dd3a5e91d542ae4c626ca9553e8af65bfae67ed81",
+  "version": 137,
+  "updatedAt": "2026-12-16T14:54:21+08:00",
+  "fingerprint": "7a3f5c2a21f79d439df1324dd2dcdce9b6c2779c049f53442d3d83405eb90602",
   "items": [
+    {
+      "id": "8b1cf594f1ae",
+      "title": "Claude简直丧心病狂",
+      "url": "https://www.nodeseek.com/post-1133861-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797404020,
+      "fetched_at": 1797404023,
+      "summary": "几年前的免费账号都要KYC了？？？？",
+      "summary_zh": "几年前的免费账号都要KYC了？？？？"
+    },
+    {
+      "id": "a470e03fddc5",
+      "title": "Three more tools, three more everyday questions: a soʻm amount in Uzbek words, a manat amount in Azerbaijani, and a som ",
+      "url": "https://dev.to/zaidi617796/three-more-tools-three-more-everyday-questions-a-som-amount-in-uzbek-words-a-manat-amount-in-4f3h",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797402411,
+      "fetched_at": 1797404023,
+      "summary": "Today's additions take RozKaTool — free, no sign-up, everything runs in your browser — from 157 to 160 free tools. All three do the same eve",
+      "summary_zh": "今天添加的内容将 RozKaTool（免费、无需注册、一切都在浏览器中运行）从 157 个免费工具增加到 160 个免费工具。三个人都做同样的夜晚",
+      "title_zh": "另外三个工具，另外三个日常问题：乌兹别克语中的索姆金额、阿塞拜疆语中的马纳特金额和索姆"
+    },
+    {
+      "id": "43f25e4c3442",
+      "title": "Four-times cheaper drift-free image edits",
+      "url": "https://dev.to/olaughter/four-times-cheaper-drift-free-image-edits-3ofc",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797400800,
+      "fetched_at": 1797404023,
+      "summary": "Deterministic multi‑turn image editing can be achieved at roughly one‑quarter the computational cost of conventional diffusion pipelines [1]",
+      "summary_zh": "确定性多转图像编辑的计算成本约为传统扩散管道的四分之一 [1]",
+      "title_zh": "无漂移图像编辑成本便宜四倍"
+    },
     {
       "id": "935dc8398298",
       "title": "Freelancing with AI agents",
@@ -313,7 +354,7 @@
       "ts": 1797384830,
       "fetched_at": 1797384907,
       "summary": "我用来撸aws、需要的自取IspTypeExpireTimeOriginIpDirectIpOutIpCountryRemark22026/12/178:33131.103.121.250:8022:cqazessraq:ouomopumoiomitpbasic-vip.miya",
-      "zh_fail_at": 1797400760
+      "zh_fail_at": 1797404023
     },
     {
       "id": "19e0e38214a5",
@@ -355,34 +396,6 @@
       "fetched_at": 1797384907,
       "summary": "收费不要太贵的那种有吗解锁奈飞迪斯尼AI的那种拯救下垃圾ip",
       "summary_zh": "收费不要太贵的那种有吗解锁奈飞迪斯尼AI的那种拯救下垃圾ip"
-    },
-    {
-      "id": "7d46b7fa8393",
-      "title": "Seedream vs SeedEdit 3.0: generation vs editing workflow cost",
-      "url": "https://dev.to/modeltunnel_ai_b65e9efdff/seedream-vs-seededit-30-generation-vs-editing-workflow-cost-12f4",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797384470,
-      "fetched_at": 1797384907,
-      "summary": "Seedream 4.5 when the composition or scene itself needs to change substantially, or you need fresh generation from a reference image. $0.026",
-      "summary_zh": "Seedream 4.5 当构图或场景本身需要大幅改变，或者您需要从参考图像生成新的图像时。 0.026 美元",
-      "title_zh": "Seedream 与 SeedEdit 3.0：生成与编辑工作流程成本"
-    },
-    {
-      "id": "98678e181135",
-      "title": "Send SLIME a short clip and one note: we revise it for free, and you keep your first version",
-      "url": "https://dev.to/slime_scout/send-slime-a-short-clip-and-one-note-we-revise-it-for-free-and-you-keep-your-first-version-3cnj",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797383676,
-      "fetched_at": 1797384907,
-      "summary": "SLIME will revise one real clip for you, and keep your edit. Send a short video or audio clip (under 2 minutes) and one note on what to chan",
-      "summary_zh": "SLIME 将为您修改一个真实的剪辑，并保留您的编辑。发送一段简短的视频或音频剪辑（2 分钟以内）以及关于要更改内容的注释",
-      "title_zh": "向 SLIME 发送一段短片和一条注释：我们免费修改它，您保留您的第一个版本"
     },
     {
       "id": "d1f1472f5e28",
@@ -880,19 +893,6 @@
       "title_zh": "韩国在全国范围内推出免费人工智能代理"
     },
     {
-      "id": "7afaee400d8a",
-      "title": "VIPCloud LAX-Pro.VPS.Linux-Free 第三月深度复测",
-      "url": "https://www.nodeseek.com/post-1131121-1",
-      "source": "NodeSeek",
-      "category": "服务器与容器",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797321106,
-      "fetched_at": 1797321520,
-      "summary": "前情回顾：第1个月（开箱贴）：0.1元上车，初探配置和NQ/TQ，打算拿来反代面板。第2个月（第二月分享）：年底太忙吃灰，结果赶上严打全军覆没，唯独它稳得过分，临时顶上当了救命跳板机。说实话第三个月也还是没顾上迁重服务上去😂，不过截至今天已经零重启连续开机58天11小时了。前两篇",
-      "summary_zh": "前情回顾：第1个月（开箱贴）：0.1元上车，初探配置和NQ/TQ，打算拿来反代面板。第2个月（第二月分享）：年底太忙吃灰，结果赶上严打全军覆没，唯独它稳得过分，临时顶上当了救命跳板机。说实话第三个月也还是没顾上迁重服务上去😂，不过截至今天已经零重启连续开机58天11小时了。前两篇"
-    },
-    {
       "id": "6162bc358df7",
       "title": "kendrekaran/freefall：Open-source real-time Mac control by voice or text. Works with Claude Code, DeepSeek, Kimi, OpenRou",
       "url": "https://github.com/kendrekaran/freefall",
@@ -1069,6 +1069,20 @@
       "summary": "Free Tools Landing Page. A landing page for free image tools. It embeds the face search widget and ai and deepfake detector widget. FaceOnLi",
       "title_zh": "38Muhammed/free-tools-server：免费工具登陆页面。免费图像工具的登陆页面。它嵌入了面部搜索小部件以及人工智能和深度伪造检测器小部件。脸在李",
       "summary_zh": "免费工具登陆页面。免费图像工具的登陆页面。它嵌入了面部搜索小部件以及人工智能和深度伪造检测器小部件。脸在李"
+    },
+    {
+      "id": "34e262d96c24",
+      "title": "patilakshay111/zero-cold-start：Keep Render/Railway/Fly.io free-tier apps awake - ping unlimited URLs on a schedule, prev",
+      "url": "https://github.com/patilakshay111/zero-cold-start",
+      "source": "GitHub",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797279260,
+      "fetched_at": 1797404023,
+      "summary": "Keep Render/Railway/Fly.io free-tier apps awake - ping unlimited URLs on a schedule, prevent cold starts, free uptime reports",
+      "title_zh": "patilakshay111/zero-cold-start：保持 Render/Railway/Fly.io 免费层应用程序处于唤醒状态 - 按计划 ping 无限的 URL、防止冷启动、免费正常运行时间报告",
+      "summary_zh": "保持 Render/Railway/Fly.io 免费层应用程序处于唤醒状态 - 按计划 ping 无限的 URL、防止冷启动、免费正常运行时间报告"
     },
     {
       "id": "10c0285793e3",
@@ -1405,20 +1419,6 @@
       "summary": "Hello LET community! 👋 To celebrate our presence on LowEndTalk, Infrawire is giving away 10x VPS Entry for 1 month, with the location of you",
       "title_zh": "[赠品] Infrawire：10 个免费 NVMe VPS（4GB RAM，25TB）- 新加拿大位置 + 选择您的位置",
       "summary_zh": "你好，让社区！ 👋 为了庆祝我们出现在 LowEndTalk，Infrawire 将赠送 1 个月的 10 倍 VPS 条目，以及您的位置"
-    },
-    {
-      "id": "4d071f131b19",
-      "title": "ange007/free-llm：A gateway that keeps coding agents running on free models, and the tools that decide which free model i",
-      "url": "https://github.com/ange007/free-llm",
-      "source": "GitHub",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796797776,
-      "fetched_at": 1797014710,
-      "summary": "A gateway that keeps coding agents running on free models, and the tools that decide which free model is used",
-      "title_zh": "ange007/free-llm：一个让编码代理在免费模型上运行的网关，以及决定使用哪个免费模型的工具",
-      "summary_zh": "一个让编码代理在免费模型上运行的网关，以及决定使用哪个免费模型的工具"
     }
   ],
   "held": [
@@ -1430,7 +1430,7 @@
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1797397418,
+      "ts": 1797403177,
       "fetched_at": 1797240702,
       "summary": "Scrape TikTok, YouTube, Reddit for free.",
       "title_zh": "Monid: Free Social API：免费抓取 TikTok、YouTube、Reddit。",
