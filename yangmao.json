@@ -1,8 +1,64 @@
 {
-  "version": 145,
-  "updatedAt": "2026-12-16T22:20:57+08:00",
-  "fingerprint": "9195a547e9e81639a6c02d3f289912bca336fb81a29320b006ae08395d9fa669",
+  "version": 146,
+  "updatedAt": "2026-12-16T23:10:15+08:00",
+  "fingerprint": "beeb3004afb6f7b98f62915f1f165a714cb68abc4ca9e72a51b8a749a4b35ab3",
   "items": [
+    {
+      "id": "14742ca9b9ba",
+      "title": "AutoClip: 20-minute video in, 7 vertical clips out, no API key",
+      "url": "https://dev.to/dukeonai/autoclip-20-minute-video-in-7-vertical-clips-out-no-api-key-2kah",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797433429,
+      "fetched_at": 1797433749,
+      "summary": "AutoClip is free and open source (MIT). It transcribes a video, scores the strongest moments, cuts the clips, reframes them to vertical and",
+      "summary_zh": "AutoClip 是免费且开源的 (MIT)。它转录视频，记录最精彩的时刻，剪切剪辑，将它们重新构架为垂直和",
+      "title_zh": "AutoClip：20 分钟视频输入，7 个垂直剪辑输出，无 API 密钥"
+    },
+    {
+      "id": "acc5cdf24f02",
+      "title": "South Korea gave everyone an AI agent. The numbers disagree.",
+      "url": "https://dev.to/bytetrooper/south-korea-gave-everyone-an-ai-agent-the-numbers-disagree-oe9",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797433147,
+      "fetched_at": 1797433749,
+      "summary": "South Korea launched free AI agents for its citizens on 15 December, and the two numbers attached to the launch do not agree. Both of them a",
+      "summary_zh": "韩国于 12 月 15 日向其公民推出了免费人工智能代理，但发布时附带的两个数字并不相符。他们俩都是",
+      "title_zh": "韩国给了每个人一个人工智能代理。数字不一致。"
+    },
+    {
+      "id": "6581d3676ba1",
+      "title": "Freesolo Gym",
+      "url": "https://www.producthunt.com/products/freesolo-gym",
+      "source": "Product Hunt",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797432603,
+      "fetched_at": 1797410855,
+      "summary": "Turn your AI product into a model you own",
+      "title_zh": "Freesolo Gym：将您的人工智能产品变成您拥有的模型",
+      "summary_zh": "将您的人工智能产品变成您拥有的模型"
+    },
+    {
+      "id": "2d4fef8ba98a",
+      "title": "Enable Banking restricted mode vs certificate-free APIs: what actually works for hobby and indie projects (2026)",
+      "url": "https://dev.to/johnfrandsen/enable-banking-restricted-mode-vs-certificate-free-apis-what-actually-works-for-hobby-and-indie-o49",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797432123,
+      "fetched_at": 1797433749,
+      "summary": "If you build anything that reads EU bank data, your 2024-2026 timeline probably looks the same: you started on Nordigen, GoCardless bought i",
+      "summary_zh": "如果你构建任何可以读取欧盟银行数据的东西，你的 2024-2026 年时间表可能看起来是一样的：你从 Nordigen 开始，GoCardless 买了 i",
+      "title_zh": "启用银行受限模式与无证书 API：什么对业余爱好和独立项目实际有效（2026）"
+    },
     {
       "id": "dab6e964b843",
       "title": "Every free AI, with receipts: 163 free AI services and the bot that keeps the list honest",
@@ -14,8 +70,8 @@
       "ts": 1797430590,
       "fetched_at": 1797430767,
       "summary": "Free AI is everywhere in 2026, and it changes every week. A video tool cuts its free credits, an API provider adds a card check, a chat app",
-      "summary_zh": "2026 年，免费 AI 无处不在，而且每周都会发生变化。视频工具削减了免费积分，API 提供商添加了卡检查功能，聊天应用程序",
-      "title_zh": "每个免费人工智能，都有收据：163 个免费人工智能服务和保持列表诚实的机器人"
+      "title_zh": "每个免费人工智能，都有收据：163 个免费人工智能服务和保持列表诚实的机器人",
+      "summary_zh": "2026 年，免费 AI 无处不在，而且每周都会发生变化。视频工具削减了免费积分，API 提供商添加了卡检查功能，聊天应用程序"
     },
     {
       "id": "4c76a825c996",
@@ -30,20 +86,6 @@
       "summary": "TL;DR I made a tiny, free invoice generator that runs 100% in your browser. No sign-up, no app install, no data sent to a server. Fill in th",
       "summary_zh": "TL;DR 我制作了一个小型、免费的发票生成器，它 100% 在您的浏览器中运行。无需注册，无需安装应用程序，也无需将数据发送到服务器。填写",
       "title_zh": "我构建了一个可以在您的浏览器中运行的免费发票生成器（无需帐户，无需安装）"
-    },
-    {
-      "id": "6581d3676ba1",
-      "title": "Freesolo Gym",
-      "url": "https://www.producthunt.com/products/freesolo-gym",
-      "source": "Product Hunt",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797430045,
-      "fetched_at": 1797410855,
-      "summary": "Turn your AI product into a model you own",
-      "title_zh": "Freesolo Gym：将您的人工智能产品变成您拥有的模型",
-      "summary_zh": "将您的人工智能产品变成您拥有的模型"
     },
     {
       "id": "69241e63c07d",
@@ -110,8 +152,8 @@
       "ts": 1797426023,
       "fetched_at": 1797430767,
       "summary": "slight update on free plan desc",
-      "summary_zh": "免费计划描述略有更新",
-      "title_zh": "免费服务清单更新：免费计划描述略有更新"
+      "title_zh": "免费服务清单更新：免费计划描述略有更新",
+      "summary_zh": "免费计划描述略有更新"
     },
     {
       "id": "83354f757610",
@@ -412,34 +454,6 @@
       "summary_zh": "@dotmail.com 的前缀可以用纯数字，长度 1 到 30 位，抢注了一个 3 位数字。 前几天是只能 Pro 以上套餐用户设置，今天已经逐批下放到 Plus 用户，免费用户不行。 方法：直接在 Dot 聊天里说「给你自己设置一个邮箱」。 （每个 Dot 只能注册一个，设置"
     },
     {
-      "id": "841603cb6572",
-      "title": "Check if a model can drive your coding agent, then try Qwen 3.8 27B free on Voight",
-      "url": "https://dev.to/dangel_rodrguez_d0e45a98/check-if-a-model-can-drive-your-coding-agent-then-try-qwen-38-27b-free-on-voight-36lh",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797412716,
-      "fetched_at": 1797413906,
-      "summary": "You wire a new model into your coding agent. It answers questions well. Then, an hour into a session, it writes files with broken arguments,",
-      "summary_zh": "您将一个新模型连接到编码代理中。它很好地回答了问题。然后，在会话进行一小时后，它会写入带有损坏参数的文件，",
-      "title_zh": "检查模型是否可以驱动您的编码代理，然后在 Voight 上免费试用 Qwen 3.8 27B"
-    },
-    {
-      "id": "75f44eec71c5",
-      "title": "OpenAI Skydive & Open-Source Alternatives: Freefall, Open-Skydive & DeskDive + MCP (2026)",
-      "url": "https://dev.to/agdex_ai/openai-skydive-open-source-alternatives-freefall-open-skydive-deskdive-mcp-2026-5gi8",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797412039,
-      "fetched_at": 1797413906,
-      "summary": "AgDex Systems & Architecture Editorial • December 16, 2026 • 16 min read • Real-Time Desktop Agents • Dec 2026 TL;DR: Live Video+Audio Strea",
-      "summary_zh": "AgDex Systems & Architecture 社论 • 2026 年 12 月 16 日 • 阅读 16 分钟 • 实时桌面代理 • 2026 年 12 月 TL;DR：实时视频+音频流",
-      "title_zh": "OpenAI Skydive 和开源替代方案：Freefall、Open-Skydive 和 DeskDive + MCP (2026)"
-    },
-    {
       "id": "ec656854d421",
       "title": "新人做了一个免费离线网页游戏「执红 · 中国象棋」希望能有些吐槽或者反馈",
       "url": "https://www.v2ex.com/t/1265229",
@@ -491,20 +505,6 @@
       "summary": "Free AI autocomplete for every app on your Mac",
       "title_zh": "Tabbit：适用于 Mac 上每个应用程序的免费 AI 自动完成功能",
       "summary_zh": "适用于 Mac 上每个应用程序的免费 AI 自动完成功能"
-    },
-    {
-      "id": "a69f4d11d3be",
-      "title": "I Built a Local-First AI PDF Reader with Next.js and SQLite (No Vector DB)",
-      "url": "https://dev.to/mansi_dwivedi_06500559538/i-built-a-local-first-ai-pdf-reader-with-nextjs-and-sqlite-no-vector-db-1ad3",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797409379,
-      "fetched_at": 1797410855,
-      "summary": "Many \"chat with your PDF\" tools ask you to upload the file, make an account and pay monthly once you pass a free limit. PDF Noteforge works",
-      "summary_zh": "许多“与 PDF 聊天”工具会要求您上传文件、创建帐户并在超过免费限制后按月付费。 PDF Noteforge 作品",
-      "title_zh": "我使用 Next.js 和 SQLite（无 Vector DB）构建了本地优先的 AI PDF 阅读器"
     },
     {
       "id": "5ce45f524267",
@@ -728,7 +728,7 @@
       "ts": 1797384830,
       "fetched_at": 1797384907,
       "summary": "我用来撸aws、需要的自取IspTypeExpireTimeOriginIpDirectIpOutIpCountryRemark22026/12/178:33131.103.121.250:8022:cqazessraq:ouomopumoiomitpbasic-vip.miya",
-      "zh_fail_at": 1797430767
+      "zh_fail_at": 1797433749
     },
     {
       "id": "22546e502dee",
