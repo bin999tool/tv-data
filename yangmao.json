@@ -1,8 +1,118 @@
 {
-  "version": 144,
-  "updatedAt": "2026-12-16T21:22:19+08:00",
-  "fingerprint": "e46db02f33c271c0ce3e70de84b4187c2e180dadc352e60fb63a84a105177ac7",
+  "version": 145,
+  "updatedAt": "2026-12-16T22:20:57+08:00",
+  "fingerprint": "9195a547e9e81639a6c02d3f289912bca336fb81a29320b006ae08395d9fa669",
   "items": [
+    {
+      "id": "dab6e964b843",
+      "title": "Every free AI, with receipts: 163 free AI services and the bot that keeps the list honest",
+      "url": "https://dev.to/yanstd888/every-free-ai-with-receipts-163-free-ai-services-and-the-bot-that-keeps-the-list-honest-4m0c",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797430590,
+      "fetched_at": 1797430767,
+      "summary": "Free AI is everywhere in 2026, and it changes every week. A video tool cuts its free credits, an API provider adds a card check, a chat app",
+      "summary_zh": "2026 年，免费 AI 无处不在，而且每周都会发生变化。视频工具削减了免费积分，API 提供商添加了卡检查功能，聊天应用程序",
+      "title_zh": "每个免费人工智能，都有收据：163 个免费人工智能服务和保持列表诚实的机器人"
+    },
+    {
+      "id": "4c76a825c996",
+      "title": "I built a free invoice generator that works in your browser (no account, no install)",
+      "url": "https://dev.to/penoten_93f887e491ee3bc98/i-built-a-free-invoice-generator-that-works-in-your-browser-no-account-no-install-3ghf",
+      "source": "Dev.to",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797430523,
+      "fetched_at": 1797430767,
+      "summary": "TL;DR I made a tiny, free invoice generator that runs 100% in your browser. No sign-up, no app install, no data sent to a server. Fill in th",
+      "summary_zh": "TL;DR 我制作了一个小型、免费的发票生成器，它 100% 在您的浏览器中运行。无需注册，无需安装应用程序，也无需将数据发送到服务器。填写",
+      "title_zh": "我构建了一个可以在您的浏览器中运行的免费发票生成器（无需帐户，无需安装）"
+    },
+    {
+      "id": "6581d3676ba1",
+      "title": "Freesolo Gym",
+      "url": "https://www.producthunt.com/products/freesolo-gym",
+      "source": "Product Hunt",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797430045,
+      "fetched_at": 1797410855,
+      "summary": "Turn your AI product into a model you own",
+      "title_zh": "Freesolo Gym：将您的人工智能产品变成您拥有的模型",
+      "summary_zh": "将您的人工智能产品变成您拥有的模型"
+    },
+    {
+      "id": "69241e63c07d",
+      "title": "6 Free Zero-Login Browser Data Tools with 1-Click CSV Export (CISA KEV, ATS Jobs, DeFi, ClinicalTrials, openFDA)",
+      "url": "https://dev.to/nguyen_huy_5aede44ac3fdc4/6-free-zero-login-browser-data-tools-with-1-click-csv-export-cisa-kev-ats-jobs-defi-3ch3",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797429846,
+      "fetched_at": 1797430767,
+      "summary": "Need quick, structured datasets without spinning up a scraper or creating yet another account? We built 6 free zero-login browser data tools",
+      "summary_zh": "需要快速、结构化的数据集，而无需启动抓取工具或创建另一个帐户？我们打造了 6 个免费的零登录浏览器数据工具",
+      "title_zh": "6 个免费的零登录浏览器数据工具，可一键导出 CSV（CISA KEV、ATS Jobs、DeFi、ClinicalTrials、openFDA）"
+    },
+    {
+      "id": "1d1d8bfee764",
+      "title": "Intact: Isomorphic Intent-to-Action Learning for Search-Free World Models",
+      "url": "https://github.com/zju3dv/INTACT-JEPA",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797429170,
+      "fetched_at": 1797430767,
+      "summary": "",
+      "title_zh": "完整：无搜索世界模型的同构意图行动学习"
+    },
+    {
+      "id": "9785944d41b2",
+      "title": "DeepSeek V4.1 Flash vs Claude Opus 5.5: 33x Cheaper, but It Took 2x as Long",
+      "url": "https://dev.to/alanwest/deepseek-v41-flash-vs-claude-opus-55-33x-cheaper-but-it-took-2x-as-long-2693",
+      "source": "Dev.to",
+      "category": "GPU算力",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797429004,
+      "fetched_at": 1797430767,
+      "summary": "DeepSeek V4.1 Flash 1214 costs $0.60 per million output tokens off-peak. Claude Opus 5.5 costs $20. On DeepSeek's own Terminal-Bench 4.1 tab",
+      "summary_zh": "DeepSeek V4.1 Flash 1214 非高峰时段每百万输出代币的成本为 0.60 美元。克劳德 Opus 5.5 售价 20 美元。在 DeepSeek 自己的 Terminal-Bench 4.1 选项卡上",
+      "title_zh": "DeepSeek V4.1 Flash 与 Claude Opus 5.5 对比：便宜 33 倍，但时间却长 2 倍"
+    },
+    {
+      "id": "3bfdb845ad8d",
+      "title": "The AI Job Destroyer Isn't Mass Layoffs, but a Silent Hiring Freeze",
+      "url": "https://www.wsj.com/tech/ai/ai-job-market-3f8b974b",
+      "source": "Hacker News",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797427546,
+      "fetched_at": 1797430767,
+      "summary": "",
+      "title_zh": "人工智能工作的杀手不是大规模裁员，而是无声的招聘冻结"
+    },
+    {
+      "id": "01f3d7963875",
+      "title": "免费服务清单更新：slight update on free plan desc",
+      "url": "https://github.com/ripienaar/free-for-dev/commit/ee09c8f8a80fdff514544da8af2b4ea990863411",
+      "source": "free-for-dev",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797426023,
+      "fetched_at": 1797430767,
+      "summary": "slight update on free plan desc",
+      "summary_zh": "免费计划描述略有更新",
+      "title_zh": "免费服务清单更新：免费计划描述略有更新"
+    },
     {
       "id": "83354f757610",
       "title": "OpenBot on a VPS: a free team of AI agents that never sleeps",
@@ -14,8 +124,8 @@
       "ts": 1797426002,
       "fetched_at": 1797427279,
       "summary": "OpenBot is an app for running a small team of AI agents. Each agent has its own chat, instructions and memory, and it can work on a schedule",
-      "summary_zh": "OpenBot 是一款用于运行 AI 代理小团队的应用程序。每个代理都有自己的聊天、指令和内存，并且可以按计划工作",
-      "title_zh": "VPS 上的 OpenBot：一个不眠不休的免费 AI 代理团队"
+      "title_zh": "VPS 上的 OpenBot：一个不眠不休的免费 AI 代理团队",
+      "summary_zh": "OpenBot 是一款用于运行 AI 代理小团队的应用程序。每个代理都有自己的聊天、指令和内存，并且可以按计划工作"
     },
     {
       "id": "e554ee46040c",
@@ -28,8 +138,8 @@
       "ts": 1797425808,
       "fetched_at": 1797427279,
       "summary": "Loved this, so I built an open-source version in 6 hours Spacedive controls your Mac by voice and talks back. Runs on Gemini. https://github",
-      "summary_zh": "喜欢这个，所以我在 6 小时内构建了一个开源版本 Spacedive 通过语音控制你的 Mac 并进行回复。运行在双子座上。",
-      "title_zh": "我在 6 小时内复制了 OpenAI 的 Skydive – 免费开源 AI Mac Agent"
+      "title_zh": "我在 6 小时内复制了 OpenAI 的 Skydive – 免费开源 AI Mac Agent",
+      "summary_zh": "喜欢这个，所以我在 6 小时内构建了一个开源版本 Spacedive 通过语音控制你的 Mac 并进行回复。运行在双子座上。"
     },
     {
       "id": "4dec991295c3",
@@ -42,8 +152,8 @@
       "ts": 1797425605,
       "fetched_at": 1797427279,
       "summary": "Hi all, I wanted to share JaaB again, a free chrome extension that leverages AI to track, suggest, autofill and generate tailored resumes fo",
-      "summary_zh": "大家好，我想再次分享 JaaB，这是一个免费的 chrome 扩展，它利用人工智能来跟踪、建议、自动填充和生成定制简历。",
-      "title_zh": "Show HN：JaaB – 处理工作申请的系统方法"
+      "title_zh": "Show HN：JaaB – 处理工作申请的系统方法",
+      "summary_zh": "大家好，我想再次分享 JaaB，这是一个免费的 chrome 扩展，它利用人工智能来跟踪、建议、自动填充和生成定制简历。"
     },
     {
       "id": "08c8bb77eb25",
@@ -56,8 +166,8 @@
       "ts": 1797425016,
       "fetched_at": 1797427279,
       "summary": "I built this free tool to help website owners identify where a website is hosted. It checks hosting provider information, server IP, ASN, se",
-      "summary_zh": "我构建了这个免费工具来帮助网站所有者确定网站的托管位置。它检查托管提供商信息、服务器 IP、ASN、se",
-      "title_zh": "Show HN：我构建了一个免费的虚拟主机检查器"
+      "title_zh": "Show HN：我构建了一个免费的虚拟主机检查器",
+      "summary_zh": "我构建了这个免费工具来帮助网站所有者确定网站的托管位置。它检查托管提供商信息、服务器 IP、ASN、se"
     },
     {
       "id": "ad9484050a38",
@@ -84,20 +194,6 @@
       "fetched_at": 1797423087,
       "summary": "DMITMalibu，今天为了sshkey去了下后台，发现说要收一年12刀的ip费，或者换成免费ip这个大家都换了吗🤔",
       "summary_zh": "DMITMalibu，今天为了sshkey去了下后台，发现说要收一年12刀的ip费，或者换成免费ip这个大家都换了吗🤔"
-    },
-    {
-      "id": "6581d3676ba1",
-      "title": "Freesolo Gym",
-      "url": "https://www.producthunt.com/products/freesolo-gym",
-      "source": "Product Hunt",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797422158,
-      "fetched_at": 1797410855,
-      "summary": "Turn your AI product into a model you own",
-      "title_zh": "Freesolo Gym：将您的人工智能产品变成您拥有的模型",
-      "summary_zh": "将您的人工智能产品变成您拥有的模型"
     },
     {
       "id": "3c45ceba1e63",
@@ -451,34 +547,6 @@
       "summary_zh": "（图片内容，点原帖查看）"
     },
     {
-      "id": "7d417536ffe3",
-      "title": "Kling 4.5 Preview on Siray AI: 45-Second Clips and Pricing",
-      "url": "https://dev.to/sirayb96080876b90914/kling-45-preview-on-siray-ai-45-second-clips-and-pricing-12jk",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797406808,
-      "fetched_at": 1797407452,
-      "summary": "Kling 4.5 Preview is Kuaishou's newest video model, available on Siray AI as text-to-video and image-to-video. It costs $0.066 per second at",
-      "summary_zh": "Kling 4.5 Preview是快手最新的视频模型，可在Siray AI上以文本转视频和图像转视频的方式提供。每秒花费 0.066 美元",
-      "title_zh": "Siray AI 上的 Kling 4.5 预览：45 秒剪辑和定价"
-    },
-    {
-      "id": "5afc9cc0fd8b",
-      "title": "A user told us our default model ate white edges. They were right — OpenBG now defaults to the best model",
-      "url": "https://dev.to/virabuilds/a-user-told-us-our-default-model-ate-white-edges-they-were-right-openbg-now-defaults-to-the-best-49k7",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797405988,
-      "fetched_at": 1797407452,
-      "summary": "Earlier this month, a user named TheYellowArchitect found OpenBG — my free, open-source, self-hostable remove.bg replacement — and did somet",
-      "summary_zh": "本月早些时候，一位名为 TheYellowArchitect 的用户发现了 OpenBG——我的免费、开源、可自托管的 remove.bg 替代品——并做了一些事情",
-      "title_zh": "一位用户告诉我们，我们的默认模型吃了白边。他们是对的——OpenBG 现在默认为最佳模型"
-    },
-    {
       "id": "54c49d9e7c69",
       "title": "Filament",
       "url": "https://www.producthunt.com/products/filament-chat",
@@ -517,34 +585,6 @@
       "fetched_at": 1797404023,
       "summary": "几年前的免费账号都要KYC了？？？？",
       "summary_zh": "几年前的免费账号都要KYC了？？？？"
-    },
-    {
-      "id": "a470e03fddc5",
-      "title": "Three more tools, three more everyday questions: a soʻm amount in Uzbek words, a manat amount in Azerbaijani, and a som ",
-      "url": "https://dev.to/zaidi617796/three-more-tools-three-more-everyday-questions-a-som-amount-in-uzbek-words-a-manat-amount-in-4f3h",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797402411,
-      "fetched_at": 1797404023,
-      "summary": "Today's additions take RozKaTool — free, no sign-up, everything runs in your browser — from 157 to 160 free tools. All three do the same eve",
-      "summary_zh": "今天添加的内容将 RozKaTool（免费、无需注册、一切都在浏览器中运行）从 157 个免费工具增加到 160 个免费工具。三个人都做同样的夜晚",
-      "title_zh": "另外三个工具，另外三个日常问题：乌兹别克语中的索姆金额、阿塞拜疆语中的马纳特金额和索姆"
-    },
-    {
-      "id": "43f25e4c3442",
-      "title": "Four-times cheaper drift-free image edits",
-      "url": "https://dev.to/olaughter/four-times-cheaper-drift-free-image-edits-3ofc",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797400800,
-      "fetched_at": 1797404023,
-      "summary": "Deterministic multi‑turn image editing can be achieved at roughly one‑quarter the computational cost of conventional diffusion pipelines [1]",
-      "summary_zh": "确定性多转图像编辑的计算成本约为传统扩散管道的四分之一 [1]",
-      "title_zh": "无漂移图像编辑成本便宜四倍"
     },
     {
       "id": "425012778113",
@@ -688,7 +728,7 @@
       "ts": 1797384830,
       "fetched_at": 1797384907,
       "summary": "我用来撸aws、需要的自取IspTypeExpireTimeOriginIpDirectIpOutIpCountryRemark22026/12/178:33131.103.121.250:8022:cqazessraq:ouomopumoiomitpbasic-vip.miya",
-      "zh_fail_at": 1797427279
+      "zh_fail_at": 1797430767
     },
     {
       "id": "22546e502dee",
@@ -823,47 +863,6 @@
       "fetched_at": 1797367631,
       "summary": "",
       "title_zh": "Show HN：Hubnx Video – 免费的开源编辑器，用于使用本地 AI 进行对话视频"
-    },
-    {
-      "id": "2c20dce0afbc",
-      "title": "免费服务清单更新：Add ogcut",
-      "url": "https://github.com/ripienaar/free-for-dev/commit/9c89aa6edf77749c683cb6aa45cd7c200082099a",
-      "source": "free-for-dev",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797360567,
-      "fetched_at": 1797387801,
-      "summary": "Add ogcut",
-      "title_zh": "免费服务清单更新：添加奥克切特",
-      "summary_zh": "添加奥克切特"
-    },
-    {
-      "id": "8e82d083c1f0",
-      "title": "Show HN: JTWingman – Open-source JARVIS-like personal agent for macOS",
-      "url": "https://github.com/JingtianWu/jtwingman",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797358818,
-      "fetched_at": 1797362951,
-      "summary": "I started this in June in my free time, because I wanted to talk to my Mac the way Tony Stark talks to his house. It can use your computer,",
-      "title_zh": "Show HN：JTWingman – 适用于 macOS 的类似 JARVIS 的开源个人代理",
-      "summary_zh": "我在 6 月份的空闲时间开始了这个工作，因为我想像托尼·斯塔克 (Tony Stark) 与他的房子说话一样与我的 Mac 交谈。它可以使用您的计算机，"
-    },
-    {
-      "id": "65f82e7cd6da",
-      "title": "Free AI Video Editor for Mac, Linux and Windows: MiniVidCut",
-      "url": "https://minividcut.vercel.app/blog/minividcut-macos-linux/",
-      "source": "Hacker News",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797355675,
-      "fetched_at": 1797357614,
-      "summary": "",
-      "title_zh": "适用于 Mac、Linux 和 Windows 的免费 AI 视频编辑器：MiniVidCut"
     },
     {
       "id": "1be1a150ed3d",
