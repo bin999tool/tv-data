@@ -1,8 +1,63 @@
 {
-  "version": 140,
-  "updatedAt": "2026-12-16T17:39:27+08:00",
-  "fingerprint": "6a06425374abd9cdd7c8f1692ce3f7fa99d9c4255f17b2b0e50a510a61b3e418",
+  "version": 141,
+  "updatedAt": "2026-12-16T18:31:21+08:00",
+  "fingerprint": "8fdf4116bbe2e2d447a14fbe4b9a6350ee76bf8e0c345829e8bcbdf556937b7e",
   "items": [
+    {
+      "id": "6581d3676ba1",
+      "title": "Freesolo Gym",
+      "url": "https://www.producthunt.com/products/freesolo-gym",
+      "source": "Product Hunt",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797416833,
+      "fetched_at": 1797410855,
+      "summary": "Turn your AI product into a model you own",
+      "title_zh": "Freesolo Gym：将您的人工智能产品变成您拥有的模型",
+      "summary_zh": "将您的人工智能产品变成您拥有的模型"
+    },
+    {
+      "id": "591e11c03a4e",
+      "title": "玻尔科学现在注册的新号已经没有免费鸡蛋了",
+      "url": "https://www.nodeseek.com/post-1134388-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797416763,
+      "fetched_at": 1797416991,
+      "summary": "如题，早上还用一个手机号和一个邮箱注册还能有1w4k积分，现在再尝试用邮箱注册什么都没有了，并且所有任务和活动都没有了。",
+      "summary_zh": "如题，早上还用一个手机号和一个邮箱注册还能有1w4k积分，现在再尝试用邮箱注册什么都没有了，并且所有任务和活动都没有了。"
+    },
+    {
+      "id": "62f2ea3ecb28",
+      "title": "Free llms.txt & GEO Readiness Checker + Next.js 16 Implementation Guide",
+      "url": "https://dev.to/pixoo0dev/free-llmstxt-geo-readiness-checker-nextjs-16-implementation-guide-2eem",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797415733,
+      "fetched_at": 1797416991,
+      "summary": "Traditional search engines rely heavily on HTML crawling, backlink graphs, and keyword indexing. Generative AI search engines—including OAI-",
+      "summary_zh": "传统搜索引擎严重依赖 HTML 爬行、反向链接图和关键字索引。生成式 AI 搜索引擎——包括 OAI——",
+      "title_zh": "免费 llms.txt 和 GEO 就绪检查器 + Next.js 16 实施指南"
+    },
+    {
+      "id": "558c60e61748",
+      "title": "Gorgias AI Alternative for Multi-Store Shopify Brands",
+      "url": "https://dev.to/yzh317179958/gorgias-ai-alternative-for-multi-store-shopify-brands-1ogf",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797415134,
+      "fetched_at": 1797416991,
+      "summary": "Short answer: Multi-store Shopify brands replace Gorgias when ticket-tier overages, $0.90–$1.00 AI Agent fees, and fragmented regional store",
+      "summary_zh": "简短回答：当门票等级超额、0.90-1.00 美元的 AI 代理费以及分散的区域商店时，多商店 Shopify 品牌会取代 Gorgias",
+      "title_zh": "Gorgias 多商店 Shopify 品牌的 AI 替代方案"
+    },
     {
       "id": "7e64532965f4",
       "title": "又做了两个交易游戏：市场迷宫、百万挑战（完全免费）",
@@ -41,22 +96,8 @@
       "ts": 1797413065,
       "fetched_at": 1797413906,
       "summary": "Hello, Special Offer: Reply to this topic with your order number or invoice number and we will add 1 extra month of service or upgrade your",
-      "summary_zh": "您好，特惠：回复此主题并提供您的订单号或发票号，我们将额外增加 1 个月的服务或升级您的",
-      "title_zh": "美国/英国/法国/新加坡 cPanel NVMe 托管 2.10 美元/月起 |免费一个月或免费升级"
-    },
-    {
-      "id": "6581d3676ba1",
-      "title": "Freesolo Gym",
-      "url": "https://www.producthunt.com/products/freesolo-gym",
-      "source": "Product Hunt",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797412946,
-      "fetched_at": 1797410855,
-      "summary": "Turn your AI product into a model you own",
-      "title_zh": "Freesolo Gym：将您的人工智能产品变成您拥有的模型",
-      "summary_zh": "将您的人工智能产品变成您拥有的模型"
+      "title_zh": "美国/英国/法国/新加坡 cPanel NVMe 托管 2.10 美元/月起 |免费一个月或免费升级",
+      "summary_zh": "您好，特惠：回复此主题并提供您的订单号或发票号，我们将额外增加 1 个月的服务或升级您的"
     },
     {
       "id": "590e585fcbee",
@@ -139,6 +180,20 @@
       "summary_zh": "如题，公司用量比较大，自己开中转太费时间和精力了。然后联系了好几个中转站的站长，很夸张啊，测了一下他们那些0.0几倍率的，和公司里正价买的gpt居然完全没有区别，和中转站长聊，好像说最近有什么途径，其实他开gpt都是免费的？？？真有这种途径吗，这是咋操作的呀，有佬知道吗"
     },
     {
+      "id": "19cabb02484b",
+      "title": "Tabbit",
+      "url": "https://www.producthunt.com/products/tabbit-3",
+      "source": "Product Hunt",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797409715,
+      "fetched_at": 1797328732,
+      "summary": "Free AI autocomplete for every app on your Mac",
+      "title_zh": "Tabbit：适用于 Mac 上每个应用程序的免费 AI 自动完成功能",
+      "summary_zh": "适用于 Mac 上每个应用程序的免费 AI 自动完成功能"
+    },
+    {
       "id": "a69f4d11d3be",
       "title": "I Built a Local-First AI PDF Reader with Next.js and SQLite (No Vector DB)",
       "url": "https://dev.to/mansi_dwivedi_06500559538/i-built-a-local-first-ai-pdf-reader-with-nextjs-and-sqlite-no-vector-db-1ad3",
@@ -219,20 +274,6 @@
       "summary": "Earlier this month, a user named TheYellowArchitect found OpenBG — my free, open-source, self-hostable remove.bg replacement — and did somet",
       "summary_zh": "本月早些时候，一位名为 TheYellowArchitect 的用户发现了 OpenBG——我的免费、开源、可自托管的 remove.bg 替代品——并做了一些事情",
       "title_zh": "一位用户告诉我们，我们的默认模型吃了白边。他们是对的——OpenBG 现在默认为最佳模型"
-    },
-    {
-      "id": "19cabb02484b",
-      "title": "Tabbit",
-      "url": "https://www.producthunt.com/products/tabbit-3",
-      "source": "Product Hunt",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797405935,
-      "fetched_at": 1797328732,
-      "summary": "Free AI autocomplete for every app on your Mac",
-      "title_zh": "Tabbit：适用于 Mac 上每个应用程序的免费 AI 自动完成功能",
-      "summary_zh": "适用于 Mac 上每个应用程序的免费 AI 自动完成功能"
     },
     {
       "id": "54c49d9e7c69",
@@ -464,34 +505,6 @@
       "summary_zh": "JoshWoodward表示连夜修复两个bug，新Gemini智能体此前控制在不到50%的灰度发布，现已开始全速放量，并感谢用户耐心等待。其引用的发布说明称该智能体免费、正陆续在美国、加拿大、澳大利亚和韩国推出，定位为连续的助手式线程，原有聊天仍适合写作、编码和深度工作。全文：h"
     },
     {
-      "id": "35ffb21bfac4",
-      "title": "Learn to Code for Free With freeCodeCamp, Certificate Included",
-      "url": "https://dev.to/nexonictech/learn-to-code-for-free-with-freecodecamp-certificate-included-291c",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797392364,
-      "fetched_at": 1797392983,
-      "summary": "You’ve got a couple of free evenings a week, no budget for a bootcamp, and no idea whether you’d even enjoy writing code. Where do you start",
-      "title_zh": "通过 freeCodeCamp 免费学习编码，包含证书",
-      "summary_zh": "你每周有几个晚上的空闲时间，没有训练营的预算，甚至不知道你是否喜欢编写代码。你从哪里开始"
-    },
-    {
-      "id": "1f74333ed4e0",
-      "title": "Free AI Engineer Course (2026): 64 Two-Minute Lessons from LLMs to RAG & MCP",
-      "url": "https://dev.to/axrisi/free-ai-engineer-course-2026-64-two-minute-lessons-from-llms-to-rag-mcp-39e6",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797391927,
-      "fetched_at": 1797392983,
-      "summary": "Most tutorials for building with large language models pull developers in two unhelpful directions: long math lectures that stop before you",
-      "title_zh": "免费人工智能工程师课程（2026）：从法学硕士到 RAG 和 MCP 的 64 节两分钟课程",
-      "summary_zh": "大多数使用大型语言模型进行构建的教程都会将开发人员拉向两个无益的方向：在您面前停止的冗长数学讲座"
-    },
-    {
       "id": "b5eda57fd85f",
       "title": "别再去买成品号了 无限注册谷歌号 免风控 过反重力 完整教程",
       "url": "https://www.nodeseek.com/post-1133232-1",
@@ -528,7 +541,7 @@
       "ts": 1797384830,
       "fetched_at": 1797384907,
       "summary": "我用来撸aws、需要的自取IspTypeExpireTimeOriginIpDirectIpOutIpCountryRemark22026/12/178:33131.103.121.250:8022:cqazessraq:ouomopumoiomitpbasic-vip.miya",
-      "zh_fail_at": 1797413906
+      "zh_fail_at": 1797416991
     },
     {
       "id": "22546e502dee",
@@ -702,19 +715,6 @@
       "fetched_at": 1797367631,
       "summary": "",
       "title_zh": "Show HN：Hubnx Video – 免费的开源编辑器，用于使用本地 AI 进行对话视频"
-    },
-    {
-      "id": "8146b94bd452",
-      "title": "试了两天 Pickle，能直接语音通话+带浏览器干活的 AI 助理，放个邀请链接",
-      "url": "https://www.nodeseek.com/post-1132828-1",
-      "source": "NodeSeek",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797360802,
-      "fetched_at": 1797362951,
-      "summary": "像muse免费额度每天刷新：每天凌晨4点会自动重置当日使用额度。注册需要海外手机号收验证码（目前不支持国内+86）。官网下载和客户端都有：https://pickle.comWindows版。邀请连接https://pickle.com/i/KRP4SHDKZGFP",
-      "summary_zh": "像muse免费额度每天刷新：每天凌晨4点会自动重置当日使用额度。注册需要海外手机号收验证码（目前不支持国内+86）。官网下载和客户端都有："
     },
     {
       "id": "2c20dce0afbc",
