@@ -1,8 +1,49 @@
 {
-  "version": 139,
-  "updatedAt": "2026-12-16T16:48:35+08:00",
-  "fingerprint": "0e2762c37fd0733c7d3f03b6548e6689bf4b6f8e52cd2864901e8d7eab175e57",
+  "version": 140,
+  "updatedAt": "2026-12-16T17:39:27+08:00",
+  "fingerprint": "6a06425374abd9cdd7c8f1692ce3f7fa99d9c4255f17b2b0e50a510a61b3e418",
   "items": [
+    {
+      "id": "7e64532965f4",
+      "title": "又做了两个交易游戏：市场迷宫、百万挑战（完全免费）",
+      "url": "https://www.v2ex.com/t/1265244",
+      "source": "V2EX",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797413849,
+      "fetched_at": 1797413906,
+      "summary": "市场迷宫：https://maze.broyustudio.com/ 百万挑战：https://million.broyustudio.com/ 如果不清楚期权概念，可以先去期权决策学院学习一下：https://play-options.broyustudio.com/",
+      "summary_zh": "市场迷宫： 百万挑战： 如果不清楚期权概念，可以先去期权决策学院学习一下："
+    },
+    {
+      "id": "08a6f11ffb45",
+      "title": "Is this model ready for your coding agent? Qwen 3.8 27B is free on Voight during launch",
+      "url": "https://dev.to/seenfinity/is-this-model-ready-for-your-coding-agent-qwen-38-27b-is-free-on-voight-during-launch-2mbl",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797413115,
+      "fetched_at": 1797413906,
+      "summary": "You wire a new model into your coding agent. It answers questions well. Then, an hour into a session, it writes files with broken arguments,",
+      "summary_zh": "您将一个新模型连接到编码代理中。它很好地回答了问题。然后，在会话进行一小时后，它会写入带有损坏参数的文件，",
+      "title_zh": "该模型是否已准备好供您的编码代理使用？ Qwen 3.8 27B 在发布期间在 Voight 上免费"
+    },
+    {
+      "id": "ec6fbeeab90c",
+      "title": "USA/UK/FR/SG cPanel NVMe Hosting from $2.10/mo | Free Month or Free Upgrade",
+      "url": "https://lowendtalk.com/discussion/225097/usa-uk-fr-sg-cpanel-nvme-hosting-from-2-10-mo-free-month-or-free-upgrade",
+      "source": "LowEndTalk",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797413065,
+      "fetched_at": 1797413906,
+      "summary": "Hello, Special Offer: Reply to this topic with your order number or invoice number and we will add 1 extra month of service or upgrade your",
+      "summary_zh": "您好，特惠：回复此主题并提供您的订单号或发票号，我们将额外增加 1 个月的服务或升级您的",
+      "title_zh": "美国/英国/法国/新加坡 cPanel NVMe 托管 2.10 美元/月起 |免费一个月或免费升级"
+    },
     {
       "id": "6581d3676ba1",
       "title": "Freesolo Gym",
@@ -11,11 +52,65 @@
       "category": "AI额度与工具",
       "price": "免费",
       "expiry": "",
-      "ts": 1797410839,
+      "ts": 1797412946,
       "fetched_at": 1797410855,
       "summary": "Turn your AI product into a model you own",
-      "summary_zh": "将您的人工智能产品变成您拥有的模型",
-      "title_zh": "Freesolo Gym：将您的人工智能产品变成您拥有的模型"
+      "title_zh": "Freesolo Gym：将您的人工智能产品变成您拥有的模型",
+      "summary_zh": "将您的人工智能产品变成您拥有的模型"
+    },
+    {
+      "id": "590e585fcbee",
+      "title": "ChatGPT 可以认领 @dotmail.com 邮箱了",
+      "url": "https://www.v2ex.com/t/1265240",
+      "source": "V2EX",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797412787,
+      "fetched_at": 1797413906,
+      "summary": "@dotmail.com 的前缀可以用纯数字，长度 1 到 30 位，抢注了一个 3 位数字。 前几天是只能 Pro 以上套餐用户设置，今天已经逐批下放到 Plus 用户，免费用户不行。 方法：直接在 Dot 聊天里说「给你自己设置一个邮箱」。 （每个 Dot 只能注册一个，设置",
+      "summary_zh": "@dotmail.com 的前缀可以用纯数字，长度 1 到 30 位，抢注了一个 3 位数字。 前几天是只能 Pro 以上套餐用户设置，今天已经逐批下放到 Plus 用户，免费用户不行。 方法：直接在 Dot 聊天里说「给你自己设置一个邮箱」。 （每个 Dot 只能注册一个，设置"
+    },
+    {
+      "id": "841603cb6572",
+      "title": "Check if a model can drive your coding agent, then try Qwen 3.8 27B free on Voight",
+      "url": "https://dev.to/dangel_rodrguez_d0e45a98/check-if-a-model-can-drive-your-coding-agent-then-try-qwen-38-27b-free-on-voight-36lh",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797412716,
+      "fetched_at": 1797413906,
+      "summary": "You wire a new model into your coding agent. It answers questions well. Then, an hour into a session, it writes files with broken arguments,",
+      "summary_zh": "您将一个新模型连接到编码代理中。它很好地回答了问题。然后，在会话进行一小时后，它会写入带有损坏参数的文件，",
+      "title_zh": "检查模型是否可以驱动您的编码代理，然后在 Voight 上免费试用 Qwen 3.8 27B"
+    },
+    {
+      "id": "75f44eec71c5",
+      "title": "OpenAI Skydive & Open-Source Alternatives: Freefall, Open-Skydive & DeskDive + MCP (2026)",
+      "url": "https://dev.to/agdex_ai/openai-skydive-open-source-alternatives-freefall-open-skydive-deskdive-mcp-2026-5gi8",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797412039,
+      "fetched_at": 1797413906,
+      "summary": "AgDex Systems & Architecture Editorial • December 16, 2026 • 16 min read • Real-Time Desktop Agents • Dec 2026 TL;DR: Live Video+Audio Strea",
+      "summary_zh": "AgDex Systems & Architecture 社论 • 2026 年 12 月 16 日 • 阅读 16 分钟 • 实时桌面代理 • 2026 年 12 月 TL;DR：实时视频+音频流",
+      "title_zh": "OpenAI Skydive 和开源替代方案：Freefall、Open-Skydive 和 DeskDive + MCP (2026)"
+    },
+    {
+      "id": "ec656854d421",
+      "title": "新人做了一个免费离线网页游戏「执红 · 中国象棋」希望能有些吐槽或者反馈",
+      "url": "https://www.v2ex.com/t/1265229",
+      "source": "V2EX",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797411433,
+      "fetched_at": 1797413906,
+      "summary": "找不到人下棋，所以手搓了一个 游戏地址：[执红 · 中国象棋](https://v87.827381.xyz/games/xiangqi/index.html) ![松烟夜案](https://r2.uploads.tw/2026/12/inGbu7wQnQ.webp) ![天青",
+      "summary_zh": "找不到人下棋，所以手搓了一个 游戏地址：[执红 · 中国象棋]("
     },
     {
       "id": "e95f4add9689",
@@ -397,48 +492,6 @@
       "summary_zh": "大多数使用大型语言模型进行构建的教程都会将开发人员拉向两个无益的方向：在您面前停止的冗长数学讲座"
     },
     {
-      "id": "63c64efaba30",
-      "title": "I built ovobrowser: a free, open-source desktop browser with isolated profiles for multi-account work",
-      "url": "https://dev.to/ovobrowser/i-built-ovobrowser-a-free-open-source-desktop-browser-with-isolated-profiles-for-multi-account-4p72",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797390645,
-      "fetched_at": 1797392983,
-      "summary": "Hi DEV — I'm the developer of ovobrowser , a free and open-source desktop fingerprint browser. This is a Show DEV post about my own project,",
-      "summary_zh": "您好，DEV — 我是 ovobrowser 的开发人员，这是一款免费的开源桌面指纹浏览器。这是一篇关于我自己的项目的 Show DEV 帖子，",
-      "title_zh": "我构建了 ovobrowser：一个免费的开源桌面浏览器，具有用于多帐户工作的独立配置文件"
-    },
-    {
-      "id": "43b7e50cc081",
-      "title": "Google Gemini Agent Pricing Breakdown: $0 Free Launch vs. $20 Team Standard vs. $100 Team Premium (vs. OpenAI Dots)",
-      "url": "https://dev.to/priceory/google-gemini-agent-pricing-breakdown-0-free-launch-vs-20-team-standard-vs-100-team-premium-8je",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797389949,
-      "fetched_at": 1797390455,
-      "summary": "On December 14, 2026, Google launched Proactive Gemini Agent (rolling out free in the U.S., Canada, Australia, and South Korea) alongside ba",
-      "summary_zh": "2026 年 12 月 14 日，Google 推出了 Proactive Gemini Agent（在美国、加拿大、澳大利亚和韩国免费推出）以及 ba",
-      "title_zh": "Google Gemini Agent 定价明细：0 美元免费启动 vs. 20 美元团队标准版 vs. 100 美元团队高级版（vs. OpenAI Dots）"
-    },
-    {
-      "id": "645618a5547a",
-      "title": "Check if a US company is real, free, straight from state records",
-      "url": "https://dev.to/fishpondtools/check-if-a-us-company-is-real-free-straight-from-state-records-1pdo",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797389369,
-      "fetched_at": 1797390455,
-      "summary": "Vendor onboarding, lead lists and KYB all start with one question: is this company registered and still active? The answer is public, but it",
-      "summary_zh": "供应商入职、潜在客户名单和 KYB 都从一个问题开始：这家公司是否已注册且仍然活跃？答案是公开的，但",
-      "title_zh": "检查美国公司是否真实、免费、直接来自国家记录"
-    },
-    {
       "id": "b5eda57fd85f",
       "title": "别再去买成品号了 无限注册谷歌号 免风控 过反重力 完整教程",
       "url": "https://www.nodeseek.com/post-1133232-1",
@@ -475,7 +528,7 @@
       "ts": 1797384830,
       "fetched_at": 1797384907,
       "summary": "我用来撸aws、需要的自取IspTypeExpireTimeOriginIpDirectIpOutIpCountryRemark22026/12/178:33131.103.121.250:8022:cqazessraq:ouomopumoiomitpbasic-vip.miya",
-      "zh_fail_at": 1797410855
+      "zh_fail_at": 1797413906
     },
     {
       "id": "22546e502dee",
@@ -963,32 +1016,6 @@
       "summary_zh": "流亡之路 2 的制作叠加层：悬停一个项目，按下一个键，然后查看它的等级、免费词缀、仍然可以滚动的 mod 及其 ch"
     },
     {
-      "id": "c45f0260c06a",
-      "title": "自己撸了个零广告的桌游计分小程序「朋友局计分」",
-      "url": "https://www.v2ex.com/t/1264861",
-      "source": "V2EX",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797317339,
-      "fetched_at": 1797321520,
-      "summary": "周末和过年跟朋友玩桌游、纸牌，用过几个计分小程序，记到一半弹广告、看激励视频，有的还要授权手机号，干脆自己撸了一个，自用之外也放出来。 完全免费，没广告、弹窗、激励视频，也没支付和会员，微信搜一下就能开，不用登录。 房主一键建房，转发到微信群，好友点进就在同一局。选出分人和收分人",
-      "summary_zh": "周末和过年跟朋友玩桌游、纸牌，用过几个计分小程序，记到一半弹广告、看激励视频，有的还要授权手机号，干脆自己撸了一个，自用之外也放出来。 完全免费，没广告、弹窗、激励视频，也没支付和会员，微信搜一下就能开，不用登录。 房主一键建房，转发到微信群，好友点进就在同一局。选出分人和收分人"
-    },
-    {
-      "id": "fef66b750bde",
-      "title": "翻了一圈海外免费塔罗站",
-      "url": "https://www.v2ex.com/t/1264820",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797310988,
-      "fetched_at": 1797314538,
-      "summary": "最近调研海外小工具赛道，顺手逛了十几个排在 Google 前面的塔罗算命站点，几乎都是收费的，要不然就是一个对话框，没有什么参与感。 其实很多搜这类词的老外，压根不想找真人大师算命，就是半夜纠结一件事睡不着，想找个安静的地方抽几张牌理理思路。结果刚打开网页就被各种倒计时和付费墙追",
-      "summary_zh": "最近调研海外小工具赛道，顺手逛了十几个排在 Google 前面的塔罗算命站点，几乎都是收费的，要不然就是一个对话框，没有什么参与感。 其实很多搜这类词的老外，压根不想找真人大师算命，就是半夜纠结一件事睡不着，想找个安静的地方抽几张牌理理思路。结果刚打开网页就被各种倒计时和付费墙追"
-    },
-    {
       "id": "108cd114a8f6",
       "title": "Free AI Mastering",
       "url": "https://www.producthunt.com/products/free-ai-mastering",
@@ -1015,19 +1042,6 @@
       "summary": "Your free work portfolio",
       "title_zh": "WorkTada：您的免费工作组合",
       "summary_zh": "您的免费工作组合"
-    },
-    {
-      "id": "29d77570e453",
-      "title": "[开源免费]字幕求索：搜索和播放字幕的效率工具",
-      "url": "https://www.v2ex.com/t/1264792",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797306313,
-      "fetched_at": 1797308079,
-      "summary": "历时 7 个多月每天高强度开发打磨，macOS 原生（系统要求 13.0+，只支持 Apple Silicon）。 核心流程很简单：添加包含同名视频和字幕的文件夹并索引 - 搜索字幕 - 进入全部搜索结果的队列并观看。本地测试，几百个动漫字幕，搜索の，返回 78000 个结果，页",
-      "summary_zh": "历时 7 个多月每天高强度开发打磨，macOS 原生（系统要求 13.0+，只支持 Apple Silicon）。 核心流程很简单：添加包含同名视频和字幕的文件夹并索引 - 搜索字幕 - 进入全部搜索结果的队列并观看。本地测试，几百个动漫字幕，搜索の，返回 78000 个结果，页"
     },
     {
       "id": "105411298a1f",
@@ -1420,20 +1434,6 @@
       "summary": "Hello LET! Missed our Black Friday specials? We're bringing them back for another round, and this time we're throwing in DOUBLE NVMe storage",
       "title_zh": "[黑色星期五闪购回归] EnderHost |纽约 KVM VPS 低至 30.60 美元/年 |双 NVMe |免费边界网关协议",
       "summary_zh": "你好，让！错过了我们的黑色星期五特价吗？我们将把它们带回来进行另一轮，这一次我们将投入双 NVMe 存储"
-    },
-    {
-      "id": "647431107858",
-      "title": "[GIVEAWAY] Infrawire: 10x FREE NVMe VPS (4GB RAM, 25TB) – NEW Canada location + choose yours",
-      "url": "https://lowendtalk.com/discussion/224787/giveaway-infrawire-10x-free-nvme-vps-4gb-ram-25tb-new-canada-location-choose-yours",
-      "source": "LowEndTalk",
-      "category": "服务器与容器",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796849450,
-      "fetched_at": 1796852724,
-      "summary": "Hello LET community! 👋 To celebrate our presence on LowEndTalk, Infrawire is giving away 10x VPS Entry for 1 month, with the location of you",
-      "title_zh": "[赠品] Infrawire：10 个免费 NVMe VPS（4GB RAM，25TB）- 新加拿大位置 + 选择您的位置",
-      "summary_zh": "你好，让社区！ 👋 为了庆祝我们出现在 LowEndTalk，Infrawire 将赠送 1 个月的 10 倍 VPS 条目，以及您的位置"
     }
   ],
   "held": [
