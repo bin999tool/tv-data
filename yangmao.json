@@ -1,8 +1,89 @@
 {
-  "version": 138,
-  "updatedAt": "2026-12-16T15:51:55+08:00",
-  "fingerprint": "4275fb29f39f6793222169df1ecc3453bdeb14ac81305423dbe1bcb1ced1d534",
+  "version": 139,
+  "updatedAt": "2026-12-16T16:48:35+08:00",
+  "fingerprint": "0e2762c37fd0733c7d3f03b6548e6689bf4b6f8e52cd2864901e8d7eab175e57",
   "items": [
+    {
+      "id": "6581d3676ba1",
+      "title": "Freesolo Gym",
+      "url": "https://www.producthunt.com/products/freesolo-gym",
+      "source": "Product Hunt",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797410839,
+      "fetched_at": 1797410855,
+      "summary": "Turn your AI product into a model you own",
+      "summary_zh": "将您的人工智能产品变成您拥有的模型",
+      "title_zh": "Freesolo Gym：将您的人工智能产品变成您拥有的模型"
+    },
+    {
+      "id": "e95f4add9689",
+      "title": "【雷云】送10台机器，来拼手速",
+      "url": "https://www.nodeseek.com/post-1134171-1",
+      "source": "NodeSeek",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797410710,
+      "fetched_at": 1797410855,
+      "summary": "刚才发了10台机器，被快速抢光了，手慢的朋友注册了账号却没有抢到，觉得不好意思，因此再发10台这次全凭手速，16：50准时会编辑这个帖子，给出0折完全免费码可以先注册个账号，到时候直接购买：https://www.thundervps.cloud/为了防止小号多抢，现在新号要求绑",
+      "summary_zh": "刚才发了10台机器，被快速抢光了，手慢的朋友注册了账号却没有抢到，觉得不好意思，因此再发10台这次全凭手速，16：50准时会编辑这个帖子，给出0折完全免费码可以先注册个账号，到时候直接购买："
+    },
+    {
+      "id": "bc210384b90c",
+      "title": "gpt现在有免费开的方式嘛",
+      "url": "https://www.nodeseek.com/post-1134170-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797410685,
+      "fetched_at": 1797410855,
+      "summary": "如题，公司用量比较大，自己开中转太费时间和精力了。然后联系了好几个中转站的站长，很夸张啊，测了一下他们那些0.0几倍率的，和公司里正价买的gpt居然完全没有区别，和中转站长聊，好像说最近有什么途径，其实他开gpt都是免费的？？？真有这种途径吗，这是咋操作的呀，有佬知道吗",
+      "summary_zh": "如题，公司用量比较大，自己开中转太费时间和精力了。然后联系了好几个中转站的站长，很夸张啊，测了一下他们那些0.0几倍率的，和公司里正价买的gpt居然完全没有区别，和中转站长聊，好像说最近有什么途径，其实他开gpt都是免费的？？？真有这种途径吗，这是咋操作的呀，有佬知道吗"
+    },
+    {
+      "id": "a69f4d11d3be",
+      "title": "I Built a Local-First AI PDF Reader with Next.js and SQLite (No Vector DB)",
+      "url": "https://dev.to/mansi_dwivedi_06500559538/i-built-a-local-first-ai-pdf-reader-with-nextjs-and-sqlite-no-vector-db-1ad3",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797409379,
+      "fetched_at": 1797410855,
+      "summary": "Many \"chat with your PDF\" tools ask you to upload the file, make an account and pay monthly once you pass a free limit. PDF Noteforge works",
+      "summary_zh": "许多“与 PDF 聊天”工具会要求您上传文件、创建帐户并在超过免费限制后按月付费。 PDF Noteforge 作品",
+      "title_zh": "我使用 Next.js 和 SQLite（无 Vector DB）构建了本地优先的 AI PDF 阅读器"
+    },
+    {
+      "id": "5ce45f524267",
+      "title": "yanstd888/awesome-free-ai：Every free AI in one place: free LLM APIs, chat apps, coding agents, image, video and audio ge",
+      "url": "https://github.com/yanstd888/awesome-free-ai",
+      "source": "GitHub",
+      "category": "GPU算力",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797408468,
+      "fetched_at": 1797410855,
+      "summary": "Every free AI in one place: free LLM APIs, chat apps, coding agents, image, video and audio generators, free GPUs and credits. Each entry sh",
+      "title_zh": "yanstd888/awesome-free-ai：每个免费的人工智能都集中在一个地方：免费的 LLM API、聊天应用程序、编码代理、图像、视频和音频生成器、免费的 GPU 和积分。每个条目 sh",
+      "summary_zh": "每个免费的人工智能都集中在一个地方：免费的 LLM API、聊天应用程序、编码代理、图像、视频和音频生成器、免费的 GPU 和积分。每个条目 sh"
+    },
+    {
+      "id": "1d505b9fe2ee",
+      "title": "Korgino：Mac 上的免费翻译工具，支持实时字幕和总结，划词/OCR/文档/音视频等翻译",
+      "url": "https://www.v2ex.com/t/1265209",
+      "source": "V2EX",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797408436,
+      "fetched_at": 1797410855,
+      "summary": "今天发一下自己闷头写了几个月的 Mac 翻译软件：**Korgino**（刚更到 1.57），App Store 正在审核，可以在 TestFlight 上优先体验。 - **TestFlight**：[https://testflight.apple.com/join/n96E",
+      "summary_zh": "今天发一下自己闷头写了几个月的 Mac 翻译软件：**Korgino**（刚更到 1.57），App Store 正在审核，可以在 TestFlight 上优先体验。 - **TestFlight**：["
+    },
     {
       "id": "94c3e4f4b36f",
       "title": "Gemini，0元ultra（需要手机支持eSIM）",
@@ -358,20 +439,6 @@
       "title_zh": "检查美国公司是否真实、免费、直接来自国家记录"
     },
     {
-      "id": "860018f39efa",
-      "title": "Paper 3 v1.1 ($0.00, 8 GB Laptop): 12,126-City Deep-Sea World Engine Catches Fake Branches & -88.6% Gate Collapse",
-      "url": "https://dev.to/cangminghaizuzhi/paper-3-v11-000-8-gb-laptop-12126-city-deep-sea-world-engine-catches-fake-branches-886-503k",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797388686,
-      "fetched_at": 1797390455,
-      "summary": "I just released Paper 3 v1.1 — building on Paper 1 ( alignment faking in an asymmetric sandbox , DOI 10.5281/zenodo.25194732 ) and Paper 2 (",
-      "title_zh": "Paper 3 v1.1（0.00 美元，8 GB 笔记本电脑）：12,126 个城市深海世界引擎捕获假树枝和 -88.6% 门崩溃",
-      "summary_zh": "我刚刚发布了 Paper 3 v1.1 - 构建在 Paper 1（非对称沙箱中的对齐伪造，DOI 10.5281/zenodo.25194732）和 Paper 2（"
-    },
-    {
       "id": "b5eda57fd85f",
       "title": "别再去买成品号了 无限注册谷歌号 免风控 过反重力 完整教程",
       "url": "https://www.nodeseek.com/post-1133232-1",
@@ -408,7 +475,7 @@
       "ts": 1797384830,
       "fetched_at": 1797384907,
       "summary": "我用来撸aws、需要的自取IspTypeExpireTimeOriginIpDirectIpOutIpCountryRemark22026/12/178:33131.103.121.250:8022:cqazessraq:ouomopumoiomitpbasic-vip.miya",
-      "zh_fail_at": 1797407452
+      "zh_fail_at": 1797410855
     },
     {
       "id": "22546e502dee",
@@ -625,19 +692,6 @@
       "summary_zh": "我在 6 月份的空闲时间开始了这个工作，因为我想像托尼·斯塔克 (Tony Stark) 与他的房子说话一样与我的 Mac 交谈。它可以使用您的计算机，"
     },
     {
-      "id": "dee36d3bac39",
-      "title": "泰山计划,自有万钧之力",
-      "url": "https://www.nodeseek.com/post-1132769-1",
-      "source": "NodeSeek",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797356273,
-      "fetched_at": 1797357614,
-      "summary": "0.02x不降智,免费Fast93%-97%缓存https://ai.vpsnat.com/taishan-plan",
-      "summary_zh": "0.02x不降智,免费Fast93%-97%缓存"
-    },
-    {
       "id": "65f82e7cd6da",
       "title": "Free AI Video Editor for Mac, Linux and Windows: MiniVidCut",
       "url": "https://minividcut.vercel.app/blog/minividcut-macos-linux/",
@@ -758,18 +812,6 @@
       "summary": "Hi all, I made a free daily game called Easle where you guess the artist from as few colours as you can from one of their artworks. It alway",
       "title_zh": "Show HN：Easle – 每日游戏，你能从一种颜色中猜出艺术家吗？",
       "summary_zh": "大家好，我制作了一款名为 Easle 的免费每日游戏，您可以从艺术家的作品中尽可能少的颜色来猜测艺术家。它总是"
-    },
-    {
-      "id": "fd498e0b4d30",
-      "title": "免费送 3 个 DMIT LAX.AS3.Pro.TINY 账单，给 outlook 原邮",
-      "url": "https://www.nodeseek.com/post-1132188-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797339961,
-      "fetched_at": 1797339973,
-      "summary": ""
     },
     {
       "id": "d2d543505f32",
@@ -988,19 +1030,6 @@
       "summary_zh": "历时 7 个多月每天高强度开发打磨，macOS 原生（系统要求 13.0+，只支持 Apple Silicon）。 核心流程很简单：添加包含同名视频和字幕的文件夹并索引 - 搜索字幕 - 进入全部搜索结果的队列并观看。本地测试，几百个动漫字幕，搜索の，返回 78000 个结果，页"
     },
     {
-      "id": "b20ff230270b",
-      "title": "分享一个免费免登录的原创网页游戏站 XEROSH / 星入幻境（62 款自研游戏，含 3D、好友联机与排行榜）",
-      "url": "https://www.v2ex.com/t/1264775",
-      "source": "V2EX",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797304240,
-      "fetched_at": 1797308079,
-      "summary": "分享一个持续打磨中的免费原创网页游戏站 **星入幻境（XEROSH）**，所有游戏打开浏览器就能玩，电脑、平板和手机都可以，**免下载、免注册、无弹窗广告**，每次打开默认静音。 - 中文版：https://www.xrhshui.com/zh/ - English: https",
-      "summary_zh": "分享一个持续打磨中的免费原创网页游戏站 **星入幻境（XEROSH）**，所有游戏打开浏览器就能玩，电脑、平板和手机都可以，**免下载、免注册、无弹窗广告**，每次打开默认静音。 - 中文版： - English: https"
-    },
-    {
       "id": "105411298a1f",
       "title": "EschatiaLabs/localdive：The fully local, free and open source alternative to OpenAI Skydive: audio computer use for Mac, ",
       "url": "https://github.com/EschatiaLabs/localdive",
@@ -1111,20 +1140,6 @@
       "summary": "Run a free, local coding AI distilled from Fable 5's coding traces: step-by-step setup for llama.cpp, VS Code and OpenCode. No API key.",
       "title_zh": "RitOnchain/awesome-free-fable：运行从《神鬼寓言 5》的编码轨迹中提取的免费本地编码 AI：llama.cpp、VS Code 和 OpenCode 的分步设置。没有 API 密钥。",
       "summary_zh": "运行从《神鬼寓言 5》的编码轨迹中提取的免费本地编码 AI：llama.cpp、VS Code 和 OpenCode 的分步设置。没有 API 密钥。"
-    },
-    {
-      "id": "c0860f32be5c",
-      "title": "wengweng-git/image-translator：Local Web multilingual image translator (EN/JA/KO/FR/DE/ES/RU -> Chinese) with offline OCR",
-      "url": "https://github.com/wengweng-git/image-translator",
-      "source": "GitHub",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797231010,
-      "fetched_at": 1797261681,
-      "summary": "Local Web multilingual image translator (EN/JA/KO/FR/DE/ES/RU -> Chinese) with offline OCR (PP-OCRv6), free & GPT/Claude/Gemini LLM APIs, an",
-      "title_zh": "wengweng-git/image-translator：本地网络多语言图像翻译器（EN/JA/KO/FR/DE/ES/RU -> 中文），带离线 OCR (PP-OCRv6)、免费和 GPT/Claude/Gemini LLM API，",
-      "summary_zh": "本地网络多语言图像翻译器（EN/JA/KO/FR/DE/ES/RU -> 中文），带离线 OCR (PP-OCRv6)、免费和 GPT/Claude/Gemini LLM API，"
     },
     {
       "id": "2306669c6ae3",
