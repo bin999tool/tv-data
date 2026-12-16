@@ -1,8 +1,64 @@
 {
-  "version": 131,
-  "updatedAt": "2026-12-16T10:24:19+08:00",
-  "fingerprint": "2554ff64e0d7bf8b38b0f76447e32cf738ec96d4e8dd3deb3402c80eb378bdbf",
+  "version": 132,
+  "updatedAt": "2026-12-16T11:08:36+08:00",
+  "fingerprint": "77cbfc4c4806bb83f3c859b18afa400c0d575a8b589316ddae90bb889514fa42",
   "items": [
+    {
+      "id": "43b7e50cc081",
+      "title": "Google Gemini Agent Pricing Breakdown: $0 Free Launch vs. $20 Team Standard vs. $100 Team Premium (vs. OpenAI Dots)",
+      "url": "https://dev.to/priceory/google-gemini-agent-pricing-breakdown-0-free-launch-vs-20-team-standard-vs-100-team-premium-8je",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797389949,
+      "fetched_at": 1797390455,
+      "summary": "On December 14, 2026, Google launched Proactive Gemini Agent (rolling out free in the U.S., Canada, Australia, and South Korea) alongside ba",
+      "summary_zh": "2026 年 12 月 14 日，Google 推出了 Proactive Gemini Agent（在美国、加拿大、澳大利亚和韩国免费推出）以及 ba",
+      "title_zh": "Google Gemini Agent 定价明细：0 美元免费启动 vs. 20 美元团队标准版 vs. 100 美元团队高级版（vs. OpenAI Dots）"
+    },
+    {
+      "id": "645618a5547a",
+      "title": "Check if a US company is real, free, straight from state records",
+      "url": "https://dev.to/fishpondtools/check-if-a-us-company-is-real-free-straight-from-state-records-1pdo",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797389369,
+      "fetched_at": 1797390455,
+      "summary": "Vendor onboarding, lead lists and KYB all start with one question: is this company registered and still active? The answer is public, but it",
+      "summary_zh": "供应商入职、潜在客户名单和 KYB 都从一个问题开始：这家公司是否已注册且仍然活跃？答案是公开的，但",
+      "title_zh": "检查美国公司是否真实、免费、直接来自国家记录"
+    },
+    {
+      "id": "860018f39efa",
+      "title": "Paper 3 v1.1 ($0.00, 8 GB Laptop): 12,126-City Deep-Sea World Engine Catches Fake Branches & -88.6% Gate Collapse",
+      "url": "https://dev.to/cangminghaizuzhi/paper-3-v11-000-8-gb-laptop-12126-city-deep-sea-world-engine-catches-fake-branches-886-503k",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797388686,
+      "fetched_at": 1797390455,
+      "summary": "I just released Paper 3 v1.1 — building on Paper 1 ( alignment faking in an asymmetric sandbox , DOI 10.5281/zenodo.25194732 ) and Paper 2 (",
+      "summary_zh": "我刚刚发布了 Paper 3 v1.1 - 构建在 Paper 1（非对称沙箱中的对齐伪造，DOI 10.5281/zenodo.25194732）和 Paper 2（",
+      "title_zh": "Paper 3 v1.1（0.00 美元，8 GB 笔记本电脑）：12,126 个城市深海世界引擎捕获假树枝和 -88.6% 门崩溃"
+    },
+    {
+      "id": "19cabb02484b",
+      "title": "Tabbit",
+      "url": "https://www.producthunt.com/products/tabbit-3",
+      "source": "Product Hunt",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797387912,
+      "fetched_at": 1797328732,
+      "summary": "Free AI autocomplete for every app on your Mac",
+      "title_zh": "Tabbit：适用于 Mac 上每个应用程序的免费 AI 自动完成功能",
+      "summary_zh": "适用于 Mac 上每个应用程序的免费 AI 自动完成功能"
+    },
     {
       "id": "b5eda57fd85f",
       "title": "别再去买成品号了 无限注册谷歌号 免风控 过反重力 完整教程",
@@ -40,7 +96,7 @@
       "ts": 1797384830,
       "fetched_at": 1797384907,
       "summary": "我用来撸aws、需要的自取IspTypeExpireTimeOriginIpDirectIpOutIpCountryRemark22026/12/178:33131.103.121.250:8022:cqazessraq:ouomopumoiomitpbasic-vip.miya",
-      "zh_fail_at": 1797387801
+      "zh_fail_at": 1797390455
     },
     {
       "id": "19e0e38214a5",
@@ -168,20 +224,6 @@
       "title_zh": "LangGraph 和 PydanticAI 多代理循环速度为 1,500 tok/s，前缀缓存为 0.06 美元/100 万美元"
     },
     {
-      "id": "19cabb02484b",
-      "title": "Tabbit",
-      "url": "https://www.producthunt.com/products/tabbit-3",
-      "source": "Product Hunt",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797380025,
-      "fetched_at": 1797328732,
-      "summary": "Free AI autocomplete for every app on your Mac",
-      "title_zh": "Tabbit：适用于 Mac 上每个应用程序的免费 AI 自动完成功能",
-      "summary_zh": "适用于 Mac 上每个应用程序的免费 AI 自动完成功能"
-    },
-    {
       "id": "d1f1472f5e28",
       "title": "有什么可以替代 Cloudflare R2 的方案",
       "url": "https://www.nodeseek.com/post-1132934-1",
@@ -288,8 +330,8 @@
       "ts": 1797372136,
       "fetched_at": 1797387801,
       "summary": "Correct Bugsink event volume",
-      "summary_zh": "正确的 Bugsink 事件量",
-      "title_zh": "免费服务清单更新：正确的 Bugsink 事件量"
+      "title_zh": "免费服务清单更新：正确的 Bugsink 事件量",
+      "summary_zh": "正确的 Bugsink 事件量"
     },
     {
       "id": "278f95000683",
@@ -356,22 +398,8 @@
       "ts": 1797368818,
       "fetched_at": 1797387801,
       "summary": "Add CheckThatPhone",
-      "summary_zh": "添加 CheckThatPhone",
-      "title_zh": "免费服务清单更新：添加 CheckThatPhone"
-    },
-    {
-      "id": "79b6a8abd488",
-      "title": "LLM Cost Optimization: Caching, Batching, Model Selection, Quantization",
-      "url": "https://dev.to/l_o_54c2eee843f12a844b051/llm-cost-optimization-caching-batching-model-selection-quantization-8ml",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797368779,
-      "fetched_at": 1797371648,
-      "summary": "LLM Cost Optimization: Caching, Batching, Model Selection, Quantization LLM API costs can spiral from $0 to $50,000/month without proper opt",
-      "title_zh": "LLM 成本优化：缓存、批处理、模型选择、量化",
-      "summary_zh": "LLM 成本优化：缓存、批处理、模型选择、量化 如果没有适当的选择，LLM API 成本可能会从每月 0 美元上升到 50,000 美元"
+      "title_zh": "免费服务清单更新：添加 CheckThatPhone",
+      "summary_zh": "添加 CheckThatPhone"
     },
     {
       "id": "c52d07f1404c",
@@ -387,20 +415,6 @@
       "title_zh": "韩国推出免费的原生人工智能聊天机器人"
     },
     {
-      "id": "c6648b4e1260",
-      "title": "I had four AI agents harden my memory server. The fifth one found the hole they made.",
-      "url": "https://dev.to/calasdansketch/i-had-four-ai-agents-harden-my-memory-server-the-fifth-one-found-the-hole-they-made-3o9e",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797366757,
-      "fetched_at": 1797367631,
-      "summary": "Monomem is my free (MIT) MCP server that gives all your AI coding agents — Claude Code, Cursor, Codex, Gemini CLI, Claude Desktop — one shar",
-      "summary_zh": "Monomem 是我的免费 (MIT) MCP 服务器，为您提供所有 AI 编码代理 — Claude Code、Cursor、Codex、Gemini CLI、Claude Desktop — 一个共享",
-      "title_zh": "我让四个人工智能代理强化我的内存服务器。第五个人找到了他们挖的洞。"
-    },
-    {
       "id": "7c30e44188c5",
       "title": "🎉庆祝一下敲出了第二个龟壳",
       "url": "https://www.nodeseek.com/post-1132861-1",
@@ -412,20 +426,6 @@
       "fetched_at": 1797371648,
       "summary": "第一个敲的东京的，刚刚敲个圣何塞的。手上还有1张卡，思考思考撬哪里的p.s请教一下各位佬，现在升级号还是24gbram+4OCPU+200gb存储免费么",
       "summary_zh": "第一个敲的东京的，刚刚敲个圣何塞的。手上还有1张卡，思考思考撬哪里的p.s请教一下各位佬，现在升级号还是24gbram+4OCPU+200gb存储免费么"
-    },
-    {
-      "id": "c3b28deeb593",
-      "title": "Freelancing with AI agents",
-      "url": "https://dev.to/saanchit_kannsra_bbc5b7df/freelancing-with-ai-agents-58lk",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797366525,
-      "fetched_at": 1797367631,
-      "summary": "Freelancing with AI agents How I Use AI Agents to Handle ~35% of My Freelance Workload Without Losing Clients I've been freelancing full-tim",
-      "summary_zh": "使用 AI 代理进行自由职业 我如何使用 AI 代理来处理大约 35% 的自由职业工作量而不失去客户 我一直是全职自由职业者",
-      "title_zh": "与人工智能代理一起自由职业"
     },
     {
       "id": "d2c65f642c27",
@@ -477,8 +477,8 @@
       "ts": 1797360567,
       "fetched_at": 1797387801,
       "summary": "Add ogcut",
-      "summary_zh": "添加奥克切特",
-      "title_zh": "免费服务清单更新：添加奥克切特"
+      "title_zh": "免费服务清单更新：添加奥克切特",
+      "summary_zh": "添加奥克切特"
     },
     {
       "id": "8e82d083c1f0",
