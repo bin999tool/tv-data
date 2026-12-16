@@ -1,8 +1,34 @@
 {
-  "version": 130,
-  "updatedAt": "2026-12-16T09:35:57+08:00",
-  "fingerprint": "3dad7b2db13cfaf539bd19323102f1653074efaf8b431a33001ecb21c73f2fff",
+  "version": 131,
+  "updatedAt": "2026-12-16T10:24:19+08:00",
+  "fingerprint": "2554ff64e0d7bf8b38b0f76447e32cf738ec96d4e8dd3deb3402c80eb378bdbf",
   "items": [
+    {
+      "id": "b5eda57fd85f",
+      "title": "别再去买成品号了 无限注册谷歌号 免风控 过反重力 完整教程",
+      "url": "https://www.nodeseek.com/post-1133232-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797387786,
+      "fetched_at": 1797387801,
+      "summary": "别再去买成品号了成品号批量注册的号一个有问题会批量拉闸自己0成本免费无限注册谷歌号可过反重力免风控完整教程前置条件:1.干净梯子2.youtube3.谷歌验证器后面要绑定4.google浏览器（不是chrome）！！！干净的梯子才行！！！注册之前先看下ip纯净度自己谷歌搜机房ip",
+      "summary_zh": "别再去买成品号了成品号批量注册的号一个有问题会批量拉闸自己0成本免费无限注册谷歌号可过反重力免风控完整教程前置条件:1.干净梯子2.youtube3.谷歌验证器后面要绑定4.google浏览器（不是chrome）！！！干净的梯子才行！！！注册之前先看下ip纯净度自己谷歌搜机房ip"
+    },
+    {
+      "id": "43fb9a956b8e",
+      "title": "我给大家做一个免费的托管 3d 模型的工具",
+      "url": "https://www.v2ex.com/t/1265063",
+      "source": "V2EX",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797386259,
+      "fetched_at": 1797387801,
+      "summary": "做 3d 相关的朋友，平时在哪看到一个不错的 3d 模型。想找个地方存一下。然后还想分享给其它人下载。可以使用这个工具。完全免费 https://voxel3d.app/en/free-3d-model-hosting",
+      "summary_zh": "做 3d 相关的朋友，平时在哪看到一个不错的 3d 模型。想找个地方存一下。然后还想分享给其它人下载。可以使用这个工具。完全免费"
+    },
     {
       "id": "5c2d6bc426c4",
       "title": "免费静态住宅ip",
@@ -14,7 +40,7 @@
       "ts": 1797384830,
       "fetched_at": 1797384907,
       "summary": "我用来撸aws、需要的自取IspTypeExpireTimeOriginIpDirectIpOutIpCountryRemark22026/12/178:33131.103.121.250:8022:cqazessraq:ouomopumoiomitpbasic-vip.miya",
-      "zh_fail_at": 1797384907
+      "zh_fail_at": 1797387801
     },
     {
       "id": "19e0e38214a5",
@@ -252,6 +278,20 @@
       "title_zh": "来自 23 个提供商的 298+ 个免费 LLM API，解释简单"
     },
     {
+      "id": "5d25beae722a",
+      "title": "免费服务清单更新：Correct Bugsink event volume",
+      "url": "https://github.com/ripienaar/free-for-dev/commit/e70d75135932e855970432f981d228260110bdb1",
+      "source": "free-for-dev",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797372136,
+      "fetched_at": 1797387801,
+      "summary": "Correct Bugsink event volume",
+      "summary_zh": "正确的 Bugsink 事件量",
+      "title_zh": "免费服务清单更新：正确的 Bugsink 事件量"
+    },
+    {
       "id": "278f95000683",
       "title": "Forks and Spoons: Uniting over AI Differences in Free Software",
       "url": "https://www.oblomovka.com/wp/2026/11/16/forks-and-spoons-uniting-over-ai-differences-in-free-software/",
@@ -304,6 +344,20 @@
       "summary": "If docker pull or docker run stops with \"disk quota exceeded\" while df still shows free space, check how many files your account may hold be",
       "title_zh": "docker pull 说“超出磁盘配额”：检查文件计数",
       "summary_zh": "如果 docker pull 或 docker run 因“超出磁盘配额”而停止，而 df 仍显示可用空间，请检查您的帐户可以保存多少个文件"
+    },
+    {
+      "id": "bc15166a7fe9",
+      "title": "免费服务清单更新：Add CheckThatPhone",
+      "url": "https://github.com/ripienaar/free-for-dev/commit/c73d351988fcdc2c5e4b91821977beb499f7b057",
+      "source": "free-for-dev",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797368818,
+      "fetched_at": 1797387801,
+      "summary": "Add CheckThatPhone",
+      "summary_zh": "添加 CheckThatPhone",
+      "title_zh": "免费服务清单更新：添加 CheckThatPhone"
     },
     {
       "id": "79b6a8abd488",
@@ -411,6 +465,20 @@
       "fetched_at": 1797362951,
       "summary": "像muse免费额度每天刷新：每天凌晨4点会自动重置当日使用额度。注册需要海外手机号收验证码（目前不支持国内+86）。官网下载和客户端都有：https://pickle.comWindows版。邀请连接https://pickle.com/i/KRP4SHDKZGFP",
       "summary_zh": "像muse免费额度每天刷新：每天凌晨4点会自动重置当日使用额度。注册需要海外手机号收验证码（目前不支持国内+86）。官网下载和客户端都有："
+    },
+    {
+      "id": "2c20dce0afbc",
+      "title": "免费服务清单更新：Add ogcut",
+      "url": "https://github.com/ripienaar/free-for-dev/commit/9c89aa6edf77749c683cb6aa45cd7c200082099a",
+      "source": "free-for-dev",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797360567,
+      "fetched_at": 1797387801,
+      "summary": "Add ogcut",
+      "summary_zh": "添加奥克切特",
+      "title_zh": "免费服务清单更新：添加奥克切特"
     },
     {
       "id": "8e82d083c1f0",
@@ -666,6 +734,20 @@
       "fetched_at": 1797334750,
       "summary": "",
       "title_zh": "OpenAI 的 Skydive 对自身进行逆向工程，创建一个免费的开源竞争对手"
+    },
+    {
+      "id": "d7d9c4ec8d53",
+      "title": "LearningPathX/ccar-f-study-guide：Free CCAR-F Study Guide for Anthropic Claude Certified Architect – Foundations. 18 less",
+      "url": "https://github.com/LearningPathX/ccar-f-study-guide",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797328756,
+      "fetched_at": 1797387801,
+      "summary": "Free CCAR-F Study Guide for Anthropic Claude Certified Architect – Foundations. 18 lessons, 27 scenario-based practice exercises with answer",
+      "title_zh": "LearningPathX/ccar-f-study-guide：人类克劳德认证建筑师免费 CCAR-F 学习指南 - 基础。 18 节课程，27 个基于情景的练习并附有答案",
+      "summary_zh": "人类克劳德认证建筑师免费 CCAR-F 学习指南 - 基础。 18 节课程，27 个基于情景的练习并附有答案"
     },
     {
       "id": "a6b1e7ba28e4",
@@ -963,19 +1045,6 @@
       "summary_zh": "写了个免费开源的文字转语音桌面端 Text to Voice Studio（MIT），Tauri 2.0 + 纯 Rust，macOS 安装包 5MB 左右，也打了 Windows、Linux 和 Android 的包。 平时用 edge-tts 给文章和视频配音，要装 Pyth"
     },
     {
-      "id": "0ea3d6d24e83",
-      "title": "Google 在 Gemini Live 推出免费智能体能力，覆盖 70+ 语言",
-      "url": "https://www.nodeseek.com/post-1130013-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797271213,
-      "fetched_at": 1797272837,
-      "summary": "Google宣布在Android和iOS的GeminiLive中推出新的智能体能力，面向70+语言免费开放。用户可指向摄像头或共享屏幕将所见内容转为Docs、Sheets或愿望清单，用自然语音交办多项事务、中途停顿或改变方向，并可在挂断电话后由Gemini继续代办。全文：http",
-      "summary_zh": "Google宣布在Android和iOS的GeminiLive中推出新的智能体能力，面向70+语言免费开放。用户可指向摄像头或共享屏幕将所见内容转为Docs、Sheets或愿望清单，用自然语音交办多项事务、中途停顿或改变方向，并可在挂断电话后由Gemini继续代办。全文：http"
-    },
-    {
       "id": "10c0285793e3",
       "title": "SysLock Agent – AI-assisted Linux server monitoring – Free plan ($0/mo, 5 servers) – public beta",
       "url": "https://lowendtalk.com/discussion/225041/syslock-agent-ai-assisted-linux-server-monitoring-free-plan-0-mo-5-servers-public-beta",
@@ -1016,19 +1085,6 @@
       "summary_zh": "只需一段提示词，让你的 Agent 直接调用 Nano Banana 3，也拥有生图能力🥳 我的是 PRO 账号，免费的不太清楚。 我已经在 Antigravity, Codex 和 Hermes 上都安装好了。 你只要跟他说：“帮我安装一下 github 上的 gflow-cl"
     },
     {
-      "id": "8a96fb985f93",
-      "title": "做了一个面向海外的免费 AI 12 季个人色彩分析工具，本地实时虚拟试色，求 V 友挑刺",
-      "url": "https://www.v2ex.com/t/1264671",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797254634,
-      "fetched_at": 1797261681,
-      "summary": "最近折腾出海小工具，发现海外「个人色彩分析（Personal Color Analysis / 12-Season）」搜量不小，但市面上不少同类站要么测完锁付费墙、要么藏着每周自动扣款的订阅坑。 所以自己做了个干干净净的纯网页版：**Color Season Check** 网址",
-      "summary_zh": "最近折腾出海小工具，发现海外「个人色彩分析（Personal Color Analysis / 12-Season）」搜量不小，但市面上不少同类站要么测完锁付费墙、要么藏着每周自动扣款的订阅坑。 所以自己做了个干干净净的纯网页版：**Color Season Check** 网址"
-    },
-    {
       "id": "45a514013698",
       "title": "RitOnchain/awesome-free-fable：Run a free, local coding AI distilled from Fable 5's coding traces: step-by-step setup for",
       "url": "https://github.com/RitOnchain/awesome-free-fable",
@@ -1055,20 +1111,6 @@
       "summary": "Local Web multilingual image translator (EN/JA/KO/FR/DE/ES/RU -> Chinese) with offline OCR (PP-OCRv6), free & GPT/Claude/Gemini LLM APIs, an",
       "title_zh": "wengweng-git/image-translator：本地网络多语言图像翻译器（EN/JA/KO/FR/DE/ES/RU -> 中文），带离线 OCR (PP-OCRv6)、免费和 GPT/Claude/Gemini LLM API，",
       "summary_zh": "本地网络多语言图像翻译器（EN/JA/KO/FR/DE/ES/RU -> 中文），带离线 OCR (PP-OCRv6)、免费和 GPT/Claude/Gemini LLM API，"
-    },
-    {
-      "id": "8aa2c0291695",
-      "title": "免费服务清单更新：feat: add openfingerprint.com to APIs, Data, and ML",
-      "url": "https://github.com/ripienaar/free-for-dev/commit/24023759d9097d8895a77a4e27d3fc19d568e113",
-      "source": "free-for-dev",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797225800,
-      "fetched_at": 1797248082,
-      "summary": "feat: add openfingerprint.com to APIs, Data, and ML",
-      "title_zh": "免费服务清单更新：壮举：将 openfingerprint.com 添加到 API、数据和 ML",
-      "summary_zh": "壮举：将 openfingerprint.com 添加到 API、数据和 ML"
     },
     {
       "id": "2306669c6ae3",
@@ -1113,20 +1155,6 @@
       "summary_zh": "大家好，让我们来结束 12 月，我们将以德克萨斯州达拉斯市的新容量和我们的年终 KVM VPS 系列来结束 12 月 — 即时自动配置、专用"
     },
     {
-      "id": "49cfaee3a120",
-      "title": "Gipppp121/free-code-agent：Your own $0/mo local AI coding agent. One command scans your GPU/RAM, picks the strongest loca",
-      "url": "https://github.com/Gipppp121/free-code-agent",
-      "source": "GitHub",
-      "category": "GPU算力",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797174322,
-      "fetched_at": 1797248082,
-      "summary": "Your own $0/mo local AI coding agent. One command scans your GPU/RAM, picks the strongest local coding model, tunes 16K-128K context in Olla",
-      "title_zh": "Gipppp121/free-code-agent：您自己的 0 美元/月本地 AI 编码代理。一个命令扫描您的 GPU/RAM，选择最强的本地编码模型，在 Olla 中调整 16K-128K 上下文",
-      "summary_zh": "您自己的 0 美元/月本地 AI 编码代理。一个命令扫描您的 GPU/RAM，选择最强的本地编码模型，在 Olla 中调整 16K-128K 上下文"
-    },
-    {
       "id": "12803262ac12",
       "title": "CentrixNodes | NEW $7/YR VPS! | $0.75/mo VPS | IPv4 from $15/yr | 30TB + FREE 5TB BW | 10Gbps Dedi",
       "url": "https://lowendtalk.com/discussion/224989/centrixnodes-new-7-yr-vps-0-75-mo-vps-ipv4-from-15-yr-30tb-free-5tb-bw-10gbps-dedi",
@@ -1139,20 +1167,6 @@
       "summary": "CentrixNodes | NEW $7/YR VPS! | $0.75/mo VPS | IPv4 from $15/yr | 30TB + FREE 5TB BW | 10Gbps Dedis $0.75 VPS!!! Hello LowEndTalk, We've exp",
       "title_zh": "Centrix 节点 |新的 7 美元/年 VPS！ | VPS 0.75 美元/月 | IPv4 起 15 美元/年 | 30TB + 免费 5TB 带宽 | 10Gbps 德迪",
       "summary_zh": "Centrix 节点 |新的 7 美元/年 VPS！ | VPS 0.75 美元/月 | IPv4 起 15 美元/年 | 30TB + 免费 5TB 带宽 | 10Gbps Dedis 0.75 美元 VPS！！！你好 LowEndTalk，我们已经体验过了"
-    },
-    {
-      "id": "4d82fcfe812d",
-      "title": "免费服务清单更新：Add Mapricot to geocoding services list",
-      "url": "https://github.com/ripienaar/free-for-dev/commit/dffe1b3b0fbe5385c8554e372cead5fff6217e23",
-      "source": "free-for-dev",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797142228,
-      "fetched_at": 1797146942,
-      "summary": "Add Mapricot to geocoding services list",
-      "title_zh": "免费服务清单更新：将 Mapricot 添加到地理编码服务列表",
-      "summary_zh": "将 Mapricot 添加到地理编码服务列表"
     },
     {
       "id": "906bf797be7a",
@@ -1181,20 +1195,6 @@
       "summary": "I need a cheap or free US proxy for streaming. It just needs to be a US IP (I use a VPS for it which is really low end) but I really want to",
       "title_zh": "具有美国 IP 的廉价或免费 HTTP/Socks 代理",
       "summary_zh": "我需要一个便宜或免费的美国流媒体代理。它只需要是一个美国 IP（我使用的是 VPS，这确实是低端的），但我真的很想要"
-    },
-    {
-      "id": "9410482ce3ea",
-      "title": "免费服务清单更新：Add app.page to Design and UI section",
-      "url": "https://github.com/ripienaar/free-for-dev/commit/34e3446043e10ac83c7add98d7eef3b89c91f78b",
-      "source": "free-for-dev",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797116314,
-      "fetched_at": 1797140295,
-      "summary": "Add app.page to Design and UI section Added a new entry for app.page in the Design and UI section.",
-      "title_zh": "免费服务清单更新：将 app.page 添加到设计和 UI 部分 在设计和 UI 部分添加了 ap",
-      "summary_zh": "将 app.page 添加到设计和 UI 部分 在设计和 UI 部分添加了 app.page 的新条目。"
     },
     {
       "id": "edca14d85445",
@@ -1430,7 +1430,7 @@
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1797384107,
+      "ts": 1797386517,
       "fetched_at": 1797240702,
       "summary": "Scrape TikTok, YouTube, Reddit for free.",
       "title_zh": "Monid: Free Social API：免费抓取 TikTok、YouTube、Reddit。",
