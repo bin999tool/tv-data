@@ -1,8 +1,21 @@
 {
-  "version": 153,
-  "updatedAt": "2026-12-17T03:56:10+08:00",
-  "fingerprint": "c8a5e584936393735f6117e4b9df421345bb5ef7f391ad8b63bd67f58993e6a2",
+  "version": 154,
+  "updatedAt": "2026-12-17T04:31:53+08:00",
+  "fingerprint": "b234f7ee06dc87b89c37be715df35bbe33f9d59b22557c8c3a8a1194392a24d2",
   "items": [
+    {
+      "id": "c7af80957892",
+      "title": "Sucree – A free platform for actionable help, not just advice",
+      "url": "https://sucree.app/",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797451984,
+      "fetched_at": 1797453063,
+      "summary": "",
+      "title_zh": "Sucree – 一个免费平台，提供可操作的帮助，而不仅仅是建议"
+    },
     {
       "id": "6581d3676ba1",
       "title": "Freesolo Gym",
@@ -11,7 +24,7 @@
       "category": "AI额度与工具",
       "price": "免费",
       "expiry": "",
-      "ts": 1797450632,
+      "ts": 1797451835,
       "fetched_at": 1797410855,
       "summary": "Turn your AI product into a model you own",
       "title_zh": "Freesolo Gym：将您的人工智能产品变成您拥有的模型",
@@ -834,7 +847,7 @@
       "ts": 1797384830,
       "fetched_at": 1797384907,
       "summary": "我用来撸aws、需要的自取IspTypeExpireTimeOriginIpDirectIpOutIpCountryRemark22026/12/178:33131.103.121.250:8022:cqazessraq:ouomopumoiomitpbasic-vip.miya",
-      "zh_fail_at": 1797450904
+      "zh_fail_at": 1797453063
     },
     {
       "id": "296affbe1769",
@@ -877,19 +890,6 @@
       "summary": "Correct Bugsink event volume",
       "title_zh": "免费服务清单更新：正确的 Bugsink 事件量",
       "summary_zh": "正确的 Bugsink 事件量"
-    },
-    {
-      "id": "278f95000683",
-      "title": "Forks and Spoons: Uniting over AI Differences in Free Software",
-      "url": "https://www.oblomovka.com/wp/2026/11/16/forks-and-spoons-uniting-over-ai-differences-in-free-software/",
-      "source": "Hacker News",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797370176,
-      "fetched_at": 1797371648,
-      "summary": "",
-      "title_zh": "叉子和勺子：通过自由软件中的人工智能差异团结起来"
     },
     {
       "id": "bc15166a7fe9",
