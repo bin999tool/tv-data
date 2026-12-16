@@ -1,8 +1,64 @@
 {
-  "version": 143,
-  "updatedAt": "2026-12-16T20:12:22+08:00",
-  "fingerprint": "52c818225eddc355bc18dab788eaaa8caf4475349b612a1f3d273859c80c074e",
+  "version": 144,
+  "updatedAt": "2026-12-16T21:22:19+08:00",
+  "fingerprint": "e46db02f33c271c0ce3e70de84b4187c2e180dadc352e60fb63a84a105177ac7",
   "items": [
+    {
+      "id": "83354f757610",
+      "title": "OpenBot on a VPS: a free team of AI agents that never sleeps",
+      "url": "https://dev.to/eqvps/openbot-on-a-vps-a-free-team-of-ai-agents-that-never-sleeps-5fa4",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797426002,
+      "fetched_at": 1797427279,
+      "summary": "OpenBot is an app for running a small team of AI agents. Each agent has its own chat, instructions and memory, and it can work on a schedule",
+      "summary_zh": "OpenBot 是一款用于运行 AI 代理小团队的应用程序。每个代理都有自己的聊天、指令和内存，并且可以按计划工作",
+      "title_zh": "VPS 上的 OpenBot：一个不眠不休的免费 AI 代理团队"
+    },
+    {
+      "id": "e554ee46040c",
+      "title": "I Replicated OpenAI's Skydive in 6 Hours – Free Open-Source AI Mac Agent",
+      "url": "https://news.ycombinator.com/item?id=50918944",
+      "source": "Hacker News",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797425808,
+      "fetched_at": 1797427279,
+      "summary": "Loved this, so I built an open-source version in 6 hours Spacedive controls your Mac by voice and talks back. Runs on Gemini. https://github",
+      "summary_zh": "喜欢这个，所以我在 6 小时内构建了一个开源版本 Spacedive 通过语音控制你的 Mac 并进行回复。运行在双子座上。",
+      "title_zh": "我在 6 小时内复制了 OpenAI 的 Skydive – 免费开源 AI Mac Agent"
+    },
+    {
+      "id": "4dec991295c3",
+      "title": "Show HN: JaaB – A systematic way of handling job applications",
+      "url": "https://news.ycombinator.com/item?id=50918891",
+      "source": "Hacker News",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797425605,
+      "fetched_at": 1797427279,
+      "summary": "Hi all, I wanted to share JaaB again, a free chrome extension that leverages AI to track, suggest, autofill and generate tailored resumes fo",
+      "summary_zh": "大家好，我想再次分享 JaaB，这是一个免费的 chrome 扩展，它利用人工智能来跟踪、建议、自动填充和生成定制简历。",
+      "title_zh": "Show HN：JaaB – 处理工作申请的系统方法"
+    },
+    {
+      "id": "08c8bb77eb25",
+      "title": "Show HN: I built a free Web Hosting Checker",
+      "url": "https://www.beingoptimist.com/tools/web-hosting-checker/",
+      "source": "Hacker News",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797425016,
+      "fetched_at": 1797427279,
+      "summary": "I built this free tool to help website owners identify where a website is hosted. It checks hosting provider information, server IP, ASN, se",
+      "summary_zh": "我构建了这个免费工具来帮助网站所有者确定网站的托管位置。它检查托管提供商信息、服务器 IP、ASN、se",
+      "title_zh": "Show HN：我构建了一个免费的虚拟主机检查器"
+    },
     {
       "id": "ad9484050a38",
       "title": "我怎么看不懂今天的Bero圣诞活动了？续费12个月免费多给2个月，还是2个月直接免费付款10个月的价格？为什么续费的时候又有折扣了？",
@@ -491,20 +547,6 @@
       "title_zh": "无漂移图像编辑成本便宜四倍"
     },
     {
-      "id": "935dc8398298",
-      "title": "Freelancing with AI agents",
-      "url": "https://dev.to/saanchit_kannsra_bbc5b7df/freelancing-with-ai-agents-3phd",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797399816,
-      "fetched_at": 1797400760,
-      "summary": "Freelancing with AI agents How I Use AI Agents to Handle ~35% of My Freelance Workload Without Losing Clients I've been freelancing full-tim",
-      "summary_zh": "使用 AI 代理进行自由职业 我如何使用 AI 代理来处理大约 35% 的自由职业工作量而不失去客户 我一直是全职自由职业者",
-      "title_zh": "与人工智能代理一起自由职业"
-    },
-    {
       "id": "425012778113",
       "title": "Show HN: Free 100% offline auditor for Claude/Cursor MCP security configs",
       "url": "https://tranhoangtu-it.github.io/mcp-shield/",
@@ -646,7 +688,7 @@
       "ts": 1797384830,
       "fetched_at": 1797384907,
       "summary": "我用来撸aws、需要的自取IspTypeExpireTimeOriginIpDirectIpOutIpCountryRemark22026/12/178:33131.103.121.250:8022:cqazessraq:ouomopumoiomitpbasic-vip.miya",
-      "zh_fail_at": 1797423087
+      "zh_fail_at": 1797427279
     },
     {
       "id": "22546e502dee",
@@ -837,34 +879,6 @@
       "summary_zh": "最近刷到一个独立作者刚上的 3D 浏览器小游戏 Gali Gali：在印度集市窄巷里骑踏板摩托钻缝、按喇叭清路、接快递单，还能下车（X）找路边摊主（E）跟 AI NPC 聊天，走远了按 H 吹口哨把车叫回来。 原版按键和 4 个模式（Free Roam / Rush 120s /"
     },
     {
-      "id": "685baef4f687",
-      "title": "Show HN: Universal Code Maker, QR and barcode generators with labels and guides",
-      "url": "https://universalcodemaker.com/",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797349683,
-      "fetched_at": 1797352408,
-      "summary": "Hi, This project offers a free set of QR and barcode generators. The tool is completely free to use, as it's browser based application we ar",
-      "title_zh": "Show HN：带有标签和指南的通用代码生成器、QR 和条形码生成器",
-      "summary_zh": "您好，这个项目提供了一套免费的 QR 和条形码生成器。该工具完全免费使用，因为它是我们基于浏览器的应用程序"
-    },
-    {
-      "id": "68b6b24a1845",
-      "title": "Show HN: Note, a free, open-source musical instrument for Mac",
-      "url": "https://prvctice.com/",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797349426,
-      "fetched_at": 1797352408,
-      "summary": "I made NOTE as the instrument I always wanted: easy to use, open to a variety of playing styles, and something you can make your own. With 1",
-      "title_zh": "Show HN：Note，一款适用于 Mac 的免费开源乐器",
-      "summary_zh": "我将NOTE作为我一直想要的乐器：易于使用，适合各种演奏风格，并且您可以自己制作。与 1"
-    },
-    {
       "id": "245f2ca1980d",
       "title": "赶在《复联 5》上映前做了个免登录漫威趣味测验站 Avengers Doomsday Quiz（无剧透题库/角色阵营/生存模拟）",
       "url": "https://www.v2ex.com/t/1265003",
@@ -889,20 +903,6 @@
       "fetched_at": 1797346598,
       "summary": "之前团队用 Google Antigravity（桌面端 + `agy` CLI）时经常碰上三个烦人的坑： 1. 开了共享代理还是提示 `region not supported` / 当前地区不可用； 2. 桌面端是 Electron 架构，配完代理经常黑屏或一直转圈（本机回环",
       "summary_zh": "之前团队用 Google Antigravity（桌面端 + `agy` CLI）时经常碰上三个烦人的坑： 1. 开了共享代理还是提示 `region not supported` / 当前地区不可用； 2. 桌面端是 Electron 架构，配完代理经常黑屏或一直转圈（本机回环"
-    },
-    {
-      "id": "61e86e9808d6",
-      "title": "Show HN: Ownz – slop free social platform; speak to cam, be human, speech > text",
-      "url": "https://ownz.io",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797343285,
-      "fetched_at": 1797346598,
-      "summary": "I built ownz as a non-profit bot and slop free platform, using my own money and frankly because I started to haste Reddit, Twitter and all o",
-      "title_zh": "Show HN：Ownz——免费社交平台；与摄像头交谈，做人，语音 > 文本",
-      "summary_zh": "我用自己的钱建立了 ownz 作为一个非盈利机器人和免费平台，坦率地说，因为我开始急于使用 Reddit、Twitter 和所有其他平台。"
     },
     {
       "id": "4036790f33aa",
