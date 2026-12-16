@@ -1,8 +1,77 @@
 {
-  "version": 151,
-  "updatedAt": "2026-12-17T02:34:42+08:00",
-  "fingerprint": "69c3e5cd903f47d8020bc4c68b4ad48703ecd5cff169caa70e5245919d41626d",
+  "version": 152,
+  "updatedAt": "2026-12-17T03:20:16+08:00",
+  "fingerprint": "78dfbd2d7120f106a077940aa8e020d1976b0c13966a9512c03144f7ecc2d94b",
   "items": [
+    {
+      "id": "967fc9ffe1ee",
+      "title": "Do grid bots, SMC setups and AI traders work? 4 free datasets to check it yourself",
+      "url": "https://dev.to/jaysharma14/do-grid-bots-smc-setups-and-ai-traders-work-4-free-datasets-to-check-it-yourself-3d4f",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797447739,
+      "fetched_at": 1797448753,
+      "summary": "Whether a trading bot works is a data question, so here is the data. Four datasets, free on Hugging Face under CC BY 4.0, each one a CSV or",
+      "summary_zh": "交易机器人是否有效是一个数据问题，所以这里是数据。四个数据集，在 CC BY 4.0 下在 Hugging Face 上免费，每个数据集都是 CSV 或",
+      "title_zh": "网格机器人、SMC 设置和人工智能交易员有效吗？ 4 个免费数据集供您自行检查"
+    },
+    {
+      "id": "6312832aa3a9",
+      "title": "Get paid to fix slow websites, with free tools",
+      "url": "https://dev.to/ianwieds/get-paid-to-fix-slow-websites-with-free-tools-12l9",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797447600,
+      "fetched_at": 1797448753,
+      "summary": "Small businesses pay to have a slow website fixed. Two companies I checked charge $229 and $995 for one site. Much of that work is boring: s",
+      "summary_zh": "小企业付费修复速度缓慢的网站。我检查过的两家公司的一个网站收费分别为 229 美元和 995 美元。大部分工作都很无聊：s",
+      "title_zh": "使用免费工具修复缓慢的网站即可获得报酬"
+    },
+    {
+      "id": "9c98bda3f117",
+      "title": "Running OutboundOS 24/7 on a Free Oracle Cloud ARM Server",
+      "url": "https://dev.to/dev8888/running-outboundos-247-on-a-free-oracle-cloud-arm-server-4l4p",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797447485,
+      "fetched_at": 1797448753,
+      "summary": "Open-Source GitHub Repo: ansh1325/OutboundOS — self-hosted cold-email & warmup engine (MIT licensed). Hook If you can spin up a 24 GB ARM se",
+      "summary_zh": "开源 GitHub 存储库：ansh1325/OutboundOS — 自托管冷电子邮件和预热引擎（MIT 许可）。如果您可以启动 24 GB ARM SE，请勾选",
+      "title_zh": "在免费的 Oracle 云 ARM 服务器上运行 OutboundOS 24/7"
+    },
+    {
+      "id": "7f056412a041",
+      "title": "Google Notebook 推出沉浸式音频概览，支持配乐与最多 10 位主持人",
+      "url": "https://www.nodeseek.com/post-1135269-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797446704,
+      "fetched_at": 1797448753,
+      "summary": "GoogleLabs宣布在Notebook中逐步推出沉浸式音频概览，是对原有播客格式的最大升级。新功能支持添加音乐和音效、最多10位主持人并自定义其角色（如双主播、主持加嘉宾等）。目前面向Pro和Ultra用户的移动端与网页端开放，未来几周内将逐步覆盖免费用户。全文：https:",
+      "summary_zh": "GoogleLabs宣布在Notebook中逐步推出沉浸式音频概览，是对原有播客格式的最大升级。新功能支持添加音乐和音效、最多10位主持人并自定义其角色（如双主播、主持加嘉宾等）。目前面向Pro和Ultra用户的移动端与网页端开放，未来几周内将逐步覆盖免费用户。全文：https:"
+    },
+    {
+      "id": "c733c3c8de6b",
+      "title": "Show HN: Tantool – 83 free online tools, no sign-up",
+      "url": "https://www.tantool.online/",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797446312,
+      "fetched_at": 1797448753,
+      "summary": "Tantool is a free collection of 83 online tools: PDF tools (merge, compress, convert), image tools (compress, resize, convert), calculators",
+      "summary_zh": "Tantool 是 83 个在线工具的免费集合：PDF 工具（合并、压缩、转换）、图像工具（压缩、调整大小、转换）、计算器",
+      "title_zh": "Show HN：Tantool – 83 个免费在线工具，无需注册"
+    },
     {
       "id": "8c7547284321",
       "title": "Agent Patch Testing: Property Checks and a Flaky-Test Freeze",
@@ -42,6 +111,20 @@
       "fetched_at": 1797443491,
       "summary": "还有免费的中国宣传片呢",
       "summary_zh": "还有免费的中国宣传片呢"
+    },
+    {
+      "id": "d369ed0b1b07",
+      "title": "meghlabs/mh-apo-domains：Free subdomains under mh-apo.com by MeghLabs",
+      "url": "https://github.com/meghlabs/mh-apo-domains",
+      "source": "GitHub",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797441592,
+      "fetched_at": 1797448753,
+      "summary": "Free subdomains under mh-apo.com by MeghLabs",
+      "title_zh": "meghlabs/mh-apo-domains：MeghLabs 提供的 mh-apo.com 下的免费子域名",
+      "summary_zh": "MeghLabs 提供的 mh-apo.com 下的免费子域名"
     },
     {
       "id": "4e59a9e11565",
@@ -288,48 +371,6 @@
       "summary": "If you build anything that reads EU bank data, your 2024-2026 timeline probably looks the same: you started on Nordigen, GoCardless bought i",
       "title_zh": "启用银行受限模式与无证书 API：什么对业余爱好和独立项目实际有效（2026）",
       "summary_zh": "如果你构建任何可以读取欧盟银行数据的东西，你的 2024-2026 年时间表可能看起来是一样的：你从 Nordigen 开始，GoCardless 买了 i"
-    },
-    {
-      "id": "dab6e964b843",
-      "title": "Every free AI, with receipts: 163 free AI services and the bot that keeps the list honest",
-      "url": "https://dev.to/yanstd888/every-free-ai-with-receipts-163-free-ai-services-and-the-bot-that-keeps-the-list-honest-4m0c",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797430590,
-      "fetched_at": 1797430767,
-      "summary": "Free AI is everywhere in 2026, and it changes every week. A video tool cuts its free credits, an API provider adds a card check, a chat app",
-      "title_zh": "每个免费人工智能，都有收据：163 个免费人工智能服务和保持列表诚实的机器人",
-      "summary_zh": "2026 年，免费 AI 无处不在，而且每周都会发生变化。视频工具削减了免费积分，API 提供商添加了卡检查功能，聊天应用程序"
-    },
-    {
-      "id": "4c76a825c996",
-      "title": "I built a free invoice generator that works in your browser (no account, no install)",
-      "url": "https://dev.to/penoten_93f887e491ee3bc98/i-built-a-free-invoice-generator-that-works-in-your-browser-no-account-no-install-3ghf",
-      "source": "Dev.to",
-      "category": "服务器与容器",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797430523,
-      "fetched_at": 1797430767,
-      "summary": "TL;DR I made a tiny, free invoice generator that runs 100% in your browser. No sign-up, no app install, no data sent to a server. Fill in th",
-      "summary_zh": "TL;DR 我制作了一个小型、免费的发票生成器，它 100% 在您的浏览器中运行。无需注册，无需安装应用程序，也无需将数据发送到服务器。填写",
-      "title_zh": "我构建了一个可以在您的浏览器中运行的免费发票生成器（无需帐户，无需安装）"
-    },
-    {
-      "id": "69241e63c07d",
-      "title": "6 Free Zero-Login Browser Data Tools with 1-Click CSV Export (CISA KEV, ATS Jobs, DeFi, ClinicalTrials, openFDA)",
-      "url": "https://dev.to/nguyen_huy_5aede44ac3fdc4/6-free-zero-login-browser-data-tools-with-1-click-csv-export-cisa-kev-ats-jobs-defi-3ch3",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797429846,
-      "fetched_at": 1797430767,
-      "summary": "Need quick, structured datasets without spinning up a scraper or creating yet another account? We built 6 free zero-login browser data tools",
-      "summary_zh": "需要快速、结构化的数据集，而无需启动抓取工具或创建另一个帐户？我们打造了 6 个免费的零登录浏览器数据工具",
-      "title_zh": "6 个免费的零登录浏览器数据工具，可一键导出 CSV（CISA KEV、ATS Jobs、DeFi、ClinicalTrials、openFDA）"
     },
     {
       "id": "1d1d8bfee764",
@@ -756,19 +797,6 @@
       "summary_zh": "（图片内容，点原帖查看）"
     },
     {
-      "id": "d32d1fd2830f",
-      "title": "Google Labs 的 Josh Woodward：新 Gemini 智能体修复两个 bug 后开始全速放量",
-      "url": "https://www.nodeseek.com/post-1133470-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797392706,
-      "fetched_at": 1797392983,
-      "summary": "JoshWoodward表示连夜修复两个bug，新Gemini智能体此前控制在不到50%的灰度发布，现已开始全速放量，并感谢用户耐心等待。其引用的发布说明称该智能体免费、正陆续在美国、加拿大、澳大利亚和韩国推出，定位为连续的助手式线程，原有聊天仍适合写作、编码和深度工作。全文：h",
-      "summary_zh": "JoshWoodward表示连夜修复两个bug，新Gemini智能体此前控制在不到50%的灰度发布，现已开始全速放量，并感谢用户耐心等待。其引用的发布说明称该智能体免费、正陆续在美国、加拿大、澳大利亚和韩国推出，定位为连续的助手式线程，原有聊天仍适合写作、编码和深度工作。全文：h"
-    },
-    {
       "id": "43fb9a956b8e",
       "title": "我给大家做一个免费的托管 3d 模型的工具",
       "url": "https://www.v2ex.com/t/1265063",
@@ -806,7 +834,7 @@
       "ts": 1797384830,
       "fetched_at": 1797384907,
       "summary": "我用来撸aws、需要的自取IspTypeExpireTimeOriginIpDirectIpOutIpCountryRemark22026/12/178:33131.103.121.250:8022:cqazessraq:ouomopumoiomitpbasic-vip.miya",
-      "zh_fail_at": 1797446039
+      "zh_fail_at": 1797448753
     },
     {
       "id": "296affbe1769",
@@ -864,20 +892,6 @@
       "title_zh": "叉子和勺子：通过自由软件中的人工智能差异团结起来"
     },
     {
-      "id": "31709342200d",
-      "title": "Show HN: Voxima- offline proximity voice chat, with AI agents (iOS)",
-      "url": "https://apps.apple.com/us/app/voxima/id6831063666",
-      "source": "Hacker News",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797370046,
-      "fetched_at": 1797371648,
-      "summary": "I built IRL proximity chat, that makes connections happen for you while you're hanging out! Works entirely offline, for free, using ultra-wi",
-      "title_zh": "Show HN：Voxima - 离线近距离语音聊天，与 AI 代理 (iOS)",
-      "summary_zh": "我构建了 IRL 近距离聊天，让您在闲逛时可以建立联系！使用超无线网络完全离线、免费工作"
-    },
-    {
       "id": "bc15166a7fe9",
       "title": "免费服务清单更新：Add CheckThatPhone",
       "url": "https://github.com/ripienaar/free-for-dev/commit/c73d351988fcdc2c5e4b91821977beb499f7b057",
@@ -903,6 +917,20 @@
       "fetched_at": 1797357614,
       "summary": "最近刷到一个独立作者刚上的 3D 浏览器小游戏 Gali Gali：在印度集市窄巷里骑踏板摩托钻缝、按喇叭清路、接快递单，还能下车（X）找路边摊主（E）跟 AI NPC 聊天，走远了按 H 吹口哨把车叫回来。 原版按键和 4 个模式（Free Roam / Rush 120s /",
       "summary_zh": "最近刷到一个独立作者刚上的 3D 浏览器小游戏 Gali Gali：在印度集市窄巷里骑踏板摩托钻缝、按喇叭清路、接快递单，还能下车（X）找路边摊主（E）跟 AI NPC 聊天，走远了按 H 吹口哨把车叫回来。 原版按键和 4 个模式（Free Roam / Rush 120s /"
+    },
+    {
+      "id": "c7699663b637",
+      "title": "KhairallahA/awesome-free-ai：Curated factory of every free AI service: 142 verified free services, 94 free LLM APIs & 110",
+      "url": "https://github.com/KhairallahA/awesome-free-ai",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797347756,
+      "fetched_at": 1797448753,
+      "summary": "Curated factory of every free AI service: 142 verified free services, 94 free LLM APIs & 110 model endpoints that cost $0",
+      "title_zh": "KhairallahA/awesome-free-ai：每个免费 AI 服务的精心策划工厂：142 个经过验证的免费服务、94 个免费 LLM API 和 110 个成本为 0 美元的模型端点",
+      "summary_zh": "每个免费 AI 服务的精心策划工厂：142 个经过验证的免费服务、94 个免费 LLM API 和 110 个成本为 0 美元的模型端点"
     },
     {
       "id": "245f2ca1980d",
@@ -1266,20 +1294,6 @@
       "summary_zh": "橙色VPS |我们正在庆祝 12.12！三重奖励、更多转账额度、额外优惠——一举多得！ * 2 个月免费 – 获取分机"
     },
     {
-      "id": "57930e49e298",
-      "title": "kmkarakaya/qwen-subagent-for-claude：Let a local, free model (Qwen Code) write real code in your repo while Claude plans ",
-      "url": "https://github.com/kmkarakaya/qwen-subagent-for-claude",
-      "source": "GitHub",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797083339,
-      "fetched_at": 1797119829,
-      "summary": "Let a local, free model (Qwen Code) write real code in your repo while Claude plans each task and checks the result",
-      "title_zh": "kmkarakaya/qwen-subagent-for-claude：让本地免费模型（Qwen Code）在您的存储库中编写真实代码，而 Claude 计划每个任务并检查结果",
-      "summary_zh": "让本地免费模型（Qwen Code）在您的存储库中编写真实代码，而 Claude 计划每个任务并检查结果"
-    },
-    {
       "id": "3d790f083a0e",
       "title": "Apple Store Employees Sign Customers Up for Auto-Renewing Subscription Trials Without Consent",
       "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
@@ -1376,20 +1390,6 @@
       "summary": "See what AI tells people about you for free",
       "title_zh": "Career Visibility Report by Trove：免费查看人工智能如何告诉人们有关您的信息",
       "summary_zh": "免费查看人工智能如何告诉人们有关您的信息"
-    },
-    {
-      "id": "107db3e6f6e4",
-      "title": "RitOnchain/awesome-free-ai-apis：Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200",
-      "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
-      "source": "GitHub",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796916080,
-      "fetched_at": 1796929858,
-      "summary": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
-      "title_zh": "RitOnchain/awesome-free-ai-apis：每个免费 AI API 的精选工厂：89 个经过验证的提供商、458 个免费模型以及每月多达 200,000 个免费请求。",
-      "summary_zh": "每个免费 AI API 的精选工厂：89 个经过验证的提供商、458 个免费模型以及每月多达 200,000 个免费请求。"
     },
     {
       "id": "5047f01a23de",
