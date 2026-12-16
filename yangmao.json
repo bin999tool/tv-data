@@ -1,8 +1,61 @@
 {
-  "version": 142,
-  "updatedAt": "2026-12-16T19:23:44+08:00",
-  "fingerprint": "125310e658a37b12a46a98731026d1b47a82e05212e1ea3ddb5c0f6aafb81492",
+  "version": 143,
+  "updatedAt": "2026-12-16T20:12:22+08:00",
+  "fingerprint": "52c818225eddc355bc18dab788eaaa8caf4475349b612a1f3d273859c80c074e",
   "items": [
+    {
+      "id": "ad9484050a38",
+      "title": "我怎么看不懂今天的Bero圣诞活动了？续费12个月免费多给2个月，还是2个月直接免费付款10个月的价格？为什么续费的时候又有折扣了？",
+      "url": "https://www.nodeseek.com/post-1134586-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797422867,
+      "fetched_at": 1797423087,
+      "summary": "干迷糊了",
+      "summary_zh": "干迷糊了"
+    },
+    {
+      "id": "6ac2445b47c6",
+      "title": "今天进DMIT后台发现说要改ip了嘛",
+      "url": "https://www.nodeseek.com/post-1134579-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797422551,
+      "fetched_at": 1797423087,
+      "summary": "DMITMalibu，今天为了sshkey去了下后台，发现说要收一年12刀的ip费，或者换成免费ip这个大家都换了吗🤔",
+      "summary_zh": "DMITMalibu，今天为了sshkey去了下后台，发现说要收一年12刀的ip费，或者换成免费ip这个大家都换了吗🤔"
+    },
+    {
+      "id": "6581d3676ba1",
+      "title": "Freesolo Gym",
+      "url": "https://www.producthunt.com/products/freesolo-gym",
+      "source": "Product Hunt",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797422158,
+      "fetched_at": 1797410855,
+      "summary": "Turn your AI product into a model you own",
+      "title_zh": "Freesolo Gym：将您的人工智能产品变成您拥有的模型",
+      "summary_zh": "将您的人工智能产品变成您拥有的模型"
+    },
+    {
+      "id": "3c45ceba1e63",
+      "title": "Show HN: Counted Time – A free, local-first focus timer with no sign-up",
+      "url": "https://www.countedtime.com/",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797422063,
+      "fetched_at": 1797423087,
+      "summary": "",
+      "title_zh": "Show HN：Counted Time – 无需注册的免费本地优先焦点计时器"
+    },
     {
       "id": "ce500c1b7f4e",
       "title": "【NQ+TQ】InstaBox 免费机 美国圣路易斯 实测留档",
@@ -15,20 +68,6 @@
       "fetched_at": 1797420151,
       "summary": "InstaBox免费机美国圣路易斯（velia.net/AS30083，192.155..），Debian13x86_64/KVM4核8G内存，IPv4Only（无IPv6）。2026-12-16实测留档，NQ+TQ全套。Geekbench5：https://browser.ge",
       "summary_zh": "InstaBox免费机美国圣路易斯（velia.net/AS30083，192.155..），Debian13x86_64/KVM4核8G内存，IPv4Only（无IPv6）。2026-12-16实测留档，NQ+TQ全套。Geekbench5："
-    },
-    {
-      "id": "6581d3676ba1",
-      "title": "Freesolo Gym",
-      "url": "https://www.producthunt.com/products/freesolo-gym",
-      "source": "Product Hunt",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797420088,
-      "fetched_at": 1797410855,
-      "summary": "Turn your AI product into a model you own",
-      "title_zh": "Freesolo Gym：将您的人工智能产品变成您拥有的模型",
-      "summary_zh": "将您的人工智能产品变成您拥有的模型"
     },
     {
       "id": "b916615bbaf6",
@@ -95,8 +134,8 @@
       "ts": 1797417666,
       "fetched_at": 1797420151,
       "summary": "$377.78 gross, $0.00 paid Since July I have trained, stored and served a fine-tuned Llama 3.3 70B on Amazon Bedrock. Cost Explorer counts th",
-      "summary_zh": "毛额 377.78 美元，已付 0.00 美元 自 7 月以来，我在 Amazon Bedrock 上训练、存储和服务了经过微调的 Llama 3.3 70B。 Cost Explorer 计数",
-      "title_zh": "我现在拥有我的模型了。这是比尔。"
+      "title_zh": "我现在拥有我的模型了。这是比尔。",
+      "summary_zh": "毛额 377.78 美元，已付 0.00 美元 自 7 月以来，我在 Amazon Bedrock 上训练、存储和服务了经过微调的 Llama 3.3 70B。 Cost Explorer 计数"
     },
     {
       "id": "0f28a19dc7f1",
@@ -583,6 +622,20 @@
       "summary_zh": "做 3d 相关的朋友，平时在哪看到一个不错的 3d 模型。想找个地方存一下。然后还想分享给其它人下载。可以使用这个工具。完全免费"
     },
     {
+      "id": "ebc3739c9e66",
+      "title": "LearningPathX/gh-700-study-guide：Free 2027 GH-700 Study Guide for GitHub Certified: Agentic AI Business Professional (be",
+      "url": "https://github.com/LearningPathX/gh-700-study-guide",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797385823,
+      "fetched_at": 1797423087,
+      "summary": "Free 2027 GH-700 Study Guide for GitHub Certified: Agentic AI Business Professional (beta). 16 lessons, 40 practice exercises with explanati",
+      "title_zh": "LearningPathX/gh-700-study-guide：GitHub 认证的免费 2027 GH-700 学习指南：Agentic AI Business Professional（测试版）。 16 节课，40 个带解释的练习",
+      "summary_zh": "GitHub 认证的免费 2027 GH-700 学习指南：Agentic AI Business Professional（测试版）。 16 节课，40 个带解释的练习"
+    },
+    {
       "id": "5c2d6bc426c4",
       "title": "免费静态住宅ip",
       "url": "https://www.nodeseek.com/post-1133086-1",
@@ -593,7 +646,7 @@
       "ts": 1797384830,
       "fetched_at": 1797384907,
       "summary": "我用来撸aws、需要的自取IspTypeExpireTimeOriginIpDirectIpOutIpCountryRemark22026/12/178:33131.103.121.250:8022:cqazessraq:ouomopumoiomitpbasic-vip.miya",
-      "zh_fail_at": 1797420151
+      "zh_fail_at": 1797423087
     },
     {
       "id": "22546e502dee",
@@ -620,19 +673,6 @@
       "fetched_at": 1797380395,
       "summary": "目前CloudflareR2免费额度为‌10GB存储+每月100万次写入+1000万次读取，出站流量完全免费‌。有没有相同类似的免费10G-30/50G每月写入/读取有一定限制额度，出站流量不用完全免费有个50-100G或者可以付费（较低）价格的。主要域名不用必须托管在某地方的。",
       "summary_zh": "目前CloudflareR2免费额度为‌10GB存储+每月100万次写入+1000万次读取，出站流量完全免费‌。有没有相同类似的免费10G-30/50G每月写入/读取有一定限制额度，出站流量不用完全免费有个50-100G或者可以付费（较低）价格的。主要域名不用必须托管在某地方的。"
-    },
-    {
-      "id": "652cd4f0d4c5",
-      "title": "GCP永久免费vps",
-      "url": "https://www.nodeseek.com/post-1132928-1",
-      "source": "NodeSeek",
-      "category": "服务器与容器",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797379380,
-      "fetched_at": 1797380395,
-      "summary": "muse给我申请的GCP的vps实现了永久性免费，网上博主搭建时只说免费白嫖，并没有说免费多久，都哪些免费，为了流量真的是无所不用其极，忽悠粉丝，其实ipv4是单独收费的，每月大概3.6刀，muse规避了收费项真正实现的永久免费",
-      "summary_zh": "muse给我申请的GCP的vps实现了永久性免费，网上博主搭建时只说免费白嫖，并没有说免费多久，都哪些免费，为了流量真的是无所不用其极，忽悠粉丝，其实ipv4是单独收费的，每月大概3.6刀，muse规避了收费项真正实现的永久免费"
     },
     {
       "id": "296affbe1769",
@@ -728,19 +768,6 @@
       "fetched_at": 1797371648,
       "summary": "",
       "title_zh": "韩国推出免费的原生人工智能聊天机器人"
-    },
-    {
-      "id": "7c30e44188c5",
-      "title": "🎉庆祝一下敲出了第二个龟壳",
-      "url": "https://www.nodeseek.com/post-1132861-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797366525,
-      "fetched_at": 1797371648,
-      "summary": "第一个敲的东京的，刚刚敲个圣何塞的。手上还有1张卡，思考思考撬哪里的p.s请教一下各位佬，现在升级号还是24gbram+4OCPU+200gb存储免费么",
-      "summary_zh": "第一个敲的东京的，刚刚敲个圣何塞的。手上还有1张卡，思考思考撬哪里的p.s请教一下各位佬，现在升级号还是24gbram+4OCPU+200gb存储免费么"
     },
     {
       "id": "d8583ce4a8d7",
@@ -890,20 +917,6 @@
       "summary": "Comments",
       "title_zh": "FreeBSD 15.2：评论",
       "summary_zh": "评论"
-    },
-    {
-      "id": "9da393da4090",
-      "title": "Show HN: Easle – Daily game, can you guess the artist from 1 colour?",
-      "url": "https://easle.net/",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797340892,
-      "fetched_at": 1797346598,
-      "summary": "Hi all, I made a free daily game called Easle where you guess the artist from as few colours as you can from one of their artworks. It alway",
-      "title_zh": "Show HN：Easle – 每日游戏，你能从一种颜色中猜出艺术家吗？",
-      "summary_zh": "大家好，我制作了一款名为 Easle 的免费每日游戏，您可以从艺术家的作品中尽可能少的颜色来猜测艺术家。它总是"
     },
     {
       "id": "d2d543505f32",
@@ -1140,20 +1153,6 @@
       "summary": "Hi LET, I'm Levente, co-managing director of SystemLock Kft., a small Hungarian hosting company. We built SysLock Agent to look after our ow",
       "title_zh": "SysLock Agent – AI 辅助 Linux 服务器监控 – 免费计划（0 美元/月，5 台服务器） – 公开测试版",
       "summary_zh": "大家好，LET，我是 Levente，是一家匈牙利小型托管公司 SystemLock Kft. 的联席董事总经理。我们构建了 SysLock 代理来管理我们的流程"
-    },
-    {
-      "id": "45a514013698",
-      "title": "RitOnchain/awesome-free-fable：Run a free, local coding AI distilled from Fable 5's coding traces: step-by-step setup for",
-      "url": "https://github.com/RitOnchain/awesome-free-fable",
-      "source": "GitHub",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797245325,
-      "fetched_at": 1797268006,
-      "summary": "Run a free, local coding AI distilled from Fable 5's coding traces: step-by-step setup for llama.cpp, VS Code and OpenCode. No API key.",
-      "title_zh": "RitOnchain/awesome-free-fable：运行从《神鬼寓言 5》的编码轨迹中提取的免费本地编码 AI：llama.cpp、VS Code 和 OpenCode 的分步设置。没有 API 密钥。",
-      "summary_zh": "运行从《神鬼寓言 5》的编码轨迹中提取的免费本地编码 AI：llama.cpp、VS Code 和 OpenCode 的分步设置。没有 API 密钥。"
     },
     {
       "id": "2306669c6ae3",
