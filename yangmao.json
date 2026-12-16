@@ -1,8 +1,36 @@
 {
-  "version": 154,
-  "updatedAt": "2026-12-17T04:31:53+08:00",
-  "fingerprint": "b234f7ee06dc87b89c37be715df35bbe33f9d59b22557c8c3a8a1194392a24d2",
+  "version": 155,
+  "updatedAt": "2026-12-17T05:19:12+08:00",
+  "fingerprint": "1146085e18b7e6a1815288978ad9c2e4e5e3d7a7de559e55545214800dafa6a6",
   "items": [
+    {
+      "id": "6581d3676ba1",
+      "title": "Freesolo Gym",
+      "url": "https://www.producthunt.com/products/freesolo-gym",
+      "source": "Product Hunt",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797455479,
+      "fetched_at": 1797410855,
+      "summary": "Turn your AI product into a model you own",
+      "title_zh": "Freesolo Gym：将您的人工智能产品变成您拥有的模型",
+      "summary_zh": "将您的人工智能产品变成您拥有的模型"
+    },
+    {
+      "id": "c6dcacaba117",
+      "title": "Free or Self-Hosted AI Workspace? Audit Model Grants First",
+      "url": "https://dev.to/datago_8008/free-or-self-hosted-ai-workspace-audit-model-grants-first-hpd",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797455340,
+      "fetched_at": 1797455896,
+      "summary": "A team lead comparing a free hosted AI workspace with a paid or self-hosted alternative often starts with price. The quieter question is whe",
+      "summary_zh": "团队负责人在比较免费托管 AI 工作区与付费或自托管替代方案时，通常会从价格开始。更安静的问题是何时",
+      "title_zh": "免费或自托管的人工智能工作区？审计模型首先拨款"
+    },
     {
       "id": "c7af80957892",
       "title": "Sucree – A free platform for actionable help, not just advice",
@@ -15,20 +43,6 @@
       "fetched_at": 1797453063,
       "summary": "",
       "title_zh": "Sucree – 一个免费平台，提供可操作的帮助，而不仅仅是建议"
-    },
-    {
-      "id": "6581d3676ba1",
-      "title": "Freesolo Gym",
-      "url": "https://www.producthunt.com/products/freesolo-gym",
-      "source": "Product Hunt",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797451835,
-      "fetched_at": 1797410855,
-      "summary": "Turn your AI product into a model you own",
-      "title_zh": "Freesolo Gym：将您的人工智能产品变成您拥有的模型",
-      "summary_zh": "将您的人工智能产品变成您拥有的模型"
     },
     {
       "id": "767f94d5aada",
@@ -384,20 +398,6 @@
       "summary": "AutoClip is free and open source (MIT). It transcribes a video, scores the strongest moments, cuts the clips, reframes them to vertical and",
       "title_zh": "AutoClip：20 分钟视频输入，7 个垂直剪辑输出，无 API 密钥",
       "summary_zh": "AutoClip 是免费且开源的 (MIT)。它转录视频，记录最精彩的时刻，剪切剪辑，将它们重新构架为垂直和"
-    },
-    {
-      "id": "acc5cdf24f02",
-      "title": "South Korea gave everyone an AI agent. The numbers disagree.",
-      "url": "https://dev.to/bytetrooper/south-korea-gave-everyone-an-ai-agent-the-numbers-disagree-oe9",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797433147,
-      "fetched_at": 1797433749,
-      "summary": "South Korea launched free AI agents for its citizens on 15 December, and the two numbers attached to the launch do not agree. Both of them a",
-      "title_zh": "韩国给了每个人一个人工智能代理。数字不一致。",
-      "summary_zh": "韩国于 12 月 15 日向其公民推出了免费人工智能代理，但发布时附带的两个数字并不相符。他们俩都是"
     },
     {
       "id": "1d1d8bfee764",
@@ -847,7 +847,7 @@
       "ts": 1797384830,
       "fetched_at": 1797384907,
       "summary": "我用来撸aws、需要的自取IspTypeExpireTimeOriginIpDirectIpOutIpCountryRemark22026/12/178:33131.103.121.250:8022:cqazessraq:ouomopumoiomitpbasic-vip.miya",
-      "zh_fail_at": 1797453063
+      "zh_fail_at": 1797455896
     },
     {
       "id": "296affbe1769",
