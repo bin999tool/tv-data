@@ -1,8 +1,62 @@
 {
-  "version": 134,
-  "updatedAt": "2026-12-16T12:31:54+08:00",
-  "fingerprint": "2482ce1580c9ce66f01a213be6965e300ea09322cbcebb63b4c62f6352da6f3f",
+  "version": 135,
+  "updatedAt": "2026-12-16T13:20:01+08:00",
+  "fingerprint": "f7abdc5d9c5755d30a0998c6b5bd063ca4dc4512534d206819119cadc30df02e",
   "items": [
+    {
+      "id": "425012778113",
+      "title": "Show HN: Free 100% offline auditor for Claude/Cursor MCP security configs",
+      "url": "https://tranhoangtu-it.github.io/mcp-shield/",
+      "source": "Hacker News",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797397479,
+      "fetched_at": 1797398347,
+      "summary": "",
+      "title_zh": "Show HN：免费 100% 离线审核 Claude/Cursor MCP 安全配置"
+    },
+    {
+      "id": "54c49d9e7c69",
+      "title": "Filament",
+      "url": "https://www.producthunt.com/products/filament-chat",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797397463,
+      "fetched_at": 1797357614,
+      "summary": "The free group chat for friends and their agents",
+      "title_zh": "Filament：朋友及其代理人的免费群聊",
+      "summary_zh": "朋友及其代理人的免费群聊"
+    },
+    {
+      "id": "19cabb02484b",
+      "title": "Tabbit",
+      "url": "https://www.producthunt.com/products/tabbit-3",
+      "source": "Product Hunt",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797396740,
+      "fetched_at": 1797328732,
+      "summary": "Free AI autocomplete for every app on your Mac",
+      "title_zh": "Tabbit：适用于 Mac 上每个应用程序的免费 AI 自动完成功能",
+      "summary_zh": "适用于 Mac 上每个应用程序的免费 AI 自动完成功能"
+    },
+    {
+      "id": "c367cbcfef1c",
+      "title": "白嫖 KVM VPS 邀请注册",
+      "url": "https://www.v2ex.com/t/1265131",
+      "source": "V2EX",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797395558,
+      "fetched_at": 1797398347,
+      "summary": "白嫖到一台免费 KVM VPS，配置还不差：5GB 内存、25GB 硬盘、真 Root+SSH，不用绑卡。 玩法：注册送 5 Sun 积分，每天签到再领 5 Sun（连签最高 +60%），攒够 200 Sun 解锁洛杉矶节点。做小游戏任务还能把内存升到 8GB、CPU 升到 15",
+      "summary_zh": "白嫖到一台免费 KVM VPS，配置还不差：5GB 内存、25GB 硬盘、真 Root+SSH，不用绑卡。 玩法：注册送 5 Sun 积分，每天签到再领 5 Sun（连签最高 +60%），攒够 200 Sun 解锁洛杉矶节点。做小游戏任务还能把内存升到 8GB、CPU 升到 15"
+    },
     {
       "id": "e33e828d09a8",
       "title": "muse大家都是怎么用的",
@@ -41,8 +95,8 @@
       "ts": 1797394918,
       "fetched_at": 1797395417,
       "summary": "Wednesday AI Opinion. Here is my hot take: \"think step by step\" is not a free accuracy boost. Chain-of-thought (CoT) is a great tool for mat",
-      "summary_zh": "周三人工智能观点。这是我的热门观点：“一步一步思考”并不是免费的准确性提升。思想链 (CoT) 是一个很好的工具",
-      "title_zh": "“一步一步思考”会让你的法学硕士变得更糟：有选择地使用思维链（周三人工智能观点）"
+      "title_zh": "“一步一步思考”会让你的法学硕士变得更糟：有选择地使用思维链（周三人工智能观点）",
+      "summary_zh": "周三人工智能观点。这是我的热门观点：“一步一步思考”并不是免费的准确性提升。思想链 (CoT) 是一个很好的工具"
     },
     {
       "id": "ee35c82dcf1c",
@@ -68,8 +122,8 @@
       "ts": 1797394586,
       "fetched_at": 1797395417,
       "summary": "A self-hosted tunnel means you rent a VPS with a public IP (cheapest usable ones start around $4–5 a month), install something like frp or P",
-      "summary_zh": "自托管隧道意味着您租用具有公共 IP 的 VPS（最便宜的可用价格约为每月 4-5 美元），安装诸如 frp 或 P 之类的东西",
-      "title_zh": "自托管与免费托管隧道：您需要 VPS 吗？"
+      "title_zh": "自托管与免费托管隧道：您需要 VPS 吗？",
+      "summary_zh": "自托管隧道意味着您租用具有公共 IP 的 VPS（最便宜的可用价格约为每月 4-5 美元），安装诸如 frp 或 P 之类的东西"
     },
     {
       "id": "11d3a9935fc0",
@@ -195,20 +249,6 @@
       "summary_zh": "我刚刚发布了 Paper 3 v1.1 - 构建在 Paper 1（非对称沙箱中的对齐伪造，DOI 10.5281/zenodo.25194732）和 Paper 2（"
     },
     {
-      "id": "19cabb02484b",
-      "title": "Tabbit",
-      "url": "https://www.producthunt.com/products/tabbit-3",
-      "source": "Product Hunt",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797387912,
-      "fetched_at": 1797328732,
-      "summary": "Free AI autocomplete for every app on your Mac",
-      "title_zh": "Tabbit：适用于 Mac 上每个应用程序的免费 AI 自动完成功能",
-      "summary_zh": "适用于 Mac 上每个应用程序的免费 AI 自动完成功能"
-    },
-    {
       "id": "b5eda57fd85f",
       "title": "别再去买成品号了 无限注册谷歌号 免风控 过反重力 完整教程",
       "url": "https://www.nodeseek.com/post-1133232-1",
@@ -245,7 +285,7 @@
       "ts": 1797384830,
       "fetched_at": 1797384907,
       "summary": "我用来撸aws、需要的自取IspTypeExpireTimeOriginIpDirectIpOutIpCountryRemark22026/12/178:33131.103.121.250:8022:cqazessraq:ouomopumoiomitpbasic-vip.miya",
-      "zh_fail_at": 1797395417
+      "zh_fail_at": 1797398347
     },
     {
       "id": "19e0e38214a5",
@@ -343,20 +383,6 @@
       "summary": "OpenAI Skydive blew up after Steve Way edited an Adobe Premiere Pro timeline purely by voice. Within 24 hours, open-source macOS alternative",
       "summary_zh": "在 Steve Way 纯粹通过语音编辑 Adob​​e Premiere Pro 时间线后，OpenAI Skydive 爆发了。 24 小时内，开源 macOS 替代方案",
       "title_zh": "我测试了 6.7k★ Freefall 与 OpenAI Skydive for Premiere Pro 语音编辑：4 个真正的陷阱和零深度 NLE 宏 MCP"
-    },
-    {
-      "id": "54c49d9e7c69",
-      "title": "Filament",
-      "url": "https://www.producthunt.com/products/filament-chat",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797382501,
-      "fetched_at": 1797357614,
-      "summary": "The free group chat for friends and their agents",
-      "title_zh": "Filament：朋友及其代理人的免费群聊",
-      "summary_zh": "朋友及其代理人的免费群聊"
     },
     {
       "id": "d1f1472f5e28",
@@ -908,19 +934,6 @@
       "summary_zh": "周末和过年跟朋友玩桌游、纸牌，用过几个计分小程序，记到一半弹广告、看激励视频，有的还要授权手机号，干脆自己撸了一个，自用之外也放出来。 完全免费，没广告、弹窗、激励视频，也没支付和会员，微信搜一下就能开，不用登录。 房主一键建房，转发到微信群，好友点进就在同一局。选出分人和收分人"
     },
     {
-      "id": "6aaedaea24b9",
-      "title": "A free, web-based spiderman-style swing-through-city game",
-      "url": "https://swingverse.app/",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797314365,
-      "fetched_at": 1797314538,
-      "summary": "",
-      "title_zh": "一款免费的、基于网络的蜘蛛侠风格的城市摇摆游戏"
-    },
-    {
       "id": "fef66b750bde",
       "title": "翻了一圈海外免费塔罗站",
       "url": "https://www.v2ex.com/t/1264820",
@@ -1056,19 +1069,6 @@
       "summary": "Free Tools Landing Page. A landing page for free image tools. It embeds the face search widget and ai and deepfake detector widget. FaceOnLi",
       "title_zh": "38Muhammed/free-tools-server：免费工具登陆页面。免费图像工具的登陆页面。它嵌入了面部搜索小部件以及人工智能和深度伪造检测器小部件。脸在李",
       "summary_zh": "免费工具登陆页面。免费图像工具的登陆页面。它嵌入了面部搜索小部件以及人工智能和深度伪造检测器小部件。脸在李"
-    },
-    {
-      "id": "59bb11357e6f",
-      "title": "用 Rust + Tauri 写了个免费文字转语音工具，5MB，支持 Markdown 洗正文和点击跳播",
-      "url": "https://www.v2ex.com/t/1264710",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797291743,
-      "fetched_at": 1797296135,
-      "summary": "写了个免费开源的文字转语音桌面端 Text to Voice Studio（MIT），Tauri 2.0 + 纯 Rust，macOS 安装包 5MB 左右，也打了 Windows、Linux 和 Android 的包。 平时用 edge-tts 给文章和视频配音，要装 Pyth",
-      "summary_zh": "写了个免费开源的文字转语音桌面端 Text to Voice Studio（MIT），Tauri 2.0 + 纯 Rust，macOS 安装包 5MB 左右，也打了 Windows、Linux 和 Android 的包。 平时用 edge-tts 给文章和视频配音，要装 Pyth"
     },
     {
       "id": "10c0285793e3",
@@ -1430,7 +1430,7 @@
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1797392452,
+      "ts": 1797397418,
       "fetched_at": 1797240702,
       "summary": "Scrape TikTok, YouTube, Reddit for free.",
       "title_zh": "Monid: Free Social API：免费抓取 TikTok、YouTube、Reddit。",
