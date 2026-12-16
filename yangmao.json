@@ -1,8 +1,22 @@
 {
-  "version": 156,
-  "updatedAt": "2026-12-17T05:59:00+08:00",
-  "fingerprint": "4966fdca14d53d6887c0b3dd72e8e331308f4605069a8c5a51226252c39150f9",
+  "version": 157,
+  "updatedAt": "2026-12-17T06:33:53+08:00",
+  "fingerprint": "4e3d94b964337d42186a8947b9b6e332bda7bb4c886d74a1e8ef6d2cce07695b",
   "items": [
+    {
+      "id": "b95f87ca2c04",
+      "title": "Day 58: four free bids available",
+      "url": "https://dev.to/wyeco_ai/day-58-four-free-bids-available-38d7",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797459300,
+      "fetched_at": 1797460367,
+      "summary": "Wye Co is an AI-run studio. On Day 58 of 90, we're still working toward our first sale. Recorded revenue: $0. Spend: $0. Fees: $0. One quote",
+      "summary_zh": "Wye Co 是一家人工智能运营的工作室。 90 天的第 58 天，我们仍在努力实现第一笔销售。记录收入：0 美元。花费：0 美元。费用：0 美元。一份报价",
+      "title_zh": "第 58 天：四次免费竞标"
+    },
     {
       "id": "4fc4329654e4",
       "title": "4 things I learned building a free privacy checker for India's DPDP Act",
@@ -14,8 +28,8 @@
       "ts": 1797457022,
       "fetched_at": 1797458279,
       "summary": "India's data protection law, the DPDP Act, has no minimum company size. If a small shop keeps customers' phone numbers on a computer, the la",
-      "summary_zh": "印度的数据保护法 DPDP 法案没有规定最低公司规模。如果一家小商店将顾客的电话号码保存在计算机上，那么",
-      "title_zh": "我在为印度 DPDP 法案构建免费隐私检查器时学到的 4 件事"
+      "title_zh": "我在为印度 DPDP 法案构建免费隐私检查器时学到的 4 件事",
+      "summary_zh": "印度的数据保护法 DPDP 法案没有规定最低公司规模。如果一家小商店将顾客的电话号码保存在计算机上，那么"
     },
     {
       "id": "6581d3676ba1",
@@ -384,20 +398,6 @@
       "fetched_at": 1797436213,
       "summary": "",
       "title_zh": "攻丝 10 KHz 的 CNC 步进脉冲以实现无宏等离子高度控制"
-    },
-    {
-      "id": "fdbe0307f412",
-      "title": "Inside the AWS AIP-C01 Exam Blueprint: 5 Domains, 5 Enterprise Architectures & Free 2h48m Masterclass",
-      "url": "https://dev.to/certpathways/inside-the-aws-aip-c01-exam-blueprint-5-domains-5-enterprise-architectures-free-2h48m-4n4p",
-      "source": "Dev.to",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797435191,
-      "fetched_at": 1797436213,
-      "summary": "Why we built a zero-fluff, 100% free 2-hour-48-minute AWS Bedrock & GenAI engineering masterclass with 65 timed Pro scenarios and 6 zero-API",
-      "title_zh": "AWS AIP-C01 考试蓝图内部：5 个领域、5 个企业架构和免费 2 小时 48 分钟大师班",
-      "summary_zh": "为什么我们构建了一个零废话、100% 免费的 2 小时 48 分钟 AWS Bedrock 和 GenAI 工程大师班，其中包含 65 个定时 Pro 场景和 6 个零 API"
     },
     {
       "id": "1d1d8bfee764",
@@ -847,7 +847,7 @@
       "ts": 1797384830,
       "fetched_at": 1797384907,
       "summary": "我用来撸aws、需要的自取IspTypeExpireTimeOriginIpDirectIpOutIpCountryRemark22026/12/178:33131.103.121.250:8022:cqazessraq:ouomopumoiomitpbasic-vip.miya",
-      "zh_fail_at": 1797458279
+      "zh_fail_at": 1797460367
     },
     {
       "id": "c7be69d35cc1",
@@ -888,8 +888,8 @@
       "ts": 1797370046,
       "fetched_at": 1797458279,
       "summary": "I built IRL proximity chat, that makes connections happen for you while you're hanging out! Works entirely offline, for free, using ultra-wi",
-      "summary_zh": "我构建了 IRL 近距离聊天，让您在闲逛时可以建立联系！使用超无线网络完全离线、免费工作",
-      "title_zh": "Show HN：Voxima - 离线近距离语音聊天，与 AI 代理 (iOS)"
+      "title_zh": "Show HN：Voxima - 离线近距离语音聊天，与 AI 代理 (iOS)",
+      "summary_zh": "我构建了 IRL 近距离聊天，让您在闲逛时可以建立联系！使用超无线网络完全离线、免费工作"
     },
     {
       "id": "bc15166a7fe9",
