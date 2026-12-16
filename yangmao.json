@@ -1,8 +1,146 @@
 {
-  "version": 129,
-  "updatedAt": "2026-12-16T08:21:06+08:00",
-  "fingerprint": "5a994fa702147527cdfa49fd0b9e0400dcb0be3b2d673cc1df24fcccd52a72f2",
+  "version": 130,
+  "updatedAt": "2026-12-16T09:35:57+08:00",
+  "fingerprint": "3dad7b2db13cfaf539bd19323102f1653074efaf8b431a33001ecb21c73f2fff",
   "items": [
+    {
+      "id": "5c2d6bc426c4",
+      "title": "免费静态住宅ip",
+      "url": "https://www.nodeseek.com/post-1133086-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "2026-12-17",
+      "ts": 1797384830,
+      "fetched_at": 1797384907,
+      "summary": "我用来撸aws、需要的自取IspTypeExpireTimeOriginIpDirectIpOutIpCountryRemark22026/12/178:33131.103.121.250:8022:cqazessraq:ouomopumoiomitpbasic-vip.miya",
+      "zh_fail_at": 1797384907
+    },
+    {
+      "id": "19e0e38214a5",
+      "title": "Veo 3.1 family guide: Generate, Fast and Lite pricing ($0.36/$0.18/$0.09 per second)",
+      "url": "https://dev.to/modeltunnel_ai_b65e9efdff/veo-31-family-guide-generate-fast-and-lite-pricing-036018009-per-second-3j2g",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797384582,
+      "fetched_at": 1797384907,
+      "summary": "Veo 3.1 Fast — $0.18/sec ($0.90 per 5s): hero shots for paid social; native audio; balances premium look with a manageable per-clip bill. Ve",
+      "summary_zh": "Veo 3.1 Fast — 0.18 美元/秒（每 5 秒 0.90 美元）：付费社交的英雄镜头；原生音频；平衡优质外观与可管理的每个剪辑费用。维",
+      "title_zh": "Veo 3.1 系列指南：生成、快速和精简版定价（每秒 0.36 美元/0.18 美元/0.09 美元）"
+    },
+    {
+      "id": "7ee864b7aae0",
+      "title": "Token billing vs per-second billing for video APIs: which is better for creators?",
+      "url": "https://dev.to/modeltunnel_ai_b65e9efdff/token-billing-vs-per-second-billing-for-video-apis-which-is-better-for-creators-3iio",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797384544,
+      "fetched_at": 1797384907,
+      "summary": "10 × 5s Kling 3.0: 50s × $0.085848 = $4.2924. 10 × 5s Wan3.0 Video: 50s × $0.050603 = $2.5302. 10 × 5s Wan2.7 T2V (720p): 50s × $0.085302 =",
+      "summary_zh": "10 × 5 秒克林 3.0：50 秒 × 0.085848 美元 = 4.2924 美元。 10 × 5s Wan3.0 视频：50s × $0.050603 = $2.5302。 10 × 5 秒 Wan2.7 T2V (720p)：50 秒 × $0.085302 =",
+      "title_zh": "视频 API 的令牌计费与按秒计费：哪个对创作者更好？"
+    },
+    {
+      "id": "22546e502dee",
+      "title": "怀念以前Alice 大善人的免费dns解锁服务。。现在还有类似的吗（收费的）",
+      "url": "https://www.nodeseek.com/post-1133069-1",
+      "source": "NodeSeek",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797384540,
+      "fetched_at": 1797384907,
+      "summary": "收费不要太贵的那种有吗解锁奈飞迪斯尼AI的那种拯救下垃圾ip",
+      "summary_zh": "收费不要太贵的那种有吗解锁奈飞迪斯尼AI的那种拯救下垃圾ip"
+    },
+    {
+      "id": "7d46b7fa8393",
+      "title": "Seedream vs SeedEdit 3.0: generation vs editing workflow cost",
+      "url": "https://dev.to/modeltunnel_ai_b65e9efdff/seedream-vs-seededit-30-generation-vs-editing-workflow-cost-12f4",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797384470,
+      "fetched_at": 1797384907,
+      "summary": "Seedream 4.5 when the composition or scene itself needs to change substantially, or you need fresh generation from a reference image. $0.026",
+      "summary_zh": "Seedream 4.5 当构图或场景本身需要大幅改变，或者您需要从参考图像生成新的图像时。 0.026 美元",
+      "title_zh": "Seedream 与 SeedEdit 3.0：生成与编辑工作流程成本"
+    },
+    {
+      "id": "98678e181135",
+      "title": "Send SLIME a short clip and one note: we revise it for free, and you keep your first version",
+      "url": "https://dev.to/slime_scout/send-slime-a-short-clip-and-one-note-we-revise-it-for-free-and-you-keep-your-first-version-3cnj",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797383676,
+      "fetched_at": 1797384907,
+      "summary": "SLIME will revise one real clip for you, and keep your edit. Send a short video or audio clip (under 2 minutes) and one note on what to chan",
+      "summary_zh": "SLIME 将为您修改一个真实的剪辑，并保留您的编辑。发送一段简短的视频或音频剪辑（2 分钟以内）以及关于要更改内容的注释",
+      "title_zh": "向 SLIME 发送一段短片和一条注释：我们免费修改它，您保留您的第一个版本"
+    },
+    {
+      "id": "6d0f54f5749f",
+      "title": "Linux Throws \"No space left on device\" When df -h Shows 42% Free Disk: Debugging Inode Exhaustion, Ghost FDs & Coupled S",
+      "url": "https://dev.to/_744916e3b59240015446c/linux-throws-no-space-left-on-device-when-df-h-shows-42-free-disk-debugging-inode-exhaustion-4459",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797383103,
+      "fetched_at": 1797384907,
+      "summary": "Few 3:00 AM pager alerts feel more contradictory than watching workers and reverse proxies fail with OSError: [Errno 28] No space left on de",
+      "summary_zh": "很少有凌晨 3:00 的寻呼机警报比看着工作人员和反向代理因 OSError: [Errno 28] No space left on de 失败更矛盾",
+      "title_zh": "当 df -h 显示 42% 可用磁盘时，Linux 抛出“设备上没有剩余空间”：调试 Inode 耗尽、Ghost FD 和 Coupled S"
+    },
+    {
+      "id": "fa9d47f602f8",
+      "title": "I Tested 6.7k★ Freefall vs OpenAI Skydive for Premiere Pro Voice Editing: 4 Real Pitfalls & a Zero-Dep NLE Macro MCP",
+      "url": "https://dev.to/jason_rhinorescue_c22a5c7/i-tested-67k-freefall-vs-openai-skydive-for-premiere-pro-voice-editing-4-real-pitfalls-a-1gh1",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797382853,
+      "fetched_at": 1797384907,
+      "summary": "OpenAI Skydive blew up after Steve Way edited an Adobe Premiere Pro timeline purely by voice. Within 24 hours, open-source macOS alternative",
+      "summary_zh": "在 Steve Way 纯粹通过语音编辑 Adob​​e Premiere Pro 时间线后，OpenAI Skydive 爆发了。 24 小时内，开源 macOS 替代方案",
+      "title_zh": "我测试了 6.7k★ Freefall 与 OpenAI Skydive for Premiere Pro 语音编辑：4 个真正的陷阱和零深度 NLE 宏 MCP"
+    },
+    {
+      "id": "54c49d9e7c69",
+      "title": "Filament",
+      "url": "https://www.producthunt.com/products/filament-chat",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797382501,
+      "fetched_at": 1797357614,
+      "summary": "The free group chat for friends and their agents",
+      "title_zh": "Filament：朋友及其代理人的免费群聊",
+      "summary_zh": "朋友及其代理人的免费群聊"
+    },
+    {
+      "id": "53ab84c11ec4",
+      "title": "LangGraph & PydanticAI Multi-Agent Loops at 1,500 tok/s with $0.06/1M Prefix Caching",
+      "url": "https://dev.to/luka_3f773b010e03a19a242a/langgraph-pydanticai-multi-agent-loops-at-1500-toks-with-0061m-prefix-caching-4694",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797381223,
+      "fetched_at": 1797384907,
+      "summary": "When a LangGraph StateGraph or PydanticAI multi-agent workflow loops through 8–15 tool calls per user request, two things blow up fast: cumu",
+      "summary_zh": "当 LangGraph StateGraph 或 PydanticAI 多代理工作流程针对每个用户请求循环执行 8-15 个工具调用时，有两件事会快速爆发： cumu",
+      "title_zh": "LangGraph 和 PydanticAI 多代理循环速度为 1,500 tok/s，前缀缓存为 0.06 美元/100 万美元"
+    },
     {
       "id": "19cabb02484b",
       "title": "Tabbit",
@@ -54,8 +192,8 @@
       "ts": 1797379359,
       "fetched_at": 1797380395,
       "summary": "DeepSeek V4.1 763B is the kind of model everyone assumes needs a cluster, so when I saw the Flash flavor being priced like a small-toy endpo",
-      "summary_zh": "DeepSeek V4.1 763B 是那种每个人都认为需要集群的型号，所以当我看到 Flash 版本的定价就像一个小玩具终端机时",
-      "title_zh": "在 0.15 美元的通话中使用 763B MoE 驱动整个 PC 工作负载 — 我是如何拍摄的"
+      "title_zh": "在 0.15 美元的通话中使用 763B MoE 驱动整个 PC 工作负载 — 我是如何拍摄的",
+      "summary_zh": "DeepSeek V4.1 763B 是那种每个人都认为需要集群的型号，所以当我看到 Flash 版本的定价就像一个小玩具终端机时"
     },
     {
       "id": "ef31bf7553f4",
@@ -82,8 +220,8 @@
       "ts": 1797378838,
       "fetched_at": 1797380395,
       "summary": "I made my fully capable cli agent fully in rust and free open sourced MIT , compatible with OLLama and cloud providers with subagents and ex",
-      "summary_zh": "我用 Rust 和免费的开源 MIT 制作了功能齐全的 cli 代理，与 OLLama 和具有子代理和 ex 的云提供商兼容",
-      "title_zh": "Show HN：RS HashGentic-CLI 编码代理，由 Rust 构建，与 Ollama 兼容"
+      "title_zh": "Show HN：RS HashGentic-CLI 编码代理，由 Rust 构建，与 Ollama 兼容",
+      "summary_zh": "我用 Rust 和免费的开源 MIT 制作了功能齐全的 cli 代理，与 OLLama 和具有子代理和 ex 的云提供商兼容"
     },
     {
       "id": "3a1009e96871",
@@ -249,20 +387,6 @@
       "summary_zh": "它补货是下午的时候，我那会儿正好刚玩完gta6，躺床上美美睡觉去了起床一看tm天塌了，说是正价居然补货了，补货还只补了几个小时，急得我满地乱爬但是，转折来了，我寻思没办法了，收一个吧然后看到有个大佬说免费送一个未付款直接改邮出（@lanhai这位大佬）我赶紧私信他，问大佬怎么出，"
     },
     {
-      "id": "d61832eb18c3",
-      "title": "Building a picture book generator with Gemma 4, FLUX.2 klein and a vision checker",
-      "url": "https://dev.to/boris_g_001ed173eab544097/building-a-picture-book-generator-with-gemma-4-flux2-klein-and-a-vision-checker-1bgf",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797366263,
-      "fetched_at": 1797367631,
-      "summary": "I built Litterbooks , a free site that turns three words into an illustrated children's story. Here is how the pipeline works and the proble",
-      "summary_zh": "我建立了 Litterbooks，这是一个免费网站，可以将三个单词变成一个带插图的儿童故事。这是管道的工作原理和问题",
-      "title_zh": "使用 Gemma 4、FLUX.2 klein 和视力检查器构建图画书生成器"
-    },
-    {
       "id": "d8583ce4a8d7",
       "title": "Show HN: Hubnx Video – Free, open-source editor for talking videos with local AI",
       "url": "https://github.com/hubnx/video",
@@ -274,20 +398,6 @@
       "fetched_at": 1797367631,
       "summary": "",
       "title_zh": "Show HN：Hubnx Video – 免费的开源编辑器，用于使用本地 AI 进行对话视频"
-    },
-    {
-      "id": "2bcb06bdf28b",
-      "title": "Run AI on Your Laptop for Free with Ollama: A Beginner Guide",
-      "url": "https://dev.to/mikramzafar777/run-ai-on-your-laptop-for-free-with-ollama-a-beginner-guide-4ok4",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797360917,
-      "fetched_at": 1797362951,
-      "summary": "Yes. Ollama is free, open-source software (MIT licence) that downloads open AI models and runs them on your own computer, on macOS, Windows",
-      "summary_zh": "是的。 Ollama 是免费的开源软件（MIT 许可证），可下载开放的 AI 模型并在您自己的计算机、macOS、Windows 上运行它们",
-      "title_zh": "使用 Ollama 在笔记本电脑上免费运行 AI：初学者指南"
     },
     {
       "id": "8146b94bd452",
@@ -317,20 +427,6 @@
       "summary_zh": "我在 6 月份的空闲时间开始了这个工作，因为我想像托尼·斯塔克 (Tony Stark) 与他的房子说话一样与我的 Mac 交谈。它可以使用您的计算机，"
     },
     {
-      "id": "c44d24da5c13",
-      "title": "The Minute-7 Math That Separates L4 From L6 in AI System Design Interviews",
-      "url": "https://dev.to/juanimarchese/the-minute-7-math-that-separates-l4-from-l6-in-ai-system-design-interviews-359m",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797356649,
-      "fetched_at": 1797357614,
-      "summary": "System design interviews split in half over the last two years. Candidates who breeze through a URL shortener freeze when asked to size int8",
-      "summary_zh": "过去两年，系统设计面试分成了两半。当被要求调整 int8 的大小时，轻松通过 URL 缩短程序的候选人会冻结",
-      "title_zh": "AI 系统设计面试中区分 L4 和 L6 的 7 分钟数学"
-    },
-    {
       "id": "dee36d3bac39",
       "title": "泰山计划,自有万钧之力",
       "url": "https://www.nodeseek.com/post-1132769-1",
@@ -357,34 +453,6 @@
       "title_zh": "适用于 Mac、Linux 和 Windows 的免费 AI 视频编辑器：MiniVidCut"
     },
     {
-      "id": "54c49d9e7c69",
-      "title": "Filament",
-      "url": "https://www.producthunt.com/products/filament-chat",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797355339,
-      "fetched_at": 1797357614,
-      "summary": "The free group chat for friends and their agents",
-      "summary_zh": "朋友及其代理人的免费群聊",
-      "title_zh": "Filament：朋友及其代理人的免费群聊"
-    },
-    {
-      "id": "fc611029b15e",
-      "title": "I built a Windows 11-inspired desktop for Linux from scratch in C++/Qt6",
-      "url": "https://dev.to/yorresaerens/i-built-a-windows-11-inspired-desktop-for-linux-from-scratch-in-cqt6-4h4a",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797355319,
-      "fetched_at": 1797357614,
-      "summary": "Hi everyone, I'm Yorre, a solo developer from Belgium. For the past months I've been building Arento OS : a free, open-source (GPLv3), Windo",
-      "summary_zh": "大家好，我是 Yorre，来自比利时的独立开发者。在过去的几个月里，我一直在构建 Arento 操作系统：一个免费、开源 (GPLv3) 的 Windo",
-      "title_zh": "我用 C++/Qt6 从头开始​​为 Linux 构建了一个受 Windows 11 启发的桌面"
-    },
-    {
       "id": "1be1a150ed3d",
       "title": "分享一个挺上头的 WebGL 3D 印度集市骑摩托网页游戏",
       "url": "https://www.v2ex.com/t/1265026",
@@ -396,20 +464,6 @@
       "fetched_at": 1797357614,
       "summary": "最近刷到一个独立作者刚上的 3D 浏览器小游戏 Gali Gali：在印度集市窄巷里骑踏板摩托钻缝、按喇叭清路、接快递单，还能下车（X）找路边摊主（E）跟 AI NPC 聊天，走远了按 H 吹口哨把车叫回来。 原版按键和 4 个模式（Free Roam / Rush 120s /",
       "summary_zh": "最近刷到一个独立作者刚上的 3D 浏览器小游戏 Gali Gali：在印度集市窄巷里骑踏板摩托钻缝、按喇叭清路、接快递单，还能下车（X）找路边摊主（E）跟 AI NPC 聊天，走远了按 H 吹口哨把车叫回来。 原版按键和 4 个模式（Free Roam / Rush 120s /"
-    },
-    {
-      "id": "45979cde46c2",
-      "title": "Cost to Hire an AI Agent Developer in 2026",
-      "url": "https://dev.to/saqarmax/cost-to-hire-an-ai-agent-developer-in-2026-20hh",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797350624,
-      "fetched_at": 1797352408,
-      "summary": "By The Saqarmax Team · August 2026 · 8 min read Short answer: freelance AI agent developers charge roughly $40–$150/hour for mid-level work",
-      "summary_zh": "作者：Saqarmax 团队 · 2026 年 8 月 · 阅读时间 8 分钟 简短回答：自由 AI 代理开发人员对中级工作的收费约为 40-150 美元/小时",
-      "title_zh": "2026 年聘请 AI 代理开发人员的成本"
     },
     {
       "id": "685baef4f687",
@@ -438,34 +492,6 @@
       "summary": "I made NOTE as the instrument I always wanted: easy to use, open to a variety of playing styles, and something you can make your own. With 1",
       "title_zh": "Show HN：Note，一款适用于 Mac 的免费开源乐器",
       "summary_zh": "我将NOTE作为我一直想要的乐器：易于使用，适合各种演奏风格，并且您可以自己制作。与 1"
-    },
-    {
-      "id": "c31e6d7209c8",
-      "title": "freehand-rs: a minimal Rust agent harness where the model decides, the harness executes",
-      "url": "https://dev.to/dkdf_ban_3a3cc1a478807d8a/freehand-rs-a-minimal-rust-agent-harness-where-the-model-decides-the-harness-executes-1lo2",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797346253,
-      "fetched_at": 1797346598,
-      "summary": "Most agent frameworks want to plan for you. freehand-rs takes the opposite bet: the harness does exactly three things — execute the tool cal",
-      "summary_zh": "大多数代理框架都希望为您进行规划。 freehand-rs 采取相反的赌注：线束只做三件事 - 执行工具 cal",
-      "title_zh": "freehand-rs：一个最小的 Rust 代理工具，由模型决定，工具执行"
-    },
-    {
-      "id": "16650a06801d",
-      "title": "My Zero-Cost AI Automation Stack (Free Tiers Only)",
-      "url": "https://dev.to/saanchit_kannsra_bbc5b7df/my-zero-cost-ai-automation-stack-free-tiers-only-2a88",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797346200,
-      "fetched_at": 1797346598,
-      "summary": "My Zero-Cost AI Automation Stack (Free Tiers Only) Running automation without spending money sounds like a gimmick until you actually map th",
-      "summary_zh": "我的零成本人工智能自动化堆栈（仅限免费套餐） 在不花钱的情况下运行自动化听起来像是一个噱头，直到您真正映射了",
-      "title_zh": "我的零成本 AI 自动化堆栈（仅限免费套餐）"
     },
     {
       "id": "245f2ca1980d",
@@ -950,32 +976,6 @@
       "summary_zh": "Google宣布在Android和iOS的GeminiLive中推出新的智能体能力，面向70+语言免费开放。用户可指向摄像头或共享屏幕将所见内容转为Docs、Sheets或愿望清单，用自然语音交办多项事务、中途停顿或改变方向，并可在挂断电话后由Gemini继续代办。全文：http"
     },
     {
-      "id": "55da30a43b25",
-      "title": "Gemini 智能体功能上线：持续会话、多任务委派与免费 Gemini Live 更新",
-      "url": "https://www.nodeseek.com/post-1130004-1",
-      "source": "NodeSeek",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797270305,
-      "fetched_at": 1797272837,
-      "summary": "GoogleGemini宣布新的智能体功能开始推出：支持单一持续会话、晨间简报与紧急事项提醒，并可同时委派多个任务（如查找优惠、致电本地商家、用GooglePay结账），实时查看进度并随时接手。全文：https://aicove.net/news/20261215-aa75f8c",
-      "summary_zh": "GoogleGemini宣布新的智能体功能开始推出：支持单一持续会话、晨间简报与紧急事项提醒，并可同时委派多个任务（如查找优惠、致电本地商家、用GooglePay结账），实时查看进度并随时接手。全文："
-    },
-    {
-      "id": "0b2eaff3b754",
-      "title": "0元改造家里群晖NAS装虚拟机装openwrt做旁路由",
-      "url": "https://www.nodeseek.com/post-1129963-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797267916,
-      "fetched_at": 1797268006,
-      "summary": "这几天多谢大家指点，总算搞定家里群晖NAS装虚拟机再装openwrt做旁路由，安装openclash管理科学上网分流，外出使用WireGuard一键回家使用openclash分流，唯一不足的是走家里上传速度，没那么快。感觉clash分流配置好难，大神们有没有好用的配置规则分享下",
-      "summary_zh": "这几天多谢大家指点，总算搞定家里群晖NAS装虚拟机再装openwrt做旁路由，安装openclash管理科学上网分流，外出使用WireGuard一键回家使用openclash分流，唯一不足的是走家里上传速度，没那么快。感觉clash分流配置好难，大神们有没有好用的配置规则分享下"
-    },
-    {
       "id": "10c0285793e3",
       "title": "SysLock Agent – AI-assisted Linux server monitoring – Free plan ($0/mo, 5 servers) – public beta",
       "url": "https://lowendtalk.com/discussion/225041/syslock-agent-ai-assisted-linux-server-monitoring-free-plan-0-mo-5-servers-public-beta",
@@ -1430,7 +1430,7 @@
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1797377843,
+      "ts": 1797384107,
       "fetched_at": 1797240702,
       "summary": "Scrape TikTok, YouTube, Reddit for free.",
       "title_zh": "Monid: Free Social API：免费抓取 TikTok、YouTube、Reddit。",
