@@ -1,8 +1,76 @@
 {
-  "version": 132,
-  "updatedAt": "2026-12-16T11:08:36+08:00",
-  "fingerprint": "77cbfc4c4806bb83f3c859b18afa400c0d575a8b589316ddae90bb889514fa42",
+  "version": 133,
+  "updatedAt": "2026-12-16T11:50:44+08:00",
+  "fingerprint": "cb1f8466456f89eab5dc52d194fab4a852fb4da83bbd51a61f439f95a8eed737",
   "items": [
+    {
+      "id": "94e10c5288f1",
+      "title": "现在claude封号变严了吗，家宽vps第一次申请免费号，就直接跳portal kyc",
+      "url": "https://www.nodeseek.com/post-1133479-1",
+      "source": "NodeSeek",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797392899,
+      "fetched_at": 1797392983,
+      "summary": "<imgsrc=\"https://cdn.nodeimage.com/i/XUJJY6c6EMxqIiKKtSvK1zY4RBPMbItS.webp\"alt=\"XUJJY6c6EMxqIiKKtSvK1zY4RBPMbItS.webp\">一个人自用的家宽，以前升级",
+      "summary_zh": "（图片内容，点原帖查看）"
+    },
+    {
+      "id": "d32d1fd2830f",
+      "title": "Google Labs 的 Josh Woodward：新 Gemini 智能体修复两个 bug 后开始全速放量",
+      "url": "https://www.nodeseek.com/post-1133470-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797392706,
+      "fetched_at": 1797392983,
+      "summary": "JoshWoodward表示连夜修复两个bug，新Gemini智能体此前控制在不到50%的灰度发布，现已开始全速放量，并感谢用户耐心等待。其引用的发布说明称该智能体免费、正陆续在美国、加拿大、澳大利亚和韩国推出，定位为连续的助手式线程，原有聊天仍适合写作、编码和深度工作。全文：h",
+      "summary_zh": "JoshWoodward表示连夜修复两个bug，新Gemini智能体此前控制在不到50%的灰度发布，现已开始全速放量，并感谢用户耐心等待。其引用的发布说明称该智能体免费、正陆续在美国、加拿大、澳大利亚和韩国推出，定位为连续的助手式线程，原有聊天仍适合写作、编码和深度工作。全文：h"
+    },
+    {
+      "id": "35ffb21bfac4",
+      "title": "Learn to Code for Free With freeCodeCamp, Certificate Included",
+      "url": "https://dev.to/nexonictech/learn-to-code-for-free-with-freecodecamp-certificate-included-291c",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797392364,
+      "fetched_at": 1797392983,
+      "summary": "You’ve got a couple of free evenings a week, no budget for a bootcamp, and no idea whether you’d even enjoy writing code. Where do you start",
+      "summary_zh": "你每周有几个晚上的空闲时间，没有训练营的预算，甚至不知道你是否喜欢编写代码。你从哪里开始",
+      "title_zh": "通过 freeCodeCamp 免费学习编码，包含证书"
+    },
+    {
+      "id": "1f74333ed4e0",
+      "title": "Free AI Engineer Course (2026): 64 Two-Minute Lessons from LLMs to RAG & MCP",
+      "url": "https://dev.to/axrisi/free-ai-engineer-course-2026-64-two-minute-lessons-from-llms-to-rag-mcp-39e6",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797391927,
+      "fetched_at": 1797392983,
+      "summary": "Most tutorials for building with large language models pull developers in two unhelpful directions: long math lectures that stop before you",
+      "summary_zh": "大多数使用大型语言模型进行构建的教程都会将开发人员拉向两个无益的方向：在您面前停止的冗长数学讲座",
+      "title_zh": "免费人工智能工程师课程（2026）：从法学硕士到 RAG 和 MCP 的 64 节两分钟课程"
+    },
+    {
+      "id": "63c64efaba30",
+      "title": "I built ovobrowser: a free, open-source desktop browser with isolated profiles for multi-account work",
+      "url": "https://dev.to/ovobrowser/i-built-ovobrowser-a-free-open-source-desktop-browser-with-isolated-profiles-for-multi-account-4p72",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797390645,
+      "fetched_at": 1797392983,
+      "summary": "Hi DEV — I'm the developer of ovobrowser , a free and open-source desktop fingerprint browser. This is a Show DEV post about my own project,",
+      "summary_zh": "您好，DEV — 我是 ovobrowser 的开发人员，这是一款免费的开源桌面指纹浏览器。这是一篇关于我自己的项目的 Show DEV 帖子，",
+      "title_zh": "我构建了 ovobrowser：一个免费的开源桌面浏览器，具有用于多帐户工作的独立配置文件"
+    },
     {
       "id": "43b7e50cc081",
       "title": "Google Gemini Agent Pricing Breakdown: $0 Free Launch vs. $20 Team Standard vs. $100 Team Premium (vs. OpenAI Dots)",
@@ -42,8 +110,8 @@
       "ts": 1797388686,
       "fetched_at": 1797390455,
       "summary": "I just released Paper 3 v1.1 — building on Paper 1 ( alignment faking in an asymmetric sandbox , DOI 10.5281/zenodo.25194732 ) and Paper 2 (",
-      "summary_zh": "我刚刚发布了 Paper 3 v1.1 - 构建在 Paper 1（非对称沙箱中的对齐伪造，DOI 10.5281/zenodo.25194732）和 Paper 2（",
-      "title_zh": "Paper 3 v1.1（0.00 美元，8 GB 笔记本电脑）：12,126 个城市深海世界引擎捕获假树枝和 -88.6% 门崩溃"
+      "title_zh": "Paper 3 v1.1（0.00 美元，8 GB 笔记本电脑）：12,126 个城市深海世界引擎捕获假树枝和 -88.6% 门崩溃",
+      "summary_zh": "我刚刚发布了 Paper 3 v1.1 - 构建在 Paper 1（非对称沙箱中的对齐伪造，DOI 10.5281/zenodo.25194732）和 Paper 2（"
     },
     {
       "id": "19cabb02484b",
@@ -96,7 +164,7 @@
       "ts": 1797384830,
       "fetched_at": 1797384907,
       "summary": "我用来撸aws、需要的自取IspTypeExpireTimeOriginIpDirectIpOutIpCountryRemark22026/12/178:33131.103.121.250:8022:cqazessraq:ouomopumoiomitpbasic-vip.miya",
-      "zh_fail_at": 1797390455
+      "zh_fail_at": 1797392983
     },
     {
       "id": "19e0e38214a5",
@@ -292,34 +360,6 @@
       "summary_zh": "我用 Rust 和免费的开源 MIT 制作了功能齐全的 cli 代理，与 OLLama 和具有子代理和 ex 的云提供商兼容"
     },
     {
-      "id": "3a1009e96871",
-      "title": "I built a free read-only pre-check for AI agent skills — it never executes the code it scans",
-      "url": "https://dev.to/pipiradartw/i-built-a-free-read-only-pre-check-for-ai-agent-skills-it-never-executes-the-code-it-scans-1cn0",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797378250,
-      "fetched_at": 1797380395,
-      "summary": "Agent skills are instructions plus scripts that your agent runs with your permissions. Before installing one from a stranger, I wanted a qui",
-      "summary_zh": "代理技能是代理在您的权限下运行的指令和脚本。在安装陌生人的一个之前，我想要一个 qui",
-      "title_zh": "我为 AI 代理技能构建了一个免费的只读预检查 - 它从不执行它扫描的代码"
-    },
-    {
-      "id": "4b686a629f21",
-      "title": "298+ Free LLM APIs From 23 Providers, Explained Simply",
-      "url": "https://dev.to/usamaqadri/298-free-llm-apis-from-23-providers-explained-simply-4cg0",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797377108,
-      "fetched_at": 1797380395,
-      "summary": "Finding free LLM APIs usually means opening many websites and guessing which free tier still works. This updated directory solves that probl",
-      "summary_zh": "寻找免费的 LLM API 通常意味着打开许多网站并猜测哪个免费层仍然有效。这个更新的目录解决了这个问题",
-      "title_zh": "来自 23 个提供商的 298+ 个免费 LLM API，解释简单"
-    },
-    {
       "id": "5d25beae722a",
       "title": "免费服务清单更新：Correct Bugsink event volume",
       "url": "https://github.com/ripienaar/free-for-dev/commit/e70d75135932e855970432f981d228260110bdb1",
@@ -372,20 +412,6 @@
       "fetched_at": 1797371648,
       "summary": "",
       "title_zh": "免费在 Mac 版 Gemini 应用程序中使用计算机"
-    },
-    {
-      "id": "0d2b99a383d4",
-      "title": "docker pull says \"disk quota exceeded\": check the file count",
-      "url": "https://dev.to/vainamoinen/docker-pull-says-disk-quota-exceeded-check-the-file-count-1h29",
-      "source": "Dev.to",
-      "category": "服务器与容器",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797368859,
-      "fetched_at": 1797371648,
-      "summary": "If docker pull or docker run stops with \"disk quota exceeded\" while df still shows free space, check how many files your account may hold be",
-      "title_zh": "docker pull 说“超出磁盘配额”：检查文件计数",
-      "summary_zh": "如果 docker pull 或 docker run 因“超出磁盘配额”而停止，而 df 仍显示可用空间，请检查您的帐户可以保存多少个文件"
     },
     {
       "id": "bc15166a7fe9",
@@ -869,19 +895,6 @@
       "title_zh": "一款免费的、基于网络的蜘蛛侠风格的城市摇摆游戏"
     },
     {
-      "id": "dba46b5d5145",
-      "title": "【雷云】超低价图一乐nat vps服务商，试营业，送10台免费机器",
-      "url": "https://www.nodeseek.com/post-1130768-1",
-      "source": "NodeSeek",
-      "category": "服务器与容器",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797314238,
-      "fetched_at": 1797314538,
-      "summary": "vibe出来的玩的，不指望赚钱，接下来应该会搞搞活动送点免费机器玩玩https://www.thundervps.cloud/超廉价图一乐玩具小鸡便宜到像一杯奶茶，专为实验学习、Linux练手、挂探针与灵车收藏家准备。不保证SLA、不保证数据安全，但站长会尽量保证可用——超廉价产",
-      "summary_zh": "vibe出来的玩的，不指望赚钱，接下来应该会搞搞活动送点免费机器玩玩"
-    },
-    {
       "id": "fef66b750bde",
       "title": "翻了一圈海外免费塔罗站",
       "url": "https://www.v2ex.com/t/1264820",
@@ -961,19 +974,6 @@
       "summary": "The fully local, free and open source alternative to OpenAI Skydive: audio computer use for Mac, Windows and Linux, all on your machine. Tal",
       "title_zh": "EschatiaLabs/localdive：OpenAI Skydive 的完全本地、免费和开源替代方案：适用于 Mac、Windows 和 Linux 的音频计算机，全部在您的计算机上。塔尔",
       "summary_zh": "OpenAI Skydive 的完全本地、免费和开源替代方案：适用于 Mac、Windows 和 Linux 的音频计算机，全部在您的计算机上。塔尔"
-    },
-    {
-      "id": "8e95e79c1834",
-      "title": "bero的套路",
-      "url": "https://www.nodeseek.com/post-1130153-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797296023,
-      "fetched_at": 1797296135,
-      "summary": "先让你打折续费，甚至免费赠送时间。到期时间变长后，再让你花更多的钱付费升级。圣诞再打折续费，元旦再让你付费升级。最终目的是让你升级到最高套餐，续费3-5年，套牢。",
-      "summary_zh": "先让你打折续费，甚至免费赠送时间。到期时间变长后，再让你花更多的钱付费升级。圣诞再打折续费，元旦再让你付费升级。最终目的是让你升级到最高套餐，续费3-5年，套牢。"
     },
     {
       "id": "6135513c868e",
@@ -1430,7 +1430,7 @@
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1797386517,
+      "ts": 1797392452,
       "fetched_at": 1797240702,
       "summary": "Scrape TikTok, YouTube, Reddit for free.",
       "title_zh": "Monid: Free Social API：免费抓取 TikTok、YouTube、Reddit。",
