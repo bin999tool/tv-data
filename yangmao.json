@@ -1,8 +1,35 @@
 {
-  "version": 150,
-  "updatedAt": "2026-12-17T01:52:22+08:00",
-  "fingerprint": "03df1062763a0c4bd71a84a70d6f6ddbcf0661a2b4af216611ff57467e8ba0f4",
+  "version": 151,
+  "updatedAt": "2026-12-17T02:34:42+08:00",
+  "fingerprint": "69c3e5cd903f47d8020bc4c68b4ad48703ecd5cff169caa70e5245919d41626d",
   "items": [
+    {
+      "id": "8c7547284321",
+      "title": "Agent Patch Testing: Property Checks and a Flaky-Test Freeze",
+      "url": "https://dev.to/omarkhalil795/agent-patch-testing-property-checks-and-a-flaky-test-freeze-9ff",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797445814,
+      "fetched_at": 1797446039,
+      "summary": "An agent patch is only as trustworthy as the checks you can rerun without guessing. You review a diff, the new tests pass once, and the next",
+      "summary_zh": "代理补丁的可信度取决于您可以在不猜测的情况下重新运行的检查。您检查差异，新测试通过一次，然后下一个",
+      "title_zh": "代理补丁测试：属性检查和不稳定测试冻结"
+    },
+    {
+      "id": "e1e08a575234",
+      "title": "随便申请的gemini business竟然通过了！",
+      "url": "https://www.nodeseek.com/post-1135258-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797445369,
+      "fetched_at": 1797446039,
+      "summary": "谷歌真是大善人啊免费1个月还可以用gemini和agy就是不知道额度怎么算的查了半天不知道额度是多少",
+      "summary_zh": "谷歌真是大善人啊免费1个月还可以用gemini和agy就是不知道额度怎么算的查了半天不知道额度是多少"
+    },
     {
       "id": "ad7181d59580",
       "title": "Gemini智能体还是很厉害的 🤣",
@@ -316,20 +343,6 @@
       "fetched_at": 1797430767,
       "summary": "",
       "title_zh": "完整：无搜索世界模型的同构意图行动学习"
-    },
-    {
-      "id": "9785944d41b2",
-      "title": "DeepSeek V4.1 Flash vs Claude Opus 5.5: 33x Cheaper, but It Took 2x as Long",
-      "url": "https://dev.to/alanwest/deepseek-v41-flash-vs-claude-opus-55-33x-cheaper-but-it-took-2x-as-long-2693",
-      "source": "Dev.to",
-      "category": "GPU算力",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797429004,
-      "fetched_at": 1797430767,
-      "summary": "DeepSeek V4.1 Flash 1214 costs $0.60 per million output tokens off-peak. Claude Opus 5.5 costs $20. On DeepSeek's own Terminal-Bench 4.1 tab",
-      "summary_zh": "DeepSeek V4.1 Flash 1214 非高峰时段每百万输出代币的成本为 0.60 美元。克劳德 Opus 5.5 售价 20 美元。在 DeepSeek 自己的 Terminal-Bench 4.1 选项卡上",
-      "title_zh": "DeepSeek V4.1 Flash 与 Claude Opus 5.5 对比：便宜 33 倍，但时间却长 2 倍"
     },
     {
       "id": "3bfdb845ad8d",
@@ -756,19 +769,6 @@
       "summary_zh": "JoshWoodward表示连夜修复两个bug，新Gemini智能体此前控制在不到50%的灰度发布，现已开始全速放量，并感谢用户耐心等待。其引用的发布说明称该智能体免费、正陆续在美国、加拿大、澳大利亚和韩国推出，定位为连续的助手式线程，原有聊天仍适合写作、编码和深度工作。全文：h"
     },
     {
-      "id": "b5eda57fd85f",
-      "title": "别再去买成品号了 无限注册谷歌号 免风控 过反重力 完整教程",
-      "url": "https://www.nodeseek.com/post-1133232-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797387786,
-      "fetched_at": 1797387801,
-      "summary": "别再去买成品号了成品号批量注册的号一个有问题会批量拉闸自己0成本免费无限注册谷歌号可过反重力免风控完整教程前置条件:1.干净梯子2.youtube3.谷歌验证器后面要绑定4.google浏览器（不是chrome）！！！干净的梯子才行！！！注册之前先看下ip纯净度自己谷歌搜机房ip",
-      "summary_zh": "别再去买成品号了成品号批量注册的号一个有问题会批量拉闸自己0成本免费无限注册谷歌号可过反重力免风控完整教程前置条件:1.干净梯子2.youtube3.谷歌验证器后面要绑定4.google浏览器（不是chrome）！！！干净的梯子才行！！！注册之前先看下ip纯净度自己谷歌搜机房ip"
-    },
-    {
       "id": "43fb9a956b8e",
       "title": "我给大家做一个免费的托管 3d 模型的工具",
       "url": "https://www.v2ex.com/t/1265063",
@@ -806,7 +806,7 @@
       "ts": 1797384830,
       "fetched_at": 1797384907,
       "summary": "我用来撸aws、需要的自取IspTypeExpireTimeOriginIpDirectIpOutIpCountryRemark22026/12/178:33131.103.121.250:8022:cqazessraq:ouomopumoiomitpbasic-vip.miya",
-      "zh_fail_at": 1797443491
+      "zh_fail_at": 1797446039
     },
     {
       "id": "296affbe1769",
