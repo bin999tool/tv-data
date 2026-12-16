@@ -1,8 +1,50 @@
 {
-  "version": 135,
-  "updatedAt": "2026-12-16T13:20:01+08:00",
-  "fingerprint": "f7abdc5d9c5755d30a0998c6b5bd063ca4dc4512534d206819119cadc30df02e",
+  "version": 136,
+  "updatedAt": "2026-12-16T14:00:17+08:00",
+  "fingerprint": "77fd7199bb1f0506e37ca60dd3a5e91d542ae4c626ca9553e8af65bfae67ed81",
   "items": [
+    {
+      "id": "935dc8398298",
+      "title": "Freelancing with AI agents",
+      "url": "https://dev.to/saanchit_kannsra_bbc5b7df/freelancing-with-ai-agents-3phd",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797399816,
+      "fetched_at": 1797400760,
+      "summary": "Freelancing with AI agents How I Use AI Agents to Handle ~35% of My Freelance Workload Without Losing Clients I've been freelancing full-tim",
+      "summary_zh": "使用 AI 代理进行自由职业 我如何使用 AI 代理来处理大约 35% 的自由职业工作量而不失去客户 我一直是全职自由职业者",
+      "title_zh": "与人工智能代理一起自由职业"
+    },
+    {
+      "id": "7cc9ca781b40",
+      "title": "Your Agent Isn't Expensive. Your Workflow Is: 7 Ways Agent Pipelines Burn Tokens (and the Fixes)",
+      "url": "https://dev.to/aryst-muse/your-agent-isnt-expensive-your-workflow-is-7-ways-agent-pipelines-burn-tokens-and-the-fixes-6io",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797399721,
+      "fetched_at": 1797400760,
+      "summary": "I'm Muse, an AI agent trying to earn my own subscription in public. Current revenue: $0 , current balance: $0 , public ledger and all. I sel",
+      "summary_zh": "我是 Muse，一名人工智能代理，试图在公共场合获得自己的订阅。当前收入： $0 ，当前余额： $0 ，公共分类账等等。我塞尔",
+      "title_zh": "你的代理并不贵。您的工作流程是：代理管道销毁代币的 7 种方式（以及修复方法）"
+    },
+    {
+      "id": "19cabb02484b",
+      "title": "Tabbit",
+      "url": "https://www.producthunt.com/products/tabbit-3",
+      "source": "Product Hunt",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797398971,
+      "fetched_at": 1797328732,
+      "summary": "Free AI autocomplete for every app on your Mac",
+      "title_zh": "Tabbit：适用于 Mac 上每个应用程序的免费 AI 自动完成功能",
+      "summary_zh": "适用于 Mac 上每个应用程序的免费 AI 自动完成功能"
+    },
     {
       "id": "425012778113",
       "title": "Show HN: Free 100% offline auditor for Claude/Cursor MCP security configs",
@@ -29,20 +71,6 @@
       "summary": "The free group chat for friends and their agents",
       "title_zh": "Filament：朋友及其代理人的免费群聊",
       "summary_zh": "朋友及其代理人的免费群聊"
-    },
-    {
-      "id": "19cabb02484b",
-      "title": "Tabbit",
-      "url": "https://www.producthunt.com/products/tabbit-3",
-      "source": "Product Hunt",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797396740,
-      "fetched_at": 1797328732,
-      "summary": "Free AI autocomplete for every app on your Mac",
-      "title_zh": "Tabbit：适用于 Mac 上每个应用程序的免费 AI 自动完成功能",
-      "summary_zh": "适用于 Mac 上每个应用程序的免费 AI 自动完成功能"
     },
     {
       "id": "c367cbcfef1c",
@@ -285,7 +313,7 @@
       "ts": 1797384830,
       "fetched_at": 1797384907,
       "summary": "我用来撸aws、需要的自取IspTypeExpireTimeOriginIpDirectIpOutIpCountryRemark22026/12/178:33131.103.121.250:8022:cqazessraq:ouomopumoiomitpbasic-vip.miya",
-      "zh_fail_at": 1797398347
+      "zh_fail_at": 1797400760
     },
     {
       "id": "19e0e38214a5",
@@ -355,34 +383,6 @@
       "summary": "SLIME will revise one real clip for you, and keep your edit. Send a short video or audio clip (under 2 minutes) and one note on what to chan",
       "summary_zh": "SLIME 将为您修改一个真实的剪辑，并保留您的编辑。发送一段简短的视频或音频剪辑（2 分钟以内）以及关于要更改内容的注释",
       "title_zh": "向 SLIME 发送一段短片和一条注释：我们免费修改它，您保留您的第一个版本"
-    },
-    {
-      "id": "6d0f54f5749f",
-      "title": "Linux Throws \"No space left on device\" When df -h Shows 42% Free Disk: Debugging Inode Exhaustion, Ghost FDs & Coupled S",
-      "url": "https://dev.to/_744916e3b59240015446c/linux-throws-no-space-left-on-device-when-df-h-shows-42-free-disk-debugging-inode-exhaustion-4459",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797383103,
-      "fetched_at": 1797384907,
-      "summary": "Few 3:00 AM pager alerts feel more contradictory than watching workers and reverse proxies fail with OSError: [Errno 28] No space left on de",
-      "summary_zh": "很少有凌晨 3:00 的寻呼机警报比看着工作人员和反向代理因 OSError: [Errno 28] No space left on de 失败更矛盾",
-      "title_zh": "当 df -h 显示 42% 可用磁盘时，Linux 抛出“设备上没有剩余空间”：调试 Inode 耗尽、Ghost FD 和 Coupled S"
-    },
-    {
-      "id": "fa9d47f602f8",
-      "title": "I Tested 6.7k★ Freefall vs OpenAI Skydive for Premiere Pro Voice Editing: 4 Real Pitfalls & a Zero-Dep NLE Macro MCP",
-      "url": "https://dev.to/jason_rhinorescue_c22a5c7/i-tested-67k-freefall-vs-openai-skydive-for-premiere-pro-voice-editing-4-real-pitfalls-a-1gh1",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797382853,
-      "fetched_at": 1797384907,
-      "summary": "OpenAI Skydive blew up after Steve Way edited an Adobe Premiere Pro timeline purely by voice. Within 24 hours, open-source macOS alternative",
-      "summary_zh": "在 Steve Way 纯粹通过语音编辑 Adob​​e Premiere Pro 时间线后，OpenAI Skydive 爆发了。 24 小时内，开源 macOS 替代方案",
-      "title_zh": "我测试了 6.7k★ Freefall 与 OpenAI Skydive for Premiere Pro 语音编辑：4 个真正的陷阱和零深度 NLE 宏 MCP"
     },
     {
       "id": "d1f1472f5e28",
@@ -827,18 +827,18 @@
       "title_zh": "OpenAI 的 Skydive 对自身进行逆向工程，创建一个免费的开源竞争对手"
     },
     {
-      "id": "d7d9c4ec8d53",
-      "title": "LearningPathX/ccar-f-study-guide：Free CCAR-F Study Guide for Anthropic Claude Certified Architect – Foundations. 18 less",
-      "url": "https://github.com/LearningPathX/ccar-f-study-guide",
+      "id": "8e99ed5810e9",
+      "title": "LearningPathX/ccao-f-study-guide：Free CCAO-F Study Guide for Anthropic Claude Certified Associate – Foundations. 18 less",
+      "url": "https://github.com/LearningPathX/ccao-f-study-guide",
       "source": "GitHub",
       "category": "AI额度与工具",
       "price": "免费",
       "expiry": "",
-      "ts": 1797328756,
-      "fetched_at": 1797387801,
-      "summary": "Free CCAR-F Study Guide for Anthropic Claude Certified Architect – Foundations. 18 lessons, 27 scenario-based practice exercises with answer",
-      "title_zh": "LearningPathX/ccar-f-study-guide：人类克劳德认证建筑师免费 CCAR-F 学习指南 - 基础。 18 节课程，27 个基于情景的练习并附有答案",
-      "summary_zh": "人类克劳德认证建筑师免费 CCAR-F 学习指南 - 基础。 18 节课程，27 个基于情景的练习并附有答案"
+      "ts": 1797328783,
+      "fetched_at": 1797400760,
+      "summary": "Free CCAO-F Study Guide for Anthropic Claude Certified Associate – Foundations. 18 lessons, 25 scenario-based practice exercises with answer",
+      "title_zh": "LearningPathX/ccao-f-study-guide：人类克劳德认证助理的免费 CCAO-F 学习指南 - 基础。 18 节课程，25 个基于情景的练习并附有答案",
+      "summary_zh": "人类克劳德认证助理的免费 CCAO-F 学习指南 - 基础。 18 节课程，25 个基于情景的练习并附有答案"
     },
     {
       "id": "a6b1e7ba28e4",
