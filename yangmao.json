@@ -1,8 +1,76 @@
 {
-  "version": 146,
-  "updatedAt": "2026-12-16T23:10:15+08:00",
-  "fingerprint": "beeb3004afb6f7b98f62915f1f165a714cb68abc4ca9e72a51b8a749a4b35ab3",
+  "version": 147,
+  "updatedAt": "2026-12-16T23:51:33+08:00",
+  "fingerprint": "2ec082c5c2aba9dd569d3e5f2e318790831c9851f6cc1d245650f28bd3a1b88b",
   "items": [
+    {
+      "id": "10508529ce83",
+      "title": "这些是不是都可以免费活动 GPT 额度啊？我看好像之前有人发过，没试过",
+      "url": "https://www.nodeseek.com/post-1135067-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797436111,
+      "fetched_at": 1797436213,
+      "summary": "我看好像之前有人发过，没试过",
+      "summary_zh": "我看好像之前有人发过，没试过"
+    },
+    {
+      "id": "a637b518814c",
+      "title": "DeepSeek V4.1 Flash 1214: China's Open AI Now Uses Your Computer — and the Weights Are Free",
+      "url": "https://dev.to/haroonch_rashid_72f1d7e31/deepseek-v41-flash-1214-chinas-open-ai-now-uses-your-computer-and-the-weights-are-free-114",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797435555,
+      "fetched_at": 1797436213,
+      "summary": "China's DeepSeek has quietly upgraded the model behind its deepseek-flash API — and the upgrade is a big one. DeepSeek V4.1 Flash 1214, rele",
+      "summary_zh": "中国的 DeepSeek 已经悄然升级了其 deepseek-flash API 背后的模型，而且这次升级是一次重大升级。 DeepSeek V4.1 Flash 1214, rele",
+      "title_zh": "DeepSeek V4.1 Flash 1214：中国的开放人工智能现在使用你的电脑——而且权重是免费的"
+    },
+    {
+      "id": "ac7dd52e6a6c",
+      "title": "Tapping CNC Step Pulses at 10 KHz for Macro-Free Plasma Height Control",
+      "url": "https://rotarycam.app/blog/active-corner-and-small-hole-tracking-in-hardware-thc/",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797435294,
+      "fetched_at": 1797436213,
+      "summary": "",
+      "title_zh": "攻丝 10 KHz 的 CNC 步进脉冲以实现无宏等离子高度控制"
+    },
+    {
+      "id": "fdbe0307f412",
+      "title": "Inside the AWS AIP-C01 Exam Blueprint: 5 Domains, 5 Enterprise Architectures & Free 2h48m Masterclass",
+      "url": "https://dev.to/certpathways/inside-the-aws-aip-c01-exam-blueprint-5-domains-5-enterprise-architectures-free-2h48m-4n4p",
+      "source": "Dev.to",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797435191,
+      "fetched_at": 1797436213,
+      "summary": "Why we built a zero-fluff, 100% free 2-hour-48-minute AWS Bedrock & GenAI engineering masterclass with 65 timed Pro scenarios and 6 zero-API",
+      "summary_zh": "为什么我们构建了一个零废话、100% 免费的 2 小时 48 分钟 AWS Bedrock 和 GenAI 工程大师班，其中包含 65 个定时 Pro 场景和 6 个零 API",
+      "title_zh": "AWS AIP-C01 考试蓝图内部：5 个领域、5 个企业架构和免费 2 小时 48 分钟大师班"
+    },
+    {
+      "id": "6581d3676ba1",
+      "title": "Freesolo Gym",
+      "url": "https://www.producthunt.com/products/freesolo-gym",
+      "source": "Product Hunt",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797435094,
+      "fetched_at": 1797410855,
+      "summary": "Turn your AI product into a model you own",
+      "title_zh": "Freesolo Gym：将您的人工智能产品变成您拥有的模型",
+      "summary_zh": "将您的人工智能产品变成您拥有的模型"
+    },
     {
       "id": "14742ca9b9ba",
       "title": "AutoClip: 20-minute video in, 7 vertical clips out, no API key",
@@ -14,8 +82,8 @@
       "ts": 1797433429,
       "fetched_at": 1797433749,
       "summary": "AutoClip is free and open source (MIT). It transcribes a video, scores the strongest moments, cuts the clips, reframes them to vertical and",
-      "summary_zh": "AutoClip 是免费且开源的 (MIT)。它转录视频，记录最精彩的时刻，剪切剪辑，将它们重新构架为垂直和",
-      "title_zh": "AutoClip：20 分钟视频输入，7 个垂直剪辑输出，无 API 密钥"
+      "title_zh": "AutoClip：20 分钟视频输入，7 个垂直剪辑输出，无 API 密钥",
+      "summary_zh": "AutoClip 是免费且开源的 (MIT)。它转录视频，记录最精彩的时刻，剪切剪辑，将它们重新构架为垂直和"
     },
     {
       "id": "acc5cdf24f02",
@@ -28,22 +96,8 @@
       "ts": 1797433147,
       "fetched_at": 1797433749,
       "summary": "South Korea launched free AI agents for its citizens on 15 December, and the two numbers attached to the launch do not agree. Both of them a",
-      "summary_zh": "韩国于 12 月 15 日向其公民推出了免费人工智能代理，但发布时附带的两个数字并不相符。他们俩都是",
-      "title_zh": "韩国给了每个人一个人工智能代理。数字不一致。"
-    },
-    {
-      "id": "6581d3676ba1",
-      "title": "Freesolo Gym",
-      "url": "https://www.producthunt.com/products/freesolo-gym",
-      "source": "Product Hunt",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797432603,
-      "fetched_at": 1797410855,
-      "summary": "Turn your AI product into a model you own",
-      "title_zh": "Freesolo Gym：将您的人工智能产品变成您拥有的模型",
-      "summary_zh": "将您的人工智能产品变成您拥有的模型"
+      "title_zh": "韩国给了每个人一个人工智能代理。数字不一致。",
+      "summary_zh": "韩国于 12 月 15 日向其公民推出了免费人工智能代理，但发布时附带的两个数字并不相符。他们俩都是"
     },
     {
       "id": "2d4fef8ba98a",
@@ -56,8 +110,8 @@
       "ts": 1797432123,
       "fetched_at": 1797433749,
       "summary": "If you build anything that reads EU bank data, your 2024-2026 timeline probably looks the same: you started on Nordigen, GoCardless bought i",
-      "summary_zh": "如果你构建任何可以读取欧盟银行数据的东西，你的 2024-2026 年时间表可能看起来是一样的：你从 Nordigen 开始，GoCardless 买了 i",
-      "title_zh": "启用银行受限模式与无证书 API：什么对业余爱好和独立项目实际有效（2026）"
+      "title_zh": "启用银行受限模式与无证书 API：什么对业余爱好和独立项目实际有效（2026）",
+      "summary_zh": "如果你构建任何可以读取欧盟银行数据的东西，你的 2024-2026 年时间表可能看起来是一样的：你从 Nordigen 开始，GoCardless 买了 i"
     },
     {
       "id": "dab6e964b843",
@@ -386,20 +440,6 @@
       "title_zh": "免费 llms.txt 和 GEO 就绪检查器 + Next.js 16 实施指南"
     },
     {
-      "id": "558c60e61748",
-      "title": "Gorgias AI Alternative for Multi-Store Shopify Brands",
-      "url": "https://dev.to/yzh317179958/gorgias-ai-alternative-for-multi-store-shopify-brands-1ogf",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797415134,
-      "fetched_at": 1797416991,
-      "summary": "Short answer: Multi-store Shopify brands replace Gorgias when ticket-tier overages, $0.90–$1.00 AI Agent fees, and fragmented regional store",
-      "summary_zh": "简短回答：当门票等级超额、0.90-1.00 美元的 AI 代理费以及分散的区域商店时，多商店 Shopify 品牌会取代 Gorgias",
-      "title_zh": "Gorgias 多商店 Shopify 品牌的 AI 替代方案"
-    },
-    {
       "id": "7e64532965f4",
       "title": "又做了两个交易游戏：市场迷宫、百万挑战（完全免费）",
       "url": "https://www.v2ex.com/t/1265244",
@@ -411,20 +451,6 @@
       "fetched_at": 1797413906,
       "summary": "市场迷宫：https://maze.broyustudio.com/ 百万挑战：https://million.broyustudio.com/ 如果不清楚期权概念，可以先去期权决策学院学习一下：https://play-options.broyustudio.com/",
       "summary_zh": "市场迷宫： 百万挑战： 如果不清楚期权概念，可以先去期权决策学院学习一下："
-    },
-    {
-      "id": "08a6f11ffb45",
-      "title": "Is this model ready for your coding agent? Qwen 3.8 27B is free on Voight during launch",
-      "url": "https://dev.to/seenfinity/is-this-model-ready-for-your-coding-agent-qwen-38-27b-is-free-on-voight-during-launch-2mbl",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797413115,
-      "fetched_at": 1797413906,
-      "summary": "You wire a new model into your coding agent. It answers questions well. Then, an hour into a session, it writes files with broken arguments,",
-      "summary_zh": "您将一个新模型连接到编码代理中。它很好地回答了问题。然后，在会话进行一小时后，它会写入带有损坏参数的文件，",
-      "title_zh": "该模型是否已准备好供您的编码代理使用？ Qwen 3.8 27B 在发布期间在 Voight 上免费"
     },
     {
       "id": "ec6fbeeab90c",
@@ -728,7 +754,7 @@
       "ts": 1797384830,
       "fetched_at": 1797384907,
       "summary": "我用来撸aws、需要的自取IspTypeExpireTimeOriginIpDirectIpOutIpCountryRemark22026/12/178:33131.103.121.250:8022:cqazessraq:ouomopumoiomitpbasic-vip.miya",
-      "zh_fail_at": 1797433749
+      "zh_fail_at": 1797436213
     },
     {
       "id": "22546e502dee",
@@ -742,19 +768,6 @@
       "fetched_at": 1797384907,
       "summary": "收费不要太贵的那种有吗解锁奈飞迪斯尼AI的那种拯救下垃圾ip",
       "summary_zh": "收费不要太贵的那种有吗解锁奈飞迪斯尼AI的那种拯救下垃圾ip"
-    },
-    {
-      "id": "d1f1472f5e28",
-      "title": "有什么可以替代 Cloudflare R2 的方案",
-      "url": "https://www.nodeseek.com/post-1132934-1",
-      "source": "NodeSeek",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797379864,
-      "fetched_at": 1797380395,
-      "summary": "目前CloudflareR2免费额度为‌10GB存储+每月100万次写入+1000万次读取，出站流量完全免费‌。有没有相同类似的免费10G-30/50G每月写入/读取有一定限制额度，出站流量不用完全免费有个50-100G或者可以付费（较低）价格的。主要域名不用必须托管在某地方的。",
-      "summary_zh": "目前CloudflareR2免费额度为‌10GB存储+每月100万次写入+1000万次读取，出站流量完全免费‌。有没有相同类似的免费10G-30/50G每月写入/读取有一定限制额度，出站流量不用完全免费有个50-100G或者可以付费（较低）价格的。主要域名不用必须托管在某地方的。"
     },
     {
       "id": "296affbe1769",
@@ -850,19 +863,6 @@
       "fetched_at": 1797371648,
       "summary": "",
       "title_zh": "韩国推出免费的原生人工智能聊天机器人"
-    },
-    {
-      "id": "d8583ce4a8d7",
-      "title": "Show HN: Hubnx Video – Free, open-source editor for talking videos with local AI",
-      "url": "https://github.com/hubnx/video",
-      "source": "Hacker News",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797363690,
-      "fetched_at": 1797367631,
-      "summary": "",
-      "title_zh": "Show HN：Hubnx Video – 免费的开源编辑器，用于使用本地 AI 进行对话视频"
     },
     {
       "id": "1be1a150ed3d",
