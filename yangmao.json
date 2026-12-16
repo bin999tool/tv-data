@@ -1,8 +1,89 @@
 {
-  "version": 133,
-  "updatedAt": "2026-12-16T11:50:44+08:00",
-  "fingerprint": "cb1f8466456f89eab5dc52d194fab4a852fb4da83bbd51a61f439f95a8eed737",
+  "version": 134,
+  "updatedAt": "2026-12-16T12:31:54+08:00",
+  "fingerprint": "2482ce1580c9ce66f01a213be6965e300ea09322cbcebb63b4c62f6352da6f3f",
   "items": [
+    {
+      "id": "e33e828d09a8",
+      "title": "muse大家都是怎么用的",
+      "url": "https://www.nodeseek.com/post-1133556-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797395132,
+      "fetched_at": 1797395417,
+      "summary": "挺好奇大家muse都是怎么用的？我免费额度都用不完，好奇大家都是用muse干什么",
+      "summary_zh": "挺好奇大家muse都是怎么用的？我免费额度都用不完，好奇大家都是用muse干什么"
+    },
+    {
+      "id": "9b54f32e642c",
+      "title": "4 Real Security Footguns in Production MCP Configs (and a Free Zero-Dependency Offline Auditor)",
+      "url": "https://dev.to/tranhoangtuit/4-real-security-footguns-in-production-mcp-configs-and-a-free-zero-dependency-offline-auditor-1bm0",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797394985,
+      "fetched_at": 1797395417,
+      "summary": "Model Context Protocol (MCP) makes it dead simple to wire Claude Desktop, Claude Code, Cursor, or Windsurf into databases, filesystems, and",
+      "summary_zh": "模型上下文协议 (MCP) 使将 Claude Desktop、Claude Code、Cursor 或 Windsurf 连接到数据库、文件系统和",
+      "title_zh": "生产 MCP 配置中的 4 个真正的安全枪（以及免费的零依赖离线审核器）"
+    },
+    {
+      "id": "28444262db43",
+      "title": "\"Think step by step\" can make your LLM worse: use chain-of-thought selectively (Wednesday AI Opinion)",
+      "url": "https://dev.to/m_t_ramkrushna/think-step-by-step-can-make-your-llm-worse-use-chain-of-thought-selectively-wednesday-ai-3f43",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797394918,
+      "fetched_at": 1797395417,
+      "summary": "Wednesday AI Opinion. Here is my hot take: \"think step by step\" is not a free accuracy boost. Chain-of-thought (CoT) is a great tool for mat",
+      "summary_zh": "周三人工智能观点。这是我的热门观点：“一步一步思考”并不是免费的准确性提升。思想链 (CoT) 是一个很好的工具",
+      "title_zh": "“一步一步思考”会让你的法学硕士变得更糟：有选择地使用思维链（周三人工智能观点）"
+    },
+    {
+      "id": "ee35c82dcf1c",
+      "title": "做了个聚合免费每日网页解谜游戏的导航站 Puzzlday，不用登录，每天 10 分钟摸鱼刚刚好",
+      "url": "https://www.v2ex.com/t/1265128",
+      "source": "V2EX",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797394871,
+      "fetched_at": 1797395417,
+      "summary": "平时上班摸鱼或者早上喝咖啡的时候，习惯刷几局 Wordle 、Connections 这类「每天一题」的浏览器小游戏。但最近发现这类游戏越来越多，除了经典的猜词，还冒出来不少挺有意思的新玩法，比如比谁答案冷门的 Krillion 、3x3 开放网格 Anything Grid 、",
+      "summary_zh": "平时上班摸鱼或者早上喝咖啡的时候，习惯刷几局 Wordle 、Connections 这类「每天一题」的浏览器小游戏。但最近发现这类游戏越来越多，除了经典的猜词，还冒出来不少挺有意思的新玩法，比如比谁答案冷门的 Krillion 、3x3 开放网格 Anything Grid 、"
+    },
+    {
+      "id": "7cdf1986267b",
+      "title": "Self-Hosted vs Free Hosted Tunnel: Do You Need a VPS?",
+      "url": "https://dev.to/hoangtuvungcao/self-hosted-vs-free-hosted-tunnel-do-you-need-a-vps-3efh",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797394586,
+      "fetched_at": 1797395417,
+      "summary": "A self-hosted tunnel means you rent a VPS with a public IP (cheapest usable ones start around $4–5 a month), install something like frp or P",
+      "summary_zh": "自托管隧道意味着您租用具有公共 IP 的 VPS（最便宜的可用价格约为每月 4-5 美元），安装诸如 frp 或 P 之类的东西",
+      "title_zh": "自托管与免费托管隧道：您需要 VPS 吗？"
+    },
+    {
+      "id": "11d3a9935fc0",
+      "title": "写了个多机 AI 共享项目记忆的 MCP 服务，改完代码终于不用到处手动补课了",
+      "url": "https://www.v2ex.com/t/1265115",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797393034,
+      "fetched_at": 1797395417,
+      "summary": "最近自己在折腾多台机器配 AI 干活：主力机平时用 Antigravity 和 Cursor 写代码，家里另一台常开的小主机挂着个 24 小时 AI 客服（Hermes Agent）帮着答疑。 用了一阵最烦的不是写代码本身，是两边信息对不上。比如白天刚把免费版限额改了、顺手加了个",
+      "summary_zh": "最近自己在折腾多台机器配 AI 干活：主力机平时用 Antigravity 和 Cursor 写代码，家里另一台常开的小主机挂着个 24 小时 AI 客服（Hermes Agent）帮着答疑。 用了一阵最烦的不是写代码本身，是两边信息对不上。比如白天刚把免费版限额改了、顺手加了个"
+    },
     {
       "id": "94e10c5288f1",
       "title": "现在claude封号变严了吗，家宽vps第一次申请免费号，就直接跳portal kyc",
@@ -40,8 +121,8 @@
       "ts": 1797392364,
       "fetched_at": 1797392983,
       "summary": "You’ve got a couple of free evenings a week, no budget for a bootcamp, and no idea whether you’d even enjoy writing code. Where do you start",
-      "summary_zh": "你每周有几个晚上的空闲时间，没有训练营的预算，甚至不知道你是否喜欢编写代码。你从哪里开始",
-      "title_zh": "通过 freeCodeCamp 免费学习编码，包含证书"
+      "title_zh": "通过 freeCodeCamp 免费学习编码，包含证书",
+      "summary_zh": "你每周有几个晚上的空闲时间，没有训练营的预算，甚至不知道你是否喜欢编写代码。你从哪里开始"
     },
     {
       "id": "1f74333ed4e0",
@@ -54,8 +135,8 @@
       "ts": 1797391927,
       "fetched_at": 1797392983,
       "summary": "Most tutorials for building with large language models pull developers in two unhelpful directions: long math lectures that stop before you",
-      "summary_zh": "大多数使用大型语言模型进行构建的教程都会将开发人员拉向两个无益的方向：在您面前停止的冗长数学讲座",
-      "title_zh": "免费人工智能工程师课程（2026）：从法学硕士到 RAG 和 MCP 的 64 节两分钟课程"
+      "title_zh": "免费人工智能工程师课程（2026）：从法学硕士到 RAG 和 MCP 的 64 节两分钟课程",
+      "summary_zh": "大多数使用大型语言模型进行构建的教程都会将开发人员拉向两个无益的方向：在您面前停止的冗长数学讲座"
     },
     {
       "id": "63c64efaba30",
@@ -164,7 +245,7 @@
       "ts": 1797384830,
       "fetched_at": 1797384907,
       "summary": "我用来撸aws、需要的自取IspTypeExpireTimeOriginIpDirectIpOutIpCountryRemark22026/12/178:33131.103.121.250:8022:cqazessraq:ouomopumoiomitpbasic-vip.miya",
-      "zh_fail_at": 1797392983
+      "zh_fail_at": 1797395417
     },
     {
       "id": "19e0e38214a5",
@@ -278,20 +359,6 @@
       "summary_zh": "朋友及其代理人的免费群聊"
     },
     {
-      "id": "53ab84c11ec4",
-      "title": "LangGraph & PydanticAI Multi-Agent Loops at 1,500 tok/s with $0.06/1M Prefix Caching",
-      "url": "https://dev.to/luka_3f773b010e03a19a242a/langgraph-pydanticai-multi-agent-loops-at-1500-toks-with-0061m-prefix-caching-4694",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797381223,
-      "fetched_at": 1797384907,
-      "summary": "When a LangGraph StateGraph or PydanticAI multi-agent workflow loops through 8–15 tool calls per user request, two things blow up fast: cumu",
-      "summary_zh": "当 LangGraph StateGraph 或 PydanticAI 多代理工作流程针对每个用户请求循环执行 8-15 个工具调用时，有两件事会快速爆发： cumu",
-      "title_zh": "LangGraph 和 PydanticAI 多代理循环速度为 1,500 tok/s，前缀缓存为 0.06 美元/100 万美元"
-    },
-    {
       "id": "d1f1472f5e28",
       "title": "有什么可以替代 Cloudflare R2 的方案",
       "url": "https://www.nodeseek.com/post-1132934-1",
@@ -316,34 +383,6 @@
       "fetched_at": 1797380395,
       "summary": "muse给我申请的GCP的vps实现了永久性免费，网上博主搭建时只说免费白嫖，并没有说免费多久，都哪些免费，为了流量真的是无所不用其极，忽悠粉丝，其实ipv4是单独收费的，每月大概3.6刀，muse规避了收费项真正实现的永久免费",
       "summary_zh": "muse给我申请的GCP的vps实现了永久性免费，网上博主搭建时只说免费白嫖，并没有说免费多久，都哪些免费，为了流量真的是无所不用其极，忽悠粉丝，其实ipv4是单独收费的，每月大概3.6刀，muse规避了收费项真正实现的永久免费"
-    },
-    {
-      "id": "e8b52d4de5db",
-      "title": "Driving a whole PC workload with a 763B MoE on a $0.15 call — how I filmed it",
-      "url": "https://dev.to/imapphelp/driving-a-whole-pc-workload-with-a-763b-moe-on-a-015-call-how-i-filmed-it-mk2",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797379359,
-      "fetched_at": 1797380395,
-      "summary": "DeepSeek V4.1 763B is the kind of model everyone assumes needs a cluster, so when I saw the Flash flavor being priced like a small-toy endpo",
-      "title_zh": "在 0.15 美元的通话中使用 763B MoE 驱动整个 PC 工作负载 — 我是如何拍摄的",
-      "summary_zh": "DeepSeek V4.1 763B 是那种每个人都认为需要集群的型号，所以当我看到 Flash 版本的定价就像一个小玩具终端机时"
-    },
-    {
-      "id": "ef31bf7553f4",
-      "title": "Open 2026 JSON Dataset: Southeast Asia Visa-Free Days, Extensions & Overstay Fines",
-      "url": "https://dev.to/__9ca22bc8f/open-2026-json-dataset-southeast-asia-visa-free-days-extensions-overstay-fines-31d8",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797379028,
-      "fetched_at": 1797380395,
-      "summary": "Keeping track of entry stamps, extension deadlines, and overstay penalties across Southeast Asia gets messy fast—especially when rules shift",
-      "summary_zh": "跟踪整个东南亚的入境印章、延期期限和逾期居留处罚很快就会变得混乱，尤其是当规则发生变化时",
-      "title_zh": "打开 2026 JSON 数据集：东南亚免签天数、延期和逾期居留罚款"
     },
     {
       "id": "296affbe1769",
@@ -828,19 +867,6 @@
       "summary_zh": "前情回顾：第1个月（开箱贴）：0.1元上车，初探配置和NQ/TQ，打算拿来反代面板。第2个月（第二月分享）：年底太忙吃灰，结果赶上严打全军覆没，唯独它稳得过分，临时顶上当了救命跳板机。说实话第三个月也还是没顾上迁重服务上去😂，不过截至今天已经零重启连续开机58天11小时了。前两篇"
     },
     {
-      "id": "b0e7bf875574",
-      "title": "【VT Intelligence】VTI Astra 6.3 模型上新，默认 1M 上下文无阶梯价 + 免费 Fast 模式，限时1折(0.1x)狠狠蹬！",
-      "url": "https://www.nodeseek.com/post-1131118-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797321027,
-      "fetched_at": 1797321520,
-      "summary": "1M上下文是标配，Fast默认开启，两项都不加价。VTIAstra6.3默认提供100万Token的上下文窗口。无论是1万Token的对话，还是50万Token的长文档，都按实际用量计费，Token单价不随上下文长度分档上调。Fast模式沿用普通模式的单价，不另收加速费。活动期间",
-      "summary_zh": "1M上下文是标配，Fast默认开启，两项都不加价。VTIAstra6.3默认提供100万Token的上下文窗口。无论是1万Token的对话，还是50万Token的长文档，都按实际用量计费，Token单价不随上下文长度分档上调。Fast模式沿用普通模式的单价，不另收加速费。活动期间"
-    },
-    {
       "id": "6162bc358df7",
       "title": "kendrekaran/freefall：Open-source real-time Mac control by voice or text. Works with Claude Code, DeepSeek, Kimi, OpenRou",
       "url": "https://github.com/kendrekaran/freefall",
@@ -1057,32 +1083,6 @@
       "summary": "Hi LET, I'm Levente, co-managing director of SystemLock Kft., a small Hungarian hosting company. We built SysLock Agent to look after our ow",
       "title_zh": "SysLock Agent – AI 辅助 Linux 服务器监控 – 免费计划（0 美元/月，5 台服务器） – 公开测试版",
       "summary_zh": "大家好，LET，我是 Levente，是一家匈牙利小型托管公司 SystemLock Kft. 的联席董事总经理。我们构建了 SysLock 代理来管理我们的流程"
-    },
-    {
-      "id": "f04101978a6b",
-      "title": "做了个免费的预测小孩长相的网站",
-      "url": "https://www.v2ex.com/t/1264678",
-      "source": "V2EX",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797257318,
-      "fetched_at": 1797261681,
-      "summary": "无聊做了个好玩的 上传父母的照片，预测你孩子会长什么样 https://babygenerator.dev/",
-      "summary_zh": "无聊做了个好玩的 上传父母的照片，预测你孩子会长什么样"
-    },
-    {
-      "id": "263510a9a386",
-      "title": "一句话，让你的 Agent 直接调用 Nano Banana 3 生图！",
-      "url": "https://www.v2ex.com/t/1264677",
-      "source": "V2EX",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797256521,
-      "fetched_at": 1797261681,
-      "summary": "只需一段提示词，让你的 Agent 直接调用 Nano Banana 3，也拥有生图能力🥳 我的是 PRO 账号，免费的不太清楚。 我已经在 Antigravity, Codex 和 Hermes 上都安装好了。 你只要跟他说：“帮我安装一下 github 上的 gflow-cl",
-      "summary_zh": "只需一段提示词，让你的 Agent 直接调用 Nano Banana 3，也拥有生图能力🥳 我的是 PRO 账号，免费的不太清楚。 我已经在 Antigravity, Codex 和 Hermes 上都安装好了。 你只要跟他说：“帮我安装一下 github 上的 gflow-cl"
     },
     {
       "id": "45a514013698",
