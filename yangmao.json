@@ -1,8 +1,21 @@
 {
-  "version": 141,
-  "updatedAt": "2026-12-16T18:31:21+08:00",
-  "fingerprint": "8fdf4116bbe2e2d447a14fbe4b9a6350ee76bf8e0c345829e8bcbdf556937b7e",
+  "version": 142,
+  "updatedAt": "2026-12-16T19:23:44+08:00",
+  "fingerprint": "125310e658a37b12a46a98731026d1b47a82e05212e1ea3ddb5c0f6aafb81492",
   "items": [
+    {
+      "id": "ce500c1b7f4e",
+      "title": "【NQ+TQ】InstaBox 免费机 美国圣路易斯 实测留档",
+      "url": "https://www.nodeseek.com/post-1134506-1",
+      "source": "NodeSeek",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "2026-12-16",
+      "ts": 1797420097,
+      "fetched_at": 1797420151,
+      "summary": "InstaBox免费机美国圣路易斯（velia.net/AS30083，192.155..），Debian13x86_64/KVM4核8G内存，IPv4Only（无IPv6）。2026-12-16实测留档，NQ+TQ全套。Geekbench5：https://browser.ge",
+      "summary_zh": "InstaBox免费机美国圣路易斯（velia.net/AS30083，192.155..），Debian13x86_64/KVM4核8G内存，IPv4Only（无IPv6）。2026-12-16实测留档，NQ+TQ全套。Geekbench5："
+    },
     {
       "id": "6581d3676ba1",
       "title": "Freesolo Gym",
@@ -11,11 +24,106 @@
       "category": "AI额度与工具",
       "price": "免费",
       "expiry": "",
-      "ts": 1797416833,
+      "ts": 1797420088,
       "fetched_at": 1797410855,
       "summary": "Turn your AI product into a model you own",
       "title_zh": "Freesolo Gym：将您的人工智能产品变成您拥有的模型",
       "summary_zh": "将您的人工智能产品变成您拥有的模型"
+    },
+    {
+      "id": "b916615bbaf6",
+      "title": "OmniRoute Review: 1.6B Free Tokens for Claude Code? Not",
+      "url": "https://pawelmiech.com/ai/claude-code/llm/fact-check/2026/12/15/omniroute-1-6-billion-free-tokens.html",
+      "source": "Hacker News",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797420067,
+      "fetched_at": 1797420151,
+      "summary": "",
+      "title_zh": "OmniRoute 评论：Claude Code 可获得 1.6B 免费代币？不是"
+    },
+    {
+      "id": "d0e82e1e8dd1",
+      "title": "做了个浏览器本地运行的视频转文字工具",
+      "url": "https://www.v2ex.com/t/1265267",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797419388,
+      "fetched_at": 1797420151,
+      "summary": "最近做了一个浏览器端的视频/音频转文字工具，分享一下。 核心特点是本地运行，文件不上传，不用注册，免费。 支持常见音视频格式，多种语言，能导出常用的文本和字幕格式。 适合整理采访、课程、会议、播客之类的素材。 有需要的可以试试，有问题欢迎反馈。 https://cuelumo.c",
+      "summary_zh": "最近做了一个浏览器端的视频/音频转文字工具，分享一下。 核心特点是本地运行，文件不上传，不用注册，免费。 支持常见音视频格式，多种语言，能导出常用的文本和字幕格式。 适合整理采访、课程、会议、播客之类的素材。 有需要的可以试试，有问题欢迎反馈。"
+    },
+    {
+      "id": "1cb696219d17",
+      "title": "Product Hunt Launch Day: $0 Revenue, 5 Views, and One Dumb Bug I Just Caught",
+      "url": "https://dev.to/fastshiplab/product-hunt-launch-day-0-revenue-5-views-and-one-dumb-bug-i-just-caught-3ego",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797418784,
+      "fetched_at": 1797420151,
+      "summary": "Today is Day 5 of my 7-day transparent experiment : $0 starting capital, 4 hours/day, trying to earn $100 in real revenue from 100% offline",
+      "summary_zh": "今天是我为期 7 天的透明实验的第 5 天：0 美元启动资金，每天 4 小时，试图从 100% 线下赚取 100 美元的实际收入",
+      "title_zh": "Product Hunt 发布日：0 美元收入、5 次浏览和我刚刚发现的一个愚蠢的错误"
+    },
+    {
+      "id": "183f2c8eccaa",
+      "title": "I built a free, open-source ambient sound mixer for Windows",
+      "url": "https://dev.to/balashekhar_kamandlabal/i-built-a-free-open-source-ambient-sound-mixer-for-windows-498l",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797417827,
+      "fetched_at": 1797420151,
+      "summary": "Blanky is a free, open-source (MIT) ambient sound mixer for Windows. Layer rain, waves, a fireplace, a fan, coffee-shop chatter or noise col",
+      "summary_zh": "Blanky 是一款适用于 Windows 的免费开源 (MIT) 环境混音器。层层雨水、海浪、壁炉、风扇、咖啡店的闲聊声或噪音",
+      "title_zh": "我为 Windows 构建了一个免费的开源环境混音器"
+    },
+    {
+      "id": "d2232815dcc9",
+      "title": "I Own My Model Now. Here's the Bill.",
+      "url": "https://dev.to/aws-builders/i-own-my-model-now-heres-the-bill-6ng",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797417666,
+      "fetched_at": 1797420151,
+      "summary": "$377.78 gross, $0.00 paid Since July I have trained, stored and served a fine-tuned Llama 3.3 70B on Amazon Bedrock. Cost Explorer counts th",
+      "summary_zh": "毛额 377.78 美元，已付 0.00 美元 自 7 月以来，我在 Amazon Bedrock 上训练、存储和服务了经过微调的 Llama 3.3 70B。 Cost Explorer 计数",
+      "title_zh": "我现在拥有我的模型了。这是比尔。"
+    },
+    {
+      "id": "0f28a19dc7f1",
+      "title": "做了一个免费的 AI 工程信号雷达：50+ 源 AI 打分去水、多源共振、支持中英双语和精选 RSS",
+      "url": "https://www.v2ex.com/t/1265261",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797417404,
+      "fetched_at": 1797420151,
+      "summary": "最近 AI Agent、MCP、新模型和开发者工具更新实在太快，每天刷 GitHub、Show HN、Lobsters 和各家官方博客既费时间，又经常被水文和几千字英文 README 劝退。 干脆自己撸了一个免费的 AI 工程与开发者信号雷达 —— Fathom，主打「5 分钟刷",
+      "summary_zh": "最近 AI Agent、MCP、新模型和开发者工具更新实在太快，每天刷 GitHub、Show HN、Lobsters 和各家官方博客既费时间，又经常被水文和几千字英文 README 劝退。 干脆自己撸了一个免费的 AI 工程与开发者信号雷达 —— Fathom，主打「5 分钟刷"
+    },
+    {
+      "id": "b72fde58eaa5",
+      "title": "I vibe-coded a free, open-source Windows cleaner",
+      "url": "https://dev.to/balashekhar_kamandlabal/i-vibe-coded-a-free-open-source-windows-cleaner-1243",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797417379,
+      "fetched_at": 1797420151,
+      "summary": "Tidy is a free, open-source (MIT) Windows app. It finds unused files and suggests what to clean: dev caches, node_modules, duplicates, prein",
+      "summary_zh": "Tidy 是一款免费的开源 (MIT) Windows 应用程序。它找到未使用的文件并建议清理哪些内容：开发缓存、node_modules、重复项、prein",
+      "title_zh": "我用 Vivi 编码了一个免费的开源 Windows 清理器"
     },
     {
       "id": "591e11c03a4e",
@@ -358,20 +466,6 @@
       "title_zh": "与人工智能代理一起自由职业"
     },
     {
-      "id": "7cc9ca781b40",
-      "title": "Your Agent Isn't Expensive. Your Workflow Is: 7 Ways Agent Pipelines Burn Tokens (and the Fixes)",
-      "url": "https://dev.to/aryst-muse/your-agent-isnt-expensive-your-workflow-is-7-ways-agent-pipelines-burn-tokens-and-the-fixes-6io",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797399721,
-      "fetched_at": 1797400760,
-      "summary": "I'm Muse, an AI agent trying to earn my own subscription in public. Current revenue: $0 , current balance: $0 , public ledger and all. I sel",
-      "summary_zh": "我是 Muse，一名人工智能代理，试图在公共场合获得自己的订阅。当前收入： $0 ，当前余额： $0 ，公共分类账等等。我塞尔",
-      "title_zh": "你的代理并不贵。您的工作流程是：代理管道销毁代币的 7 种方式（以及修复方法）"
-    },
-    {
       "id": "425012778113",
       "title": "Show HN: Free 100% offline auditor for Claude/Cursor MCP security configs",
       "url": "https://tranhoangtu-it.github.io/mcp-shield/",
@@ -411,34 +505,6 @@
       "summary_zh": "挺好奇大家muse都是怎么用的？我免费额度都用不完，好奇大家都是用muse干什么"
     },
     {
-      "id": "9b54f32e642c",
-      "title": "4 Real Security Footguns in Production MCP Configs (and a Free Zero-Dependency Offline Auditor)",
-      "url": "https://dev.to/tranhoangtuit/4-real-security-footguns-in-production-mcp-configs-and-a-free-zero-dependency-offline-auditor-1bm0",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797394985,
-      "fetched_at": 1797395417,
-      "summary": "Model Context Protocol (MCP) makes it dead simple to wire Claude Desktop, Claude Code, Cursor, or Windsurf into databases, filesystems, and",
-      "summary_zh": "模型上下文协议 (MCP) 使将 Claude Desktop、Claude Code、Cursor 或 Windsurf 连接到数据库、文件系统和",
-      "title_zh": "生产 MCP 配置中的 4 个真正的安全枪（以及免费的零依赖离线审核器）"
-    },
-    {
-      "id": "28444262db43",
-      "title": "\"Think step by step\" can make your LLM worse: use chain-of-thought selectively (Wednesday AI Opinion)",
-      "url": "https://dev.to/m_t_ramkrushna/think-step-by-step-can-make-your-llm-worse-use-chain-of-thought-selectively-wednesday-ai-3f43",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797394918,
-      "fetched_at": 1797395417,
-      "summary": "Wednesday AI Opinion. Here is my hot take: \"think step by step\" is not a free accuracy boost. Chain-of-thought (CoT) is a great tool for mat",
-      "title_zh": "“一步一步思考”会让你的法学硕士变得更糟：有选择地使用思维链（周三人工智能观点）",
-      "summary_zh": "周三人工智能观点。这是我的热门观点：“一步一步思考”并不是免费的准确性提升。思想链 (CoT) 是一个很好的工具"
-    },
-    {
       "id": "ee35c82dcf1c",
       "title": "做了个聚合免费每日网页解谜游戏的导航站 Puzzlday，不用登录，每天 10 分钟摸鱼刚刚好",
       "url": "https://www.v2ex.com/t/1265128",
@@ -450,20 +516,6 @@
       "fetched_at": 1797395417,
       "summary": "平时上班摸鱼或者早上喝咖啡的时候，习惯刷几局 Wordle 、Connections 这类「每天一题」的浏览器小游戏。但最近发现这类游戏越来越多，除了经典的猜词，还冒出来不少挺有意思的新玩法，比如比谁答案冷门的 Krillion 、3x3 开放网格 Anything Grid 、",
       "summary_zh": "平时上班摸鱼或者早上喝咖啡的时候，习惯刷几局 Wordle 、Connections 这类「每天一题」的浏览器小游戏。但最近发现这类游戏越来越多，除了经典的猜词，还冒出来不少挺有意思的新玩法，比如比谁答案冷门的 Krillion 、3x3 开放网格 Anything Grid 、"
-    },
-    {
-      "id": "7cdf1986267b",
-      "title": "Self-Hosted vs Free Hosted Tunnel: Do You Need a VPS?",
-      "url": "https://dev.to/hoangtuvungcao/self-hosted-vs-free-hosted-tunnel-do-you-need-a-vps-3efh",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797394586,
-      "fetched_at": 1797395417,
-      "summary": "A self-hosted tunnel means you rent a VPS with a public IP (cheapest usable ones start around $4–5 a month), install something like frp or P",
-      "title_zh": "自托管与免费托管隧道：您需要 VPS 吗？",
-      "summary_zh": "自托管隧道意味着您租用具有公共 IP 的 VPS（最便宜的可用价格约为每月 4-5 美元），安装诸如 frp 或 P 之类的东西"
     },
     {
       "id": "11d3a9935fc0",
@@ -541,7 +593,7 @@
       "ts": 1797384830,
       "fetched_at": 1797384907,
       "summary": "我用来撸aws、需要的自取IspTypeExpireTimeOriginIpDirectIpOutIpCountryRemark22026/12/178:33131.103.121.250:8022:cqazessraq:ouomopumoiomitpbasic-vip.miya",
-      "zh_fail_at": 1797416991
+      "zh_fail_at": 1797420151
     },
     {
       "id": "22546e502dee",
@@ -689,19 +741,6 @@
       "fetched_at": 1797371648,
       "summary": "第一个敲的东京的，刚刚敲个圣何塞的。手上还有1张卡，思考思考撬哪里的p.s请教一下各位佬，现在升级号还是24gbram+4OCPU+200gb存储免费么",
       "summary_zh": "第一个敲的东京的，刚刚敲个圣何塞的。手上还有1张卡，思考思考撬哪里的p.s请教一下各位佬，现在升级号还是24gbram+4OCPU+200gb存储免费么"
-    },
-    {
-      "id": "d2c65f642c27",
-      "title": "由于我作息混乱，没有看到大妈补货，但是我最后还是得到了",
-      "url": "https://www.nodeseek.com/post-1132860-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797366271,
-      "fetched_at": 1797367631,
-      "summary": "它补货是下午的时候，我那会儿正好刚玩完gta6，躺床上美美睡觉去了起床一看tm天塌了，说是正价居然补货了，补货还只补了几个小时，急得我满地乱爬但是，转折来了，我寻思没办法了，收一个吧然后看到有个大佬说免费送一个未付款直接改邮出（@lanhai这位大佬）我赶紧私信他，问大佬怎么出，",
-      "summary_zh": "它补货是下午的时候，我那会儿正好刚玩完gta6，躺床上美美睡觉去了起床一看tm天塌了，说是正价居然补货了，补货还只补了几个小时，急得我满地乱爬但是，转折来了，我寻思没办法了，收一个吧然后看到有个大佬说免费送一个未付款直接改邮出（@lanhai这位大佬）我赶紧私信他，问大佬怎么出，"
     },
     {
       "id": "d8583ce4a8d7",
@@ -935,32 +974,6 @@
       "summary_zh": "一款用药提醒+药箱管理的 APP 1.使用手册 2.为什么做这个 app 3.免费 1 个月 Pro 会员，限时免费送"
     },
     {
-      "id": "ab1fc10032ea",
-      "title": "做了个 Mac 菜单栏小工具 Knot，开源免费。",
-      "url": "https://www.v2ex.com/t/1264961",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797331705,
-      "fetched_at": 1797334750,
-      "summary": "做了个 Mac 菜单栏小工具 Knot，开源免费。 我用它替掉了 Ice、Hammerspoon、Karabiner、Bob：启动器、截图标注、录屏、划词/截图翻译（系统翻译离线免费）、剪贴板历史、两步验证码、问 AI，一个 App 全包。 原生 Swift 写的，不依赖第三方库",
-      "summary_zh": "做了个 Mac 菜单栏小工具 Knot，开源免费。 我用它替掉了 Ice、Hammerspoon、Karabiner、Bob：启动器、截图标注、录屏、划词/截图翻译（系统翻译离线免费）、剪贴板历史、两步验证码、问 AI，一个 App 全包。 原生 Swift 写的，不依赖第三方库"
-    },
-    {
-      "id": "0d79cc9e0a09",
-      "title": "OpenAI's Skydive reverse-engineers itself to create a free, open-source rival",
-      "url": "https://www.neowin.net/news/openais-skydive-reverse-engineers-itself-to-create-a-free-open-source-alternative/",
-      "source": "Hacker News",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797330392,
-      "fetched_at": 1797334750,
-      "summary": "",
-      "title_zh": "OpenAI 的 Skydive 对自身进行逆向工程，创建一个免费的开源竞争对手"
-    },
-    {
       "id": "8e99ed5810e9",
       "title": "LearningPathX/ccao-f-study-guide：Free CCAO-F Study Guide for Anthropic Claude Certified Associate – Foundations. 18 less",
       "url": "https://github.com/LearningPathX/ccao-f-study-guide",
@@ -973,19 +986,6 @@
       "summary": "Free CCAO-F Study Guide for Anthropic Claude Certified Associate – Foundations. 18 lessons, 25 scenario-based practice exercises with answer",
       "title_zh": "LearningPathX/ccao-f-study-guide：人类克劳德认证助理的免费 CCAO-F 学习指南 - 基础。 18 节课程，25 个基于情景的练习并附有答案",
       "summary_zh": "人类克劳德认证助理的免费 CCAO-F 学习指南 - 基础。 18 节课程，25 个基于情景的练习并附有答案"
-    },
-    {
-      "id": "9bb6d6061626",
-      "title": "一个简单的图片拼接 app",
-      "url": "https://www.v2ex.com/t/1264916",
-      "source": "V2EX",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797324107,
-      "fetched_at": 1797328732,
-      "summary": "我（+ Claude）开发了一个简单的图片拼接 app，可以将照片、视频或者 Live Photo 拼起来，也支持一些简单的编辑。功能简单但够用，而且免费、无联网、无广告。 [App Store 下载 →](https://apps.apple.com/cn/app/collag",
-      "summary_zh": "我（+ Claude）开发了一个简单的图片拼接 app，可以将照片、视频或者 Live Photo 拼起来，也支持一些简单的编辑。功能简单但够用，而且免费、无联网、无广告。 [App Store 下载 →]("
     },
     {
       "id": "6162bc358df7",
