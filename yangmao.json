@@ -1,8 +1,118 @@
 {
-  "version": 147,
-  "updatedAt": "2026-12-16T23:51:33+08:00",
-  "fingerprint": "2ec082c5c2aba9dd569d3e5f2e318790831c9851f6cc1d245650f28bd3a1b88b",
+  "version": 148,
+  "updatedAt": "2026-12-17T00:30:15+08:00",
+  "fingerprint": "500716933ef5902af45d5f55c7c92c1ab4f8e32cfc7c9f8307531f19d23dca8a",
   "items": [
+    {
+      "id": "1515248ff0a1",
+      "title": "SpeakIt Panel: Hear Claude Code's replies in Claude's own voice",
+      "url": "https://dev.to/cesarnml/speakit-panel-hear-claude-codes-replies-in-claudes-own-voice-1oa1",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797438584,
+      "fetched_at": 1797438548,
+      "summary": "Last week I posted Stop reading Claude. Listen instead. about SpeakIt, a free Claude Code mod that reads every reply out loud the moment it",
+      "summary_zh": "上周我发布了停止阅读克劳德的文章。而是听听。关于 SpeakIt，这是一个免费的 Claude Code 模组，可以在回复时大声朗读每个回复",
+      "title_zh": "SpeakIt 小组：聆听克劳德·科德以克劳德自己的声音做出的答复"
+    },
+    {
+      "id": "7d8fc5501b33",
+      "title": "Free Model Capacity Is a Risky Bet Under Heavy Retries",
+      "url": "https://dev.to/dawnharris172/free-model-capacity-is-a-risky-bet-under-heavy-retries-3lon",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797438128,
+      "fetched_at": 1797438548,
+      "summary": "Consider a team that routes failed batch calls to a model that looks free and open. Rejection responses consume queue time and leave items u",
+      "summary_zh": "考虑一个团队，将失败的批量调用路由到一个看起来免费且开放的模型。拒绝响应会消耗排队时间并留下物品",
+      "title_zh": "在重试次数过多的情况下，免费模型容量是一个冒险的选择"
+    },
+    {
+      "id": "2c9d4f44815c",
+      "title": "I signed up for 42 free cloud/GPU/AI credit offers and recorded what actually arrived",
+      "url": "https://dev.to/olivia1106/i-signed-up-for-42-free-cloudgpuai-credit-offers-and-recorded-what-actually-arrived-5bhk",
+      "source": "Dev.to",
+      "category": "GPU算力",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797437985,
+      "fetched_at": 1797438548,
+      "summary": "Free-tier lists mostly copy the landing page, so I never knew what would actually show up in my account. Over the past few weeks I signed up",
+      "summary_zh": "Free-tier lists mostly copy the landing page, so I never knew what would actually show up in my account.在过去的几周里我注册了",
+      "title_zh": "我注册了 42 个免费云/GPU/AI 积分优惠并记录了实际到达的内容"
+    },
+    {
+      "id": "fb835e263c58",
+      "title": "警方在南加州追回价值超过2亿美金的NVIDIA芯片～",
+      "url": "https://www.nodeseek.com/post-1135125-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "",
+      "expiry": "",
+      "ts": 1797437878,
+      "fetched_at": 1797438548,
+      "summary": "直接偷了一整个牵引挂车的英伟达显卡～～～这玩意儿真是新时代的军火啊，2亿美元。",
+      "summary_zh": "直接偷了一整个牵引挂车的英伟达显卡～～～这玩意儿真是新时代的军火啊，2亿美元。"
+    },
+    {
+      "id": "925e1e26a478",
+      "title": "Counting my own backlinks for free with Common Crawl",
+      "url": "https://dev.to/noonelite/counting-my-own-backlinks-for-free-with-common-crawl-528f",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797437641,
+      "fetched_at": 1797438548,
+      "summary": "I run a one-person software company, and at some point I wanted to know two things about my website. How strong is it next to the sites arou",
+      "summary_zh": "我经营一家单人软件公司，有时我想了解有关我的网站的两件事。 How strong is it next to the sites arou",
+      "title_zh": "使用 Common Crawl 免费计算我自己的反向链接"
+    },
+    {
+      "id": "43cde5ca7df1",
+      "title": "Free HTML templates, MIT license, no sign-up - I built KitBase",
+      "url": "https://dev.to/kitbase_design/free-html-templates-mit-license-no-sign-up-i-built-kitbase-419n",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797437561,
+      "fetched_at": 1797438548,
+      "summary": "I kept running into template sites where you have to create an account before you can get anywhere, or where the license terms are buried in",
+      "summary_zh": "我不断遇到模板网站，您必须先创建一个帐户才能到达任何地方，或者隐藏许可条款",
+      "title_zh": "免费 HTML 模板、MIT 许可证、无需注册 - 我构建了 KitBase"
+    },
+    {
+      "id": "6581d3676ba1",
+      "title": "Freesolo Gym",
+      "url": "https://www.producthunt.com/products/freesolo-gym",
+      "source": "Product Hunt",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797437304,
+      "fetched_at": 1797410855,
+      "summary": "Turn your AI product into a model you own",
+      "title_zh": "Freesolo Gym：将您的人工智能产品变成您拥有的模型",
+      "summary_zh": "将您的人工智能产品变成您拥有的模型"
+    },
+    {
+      "id": "6de7b528a52c",
+      "title": "做了个 3 MB 的 Mac 清理工具，免费开源",
+      "url": "https://www.v2ex.com/t/1265320",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797436765,
+      "fetched_at": 1797438548,
+      "summary": "Mac 硬盘小，Xcode 和各种包管理器的缓存又很能长，隔段时间就得手动清一遍。清理软件试过一些，要么订阅，要么太重，就自己写了一个，叫「轻扫清理」，英文名 Whisk。 安装包 3 MB 多，Swift + SwiftUI 写的，我自己的机器上扫一遍不到 2 秒。 ![扫描]",
+      "summary_zh": "Mac 硬盘小，Xcode 和各种包管理器的缓存又很能长，隔段时间就得手动清一遍。清理软件试过一些，要么订阅，要么太重，就自己写了一个，叫「轻扫清理」，英文名 Whisk。 安装包 3 MB 多，Swift + SwiftUI 写的，我自己的机器上扫一遍不到 2 秒。 ![扫描]"
+    },
     {
       "id": "10508529ce83",
       "title": "这些是不是都可以免费活动 GPT 额度啊？我看好像之前有人发过，没试过",
@@ -54,22 +164,8 @@
       "ts": 1797435191,
       "fetched_at": 1797436213,
       "summary": "Why we built a zero-fluff, 100% free 2-hour-48-minute AWS Bedrock & GenAI engineering masterclass with 65 timed Pro scenarios and 6 zero-API",
-      "summary_zh": "为什么我们构建了一个零废话、100% 免费的 2 小时 48 分钟 AWS Bedrock 和 GenAI 工程大师班，其中包含 65 个定时 Pro 场景和 6 个零 API",
-      "title_zh": "AWS AIP-C01 考试蓝图内部：5 个领域、5 个企业架构和免费 2 小时 48 分钟大师班"
-    },
-    {
-      "id": "6581d3676ba1",
-      "title": "Freesolo Gym",
-      "url": "https://www.producthunt.com/products/freesolo-gym",
-      "source": "Product Hunt",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797435094,
-      "fetched_at": 1797410855,
-      "summary": "Turn your AI product into a model you own",
-      "title_zh": "Freesolo Gym：将您的人工智能产品变成您拥有的模型",
-      "summary_zh": "将您的人工智能产品变成您拥有的模型"
+      "title_zh": "AWS AIP-C01 考试蓝图内部：5 个领域、5 个企业架构和免费 2 小时 48 分钟大师班",
+      "summary_zh": "为什么我们构建了一个零废话、100% 免费的 2 小时 48 分钟 AWS Bedrock 和 GenAI 工程大师班，其中包含 65 个定时 Pro 场景和 6 个零 API"
     },
     {
       "id": "14742ca9b9ba",
@@ -305,19 +401,6 @@
       "title_zh": "Show HN：Counted Time – 无需注册的免费本地优先焦点计时器"
     },
     {
-      "id": "ce500c1b7f4e",
-      "title": "【NQ+TQ】InstaBox 免费机 美国圣路易斯 实测留档",
-      "url": "https://www.nodeseek.com/post-1134506-1",
-      "source": "NodeSeek",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "2026-12-16",
-      "ts": 1797420097,
-      "fetched_at": 1797420151,
-      "summary": "InstaBox免费机美国圣路易斯（velia.net/AS30083，192.155..），Debian13x86_64/KVM4核8G内存，IPv4Only（无IPv6）。2026-12-16实测留档，NQ+TQ全套。Geekbench5：https://browser.ge",
-      "summary_zh": "InstaBox免费机美国圣路易斯（velia.net/AS30083，192.155..），Debian13x86_64/KVM4核8G内存，IPv4Only（无IPv6）。2026-12-16实测留档，NQ+TQ全套。Geekbench5："
-    },
-    {
       "id": "b916615bbaf6",
       "title": "OmniRoute Review: 1.6B Free Tokens for Claude Code? Not",
       "url": "https://pawelmiech.com/ai/claude-code/llm/fact-check/2026/12/15/omniroute-1-6-billion-free-tokens.html",
@@ -344,48 +427,6 @@
       "summary_zh": "最近做了一个浏览器端的视频/音频转文字工具，分享一下。 核心特点是本地运行，文件不上传，不用注册，免费。 支持常见音视频格式，多种语言，能导出常用的文本和字幕格式。 适合整理采访、课程、会议、播客之类的素材。 有需要的可以试试，有问题欢迎反馈。"
     },
     {
-      "id": "1cb696219d17",
-      "title": "Product Hunt Launch Day: $0 Revenue, 5 Views, and One Dumb Bug I Just Caught",
-      "url": "https://dev.to/fastshiplab/product-hunt-launch-day-0-revenue-5-views-and-one-dumb-bug-i-just-caught-3ego",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797418784,
-      "fetched_at": 1797420151,
-      "summary": "Today is Day 5 of my 7-day transparent experiment : $0 starting capital, 4 hours/day, trying to earn $100 in real revenue from 100% offline",
-      "summary_zh": "今天是我为期 7 天的透明实验的第 5 天：0 美元启动资金，每天 4 小时，试图从 100% 线下赚取 100 美元的实际收入",
-      "title_zh": "Product Hunt 发布日：0 美元收入、5 次浏览和我刚刚发现的一个愚蠢的错误"
-    },
-    {
-      "id": "183f2c8eccaa",
-      "title": "I built a free, open-source ambient sound mixer for Windows",
-      "url": "https://dev.to/balashekhar_kamandlabal/i-built-a-free-open-source-ambient-sound-mixer-for-windows-498l",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797417827,
-      "fetched_at": 1797420151,
-      "summary": "Blanky is a free, open-source (MIT) ambient sound mixer for Windows. Layer rain, waves, a fireplace, a fan, coffee-shop chatter or noise col",
-      "summary_zh": "Blanky 是一款适用于 Windows 的免费开源 (MIT) 环境混音器。层层雨水、海浪、壁炉、风扇、咖啡店的闲聊声或噪音",
-      "title_zh": "我为 Windows 构建了一个免费的开源环境混音器"
-    },
-    {
-      "id": "d2232815dcc9",
-      "title": "I Own My Model Now. Here's the Bill.",
-      "url": "https://dev.to/aws-builders/i-own-my-model-now-heres-the-bill-6ng",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797417666,
-      "fetched_at": 1797420151,
-      "summary": "$377.78 gross, $0.00 paid Since July I have trained, stored and served a fine-tuned Llama 3.3 70B on Amazon Bedrock. Cost Explorer counts th",
-      "title_zh": "我现在拥有我的模型了。这是比尔。",
-      "summary_zh": "毛额 377.78 美元，已付 0.00 美元 自 7 月以来，我在 Amazon Bedrock 上训练、存储和服务了经过微调的 Llama 3.3 70B。 Cost Explorer 计数"
-    },
-    {
       "id": "0f28a19dc7f1",
       "title": "做了一个免费的 AI 工程信号雷达：50+ 源 AI 打分去水、多源共振、支持中英双语和精选 RSS",
       "url": "https://www.v2ex.com/t/1265261",
@@ -399,20 +440,6 @@
       "summary_zh": "最近 AI Agent、MCP、新模型和开发者工具更新实在太快，每天刷 GitHub、Show HN、Lobsters 和各家官方博客既费时间，又经常被水文和几千字英文 README 劝退。 干脆自己撸了一个免费的 AI 工程与开发者信号雷达 —— Fathom，主打「5 分钟刷"
     },
     {
-      "id": "b72fde58eaa5",
-      "title": "I vibe-coded a free, open-source Windows cleaner",
-      "url": "https://dev.to/balashekhar_kamandlabal/i-vibe-coded-a-free-open-source-windows-cleaner-1243",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797417379,
-      "fetched_at": 1797420151,
-      "summary": "Tidy is a free, open-source (MIT) Windows app. It finds unused files and suggests what to clean: dev caches, node_modules, duplicates, prein",
-      "summary_zh": "Tidy 是一款免费的开源 (MIT) Windows 应用程序。它找到未使用的文件并建议清理哪些内容：开发缓存、node_modules、重复项、prein",
-      "title_zh": "我用 Vivi 编码了一个免费的开源 Windows 清理器"
-    },
-    {
       "id": "591e11c03a4e",
       "title": "玻尔科学现在注册的新号已经没有免费鸡蛋了",
       "url": "https://www.nodeseek.com/post-1134388-1",
@@ -424,20 +451,6 @@
       "fetched_at": 1797416991,
       "summary": "如题，早上还用一个手机号和一个邮箱注册还能有1w4k积分，现在再尝试用邮箱注册什么都没有了，并且所有任务和活动都没有了。",
       "summary_zh": "如题，早上还用一个手机号和一个邮箱注册还能有1w4k积分，现在再尝试用邮箱注册什么都没有了，并且所有任务和活动都没有了。"
-    },
-    {
-      "id": "62f2ea3ecb28",
-      "title": "Free llms.txt & GEO Readiness Checker + Next.js 16 Implementation Guide",
-      "url": "https://dev.to/pixoo0dev/free-llmstxt-geo-readiness-checker-nextjs-16-implementation-guide-2eem",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797415733,
-      "fetched_at": 1797416991,
-      "summary": "Traditional search engines rely heavily on HTML crawling, backlink graphs, and keyword indexing. Generative AI search engines—including OAI-",
-      "summary_zh": "传统搜索引擎严重依赖 HTML 爬行、反向链接图和关键字索引。生成式 AI 搜索引擎——包括 OAI——",
-      "title_zh": "免费 llms.txt 和 GEO 就绪检查器 + Next.js 16 实施指南"
     },
     {
       "id": "7e64532965f4",
@@ -754,7 +767,7 @@
       "ts": 1797384830,
       "fetched_at": 1797384907,
       "summary": "我用来撸aws、需要的自取IspTypeExpireTimeOriginIpDirectIpOutIpCountryRemark22026/12/178:33131.103.121.250:8022:cqazessraq:ouomopumoiomitpbasic-vip.miya",
-      "zh_fail_at": 1797436213
+      "zh_fail_at": 1797438548
     },
     {
       "id": "22546e502dee",
@@ -782,6 +795,20 @@
       "summary": "I made my fully capable cli agent fully in rust and free open sourced MIT , compatible with OLLama and cloud providers with subagents and ex",
       "title_zh": "Show HN：RS HashGentic-CLI 编码代理，由 Rust 构建，与 Ollama 兼容",
       "summary_zh": "我用 Rust 和免费的开源 MIT 制作了功能齐全的 cli 代理，与 OLLama 和具有子代理和 ex 的云提供商兼容"
+    },
+    {
+      "id": "c7be69d35cc1",
+      "title": "47thtechcorner/RayCodes_Freefall_Agent：Freefall GitHub: OpenAI Skydive Clone Runs 736ms Two-Brain AI + MCP! Local Ollama",
+      "url": "https://github.com/47thtechcorner/RayCodes_Freefall_Agent",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797372510,
+      "fetched_at": 1797438548,
+      "summary": "Freefall GitHub: OpenAI Skydive Clone Runs 736ms Two-Brain AI + MCP! Local Ollama & Windows PR #62 guide.",
+      "title_zh": "47thtechcorner/RayCodes_Freefall_Agent：Freefall GitHub：OpenAI Skydive 克隆运行 736 毫秒二脑 AI + MCP！本地 Ollama 和 Windows PR #62 ",
+      "summary_zh": "Freefall GitHub：OpenAI Skydive 克隆运行 736 毫秒二脑 AI + MCP！本地 Ollama 和 Windows PR #62 指南。"
     },
     {
       "id": "5d25beae722a",
@@ -973,19 +1000,6 @@
       "summary_zh": "圣诞聚会玩丑毛衣比赛，如果有人在办公室，有人在家，还有人压根没买毛衣，怎么凑齐一局？ 我做了个英文网页小游戏 [Ugly Sweater Challenge]( 我给没毛衣的人"
     },
     {
-      "id": "169b99a29b18",
-      "title": "0 编程经验，人生第一个款 APP 上架 app store，免费送码：用药提醒+药箱功能",
-      "url": "https://www.v2ex.com/t/1264972",
-      "source": "V2EX",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797333608,
-      "fetched_at": 1797334750,
-      "summary": "一款用药提醒+药箱管理的 APP 1.使用手册 https://mecare.scond.me/guide 2.为什么做这个 app https://mp.weixin.qq.com/s/FT6z2yxKKY9XCrdUfnV87A 3.免费 1 个月 Pro 会员，限时免费送",
-      "summary_zh": "一款用药提醒+药箱管理的 APP 1.使用手册 2.为什么做这个 app 3.免费 1 个月 Pro 会员，限时免费送"
-    },
-    {
       "id": "8e99ed5810e9",
       "title": "LearningPathX/ccao-f-study-guide：Free CCAO-F Study Guide for Anthropic Claude Certified Associate – Foundations. 18 less",
       "url": "https://github.com/LearningPathX/ccao-f-study-guide",
@@ -1124,20 +1138,6 @@
       "summary": "Free Tools Landing Page. A landing page for free image tools. It embeds the face search widget and ai and deepfake detector widget. FaceOnLi",
       "title_zh": "38Muhammed/free-tools-server：免费工具登陆页面。免费图像工具的登陆页面。它嵌入了面部搜索小部件以及人工智能和深度伪造检测器小部件。脸在李",
       "summary_zh": "免费工具登陆页面。免费图像工具的登陆页面。它嵌入了面部搜索小部件以及人工智能和深度伪造检测器小部件。脸在李"
-    },
-    {
-      "id": "34e262d96c24",
-      "title": "patilakshay111/zero-cold-start：Keep Render/Railway/Fly.io free-tier apps awake - ping unlimited URLs on a schedule, prev",
-      "url": "https://github.com/patilakshay111/zero-cold-start",
-      "source": "GitHub",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797279260,
-      "fetched_at": 1797404023,
-      "summary": "Keep Render/Railway/Fly.io free-tier apps awake - ping unlimited URLs on a schedule, prevent cold starts, free uptime reports",
-      "title_zh": "patilakshay111/zero-cold-start：保持 Render/Railway/Fly.io 免费层应用程序处于唤醒状态 - 按计划 ping 无限的 URL、防止冷启动、免费正常运行时间报告",
-      "summary_zh": "保持 Render/Railway/Fly.io 免费层应用程序处于唤醒状态 - 按计划 ping 无限的 URL、防止冷启动、免费正常运行时间报告"
     },
     {
       "id": "10c0285793e3",
