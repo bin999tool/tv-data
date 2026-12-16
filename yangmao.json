@@ -1,8 +1,21 @@
 {
-  "version": 149,
-  "updatedAt": "2026-12-17T01:14:58+08:00",
-  "fingerprint": "b5aa76b6158ba35daeca0b7ed5e99472ac038535aabb8b3b64677492e5cdc868",
+  "version": 150,
+  "updatedAt": "2026-12-17T01:52:22+08:00",
+  "fingerprint": "03df1062763a0c4bd71a84a70d6f6ddbcf0661a2b4af216611ff57467e8ba0f4",
   "items": [
+    {
+      "id": "ad7181d59580",
+      "title": "Gemini智能体还是很厉害的 🤣",
+      "url": "https://www.nodeseek.com/post-1135217-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797442238,
+      "fetched_at": 1797443491,
+      "summary": "还有免费的中国宣传片呢",
+      "summary_zh": "还有免费的中国宣传片呢"
+    },
     {
       "id": "4e59a9e11565",
       "title": "South Korea takes on ChatGPT with its own free AI service",
@@ -793,20 +806,7 @@
       "ts": 1797384830,
       "fetched_at": 1797384907,
       "summary": "我用来撸aws、需要的自取IspTypeExpireTimeOriginIpDirectIpOutIpCountryRemark22026/12/178:33131.103.121.250:8022:cqazessraq:ouomopumoiomitpbasic-vip.miya",
-      "zh_fail_at": 1797441240
-    },
-    {
-      "id": "22546e502dee",
-      "title": "怀念以前Alice 大善人的免费dns解锁服务。。现在还有类似的吗（收费的）",
-      "url": "https://www.nodeseek.com/post-1133069-1",
-      "source": "NodeSeek",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797384540,
-      "fetched_at": 1797384907,
-      "summary": "收费不要太贵的那种有吗解锁奈飞迪斯尼AI的那种拯救下垃圾ip",
-      "summary_zh": "收费不要太贵的那种有吗解锁奈飞迪斯尼AI的那种拯救下垃圾ip"
+      "zh_fail_at": 1797443491
     },
     {
       "id": "296affbe1769",
