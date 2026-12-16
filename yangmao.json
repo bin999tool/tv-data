@@ -1,8 +1,90 @@
 {
-  "version": 137,
-  "updatedAt": "2026-12-16T14:54:21+08:00",
-  "fingerprint": "7a3f5c2a21f79d439df1324dd2dcdce9b6c2779c049f53442d3d83405eb90602",
+  "version": 138,
+  "updatedAt": "2026-12-16T15:51:55+08:00",
+  "fingerprint": "4275fb29f39f6793222169df1ecc3453bdeb14ac81305423dbe1bcb1ced1d534",
   "items": [
+    {
+      "id": "94c3e4f4b36f",
+      "title": "Gemini，0元ultra（需要手机支持eSIM）",
+      "url": "https://www.nodeseek.com/post-1133994-1",
+      "source": "NodeSeek",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797407038,
+      "fetched_at": 1797407452,
+      "summary": "https://cdn.nodeimage.com/i/QLtKqNLUoxJchN4StYjt3vYKk63nue9L.webp",
+      "summary_zh": "（图片内容，点原帖查看）"
+    },
+    {
+      "id": "7d417536ffe3",
+      "title": "Kling 4.5 Preview on Siray AI: 45-Second Clips and Pricing",
+      "url": "https://dev.to/sirayb96080876b90914/kling-45-preview-on-siray-ai-45-second-clips-and-pricing-12jk",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797406808,
+      "fetched_at": 1797407452,
+      "summary": "Kling 4.5 Preview is Kuaishou's newest video model, available on Siray AI as text-to-video and image-to-video. It costs $0.066 per second at",
+      "summary_zh": "Kling 4.5 Preview是快手最新的视频模型，可在Siray AI上以文本转视频和图像转视频的方式提供。每秒花费 0.066 美元",
+      "title_zh": "Siray AI 上的 Kling 4.5 预览：45 秒剪辑和定价"
+    },
+    {
+      "id": "5afc9cc0fd8b",
+      "title": "A user told us our default model ate white edges. They were right — OpenBG now defaults to the best model",
+      "url": "https://dev.to/virabuilds/a-user-told-us-our-default-model-ate-white-edges-they-were-right-openbg-now-defaults-to-the-best-49k7",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797405988,
+      "fetched_at": 1797407452,
+      "summary": "Earlier this month, a user named TheYellowArchitect found OpenBG — my free, open-source, self-hostable remove.bg replacement — and did somet",
+      "summary_zh": "本月早些时候，一位名为 TheYellowArchitect 的用户发现了 OpenBG——我的免费、开源、可自托管的 remove.bg 替代品——并做了一些事情",
+      "title_zh": "一位用户告诉我们，我们的默认模型吃了白边。他们是对的——OpenBG 现在默认为最佳模型"
+    },
+    {
+      "id": "19cabb02484b",
+      "title": "Tabbit",
+      "url": "https://www.producthunt.com/products/tabbit-3",
+      "source": "Product Hunt",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797405935,
+      "fetched_at": 1797328732,
+      "summary": "Free AI autocomplete for every app on your Mac",
+      "title_zh": "Tabbit：适用于 Mac 上每个应用程序的免费 AI 自动完成功能",
+      "summary_zh": "适用于 Mac 上每个应用程序的免费 AI 自动完成功能"
+    },
+    {
+      "id": "54c49d9e7c69",
+      "title": "Filament",
+      "url": "https://www.producthunt.com/products/filament-chat",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797405471,
+      "fetched_at": 1797357614,
+      "summary": "The free group chat for friends and their agents",
+      "title_zh": "Filament：朋友及其代理人的免费群聊",
+      "summary_zh": "朋友及其代理人的免费群聊"
+    },
+    {
+      "id": "bbeceb0b6815",
+      "title": "FreeBSD recieves $450k to boost AI-assisted Vulnerability Discovery",
+      "url": "https://freebsdfoundation.org/blog/450000-investment-boosts-freebsd-ai-assisted-vulnerability-discovery-project/",
+      "source": "Hacker News",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797404655,
+      "fetched_at": 1797407452,
+      "summary": "",
+      "title_zh": "FreeBSD 获得 45 万美元用于推动人工智能辅助漏洞发现"
+    },
     {
       "id": "8b1cf594f1ae",
       "title": "Claude简直丧心病狂",
@@ -73,20 +155,6 @@
       "title_zh": "你的代理并不贵。您的工作流程是：代理管道销毁代币的 7 种方式（以及修复方法）"
     },
     {
-      "id": "19cabb02484b",
-      "title": "Tabbit",
-      "url": "https://www.producthunt.com/products/tabbit-3",
-      "source": "Product Hunt",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797398971,
-      "fetched_at": 1797328732,
-      "summary": "Free AI autocomplete for every app on your Mac",
-      "title_zh": "Tabbit：适用于 Mac 上每个应用程序的免费 AI 自动完成功能",
-      "summary_zh": "适用于 Mac 上每个应用程序的免费 AI 自动完成功能"
-    },
-    {
       "id": "425012778113",
       "title": "Show HN: Free 100% offline auditor for Claude/Cursor MCP security configs",
       "url": "https://tranhoangtu-it.github.io/mcp-shield/",
@@ -98,20 +166,6 @@
       "fetched_at": 1797398347,
       "summary": "",
       "title_zh": "Show HN：免费 100% 离线审核 Claude/Cursor MCP 安全配置"
-    },
-    {
-      "id": "54c49d9e7c69",
-      "title": "Filament",
-      "url": "https://www.producthunt.com/products/filament-chat",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797397463,
-      "fetched_at": 1797357614,
-      "summary": "The free group chat for friends and their agents",
-      "title_zh": "Filament：朋友及其代理人的免费群聊",
-      "summary_zh": "朋友及其代理人的免费群聊"
     },
     {
       "id": "c367cbcfef1c",
@@ -354,35 +408,7 @@
       "ts": 1797384830,
       "fetched_at": 1797384907,
       "summary": "我用来撸aws、需要的自取IspTypeExpireTimeOriginIpDirectIpOutIpCountryRemark22026/12/178:33131.103.121.250:8022:cqazessraq:ouomopumoiomitpbasic-vip.miya",
-      "zh_fail_at": 1797404023
-    },
-    {
-      "id": "19e0e38214a5",
-      "title": "Veo 3.1 family guide: Generate, Fast and Lite pricing ($0.36/$0.18/$0.09 per second)",
-      "url": "https://dev.to/modeltunnel_ai_b65e9efdff/veo-31-family-guide-generate-fast-and-lite-pricing-036018009-per-second-3j2g",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797384582,
-      "fetched_at": 1797384907,
-      "summary": "Veo 3.1 Fast — $0.18/sec ($0.90 per 5s): hero shots for paid social; native audio; balances premium look with a manageable per-clip bill. Ve",
-      "summary_zh": "Veo 3.1 Fast — 0.18 美元/秒（每 5 秒 0.90 美元）：付费社交的英雄镜头；原生音频；平衡优质外观与可管理的每个剪辑费用。维",
-      "title_zh": "Veo 3.1 系列指南：生成、快速和精简版定价（每秒 0.36 美元/0.18 美元/0.09 美元）"
-    },
-    {
-      "id": "7ee864b7aae0",
-      "title": "Token billing vs per-second billing for video APIs: which is better for creators?",
-      "url": "https://dev.to/modeltunnel_ai_b65e9efdff/token-billing-vs-per-second-billing-for-video-apis-which-is-better-for-creators-3iio",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797384544,
-      "fetched_at": 1797384907,
-      "summary": "10 × 5s Kling 3.0: 50s × $0.085848 = $4.2924. 10 × 5s Wan3.0 Video: 50s × $0.050603 = $2.5302. 10 × 5s Wan2.7 T2V (720p): 50s × $0.085302 =",
-      "summary_zh": "10 × 5 秒克林 3.0：50 秒 × 0.085848 美元 = 4.2924 美元。 10 × 5s Wan3.0 视频：50s × $0.050603 = $2.5302。 10 × 5 秒 Wan2.7 T2V (720p)：50 秒 × $0.085302 =",
-      "title_zh": "视频 API 的令牌计费与按秒计费：哪个对创作者更好？"
+      "zh_fail_at": 1797407452
     },
     {
       "id": "22546e502dee",
@@ -854,19 +880,6 @@
       "summary_zh": "人类克劳德认证助理的免费 CCAO-F 学习指南 - 基础。 18 节课程，25 个基于情景的练习并附有答案"
     },
     {
-      "id": "a6b1e7ba28e4",
-      "title": "aws us的机器ip（Oregon）咋样，会被送中吗？",
-      "url": "https://www.nodeseek.com/post-1131670-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797328553,
-      "fetched_at": 1797328732,
-      "summary": "akko的ip总是送中，这个ip是给朋友用得，我自己套了落地的，但是我也不能自费给他套个落地吧，想着整个免费机器给他当落地了",
-      "summary_zh": "akko的ip总是送中，这个ip是给朋友用得，我自己套了落地的，但是我也不能自费给他套个落地吧，想着整个免费机器给他当落地了"
-    },
-    {
       "id": "9bb6d6061626",
       "title": "一个简单的图片拼接 app",
       "url": "https://www.v2ex.com/t/1264916",
@@ -878,19 +891,6 @@
       "fetched_at": 1797328732,
       "summary": "我（+ Claude）开发了一个简单的图片拼接 app，可以将照片、视频或者 Live Photo 拼起来，也支持一些简单的编辑。功能简单但够用，而且免费、无联网、无广告。 [App Store 下载 →](https://apps.apple.com/cn/app/collag",
       "summary_zh": "我（+ Claude）开发了一个简单的图片拼接 app，可以将照片、视频或者 Live Photo 拼起来，也支持一些简单的编辑。功能简单但够用，而且免费、无联网、无广告。 [App Store 下载 →]("
-    },
-    {
-      "id": "907eb373ea94",
-      "title": "Korea launches free AI agents nationwide",
-      "url": "https://www.koreajoongangdaily.com/business/korea-launches-free-ai-agents-nationwide/13023255",
-      "source": "Hacker News",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797321133,
-      "fetched_at": 1797321520,
-      "summary": "",
-      "title_zh": "韩国在全国范围内推出免费人工智能代理"
     },
     {
       "id": "6162bc358df7",
