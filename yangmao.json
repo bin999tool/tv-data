@@ -1,8 +1,22 @@
 {
-  "version": 174,
-  "updatedAt": "2026-12-17T19:10:28+08:00",
-  "fingerprint": "7673ca830ce0e9df3fce2540933485473b455cc362e74710635ebf6dc0fbe27e",
+  "version": 175,
+  "updatedAt": "2026-12-17T19:50:06+08:00",
+  "fingerprint": "225863a92aac0bc2d5f810a0555a1b917437386179e44cc257903a84bafc8700",
   "items": [
+    {
+      "id": "753143f3ff60",
+      "title": "OneStats",
+      "url": "https://www.producthunt.com/products/onestats",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797508073,
+      "fetched_at": 1797502945,
+      "summary": "37 million official statistics on a 3D globe, free API",
+      "title_zh": "OneStats：3700 万个 3D 地球官方统计数据，免费 API",
+      "summary_zh": "3700 万个 3D 地球官方统计数据，免费 API"
+    },
     {
       "id": "b63fc9f9a794",
       "title": "让muse控制instabox的机器全自动做了一个信息收集的导航站",
@@ -15,20 +29,6 @@
       "fetched_at": 1797505785,
       "summary": "几分钟不到muse就自己做好了，包括自动到哪吒收集JJ数据，到telegram收集emby订阅数据，BGPsession的状态，等等。全自动，非常丝滑，几分钟就搞定。包括instabox的免费机器也是muse自己注册的。",
       "summary_zh": "几分钟不到muse就自己做好了，包括自动到哪吒收集JJ数据，到telegram收集emby订阅数据，BGPsession的状态，等等。全自动，非常丝滑，几分钟就搞定。包括instabox的免费机器也是muse自己注册的。"
-    },
-    {
-      "id": "753143f3ff60",
-      "title": "OneStats",
-      "url": "https://www.producthunt.com/products/onestats",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797505404,
-      "fetched_at": 1797502945,
-      "summary": "37 million official statistics on a 3D globe, free API",
-      "title_zh": "OneStats：3700 万个 3D 地球官方统计数据，免费 API",
-      "summary_zh": "3700 万个 3D 地球官方统计数据，免费 API"
     },
     {
       "id": "3d1d8ba677a2",
