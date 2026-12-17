@@ -1,8 +1,22 @@
 {
-  "version": 186,
-  "updatedAt": "2026-12-18T04:37:59+08:00",
-  "fingerprint": "925d5c5229d339cbb629ed2a65f4a4833a08772cab26e92b3712e99c8f14df21",
+  "version": 187,
+  "updatedAt": "2026-12-18T05:18:00+08:00",
+  "fingerprint": "2fafec1376955380f0cb807ce9b70a81ef46cf29f84326dad22538d7cd8f810b",
   "items": [
+    {
+      "id": "1f950331dec6",
+      "title": "100 Forks in 11 Days: What Happened After I Deleted 160 Tools From My Directory",
+      "url": "https://dev.to/utilzyhub/100-forks-in-11-days-what-happened-after-i-deleted-160-tools-from-my-directory-3glk",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797541054,
+      "fetched_at": 1797542160,
+      "summary": "Eleven days ago I created a GitHub repo for a small idea: a directory of free online tools that anyone could add their tool to with a pull r",
+      "summary_zh": "十一天前，我为一个小想法创建了一个 GitHub 存储库：一个免费在线工具的目录，任何人都可以通过 pull r 添加他们的工具。",
+      "title_zh": "11 天内 100 个分叉：从目录中删除 160 个工具后发生了什么"
+    },
     {
       "id": "753143f3ff60",
       "title": "OneStats",
@@ -510,20 +524,6 @@
       "summary": "We run api-router, a free MCP server and HTTP API that tracks free API tiers for agents. Part of that is a daily health benchmark: one HEAD",
       "summary_zh": "我们运行 api-router，一个免费的 MCP 服务器和 HTTP API，用于跟踪代理的免费 API 层。其中一部分是日常健康基准：一个 HEAD",
       "title_zh": "我的 LLM API 运行状况检查得到 404。提供商是否已关闭？"
-    },
-    {
-      "id": "921aab8113cb",
-      "title": "Give your AI agent a read_url tool that returns clean Markdown (Python, one API call)",
-      "url": "https://dev.to/rel8ble/give-your-ai-agent-a-readurl-tool-that-returns-clean-markdown-python-one-api-call-1a6f",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797481364,
-      "fetched_at": 1797484465,
-      "summary": "I built this actor; it's a paid tool on Apify (pay per page) and the Apify free plan's monthly credit covers small tests. Most AI agents hit",
-      "summary_zh": "我塑造了这个演员；它是 Apify 上的付费工具（按页付费），Apify 免费计划的每月信用额度涵盖小型测试。大多数人工智能代理都命中了",
-      "title_zh": "为您的 AI 代理提供一个 read_url 工具，该工具可返回干净的 Markdown（Python，一个 API 调用）"
     },
     {
       "id": "d3e5a7c45e12",
