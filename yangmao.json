@@ -1,8 +1,21 @@
 {
-  "version": 190,
-  "updatedAt": "2026-12-18T07:00:11+08:00",
-  "fingerprint": "3de8cccd49a0b74173a3cbac3b4773fb6ec693b7dad059764500de85d962e2b1",
+  "version": 191,
+  "updatedAt": "2026-12-18T07:32:06+08:00",
+  "fingerprint": "1dfae473f45d4b51ed5455555defd066d47902f69f7817e6b0d9f757942fd7f6",
   "items": [
+    {
+      "id": "d69f70d55fc4",
+      "title": "muse免费版也可以一次生成30秒视频了",
+      "url": "https://www.nodeseek.com/post-1137681-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797549366,
+      "fetched_at": 1797550277,
+      "summary": "刚刚测试一次挺流畅",
+      "summary_zh": "刚刚测试一次挺流畅"
+    },
     {
       "id": "753143f3ff60",
       "title": "OneStats",
@@ -565,19 +578,6 @@
       "fetched_at": 1797478811,
       "summary": "",
       "title_zh": "AI免费套餐将被滥用。这是我们对此所做的"
-    },
-    {
-      "id": "a43da82f3cd5",
-      "title": "大家被豆包工作套路没",
-      "url": "https://www.nodeseek.com/post-1135703-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797476341,
-      "fetched_at": 1797476396,
-      "summary": "我平时用豆包工作的免费模型，有一次弹出一元试用会员一个月，我就开通了(不知道是不是看错了)。我也没有及时的退订，结果过了几天，豆包就收了我一个月的会员费（68R）,我也是过几天才看到这个消息。不知道还有别人遇到没。",
-      "summary_zh": "我平时用豆包工作的免费模型，有一次弹出一元试用会员一个月，我就开通了(不知道是不是看错了)。我也没有及时的退订，结果过了几天，豆包就收了我一个月的会员费（68R）,我也是过几天才看到这个消息。不知道还有别人遇到没。"
     },
     {
       "id": "3987fd2cebef",
