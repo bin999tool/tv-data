@@ -1,8 +1,34 @@
 {
-  "version": 164,
-  "updatedAt": "2026-12-17T10:14:12+08:00",
-  "fingerprint": "81174e4b5c0c42147510304c431259934995ec935686e238d25cdf6ee3eb5b50",
+  "version": 165,
+  "updatedAt": "2026-12-17T11:02:16+08:00",
+  "fingerprint": "23115db933cc6b0ac31117a8f95d7cf02cfd819657070bd8909f6b4289296654",
   "items": [
+    {
+      "id": "a43da82f3cd5",
+      "title": "大家被豆包工作套路没",
+      "url": "https://www.nodeseek.com/post-1135703-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797476341,
+      "fetched_at": 1797476396,
+      "summary": "我平时用豆包工作的免费模型，有一次弹出一元试用会员一个月，我就开通了(不知道是不是看错了)。我也没有及时的退订，结果过了几天，豆包就收了我一个月的会员费（68R）,我也是过几天才看到这个消息。不知道还有别人遇到没。",
+      "summary_zh": "我平时用豆包工作的免费模型，有一次弹出一元试用会员一个月，我就开通了(不知道是不是看错了)。我也没有及时的退订，结果过了几天，豆包就收了我一个月的会员费（68R）,我也是过几天才看到这个消息。不知道还有别人遇到没。"
+    },
+    {
+      "id": "3987fd2cebef",
+      "title": "再开源一个本地优先，免费的数据可视化和分析软件 Sive",
+      "url": "https://www.v2ex.com/t/1265362",
+      "source": "V2EX",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797473675,
+      "fetched_at": 1797476396,
+      "summary": "### 先说重点 - 开源地址：https://github.com/antvis/sive 感谢关注 ⭐️⭐️ - 官网：https://sive.antv.vision/ ### 简单说说，特性： 1. **极致数据安全**：完全本地做数据分析的，完全不用担心数据上传到云端被",
+      "summary_zh": "### 先说重点 - 开源地址： 感谢关注 ⭐️⭐️ - 官网： ### 简单说说，特性： 1. **极致数据安全**：完全本地做数据分析的，完全不用担心数据上传到云端被"
+    },
     {
       "id": "db9586f61b8f",
       "title": "目前还有什么成本低的或者免费的模型么",
@@ -15,6 +41,20 @@
       "fetched_at": 1797473590,
       "summary": "想给自己的Hermes用一用",
       "summary_zh": "想给自己的Hermes用一用"
+    },
+    {
+      "id": "19cabb02484b",
+      "title": "Tabbit",
+      "url": "https://www.producthunt.com/products/tabbit-3",
+      "source": "Product Hunt",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797472821,
+      "fetched_at": 1797328732,
+      "summary": "Free AI autocomplete for every app on your Mac",
+      "title_zh": "Tabbit：适用于 Mac 上每个应用程序的免费 AI 自动完成功能",
+      "summary_zh": "适用于 Mac 上每个应用程序的免费 AI 自动完成功能"
     },
     {
       "id": "107db85aaf34",
@@ -92,20 +132,6 @@
       "fetched_at": 1797453063,
       "summary": "",
       "title_zh": "Sucree – 一个免费平台，提供可操作的帮助，而不仅仅是建议"
-    },
-    {
-      "id": "19cabb02484b",
-      "title": "Tabbit",
-      "url": "https://www.producthunt.com/products/tabbit-3",
-      "source": "Product Hunt",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797449272,
-      "fetched_at": 1797328732,
-      "summary": "Free AI autocomplete for every app on your Mac",
-      "title_zh": "Tabbit：适用于 Mac 上每个应用程序的免费 AI 自动完成功能",
-      "summary_zh": "适用于 Mac 上每个应用程序的免费 AI 自动完成功能"
     },
     {
       "id": "967fc9ffe1ee",
@@ -495,19 +521,6 @@
       "summary_zh": "今天发一下自己闷头写了几个月的 Mac 翻译软件：**Korgino**（刚更到 1.57），App Store 正在审核，可以在 TestFlight 上优先体验。 - **TestFlight**：["
     },
     {
-      "id": "94c3e4f4b36f",
-      "title": "Gemini，0元ultra（需要手机支持eSIM）",
-      "url": "https://www.nodeseek.com/post-1133994-1",
-      "source": "NodeSeek",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797407038,
-      "fetched_at": 1797407452,
-      "summary": "https://cdn.nodeimage.com/i/QLtKqNLUoxJchN4StYjt3vYKk63nue9L.webp",
-      "summary_zh": "（图片内容，点原帖查看）"
-    },
-    {
       "id": "54c49d9e7c69",
       "title": "Filament",
       "url": "https://www.producthunt.com/products/filament-chat",
@@ -694,8 +707,8 @@
       "ts": 1797343285,
       "fetched_at": 1797473590,
       "summary": "I built ownz as a non-profit bot and slop free platform, using my own money and frankly because I started to haste Reddit, Twitter and all o",
-      "summary_zh": "我用自己的钱建立了 ownz 作为一个非盈利机器人和免费平台，坦率地说，因为我开始急于使用 Reddit、Twitter 和所有其他平台。",
-      "title_zh": "Show HN：Ownz——免费社交平台；与摄像头交谈，做人，语音 > 文本"
+      "title_zh": "Show HN：Ownz——免费社交平台；与摄像头交谈，做人，语音 > 文本",
+      "summary_zh": "我用自己的钱建立了 ownz 作为一个非盈利机器人和免费平台，坦率地说，因为我开始急于使用 Reddit、Twitter 和所有其他平台。"
     },
     {
       "id": "9da393da4090",
@@ -708,8 +721,8 @@
       "ts": 1797340892,
       "fetched_at": 1797473590,
       "summary": "Hi all, I made a free daily game called Easle where you guess the artist from as few colours as you can from one of their artworks. It alway",
-      "summary_zh": "大家好，我制作了一款名为 Easle 的免费每日游戏，您可以从艺术家的作品中尽可能少的颜色来猜测艺术家。它总是",
-      "title_zh": "Show HN：Easle – 每日游戏，你能从一种颜色中猜出艺术家吗？"
+      "title_zh": "Show HN：Easle – 每日游戏，你能从一种颜色中猜出艺术家吗？",
+      "summary_zh": "大家好，我制作了一款名为 Easle 的免费每日游戏，您可以从艺术家的作品中尽可能少的颜色来猜测艺术家。它总是"
     },
     {
       "id": "d2d543505f32",
@@ -872,8 +885,8 @@
       "ts": 1797166381,
       "fetched_at": 1797473590,
       "summary": "Most \"free for students\" lists are written for American students with a .edu email. Half those offers never open in India, and the other hal",
-      "summary_zh": "大多数“学生免费”列表都是为使用 .edu 电子邮件的美国学生编写的。其中一半的优惠从未在印度开放，另一半",
-      "title_zh": "印度学生免费：19 个实际上接受印度大学 ID 的录取通知书"
+      "title_zh": "印度学生免费：19 个实际上接受印度大学 ID 的录取通知书",
+      "summary_zh": "大多数“学生免费”列表都是为使用 .edu 电子邮件的美国学生编写的。其中一半的优惠从未在印度开放，另一半"
     },
     {
       "id": "906bf797be7a",
@@ -900,8 +913,8 @@
       "ts": 1797129656,
       "fetched_at": 1797473590,
       "summary": "This post is my entry for the NatBox writing contest (Dec 1–15). One honest note up front: I still have never got a NatBox server. What foll",
-      "summary_zh": "这篇文章是我参加 NatBox 写作比赛（12 月 1 日至 15 日）的参赛作品。前面的一个诚实的说明：我仍然没有得到 NatBox 服务器。接下来会发生什么",
-      "title_zh": "我每小时自动检查是否有免费的 NatBox VPS。这是实际发生的情况。"
+      "title_zh": "我每小时自动检查是否有免费的 NatBox VPS。这是实际发生的情况。",
+      "summary_zh": "这篇文章是我参加 NatBox 写作比赛（12 月 1 日至 15 日）的参赛作品。前面的一个诚实的说明：我仍然没有得到 NatBox 服务器。接下来会发生什么"
     },
     {
       "id": "1e63b718e21e",
@@ -928,8 +941,8 @@
       "ts": 1797098423,
       "fetched_at": 1797473590,
       "summary": "TL;DR: Muse Ember 1.1 delivers 1,048,576-token context on OpenRouter free tier; Flint 1.1 and LFM3-1.7B cap at 262,144 tokens. LFM3-1.7B lis",
-      "summary_zh": "TL;DR：Muse Ember 1.1 在 OpenRouter 免费套餐上提供 1,048,576 个代币上下文； Flint 1.1 和 LFM3-1.7B 上限为 262,144 个代币。 LFM3-1.7B Lis",
-      "title_zh": "OpenRouter 免费套餐：Muse Ember 1.1、Flint 1.1、LFM3-1.7B 基准测试"
+      "title_zh": "OpenRouter 免费套餐：Muse Ember 1.1、Flint 1.1、LFM3-1.7B 基准测试",
+      "summary_zh": "TL;DR：Muse Ember 1.1 在 OpenRouter 免费套餐上提供 1,048,576 个代币上下文； Flint 1.1 和 LFM3-1.7B 上限为 262,144 个代币。 LFM3-1.7B Lis"
     },
     {
       "id": "57930e49e298",
@@ -1012,8 +1025,8 @@
       "ts": 1797014389,
       "fetched_at": 1797473590,
       "summary": "Hi all, HeadStart is a free app that adds head tracking to 100+ games on Windows and Linux. It works with a normal webcam (or anything that",
-      "summary_zh": "大家好，HeadStart 是一款免费应用程序，可为 Windows 和 Linux 上的 100 多种游戏添加头部跟踪功能。它适用于普通网络摄像头（或任何",
-      "title_zh": "Show HN: HeadStart – 适用于 100 多种非模拟器游戏的网络摄像头头部跟踪"
+      "title_zh": "Show HN: HeadStart – 适用于 100 多种非模拟器游戏的网络摄像头头部跟踪",
+      "summary_zh": "大家好，HeadStart 是一款免费应用程序，可为 Windows 和 Linux 上的 100 多种游戏添加头部跟踪功能。它适用于普通网络摄像头（或任何"
     },
     {
       "id": "aab03e404276",
@@ -1094,21 +1107,8 @@
       "ts": 1796889211,
       "fetched_at": 1797473590,
       "summary": "I've run andro.io an Android apps catalog for years. I exposed it as a public MCP server so you can analyse Google Play from your own agent",
-      "summary_zh": "我多年来一直运行 andro.io 一个 Android 应用程序目录。我将其公开为公共 MCP 服务器，以便您可以从自己的代理分析 Google Play",
-      "title_zh": "Show HN：用于获取 Google Play 应用程序数据的免费 MCP 服务器"
-    },
-    {
-      "id": "5f9b1a6a3b37",
-      "title": "115 网盘又送空间了，免费领取最高 90tb",
-      "url": "https://www.v2ex.com/t/1263582",
-      "source": "V2EX",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "2027-02-20",
-      "ts": 1796876134,
-      "fetched_at": 1797473590,
-      "summary": "注册年限每满一年 5TB，最多 90TB， 还有 900 元 18 年的 vip 活动到元宵节 2027 年 02 月 20 日(周六) 23:59:59 结束 活动链接 https://115.com/storage/endorse > 注意：没开通 VIP 每月最高上传 50",
-      "summary_zh": "注册年限每满一年 5TB，最多 90TB， 还有 900 元 18 年的 vip 活动到元宵节 2027 年 02 月 20 日(周六) 23:59:59 结束 活动链接 > 注意：没开通 VIP 每月最高上传 50"
+      "title_zh": "Show HN：用于获取 Google Play 应用程序数据的免费 MCP 服务器",
+      "summary_zh": "我多年来一直运行 andro.io 一个 Android 应用程序目录。我将其公开为公共 MCP 服务器，以便您可以从自己的代理分析 Google Play"
     }
   ],
   "held": [
