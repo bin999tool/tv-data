@@ -1,8 +1,21 @@
 {
-  "version": 187,
-  "updatedAt": "2026-12-18T05:18:00+08:00",
-  "fingerprint": "2fafec1376955380f0cb807ce9b70a81ef46cf29f84326dad22538d7cd8f810b",
+  "version": 188,
+  "updatedAt": "2026-12-18T05:55:32+08:00",
+  "fingerprint": "a089130879b67324365e4c5875f8c32a648885b467da4dce71414d5cc3eeb09e",
   "items": [
+    {
+      "id": "9870579e5d88",
+      "title": "DeepSeek低倍率中转",
+      "url": "https://www.nodeseek.com/post-1137662-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797543991,
+      "fetched_at": 1797544482,
+      "summary": "老哥们，我感觉0.2倍以下的全是免费api代的，用了几个0.1倍的中转这老是400报错并且慢的出奇，感觉国模ds还是得自己开个啥订阅比中转啥所谓的0.3倍200/tok官key强",
+      "summary_zh": "老哥们，我感觉0.2倍以下的全是免费api代的，用了几个0.1倍的中转这老是400报错并且慢的出奇，感觉国模ds还是得自己开个啥订阅比中转啥所谓的0.3倍200/tok官key强"
+    },
     {
       "id": "1f950331dec6",
       "title": "100 Forks in 11 Days: What Happened After I Deleted 160 Tools From My Directory",
@@ -405,18 +418,6 @@
       "fetched_at": 1797497008,
       "summary": "大家白嫖的时候注意",
       "summary_zh": "大家白嫖的时候注意"
-    },
-    {
-      "id": "eea0a646852e",
-      "title": "ChatGPT 免费送的 API 额度咋用呀",
-      "url": "https://www.nodeseek.com/post-1136288-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797493840,
-      "fetched_at": 1797493876,
-      "summary": ""
     },
     {
       "id": "e15021074178",
