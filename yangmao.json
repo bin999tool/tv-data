@@ -1,8 +1,22 @@
 {
-  "version": 189,
-  "updatedAt": "2026-12-18T06:28:08+08:00",
-  "fingerprint": "781ebad4bb4eab2252cfc969fc6623f67a964292642a5a76423480358848e442",
+  "version": 190,
+  "updatedAt": "2026-12-18T07:00:11+08:00",
+  "fingerprint": "3de8cccd49a0b74173a3cbac3b4773fb6ec693b7dad059764500de85d962e2b1",
   "items": [
+    {
+      "id": "753143f3ff60",
+      "title": "OneStats",
+      "url": "https://www.producthunt.com/products/onestats",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797546686,
+      "fetched_at": 1797502945,
+      "summary": "37 million official statistics on a 3D globe, free API",
+      "title_zh": "OneStats：3700 万个 3D 地球官方统计数据，免费 API",
+      "summary_zh": "3700 万个 3D 地球官方统计数据，免费 API"
+    },
     {
       "id": "9870579e5d88",
       "title": "DeepSeek低倍率中转",
@@ -29,20 +43,6 @@
       "summary": "Eleven days ago I created a GitHub repo for a small idea: a directory of free online tools that anyone could add their tool to with a pull r",
       "summary_zh": "十一天前，我为一个小想法创建了一个 GitHub 存储库：一个免费在线工具的目录，任何人都可以通过 pull r 添加他们的工具。",
       "title_zh": "11 天内 100 个分叉：从目录中删除 160 个工具后发生了什么"
-    },
-    {
-      "id": "753143f3ff60",
-      "title": "OneStats",
-      "url": "https://www.producthunt.com/products/onestats",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797539043,
-      "fetched_at": 1797502945,
-      "summary": "37 million official statistics on a 3D globe, free API",
-      "title_zh": "OneStats：3700 万个 3D 地球官方统计数据，免费 API",
-      "summary_zh": "3700 万个 3D 地球官方统计数据，免费 API"
     },
     {
       "id": "9ba271275b08",
