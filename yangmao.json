@@ -1,7 +1,7 @@
 {
-  "version": 175,
-  "updatedAt": "2026-12-17T19:50:06+08:00",
-  "fingerprint": "225863a92aac0bc2d5f810a0555a1b917437386179e44cc257903a84bafc8700",
+  "version": 176,
+  "updatedAt": "2026-12-17T20:25:32+08:00",
+  "fingerprint": "fe63bbe9ab36baf8a5d0fc1b2849e751a8d6ac0ca8b1a808561a489a9855c77d",
   "items": [
     {
       "id": "753143f3ff60",
@@ -11,11 +11,37 @@
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1797508073,
+      "ts": 1797510134,
       "fetched_at": 1797502945,
       "summary": "37 million official statistics on a 3D globe, free API",
       "title_zh": "OneStats：3700 万个 3D 地球官方统计数据，免费 API",
       "summary_zh": "3700 万个 3D 地球官方统计数据，免费 API"
+    },
+    {
+      "id": "f4abae4e8abf",
+      "title": "这个光帆没有线路优化但是感觉还挺好用的",
+      "url": "https://www.nodeseek.com/post-1136902-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797509904,
+      "fetched_at": 1797510268,
+      "summary": "前几天发了个帖子，需要一个亚洲的，大流量的不需要网络优化的设备。然后有人推光帆，我才知道是亚马逊的，然后开了一个日本的12$一个月，这几天用下来，感觉即使是高峰期网络都挺好的。而且，还是免费的，赠金100$用6个月，慈善呀。6个月以后再找朋友们注册，不是能一直用下去，用个五六年感",
+      "summary_zh": "前几天发了个帖子，需要一个亚洲的，大流量的不需要网络优化的设备。然后有人推光帆，我才知道是亚马逊的，然后开了一个日本的12$一个月，这几天用下来，感觉即使是高峰期网络都挺好的。而且，还是免费的，赠金100$用6个月，慈善呀。6个月以后再找朋友们注册，不是能一直用下去，用个五六年感"
+    },
+    {
+      "id": "9aeddce28848",
+      "title": "Show HN: Swipe Street – Ad-free sliding puzzle game (iOS)",
+      "url": "https://apps.apple.com/us/app/swipe-street/id6845777826",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797508818,
+      "fetched_at": 1797510268,
+      "summary": "",
+      "title_zh": "Show HN: Swipe Street – 无广告滑动益智游戏 (iOS)"
     },
     {
       "id": "b63fc9f9a794",
@@ -523,19 +549,6 @@
       "summary": "Tantool is a free collection of 83 online tools: PDF tools (merge, compress, convert), image tools (compress, resize, convert), calculators",
       "summary_zh": "Tantool 是 83 个在线工具的免费集合：PDF 工具（合并、压缩、转换）、图像工具（压缩、调整大小、转换）、计算器",
       "title_zh": "Show HN：Tantool – 83 个免费在线工具，无需注册"
-    },
-    {
-      "id": "e1e08a575234",
-      "title": "随便申请的gemini business竟然通过了！",
-      "url": "https://www.nodeseek.com/post-1135258-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797445369,
-      "fetched_at": 1797446039,
-      "summary": "谷歌真是大善人啊免费1个月还可以用gemini和agy就是不知道额度怎么算的查了半天不知道额度是多少",
-      "summary_zh": "谷歌真是大善人啊免费1个月还可以用gemini和agy就是不知道额度怎么算的查了半天不知道额度是多少"
     },
     {
       "id": "d369ed0b1b07",
@@ -1178,19 +1191,6 @@
       "summary": "Hi all, HeadStart is a free app that adds head tracking to 100+ games on Windows and Linux. It works with a normal webcam (or anything that",
       "title_zh": "Show HN: HeadStart – 适用于 100 多种非模拟器游戏的网络摄像头头部跟踪",
       "summary_zh": "大家好，HeadStart 是一款免费应用程序，可为 Windows 和 Linux 上的 100 多种游戏添加头部跟踪功能。它适用于普通网络摄像头（或任何"
-    },
-    {
-      "id": "aab03e404276",
-      "title": "Free credits for AI tokens, GPUs and Agentic tools",
-      "url": "https://www.aicredits.space/",
-      "source": "Hacker News",
-      "category": "GPU算力",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797004138,
-      "fetched_at": 1797473590,
-      "summary": "",
-      "title_zh": "AI 代币、GPU 和 Agentic 工具的免费积分"
     },
     {
       "id": "107db3e6f6e4",
