@@ -1,7 +1,7 @@
 {
-  "version": 185,
-  "updatedAt": "2026-12-18T03:59:39+08:00",
-  "fingerprint": "fb41181c88b804e47e48b1a7ef18440701f796cd1e5ef19be71082bd0a2e943d",
+  "version": 186,
+  "updatedAt": "2026-12-18T04:37:59+08:00",
+  "fingerprint": "925d5c5229d339cbb629ed2a65f4a4833a08772cab26e92b3712e99c8f14df21",
   "items": [
     {
       "id": "753143f3ff60",
@@ -11,7 +11,7 @@
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1797536823,
+      "ts": 1797539043,
       "fetched_at": 1797502945,
       "summary": "37 million official statistics on a 3D globe, free API",
       "title_zh": "OneStats：3700 万个 3D 地球官方统计数据，免费 API",
