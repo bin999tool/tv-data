@@ -1,8 +1,21 @@
 {
-  "version": 163,
-  "updatedAt": "2026-12-17T10:02:21+08:00",
-  "fingerprint": "10ee6c66e8833df2352b35892e73414b2d64b14824c3185534822fa81b2540d0",
+  "version": 164,
+  "updatedAt": "2026-12-17T10:14:12+08:00",
+  "fingerprint": "81174e4b5c0c42147510304c431259934995ec935686e238d25cdf6ee3eb5b50",
   "items": [
+    {
+      "id": "db9586f61b8f",
+      "title": "目前还有什么成本低的或者免费的模型么",
+      "url": "https://www.nodeseek.com/post-1135543-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797473170,
+      "fetched_at": 1797473590,
+      "summary": "想给自己的Hermes用一用",
+      "summary_zh": "想给自己的Hermes用一用"
+    },
     {
       "id": "107db85aaf34",
       "title": "【慢讯】妙妙屋X、MMWX推出永久版、已上架苹果商店MeowX、免费试用码",
@@ -631,19 +644,6 @@
       "summary_zh": "添加 CheckThatPhone"
     },
     {
-      "id": "1be1a150ed3d",
-      "title": "分享一个挺上头的 WebGL 3D 印度集市骑摩托网页游戏",
-      "url": "https://www.v2ex.com/t/1265026",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "",
-      "expiry": "",
-      "ts": 1797354606,
-      "fetched_at": 1797357614,
-      "summary": "最近刷到一个独立作者刚上的 3D 浏览器小游戏 Gali Gali：在印度集市窄巷里骑踏板摩托钻缝、按喇叭清路、接快递单，还能下车（X）找路边摊主（E）跟 AI NPC 聊天，走远了按 H 吹口哨把车叫回来。 原版按键和 4 个模式（Free Roam / Rush 120s /",
-      "summary_zh": "最近刷到一个独立作者刚上的 3D 浏览器小游戏 Gali Gali：在印度集市窄巷里骑踏板摩托钻缝、按喇叭清路、接快递单，还能下车（X）找路边摊主（E）跟 AI NPC 聊天，走远了按 H 吹口哨把车叫回来。 原版按键和 4 个模式（Free Roam / Rush 120s /"
-    },
-    {
       "id": "c7699663b637",
       "title": "KhairallahA/awesome-free-ai：Curated factory of every free AI service: 142 verified free services, 94 free LLM APIs & 110",
       "url": "https://github.com/KhairallahA/awesome-free-ai",
@@ -682,6 +682,34 @@
       "fetched_at": 1797346598,
       "summary": "之前团队用 Google Antigravity（桌面端 + `agy` CLI）时经常碰上三个烦人的坑： 1. 开了共享代理还是提示 `region not supported` / 当前地区不可用； 2. 桌面端是 Electron 架构，配完代理经常黑屏或一直转圈（本机回环",
       "summary_zh": "之前团队用 Google Antigravity（桌面端 + `agy` CLI）时经常碰上三个烦人的坑： 1. 开了共享代理还是提示 `region not supported` / 当前地区不可用； 2. 桌面端是 Electron 架构，配完代理经常黑屏或一直转圈（本机回环"
+    },
+    {
+      "id": "61e86e9808d6",
+      "title": "Show HN: Ownz – slop free social platform; speak to cam, be human, speech > text",
+      "url": "https://ownz.io",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797343285,
+      "fetched_at": 1797473590,
+      "summary": "I built ownz as a non-profit bot and slop free platform, using my own money and frankly because I started to haste Reddit, Twitter and all o",
+      "summary_zh": "我用自己的钱建立了 ownz 作为一个非盈利机器人和免费平台，坦率地说，因为我开始急于使用 Reddit、Twitter 和所有其他平台。",
+      "title_zh": "Show HN：Ownz——免费社交平台；与摄像头交谈，做人，语音 > 文本"
+    },
+    {
+      "id": "9da393da4090",
+      "title": "Show HN: Easle – Daily game, can you guess the artist from 1 colour?",
+      "url": "https://easle.net/",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797340892,
+      "fetched_at": 1797473590,
+      "summary": "Hi all, I made a free daily game called Easle where you guess the artist from as few colours as you can from one of their artworks. It alway",
+      "summary_zh": "大家好，我制作了一款名为 Easle 的免费每日游戏，您可以从艺术家的作品中尽可能少的颜色来猜测艺术家。它总是",
+      "title_zh": "Show HN：Easle – 每日游戏，你能从一种颜色中猜出艺术家吗？"
     },
     {
       "id": "d2d543505f32",
@@ -754,6 +782,19 @@
       "summary_zh": "流亡之路 2 的制作叠加层：悬停一个项目，按下一个键，然后查看它的等级、免费词缀、仍然可以滚动的 mod 及其 ch"
     },
     {
+      "id": "1697cd99a37e",
+      "title": "Deploying NixOS to Oracle Cloud Free Tier ARM Instances (2025)",
+      "url": "https://erikparawell.com/oracle-cloud-nixos.html",
+      "source": "Hacker News",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797305584,
+      "fetched_at": 1797473590,
+      "summary": "",
+      "title_zh": "将 NixOS 部署到 Oracle Cloud 免费层级 ARM 实例 (2025)"
+    },
+    {
       "id": "105411298a1f",
       "title": "EschatiaLabs/localdive：The fully local, free and open source alternative to OpenAI Skydive: audio computer use for Mac, ",
       "url": "https://github.com/EschatiaLabs/localdive",
@@ -766,6 +807,19 @@
       "summary": "The fully local, free and open source alternative to OpenAI Skydive: audio computer use for Mac, Windows and Linux, all on your machine. Tal",
       "title_zh": "EschatiaLabs/localdive：OpenAI Skydive 的完全本地、免费和开源替代方案：适用于 Mac、Windows 和 Linux 的音频计算机，全部在您的计算机上。塔尔",
       "summary_zh": "OpenAI Skydive 的完全本地、免费和开源替代方案：适用于 Mac、Windows 和 Linux 的音频计算机，全部在您的计算机上。塔尔"
+    },
+    {
+      "id": "3eebb7012506",
+      "title": "Panel: Emacs, LLMs, and Free Software",
+      "url": "https://emacsconf.org/2026/talks/llms/",
+      "source": "Hacker News",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797275179,
+      "fetched_at": 1797473590,
+      "summary": "",
+      "title_zh": "小组讨论：Emacs、法学硕士和自由软件"
     },
     {
       "id": "10c0285793e3",
@@ -782,6 +836,46 @@
       "summary_zh": "大家好，LET，我是 Levente，是一家匈牙利小型托管公司 SystemLock Kft. 的联席董事总经理。我们构建了 SysLock 代理来管理我们的流程"
     },
     {
+      "id": "a0dcc70b2bd2",
+      "title": "Notion Just Killed the Free Plan Almost: The New 5k Block Limit",
+      "url": "https://olsnotion.com/blog/notion-just-killed-the-free-plan-(almost)-the-new-5-000-block-limit",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797235225,
+      "fetched_at": 1797473590,
+      "summary": "",
+      "title_zh": "概念几乎杀死了免费计划：新的 5k 块限制"
+    },
+    {
+      "id": "70d4877bc428",
+      "title": "Free GPU consumption doubled down at Kaggle in the past few months",
+      "url": "https://www.kaggle.com/discussions/product-feedback/766456",
+      "source": "Hacker News",
+      "category": "GPU算力",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797186684,
+      "fetched_at": 1797473590,
+      "summary": "",
+      "title_zh": "过去几个月 Kaggle 的免费 G​​PU 消耗量翻了一番"
+    },
+    {
+      "id": "a255c346ee83",
+      "title": "Free for Students in India: 19 Offers That Actually Accept Indian College IDs",
+      "url": "https://dev.to/sh20raj/free-for-students-in-india-19-offers-that-actually-accept-indian-college-ids-2627",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797166381,
+      "fetched_at": 1797473590,
+      "summary": "Most \"free for students\" lists are written for American students with a .edu email. Half those offers never open in India, and the other hal",
+      "summary_zh": "大多数“学生免费”列表都是为使用 .edu 电子邮件的美国学生编写的。其中一半的优惠从未在印度开放，另一半",
+      "title_zh": "印度学生免费：19 个实际上接受印度大学 ID 的录取通知书"
+    },
+    {
       "id": "906bf797be7a",
       "title": "**Title: Oracle Cloud Free Tier Signup – Recent Experiences and ABC Errors**",
       "url": "https://lowendtalk.com/discussion/224966/title-oracle-cloud-free-tier-signup-recent-experiences-and-abc-errors",
@@ -794,6 +888,20 @@
       "summary": "Hi everyone, I'm trying to sign up for Oracle Cloud Free Tier, but the account creation process keeps failing with an ABC error. I'm based i",
       "title_zh": "**标题：Oracle 云免费套餐注册 – 近期体验和 ABC 错误**",
       "summary_zh": "大家好，我正在尝试注册 Oracle Cloud 免费套餐，但帐户创建过程不断失败，并出现 ABC 错误。我立足于我"
+    },
+    {
+      "id": "5e423bae2e53",
+      "title": "I Automated Checking for a Free NatBox VPS Every Hour. Here's What Actually Happens.",
+      "url": "https://dev.to/tyngsun23/i-automated-checking-for-a-free-natbox-vps-every-hour-heres-what-actually-happens-1d1l",
+      "source": "Dev.to",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797129656,
+      "fetched_at": 1797473590,
+      "summary": "This post is my entry for the NatBox writing contest (Dec 1–15). One honest note up front: I still have never got a NatBox server. What foll",
+      "summary_zh": "这篇文章是我参加 NatBox 写作比赛（12 月 1 日至 15 日）的参赛作品。前面的一个诚实的说明：我仍然没有得到 NatBox 服务器。接下来会发生什么",
+      "title_zh": "我每小时自动检查是否有免费的 NatBox VPS。这是实际发生的情况。"
     },
     {
       "id": "1e63b718e21e",
@@ -810,6 +918,20 @@
       "summary_zh": "我需要一个便宜或免费的美国流媒体代理。它只需要是一个美国 IP（我使用的是 VPS，这确实是低端的），但我真的很想要"
     },
     {
+      "id": "a988c0294822",
+      "title": "OpenRouter Free Tier: Muse Ember 1.1, Flint 1.1, LFM3-1.7B Benchmarks",
+      "url": "https://dev.to/pyvrenblog/openrouter-free-tier-muse-ember-11-flint-11-lfm3-17b-benchmarks-23j4",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797098423,
+      "fetched_at": 1797473590,
+      "summary": "TL;DR: Muse Ember 1.1 delivers 1,048,576-token context on OpenRouter free tier; Flint 1.1 and LFM3-1.7B cap at 262,144 tokens. LFM3-1.7B lis",
+      "summary_zh": "TL;DR：Muse Ember 1.1 在 OpenRouter 免费套餐上提供 1,048,576 个代币上下文； Flint 1.1 和 LFM3-1.7B 上限为 262,144 个代币。 LFM3-1.7B Lis",
+      "title_zh": "OpenRouter 免费套餐：Muse Ember 1.1、Flint 1.1、LFM3-1.7B 基准测试"
+    },
+    {
       "id": "57930e49e298",
       "title": "kmkarakaya/qwen-subagent-for-claude：Let a local, free model (Qwen Code) write real code in your repo while Claude plans ",
       "url": "https://github.com/kmkarakaya/qwen-subagent-for-claude",
@@ -822,6 +944,20 @@
       "summary": "Let a local, free model (Qwen Code) write real code in your repo while Claude plans each task and checks the result",
       "title_zh": "kmkarakaya/qwen-subagent-for-claude：让本地免费模型（Qwen Code）在您的存储库中编写真实代码，而 Claude 计划每个任务并检查结果",
       "summary_zh": "让本地免费模型（Qwen Code）在您的存储库中编写真实代码，而 Claude 计划每个任务并检查结果"
+    },
+    {
+      "id": "88a43c19211f",
+      "title": "Ngln01ennn/unbanned：Run Claude Code, Codex, Cline, and Cursor for $0 on free AI API tiers with automatic failover.",
+      "url": "https://github.com/Ngln01ennn/unbanned",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797076110,
+      "fetched_at": 1797473590,
+      "summary": "Run Claude Code, Codex, Cline, and Cursor for $0 on free AI API tiers with automatic failover.",
+      "title_zh": "Ngln01ennn/unbanned：在免费的 AI API 层上以 0 美元的价格运行 Claude Code、Codex、Cline 和 Cursor，并具有自动故障转移功能。",
+      "summary_zh": "在免费的 AI API 层上以 0 美元的价格运行 Claude Code、Codex、Cline 和 Cursor，并具有自动故障转移功能。"
     },
     {
       "id": "c5d8cfb44576",
@@ -866,6 +1002,74 @@
       "summary_zh": "大家好，我正在土耳其寻找 VPS。如果您有任何可用的优惠，请随时在这里分享或给我发私信。谢谢！"
     },
     {
+      "id": "45ed8347328a",
+      "title": "Show HN: HeadStart – Webcam head tracking for 100+ non-simulator games",
+      "url": "https://headstart.decoupled.cam/announcement/",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797014389,
+      "fetched_at": 1797473590,
+      "summary": "Hi all, HeadStart is a free app that adds head tracking to 100+ games on Windows and Linux. It works with a normal webcam (or anything that",
+      "summary_zh": "大家好，HeadStart 是一款免费应用程序，可为 Windows 和 Linux 上的 100 多种游戏添加头部跟踪功能。它适用于普通网络摄像头（或任何",
+      "title_zh": "Show HN: HeadStart – 适用于 100 多种非模拟器游戏的网络摄像头头部跟踪"
+    },
+    {
+      "id": "aab03e404276",
+      "title": "Free credits for AI tokens, GPUs and Agentic tools",
+      "url": "https://www.aicredits.space/",
+      "source": "Hacker News",
+      "category": "GPU算力",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797004138,
+      "fetched_at": 1797473590,
+      "summary": "",
+      "title_zh": "AI 代币、GPU 和 Agentic 工具的免费积分"
+    },
+    {
+      "id": "48e252150ba3",
+      "title": "Free Domain Tools",
+      "url": "https://tools.kumbaya.com",
+      "source": "Hacker News",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796926324,
+      "fetched_at": 1797473590,
+      "summary": "",
+      "title_zh": "免费域名工具"
+    },
+    {
+      "id": "02d7a174a096",
+      "title": "ColonyMizukageFoster/disney-plus-premium：Disney+ Premium is Disney's top-tier subscription plan that provides ad-free st",
+      "url": "https://github.com/ColonyMizukageFoster/disney-plus-premium",
+      "source": "GitHub",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796918387,
+      "fetched_at": 1797473590,
+      "summary": "Disney+ Premium is Disney's top-tier subscription plan that provides ad-free streaming in up to 4K Ultra HD with HDR10, Dolby Vision, and Do",
+      "title_zh": "ColonyMizukageFoster/disney-plus-premium：Disney+ Premium 是迪士尼的顶级订阅计划，可提供高达 4K 超高清的无广告流媒体，支持 HDR10、杜比视界和 Do",
+      "summary_zh": "Disney+ Premium 是迪士尼的顶级订阅计划，可提供高达 4K 超高清的无广告流媒体，支持 HDR10、杜比视界和 Do"
+    },
+    {
+      "id": "04b3acfac0df",
+      "title": "Cyclopsdrocairn/netflix-premium：Netflix Premium is Netflix's top-tier subscription plan that provides ad-free streaming ",
+      "url": "https://github.com/Cyclopsdrocairn/netflix-premium",
+      "source": "GitHub",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796918328,
+      "fetched_at": 1797473590,
+      "summary": "Netflix Premium is Netflix's top-tier subscription plan that provides ad-free streaming in Ultra HD (4K) with HDR and spatial audio across u",
+      "title_zh": "Cyclopsdrocairn/netflix-premium：Netflix Premium 是 Netflix 的顶级订阅计划，提供无广告的超高清 (4K) 流媒体服务，支持 HDR 和空间音频。",
+      "summary_zh": "Netflix Premium 是 Netflix 的顶级订阅计划，提供无广告的超高清 (4K) 流媒体服务，支持 HDR 和空间音频。"
+    },
+    {
       "id": "107db3e6f6e4",
       "title": "RitOnchain/awesome-free-ai-apis：Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200",
       "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
@@ -878,6 +1082,33 @@
       "summary": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
       "title_zh": "RitOnchain/awesome-free-ai-apis：每个免费 AI API 的精选工厂：89 个经过验证的提供商、458 个免费模型以及每月多达 200,000 个免费请求。",
       "summary_zh": "每个免费 AI API 的精选工厂：89 个经过验证的提供商、458 个免费模型以及每月多达 200,000 个免费请求。"
+    },
+    {
+      "id": "eb5ead3d0e79",
+      "title": "Show HN: Free MCP server for getting Google Play appdata",
+      "url": "https://mcp.andro.io/",
+      "source": "Hacker News",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1796889211,
+      "fetched_at": 1797473590,
+      "summary": "I've run andro.io an Android apps catalog for years. I exposed it as a public MCP server so you can analyse Google Play from your own agent",
+      "summary_zh": "我多年来一直运行 andro.io 一个 Android 应用程序目录。我将其公开为公共 MCP 服务器，以便您可以从自己的代理分析 Google Play",
+      "title_zh": "Show HN：用于获取 Google Play 应用程序数据的免费 MCP 服务器"
+    },
+    {
+      "id": "5f9b1a6a3b37",
+      "title": "115 网盘又送空间了，免费领取最高 90tb",
+      "url": "https://www.v2ex.com/t/1263582",
+      "source": "V2EX",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "2027-02-20",
+      "ts": 1796876134,
+      "fetched_at": 1797473590,
+      "summary": "注册年限每满一年 5TB，最多 90TB， 还有 900 元 18 年的 vip 活动到元宵节 2027 年 02 月 20 日(周六) 23:59:59 结束 活动链接 https://115.com/storage/endorse > 注意：没开通 VIP 每月最高上传 50",
+      "summary_zh": "注册年限每满一年 5TB，最多 90TB， 还有 900 元 18 年的 vip 活动到元宵节 2027 年 02 月 20 日(周六) 23:59:59 结束 活动链接 > 注意：没开通 VIP 每月最高上传 50"
     }
   ],
   "held": [
