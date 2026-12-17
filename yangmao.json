@@ -1,8 +1,35 @@
 {
-  "version": 183,
-  "updatedAt": "2026-12-18T01:54:53+08:00",
-  "fingerprint": "65d597a533682e00b09f7caaadb27f9a42aa4b371f35fbfafbcdf40adc04a5a7",
+  "version": 184,
+  "updatedAt": "2026-12-18T02:32:28+08:00",
+  "fingerprint": "e10f3b4c2a411bc86d6cabee7ef74a8d9ed952f4a1ebd25b99d9ce77454271b7",
   "items": [
+    {
+      "id": "753143f3ff60",
+      "title": "OneStats",
+      "url": "https://www.producthunt.com/products/onestats",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797532143,
+      "fetched_at": 1797502945,
+      "summary": "37 million official statistics on a 3D globe, free API",
+      "title_zh": "OneStats：3700 万个 3D 地球官方统计数据，免费 API",
+      "summary_zh": "3700 万个 3D 地球官方统计数据，免费 API"
+    },
+    {
+      "id": "4c22dfc16544",
+      "title": "Mothers&Sisters – a free app for women to build communities and teach",
+      "url": "https://mothersnsisters.com/",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797530137,
+      "fetched_at": 1797532295,
+      "summary": "",
+      "title_zh": "Mothers&Sisters – 一款供女性建立社区和教学的免费应用程序"
+    },
     {
       "id": "bab1b07defea",
       "title": "未经开发的muse道德站在制高点",
@@ -40,8 +67,8 @@
       "ts": 1797529204,
       "fetched_at": 1797530037,
       "summary": "PSL Scale is a free web tool that rates faces on the 1–8 PSL scale using AI. Upload a photo, get a score in seconds — plus a breakdown acros",
-      "summary_zh": "PSL Scale 是一款免费的网络工具，可使用 AI 对面孔进行 1-8 PSL 评分。上传照片，几秒钟内即可获得分数 - 以及详细的 acros",
-      "title_zh": "使用 AI 对面孔进行 1-8 PSL 评分：PSL 评分的工作原理"
+      "title_zh": "使用 AI 对面孔进行 1-8 PSL 评分：PSL 评分的工作原理",
+      "summary_zh": "PSL Scale 是一款免费的网络工具，可使用 AI 对面孔进行 1-8 PSL 评分。上传照片，几秒钟内即可获得分数 - 以及详细的 acros"
     },
     {
       "id": "1c6e9e03536e",
@@ -122,20 +149,6 @@
       "fetched_at": 1797525457,
       "summary": "狗头保命，我先给大家试试水在闲鱼、贴吧、NodeSeek、V2EX、恩山、知乎、B站或者任意论坛，宣传的115靓号网址：https://hotclaw.site口令：115888就可以免费领取一个80T永久空间的账号",
       "summary_zh": "狗头保命，我先给大家试试水在闲鱼、贴吧、NodeSeek、V2EX、恩山、知乎、B站或者任意论坛，宣传的115靓号网址："
-    },
-    {
-      "id": "753143f3ff60",
-      "title": "OneStats",
-      "url": "https://www.producthunt.com/products/onestats",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797524935,
-      "fetched_at": 1797502945,
-      "summary": "37 million official statistics on a 3D globe, free API",
-      "title_zh": "OneStats：3700 万个 3D 地球官方统计数据，免费 API",
-      "summary_zh": "3700 万个 3D 地球官方统计数据，免费 API"
     },
     {
       "id": "6b3c991c5158",
@@ -1080,19 +1093,6 @@
       "fetched_at": 1797473590,
       "summary": "",
       "title_zh": "将 NixOS 部署到 Oracle Cloud 免费层级 ARM 实例 (2025)"
-    },
-    {
-      "id": "3eebb7012506",
-      "title": "Panel: Emacs, LLMs, and Free Software",
-      "url": "https://emacsconf.org/2026/talks/llms/",
-      "source": "Hacker News",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797275179,
-      "fetched_at": 1797473590,
-      "summary": "",
-      "title_zh": "小组讨论：Emacs、法学硕士和自由软件"
     },
     {
       "id": "10c0285793e3",
