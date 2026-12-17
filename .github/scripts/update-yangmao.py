@@ -487,7 +487,7 @@ def acceptable(item):
     if item["source"] in ARTICLE_SOURCES and ARTICLE_STYLE.search(item["title"]) and not STRONG_OFFER.search(blob_sig):
         return False
     # 标题带真实价格（$2.10/mo 这类）且标题没有免费/0元：付费帖，免费月之类话术不放行
-    if re.search(r"(?:US\$|\$|¥)\s*[1-9]\d*(\.\d+)?", item["title"]) and not re.search(r"(免费|0\s*元|零元|\$\s*0(?![.,\d]))", item["title"]):
+    if re.search(r"(?:US\$|\$|¥|€)\s*[1-9]\d*(\.\d+)?|\d+\s*%\s*off", item["title"], re.I) and not re.search(r"(免费|0\s*元|零元|\$\s*0(?![.,\d]))", item["title"]):
         return False
     if PAID_BLOB.search(blob) and not has_offer:
         return False
