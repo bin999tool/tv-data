@@ -1,7 +1,7 @@
 {
-  "version": 184,
-  "updatedAt": "2026-12-18T02:32:28+08:00",
-  "fingerprint": "e10f3b4c2a411bc86d6cabee7ef74a8d9ed952f4a1ebd25b99d9ce77454271b7",
+  "version": 185,
+  "updatedAt": "2026-12-18T03:59:39+08:00",
+  "fingerprint": "fb41181c88b804e47e48b1a7ef18440701f796cd1e5ef19be71082bd0a2e943d",
   "items": [
     {
       "id": "753143f3ff60",
@@ -11,11 +11,24 @@
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1797532143,
+      "ts": 1797536823,
       "fetched_at": 1797502945,
       "summary": "37 million official statistics on a 3D globe, free API",
       "title_zh": "OneStats：3700 万个 3D 地球官方统计数据，免费 API",
       "summary_zh": "3700 万个 3D 地球官方统计数据，免费 API"
+    },
+    {
+      "id": "9ba271275b08",
+      "title": "jio或免费学生已无法调用aistudio里的4n",
+      "url": "https://www.nodeseek.com/post-1137639-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797536765,
+      "fetched_at": 1797537521,
+      "summary": "刚刚得知噩耗，目前应该只有APP端的可以用了",
+      "summary_zh": "刚刚得知噩耗，目前应该只有APP端的可以用了"
     },
     {
       "id": "4c22dfc16544",
@@ -390,19 +403,6 @@
       "ts": 1797493840,
       "fetched_at": 1797493876,
       "summary": ""
-    },
-    {
-      "id": "9da3ca849914",
-      "title": "Gemini agent",
-      "url": "https://www.nodeseek.com/post-1136278-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797493652,
-      "fetched_at": 1797493876,
-      "summary": "美区Pro账号，用美区IP，可以显示出Geminipersonagent了刚试了下我几个免费号没出，只有Pro出来了沙箱的配置是Debian2C8G",
-      "summary_zh": "美区Pro账号，用美区IP，可以显示出Geminipersonagent了刚试了下我几个免费号没出，只有Pro出来了沙箱的配置是Debian2C8G"
     },
     {
       "id": "e15021074178",
