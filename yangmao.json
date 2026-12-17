@@ -1,8 +1,21 @@
 {
-  "version": 165,
-  "updatedAt": "2026-12-17T11:02:16+08:00",
-  "fingerprint": "23115db933cc6b0ac31117a8f95d7cf02cfd819657070bd8909f6b4289296654",
+  "version": 166,
+  "updatedAt": "2026-12-17T11:40:57+08:00",
+  "fingerprint": "644d3bac947e1ca645f4afc14b58824150dfdf96c4ab8a2b2a051e4fae326174",
   "items": [
+    {
+      "id": "870bea9a3f07",
+      "title": "AI free tier will be abused. Here's what we did about it",
+      "url": "https://trytex.ai/blog/free-credit-is-cash",
+      "source": "Hacker News",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797476786,
+      "fetched_at": 1797478811,
+      "summary": "",
+      "title_zh": "AI免费套餐将被滥用。这是我们对此所做的"
+    },
     {
       "id": "a43da82f3cd5",
       "title": "大家被豆包工作套路没",
@@ -1095,20 +1108,6 @@
       "summary": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
       "title_zh": "RitOnchain/awesome-free-ai-apis：每个免费 AI API 的精选工厂：89 个经过验证的提供商、458 个免费模型以及每月多达 200,000 个免费请求。",
       "summary_zh": "每个免费 AI API 的精选工厂：89 个经过验证的提供商、458 个免费模型以及每月多达 200,000 个免费请求。"
-    },
-    {
-      "id": "eb5ead3d0e79",
-      "title": "Show HN: Free MCP server for getting Google Play appdata",
-      "url": "https://mcp.andro.io/",
-      "source": "Hacker News",
-      "category": "服务器与容器",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796889211,
-      "fetched_at": 1797473590,
-      "summary": "I've run andro.io an Android apps catalog for years. I exposed it as a public MCP server so you can analyse Google Play from your own agent",
-      "title_zh": "Show HN：用于获取 Google Play 应用程序数据的免费 MCP 服务器",
-      "summary_zh": "我多年来一直运行 andro.io 一个 Android 应用程序目录。我将其公开为公共 MCP 服务器，以便您可以从自己的代理分析 Google Play"
     }
   ],
   "held": [
