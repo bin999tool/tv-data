@@ -1,8 +1,21 @@
 {
-  "version": 173,
-  "updatedAt": "2026-12-17T18:23:02+08:00",
-  "fingerprint": "35d5cab99b6728ba30ee9e3916589494d6c4b5944c75cea9485ce75026111590",
+  "version": 174,
+  "updatedAt": "2026-12-17T19:10:28+08:00",
+  "fingerprint": "7673ca830ce0e9df3fce2540933485473b455cc362e74710635ebf6dc0fbe27e",
   "items": [
+    {
+      "id": "b63fc9f9a794",
+      "title": "让muse控制instabox的机器全自动做了一个信息收集的导航站",
+      "url": "https://www.nodeseek.com/post-1136746-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797505506,
+      "fetched_at": 1797505785,
+      "summary": "几分钟不到muse就自己做好了，包括自动到哪吒收集JJ数据，到telegram收集emby订阅数据，BGPsession的状态，等等。全自动，非常丝滑，几分钟就搞定。包括instabox的免费机器也是muse自己注册的。",
+      "summary_zh": "几分钟不到muse就自己做好了，包括自动到哪吒收集JJ数据，到telegram收集emby订阅数据，BGPsession的状态，等等。全自动，非常丝滑，几分钟就搞定。包括instabox的免费机器也是muse自己注册的。"
+    },
     {
       "id": "753143f3ff60",
       "title": "OneStats",
@@ -11,11 +24,25 @@
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1797502878,
+      "ts": 1797505404,
       "fetched_at": 1797502945,
       "summary": "37 million official statistics on a 3D globe, free API",
-      "summary_zh": "3700 万个 3D 地球官方统计数据，免费 API",
-      "title_zh": "OneStats：3700 万个 3D 地球官方统计数据，免费 API"
+      "title_zh": "OneStats：3700 万个 3D 地球官方统计数据，免费 API",
+      "summary_zh": "3700 万个 3D 地球官方统计数据，免费 API"
+    },
+    {
+      "id": "3d1d8ba677a2",
+      "title": "Best Free Website Security Scanner in 2026: 7 Tools Compared for Non-Technical Owners",
+      "url": "https://dev.to/hackerme/best-free-website-security-scanner-in-2026-7-tools-compared-for-non-technical-owners-54k8",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797504988,
+      "fetched_at": 1797505785,
+      "summary": "Originally published on the HackerMe blog . If you want one free tool to start with, use HackerMe for a plain-English check of the whole out",
+      "summary_zh": "最初发布于 HackerMe 博客。如果您想要一个免费工具作为开始，请使用 HackerMe 对整个过程进行简单的英语检查",
+      "title_zh": "2026 年最佳免费网站安全扫描器：针对非技术所有者的 7 种工具比较"
     },
     {
       "id": "9b2d40a20bfa",
@@ -511,19 +538,6 @@
       "summary_zh": "谷歌真是大善人啊免费1个月还可以用gemini和agy就是不知道额度怎么算的查了半天不知道额度是多少"
     },
     {
-      "id": "ad7181d59580",
-      "title": "Gemini智能体还是很厉害的 🤣",
-      "url": "https://www.nodeseek.com/post-1135217-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797442238,
-      "fetched_at": 1797443491,
-      "summary": "还有免费的中国宣传片呢",
-      "summary_zh": "还有免费的中国宣传片呢"
-    },
-    {
       "id": "d369ed0b1b07",
       "title": "meghlabs/mh-apo-domains：Free subdomains under mh-apo.com by MeghLabs",
       "url": "https://github.com/meghlabs/mh-apo-domains",
@@ -590,20 +604,6 @@
       "summary": "Consider a team that routes failed batch calls to a model that looks free and open. Rejection responses consume queue time and leave items u",
       "summary_zh": "考虑一个团队，将失败的批量调用路由到一个看起来免费且开放的模型。拒绝响应会消耗排队时间并留下物品",
       "title_zh": "在重试次数过多的情况下，免费模型容量是一个冒险的选择"
-    },
-    {
-      "id": "2c9d4f44815c",
-      "title": "I signed up for 42 free cloud/GPU/AI credit offers and recorded what actually arrived",
-      "url": "https://dev.to/olivia1106/i-signed-up-for-42-free-cloudgpuai-credit-offers-and-recorded-what-actually-arrived-5bhk",
-      "source": "Dev.to",
-      "category": "GPU算力",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797437985,
-      "fetched_at": 1797438548,
-      "summary": "Free-tier lists mostly copy the landing page, so I never knew what would actually show up in my account. Over the past few weeks I signed up",
-      "summary_zh": "Free-tier lists mostly copy the landing page, so I never knew what would actually show up in my account.在过去的几周里我注册了",
-      "title_zh": "我注册了 42 个免费云/GPU/AI 积分优惠并记录了实际到达的内容"
     },
     {
       "id": "6de7b528a52c",
