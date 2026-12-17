@@ -1,8 +1,22 @@
 {
-  "version": 179,
-  "updatedAt": "2026-12-17T23:15:03+08:00",
-  "fingerprint": "ceb8b2498450755cb97c5741882c438923d609e5a1445d54d0be9f71e0c0c8d3",
+  "version": 180,
+  "updatedAt": "2026-12-17T23:58:10+08:00",
+  "fingerprint": "5d10c7ad138d18c41e11d6daa71a7bfe54ff484e828ec428e2c44aa3b0fa50ab",
   "items": [
+    {
+      "id": "d08a760cf57e",
+      "title": "Free woodworking design software",
+      "url": "https://dev.to/frediker/free-woodworking-design-software-153d",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797523073,
+      "fetched_at": 1797523023,
+      "summary": "BenchUp is free woodworking design software for Windows that lets you design furniture in 3D, create wood joints, and generate cutting plans",
+      "summary_zh": "BenchUp 是适用于 Windows 的免费木工设计软件，可让您以 3D 方式设计家具、创建木接头并生成切割计划",
+      "title_zh": "免费木工设计软件"
+    },
     {
       "id": "753143f3ff60",
       "title": "OneStats",
@@ -11,7 +25,7 @@
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1797518108,
+      "ts": 1797522891,
       "fetched_at": 1797502945,
       "summary": "37 million official statistics on a 3D globe, free API",
       "title_zh": "OneStats：3700 万个 3D 地球官方统计数据，免费 API",
@@ -576,20 +590,6 @@
       "summary_zh": "交易机器人是否有效是一个数据问题，所以这里是数据。四个数据集，在 CC BY 4.0 下在 Hugging Face 上免费，每个数据集都是 CSV 或"
     },
     {
-      "id": "6312832aa3a9",
-      "title": "Get paid to fix slow websites, with free tools",
-      "url": "https://dev.to/ianwieds/get-paid-to-fix-slow-websites-with-free-tools-12l9",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797447600,
-      "fetched_at": 1797448753,
-      "summary": "Small businesses pay to have a slow website fixed. Two companies I checked charge $229 and $995 for one site. Much of that work is boring: s",
-      "summary_zh": "小企业付费修复速度缓慢的网站。我检查过的两家公司的一个网站收费分别为 229 美元和 995 美元。大部分工作都很无聊：s",
-      "title_zh": "使用免费工具修复缓慢的网站即可获得报酬"
-    },
-    {
       "id": "c733c3c8de6b",
       "title": "Show HN: Tantool – 83 free online tools, no sign-up",
       "url": "https://www.tantool.online/",
@@ -1150,6 +1150,20 @@
       "summary_zh": "让本地免费模型（Qwen Code）在您的存储库中编写真实代码，而 Claude 计划每个任务并检查结果"
     },
     {
+      "id": "88a43c19211f",
+      "title": "Ngln01ennn/unbanned：Run Claude Code, Codex, Cline, and Cursor for $0 on free AI API tiers with automatic failover.",
+      "url": "https://github.com/Ngln01ennn/unbanned",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797076110,
+      "fetched_at": 1797523023,
+      "summary": "Run Claude Code, Codex, Cline, and Cursor for $0 on free AI API tiers with automatic failover.",
+      "title_zh": "Ngln01ennn/unbanned：在免费的 AI API 层上以 0 美元的价格运行 Claude Code、Codex、Cline 和 Cursor，并具有自动故障转移功能。",
+      "summary_zh": "在免费的 AI API 层上以 0 美元的价格运行 Claude Code、Codex、Cline 和 Cursor，并具有自动故障转移功能。"
+    },
+    {
       "id": "c5d8cfb44576",
       "title": "Tips for running Go services reliably on strict 256 MB RAM containers (OOM & DNS gotchas)",
       "url": "https://lowendtalk.com/discussion/224939/tips-for-running-go-services-reliably-on-strict-256-mb-ram-containers-oom-dns-gotchas",
@@ -1190,20 +1204,6 @@
       "summary": "Hi everyone, I'm looking for a VPS in Turkey. If you have any available offers, please feel free to share them here or send me a PM. Thanks!",
       "title_zh": "寻找土耳其的VPS",
       "summary_zh": "大家好，我正在土耳其寻找 VPS。如果您有任何可用的优惠，请随时在这里分享或给我发私信。谢谢！"
-    },
-    {
-      "id": "107db3e6f6e4",
-      "title": "RitOnchain/awesome-free-ai-apis：Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200",
-      "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
-      "source": "GitHub",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796916080,
-      "fetched_at": 1797450904,
-      "summary": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
-      "title_zh": "RitOnchain/awesome-free-ai-apis：每个免费 AI API 的精选工厂：89 个经过验证的提供商、458 个免费模型以及每月多达 200,000 个免费请求。",
-      "summary_zh": "每个免费 AI API 的精选工厂：89 个经过验证的提供商、458 个免费模型以及每月多达 200,000 个免费请求。"
     }
   ],
   "held": [
