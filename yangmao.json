@@ -1,8 +1,35 @@
 {
-  "version": 181,
-  "updatedAt": "2026-12-18T00:38:30+08:00",
-  "fingerprint": "3fe9615076895cefdbc10fddb2bd684fce7253c0f0eef07d27213e0b53bcad09",
+  "version": 182,
+  "updatedAt": "2026-12-18T01:17:48+08:00",
+  "fingerprint": "9d526c92549c79fcf00baf9914a5c28ef248e3d44a22f389caaa79ddb13a21de",
   "items": [
+    {
+      "id": "4c8fcfbbd05c",
+      "title": "A free MCP server that tells your AI agent what's actually bookable right now",
+      "url": "https://dev.to/tosh_koevoets_c167a1efc0b/a-free-mcp-server-that-tells-your-ai-agent-whats-actually-bookable-right-now-202k",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797527787,
+      "fetched_at": 1797527807,
+      "summary": "Ask any AI assistant \"which sauna in Amsterdam still has room for two tonight?\" and you'll get a polite list of venue names, followed by som",
+      "summary_zh": "询问人工智能助手“阿姆斯特丹哪家桑拿浴室今晚还有空间容纳两个人？”你会得到一份礼貌的场地名称列表，后面是一些",
+      "title_zh": "免费的 MCP 服务器，告诉您的 AI 代理现在实际可预订的商品"
+    },
+    {
+      "id": "1306754faeda",
+      "title": "Muse生成视频每周设置了上限",
+      "url": "https://www.nodeseek.com/post-1137552-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797527150,
+      "fetched_at": 1797527807,
+      "summary": "普通号每周就只能6条多点了要继续生成就得买会员了看来Muse已死2个月免费战略圈粉全球还是迎来了转变商业模式有了人就要割韭菜了",
+      "summary_zh": "普通号每周就只能6条多点了要继续生成就得买会员了看来Muse已死2个月免费战略圈粉全球还是迎来了转变商业模式有了人就要割韭菜了"
+    },
     {
       "id": "a9ea3eb1998f",
       "title": "115薅羊毛福利",
@@ -539,18 +566,6 @@
       "summary_zh": "适用于 Mac 上每个应用程序的免费 AI 自动完成功能"
     },
     {
-      "id": "107db85aaf34",
-      "title": "【慢讯】妙妙屋X、MMWX推出永久版、已上架苹果商店MeowX、免费试用码",
-      "url": "https://www.nodeseek.com/post-1135445-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797470697,
-      "fetched_at": 1797470772,
-      "summary": ""
-    },
-    {
       "id": "567d4fc73d39",
       "title": "[开源自荐] Meeting.rs：我认为视频会议隐私是一种基本人权，所以做了一个永久免费的视频会议工具",
       "url": "https://www.v2ex.com/t/1265334",
@@ -642,20 +657,6 @@
       "fetched_at": 1797441240,
       "summary": "",
       "title_zh": "Show HN：模型上下文协议 (MCP) 服务器的免费安全扫描器"
-    },
-    {
-      "id": "7d8fc5501b33",
-      "title": "Free Model Capacity Is a Risky Bet Under Heavy Retries",
-      "url": "https://dev.to/dawnharris172/free-model-capacity-is-a-risky-bet-under-heavy-retries-3lon",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797438128,
-      "fetched_at": 1797438548,
-      "summary": "Consider a team that routes failed batch calls to a model that looks free and open. Rejection responses consume queue time and leave items u",
-      "summary_zh": "考虑一个团队，将失败的批量调用路由到一个看起来免费且开放的模型。拒绝响应会消耗排队时间并留下物品",
-      "title_zh": "在重试次数过多的情况下，免费模型容量是一个冒险的选择"
     },
     {
       "id": "6de7b528a52c",
