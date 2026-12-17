@@ -1,8 +1,77 @@
 {
-  "version": 172,
-  "updatedAt": "2026-12-17T16:44:18+08:00",
-  "fingerprint": "8d55b4ea20ec379725a36924483d07d6ccc1f544b1d78a1c775ad4a89382fda8",
+  "version": 173,
+  "updatedAt": "2026-12-17T18:23:02+08:00",
+  "fingerprint": "35d5cab99b6728ba30ee9e3916589494d6c4b5944c75cea9485ce75026111590",
   "items": [
+    {
+      "id": "753143f3ff60",
+      "title": "OneStats",
+      "url": "https://www.producthunt.com/products/onestats",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797502878,
+      "fetched_at": 1797502945,
+      "summary": "37 million official statistics on a 3D globe, free API",
+      "summary_zh": "3700 万个 3D 地球官方统计数据，免费 API",
+      "title_zh": "OneStats：3700 万个 3D 地球官方统计数据，免费 API"
+    },
+    {
+      "id": "9b2d40a20bfa",
+      "title": "基于nndesk深度二开了一个远程程序 大家说取什么名字好听呢",
+      "url": "https://www.nodeseek.com/post-1136639-1",
+      "source": "NodeSeek",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797502556,
+      "fetched_at": 1797502945,
+      "summary": "开发一个远程程序原因有以下几点：1、起因是国内远程都很糊，不开会员没法用2、uu远程收费，免费版太糊了3、个人远程工作较多，需要一个特别清晰的远程，轻量好用4、苦天下远程旧已5、自己本身也在学习uu的一些巧妙的设计，刚好nndesk也发布出来，于我的思想不谋而合，索性直接基于nn",
+      "summary_zh": "开发一个远程程序原因有以下几点：1、起因是国内远程都很糊，不开会员没法用2、uu远程收费，免费版太糊了3、个人远程工作较多，需要一个特别清晰的远程，轻量好用4、苦天下远程旧已5、自己本身也在学习uu的一些巧妙的设计，刚好nndesk也发布出来，于我的思想不谋而合，索性直接基于nn"
+    },
+    {
+      "id": "5c4b92170688",
+      "title": "Free Manufacturing Calculators: OEE, Takt Time, Cycle Time & CNC Speeds and Feeds (60 Tools, No Signup)",
+      "url": "https://dev.to/bellal_hossain_057bfd620a/free-manufacturing-calculators-oee-takt-time-cycle-time-cnc-speeds-and-feeds-60-tools-no-5den",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797502470,
+      "fetched_at": 1797502945,
+      "summary": "Manufacturing performance comes down to a handful of numbers: how much time is available, how fast each part is made, how many parts are goo",
+      "summary_zh": "制造绩效归结为几个数字：可用时间有多少、每个零件的制造速度有多快、有多少零件是合格的",
+      "title_zh": "免费制造计算器：OEE、节拍时间、周期时间以及 CNC 速度和进给（60 个工具，无需注册）"
+    },
+    {
+      "id": "772e74c27860",
+      "title": "60 Free Legal & Contract Calculators: Deadlines, Late Fees & Contract Value (No Signup)",
+      "url": "https://dev.to/bellal_hossain_057bfd620a/60-free-legal-contract-calculators-deadlines-late-fees-contract-value-no-signup-4gli",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797502322,
+      "fetched_at": 1797502945,
+      "summary": "Contracts are full of numbers that are surprisingly easy to get wrong under time pressure: A notice period counted from the wrong day An aut",
+      "summary_zh": "合同中充满了在时间压力下很容易出错的数字：通知期从错误的日期开始计算",
+      "title_zh": "60 个免费法律和合同计算器：截止日期、滞纳金和合同价值（无需注册）"
+    },
+    {
+      "id": "80d8960c0af2",
+      "title": "Switching a side project to 100M free tokens on an OpenAI-compatible API",
+      "url": "https://dev.to/eslamsayed/switching-a-side-project-to-100m-free-tokens-on-an-openai-compatible-api-4b8m",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797499942,
+      "fetched_at": 1797502945,
+      "summary": "I have been testing a free tier that gives 100 million tokens on DeepSeek V4.1 Flash. The part worth writing about is not the size of the qu",
+      "summary_zh": "我一直在 DeepSeek V4.1 Flash 上测试提供 1 亿代币的免费套餐。值得写的部分不是 qu 的大小",
+      "title_zh": "在 OpenAI 兼容 API 上将副项目切换为 1 亿免费代币"
+    },
     {
       "id": "1f1cbbee2b48",
       "title": "dot也有额度的，有图为证",
@@ -550,19 +619,6 @@
       "summary_zh": "Mac 硬盘小，Xcode 和各种包管理器的缓存又很能长，隔段时间就得手动清一遍。清理软件试过一些，要么订阅，要么太重，就自己写了一个，叫「轻扫清理」，英文名 Whisk。 安装包 3 MB 多，Swift + SwiftUI 写的，我自己的机器上扫一遍不到 2 秒。 ![扫描]"
     },
     {
-      "id": "10508529ce83",
-      "title": "这些是不是都可以免费活动 GPT 额度啊？我看好像之前有人发过，没试过",
-      "url": "https://www.nodeseek.com/post-1135067-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797436111,
-      "fetched_at": 1797436213,
-      "summary": "我看好像之前有人发过，没试过",
-      "summary_zh": "我看好像之前有人发过，没试过"
-    },
-    {
       "id": "a8abcf017217",
       "title": "chuongmep/bim-skills：Turned a whole BIM team's know-how into skills for AI agents. Free and open source.",
       "url": "https://github.com/chuongmep/bim-skills",
@@ -1026,20 +1082,6 @@
       "title_zh": "过去几个月 Kaggle 的免费 G​​PU 消耗量翻了一番"
     },
     {
-      "id": "a255c346ee83",
-      "title": "Free for Students in India: 19 Offers That Actually Accept Indian College IDs",
-      "url": "https://dev.to/sh20raj/free-for-students-in-india-19-offers-that-actually-accept-indian-college-ids-2627",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797166381,
-      "fetched_at": 1797473590,
-      "summary": "Most \"free for students\" lists are written for American students with a .edu email. Half those offers never open in India, and the other hal",
-      "title_zh": "印度学生免费：19 个实际上接受印度大学 ID 的录取通知书",
-      "summary_zh": "大多数“学生免费”列表都是为使用 .edu 电子邮件的美国学生编写的。其中一半的优惠从未在印度开放，另一半"
-    },
-    {
       "id": "906bf797be7a",
       "title": "**Title: Oracle Cloud Free Tier Signup – Recent Experiences and ABC Errors**",
       "url": "https://lowendtalk.com/discussion/224966/title-oracle-cloud-free-tier-signup-recent-experiences-and-abc-errors",
@@ -1054,20 +1096,6 @@
       "summary_zh": "大家好，我正在尝试注册 Oracle Cloud 免费套餐，但帐户创建过程不断失败，并出现 ABC 错误。我立足于我"
     },
     {
-      "id": "5e423bae2e53",
-      "title": "I Automated Checking for a Free NatBox VPS Every Hour. Here's What Actually Happens.",
-      "url": "https://dev.to/tyngsun23/i-automated-checking-for-a-free-natbox-vps-every-hour-heres-what-actually-happens-1d1l",
-      "source": "Dev.to",
-      "category": "服务器与容器",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797129656,
-      "fetched_at": 1797473590,
-      "summary": "This post is my entry for the NatBox writing contest (Dec 1–15). One honest note up front: I still have never got a NatBox server. What foll",
-      "title_zh": "我每小时自动检查是否有免费的 NatBox VPS。这是实际发生的情况。",
-      "summary_zh": "这篇文章是我参加 NatBox 写作比赛（12 月 1 日至 15 日）的参赛作品。前面的一个诚实的说明：我仍然没有得到 NatBox 服务器。接下来会发生什么"
-    },
-    {
       "id": "1e63b718e21e",
       "title": "Cheap or free HTTP/Socks proxy with US IP",
       "url": "https://lowendtalk.com/discussion/224964/cheap-or-free-http-socks-proxy-with-us-ip",
@@ -1080,20 +1108,6 @@
       "summary": "I need a cheap or free US proxy for streaming. It just needs to be a US IP (I use a VPS for it which is really low end) but I really want to",
       "title_zh": "具有美国 IP 的廉价或免费 HTTP/Socks 代理",
       "summary_zh": "我需要一个便宜或免费的美国流媒体代理。它只需要是一个美国 IP（我使用的是 VPS，这确实是低端的），但我真的很想要"
-    },
-    {
-      "id": "a988c0294822",
-      "title": "OpenRouter Free Tier: Muse Ember 1.1, Flint 1.1, LFM3-1.7B Benchmarks",
-      "url": "https://dev.to/pyvrenblog/openrouter-free-tier-muse-ember-11-flint-11-lfm3-17b-benchmarks-23j4",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797098423,
-      "fetched_at": 1797473590,
-      "summary": "TL;DR: Muse Ember 1.1 delivers 1,048,576-token context on OpenRouter free tier; Flint 1.1 and LFM3-1.7B cap at 262,144 tokens. LFM3-1.7B lis",
-      "title_zh": "OpenRouter 免费套餐：Muse Ember 1.1、Flint 1.1、LFM3-1.7B 基准测试",
-      "summary_zh": "TL;DR：Muse Ember 1.1 在 OpenRouter 免费套餐上提供 1,048,576 个代币上下文； Flint 1.1 和 LFM3-1.7B 上限为 262,144 个代币。 LFM3-1.7B Lis"
     },
     {
       "id": "57930e49e298",
