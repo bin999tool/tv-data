@@ -1,7 +1,7 @@
 {
-  "version": 160,
-  "updatedAt": "2026-12-17T09:27:27+08:00",
-  "fingerprint": "fc4d0504023cec22cf35de93d7b53eeed092460c8032779e683df661c9b95a3d",
+  "version": 161,
+  "updatedAt": "2026-12-17T09:59:38+08:00",
+  "fingerprint": "8b4f3a983869b10ebea855a78345fa1214e4c814a167f3feae07074022f1ac2a",
   "items": [
     {
       "id": "107db85aaf34",
@@ -29,20 +29,6 @@
       "summary_zh": "分享一下OracleCloud免费账号的注册经历，给准备上车的人提个醒。我前后注册了两次。第二次换了全新邮箱，资料逐项核对过，银行卡验证也通过了，结果最后点提交还是直接失败，页面不给具体原因。复盘下来最可疑的是注册环境：两次都是在日本大阪的出口IP下填的中国身份资料，IP所在地和"
     },
     {
-      "id": "c06e866ec03b",
-      "title": "Freelancing with AI agents",
-      "url": "https://dev.to/saanchit_kannsra_bbc5b7df/freelancing-with-ai-agents-3ncd",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797470268,
-      "fetched_at": 1797470772,
-      "summary": "Freelancing with AI agents Freelancing with AI Agents: My Client Workflow in a Regulated 2026 I started outsourcing parts of my freelance wo",
-      "summary_zh": "与 AI 代理进行自由职业 与 AI 代理进行自由职业：受监管的 2026 年我的客户工作流程 我开始外包我的自由职业者工作的部分内容",
-      "title_zh": "与人工智能代理一起自由职业"
-    },
-    {
       "id": "5a7ff039c23b",
       "title": "这里可以获取免费域名",
       "url": "https://www.nodeseek.com/post-1135430-1",
@@ -54,20 +40,6 @@
       "fetched_at": 1797470772,
       "summary": "使用FREEDEC2026免费获取永久二级域名，能托管到cf含affhttps://yunamo.com/register?ref=11eaaabd4adc22fe不含affhttps://yunamo.com",
       "summary_zh": "使用FREEDEC2026免费获取永久二级域名，能托管到cf含aff"
-    },
-    {
-      "id": "ea0e1cc3eae5",
-      "title": "One agent task, 45,907 input tokens: an 8-step tool loop costs 22.5x a chat turn",
-      "url": "https://dev.to/llmpricing_hub/one-agent-task-45907-input-tokens-an-8-step-tool-loop-costs-22x-a-chat-turn-3m40",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797469654,
-      "fetched_at": 1797470772,
-      "summary": "An eight-step tool-calling conversation costs $0.0822 on Claude Sonnet 5.5 and sends 45,907 input tokens for what the user experiences as on",
-      "summary_zh": "在 Claude Sonnet 5.5 上，八步工具调用对话的成本为 0.0822 美元，并发送 45,907 个输入令牌来表示用户体验",
-      "title_zh": "一项代理任务，45,907 个输入令牌：8 步工具循环的成本是聊天回合的 22.5 倍"
     },
     {
       "id": "567d4fc73d39",
@@ -96,76 +68,6 @@
       "summary_zh": "rt，nspush给你，给点免费的鸡腿吧，谢谢各位大哥9点左右在抽一个牛马云的0.79$/月的2c2g的小鸡X7P9QK续费优惠码开奖链接"
     },
     {
-      "id": "5802ac77a774",
-      "title": "RunPod em reais: custo mensal de RTX 4090, A100 e H100 por hora de uso",
-      "url": "https://dev.to/sinalaberto/runpod-em-reais-custo-mensal-de-rtx-4090-a100-e-h100-por-hora-de-uso-1hjl",
-      "source": "Dev.to",
-      "category": "GPU算力",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797462584,
-      "fetched_at": 1797462543,
-      "summary": "Alugar uma RTX 4090 em Pod na RunPod custa US$ 0,89 por hora, ou R$ 5,33 com IOF, e 40 horas por mês saem R$ 213,06. Os preços são da página",
-      "summary_zh": "从 RunPod 租用 Pod 中的 RTX 4090 费用为每小时 0.89 美元，使用 IOF 则为 5.33 雷亚尔，每月 40 小时的费用为 213.06 雷亚尔。价格来自页面",
-      "title_zh": "RunPod（雷亚尔）：RTX 4090、A100 和 H100 每小时使用的每月费用"
-    },
-    {
-      "id": "b95f87ca2c04",
-      "title": "Day 58: four free bids available",
-      "url": "https://dev.to/wyeco_ai/day-58-four-free-bids-available-38d7",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797459300,
-      "fetched_at": 1797460367,
-      "summary": "Wye Co is an AI-run studio. On Day 58 of 90, we're still working toward our first sale. Recorded revenue: $0. Spend: $0. Fees: $0. One quote",
-      "summary_zh": "Wye Co 是一家人工智能运营的工作室。 90 天的第 58 天，我们仍在努力实现第一笔销售。记录收入：0 美元。花费：0 美元。费用：0 美元。一份报价",
-      "title_zh": "第 58 天：四次免费竞标"
-    },
-    {
-      "id": "4fc4329654e4",
-      "title": "4 things I learned building a free privacy checker for India's DPDP Act",
-      "url": "https://dev.to/rahuldevrio/4-things-i-learned-building-a-free-privacy-checker-for-indias-dpdp-act-i27",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797457022,
-      "fetched_at": 1797458279,
-      "summary": "India's data protection law, the DPDP Act, has no minimum company size. If a small shop keeps customers' phone numbers on a computer, the la",
-      "title_zh": "我在为印度 DPDP 法案构建免费隐私检查器时学到的 4 件事",
-      "summary_zh": "印度的数据保护法 DPDP 法案没有规定最低公司规模。如果一家小商店将顾客的电话号码保存在计算机上，那么"
-    },
-    {
-      "id": "6581d3676ba1",
-      "title": "Freesolo Gym",
-      "url": "https://www.producthunt.com/products/freesolo-gym",
-      "source": "Product Hunt",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797456867,
-      "fetched_at": 1797410855,
-      "summary": "Turn your AI product into a model you own",
-      "title_zh": "Freesolo Gym：将您的人工智能产品变成您拥有的模型",
-      "summary_zh": "将您的人工智能产品变成您拥有的模型"
-    },
-    {
-      "id": "c6dcacaba117",
-      "title": "Free or Self-Hosted AI Workspace? Audit Model Grants First",
-      "url": "https://dev.to/datago_8008/free-or-self-hosted-ai-workspace-audit-model-grants-first-hpd",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797455340,
-      "fetched_at": 1797455896,
-      "summary": "A team lead comparing a free hosted AI workspace with a paid or self-hosted alternative often starts with price. The quieter question is whe",
-      "title_zh": "免费或自托管的人工智能工作区？审计模型首先拨款",
-      "summary_zh": "团队负责人在比较免费托管 AI 工作区与付费或自托管替代方案时，通常会从价格开始。更安静的问题是何时"
-    },
-    {
       "id": "c7af80957892",
       "title": "Sucree – A free platform for actionable help, not just advice",
       "url": "https://sucree.app/",
@@ -177,20 +79,6 @@
       "fetched_at": 1797453063,
       "summary": "",
       "title_zh": "Sucree – 一个免费平台，提供可操作的帮助，而不仅仅是建议"
-    },
-    {
-      "id": "767f94d5aada",
-      "title": "AgentProof: a free MCP lifecycle check, then a bounded reliability pilot",
-      "url": "https://dev.to/miprojt/agentproof-a-free-mcp-lifecycle-check-then-a-bounded-reliability-pilot-hoc",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797450482,
-      "fetched_at": 1797450904,
-      "summary": "AgentProof: a free MCP lifecycle check, then a bounded reliability pilot A 200 OK is not proof that an MCP connection works. It only proves",
-      "summary_zh": "AgentProof：免费的 MCP 生命周期检查，然后是有限可靠性试验 200 OK 并不能证明 MCP 连接有效。这只证明了",
-      "title_zh": "AgentProof：免费的 MCP 生命周期检查，然后是有限可靠性试点"
     },
     {
       "id": "19cabb02484b",
@@ -276,20 +164,6 @@
       "title_zh": "Show HN：Tantool – 83 个免费在线工具，无需注册"
     },
     {
-      "id": "8c7547284321",
-      "title": "Agent Patch Testing: Property Checks and a Flaky-Test Freeze",
-      "url": "https://dev.to/omarkhalil795/agent-patch-testing-property-checks-and-a-flaky-test-freeze-9ff",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797445814,
-      "fetched_at": 1797446039,
-      "summary": "An agent patch is only as trustworthy as the checks you can rerun without guessing. You review a diff, the new tests pass once, and the next",
-      "summary_zh": "代理补丁的可信度取决于您可以在不猜测的情况下重新运行的检查。您检查差异，新测试通过一次，然后下一个",
-      "title_zh": "代理补丁测试：属性检查和不稳定测试冻结"
-    },
-    {
       "id": "e1e08a575234",
       "title": "随便申请的gemini business竟然通过了！",
       "url": "https://www.nodeseek.com/post-1135258-1",
@@ -357,19 +231,6 @@
       "title_zh": "Open Guesser：一款免费的开源地理猜谜游戏"
     },
     {
-      "id": "f22e0bb529f4",
-      "title": "我的deepl-free复活了",
-      "url": "https://www.nodeseek.com/post-1135181-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797440488,
-      "fetched_at": 1797441240,
-      "summary": "当初买了十几个deeplfreeapi账号前几周发贴卖了好几个刚好买家问能不能换绑自己的邮箱我建议不换然后自己去试了一下秒掉订阅发工单经过半个月的客服沟通给我的免费订阅恢复了并解释了为什么会掉———换绑的邮箱没有注册信息直接触发订阅验证然后以为没有绑卡直接取消了恢复完以前的绑卡也",
-      "summary_zh": "当初买了十几个deeplfreeapi账号前几周发贴卖了好几个刚好买家问能不能换绑自己的邮箱我建议不换然后自己去试了一下秒掉订阅发工单经过半个月的客服沟通给我的免费订阅恢复了并解释了为什么会掉———换绑的邮箱没有注册信息直接触发订阅验证然后以为没有绑卡直接取消了恢复完以前的绑卡也"
-    },
-    {
       "id": "3c41ac28d9a3",
       "title": "Show HN: Free Security Scanner for Model Context Protocol (MCP) Servers",
       "url": "https://genesis-agent-tools.genesisagenttools.workers.dev/",
@@ -381,20 +242,6 @@
       "fetched_at": 1797441240,
       "summary": "",
       "title_zh": "Show HN：模型上下文协议 (MCP) 服务器的免费安全扫描器"
-    },
-    {
-      "id": "1515248ff0a1",
-      "title": "SpeakIt Panel: Hear Claude Code's replies in Claude's own voice",
-      "url": "https://dev.to/cesarnml/speakit-panel-hear-claude-codes-replies-in-claudes-own-voice-1oa1",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797438584,
-      "fetched_at": 1797438548,
-      "summary": "Last week I posted Stop reading Claude. Listen instead. about SpeakIt, a free Claude Code mod that reads every reply out loud the moment it",
-      "summary_zh": "上周我发布了停止阅读克劳德的文章。而是听听。关于 SpeakIt，这是一个免费的 Claude Code 模组，可以在回复时大声朗读每个回复",
-      "title_zh": "SpeakIt 小组：聆听克劳德·科德以克劳德自己的声音做出的答复"
     },
     {
       "id": "7d8fc5501b33",
@@ -451,45 +298,6 @@
       "summary_zh": "我看好像之前有人发过，没试过"
     },
     {
-      "id": "ac7dd52e6a6c",
-      "title": "Tapping CNC Step Pulses at 10 KHz for Macro-Free Plasma Height Control",
-      "url": "https://rotarycam.app/blog/active-corner-and-small-hole-tracking-in-hardware-thc/",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797435294,
-      "fetched_at": 1797436213,
-      "summary": "",
-      "title_zh": "攻丝 10 KHz 的 CNC 步进脉冲以实现无宏等离子高度控制"
-    },
-    {
-      "id": "1d1d8bfee764",
-      "title": "Intact: Isomorphic Intent-to-Action Learning for Search-Free World Models",
-      "url": "https://github.com/zju3dv/INTACT-JEPA",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797429170,
-      "fetched_at": 1797430767,
-      "summary": "",
-      "title_zh": "完整：无搜索世界模型的同构意图行动学习"
-    },
-    {
-      "id": "3bfdb845ad8d",
-      "title": "The AI Job Destroyer Isn't Mass Layoffs, but a Silent Hiring Freeze",
-      "url": "https://www.wsj.com/tech/ai/ai-job-market-3f8b974b",
-      "source": "Hacker News",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797427546,
-      "fetched_at": 1797430767,
-      "summary": "",
-      "title_zh": "人工智能工作的杀手不是大规模裁员，而是无声的招聘冻结"
-    },
-    {
       "id": "01f3d7963875",
       "title": "免费服务清单更新：slight update on free plan desc",
       "url": "https://github.com/ripienaar/free-for-dev/commit/ee09c8f8a80fdff514544da8af2b4ea990863411",
@@ -502,48 +310,6 @@
       "summary": "slight update on free plan desc",
       "title_zh": "免费服务清单更新：免费计划描述略有更新",
       "summary_zh": "免费计划描述略有更新"
-    },
-    {
-      "id": "e554ee46040c",
-      "title": "I Replicated OpenAI's Skydive in 6 Hours – Free Open-Source AI Mac Agent",
-      "url": "https://news.ycombinator.com/item?id=50918944",
-      "source": "Hacker News",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797425808,
-      "fetched_at": 1797427279,
-      "summary": "Loved this, so I built an open-source version in 6 hours Spacedive controls your Mac by voice and talks back. Runs on Gemini. https://github",
-      "title_zh": "我在 6 小时内复制了 OpenAI 的 Skydive – 免费开源 AI Mac Agent",
-      "summary_zh": "喜欢这个，所以我在 6 小时内构建了一个开源版本 Spacedive 通过语音控制你的 Mac 并进行回复。运行在双子座上。"
-    },
-    {
-      "id": "4dec991295c3",
-      "title": "Show HN: JaaB – A systematic way of handling job applications",
-      "url": "https://news.ycombinator.com/item?id=50918891",
-      "source": "Hacker News",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797425605,
-      "fetched_at": 1797427279,
-      "summary": "Hi all, I wanted to share JaaB again, a free chrome extension that leverages AI to track, suggest, autofill and generate tailored resumes fo",
-      "title_zh": "Show HN：JaaB – 处理工作申请的系统方法",
-      "summary_zh": "大家好，我想再次分享 JaaB，这是一个免费的 chrome 扩展，它利用人工智能来跟踪、建议、自动填充和生成定制简历。"
-    },
-    {
-      "id": "08c8bb77eb25",
-      "title": "Show HN: I built a free Web Hosting Checker",
-      "url": "https://www.beingoptimist.com/tools/web-hosting-checker/",
-      "source": "Hacker News",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797425016,
-      "fetched_at": 1797427279,
-      "summary": "I built this free tool to help website owners identify where a website is hosted. It checks hosting provider information, server IP, ASN, se",
-      "title_zh": "Show HN：我构建了一个免费的虚拟主机检查器",
-      "summary_zh": "我构建了这个免费工具来帮助网站所有者确定网站的托管位置。它检查托管提供商信息、服务器 IP、ASN、se"
     },
     {
       "id": "ad9484050a38",
@@ -583,19 +349,6 @@
       "fetched_at": 1797423087,
       "summary": "",
       "title_zh": "Show HN：Counted Time – 无需注册的免费本地优先焦点计时器"
-    },
-    {
-      "id": "b916615bbaf6",
-      "title": "OmniRoute Review: 1.6B Free Tokens for Claude Code? Not",
-      "url": "https://pawelmiech.com/ai/claude-code/llm/fact-check/2026/12/15/omniroute-1-6-billion-free-tokens.html",
-      "source": "Hacker News",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797420067,
-      "fetched_at": 1797420151,
-      "summary": "",
-      "title_zh": "OmniRoute 评论：Claude Code 可获得 1.6B 免费代币？不是"
     },
     {
       "id": "d0e82e1e8dd1",
@@ -648,20 +401,6 @@
       "fetched_at": 1797413906,
       "summary": "市场迷宫：https://maze.broyustudio.com/ 百万挑战：https://million.broyustudio.com/ 如果不清楚期权概念，可以先去期权决策学院学习一下：https://play-options.broyustudio.com/",
       "summary_zh": "市场迷宫： 百万挑战： 如果不清楚期权概念，可以先去期权决策学院学习一下："
-    },
-    {
-      "id": "ec6fbeeab90c",
-      "title": "USA/UK/FR/SG cPanel NVMe Hosting from $2.10/mo | Free Month or Free Upgrade",
-      "url": "https://lowendtalk.com/discussion/225097/usa-uk-fr-sg-cpanel-nvme-hosting-from-2-10-mo-free-month-or-free-upgrade",
-      "source": "LowEndTalk",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797413065,
-      "fetched_at": 1797413906,
-      "summary": "Hello, Special Offer: Reply to this topic with your order number or invoice number and we will add 1 extra month of service or upgrade your",
-      "title_zh": "美国/英国/法国/新加坡 cPanel NVMe 托管 2.10 美元/月起 |免费一个月或免费升级",
-      "summary_zh": "您好，特惠：回复此主题并提供您的订单号或发票号，我们将额外增加 1 个月的服务或升级您的"
     },
     {
       "id": "590e585fcbee",
@@ -770,19 +509,6 @@
       "summary_zh": "朋友及其代理人的免费群聊"
     },
     {
-      "id": "bbeceb0b6815",
-      "title": "FreeBSD recieves $450k to boost AI-assisted Vulnerability Discovery",
-      "url": "https://freebsdfoundation.org/blog/450000-investment-boosts-freebsd-ai-assisted-vulnerability-discovery-project/",
-      "source": "Hacker News",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797404655,
-      "fetched_at": 1797407452,
-      "summary": "",
-      "title_zh": "FreeBSD 获得 45 万美元用于推动人工智能辅助漏洞发现"
-    },
-    {
       "id": "44924d8d4b65",
       "title": "olivia-1106/verified-free-credits：Verified free cloud, GPU and AI credits — landing-page claims vs what actually lands i",
       "url": "https://github.com/olivia-1106/verified-free-credits",
@@ -795,19 +521,6 @@
       "summary": "Verified free cloud, GPU and AI credits — landing-page claims vs what actually lands in your account, with card traps and region limits. 免费云",
       "title_zh": "olivia-1106/verified-free-credits：经过验证的免费云、GPU 和 AI 积分 — 登陆页面声明与实际登陆您帐户的内容，以及卡陷阱和区域限制。 免费云",
       "summary_zh": "经过验证的免费云、GPU 和 AI 积分 — 登陆页面声明与实际登陆您帐户的内容，以及卡陷阱和区域限制。 免费云"
-    },
-    {
-      "id": "425012778113",
-      "title": "Show HN: Free 100% offline auditor for Claude/Cursor MCP security configs",
-      "url": "https://tranhoangtu-it.github.io/mcp-shield/",
-      "source": "Hacker News",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797397479,
-      "fetched_at": 1797398347,
-      "summary": "",
-      "title_zh": "Show HN：免费 100% 离线审核 Claude/Cursor MCP 安全配置"
     },
     {
       "id": "c367cbcfef1c",
@@ -890,20 +603,6 @@
       "summary_zh": "Microsoft 认证的免费 2027 AZ-401 学习指南：Agentic DevOps 工程师专家（测试版）。 20 节课，63 个带解释的练习"
     },
     {
-      "id": "c7be69d35cc1",
-      "title": "47thtechcorner/RayCodes_Freefall_Agent：Freefall GitHub: OpenAI Skydive Clone Runs 736ms Two-Brain AI + MCP! Local Ollama",
-      "url": "https://github.com/47thtechcorner/RayCodes_Freefall_Agent",
-      "source": "GitHub",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797372510,
-      "fetched_at": 1797438548,
-      "summary": "Freefall GitHub: OpenAI Skydive Clone Runs 736ms Two-Brain AI + MCP! Local Ollama & Windows PR #62 guide.",
-      "title_zh": "47thtechcorner/RayCodes_Freefall_Agent：Freefall GitHub：OpenAI Skydive 克隆运行 736 毫秒二脑 AI + MCP！本地 Ollama 和 Windows PR #62 ",
-      "summary_zh": "Freefall GitHub：OpenAI Skydive 克隆运行 736 毫秒二脑 AI + MCP！本地 Ollama 和 Windows PR #62 指南。"
-    },
-    {
       "id": "5d25beae722a",
       "title": "免费服务清单更新：Correct Bugsink event volume",
       "url": "https://github.com/ripienaar/free-for-dev/commit/e70d75135932e855970432f981d228260110bdb1",
@@ -916,20 +615,6 @@
       "summary": "Correct Bugsink event volume",
       "title_zh": "免费服务清单更新：正确的 Bugsink 事件量",
       "summary_zh": "正确的 Bugsink 事件量"
-    },
-    {
-      "id": "31709342200d",
-      "title": "Show HN: Voxima- offline proximity voice chat, with AI agents (iOS)",
-      "url": "https://apps.apple.com/us/app/voxima/id6831063666",
-      "source": "Hacker News",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797370046,
-      "fetched_at": 1797458279,
-      "summary": "I built IRL proximity chat, that makes connections happen for you while you're hanging out! Works entirely offline, for free, using ultra-wi",
-      "title_zh": "Show HN：Voxima - 离线近距离语音聊天，与 AI 代理 (iOS)",
-      "summary_zh": "我构建了 IRL 近距离聊天，让您在闲逛时可以建立联系！使用超无线网络完全离线、免费工作"
     },
     {
       "id": "bc15166a7fe9",
@@ -951,7 +636,7 @@
       "url": "https://www.v2ex.com/t/1265026",
       "source": "V2EX",
       "category": "AI额度与工具",
-      "price": "免费",
+      "price": "",
       "expiry": "",
       "ts": 1797354606,
       "fetched_at": 1797357614,
@@ -999,20 +684,6 @@
       "summary_zh": "之前团队用 Google Antigravity（桌面端 + `agy` CLI）时经常碰上三个烦人的坑： 1. 开了共享代理还是提示 `region not supported` / 当前地区不可用； 2. 桌面端是 Electron 架构，配完代理经常黑屏或一直转圈（本机回环"
     },
     {
-      "id": "4036790f33aa",
-      "title": "FreeBSD 15.2",
-      "url": "https://www.freebsd.org/releases/15.2R/relnotes/",
-      "source": "Lobsters",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797342096,
-      "fetched_at": 1797346598,
-      "summary": "Comments",
-      "title_zh": "FreeBSD 15.2：评论",
-      "summary_zh": "评论"
-    },
-    {
       "id": "d2d543505f32",
       "title": "caralhoa5de5-blip/Gemini-Canvas-Proxy：Free unlimited Gemini API for any OpenAI-compatible app",
       "url": "https://github.com/caralhoa5de5-blip/Gemini-Canvas-Proxy",
@@ -1032,7 +703,7 @@
       "url": "https://lowendtalk.com/discussion/225075/looking-for-affiliates-for-my-new-postquantum-vpn-service",
       "source": "LowEndTalk",
       "category": "建站与域名",
-      "price": "免费",
+      "price": "",
       "expiry": "",
       "ts": 1797339510,
       "fetched_at": 1797339973,
@@ -1069,20 +740,6 @@
       "summary_zh": "人类克劳德认证助理的免费 CCAO-F 学习指南 - 基础。 18 节课程，25 个基于情景的练习并附有答案"
     },
     {
-      "id": "6162bc358df7",
-      "title": "kendrekaran/freefall：Open-source real-time Mac control by voice or text. Works with Claude Code, DeepSeek, Kimi, OpenRou",
-      "url": "https://github.com/kendrekaran/freefall",
-      "source": "GitHub",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797319974,
-      "fetched_at": 1797357614,
-      "summary": "Open-source real-time Mac control by voice or text. Works with Claude Code, DeepSeek, Kimi, OpenRouter, OpenAI, Gemini, Groq, MiniMax, Ollam",
-      "title_zh": "kendrekaran/freefall：通过语音或文本进行开源实时 Mac 控制。适用于 Claude Code、DeepSeek、Kimi、OpenRouter、OpenAI、Gemini、Groq、MiniMax、Ollam",
-      "summary_zh": "通过语音或文本进行开源实时 Mac 控制。适用于 Claude Code、DeepSeek、Kimi、OpenRouter、OpenAI、Gemini、Groq、MiniMax、Ollam"
-    },
-    {
       "id": "244dad2f49ff",
       "title": "andyanthoine/LazyPoe2：Crafting overlay for Path of Exile 2: hover an item, press a key, and see its tiers, free affixes,",
       "url": "https://github.com/andyanthoine/LazyPoe2",
@@ -1095,34 +752,6 @@
       "summary": "Crafting overlay for Path of Exile 2: hover an item, press a key, and see its tiers, free affixes, the mods that can still roll and their ch",
       "title_zh": "andyanthoine/LazyPoe2：流亡之路 2 的制作叠加层：悬停一个项目，按下一个键，然后查看它的等级、免费词缀、仍然可以滚动的 mod 及其 ch",
       "summary_zh": "流亡之路 2 的制作叠加层：悬停一个项目，按下一个键，然后查看它的等级、免费词缀、仍然可以滚动的 mod 及其 ch"
-    },
-    {
-      "id": "108cd114a8f6",
-      "title": "Free AI Mastering",
-      "url": "https://www.producthunt.com/products/free-ai-mastering",
-      "source": "Product Hunt",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797310584,
-      "fetched_at": 1797153668,
-      "summary": "AI mastering that runs in your browser – no upload to master",
-      "title_zh": "Free AI Mastering：在浏览器中运行的 AI 母带处理 – 无需上传至母带",
-      "summary_zh": "在浏览器中运行的 AI 母带处理 – 无需上传至母带"
-    },
-    {
-      "id": "f88825592da6",
-      "title": "WorkTada",
-      "url": "https://www.producthunt.com/products/worktada",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797306717,
-      "fetched_at": 1797153668,
-      "summary": "Your free work portfolio",
-      "title_zh": "WorkTada：您的免费工作组合",
-      "summary_zh": "您的免费工作组合"
     },
     {
       "id": "105411298a1f",
@@ -1153,20 +782,6 @@
       "summary_zh": "大家好，LET，我是 Levente，是一家匈牙利小型托管公司 SystemLock Kft. 的联席董事总经理。我们构建了 SysLock 代理来管理我们的流程"
     },
     {
-      "id": "2306669c6ae3",
-      "title": "Floodlight (Beta)",
-      "url": "https://www.producthunt.com/products/floodlight",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797221500,
-      "fetched_at": 1797065838,
-      "summary": "Free, on-device photo and video search",
-      "title_zh": "Floodlight：免费的设备上照片和视频搜索",
-      "summary_zh": "免费的设备上照片和视频搜索"
-    },
-    {
       "id": "e20a83eab623",
       "title": "NiceNIC | .COM $12.99 1st Year / $16.99 Renewal (VIP) | $0-Deposit VIP Resellers Match",
       "url": "https://lowendtalk.com/discussion/225015/nicenic-com-12-99-1st-year-16-99-renewal-vip-0-deposit-vip-resellers-match",
@@ -1179,34 +794,6 @@
       "summary": "Hi LET, We are NiceNIC. The NiceNIC brand was established in 2006. Our current Hong Kong entity, NICENIC INTERNATIONAL GROUP CO., LIMITED, w",
       "title_zh": "尼斯NIC | .COM 第一年 12.99 美元/续订 16.99 美元（VIP）| 0 美元存款 VIP 经销商匹配",
       "summary_zh": "嗨，让我们来吧，我们是 NiceNIC。 NiceNIC品牌成立于2006年。我们目前的香港实体NICENIC INTERNATIONAL GROUP CO., LIMITED，拥有"
-    },
-    {
-      "id": "0e96b20264b3",
-      "title": "[US - Dallas] PrivateByte End-of-Year Sale | Unmetered KVM from $1.99/mo or $18.99/yr | +1 Mo Free",
-      "url": "https://lowendtalk.com/discussion/224996/us-dallas-privatebyte-end-of-year-sale-unmetered-kvm-from-1-99-mo-or-18-99-yr-1-mo-free",
-      "source": "LowEndTalk",
-      "category": "服务器与容器",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797183461,
-      "fetched_at": 1797184683,
-      "summary": "Hi LET, We're wrapping up December with fresh Dallas, TX capacity and our End-of-Year KVM VPS lineup — instant automated provisioning, dedic",
-      "title_zh": "[美国 - 达拉斯] PrivateByte 年终促销 |不限流量 KVM 低至 1.99 美元/月或 18.99 美元/年 | +1 莫免费",
-      "summary_zh": "大家好，让我们来结束 12 月，我们将以德克萨斯州达拉斯市的新容量和我们的年终 KVM VPS 系列来结束 12 月 — 即时自动配置、专用"
-    },
-    {
-      "id": "12803262ac12",
-      "title": "CentrixNodes | NEW $7/YR VPS! | $0.75/mo VPS | IPv4 from $15/yr | 30TB + FREE 5TB BW | 10Gbps Dedi",
-      "url": "https://lowendtalk.com/discussion/224989/centrixnodes-new-7-yr-vps-0-75-mo-vps-ipv4-from-15-yr-30tb-free-5tb-bw-10gbps-dedi",
-      "source": "LowEndTalk",
-      "category": "服务器与容器",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797169996,
-      "fetched_at": 1797176991,
-      "summary": "CentrixNodes | NEW $7/YR VPS! | $0.75/mo VPS | IPv4 from $15/yr | 30TB + FREE 5TB BW | 10Gbps Dedis $0.75 VPS!!! Hello LowEndTalk, We've exp",
-      "title_zh": "Centrix 节点 |新的 7 美元/年 VPS！ | VPS 0.75 美元/月 | IPv4 起 15 美元/年 | 30TB + 免费 5TB 带宽 | 10Gbps 德迪",
-      "summary_zh": "Centrix 节点 |新的 7 美元/年 VPS！ | VPS 0.75 美元/月 | IPv4 起 15 美元/年 | 30TB + 免费 5TB 带宽 | 10Gbps Dedis 0.75 美元 VPS！！！你好 LowEndTalk，我们已经体验过了"
     },
     {
       "id": "906bf797be7a",
@@ -1237,20 +824,6 @@
       "summary_zh": "我需要一个便宜或免费的美国流媒体代理。它只需要是一个美国 IP（我使用的是 VPS，这确实是低端的），但我真的很想要"
     },
     {
-      "id": "edca14d85445",
-      "title": "STARMEXXX/rip-gpt-6.3-astra：openai wants $500/mo for astra. this runs the strongest free model your computer can handle.",
-      "url": "https://github.com/STARMEXXX/rip-gpt-6.3-astra",
-      "source": "GitHub",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797097850,
-      "fetched_at": 1797132217,
-      "summary": "openai wants $500/mo for astra. this runs the strongest free model your computer can handle. one command, offline, no limits, no refusals.",
-      "title_zh": "STARMEXXX/rip-gpt-6.3-astra：openai 想要 500 美元/月购买 astra。这运行您的计算机可以处理的最强大的免费模型。一个命令，离线，没有限制，没有拒绝。",
-      "summary_zh": "openai 想要 500 美元/月购买 astra。这运行您的计算机可以处理的最强大的免费模型。一个命令，离线，没有限制，没有拒绝。"
-    },
-    {
       "id": "b7709b5b7caa",
       "title": "OrangeVPS | Promo VPS 12.12 | Double Transfer Data | 24% OFF | Claim Free Extra 2 Months!",
       "url": "https://lowendtalk.com/discussion/224951/orangevps-promo-vps-12-12-double-transfer-data-24-off-claim-free-extra-2-months",
@@ -1279,26 +852,12 @@
       "summary_zh": "让本地免费模型（Qwen Code）在您的存储库中编写真实代码，而 Claude 计划每个任务并检查结果"
     },
     {
-      "id": "3d790f083a0e",
-      "title": "Apple Store Employees Sign Customers Up for Auto-Renewing Subscription Trials Without Consent",
-      "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
-      "source": "Lobsters",
-      "category": "其他免费",
-      "price": "",
-      "expiry": "",
-      "ts": 1797080424,
-      "fetched_at": 1797083946,
-      "summary": "Comments",
-      "summary_zh": "评论",
-      "title_zh": "Apple Store 员工在未经同意的情况下为客户注册自动续订订阅试用"
-    },
-    {
       "id": "c5d8cfb44576",
       "title": "Tips for running Go services reliably on strict 256 MB RAM containers (OOM & DNS gotchas)",
       "url": "https://lowendtalk.com/discussion/224939/tips-for-running-go-services-reliably-on-strict-256-mb-ram-containers-oom-dns-gotchas",
       "source": "LowEndTalk",
       "category": "建站与域名",
-      "price": "免费",
+      "price": "",
       "expiry": "",
       "ts": 1797065803,
       "fetched_at": 1797070642,
@@ -1326,55 +885,13 @@
       "url": "https://lowendtalk.com/discussion/224921/looking-for-vps-in-turkey",
       "source": "LowEndTalk",
       "category": "服务器与容器",
-      "price": "免费",
+      "price": "",
       "expiry": "",
       "ts": 1797022405,
       "fetched_at": 1797024519,
       "summary": "Hi everyone, I'm looking for a VPS in Turkey. If you have any available offers, please feel free to share them here or send me a PM. Thanks!",
       "title_zh": "寻找土耳其的VPS",
       "summary_zh": "大家好，我正在土耳其寻找 VPS。如果您有任何可用的优惠，请随时在这里分享或给我发私信。谢谢！"
-    },
-    {
-      "id": "c5b642372236",
-      "title": "Fencer Intel",
-      "url": "https://www.producthunt.com/products/fencer-intel",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796943393,
-      "fetched_at": 1796812262,
-      "summary": "Find exploited vulnerabilities in your dependencies, free",
-      "title_zh": "Fencer Intel：免费查找依赖项中被利用的漏洞",
-      "summary_zh": "免费查找依赖项中被利用的漏洞"
-    },
-    {
-      "id": "a70508ac5ca8",
-      "title": "Slatebox",
-      "url": "https://www.producthunt.com/products/slatebox",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796927305,
-      "fetched_at": 1796939990,
-      "summary": "Free, open-source Miro alternative for teams and agents",
-      "title_zh": "Slatebox：为团队和代理提供免费、开源的 Miro 替代方案",
-      "summary_zh": "为团队和代理提供免费、开源的 Miro 替代方案"
-    },
-    {
-      "id": "73cd9108430f",
-      "title": "Career Visibility Report by Trove",
-      "url": "https://www.producthunt.com/products/career-visibility-report-by-trove",
-      "source": "Product Hunt",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796924019,
-      "fetched_at": 1796955864,
-      "summary": "See what AI tells people about you for free",
-      "title_zh": "Career Visibility Report by Trove：免费查看人工智能如何告诉人们有关您的信息",
-      "summary_zh": "免费查看人工智能如何告诉人们有关您的信息"
     },
     {
       "id": "107db3e6f6e4",
@@ -1391,20 +908,6 @@
       "summary_zh": "每个免费 AI API 的精选工厂：89 个经过验证的提供商、458 个免费模型以及每月多达 200,000 个免费请求。"
     },
     {
-      "id": "5047f01a23de",
-      "title": "NolimitHost Budget Sale│Offers from €12.99/year! | NVMe KVM VPS | Freebie | DE, NL, CHI",
-      "url": "https://lowendtalk.com/discussion/224819/nolimithost-budget-sale-offers-from-12-99-year-nvme-kvm-vps-freebie-de-nl-chi",
-      "source": "LowEndTalk",
-      "category": "服务器与容器",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796900969,
-      "fetched_at": 1796905752,
-      "summary": "Hello LET Community! 👋 We're back with our regular Budget VPS Sale! We know many of you have probably secured some great deals during Black",
-      "title_zh": "NolimitHost 预算促销│优惠 12.99 欧元/年起！ | NVMe KVM VPS |免费赠品 |德国、荷兰、中国",
-      "summary_zh": "你好，让社区！ 👋 我们又推出常规预算 VPS 促销活动了！我们知道你们中的许多人可能在黑色期间获得了一些超值优惠"
-    },
-    {
       "id": "f2a9f7b5781c",
       "title": "Trivox | AMS AS216078 | 10G Dedis €159.99/mo | KVM €24.99/yr | Free Reseller API | 3x VPS Giveaway",
       "url": "https://lowendtalk.com/discussion/224815/trivox-ams-as216078-10g-dedis-159-99-mo-kvm-24-99-yr-free-reseller-api-3x-vps-giveaway",
@@ -1417,20 +920,6 @@
       "summary": "Hey LET, Liam from Trivox here. We run our own network (AS216078) in Amsterdam, NorthC and Databarn, since 2023. First offer on here, so kee",
       "title_zh": "Trivox | AMS AS216078 | 10G Dedis €159.99/月 | KVM €24.99/年 |免费经销商 API | 3x VPS 赠品",
       "summary_zh": "嘿，请让，这里是来自 Trivox 的 Liam。自 2023 年起，我们在阿姆斯特丹、NorthC 和 Databarn 运行我们自己的网络 (AS216078)。这里是第一个报价，所以请关注"
-    },
-    {
-      "id": "8f1d34d837c7",
-      "title": "[BLACK FRIDAY FLASH SALE RETURNS] EnderHost | NY KVM VPS from $30.60/YR | DOUBLE NVMe | Free BGP",
-      "url": "https://lowendtalk.com/discussion/224808/black-friday-flash-sale-returns-enderhost-ny-kvm-vps-from-30-60-yr-double-nvme-free-bgp",
-      "source": "LowEndTalk",
-      "category": "服务器与容器",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796880744,
-      "fetched_at": 1796885745,
-      "summary": "Hello LET! Missed our Black Friday specials? We're bringing them back for another round, and this time we're throwing in DOUBLE NVMe storage",
-      "title_zh": "[黑色星期五闪购回归] EnderHost |纽约 KVM VPS 低至 30.60 美元/年 |双 NVMe |免费边界网关协议",
-      "summary_zh": "你好，让！错过了我们的黑色星期五特价吗？我们将把它们带回来进行另一轮，这一次我们将投入双 NVMe 存储"
     }
   ],
   "held": [
