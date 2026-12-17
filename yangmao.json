@@ -1,7 +1,7 @@
 {
-  "version": 188,
-  "updatedAt": "2026-12-18T05:55:32+08:00",
-  "fingerprint": "a089130879b67324365e4c5875f8c32a648885b467da4dce71414d5cc3eeb09e",
+  "version": 189,
+  "updatedAt": "2026-12-18T06:28:08+08:00",
+  "fingerprint": "781ebad4bb4eab2252cfc969fc6623f67a964292642a5a76423480358848e442",
   "items": [
     {
       "id": "9870579e5d88",
@@ -13,7 +13,7 @@
       "expiry": "",
       "ts": 1797543991,
       "fetched_at": 1797544482,
-      "summary": "老哥们，我感觉0.2倍以下的全是免费api代的，用了几个0.1倍的中转这老是400报错并且慢的出奇，感觉国模ds还是得自己开个啥订阅比中转啥所谓的0.3倍200/tok官key强",
+      "summary": "老哥们，我感觉0.2倍以下的全是免费api代的，用了几个0.1倍中转老是400报错并且慢的出奇，感觉国模ds还是得自己开个啥订阅比中转啥所谓的0.3倍200/tok官key强，CommandCode算个0.15折也有100/tok便宜一半",
       "summary_zh": "老哥们，我感觉0.2倍以下的全是免费api代的，用了几个0.1倍的中转这老是400报错并且慢的出奇，感觉国模ds还是得自己开个啥订阅比中转啥所谓的0.3倍200/tok官key强"
     },
     {
@@ -444,6 +444,20 @@
       "fetched_at": 1797493876,
       "summary": "大家好，之前用 Cursor / Claude Code 做项目前期原型时，一直遇到三个很折磨人的问题： 1. 直接让大模型聊着写多页 HTML，写到第 3 页配色和字体就开始漂移； 2. 局部想改一个按钮或卡片，让 AI 重写经常把旁边本来好好的布局改崩； 3. 画完的原型很难",
       "summary_zh": "大家好，之前用 Cursor / Claude Code 做项目前期原型时，一直遇到三个很折磨人的问题： 1. 直接让大模型聊着写多页 HTML，写到第 3 页配色和字体就开始漂移； 2. 局部想改一个按钮或卡片，让 AI 重写经常把旁边本来好好的布局改崩； 3. 画完的原型很难"
+    },
+    {
+      "id": "1c287b8907df",
+      "title": "RitOnchain/awesome-free-private-ai：The 54 GB Qwen 3.8 27B AI now fits in 6 GB. Run it free on your laptop and chat with ",
+      "url": "https://github.com/RitOnchain/awesome-free-private-ai",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797490478,
+      "fetched_at": 1797546425,
+      "summary": "The 54 GB Qwen 3.8 27B AI now fits in 6 GB. Run it free on your laptop and chat with it from your phone. Private, offline, step-by-step guid",
+      "title_zh": "RitOnchain/awesome-free-private-ai：54 GB Qwen 3.8 27B AI 现在可容纳 6 GB。在您的笔记本电脑上免费运行它，并通过手机与它聊天。私人、离线、分步指南",
+      "summary_zh": "54 GB Qwen 3.8 27B AI 现在可容纳 6 GB。在您的笔记本电脑上免费运行它，并通过手机与它聊天。私人、离线、分步指南"
     },
     {
       "id": "68c618480d45",
@@ -1150,20 +1164,6 @@
       "summary": "Let a local, free model (Qwen Code) write real code in your repo while Claude plans each task and checks the result",
       "title_zh": "kmkarakaya/qwen-subagent-for-claude：让本地免费模型（Qwen Code）在您的存储库中编写真实代码，而 Claude 计划每个任务并检查结果",
       "summary_zh": "让本地免费模型（Qwen Code）在您的存储库中编写真实代码，而 Claude 计划每个任务并检查结果"
-    },
-    {
-      "id": "88a43c19211f",
-      "title": "Ngln01ennn/unbanned：Run Claude Code, Codex, Cline, and Cursor for $0 on free AI API tiers with automatic failover.",
-      "url": "https://github.com/Ngln01ennn/unbanned",
-      "source": "GitHub",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797076110,
-      "fetched_at": 1797523023,
-      "summary": "Run Claude Code, Codex, Cline, and Cursor for $0 on free AI API tiers with automatic failover.",
-      "title_zh": "Ngln01ennn/unbanned：在免费的 AI API 层上以 0 美元的价格运行 Claude Code、Codex、Cline 和 Cursor，并具有自动故障转移功能。",
-      "summary_zh": "在免费的 AI API 层上以 0 美元的价格运行 Claude Code、Codex、Cline 和 Cursor，并具有自动故障转移功能。"
     },
     {
       "id": "c5d8cfb44576",
