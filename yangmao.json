@@ -1,8 +1,35 @@
 {
-  "version": 168,
-  "updatedAt": "2026-12-17T13:16:03+08:00",
-  "fingerprint": "513b77dae77a03940218772ba054397e4ebd4977fc1eb918ff12a4d7baae7698",
+  "version": 169,
+  "updatedAt": "2026-12-17T13:58:56+08:00",
+  "fingerprint": "d08f6bac5584bde608c9b5a68c6754b9acae10da9fe70d54673dac30d1a665b4",
   "items": [
+    {
+      "id": "6254a540c002",
+      "title": "我是大嘴，把你电脑中不需要的文件交给我！",
+      "url": "https://www.v2ex.com/t/1265434",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797484610,
+      "fetched_at": 1797487089,
+      "summary": "V 友们，我的第二款 App：大嘴。大嘴专吃电脑中不需要的文件 做这个工具的灵感来自于：《摩尔庄园》。突然想起了那只大头鞋（专吃旧衣服） 于是就想，电脑中那些占地方的旧文件，能不能也有一只“大嘴”替我吃掉？ 于是「大嘴」诞生了 免费下载：https://dazui.wellliv",
+      "summary_zh": "V 友们，我的第二款 App：大嘴。大嘴专吃电脑中不需要的文件 做这个工具的灵感来自于：《摩尔庄园》。突然想起了那只大头鞋（专吃旧衣服） 于是就想，电脑中那些占地方的旧文件，能不能也有一只“大嘴”替我吃掉？ 于是「大嘴」诞生了 免费下载："
+    },
+    {
+      "id": "68b3f6e084a2",
+      "title": "Zero-JS Static HTML + llms.txt + JSON-LD: Building a $0/mo White-Hat GEO Site on Cloudflare Pages",
+      "url": "https://dev.to/jinglai_yang_a2524d426d30/zero-js-static-html-llmstxt-json-ld-building-a-0mo-white-hat-geo-site-on-cloudflare-pages-41hb",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797484140,
+      "fetched_at": 1797484465,
+      "summary": "Most modern landing pages render pricing tables, specs, and FAQs on the client side using JavaScript. That creates a hidden blind spot in 20",
+      "summary_zh": "大多数现代登陆页面都使用 JavaScript 在客户端呈现定价表、规格和常见问题解答。这会在 20 年内产生一个隐藏的盲点",
+      "title_zh": "零 JS 静态 HTML + llms.txt + JSON-LD：在 Cloudflare 页面上构建 0 美元/月的白帽 GEO 站点"
+    },
     {
       "id": "ac7813357e26",
       "title": "评论区发muse邀请码，前五送5B",
@@ -17,6 +44,48 @@
       "summary_zh": "也可以自己免费领6B："
     },
     {
+      "id": "1f32ad5d5072",
+      "title": "My LLM API health check got a 404. Is the provider down?",
+      "url": "https://dev.to/instinctagentai/my-llm-api-health-check-got-a-404-is-the-provider-down-2le8",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797482363,
+      "fetched_at": 1797484465,
+      "summary": "We run api-router, a free MCP server and HTTP API that tracks free API tiers for agents. Part of that is a daily health benchmark: one HEAD",
+      "summary_zh": "我们运行 api-router，一个免费的 MCP 服务器和 HTTP API，用于跟踪代理的免费 API 层。其中一部分是日常健康基准：一个 HEAD",
+      "title_zh": "我的 LLM API 运行状况检查得到 404。提供商是否已关闭？"
+    },
+    {
+      "id": "921aab8113cb",
+      "title": "Give your AI agent a read_url tool that returns clean Markdown (Python, one API call)",
+      "url": "https://dev.to/rel8ble/give-your-ai-agent-a-readurl-tool-that-returns-clean-markdown-python-one-api-call-1a6f",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797481364,
+      "fetched_at": 1797484465,
+      "summary": "I built this actor; it's a paid tool on Apify (pay per page) and the Apify free plan's monthly credit covers small tests. Most AI agents hit",
+      "summary_zh": "我塑造了这个演员；它是 Apify 上的付费工具（按页付费），Apify 免费计划的每月信用额度涵盖小型测试。大多数人工智能代理都命中了",
+      "title_zh": "为您的 AI 代理提供一个 read_url 工具，该工具可返回干净的 Markdown（Python，一个 API 调用）"
+    },
+    {
+      "id": "6fda172b084a",
+      "title": "I'm Starting an Org to Make Multi-File AI Coding Free for Everyone! 🐍",
+      "url": "https://dev.to/reptclip/im-starting-an-org-to-make-multi-file-ai-coding-free-for-everyone-1f9j",
+      "source": "Dev.to",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797480097,
+      "fetched_at": 1797481551,
+      "summary": "The obvious thing to do when you cannot afford a coding agent is to use free chatbots like claude.ai or chatgpt.com for coding. But it hits",
+      "summary_zh": "当您买不起编码代理时，显而易见的事情就是使用 claude.ai 或 chatgpt.com 等免费聊天机器人进行编码。但它击中了",
+      "title_zh": "我正在创建一个组织，为每个人免费提供多文件人工智能编码！ 🐍"
+    },
+    {
       "id": "d3e5a7c45e12",
       "title": "BosAgent：手机遥控电脑上的本地 AI 干活，国区 iOS 刚上架 [Pro 免费 + 送 1000 万 Tokens]",
       "url": "https://www.v2ex.com/t/1265411",
@@ -28,6 +97,20 @@
       "fetched_at": 1797481551,
       "summary": "做了个本地 AI Agent「BosAgent」，这两天国区 iOS 刚过审，Mac / Win / iOS / Android 全平台齐活了。 一句话介绍：活 100% 跑在你自己电脑的本地目录里（代码和 Key 不上传、核心 MIT 开源），出门在外可以用手机端到端加密远程派",
       "summary_zh": "做了个本地 AI Agent「BosAgent」，这两天国区 iOS 刚过审，Mac / Win / iOS / Android 全平台齐活了。 一句话介绍：活 100% 跑在你自己电脑的本地目录里（代码和 Key 不上传、核心 MIT 开源），出门在外可以用手机端到端加密远程派"
+    },
+    {
+      "id": "cdd74c1d893d",
+      "title": "Local-First Database for Offline Apps: RxDB, Free and Open Source",
+      "url": "https://dev.to/nexonictech/local-first-database-for-offline-apps-rxdb-free-and-open-source-ke4",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797478949,
+      "fetched_at": 1797481551,
+      "summary": "RxDB is a free, Apache-2.0 licensed, local-first NoSQL database for JavaScript applications, and its code lives on GitHub at pubkey/rxdb . I",
+      "summary_zh": "RxDB 是一个免费的、Apache-2.0 许可的、用于 JavaScript 应用程序的本地优先 NoSQL 数据库，其代码位于 GitHub 上 pubkey/rxdb 。我",
+      "title_zh": "用于离线应用程序的本地优先数据库：RxDB，免费且开源"
     },
     {
       "id": "870bea9a3f07",
@@ -376,6 +459,20 @@
       "summary_zh": "我看好像之前有人发过，没试过"
     },
     {
+      "id": "a8abcf017217",
+      "title": "chuongmep/bim-skills：Turned a whole BIM team's know-how into skills for AI agents. Free and open source.",
+      "url": "https://github.com/chuongmep/bim-skills",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797428191,
+      "fetched_at": 1797484465,
+      "summary": "Turned a whole BIM team's know-how into skills for AI agents. Free and open source.",
+      "title_zh": "chuongmep/bim-skills：将整个 BIM 团队的专业知识转化为 AI 代理的技能。免费且开源。",
+      "summary_zh": "将整个 BIM 团队的专业知识转化为 AI 代理的技能。免费且开源。"
+    },
+    {
       "id": "01f3d7963875",
       "title": "免费服务清单更新：slight update on free plan desc",
       "url": "https://github.com/ripienaar/free-for-dev/commit/ee09c8f8a80fdff514544da8af2b4ea990863411",
@@ -614,6 +711,20 @@
       "summary_zh": "最近自己在折腾多台机器配 AI 干活：主力机平时用 Antigravity 和 Cursor 写代码，家里另一台常开的小主机挂着个 24 小时 AI 客服（Hermes Agent）帮着答疑。 用了一阵最烦的不是写代码本身，是两边信息对不上。比如白天刚把免费版限额改了、顺手加了个"
     },
     {
+      "id": "3e25f02cb7a9",
+      "title": "kazumi27861/KidGuard：KidGuard v3.0.3 — Free Open-Source Family PC Parental Control & Screen-Time Suite (Windows + Androi",
+      "url": "https://github.com/kazumi27861/KidGuard",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797390384,
+      "fetched_at": 1797484465,
+      "summary": "KidGuard v3.0.3 — Free Open-Source Family PC Parental Control & Screen-Time Suite (Windows + Android, Zero-JSON Cloud & Self-Hosted Firebase",
+      "title_zh": "kazumi27861/KidGuard：KidGuard v3.0.3 — 免费开源家庭 PC 家长控制和屏幕时间套件（Windows + Android、零 JSON 云和自托管 Firebase）",
+      "summary_zh": "KidGuard v3.0.3 — 免费开源家庭 PC 家长控制和屏幕时间套件（Windows + Android、零 JSON 云和自托管 Firebase）"
+    },
+    {
       "id": "43fb9a956b8e",
       "title": "我给大家做一个免费的托管 3d 模型的工具",
       "url": "https://www.v2ex.com/t/1265063",
@@ -683,6 +794,20 @@
       "summary_zh": "添加 CheckThatPhone"
     },
     {
+      "id": "77c7fc9bd4cf",
+      "title": "NitpickCode/Nitpick：Free, open-source AI code reviewer that catches real bugs and security leaks—with zero nitpicks.",
+      "url": "https://github.com/NitpickCode/Nitpick",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797366220,
+      "fetched_at": 1797484465,
+      "summary": "Free, open-source AI code reviewer that catches real bugs and security leaks—with zero nitpicks.",
+      "title_zh": "NitpickCode/Nitpick：免费的开源 AI 代码审查器，可以零挑剔地发现真正的错误和安全漏洞。",
+      "summary_zh": "免费的开源 AI 代码审查器，可以零挑剔地发现真正的错误和安全漏洞。"
+    },
+    {
       "id": "c7699663b637",
       "title": "KhairallahA/awesome-free-ai：Curated factory of every free AI service: 142 verified free services, 94 free LLM APIs & 110",
       "url": "https://github.com/KhairallahA/awesome-free-ai",
@@ -695,19 +820,6 @@
       "summary": "Curated factory of every free AI service: 142 verified free services, 94 free LLM APIs & 110 model endpoints that cost $0",
       "title_zh": "KhairallahA/awesome-free-ai：每个免费 AI 服务的精心策划工厂：142 个经过验证的免费服务、94 个免费 LLM API 和 110 个成本为 0 美元的模型端点",
       "summary_zh": "每个免费 AI 服务的精心策划工厂：142 个经过验证的免费服务、94 个免费 LLM API 和 110 个成本为 0 美元的模型端点"
-    },
-    {
-      "id": "245f2ca1980d",
-      "title": "赶在《复联 5》上映前做了个免登录漫威趣味测验站 Avengers Doomsday Quiz（无剧透题库/角色阵营/生存模拟）",
-      "url": "https://www.v2ex.com/t/1265003",
-      "source": "V2EX",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "2026-12-18",
-      "ts": 1797343972,
-      "fetched_at": 1797346598,
-      "summary": "《复仇者联盟 5：毁灭之日》（Avengers: Doomsday）北美这周五（12 月 18 日）就要上映了，趁着上映前夕顺手做了个面向海外漫威影迷的免费、免登录、零付费墙趣味测验站：Avengers Doomsday Quiz（英文站）。 体验地址：[Avengers Doo",
-      "summary_zh": "《复仇者联盟 5：毁灭之日》（Avengers: Doomsday）北美这周五（12 月 18 日）就要上映了，趁着上映前夕顺手做了个面向海外漫威影迷的免费、免登录、零付费墙趣味测验站：Avengers Doomsday Quiz（英文站）。 体验地址：[Avengers Doo"
     },
     {
       "id": "61e86e9808d6",
@@ -1070,84 +1182,6 @@
   ],
   "held": [
     {
-      "id": "68b3f6e084a2",
-      "title": "Zero-JS Static HTML + llms.txt + JSON-LD: Building a $0/mo White-Hat GEO Site on Cloudflare Pages",
-      "url": "https://dev.to/jinglai_yang_a2524d426d30/zero-js-static-html-llmstxt-json-ld-building-a-0mo-white-hat-geo-site-on-cloudflare-pages-41hb",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797484140,
-      "fetched_at": 1797484465,
-      "summary": "Most modern landing pages render pricing tables, specs, and FAQs on the client side using JavaScript. That creates a hidden blind spot in 20",
-      "zh_fail_at": 1797484465
-    },
-    {
-      "id": "1f32ad5d5072",
-      "title": "My LLM API health check got a 404. Is the provider down?",
-      "url": "https://dev.to/instinctagentai/my-llm-api-health-check-got-a-404-is-the-provider-down-2le8",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797482363,
-      "fetched_at": 1797484465,
-      "summary": "We run api-router, a free MCP server and HTTP API that tracks free API tiers for agents. Part of that is a daily health benchmark: one HEAD",
-      "zh_fail_at": 1797484465
-    },
-    {
-      "id": "921aab8113cb",
-      "title": "Give your AI agent a read_url tool that returns clean Markdown (Python, one API call)",
-      "url": "https://dev.to/rel8ble/give-your-ai-agent-a-readurl-tool-that-returns-clean-markdown-python-one-api-call-1a6f",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797481364,
-      "fetched_at": 1797484465,
-      "summary": "I built this actor; it's a paid tool on Apify (pay per page) and the Apify free plan's monthly credit covers small tests. Most AI agents hit",
-      "zh_fail_at": 1797484465
-    },
-    {
-      "id": "6fda172b084a",
-      "title": "I'm Starting an Org to Make Multi-File AI Coding Free for Everyone! 🐍",
-      "url": "https://dev.to/reptclip/im-starting-an-org-to-make-multi-file-ai-coding-free-for-everyone-1f9j",
-      "source": "Dev.to",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797480097,
-      "fetched_at": 1797481551,
-      "summary": "The obvious thing to do when you cannot afford a coding agent is to use free chatbots like claude.ai or chatgpt.com for coding. But it hits",
-      "zh_fail_at": 1797484465
-    },
-    {
-      "id": "cdd74c1d893d",
-      "title": "Local-First Database for Offline Apps: RxDB, Free and Open Source",
-      "url": "https://dev.to/nexonictech/local-first-database-for-offline-apps-rxdb-free-and-open-source-ke4",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797478949,
-      "fetched_at": 1797481551,
-      "summary": "RxDB is a free, Apache-2.0 licensed, local-first NoSQL database for JavaScript applications, and its code lives on GitHub at pubkey/rxdb . I",
-      "zh_fail_at": 1797484465
-    },
-    {
-      "id": "a8abcf017217",
-      "title": "chuongmep/bim-skills：Turned a whole BIM team's know-how into skills for AI agents. Free and open source.",
-      "url": "https://github.com/chuongmep/bim-skills",
-      "source": "GitHub",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797428191,
-      "fetched_at": 1797484465,
-      "summary": "Turned a whole BIM team's know-how into skills for AI agents. Free and open source.",
-      "zh_fail_at": 1797484465
-    },
-    {
       "id": "d3fd83f3802f",
       "title": "Monid: Free Social API",
       "url": "https://www.producthunt.com/products/monid",
@@ -1160,32 +1194,6 @@
       "summary": "Scrape TikTok, YouTube, Reddit for free.",
       "title_zh": "Monid: Free Social API：免费抓取 TikTok、YouTube、Reddit。",
       "summary_zh": "免费抓取 TikTok、YouTube、Reddit。"
-    },
-    {
-      "id": "3e25f02cb7a9",
-      "title": "kazumi27861/KidGuard：KidGuard v3.0.3 — Free Open-Source Family PC Parental Control & Screen-Time Suite (Windows + Androi",
-      "url": "https://github.com/kazumi27861/KidGuard",
-      "source": "GitHub",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797390384,
-      "fetched_at": 1797484465,
-      "summary": "KidGuard v3.0.3 — Free Open-Source Family PC Parental Control & Screen-Time Suite (Windows + Android, Zero-JSON Cloud & Self-Hosted Firebase",
-      "zh_fail_at": 1797484465
-    },
-    {
-      "id": "77c7fc9bd4cf",
-      "title": "NitpickCode/Nitpick：Free, open-source AI code reviewer that catches real bugs and security leaks—with zero nitpicks.",
-      "url": "https://github.com/NitpickCode/Nitpick",
-      "source": "GitHub",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797366220,
-      "fetched_at": 1797484465,
-      "summary": "Free, open-source AI code reviewer that catches real bugs and security leaks—with zero nitpicks.",
-      "zh_fail_at": 1797484465
     }
   ]
 }
