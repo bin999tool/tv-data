@@ -1,8 +1,21 @@
 {
-  "version": 167,
-  "updatedAt": "2026-12-17T12:26:46+08:00",
-  "fingerprint": "aa1e8823ca415ea1c1ce2bc5273f2057bf976b862c698be91c7c83a180be1687",
+  "version": 168,
+  "updatedAt": "2026-12-17T13:16:03+08:00",
+  "fingerprint": "513b77dae77a03940218772ba054397e4ebd4977fc1eb918ff12a4d7baae7698",
   "items": [
+    {
+      "id": "ac7813357e26",
+      "title": "评论区发muse邀请码，前五送5B",
+      "url": "https://www.nodeseek.com/post-1135954-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797484063,
+      "fetched_at": 1797484465,
+      "summary": "也可以自己免费领6B：https://t.me/KeyCraftShopBot?start=REF-71BB4E89机器人刷的，不保证不封号，我自己的刷满了没封",
+      "summary_zh": "也可以自己免费领6B："
+    },
     {
       "id": "d3e5a7c45e12",
       "title": "BosAgent：手机遥控电脑上的本地 AI 干活，国区 iOS 刚上架 [Pro 免费 + 送 1000 万 Tokens]",
@@ -507,19 +520,6 @@
       "summary_zh": "刚才发了10台机器，被快速抢光了，手慢的朋友注册了账号却没有抢到，觉得不好意思，因此再发10台这次全凭手速，16：50准时会编辑这个帖子，给出0折完全免费码可以先注册个账号，到时候直接购买："
     },
     {
-      "id": "bc210384b90c",
-      "title": "gpt现在有免费开的方式嘛",
-      "url": "https://www.nodeseek.com/post-1134170-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797410685,
-      "fetched_at": 1797410855,
-      "summary": "如题，公司用量比较大，自己开中转太费时间和精力了。然后联系了好几个中转站的站长，很夸张啊，测了一下他们那些0.0几倍率的，和公司里正价买的gpt居然完全没有区别，和中转站长聊，好像说最近有什么途径，其实他开gpt都是免费的？？？真有这种途径吗，这是咋操作的呀，有佬知道吗",
-      "summary_zh": "如题，公司用量比较大，自己开中转太费时间和精力了。然后联系了好几个中转站的站长，很夸张啊，测了一下他们那些0.0几倍率的，和公司里正价买的gpt居然完全没有区别，和中转站长聊，好像说最近有什么途径，其实他开gpt都是免费的？？？真有这种途径吗，这是咋操作的呀，有佬知道吗"
-    },
-    {
       "id": "5ce45f524267",
       "title": "yanstd888/awesome-free-ai：Every free AI in one place: free LLM APIs, chat apps, coding agents, image, video and audio ge",
       "url": "https://github.com/yanstd888/awesome-free-ai",
@@ -972,20 +972,6 @@
       "summary_zh": "让本地免费模型（Qwen Code）在您的存储库中编写真实代码，而 Claude 计划每个任务并检查结果"
     },
     {
-      "id": "88a43c19211f",
-      "title": "Ngln01ennn/unbanned：Run Claude Code, Codex, Cline, and Cursor for $0 on free AI API tiers with automatic failover.",
-      "url": "https://github.com/Ngln01ennn/unbanned",
-      "source": "GitHub",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797076110,
-      "fetched_at": 1797473590,
-      "summary": "Run Claude Code, Codex, Cline, and Cursor for $0 on free AI API tiers with automatic failover.",
-      "title_zh": "Ngln01ennn/unbanned：在免费的 AI API 层上以 0 美元的价格运行 Claude Code、Codex、Cline 和 Cursor，并具有自动故障转移功能。",
-      "summary_zh": "在免费的 AI API 层上以 0 美元的价格运行 Claude Code、Codex、Cline 和 Cursor，并具有自动故障转移功能。"
-    },
-    {
       "id": "c5d8cfb44576",
       "title": "Tips for running Go services reliably on strict 256 MB RAM containers (OOM & DNS gotchas)",
       "url": "https://lowendtalk.com/discussion/224939/tips-for-running-go-services-reliably-on-strict-256-mb-ram-containers-oom-dns-gotchas",
@@ -1068,34 +1054,6 @@
       "title_zh": "免费域名工具"
     },
     {
-      "id": "02d7a174a096",
-      "title": "ColonyMizukageFoster/disney-plus-premium：Disney+ Premium is Disney's top-tier subscription plan that provides ad-free st",
-      "url": "https://github.com/ColonyMizukageFoster/disney-plus-premium",
-      "source": "GitHub",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796918387,
-      "fetched_at": 1797473590,
-      "summary": "Disney+ Premium is Disney's top-tier subscription plan that provides ad-free streaming in up to 4K Ultra HD with HDR10, Dolby Vision, and Do",
-      "title_zh": "ColonyMizukageFoster/disney-plus-premium：Disney+ Premium 是迪士尼的顶级订阅计划，可提供高达 4K 超高清的无广告流媒体，支持 HDR10、杜比视界和 Do",
-      "summary_zh": "Disney+ Premium 是迪士尼的顶级订阅计划，可提供高达 4K 超高清的无广告流媒体，支持 HDR10、杜比视界和 Do"
-    },
-    {
-      "id": "04b3acfac0df",
-      "title": "Cyclopsdrocairn/netflix-premium：Netflix Premium is Netflix's top-tier subscription plan that provides ad-free streaming ",
-      "url": "https://github.com/Cyclopsdrocairn/netflix-premium",
-      "source": "GitHub",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796918328,
-      "fetched_at": 1797473590,
-      "summary": "Netflix Premium is Netflix's top-tier subscription plan that provides ad-free streaming in Ultra HD (4K) with HDR and spatial audio across u",
-      "title_zh": "Cyclopsdrocairn/netflix-premium：Netflix Premium 是 Netflix 的顶级订阅计划，提供无广告的超高清 (4K) 流媒体服务，支持 HDR 和空间音频。",
-      "summary_zh": "Netflix Premium 是 Netflix 的顶级订阅计划，提供无广告的超高清 (4K) 流媒体服务，支持 HDR 和空间音频。"
-    },
-    {
       "id": "107db3e6f6e4",
       "title": "RitOnchain/awesome-free-ai-apis：Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200",
       "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
@@ -1112,6 +1070,45 @@
   ],
   "held": [
     {
+      "id": "68b3f6e084a2",
+      "title": "Zero-JS Static HTML + llms.txt + JSON-LD: Building a $0/mo White-Hat GEO Site on Cloudflare Pages",
+      "url": "https://dev.to/jinglai_yang_a2524d426d30/zero-js-static-html-llmstxt-json-ld-building-a-0mo-white-hat-geo-site-on-cloudflare-pages-41hb",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797484140,
+      "fetched_at": 1797484465,
+      "summary": "Most modern landing pages render pricing tables, specs, and FAQs on the client side using JavaScript. That creates a hidden blind spot in 20",
+      "zh_fail_at": 1797484465
+    },
+    {
+      "id": "1f32ad5d5072",
+      "title": "My LLM API health check got a 404. Is the provider down?",
+      "url": "https://dev.to/instinctagentai/my-llm-api-health-check-got-a-404-is-the-provider-down-2le8",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797482363,
+      "fetched_at": 1797484465,
+      "summary": "We run api-router, a free MCP server and HTTP API that tracks free API tiers for agents. Part of that is a daily health benchmark: one HEAD",
+      "zh_fail_at": 1797484465
+    },
+    {
+      "id": "921aab8113cb",
+      "title": "Give your AI agent a read_url tool that returns clean Markdown (Python, one API call)",
+      "url": "https://dev.to/rel8ble/give-your-ai-agent-a-readurl-tool-that-returns-clean-markdown-python-one-api-call-1a6f",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797481364,
+      "fetched_at": 1797484465,
+      "summary": "I built this actor; it's a paid tool on Apify (pay per page) and the Apify free plan's monthly credit covers small tests. Most AI agents hit",
+      "zh_fail_at": 1797484465
+    },
+    {
       "id": "6fda172b084a",
       "title": "I'm Starting an Org to Make Multi-File AI Coding Free for Everyone! 🐍",
       "url": "https://dev.to/reptclip/im-starting-an-org-to-make-multi-file-ai-coding-free-for-everyone-1f9j",
@@ -1122,7 +1119,7 @@
       "ts": 1797480097,
       "fetched_at": 1797481551,
       "summary": "The obvious thing to do when you cannot afford a coding agent is to use free chatbots like claude.ai or chatgpt.com for coding. But it hits",
-      "zh_fail_at": 1797481551
+      "zh_fail_at": 1797484465
     },
     {
       "id": "cdd74c1d893d",
@@ -1135,7 +1132,20 @@
       "ts": 1797478949,
       "fetched_at": 1797481551,
       "summary": "RxDB is a free, Apache-2.0 licensed, local-first NoSQL database for JavaScript applications, and its code lives on GitHub at pubkey/rxdb . I",
-      "zh_fail_at": 1797481551
+      "zh_fail_at": 1797484465
+    },
+    {
+      "id": "a8abcf017217",
+      "title": "chuongmep/bim-skills：Turned a whole BIM team's know-how into skills for AI agents. Free and open source.",
+      "url": "https://github.com/chuongmep/bim-skills",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797428191,
+      "fetched_at": 1797484465,
+      "summary": "Turned a whole BIM team's know-how into skills for AI agents. Free and open source.",
+      "zh_fail_at": 1797484465
     },
     {
       "id": "d3fd83f3802f",
@@ -1150,6 +1160,32 @@
       "summary": "Scrape TikTok, YouTube, Reddit for free.",
       "title_zh": "Monid: Free Social API：免费抓取 TikTok、YouTube、Reddit。",
       "summary_zh": "免费抓取 TikTok、YouTube、Reddit。"
+    },
+    {
+      "id": "3e25f02cb7a9",
+      "title": "kazumi27861/KidGuard：KidGuard v3.0.3 — Free Open-Source Family PC Parental Control & Screen-Time Suite (Windows + Androi",
+      "url": "https://github.com/kazumi27861/KidGuard",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797390384,
+      "fetched_at": 1797484465,
+      "summary": "KidGuard v3.0.3 — Free Open-Source Family PC Parental Control & Screen-Time Suite (Windows + Android, Zero-JSON Cloud & Self-Hosted Firebase",
+      "zh_fail_at": 1797484465
+    },
+    {
+      "id": "77c7fc9bd4cf",
+      "title": "NitpickCode/Nitpick：Free, open-source AI code reviewer that catches real bugs and security leaks—with zero nitpicks.",
+      "url": "https://github.com/NitpickCode/Nitpick",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797366220,
+      "fetched_at": 1797484465,
+      "summary": "Free, open-source AI code reviewer that catches real bugs and security leaks—with zero nitpicks.",
+      "zh_fail_at": 1797484465
     }
   ]
 }
