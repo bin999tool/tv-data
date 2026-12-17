@@ -32,15 +32,53 @@ TZ8 = datetime.timezone(datetime.timedelta(hours=8))
 
 # 只收免费（2026-12-09 哥哥定：要花钱的一律不要，低价付费也不要）
 SIGNAL = re.compile(
-    r"(free|免费|(?<![0-9.])0\s*元|\$\s*0\b|giveaway|免费额度|送额度|额度赠送|free\s+credits?|免费试用|试用|trial|"
+    r"(\bfree\b|免费|(?<![0-9.])0\s*元|\$\s*0(?![.,\d])|giveaway|免费额度|送额度|额度赠送|free\s+credits?|免费试用|试用金|试用码|free\s+trial|"
     r"赠送|白嫖|免费层|free tier|免费领|限时免费|(?<![0-9.])0\s*刀|零元|送\s*\d|赠\s*\d|注册送|新用户送|"
     r"首月免费|首年免费|免费体验|免费使用|免费用|白送|0\s*成本|no\s+cost|free\s+forever)",
     re.I,
 )
 # 这些词里的 free 不是免费的意思，判信号前先抹掉（freed/bug-free/free from 等）
-NOTFREE = re.compile(r"(bug-free|free from|freed|freedom|freeing|toll-free|hands-free|carefree)", re.I)
+NOTFREE = re.compile(r"(bug-free|free from|freed|freedom|freeing|toll-free|hands-free|carefree|freelanc\w*|freemium)", re.I)
 # 明确要花钱的信号：出现且没有免费信号时直接排除（低价付费也不要）
 PAID = re.compile(r"(\$\s*[1-9]\d*(\.\d+)?|\d+(\.\d+)?\s*(元|刀|美元|RMB|rmb|块)|\d+(\.\d+)?\s*R\s*/|\d+\s*%\s*off|折扣|促销|特价|优惠价|活动价|年付|月付|包月|包年|续费|充值|购买|下单|付费|收费|代认证|代过|包过)", re.I)
+# 真免费校验（2026-12-17）：明确的免费_offer_信号，文章类来源必须命中才算羊毛；
+# 只是标题/摘要里带 free 这个词的文章（如付费 GPU 租金测算、token 成本分析）不算。
+OFFER = re.compile(
+    r"(免费|(?<![0-9.])0\s*元|零元|\$\s*0(?![.,\d])|giveaway|免费额度|送额度|额度赠送|free\s+credits?|"
+    r"免费试用|试用金|试用码|free\s+trial|赠送|白嫖|免费层|free\s+tier|免费领|限时免费|"
+    r"(?<![0-9.])0\s*刀|送\s*\d|赠\s*\d|注册送|新用户送|首月免费|首年免费|免费体验|"
+    r"免费使用|免费用|白送|0\s*成本|no\s+cost|free\s+forever|free\s+for\s+(everyone|all|students|developers)|"
+    r"永久免费|免费版|免费计划|free\s+plan|free\s+version|免费开放|免费提供|免费获取|免费申请|"
+    r"free\s+[\w/ ]{0,24}?credits?\b|free\s+(?:[\w-]+\s+){0,3}?(tools?|platform|service|app|software|hosting|server|vps|gpu|api|model|domain|subdomain|checker|scanner|timer|game|workspace|datasets?|bids?|autocomplete|chat|vpn|ssl|email)\b|"
+    r"free\s+and\s+open|no\s+sign[- ]?up|免注册|无需注册|不用注册)",
+    re.I,
+)
+# 付费价格/成本测算信号：正文出现真实价格（每小时租金、月费、成本分析）且无明确免费 offer 时排除，
+# AI 资讯例外也不放行这类，避免付费条目标「免费」进 GPU/AI 分类。
+PAID_BLOB = re.compile(
+    r"((?:US\$|\$|¥|R\$)\s*[0-9]+[.,][0-9]+|(?:US\$|\$)\s*[1-9]\d*\b|"
+    r"\d+(\.\d+)?\s*(元|刀|美元)/\s*(月|年|小时)|per\s+hour|por\s+hora|/\s*hour\b|每小时\s*[0-9]|"
+    r"custo\s+mensal|monthly\s+cost|cost\s+per|租金|月租|alugar|rent(al)?\s+(price|cost)|pricing\s+guide)",
+    re.I,
+)
+# 试用要绑卡/验卡的不算真免费羊毛（哥哥规矩：免费服务不绑卡/不实名/不充值）
+CARD_REQUIRED = re.compile(
+    r"(credit\s+card\s+(required|needed)|requires?\s+(a\s+)?credit\s+card|验卡|绑卡|绑定信用卡|"
+    r"需要信用卡|信用卡验证|card\s+verification)",
+    re.I,
+)
+# 文章类来源：帖子多是文章/讨论，必须有明确免费 offer 才收，裸 free 不算
+ARTICLE_SOURCES = {"Dev.to", "Lobsters", "Hacker News", "Product Hunt"}
+ARTICLE_STYLE = re.compile(
+    r"(\bi\s+(learned|built|replicated|signed up|tried|tested)\b|things i learned|how i\b|"
+    r"lessons learned|day \d+:|audit\b.*first|vs\.?\s|comparison|review:|costs?\s+\d)",
+    re.I,
+)
+STRONG_OFFER = re.compile(
+    r"(免费额度|送额度|额度赠送|free\s+[\w/ ]{0,24}?credits?\b|giveaway|免费领|注册送|新用户送|"
+    r"限时免费|免费试用|free\s+trial|试用金|试用码|首月免费|首年免费|赠送|白嫖)",
+    re.I,
+)
 ENDED = re.compile(r"(已结束|已出|售罄|已过期|结束啦|ended|sold out|expired|已抢完|没了|涨价|提价|price (go(es)? up|increase|hike))", re.I)
 # 二手/求购：标题常带【收】【出】【预出】等括号前缀，先剥掉括号再判；母号/代付/代充类一律算二手
 RESALE = re.compile(r"^[\[【(（\s]*(预)?(出|售|转让|转手|求购|收|求|拼车|合租|车位|出售|低价出|打包出)|拼车|合租|车队|席位出售|包\s*push|求购|收购|母号|代付|代充|出售价格|溢价|剩余价值|telegram\s*频道|电报频道|频道，只推|加群|入群", re.I)
@@ -133,7 +171,7 @@ def classify(title, summary):
 
 def extract_price(title, summary):
     blob = title + " " + summary
-    if re.search(r"(免费|free|\$\s*0\b|0\s*元|零元)", blob, re.I):
+    if OFFER.search(NOTFREE.sub("", blob)) or re.search(r"\bfree\b", NOTFREE.sub("", title), re.I):
         return "免费"
     m = PRICE.search(blob)
     return m.group(1).replace(" ", "") if m else ""
@@ -441,6 +479,20 @@ def acceptable(item):
     # AI 资讯/前景/高科技类只抓当天的：命中这类关键词、不是今天发布、且本身不是免费羊毛的，直接不收；
     # 带免费信号的真羊毛按羊毛走 7 天保留窗口，不受当天限制
     has_free = bool(SIGNAL.search(blob_sig))
+    has_offer = bool(OFFER.search(blob_sig))
+    # 真免费校验：绑卡/验卡试用不收；正文是付费价格/成本测算且无明确免费 offer 的不收（资讯例外也不放行）；
+    # 文章类来源必须有明确免费 offer，标题带 free 的文章不算羊毛。
+    if CARD_REQUIRED.search(re.sub(r"(不用|无需|免|不需要|没有|没|no)\s*(绑卡|信用卡|credit card)", "", blob, flags=re.I)):
+        return False
+    if item["source"] in ARTICLE_SOURCES and ARTICLE_STYLE.search(item["title"]) and not STRONG_OFFER.search(blob_sig):
+        return False
+    # 标题带真实价格（$2.10/mo 这类）且标题没有免费/0元：付费帖，免费月之类话术不放行
+    if re.search(r"(?:US\$|\$|¥)\s*[1-9]\d*(\.\d+)?", item["title"]) and not re.search(r"(免费|0\s*元|零元|\$\s*0(?![.,\d]))", item["title"]):
+        return False
+    if PAID_BLOB.search(blob) and not has_offer:
+        return False
+    if item["source"] in ARTICLE_SOURCES and not has_offer:
+        return False
     ai_news = bool(AI_NEWS.search(blob)) and item["ts"] >= TODAY_START
     if AI_NEWS.search(blob) and item["ts"] < TODAY_START and not has_free:
         return False
@@ -752,6 +804,7 @@ def main():
                 it["fetched_at"] = prev["fetched_at"]
         # 分类规则更新后，旧条目也按新规则重分
         it["category"] = classify(it["title"], it.get("summary", ""))
+        it["price"] = extract_price(it["title"], it.get("summary", ""))
         # 老数据没有 fetched_at 字段，用原发布时间兜底
         it.setdefault("fetched_at", it["ts"])
         pool[it["id"]] = it
