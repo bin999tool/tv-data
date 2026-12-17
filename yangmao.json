@@ -1,7 +1,7 @@
 {
-  "version": 161,
-  "updatedAt": "2026-12-17T09:59:38+08:00",
-  "fingerprint": "8b4f3a983869b10ebea855a78345fa1214e4c814a167f3feae07074022f1ac2a",
+  "version": 162,
+  "updatedAt": "2026-12-17T10:02:10+08:00",
+  "fingerprint": "d436357331dac37572273271ad9d979581eb3770800bbfc101a99a29ea25ad68",
   "items": [
     {
       "id": "107db85aaf34",
@@ -824,20 +824,6 @@
       "summary_zh": "我需要一个便宜或免费的美国流媒体代理。它只需要是一个美国 IP（我使用的是 VPS，这确实是低端的），但我真的很想要"
     },
     {
-      "id": "b7709b5b7caa",
-      "title": "OrangeVPS | Promo VPS 12.12 | Double Transfer Data | 24% OFF | Claim Free Extra 2 Months!",
-      "url": "https://lowendtalk.com/discussion/224951/orangevps-promo-vps-12-12-double-transfer-data-24-off-claim-free-extra-2-months",
-      "source": "LowEndTalk",
-      "category": "服务器与容器",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797084625,
-      "fetched_at": 1797087770,
-      "summary": "OrangeVPS | We're celebrating 12.12! Three rewards, more transfer quota, and extra savings – all in one promotion! * 2 Months FREE – Get ext",
-      "title_zh": "橙色VPS |促销 VPS 12.12 |双传输数据 | 24% 折扣 |索取免费额外 2 个月！",
-      "summary_zh": "橙色VPS |我们正在庆祝 12.12！三重奖励、更多转账额度、额外优惠——一举多得！ * 2 个月免费 – 获取分机"
-    },
-    {
       "id": "57930e49e298",
       "title": "kmkarakaya/qwen-subagent-for-claude：Let a local, free model (Qwen Code) write real code in your repo while Claude plans ",
       "url": "https://github.com/kmkarakaya/qwen-subagent-for-claude",
@@ -906,20 +892,6 @@
       "summary": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
       "title_zh": "RitOnchain/awesome-free-ai-apis：每个免费 AI API 的精选工厂：89 个经过验证的提供商、458 个免费模型以及每月多达 200,000 个免费请求。",
       "summary_zh": "每个免费 AI API 的精选工厂：89 个经过验证的提供商、458 个免费模型以及每月多达 200,000 个免费请求。"
-    },
-    {
-      "id": "f2a9f7b5781c",
-      "title": "Trivox | AMS AS216078 | 10G Dedis €159.99/mo | KVM €24.99/yr | Free Reseller API | 3x VPS Giveaway",
-      "url": "https://lowendtalk.com/discussion/224815/trivox-ams-as216078-10g-dedis-159-99-mo-kvm-24-99-yr-free-reseller-api-3x-vps-giveaway",
-      "source": "LowEndTalk",
-      "category": "服务器与容器",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1796886476,
-      "fetched_at": 1796893639,
-      "summary": "Hey LET, Liam from Trivox here. We run our own network (AS216078) in Amsterdam, NorthC and Databarn, since 2023. First offer on here, so kee",
-      "title_zh": "Trivox | AMS AS216078 | 10G Dedis €159.99/月 | KVM €24.99/年 |免费经销商 API | 3x VPS 赠品",
-      "summary_zh": "嘿，请让，这里是来自 Trivox 的 Liam。自 2023 年起，我们在阿姆斯特丹、NorthC 和 Databarn 运行我们自己的网络 (AS216078)。这里是第一个报价，所以请关注"
     }
   ],
   "held": [
