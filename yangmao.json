@@ -1,8 +1,21 @@
 {
-  "version": 158,
-  "updatedAt": "2026-12-17T07:10:40+08:00",
-  "fingerprint": "a700a71db5fdc2522807743f12e227ef174c394764d0e59bd7ec5af780f18284",
+  "version": 159,
+  "updatedAt": "2026-12-17T08:19:14+08:00",
+  "fingerprint": "1883e36bde9c4b49951b98ee3ac08bf45c34c4ff36fc0b4b30263ac14a4f0d89",
   "items": [
+    {
+      "id": "fcd8bd34022b",
+      "title": "(抽奖)MatrixIDC 圣何塞 4837 优化 轻量款1.5t 2026-12-23 半小时8.30开奖",
+      "url": "https://www.nodeseek.com/post-1135343-1",
+      "source": "NodeSeek",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "2026-12-23",
+      "ts": 1797465561,
+      "fetched_at": 1797466701,
+      "summary": "rt，nspush给你，给点免费的鸡腿吧，谢谢各位大哥9点左右在抽一个牛马云的0.79$/月的2c2g的小鸡X7P9QK续费优惠码开奖链接",
+      "summary_zh": "rt，nspush给你，给点免费的鸡腿吧，谢谢各位大哥9点左右在抽一个牛马云的0.79$/月的2c2g的小鸡X7P9QK续费优惠码开奖链接"
+    },
     {
       "id": "5802ac77a774",
       "title": "RunPod em reais: custo mensal de RTX 4090, A100 e H100 por hora de uso",
@@ -811,19 +824,6 @@
       "summary_zh": "最近自己在折腾多台机器配 AI 干活：主力机平时用 Antigravity 和 Cursor 写代码，家里另一台常开的小主机挂着个 24 小时 AI 客服（Hermes Agent）帮着答疑。 用了一阵最烦的不是写代码本身，是两边信息对不上。比如白天刚把免费版限额改了、顺手加了个"
     },
     {
-      "id": "94e10c5288f1",
-      "title": "现在claude封号变严了吗，家宽vps第一次申请免费号，就直接跳portal kyc",
-      "url": "https://www.nodeseek.com/post-1133479-1",
-      "source": "NodeSeek",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797392899,
-      "fetched_at": 1797392983,
-      "summary": "<imgsrc=\"https://cdn.nodeimage.com/i/XUJJY6c6EMxqIiKKtSvK1zY4RBPMbItS.webp\"alt=\"XUJJY6c6EMxqIiKKtSvK1zY4RBPMbItS.webp\">一个人自用的家宽，以前升级",
-      "summary_zh": "（图片内容，点原帖查看）"
-    },
-    {
       "id": "43fb9a956b8e",
       "title": "我给大家做一个免费的托管 3d 模型的工具",
       "url": "https://www.v2ex.com/t/1265063",
@@ -851,6 +851,20 @@
       "summary_zh": "GitHub 认证的免费 2027 GH-700 学习指南：Agentic AI Business Professional（测试版）。 16 节课，40 个带解释的练习"
     },
     {
+      "id": "c78c080ecb10",
+      "title": "LearningPathX/az-401-study-guide：Free 2027 AZ-401 Study Guide for Microsoft Certified: Agentic DevOps Engineer Expert (b",
+      "url": "https://github.com/LearningPathX/az-401-study-guide",
+      "source": "GitHub",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797385813,
+      "fetched_at": 1797466701,
+      "summary": "Free 2027 AZ-401 Study Guide for Microsoft Certified: Agentic DevOps Engineer Expert (beta). 20 lessons, 63 practice exercises with explanat",
+      "title_zh": "LearningPathX/az-401-study-guide：Microsoft 认证的免费 2027 AZ-401 学习指南：Agentic DevOps 工程师专家（测试版）。 20 节课，63 个带解释的练习",
+      "summary_zh": "Microsoft 认证的免费 2027 AZ-401 学习指南：Agentic DevOps 工程师专家（测试版）。 20 节课，63 个带解释的练习"
+    },
+    {
       "id": "5c2d6bc426c4",
       "title": "免费静态住宅ip",
       "url": "https://www.nodeseek.com/post-1133086-1",
@@ -861,7 +875,7 @@
       "ts": 1797384830,
       "fetched_at": 1797384907,
       "summary": "我用来撸aws、需要的自取IspTypeExpireTimeOriginIpDirectIpOutIpCountryRemark22026/12/178:33131.103.121.250:8022:cqazessraq:ouomopumoiomitpbasic-vip.miya",
-      "zh_fail_at": 1797462543
+      "zh_fail_at": 1797466701
     },
     {
       "id": "c7be69d35cc1",
@@ -1124,20 +1138,6 @@
       "summary": "The fully local, free and open source alternative to OpenAI Skydive: audio computer use for Mac, Windows and Linux, all on your machine. Tal",
       "title_zh": "EschatiaLabs/localdive：OpenAI Skydive 的完全本地、免费和开源替代方案：适用于 Mac、Windows 和 Linux 的音频计算机，全部在您的计算机上。塔尔",
       "summary_zh": "OpenAI Skydive 的完全本地、免费和开源替代方案：适用于 Mac、Windows 和 Linux 的音频计算机，全部在您的计算机上。塔尔"
-    },
-    {
-      "id": "6135513c868e",
-      "title": "cipherwrites/osint-api-snippets-python-client：Free tools for image research. A curated page of tools for verifying photo",
-      "url": "https://github.com/cipherwrites/osint-api-snippets-python-client",
-      "source": "GitHub",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797295915,
-      "fetched_at": 1797334750,
-      "summary": "Free tools for image research. A curated page of tools for verifying photos, with working demos. FaceOnLive face recognition and liveness ac",
-      "title_zh": "cipherwrites/osint-api-snippets-python-client：用于图像研究的免费工具。用于验证照片的工具的精选页面，以及工作演示。 FaceOnLive 人脸识别和活体交流",
-      "summary_zh": "用于图像研究的免费工具。用于验证照片的工具的精选页面，以及工作演示。 FaceOnLive 人脸识别和活体交流"
     },
     {
       "id": "10c0285793e3",
