@@ -1,8 +1,48 @@
 {
-  "version": 177,
-  "updatedAt": "2026-12-17T21:33:41+08:00",
-  "fingerprint": "6478deefe85da3491909f6d1b3f920a4d440b8eced8824aff7dd51ebc151acd5",
+  "version": 178,
+  "updatedAt": "2026-12-17T22:26:19+08:00",
+  "fingerprint": "a54762fe9af1b167deef8d03b1388c8990c2b7c18254edb1bc1c692ae6ab7ed6",
   "items": [
+    {
+      "id": "ca357329837c",
+      "title": "Three GitHub projects for design rules, local inference and interactive diagrams",
+      "url": "https://dev.to/jaevisbuildlog/three-github-projects-for-design-rules-local-inference-and-interactive-diagrams-25pj",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797516853,
+      "fetched_at": 1797517514,
+      "summary": "This week on GitHub, three free open-source AI tools added stars quickly: screen design rules, a large-model inference engine, and a tool th",
+      "summary_zh": "本周，GitHub 上三款免费开源 AI 工具迅速加星：屏幕设计规则、大模型推理引擎和工具",
+      "title_zh": "三个用于设计规则、局部推理和交互式图表的 GitHub 项目"
+    },
+    {
+      "id": "274394b66805",
+      "title": "Show HN: Free time zone API (no key, CORS, DST next-change)",
+      "url": "https://www.worldclock.com/time-api/",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797516082,
+      "fetched_at": 1797517514,
+      "summary": "",
+      "title_zh": "显示 HN：免费时区 API（无密钥、CORS、DST 下次更改）"
+    },
+    {
+      "id": "42bca9657a51",
+      "title": "Ultron AI Free API GROQ",
+      "url": "https://ultronaifla.netlify.app",
+      "source": "Hacker News",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797515446,
+      "fetched_at": 1797517514,
+      "summary": "",
+      "title_zh": "Ultron AI 免费 API GROQ"
+    },
     {
       "id": "b10098ff67b7",
       "title": "Free AI Tools for Spreadsheets and Data Cleanup: A Beginner's Workflow",
@@ -550,20 +590,6 @@
       "title_zh": "使用免费工具修复缓慢的网站即可获得报酬"
     },
     {
-      "id": "9c98bda3f117",
-      "title": "Running OutboundOS 24/7 on a Free Oracle Cloud ARM Server",
-      "url": "https://dev.to/dev8888/running-outboundos-247-on-a-free-oracle-cloud-arm-server-4l4p",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797447485,
-      "fetched_at": 1797448753,
-      "summary": "Open-Source GitHub Repo: ansh1325/OutboundOS — self-hosted cold-email & warmup engine (MIT licensed). Hook If you can spin up a 24 GB ARM se",
-      "summary_zh": "开源 GitHub 存储库：ansh1325/OutboundOS — 自托管冷电子邮件和预热引擎（MIT 许可）。如果您可以启动 24 GB ARM SE，请勾选",
-      "title_zh": "在免费的 Oracle 云 ARM 服务器上运行 OutboundOS 24/7"
-    },
-    {
       "id": "c733c3c8de6b",
       "title": "Show HN: Tantool – 83 free online tools, no sign-up",
       "url": "https://www.tantool.online/",
@@ -1080,32 +1106,6 @@
       "summary": "Hi LET, I'm Levente, co-managing director of SystemLock Kft., a small Hungarian hosting company. We built SysLock Agent to look after our ow",
       "title_zh": "SysLock Agent – AI 辅助 Linux 服务器监控 – 免费计划（0 美元/月，5 台服务器） – 公开测试版",
       "summary_zh": "大家好，LET，我是 Levente，是一家匈牙利小型托管公司 SystemLock Kft. 的联席董事总经理。我们构建了 SysLock 代理来管理我们的流程"
-    },
-    {
-      "id": "a0dcc70b2bd2",
-      "title": "Notion Just Killed the Free Plan Almost: The New 5k Block Limit",
-      "url": "https://olsnotion.com/blog/notion-just-killed-the-free-plan-(almost)-the-new-5-000-block-limit",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797235225,
-      "fetched_at": 1797473590,
-      "summary": "",
-      "title_zh": "概念几乎杀死了免费计划：新的 5k 块限制"
-    },
-    {
-      "id": "70d4877bc428",
-      "title": "Free GPU consumption doubled down at Kaggle in the past few months",
-      "url": "https://www.kaggle.com/discussions/product-feedback/766456",
-      "source": "Hacker News",
-      "category": "GPU算力",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797186684,
-      "fetched_at": 1797473590,
-      "summary": "",
-      "title_zh": "过去几个月 Kaggle 的免费 G​​PU 消耗量翻了一番"
     },
     {
       "id": "906bf797be7a",
