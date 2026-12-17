@@ -1,8 +1,22 @@
 {
-  "version": 178,
-  "updatedAt": "2026-12-17T22:26:19+08:00",
-  "fingerprint": "a54762fe9af1b167deef8d03b1388c8990c2b7c18254edb1bc1c692ae6ab7ed6",
+  "version": 179,
+  "updatedAt": "2026-12-17T23:15:03+08:00",
+  "fingerprint": "ceb8b2498450755cb97c5741882c438923d609e5a1445d54d0be9f71e0c0c8d3",
   "items": [
+    {
+      "id": "753143f3ff60",
+      "title": "OneStats",
+      "url": "https://www.producthunt.com/products/onestats",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797518108,
+      "fetched_at": 1797502945,
+      "summary": "37 million official statistics on a 3D globe, free API",
+      "title_zh": "OneStats：3700 万个 3D 地球官方统计数据，免费 API",
+      "summary_zh": "3700 万个 3D 地球官方统计数据，免费 API"
+    },
     {
       "id": "ca357329837c",
       "title": "Three GitHub projects for design rules, local inference and interactive diagrams",
@@ -69,20 +83,6 @@
       "fetched_at": 1797514330,
       "summary": "①Eskimo：注册填YX68296，送500MB全球流量，不过期Eskimo②Nomad：新用户领1GB，激活后用3天，80个目的地，可开热点https://www.getnomad.app/documents/la...③Roamless：新用户送1.25美元余额(最多约50",
       "summary_zh": "①Eskimo：注册填YX68296，送500MB全球流量，不过期Eskimo②Nomad：新用户领1GB，激活后用3天，80个目的地，可开热点"
-    },
-    {
-      "id": "753143f3ff60",
-      "title": "OneStats",
-      "url": "https://www.producthunt.com/products/onestats",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797511177,
-      "fetched_at": 1797502945,
-      "summary": "37 million official statistics on a 3D globe, free API",
-      "title_zh": "OneStats：3700 万个 3D 地球官方统计数据，免费 API",
-      "summary_zh": "3700 万个 3D 地球官方统计数据，免费 API"
     },
     {
       "id": "5c726540b7ff",
