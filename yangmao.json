@@ -1,8 +1,48 @@
 {
-  "version": 169,
-  "updatedAt": "2026-12-17T13:58:56+08:00",
-  "fingerprint": "d08f6bac5584bde608c9b5a68c6754b9acae10da9fe70d54673dac30d1a665b4",
+  "version": 170,
+  "updatedAt": "2026-12-17T14:54:32+08:00",
+  "fingerprint": "0854e37b8eca64e0e85581b12210683c45e71704d1af367e383f3dc4368aa541",
   "items": [
+    {
+      "id": "68c618480d45",
+      "title": "chatgpt gpt 1.5倍速度免费？ 1月1日前",
+      "url": "https://www.nodeseek.com/post-1136146-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "2027-01-01",
+      "ts": 1797489922,
+      "fetched_at": 1797490395,
+      "summary": "我是只有家庭组个人空间里1.5倍不免费席位是标准双倍席位不是高级席位",
+      "summary_zh": "我是只有家庭组个人空间里1.5倍不免费席位是标准双倍席位不是高级席位"
+    },
+    {
+      "id": "fd44cce4794a",
+      "title": "最近在 Mac 上经常同时开多个 Claude Code、Codex 和 Antigravity 终端，踩得最多的两个痛点",
+      "url": "https://www.v2ex.com/t/1265455",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797489643,
+      "fetched_at": 1797490395,
+      "summary": "多并发跑起来很容易突然撞 5 小时窗或每周上限，尤其 Codex 账号里带到期日的重置卡用早了浪费、用晚了过期。 切到浏览器或别的窗口干活时，根本不知道后台的状态，经常遇到卡在某条终端命令上等你点确认。 先放一个不装能直接用的免费网页小工具： https://quotaview.",
+      "summary_zh": "多并发跑起来很容易突然撞 5 小时窗或每周上限，尤其 Codex 账号里带到期日的重置卡用早了浪费、用晚了过期。 切到浏览器或别的窗口干活时，根本不知道后台的状态，经常遇到卡在某条终端命令上等你点确认。 先放一个不装能直接用的免费网页小工具："
+    },
+    {
+      "id": "e030a7ef4e9a",
+      "title": "Three more tools: a Sri Lanka NIC decoder, a Malaysia MyKad decoder, and a Japanese era date converter",
+      "url": "https://dev.to/zaidi617796/three-more-tools-a-sri-lanka-nic-decoder-a-malaysia-mykad-decoder-and-a-japanese-era-date-59a",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797488597,
+      "fetched_at": 1797490395,
+      "summary": "Today's additions take RozKaTool — free, no sign-up, everything runs in your browser — from 160 to 163 free tools. All three read informatio",
+      "summary_zh": "今天添加的内容将 RozKaTool（免费、无需注册、一切都在浏览器中运行）从 160 个免费工具增加到 163 个。三人都阅读信息",
+      "title_zh": "另外三个工具：斯里兰卡NIC解码器、马来西亚MyKad解码器和日本纪元日期转换器"
+    },
     {
       "id": "6254a540c002",
       "title": "我是大嘴，把你电脑中不需要的文件交给我！",
@@ -604,19 +644,6 @@
       "summary_zh": "找不到人下棋，所以手搓了一个 游戏地址：[执红 · 中国象棋]("
     },
     {
-      "id": "e95f4add9689",
-      "title": "【雷云】送10台机器，来拼手速",
-      "url": "https://www.nodeseek.com/post-1134171-1",
-      "source": "NodeSeek",
-      "category": "服务器与容器",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797410710,
-      "fetched_at": 1797410855,
-      "summary": "刚才发了10台机器，被快速抢光了，手慢的朋友注册了账号却没有抢到，觉得不好意思，因此再发10台这次全凭手速，16：50准时会编辑这个帖子，给出0折完全免费码可以先注册个账号，到时候直接购买：https://www.thundervps.cloud/为了防止小号多抢，现在新号要求绑",
-      "summary_zh": "刚才发了10台机器，被快速抢光了，手慢的朋友注册了账号却没有抢到，觉得不好意思，因此再发10台这次全凭手速，16：50准时会编辑这个帖子，给出0折完全免费码可以先注册个账号，到时候直接购买："
-    },
-    {
       "id": "5ce45f524267",
       "title": "yanstd888/awesome-free-ai：Every free AI in one place: free LLM APIs, chat apps, coding agents, image, video and audio ge",
       "url": "https://github.com/yanstd888/awesome-free-ai",
@@ -723,19 +750,6 @@
       "summary": "KidGuard v3.0.3 — Free Open-Source Family PC Parental Control & Screen-Time Suite (Windows + Android, Zero-JSON Cloud & Self-Hosted Firebase",
       "title_zh": "kazumi27861/KidGuard：KidGuard v3.0.3 — 免费开源家庭 PC 家长控制和屏幕时间套件（Windows + Android、零 JSON 云和自托管 Firebase）",
       "summary_zh": "KidGuard v3.0.3 — 免费开源家庭 PC 家长控制和屏幕时间套件（Windows + Android、零 JSON 云和自托管 Firebase）"
-    },
-    {
-      "id": "43fb9a956b8e",
-      "title": "我给大家做一个免费的托管 3d 模型的工具",
-      "url": "https://www.v2ex.com/t/1265063",
-      "source": "V2EX",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797386259,
-      "fetched_at": 1797387801,
-      "summary": "做 3d 相关的朋友，平时在哪看到一个不错的 3d 模型。想找个地方存一下。然后还想分享给其它人下载。可以使用这个工具。完全免费 https://voxel3d.app/en/free-3d-model-hosting",
-      "summary_zh": "做 3d 相关的朋友，平时在哪看到一个不错的 3d 模型。想找个地方存一下。然后还想分享给其它人下载。可以使用这个工具。完全免费"
     },
     {
       "id": "ebc3739c9e66",
@@ -892,6 +906,20 @@
       "summary_zh": "大家好，在 12 个不同的 Linux 系统上进行了大量的构建和测试之后，我想分享 CoreHostCP——一个免费的开源 (GPL-3.0) h"
     },
     {
+      "id": "2e2a72ec40e3",
+      "title": "LocalMaxxer/LocalMaxxer：Run Qwen 4 on an 8 GB GPU at 70 tok/s and 240 tok/s prefill. Private, offline, free. Built for t",
+      "url": "https://github.com/LocalMaxxer/LocalMaxxer",
+      "source": "GitHub",
+      "category": "GPU算力",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797331722,
+      "fetched_at": 1797490395,
+      "summary": "Run Qwen 4 on an 8 GB GPU at 70 tok/s and 240 tok/s prefill. Private, offline, free. Built for the most common GPU on Earth.",
+      "title_zh": "LocalMaxxer/LocalMaxxer：在 8 GB GPU 上以 70 tok/s 和 240 tok/s 预填充运行 Qwen 4。私密、离线、免费。专为地球上最常见的 GPU 打造。",
+      "summary_zh": "在 8 GB GPU 上以 70 tok/s 和 240 tok/s 预填充运行 Qwen 4。私密、离线、免费。专为地球上最常见的 GPU 打造。"
+    },
+    {
       "id": "8e99ed5810e9",
       "title": "LearningPathX/ccao-f-study-guide：Free CCAO-F Study Guide for Anthropic Claude Certified Associate – Foundations. 18 less",
       "url": "https://github.com/LearningPathX/ccao-f-study-guide",
@@ -906,18 +934,18 @@
       "summary_zh": "人类克劳德认证助理的免费 CCAO-F 学习指南 - 基础。 18 节课程，25 个基于情景的练习并附有答案"
     },
     {
-      "id": "244dad2f49ff",
-      "title": "andyanthoine/LazyPoe2：Crafting overlay for Path of Exile 2: hover an item, press a key, and see its tiers, free affixes,",
-      "url": "https://github.com/andyanthoine/LazyPoe2",
+      "id": "848d04315ef4",
+      "title": "itsALONE/OurWallpaper：Free 16 MB open-source 4K & 3D live wallpaper engine for Windows 10/11 written in pure Rust (0% GP",
+      "url": "https://github.com/itsALONE/OurWallpaper",
       "source": "GitHub",
-      "category": "其他免费",
+      "category": "GPU算力",
       "price": "免费",
       "expiry": "",
-      "ts": 1797317372,
-      "fetched_at": 1797376008,
-      "summary": "Crafting overlay for Path of Exile 2: hover an item, press a key, and see its tiers, free affixes, the mods that can still roll and their ch",
-      "title_zh": "andyanthoine/LazyPoe2：流亡之路 2 的制作叠加层：悬停一个项目，按下一个键，然后查看它的等级、免费词缀、仍然可以滚动的 mod 及其 ch",
-      "summary_zh": "流亡之路 2 的制作叠加层：悬停一个项目，按下一个键，然后查看它的等级、免费词缀、仍然可以滚动的 mod 及其 ch"
+      "ts": 1797327909,
+      "fetched_at": 1797490395,
+      "summary": "Free 16 MB open-source 4K & 3D live wallpaper engine for Windows 10/11 written in pure Rust (0% GPU in games, no Electron)",
+      "title_zh": "itsALONE/OurWallpaper：用纯 Rust 编写的适用于 Windows 10/11 的免费 16 MB 开源 4K 和 3D 动态壁纸引擎（游戏中 0% GPU，无 Electron）",
+      "summary_zh": "用纯 Rust 编写的适用于 Windows 10/11 的免费 16 MB 开源 4K 和 3D 动态壁纸引擎（游戏中 0% GPU，无 Electron）"
     },
     {
       "id": "1697cd99a37e",
@@ -931,20 +959,6 @@
       "fetched_at": 1797473590,
       "summary": "",
       "title_zh": "将 NixOS 部署到 Oracle Cloud 免费层级 ARM 实例 (2025)"
-    },
-    {
-      "id": "105411298a1f",
-      "title": "EschatiaLabs/localdive：The fully local, free and open source alternative to OpenAI Skydive: audio computer use for Mac, ",
-      "url": "https://github.com/EschatiaLabs/localdive",
-      "source": "GitHub",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797298206,
-      "fetched_at": 1797380395,
-      "summary": "The fully local, free and open source alternative to OpenAI Skydive: audio computer use for Mac, Windows and Linux, all on your machine. Tal",
-      "title_zh": "EschatiaLabs/localdive：OpenAI Skydive 的完全本地、免费和开源替代方案：适用于 Mac、Windows 和 Linux 的音频计算机，全部在您的计算机上。塔尔",
-      "summary_zh": "OpenAI Skydive 的完全本地、免费和开源替代方案：适用于 Mac、Windows 和 Linux 的音频计算机，全部在您的计算机上。塔尔"
     },
     {
       "id": "3eebb7012506",
