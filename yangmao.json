@@ -1,8 +1,21 @@
 {
-  "version": 171,
-  "updatedAt": "2026-12-17T15:52:30+08:00",
-  "fingerprint": "6eb9856b6bea7e990d67dc63e2c792aae8f0051117110c1676e2d2bc16dcaec5",
+  "version": 172,
+  "updatedAt": "2026-12-17T16:44:18+08:00",
+  "fingerprint": "8d55b4ea20ec379725a36924483d07d6ccc1f544b1d78a1c775ad4a89382fda8",
   "items": [
+    {
+      "id": "1f1cbbee2b48",
+      "title": "dot也有额度的，有图为证",
+      "url": "https://www.nodeseek.com/post-1136424-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797496951,
+      "fetched_at": 1797497008,
+      "summary": "大家白嫖的时候注意",
+      "summary_zh": "大家白嫖的时候注意"
+    },
     {
       "id": "eea0a646852e",
       "title": "ChatGPT 免费送的 API 额度咋用呀",
@@ -578,19 +591,6 @@
       "summary_zh": "免费计划描述略有更新"
     },
     {
-      "id": "ad9484050a38",
-      "title": "我怎么看不懂今天的Bero圣诞活动了？续费12个月免费多给2个月，还是2个月直接免费付款10个月的价格？为什么续费的时候又有折扣了？",
-      "url": "https://www.nodeseek.com/post-1134586-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797422867,
-      "fetched_at": 1797423087,
-      "summary": "干迷糊了",
-      "summary_zh": "干迷糊了"
-    },
-    {
       "id": "3c45ceba1e63",
       "title": "Show HN: Counted Time – A free, local-first focus timer with no sign-up",
       "url": "https://www.countedtime.com/",
@@ -754,12 +754,12 @@
       "title": "kazumi27861/KidGuard：KidGuard v3.0.3 — Free Open-Source Family PC Parental Control & Screen-Time Suite (Windows + Androi",
       "url": "https://github.com/kazumi27861/KidGuard",
       "source": "GitHub",
-      "category": "AI额度与工具",
+      "category": "服务器与容器",
       "price": "免费",
       "expiry": "",
       "ts": 1797390384,
       "fetched_at": 1797484465,
-      "summary": "KidGuard v3.0.3 — Free Open-Source Family PC Parental Control & Screen-Time Suite (Windows + Android, Zero-JSON Cloud & Self-Hosted Firebase",
+      "summary": "KidGuard v3.0.3 — Free Open-Source Family PC Parental Control & Screen-Time Suite (Windows + Android + iOS Web App PWA, Zero-JSON Cloud & Se",
       "title_zh": "kazumi27861/KidGuard：KidGuard v3.0.3 — 免费开源家庭 PC 家长控制和屏幕时间套件（Windows + Android、零 JSON 云和自托管 Firebase）",
       "summary_zh": "KidGuard v3.0.3 — 免费开源家庭 PC 家长控制和屏幕时间套件（Windows + Android、零 JSON 云和自托管 Firebase）"
     },
