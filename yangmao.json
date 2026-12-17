@@ -1,8 +1,21 @@
 {
-  "version": 166,
-  "updatedAt": "2026-12-17T11:40:57+08:00",
-  "fingerprint": "644d3bac947e1ca645f4afc14b58824150dfdf96c4ab8a2b2a051e4fae326174",
+  "version": 167,
+  "updatedAt": "2026-12-17T12:26:46+08:00",
+  "fingerprint": "aa1e8823ca415ea1c1ce2bc5273f2057bf976b862c698be91c7c83a180be1687",
   "items": [
+    {
+      "id": "d3e5a7c45e12",
+      "title": "BosAgent：手机遥控电脑上的本地 AI 干活，国区 iOS 刚上架 [Pro 免费 + 送 1000 万 Tokens]",
+      "url": "https://www.v2ex.com/t/1265411",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797479664,
+      "fetched_at": 1797481551,
+      "summary": "做了个本地 AI Agent「BosAgent」，这两天国区 iOS 刚过审，Mac / Win / iOS / Android 全平台齐活了。 一句话介绍：活 100% 跑在你自己电脑的本地目录里（代码和 Key 不上传、核心 MIT 开源），出门在外可以用手机端到端加密远程派",
+      "summary_zh": "做了个本地 AI Agent「BosAgent」，这两天国区 iOS 刚过审，Mac / Win / iOS / Android 全平台齐活了。 一句话介绍：活 100% 跑在你自己电脑的本地目录里（代码和 Key 不上传、核心 MIT 开源），出门在外可以用手机端到端加密远程派"
+    },
     {
       "id": "870bea9a3f07",
       "title": "AI free tier will be abused. Here's what we did about it",
@@ -697,19 +710,6 @@
       "summary_zh": "《复仇者联盟 5：毁灭之日》（Avengers: Doomsday）北美这周五（12 月 18 日）就要上映了，趁着上映前夕顺手做了个面向海外漫威影迷的免费、免登录、零付费墙趣味测验站：Avengers Doomsday Quiz（英文站）。 体验地址：[Avengers Doo"
     },
     {
-      "id": "6dd392e8909a",
-      "title": "给公司几百人写的 Antigravity 局部静态 IP 路由小工具，现在加上图形界面和两跳模式免费发出来（Mac / Win / Linux ）",
-      "url": "https://www.v2ex.com/t/1265000",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797343300,
-      "fetched_at": 1797346598,
-      "summary": "之前团队用 Google Antigravity（桌面端 + `agy` CLI）时经常碰上三个烦人的坑： 1. 开了共享代理还是提示 `region not supported` / 当前地区不可用； 2. 桌面端是 Electron 架构，配完代理经常黑屏或一直转圈（本机回环",
-      "summary_zh": "之前团队用 Google Antigravity（桌面端 + `agy` CLI）时经常碰上三个烦人的坑： 1. 开了共享代理还是提示 `region not supported` / 当前地区不可用； 2. 桌面端是 Electron 架构，配完代理经常黑屏或一直转圈（本机回环"
-    },
-    {
       "id": "61e86e9808d6",
       "title": "Show HN: Ownz – slop free social platform; speak to cam, be human, speech > text",
       "url": "https://ownz.io",
@@ -1111,6 +1111,32 @@
     }
   ],
   "held": [
+    {
+      "id": "6fda172b084a",
+      "title": "I'm Starting an Org to Make Multi-File AI Coding Free for Everyone! 🐍",
+      "url": "https://dev.to/reptclip/im-starting-an-org-to-make-multi-file-ai-coding-free-for-everyone-1f9j",
+      "source": "Dev.to",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797480097,
+      "fetched_at": 1797481551,
+      "summary": "The obvious thing to do when you cannot afford a coding agent is to use free chatbots like claude.ai or chatgpt.com for coding. But it hits",
+      "zh_fail_at": 1797481551
+    },
+    {
+      "id": "cdd74c1d893d",
+      "title": "Local-First Database for Offline Apps: RxDB, Free and Open Source",
+      "url": "https://dev.to/nexonictech/local-first-database-for-offline-apps-rxdb-free-and-open-source-ke4",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797478949,
+      "fetched_at": 1797481551,
+      "summary": "RxDB is a free, Apache-2.0 licensed, local-first NoSQL database for JavaScript applications, and its code lives on GitHub at pubkey/rxdb . I",
+      "zh_fail_at": 1797481551
+    },
     {
       "id": "d3fd83f3802f",
       "title": "Monid: Free Social API",
