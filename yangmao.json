@@ -1,8 +1,75 @@
 {
-  "version": 182,
-  "updatedAt": "2026-12-18T01:17:48+08:00",
-  "fingerprint": "9d526c92549c79fcf00baf9914a5c28ef248e3d44a22f389caaa79ddb13a21de",
+  "version": 183,
+  "updatedAt": "2026-12-18T01:54:53+08:00",
+  "fingerprint": "65d597a533682e00b09f7caaadb27f9a42aa4b371f35fbfafbcdf40adc04a5a7",
   "items": [
+    {
+      "id": "bab1b07defea",
+      "title": "未经开发的muse道德站在制高点",
+      "url": "https://www.nodeseek.com/post-1137592-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797529838,
+      "fetched_at": 1797530037,
+      "summary": "手上三个号一个天天在用另外两个一直吃灰今天常用的号免费额度见底就用了个一直没用的号构建做个IPTV的APK结果就这？无奈现在老号消耗邀请额度继续用老号构建APK",
+      "summary_zh": "手上三个号一个天天在用另外两个一直吃灰今天常用的号免费额度见底就用了个一直没用的号构建做个IPTV的APK结果就这？无奈现在老号消耗邀请额度继续用老号构建APK"
+    },
+    {
+      "id": "53a94d55bdc2",
+      "title": "免费领取115网盘约80t空间",
+      "url": "https://www.nodeseek.com/post-1137585-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797529384,
+      "fetched_at": 1797530037,
+      "summary": "去闲鱼、贴吧、NodeSeek、V2EX、恩山、知乎、B站或者任意论坛，宣传咱们的选115靓号网址：https://hotclaw.site口令：115888就可以免费领取一个80T永久空间的账号",
+      "summary_zh": "去闲鱼、贴吧、NodeSeek、V2EX、恩山、知乎、B站或者任意论坛，宣传咱们的选115靓号网址："
+    },
+    {
+      "id": "3bbbebd21ade",
+      "title": "Rating faces on the 1–8 PSL scale with AI: how PSL Scale works",
+      "url": "https://dev.to/pslscale/rating-faces-on-the-1-8-psl-scale-with-ai-how-psl-scale-works-281m",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797529204,
+      "fetched_at": 1797530037,
+      "summary": "PSL Scale is a free web tool that rates faces on the 1–8 PSL scale using AI. Upload a photo, get a score in seconds — plus a breakdown acros",
+      "summary_zh": "PSL Scale 是一款免费的网络工具，可使用 AI 对面孔进行 1-8 PSL 评分。上传照片，几秒钟内即可获得分数 - 以及详细的 acros",
+      "title_zh": "使用 AI 对面孔进行 1-8 PSL 评分：PSL 评分的工作原理"
+    },
+    {
+      "id": "1c6e9e03536e",
+      "title": "40出独享Gemini Pro，只招一个人",
+      "url": "https://www.nodeseek.com/post-1137581-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "2027-06-15",
+      "ts": 1797529067,
+      "fetched_at": 1797530037,
+      "summary": "英区，全模型可用。花钱买的，非免费的学生pro。到27年6月15号。40/月",
+      "summary_zh": "英区，全模型可用。花钱买的，非免费的学生pro。到27年6月15号。40/月"
+    },
+    {
+      "id": "605cc7a38e82",
+      "title": "Free AI API Credits & Permanent No-Card LLM Tiers in 2026 (Honestly Compared)",
+      "url": "https://dev.to/itzkashan/free-ai-api-credits-permanent-no-card-llm-tiers-in-2026-honestly-compared-328c",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797528360,
+      "fetched_at": 1797530037,
+      "summary": "Most \"free LLM API\" lists blur two completely different things together: Standing permanent free tiers (rate-limited, $0/month forever, no c",
+      "summary_zh": "大多数“免费 LLM API”列表将两个完全不同的东西模糊在一起： 常设永久免费套餐（费率有限，永远 0 美元/月，无 c",
+      "title_zh": "2026 年免费 AI API 学分和永久无卡 LLM 等级（诚实比较）"
+    },
     {
       "id": "4c8fcfbbd05c",
       "title": "A free MCP server that tells your AI agent what's actually bookable right now",
@@ -418,19 +485,6 @@
       "title_zh": "零 JS 静态 HTML + llms.txt + JSON-LD：在 Cloudflare 页面上构建 0 美元/月的白帽 GEO 站点"
     },
     {
-      "id": "ac7813357e26",
-      "title": "评论区发muse邀请码，前五送5B",
-      "url": "https://www.nodeseek.com/post-1135954-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797484063,
-      "fetched_at": 1797484465,
-      "summary": "也可以自己免费领6B：https://t.me/KeyCraftShopBot?start=REF-71BB4E89机器人刷的，不保证不封号，我自己的刷满了没封",
-      "summary_zh": "也可以自己免费领6B："
-    },
-    {
       "id": "1f32ad5d5072",
       "title": "My LLM API health check got a 404. Is the provider down?",
       "url": "https://dev.to/instinctagentai/my-llm-api-health-check-got-a-404-is-the-provider-down-2le8",
@@ -459,20 +513,6 @@
       "title_zh": "为您的 AI 代理提供一个 read_url 工具，该工具可返回干净的 Markdown（Python，一个 API 调用）"
     },
     {
-      "id": "6fda172b084a",
-      "title": "I'm Starting an Org to Make Multi-File AI Coding Free for Everyone! 🐍",
-      "url": "https://dev.to/reptclip/im-starting-an-org-to-make-multi-file-ai-coding-free-for-everyone-1f9j",
-      "source": "Dev.to",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797480097,
-      "fetched_at": 1797481551,
-      "summary": "The obvious thing to do when you cannot afford a coding agent is to use free chatbots like claude.ai or chatgpt.com for coding. But it hits",
-      "summary_zh": "当您买不起编码代理时，显而易见的事情就是使用 claude.ai 或 chatgpt.com 等免费聊天机器人进行编码。但它击中了",
-      "title_zh": "我正在创建一个组织，为每个人免费提供多文件人工智能编码！ 🐍"
-    },
-    {
       "id": "d3e5a7c45e12",
       "title": "BosAgent：手机遥控电脑上的本地 AI 干活，国区 iOS 刚上架 [Pro 免费 + 送 1000 万 Tokens]",
       "url": "https://www.v2ex.com/t/1265411",
@@ -484,20 +524,6 @@
       "fetched_at": 1797481551,
       "summary": "做了个本地 AI Agent「BosAgent」，这两天国区 iOS 刚过审，Mac / Win / iOS / Android 全平台齐活了。 一句话介绍：活 100% 跑在你自己电脑的本地目录里（代码和 Key 不上传、核心 MIT 开源），出门在外可以用手机端到端加密远程派",
       "summary_zh": "做了个本地 AI Agent「BosAgent」，这两天国区 iOS 刚过审，Mac / Win / iOS / Android 全平台齐活了。 一句话介绍：活 100% 跑在你自己电脑的本地目录里（代码和 Key 不上传、核心 MIT 开源），出门在外可以用手机端到端加密远程派"
-    },
-    {
-      "id": "cdd74c1d893d",
-      "title": "Local-First Database for Offline Apps: RxDB, Free and Open Source",
-      "url": "https://dev.to/nexonictech/local-first-database-for-offline-apps-rxdb-free-and-open-source-ke4",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797478949,
-      "fetched_at": 1797481551,
-      "summary": "RxDB is a free, Apache-2.0 licensed, local-first NoSQL database for JavaScript applications, and its code lives on GitHub at pubkey/rxdb . I",
-      "summary_zh": "RxDB 是一个免费的、Apache-2.0 许可的、用于 JavaScript 应用程序的本地优先 NoSQL 数据库，其代码位于 GitHub 上 pubkey/rxdb 。我",
-      "title_zh": "用于离线应用程序的本地优先数据库：RxDB，免费且开源"
     },
     {
       "id": "870bea9a3f07",
@@ -539,19 +565,6 @@
       "summary_zh": "### 先说重点 - 开源地址： 感谢关注 ⭐️⭐️ - 官网： ### 简单说说，特性： 1. **极致数据安全**：完全本地做数据分析的，完全不用担心数据上传到云端被"
     },
     {
-      "id": "db9586f61b8f",
-      "title": "目前还有什么成本低的或者免费的模型么",
-      "url": "https://www.nodeseek.com/post-1135543-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797473170,
-      "fetched_at": 1797473590,
-      "summary": "想给自己的Hermes用一用",
-      "summary_zh": "想给自己的Hermes用一用"
-    },
-    {
       "id": "19cabb02484b",
       "title": "Tabbit",
       "url": "https://www.producthunt.com/products/tabbit-3",
@@ -577,19 +590,6 @@
       "fetched_at": 1797470772,
       "summary": "一直以来，我有一个想法： **隐私不应该是一种付费特权，视频会议也不应该例外。** 我们每天都在使用视频会议工具，但很多服务都需要注册账号、订阅付费套餐，甚至需要把自己的音视频交给第三方平台处理。 我觉得这件事不应该是理所当然的。 所以我做了一个开源项目：**Meeting.rs",
       "summary_zh": "一直以来，我有一个想法： **隐私不应该是一种付费特权，视频会议也不应该例外。** 我们每天都在使用视频会议工具，但很多服务都需要注册账号、订阅付费套餐，甚至需要把自己的音视频交给第三方平台处理。 我觉得这件事不应该是理所当然的。 所以我做了一个开源项目：**Meeting.rs"
-    },
-    {
-      "id": "fcd8bd34022b",
-      "title": "(抽奖)MatrixIDC 圣何塞 4837 优化 轻量款1.5t 2026-12-23 半小时8.30开奖",
-      "url": "https://www.nodeseek.com/post-1135343-1",
-      "source": "NodeSeek",
-      "category": "服务器与容器",
-      "price": "免费",
-      "expiry": "2026-12-23",
-      "ts": 1797465561,
-      "fetched_at": 1797466701,
-      "summary": "rt，nspush给你，给点免费的鸡腿吧，谢谢各位大哥9点左右在抽一个牛马云的0.79$/月的2c2g的小鸡X7P9QK续费优惠码开奖链接",
-      "summary_zh": "rt，nspush给你，给点免费的鸡腿吧，谢谢各位大哥9点左右在抽一个牛马云的0.79$/月的2c2g的小鸡X7P9QK续费优惠码开奖链接"
     },
     {
       "id": "c7af80957892",
