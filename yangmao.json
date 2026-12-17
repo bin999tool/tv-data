@@ -1,8 +1,62 @@
 {
-  "version": 180,
-  "updatedAt": "2026-12-17T23:58:10+08:00",
-  "fingerprint": "5d10c7ad138d18c41e11d6daa71a7bfe54ff484e828ec428e2c44aa3b0fa50ab",
+  "version": 181,
+  "updatedAt": "2026-12-18T00:38:30+08:00",
+  "fingerprint": "3fe9615076895cefdbc10fddb2bd684fce7253c0f0eef07d27213e0b53bcad09",
   "items": [
+    {
+      "id": "a9ea3eb1998f",
+      "title": "115薅羊毛福利",
+      "url": "https://www.nodeseek.com/post-1137511-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797525450,
+      "fetched_at": 1797525457,
+      "summary": "去闲鱼、贴吧、NodeSeek、V2EX、恩山、知乎、B站或者任意论坛，宣传咱们的选115靓号网址：https://hotclaw.site口令：115888就可以免费领取一个80T永久空间的账号",
+      "summary_zh": "去闲鱼、贴吧、NodeSeek、V2EX、恩山、知乎、B站或者任意论坛，宣传咱们的选115靓号网址："
+    },
+    {
+      "id": "69354090a9e0",
+      "title": "115商家最新活动",
+      "url": "https://www.nodeseek.com/post-1137501-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797525218,
+      "fetched_at": 1797525457,
+      "summary": "狗头保命，我先给大家试试水在闲鱼、贴吧、NodeSeek、V2EX、恩山、知乎、B站或者任意论坛，宣传的115靓号网址：https://hotclaw.site口令：115888就可以免费领取一个80T永久空间的账号",
+      "summary_zh": "狗头保命，我先给大家试试水在闲鱼、贴吧、NodeSeek、V2EX、恩山、知乎、B站或者任意论坛，宣传的115靓号网址："
+    },
+    {
+      "id": "753143f3ff60",
+      "title": "OneStats",
+      "url": "https://www.producthunt.com/products/onestats",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797524935,
+      "fetched_at": 1797502945,
+      "summary": "37 million official statistics on a 3D globe, free API",
+      "title_zh": "OneStats：3700 万个 3D 地球官方统计数据，免费 API",
+      "summary_zh": "3700 万个 3D 地球官方统计数据，免费 API"
+    },
+    {
+      "id": "6b3c991c5158",
+      "title": "6 Open CC-BY-4.0 Reference Datasets for Germany (2026/2027) & 79 Ad-Free Embeddable Browser Tools",
+      "url": "https://dev.to/moersbergercmd/6-open-cc-by-40-reference-datasets-for-germany-20262027-79-ad-free-embeddable-browser-tools-5fgm",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797523847,
+      "fetched_at": 1797525457,
+      "summary": "When building calculators, invoicing tools, or administrative helpers for Germany, developers repeatedly run into the same friction: officia",
+      "summary_zh": "在为德国构建计算器、发票工具或行政助手时，开发人员反复遇到同样的摩擦：官方",
+      "title_zh": "6 个德国开放 CC-BY-4.0 参考数据集 (2026/2027) 和 79 个无广告嵌入式浏览器工具"
+    },
     {
       "id": "d08a760cf57e",
       "title": "Free woodworking design software",
@@ -16,20 +70,6 @@
       "summary": "BenchUp is free woodworking design software for Windows that lets you design furniture in 3D, create wood joints, and generate cutting plans",
       "summary_zh": "BenchUp 是适用于 Windows 的免费木工设计软件，可让您以 3D 方式设计家具、创建木接头并生成切割计划",
       "title_zh": "免费木工设计软件"
-    },
-    {
-      "id": "753143f3ff60",
-      "title": "OneStats",
-      "url": "https://www.producthunt.com/products/onestats",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797522891,
-      "fetched_at": 1797502945,
-      "summary": "37 million official statistics on a 3D globe, free API",
-      "title_zh": "OneStats：3700 万个 3D 地球官方统计数据，免费 API",
-      "summary_zh": "3700 万个 3D 地球官方统计数据，免费 API"
     },
     {
       "id": "ca357329837c",
@@ -511,32 +551,6 @@
       "summary": ""
     },
     {
-      "id": "736a9059ca06",
-      "title": "Oracle Cloud 注册两次失败，卡验证过了还是挂在提交",
-      "url": "https://www.nodeseek.com/post-1135444-1",
-      "source": "NodeSeek",
-      "category": "服务器与容器",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797470681,
-      "fetched_at": 1797470772,
-      "summary": "分享一下OracleCloud免费账号的注册经历，给准备上车的人提个醒。我前后注册了两次。第二次换了全新邮箱，资料逐项核对过，银行卡验证也通过了，结果最后点提交还是直接失败，页面不给具体原因。复盘下来最可疑的是注册环境：两次都是在日本大阪的出口IP下填的中国身份资料，IP所在地和",
-      "summary_zh": "分享一下OracleCloud免费账号的注册经历，给准备上车的人提个醒。我前后注册了两次。第二次换了全新邮箱，资料逐项核对过，银行卡验证也通过了，结果最后点提交还是直接失败，页面不给具体原因。复盘下来最可疑的是注册环境：两次都是在日本大阪的出口IP下填的中国身份资料，IP所在地和"
-    },
-    {
-      "id": "5a7ff039c23b",
-      "title": "这里可以获取免费域名",
-      "url": "https://www.nodeseek.com/post-1135430-1",
-      "source": "NodeSeek",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797470237,
-      "fetched_at": 1797470772,
-      "summary": "使用FREEDEC2026免费获取永久二级域名，能托管到cf含affhttps://yunamo.com/register?ref=11eaaabd4adc22fe不含affhttps://yunamo.com",
-      "summary_zh": "使用FREEDEC2026免费获取永久二级域名，能托管到cf含aff"
-    },
-    {
       "id": "567d4fc73d39",
       "title": "[开源自荐] Meeting.rs：我认为视频会议隐私是一种基本人权，所以做了一个永久免费的视频会议工具",
       "url": "https://www.v2ex.com/t/1265334",
@@ -574,20 +588,6 @@
       "fetched_at": 1797453063,
       "summary": "",
       "title_zh": "Sucree – 一个免费平台，提供可操作的帮助，而不仅仅是建议"
-    },
-    {
-      "id": "967fc9ffe1ee",
-      "title": "Do grid bots, SMC setups and AI traders work? 4 free datasets to check it yourself",
-      "url": "https://dev.to/jaysharma14/do-grid-bots-smc-setups-and-ai-traders-work-4-free-datasets-to-check-it-yourself-3d4f",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797447739,
-      "fetched_at": 1797448753,
-      "summary": "Whether a trading bot works is a data question, so here is the data. Four datasets, free on Hugging Face under CC BY 4.0, each one a CSV or",
-      "title_zh": "网格机器人、SMC 设置和人工智能交易员有效吗？ 4 个免费数据集供您自行检查",
-      "summary_zh": "交易机器人是否有效是一个数据问题，所以这里是数据。四个数据集，在 CC BY 4.0 下在 Hugging Face 上免费，每个数据集都是 CSV 或"
     },
     {
       "id": "c733c3c8de6b",
