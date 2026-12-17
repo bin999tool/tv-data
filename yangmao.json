@@ -1,8 +1,35 @@
 {
-  "version": 176,
-  "updatedAt": "2026-12-17T20:25:32+08:00",
-  "fingerprint": "fe63bbe9ab36baf8a5d0fc1b2849e751a8d6ac0ca8b1a808561a489a9855c77d",
+  "version": 177,
+  "updatedAt": "2026-12-17T21:33:41+08:00",
+  "fingerprint": "6478deefe85da3491909f6d1b3f920a4d440b8eced8824aff7dd51ebc151acd5",
   "items": [
+    {
+      "id": "b10098ff67b7",
+      "title": "Free AI Tools for Spreadsheets and Data Cleanup: A Beginner's Workflow",
+      "url": "https://dev.to/muthasif_khan_76c5a316563/free-ai-tools-for-spreadsheets-and-data-cleanup-a-beginners-workflow-30p7",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797514384,
+      "fetched_at": 1797514330,
+      "summary": "Messy spreadsheets are rarely messy in an interesting way. Dates arrive in three formats, the same city is spelled four ways, a column mixes",
+      "summary_zh": "凌乱的电子表格很少以有趣的方式凌乱。日期以三种格式到达，同一城市有四种拼写方式，一列混合",
+      "title_zh": "用于电子表格和数据清理的免费 AI 工具：初学者的工作流程"
+    },
+    {
+      "id": "d8e42e7e13ad",
+      "title": "最全的免费esim,永久免费流量esim,个人收藏用(有些有aff)",
+      "url": "https://www.nodeseek.com/post-1137077-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797514109,
+      "fetched_at": 1797514330,
+      "summary": "①Eskimo：注册填YX68296，送500MB全球流量，不过期Eskimo②Nomad：新用户领1GB，激活后用3天，80个目的地，可开热点https://www.getnomad.app/documents/la...③Roamless：新用户送1.25美元余额(最多约50",
+      "summary_zh": "①Eskimo：注册填YX68296，送500MB全球流量，不过期Eskimo②Nomad：新用户领1GB，激活后用3天，80个目的地，可开热点"
+    },
     {
       "id": "753143f3ff60",
       "title": "OneStats",
@@ -11,11 +38,24 @@
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1797510134,
+      "ts": 1797511177,
       "fetched_at": 1797502945,
       "summary": "37 million official statistics on a 3D globe, free API",
       "title_zh": "OneStats：3700 万个 3D 地球官方统计数据，免费 API",
       "summary_zh": "3700 万个 3D 地球官方统计数据，免费 API"
+    },
+    {
+      "id": "5c726540b7ff",
+      "title": "Show HN: Free online tools run locally on your device",
+      "url": "https://pcdiy.com/",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797510854,
+      "fetched_at": 1797514330,
+      "summary": "",
+      "title_zh": "Show HN：在您的设备上本地运行的免费在线工具"
     },
     {
       "id": "f4abae4e8abf",
@@ -524,19 +564,6 @@
       "title_zh": "在免费的 Oracle 云 ARM 服务器上运行 OutboundOS 24/7"
     },
     {
-      "id": "7f056412a041",
-      "title": "Google Notebook 推出沉浸式音频概览，支持配乐与最多 10 位主持人",
-      "url": "https://www.nodeseek.com/post-1135269-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797446704,
-      "fetched_at": 1797448753,
-      "summary": "GoogleLabs宣布在Notebook中逐步推出沉浸式音频概览，是对原有播客格式的最大升级。新功能支持添加音乐和音效、最多10位主持人并自定义其角色（如双主播、主持加嘉宾等）。目前面向Pro和Ultra用户的移动端与网页端开放，未来几周内将逐步覆盖免费用户。全文：https:",
-      "summary_zh": "GoogleLabs宣布在Notebook中逐步推出沉浸式音频概览，是对原有播客格式的最大升级。新功能支持添加音乐和音效、最多10位主持人并自定义其角色（如双主播、主持加嘉宾等）。目前面向Pro和Ultra用户的移动端与网页端开放，未来几周内将逐步覆盖免费用户。全文：https:"
-    },
-    {
       "id": "c733c3c8de6b",
       "title": "Show HN: Tantool – 83 free online tools, no sign-up",
       "url": "https://www.tantool.online/",
@@ -576,20 +603,6 @@
       "fetched_at": 1797441240,
       "summary": "",
       "title_zh": "韩国推出免费人工智能服务挑战ChatGPT"
-    },
-    {
-      "id": "67f4f87899b8",
-      "title": "Open Guesser: a free open-source geography guessing game",
-      "url": "https://dev.to/unlockff/open-guesser-a-free-open-source-geography-guessing-game-1i1p",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797440604,
-      "fetched_at": 1797441240,
-      "summary": "Open Guesser is a free, open-source geography guessing game. You are dropped somewhere in the world and have to work out where you are from",
-      "summary_zh": "Open Guesser 是一款免费、开源的地理猜谜游戏。你被遗弃在世界的某个地方，必须弄清楚你来自哪里",
-      "title_zh": "Open Guesser：一款免费的开源地理猜谜游戏"
     },
     {
       "id": "3c41ac28d9a3",
@@ -1016,7 +1029,7 @@
     },
     {
       "id": "848d04315ef4",
-      "title": "itsALONE/OurWallpaper：Free 16 MB open-source 4K & 3D live wallpaper engine for Windows 10/11 written in pure Rust (0% GP",
+      "title": "itsALONE/OurWallpaper：Free ~17.6 MB open-source 4K & 3D live wallpaper engine & native GPU desktop clock for Windows 10/",
       "url": "https://github.com/itsALONE/OurWallpaper",
       "source": "GitHub",
       "category": "GPU算力",
@@ -1024,7 +1037,7 @@
       "expiry": "",
       "ts": 1797327909,
       "fetched_at": 1797490395,
-      "summary": "Free 16 MB open-source 4K & 3D live wallpaper engine for Windows 10/11 written in pure Rust (0% GPU in games, no Electron)",
+      "summary": "Free ~17.6 MB open-source 4K & 3D live wallpaper engine & native GPU desktop clock for Windows 10/11 in pure Rust (0% GPU in games, no Elect",
       "title_zh": "itsALONE/OurWallpaper：用纯 Rust 编写的适用于 Windows 10/11 的免费 16 MB 开源 4K 和 3D 动态壁纸引擎（游戏中 0% GPU，无 Electron）",
       "summary_zh": "用纯 Rust 编写的适用于 Windows 10/11 的免费 16 MB 开源 4K 和 3D 动态壁纸引擎（游戏中 0% GPU，无 Electron）"
     },
@@ -1177,20 +1190,6 @@
       "summary": "Hi everyone, I'm looking for a VPS in Turkey. If you have any available offers, please feel free to share them here or send me a PM. Thanks!",
       "title_zh": "寻找土耳其的VPS",
       "summary_zh": "大家好，我正在土耳其寻找 VPS。如果您有任何可用的优惠，请随时在这里分享或给我发私信。谢谢！"
-    },
-    {
-      "id": "45ed8347328a",
-      "title": "Show HN: HeadStart – Webcam head tracking for 100+ non-simulator games",
-      "url": "https://headstart.decoupled.cam/announcement/",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797014389,
-      "fetched_at": 1797473590,
-      "summary": "Hi all, HeadStart is a free app that adds head tracking to 100+ games on Windows and Linux. It works with a normal webcam (or anything that",
-      "title_zh": "Show HN: HeadStart – 适用于 100 多种非模拟器游戏的网络摄像头头部跟踪",
-      "summary_zh": "大家好，HeadStart 是一款免费应用程序，可为 Windows 和 Linux 上的 100 多种游戏添加头部跟踪功能。它适用于普通网络摄像头（或任何"
     },
     {
       "id": "107db3e6f6e4",
