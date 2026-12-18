@@ -1,7 +1,7 @@
 {
-  "version": 211,
-  "updatedAt": "2026-12-18T23:22:08+08:00",
-  "fingerprint": "f6927c62cc6e31700e04441c65cdcf60f73f764d447bf123d70db3e980a39df6",
+  "version": 212,
+  "updatedAt": "2026-12-19T00:06:07+08:00",
+  "fingerprint": "afc0165ebe0feb951149aa8af8441d98a3b876ece6087e8fa8e062a5169cf172",
   "items": [
     {
       "id": "cd0183f2aa57",
@@ -11,11 +11,52 @@
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1797607196,
+      "ts": 1797609839,
       "fetched_at": 1797582542,
       "summary": "Stop free trial abuse without asking users for a card",
       "title_zh": "Heedeo：停止免费试用而不向用户索要卡的滥用",
       "summary_zh": "停止免费试用而不向用户索要卡的滥用"
+    },
+    {
+      "id": "7d9a02e28482",
+      "title": "Give your AI assistant coupon codes that were tested at a real checkout (free MCP server)",
+      "url": "https://dev.to/cartmavo/give-your-ai-assistant-coupon-codes-that-were-tested-at-a-real-checkout-free-mcp-server-309p",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797609667,
+      "fetched_at": 1797609898,
+      "summary": "Ask an AI assistant for a promo code and it will usually give you one. Whether the store accepts it is another matter: the assistant is repe",
+      "summary_zh": "向人工智能助手索要促销代码，它通常会给你一个。店家是否接受另当别论：助理是repe",
+      "title_zh": "提供在真实结帐时测试过的 AI 助手优惠券代码（免费 MCP 服务器）"
+    },
+    {
+      "id": "6cdc6cae259b",
+      "title": "PiCockpit is ending their free tier Jan first",
+      "url": "https://picockpit.com/raspberry-pi/picockpit-pricing/",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797609374,
+      "fetched_at": 1797609898,
+      "summary": "",
+      "title_zh": "PiCockpit 将于一月一号结束免费套餐"
+    },
+    {
+      "id": "2f75c0130f06",
+      "title": "免费服务清单更新：Add Hollowbeat to Monitoring",
+      "url": "https://github.com/ripienaar/free-for-dev/commit/42fc9ebebc3b01a78bb7aeb0a1eb0371b862adca",
+      "source": "free-for-dev",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797608904,
+      "fetched_at": 1797609898,
+      "summary": "Add Hollowbeat to Monitoring",
+      "summary_zh": "将 Hollowbeat 添加到监控",
+      "title_zh": "免费服务清单更新：将 Hollowbeat 添加到监控"
     },
     {
       "id": "139677b874c4",
@@ -29,6 +70,20 @@
       "fetched_at": 1797607279,
       "summary": "",
       "title_zh": "Show HN：自托管反欺诈可阻止机器人农场滥用免费试用"
+    },
+    {
+      "id": "25627e1134ef",
+      "title": "免费服务清单更新：Add Guardfos WordPress Scanner to Security and PKI",
+      "url": "https://github.com/ripienaar/free-for-dev/commit/4de8e9aae3f117b5d4e6c4d473c73f207c3025ed",
+      "source": "free-for-dev",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797606097,
+      "fetched_at": 1797609898,
+      "summary": "Add Guardfos WordPress Scanner to Security and PKI",
+      "summary_zh": "将 Guardfos WordPress 扫描仪添加到安全和 PKI",
+      "title_zh": "免费服务清单更新：将 Guardfos WordPress 扫描仪添加到安全和 PKI"
     },
     {
       "id": "13fdd773be40",
@@ -589,6 +644,20 @@
       "summary_zh": "自己平时写项目、跟新模型和工具动态，经常要在 X、HN、GitHub Release 还有各种群里来回翻。很多时候前几天刚看到的某个报错解法、或者某个工具的限时免费额度，过两天想用的时候就死活找不着了。 还有 ai 的时代信息太嘈杂了，突然觉得贴吧的模式非常舒服，把帖子归属到产品"
     },
     {
+      "id": "24d36b78405f",
+      "title": "免费服务清单更新：Add Carimagery",
+      "url": "https://github.com/ripienaar/free-for-dev/commit/12dce978ec71d69275c625e9a2551a432e80e5ab",
+      "source": "free-for-dev",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797549293,
+      "fetched_at": 1797609898,
+      "summary": "Add Carimagery",
+      "summary_zh": "添加图像",
+      "title_zh": "免费服务清单更新：添加图像"
+    },
+    {
       "id": "ab69e66f414a",
       "title": "cyrilxbt/awesome-free-ai-stack：Curated, searchable list of AI you can use for $0: LLM APIs, coding agents, media models,",
       "url": "https://github.com/cyrilxbt/awesome-free-ai-stack",
@@ -670,20 +739,6 @@
       "summary": "Ask any AI assistant \"which sauna in Amsterdam still has room for two tonight?\" and you'll get a polite list of venue names, followed by som",
       "summary_zh": "询问人工智能助手“阿姆斯特丹哪家桑拿浴室今晚还有空间容纳两个人？”你会得到一份礼貌的场地名称列表，后面是一些",
       "title_zh": "免费的 MCP 服务器，告诉您的 AI 代理现在实际可预订的商品"
-    },
-    {
-      "id": "6b3c991c5158",
-      "title": "6 Open CC-BY-4.0 Reference Datasets for Germany (2026/2027) & 79 Ad-Free Embeddable Browser Tools",
-      "url": "https://dev.to/moersbergercmd/6-open-cc-by-40-reference-datasets-for-germany-20262027-79-ad-free-embeddable-browser-tools-5fgm",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797523847,
-      "fetched_at": 1797525457,
-      "summary": "When building calculators, invoicing tools, or administrative helpers for Germany, developers repeatedly run into the same friction: officia",
-      "summary_zh": "在为德国构建计算器、发票工具或行政助手时，开发人员反复遇到同样的摩擦：官方",
-      "title_zh": "6 个德国开放 CC-BY-4.0 参考数据集 (2026/2027) 和 79 个无广告嵌入式浏览器工具"
     },
     {
       "id": "274394b66805",
@@ -857,20 +912,6 @@
       "title_zh": "Sucree – 一个免费平台，提供可操作的帮助，而不仅仅是建议"
     },
     {
-      "id": "c733c3c8de6b",
-      "title": "Show HN: Tantool – 83 free online tools, no sign-up",
-      "url": "https://www.tantool.online/",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797446312,
-      "fetched_at": 1797448753,
-      "summary": "Tantool is a free collection of 83 online tools: PDF tools (merge, compress, convert), image tools (compress, resize, convert), calculators",
-      "summary_zh": "Tantool 是 83 个在线工具的免费集合：PDF 工具（合并、压缩、转换）、图像工具（压缩、调整大小、转换）、计算器",
-      "title_zh": "Show HN：Tantool – 83 个免费在线工具，无需注册"
-    },
-    {
       "id": "d369ed0b1b07",
       "title": "meghlabs/mh-apo-domains：Free subdomains under mh-apo.com by MeghLabs",
       "url": "https://github.com/meghlabs/mh-apo-domains",
@@ -897,20 +938,6 @@
       "summary": "Turned a whole BIM team's know-how into skills for AI agents. Free and open source.",
       "title_zh": "chuongmep/bim-skills：将整个 BIM 团队的专业知识转化为 AI 代理的技能。免费且开源。",
       "summary_zh": "将整个 BIM 团队的专业知识转化为 AI 代理的技能。免费且开源。"
-    },
-    {
-      "id": "01f3d7963875",
-      "title": "免费服务清单更新：slight update on free plan desc",
-      "url": "https://github.com/ripienaar/free-for-dev/commit/ee09c8f8a80fdff514544da8af2b4ea990863411",
-      "source": "free-for-dev",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797426023,
-      "fetched_at": 1797430767,
-      "summary": "slight update on free plan desc",
-      "title_zh": "免费服务清单更新：免费计划描述略有更新",
-      "summary_zh": "免费计划描述略有更新"
     },
     {
       "id": "5ce45f524267",
@@ -995,34 +1022,6 @@
       "summary": "Free 2027 AZ-401 Study Guide for Microsoft Certified: Agentic DevOps Engineer Expert (beta). 20 lessons, 63 practice exercises with explanat",
       "title_zh": "LearningPathX/az-401-study-guide：Microsoft 认证的免费 2027 AZ-401 学习指南：Agentic DevOps 工程师专家（测试版）。 20 节课，63 个带解释的练习",
       "summary_zh": "Microsoft 认证的免费 2027 AZ-401 学习指南：Agentic DevOps 工程师专家（测试版）。 20 节课，63 个带解释的练习"
-    },
-    {
-      "id": "5d25beae722a",
-      "title": "免费服务清单更新：Correct Bugsink event volume",
-      "url": "https://github.com/ripienaar/free-for-dev/commit/e70d75135932e855970432f981d228260110bdb1",
-      "source": "free-for-dev",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797372136,
-      "fetched_at": 1797387801,
-      "summary": "Correct Bugsink event volume",
-      "title_zh": "免费服务清单更新：正确的 Bugsink 事件量",
-      "summary_zh": "正确的 Bugsink 事件量"
-    },
-    {
-      "id": "bc15166a7fe9",
-      "title": "免费服务清单更新：Add CheckThatPhone",
-      "url": "https://github.com/ripienaar/free-for-dev/commit/c73d351988fcdc2c5e4b91821977beb499f7b057",
-      "source": "free-for-dev",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797368818,
-      "fetched_at": 1797387801,
-      "summary": "Add CheckThatPhone",
-      "title_zh": "免费服务清单更新：添加 CheckThatPhone",
-      "summary_zh": "添加 CheckThatPhone"
     },
     {
       "id": "77c7fc9bd4cf",
