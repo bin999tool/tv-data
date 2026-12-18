@@ -1,8 +1,48 @@
 {
-  "version": 198,
-  "updatedAt": "2026-12-18T13:04:59+08:00",
-  "fingerprint": "711c8bbc6833dbd04a89dfeda9386d0a37bc3ce3186fd8d2b2dc5c7a30249e68",
+  "version": 199,
+  "updatedAt": "2026-12-18T13:47:19+08:00",
+  "fingerprint": "c1bd24dcd56f4d93880ce0f47e54a3e39072dfd5aa18ace9ec240be07624c60a",
   "items": [
+    {
+      "id": "dd4056691381",
+      "title": "Muse免费撸的31B tokens。你觉得你能用多久才能用完？",
+      "url": "https://www.nodeseek.com/post-1138388-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797572793,
+      "fetched_at": 1797572796,
+      "summary": "是目前已经动了，感觉31B都不够用。。。还是说一点都没动，额度还是满的？",
+      "summary_zh": "是目前已经动了，感觉31B都不够用。。。还是说一点都没动，额度还是满的？"
+    },
+    {
+      "id": "d68275bca057",
+      "title": "总价60出懒猫us-pro免费机",
+      "url": "https://www.nodeseek.com/post-1138371-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797572317,
+      "fetched_at": 1797572796,
+      "summary": "9929+cmin2联通移动快乐机，永久免费月流量300+20g要vip2接受",
+      "summary_zh": "9929+cmin2联通移动快乐机，永久免费月流量300+20g要vip2接受"
+    },
+    {
+      "id": "753143f3ff60",
+      "title": "OneStats",
+      "url": "https://www.producthunt.com/products/onestats",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797571770,
+      "fetched_at": 1797502945,
+      "summary": "37 million official statistics on a 3D globe, free API",
+      "title_zh": "OneStats：3700 万个 3D 地球官方统计数据，免费 API",
+      "summary_zh": "3700 万个 3D 地球官方统计数据，免费 API"
+    },
     {
       "id": "ba547b91651f",
       "title": "GPT TEAM席位，19-13开的，15r一个席位",
@@ -41,20 +81,6 @@
       "fetched_at": 1797570258,
       "summary": "快到年底了，我给自己的小站「天机爻」加了个 2027 运势推演，想请 V 友们试试。 [https://tianjiyao.com/zh/2027-forecast](https://tianjiyao.com/zh/2027-forecast) ---链接在这里 ![天机爻 2",
       "summary_zh": "快到年底了，我给自己的小站「天机爻」加了个 2027 运势推演，想请 V 友们试试。 [ ---链接在这里"
-    },
-    {
-      "id": "753143f3ff60",
-      "title": "OneStats",
-      "url": "https://www.producthunt.com/products/onestats",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797567949,
-      "fetched_at": 1797502945,
-      "summary": "37 million official statistics on a 3D globe, free API",
-      "title_zh": "OneStats：3700 万个 3D 地球官方统计数据，免费 API",
-      "summary_zh": "3700 万个 3D 地球官方统计数据，免费 API"
     },
     {
       "id": "92d90d831f6f",
@@ -308,19 +334,6 @@
       "summary_zh": "手上三个号一个天天在用另外两个一直吃灰今天常用的号免费额度见底就用了个一直没用的号构建做个IPTV的APK结果就这？无奈现在老号消耗邀请额度继续用老号构建APK"
     },
     {
-      "id": "53a94d55bdc2",
-      "title": "免费领取115网盘约80t空间",
-      "url": "https://www.nodeseek.com/post-1137585-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797529384,
-      "fetched_at": 1797530037,
-      "summary": "去闲鱼、贴吧、NodeSeek、V2EX、恩山、知乎、B站或者任意论坛，宣传咱们的选115靓号网址：https://hotclaw.site口令：115888就可以免费领取一个80T永久空间的账号",
-      "summary_zh": "去闲鱼、贴吧、NodeSeek、V2EX、恩山、知乎、B站或者任意论坛，宣传咱们的选115靓号网址："
-    },
-    {
       "id": "3bbbebd21ade",
       "title": "Rating faces on the 1–8 PSL scale with AI: how PSL Scale works",
       "url": "https://dev.to/pslscale/rating-faces-on-the-1-8-psl-scale-with-ai-how-psl-scale-works-281m",
@@ -374,19 +387,6 @@
       "summary": "Ask any AI assistant \"which sauna in Amsterdam still has room for two tonight?\" and you'll get a polite list of venue names, followed by som",
       "summary_zh": "询问人工智能助手“阿姆斯特丹哪家桑拿浴室今晚还有空间容纳两个人？”你会得到一份礼貌的场地名称列表，后面是一些",
       "title_zh": "免费的 MCP 服务器，告诉您的 AI 代理现在实际可预订的商品"
-    },
-    {
-      "id": "1306754faeda",
-      "title": "Muse生成视频每周设置了上限",
-      "url": "https://www.nodeseek.com/post-1137552-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797527150,
-      "fetched_at": 1797527807,
-      "summary": "普通号每周就只能6条多点了要继续生成就得买会员了看来Muse已死2个月免费战略圈粉全球还是迎来了转变商业模式有了人就要割韭菜了",
-      "summary_zh": "普通号每周就只能6条多点了要继续生成就得买会员了看来Muse已死2个月免费战略圈粉全球还是迎来了转变商业模式有了人就要割韭菜了"
     },
     {
       "id": "6b3c991c5158",
