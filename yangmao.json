@@ -1,7 +1,7 @@
 {
-  "version": 217,
-  "updatedAt": "2026-12-19T03:30:22+08:00",
-  "fingerprint": "4b7232dc7a61d088fe04b882955fa125e69fa960626d3e3614d5c614fa42b12e",
+  "version": 218,
+  "updatedAt": "2026-12-19T04:17:23+08:00",
+  "fingerprint": "b28000d857f4238e104bec421d15f4522fd0413da3ab53ba0776b97586356517",
   "items": [
     {
       "id": "cd0183f2aa57",
@@ -11,11 +11,24 @@
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1797621205,
+      "ts": 1797624327,
       "fetched_at": 1797582542,
       "summary": "Stop free trial abuse without asking users for a card",
       "title_zh": "Heedeo：停止免费试用而不向用户索要卡的滥用",
       "summary_zh": "停止免费试用而不向用户索要卡的滥用"
+    },
+    {
+      "id": "991b06abdde0",
+      "title": "Telegram被人转了0.1ton",
+      "url": "https://www.nodeseek.com/post-1140163-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797623417,
+      "fetched_at": 1797624998,
+      "summary": "如题，那个人就是纯广告号，我的钱包还显示了他的ID，感觉被免费打广告了，这个被转账别人能看到吗，能不能屏蔽或者删除，我不想被打广告有用的给鸡腿和点赞",
+      "summary_zh": "如题，那个人就是纯广告号，我的钱包还显示了他的ID，感觉被免费打广告了，这个被转账别人能看到吗，能不能屏蔽或者删除，我不想被打广告有用的给鸡腿和点赞"
     },
     {
       "id": "74c5302b08f1",
@@ -44,6 +57,20 @@
       "summary": "Three days ago I started a zero-budget, 72-hour open-source sprint from a completely fresh account ( 0 followers, 0 repos, 0 reputation). No",
       "summary_zh": "三天前，我从一个全新的帐户（0 个关注者、0 个存储库、0 声誉）开始了零预算、72 小时的开源冲刺。不",
       "title_zh": "72 小时、0 美元预算、全新帐户：来自 3 个存储库和 4 个开发帖子的诚实数字"
+    },
+    {
+      "id": "fccc79e5b416",
+      "title": "免费服务清单更新：Add Underpass",
+      "url": "https://github.com/ripienaar/free-for-dev/commit/5a3bf675740f8baa78be881755a41c081bbde1e4",
+      "source": "free-for-dev",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797615324,
+      "fetched_at": 1797624998,
+      "summary": "Add Underpass",
+      "summary_zh": "添加地下通道",
+      "title_zh": "免费服务清单更新：添加地下通道"
     },
     {
       "id": "651721d734a1",
@@ -688,19 +715,6 @@
       "title_zh": "Squarespace Forma 现已上线 - 免费积分"
     },
     {
-      "id": "8eb7fe41a976",
-      "title": "Codemagic 免费 Mac mini M2 时长砍半了（500分钟变250分钟），有啥替代方案吗？",
-      "url": "https://www.nodeseek.com/post-1137778-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797555528,
-      "fetched_at": 1797555559,
-      "summary": "刚收到Codemagic发来的邮件通知，免费额度直接被砍了，大家看到了吗？先给不太了解的兄弟简单科普一下：Codemagic是一个主打移动端（比如Flutter、iOS/Android）的云端CI/CD自动构建平台，最大优势就是不用自己买Mac也能用它的云端M2机器打包iOS应用",
-      "summary_zh": "刚收到Codemagic发来的邮件通知，免费额度直接被砍了，大家看到了吗？先给不太了解的兄弟简单科普一下：Codemagic是一个主打移动端（比如Flutter、iOS/Android）的云端CI/CD自动构建平台，最大优势就是不用自己买Mac也能用它的云端M2机器打包iOS应用"
-    },
-    {
       "id": "89ee6991f9ce",
       "title": "折腾了几个月，做了一个偏 AI 工具和独立开发者的社区 devs.you",
       "url": "https://www.v2ex.com/t/1265584",
@@ -712,20 +726,6 @@
       "fetched_at": 1797552134,
       "summary": "自己平时写项目、跟新模型和工具动态，经常要在 X、HN、GitHub Release 还有各种群里来回翻。很多时候前几天刚看到的某个报错解法、或者某个工具的限时免费额度，过两天想用的时候就死活找不着了。 还有 ai 的时代信息太嘈杂了，突然觉得贴吧的模式非常舒服，把帖子归属到产品",
       "summary_zh": "自己平时写项目、跟新模型和工具动态，经常要在 X、HN、GitHub Release 还有各种群里来回翻。很多时候前几天刚看到的某个报错解法、或者某个工具的限时免费额度，过两天想用的时候就死活找不着了。 还有 ai 的时代信息太嘈杂了，突然觉得贴吧的模式非常舒服，把帖子归属到产品"
-    },
-    {
-      "id": "24d36b78405f",
-      "title": "免费服务清单更新：Add Carimagery",
-      "url": "https://github.com/ripienaar/free-for-dev/commit/12dce978ec71d69275c625e9a2551a432e80e5ab",
-      "source": "free-for-dev",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797549293,
-      "fetched_at": 1797609898,
-      "summary": "Add Carimagery",
-      "title_zh": "免费服务清单更新：添加图像",
-      "summary_zh": "添加图像"
     },
     {
       "id": "ab69e66f414a",
