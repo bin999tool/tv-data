@@ -1,7 +1,7 @@
 {
-  "version": 218,
-  "updatedAt": "2026-12-19T04:17:23+08:00",
-  "fingerprint": "b28000d857f4238e104bec421d15f4522fd0413da3ab53ba0776b97586356517",
+  "version": 219,
+  "updatedAt": "2026-12-19T04:55:54+08:00",
+  "fingerprint": "c09731efbe1a718e5ed2e0c1ef393d8bd66ec4e0e2c8911fc877972c76c4105d",
   "items": [
     {
       "id": "cd0183f2aa57",
@@ -11,7 +11,7 @@
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1797624327,
+      "ts": 1797626090,
       "fetched_at": 1797582542,
       "summary": "Stop free trial abuse without asking users for a card",
       "title_zh": "Heedeo：停止免费试用而不向用户索要卡的滥用",
@@ -69,8 +69,8 @@
       "ts": 1797615324,
       "fetched_at": 1797624998,
       "summary": "Add Underpass",
-      "summary_zh": "添加地下通道",
-      "title_zh": "免费服务清单更新：添加地下通道"
+      "title_zh": "免费服务清单更新：添加地下通道",
+      "summary_zh": "添加地下通道"
     },
     {
       "id": "651721d734a1",
@@ -1204,20 +1204,6 @@
       "summary": "Spin up reliable AI agents fast. Any model. $0 when idle.",
       "title_zh": "camelRun by camelAI：快速启动可靠的人工智能代理。任何型号。闲置时 0 美元。",
       "summary_zh": "快速启动可靠的人工智能代理。任何型号。闲置时 0 美元。"
-    },
-    {
-      "id": "efac3497c73a",
-      "title": "Looking for VPS in Turkey",
-      "url": "https://lowendtalk.com/discussion/224921/looking-for-vps-in-turkey",
-      "source": "LowEndTalk",
-      "category": "服务器与容器",
-      "price": "",
-      "expiry": "",
-      "ts": 1797022405,
-      "fetched_at": 1797024519,
-      "summary": "Hi everyone, I'm looking for a VPS in Turkey. If you have any available offers, please feel free to share them here or send me a PM. Thanks!",
-      "title_zh": "寻找土耳其的VPS",
-      "summary_zh": "大家好，我正在土耳其寻找 VPS。如果您有任何可用的优惠，请随时在这里分享或给我发私信。谢谢！"
     }
   ],
   "held": [
