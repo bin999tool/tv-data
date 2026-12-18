@@ -1,7 +1,7 @@
 {
-  "version": 212,
-  "updatedAt": "2026-12-19T00:06:07+08:00",
-  "fingerprint": "afc0165ebe0feb951149aa8af8441d98a3b876ece6087e8fa8e062a5169cf172",
+  "version": 213,
+  "updatedAt": "2026-12-19T00:43:19+08:00",
+  "fingerprint": "dab3f5de3c629d6ea78b3025ccb400e7d9938353a16a3b10b50bacf08a2b7f80",
   "items": [
     {
       "id": "cd0183f2aa57",
@@ -11,7 +11,7 @@
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1797609839,
+      "ts": 1797612060,
       "fetched_at": 1797582542,
       "summary": "Stop free trial abuse without asking users for a card",
       "title_zh": "Heedeo：停止免费试用而不向用户索要卡的滥用",
@@ -55,8 +55,8 @@
       "ts": 1797608904,
       "fetched_at": 1797609898,
       "summary": "Add Hollowbeat to Monitoring",
-      "summary_zh": "将 Hollowbeat 添加到监控",
-      "title_zh": "免费服务清单更新：将 Hollowbeat 添加到监控"
+      "title_zh": "免费服务清单更新：将 Hollowbeat 添加到监控",
+      "summary_zh": "将 Hollowbeat 添加到监控"
     },
     {
       "id": "139677b874c4",
@@ -82,8 +82,8 @@
       "ts": 1797606097,
       "fetched_at": 1797609898,
       "summary": "Add Guardfos WordPress Scanner to Security and PKI",
-      "summary_zh": "将 Guardfos WordPress 扫描仪添加到安全和 PKI",
-      "title_zh": "免费服务清单更新：将 Guardfos WordPress 扫描仪添加到安全和 PKI"
+      "title_zh": "免费服务清单更新：将 Guardfos WordPress 扫描仪添加到安全和 PKI",
+      "summary_zh": "将 Guardfos WordPress 扫描仪添加到安全和 PKI"
     },
     {
       "id": "13fdd773be40",
@@ -654,8 +654,8 @@
       "ts": 1797549293,
       "fetched_at": 1797609898,
       "summary": "Add Carimagery",
-      "summary_zh": "添加图像",
-      "title_zh": "免费服务清单更新：添加图像"
+      "title_zh": "免费服务清单更新：添加图像",
+      "summary_zh": "添加图像"
     },
     {
       "id": "ab69e66f414a",
