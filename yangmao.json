@@ -1,8 +1,34 @@
 {
-  "version": 204,
-  "updatedAt": "2026-12-18T18:08:27+08:00",
-  "fingerprint": "e426e5eca528b73e07c37ad947f9d6b0ec28a930a31e38aa8d054339dd30feca",
+  "version": 205,
+  "updatedAt": "2026-12-18T18:51:04+08:00",
+  "fingerprint": "d754fd72ce521c8ad6181005967b5d7e7ffc805f9818a2503670fafde57275d0",
   "items": [
+    {
+      "id": "31fe2c70fa9f",
+      "title": "【TQ】VIP Cloud 12月新免费三网精品机 1H2G：带宽升到 30Mbps",
+      "url": "https://www.nodeseek.com/post-1139277-1",
+      "source": "NodeSeek",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797590682,
+      "fetched_at": 1797591008,
+      "summary": "官网首页：https://www.vipserver.cloud/免费机产品直达：https://www.vipserver.cloud/cart/goods.htm?id=77续期规则公告：https://www.vipserver.cloud/plugin/21/news_d",
+      "summary_zh": "官网首页："
+    },
+    {
+      "id": "a669a326b912",
+      "title": "6.3 Astra 是真的让我觉得 AGI 临近了",
+      "url": "https://www.v2ex.com/t/1265791",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "",
+      "expiry": "",
+      "ts": 1797590514,
+      "fetched_at": 1797591008,
+      "summary": "他给我的感觉就是在高精度视觉视频 + 长程推理 + 实时音频识别都突破到一个临界点以后，三个能力在一个模型身上有机的融合后，真正开始解决现实世界的复杂问题了。我们看到的听音识字、推理马赛克、圆明园恢复等等都是融合带来的突破。单纯说推理能力，从我 coding 体感上跟 neon",
+      "summary_zh": "他给我的感觉就是在高精度视觉视频 + 长程推理 + 实时音频识别都突破到一个临界点以后，三个能力在一个模型身上有机的融合后，真正开始解决现实世界的复杂问题了。我们看到的听音识字、推理马赛克、圆明园恢复等等都是融合带来的突破。单纯说推理能力，从我 coding 体感上跟 neon"
+    },
     {
       "id": "cd0183f2aa57",
       "title": "Heedeo",
@@ -11,11 +37,53 @@
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1797588271,
+      "ts": 1797589986,
       "fetched_at": 1797582542,
       "summary": "Stop free trial abuse without asking users for a card",
       "title_zh": "Heedeo：停止免费试用而不向用户索要卡的滥用",
       "summary_zh": "停止免费试用而不向用户索要卡的滥用"
+    },
+    {
+      "id": "f8f32a05c71c",
+      "title": "Mistral 5 مجانًا: كيفية استخدام Nano و Flash بدون أي تكلفة",
+      "url": "https://dev.to/yusuf_khalidd/mistral-5-mjnan-kyfy-stkhdm-nano-w-flash-bdwn-y-tklf-ej5",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797589179,
+      "fetched_at": 1797591008,
+      "summary": "هل Mistral 5 مجاني بالفعل؟ المسار الوحيد الموثّق بـ $0 وكيفية اختباره محليًا يمكنك استخدام Mistral 5 مجانًا بطريقة واحدة موثّقة: تنزيل الأوز",
+      "summary_zh": "米斯特拉尔 5 真的免费吗？唯一记录的 0 美元路径以及如何在本地测试它您可以免费使用 Mistral 5 一种记录的方法：下载 Oz",
+      "title_zh": "Mistral 5 免费：如何免费使用 Nano 和 Flash"
+    },
+    {
+      "id": "103653d4689e",
+      "title": "Mistral 5 Grátis: Como Usar Nano e Flash por $0",
+      "url": "https://dev.to/lucas_ferreira/mistral-5-gratis-como-usar-nano-e-flash-por-0-314d",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797589127,
+      "fetched_at": 1797591008,
+      "summary": "O Mistral 5 é gratuito? O que é gratuito (e o que não é) e como testar sua cópia local Você pode usar o Mistral 5 gratuitamente de uma única",
+      "summary_zh": "米斯特拉尔 5 是免费的吗？什么是免费的（什么不是）以及如何测试您的本地副本您可以一次性免费使用 Mistral 5",
+      "title_zh": "Mistral 5 免费：如何以 0 美元使用 Nano 和 Flash"
+    },
+    {
+      "id": "4472204b93c9",
+      "title": "Mistral 5 Free: How to Use Nano and Flash at $0",
+      "url": "https://dev.to/hassann/mistral-5-free-how-to-use-nano-and-flash-at-0-2ke8",
+      "source": "Dev.to",
+      "category": "GPU算力",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797589082,
+      "fetched_at": 1797591008,
+      "summary": "You can use Mistral 5 free in one verified way: download the open weights from Hugging Face and run them on a GPU you already have. Both Nan",
+      "summary_zh": "您可以通过一种经过验证的方式免费使用 Mistral 5：从 Hugging Face 下载开放权重并在您已有的 GPU 上运行它们。都南",
+      "title_zh": "Mistral 5 免费：如何以 0 美元使用 Nano 和 Flash"
     },
     {
       "id": "5a3b396705c9",
@@ -400,19 +468,6 @@
       "summary_zh": "自己平时写项目、跟新模型和工具动态，经常要在 X、HN、GitHub Release 还有各种群里来回翻。很多时候前几天刚看到的某个报错解法、或者某个工具的限时免费额度，过两天想用的时候就死活找不着了。 还有 ai 的时代信息太嘈杂了，突然觉得贴吧的模式非常舒服，把帖子归属到产品"
     },
     {
-      "id": "d69f70d55fc4",
-      "title": "muse免费版也可以一次生成30秒视频了",
-      "url": "https://www.nodeseek.com/post-1137681-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797549366,
-      "fetched_at": 1797550277,
-      "summary": "刚刚测试一次挺流畅",
-      "summary_zh": "刚刚测试一次挺流畅"
-    },
-    {
       "id": "ab69e66f414a",
       "title": "cyrilxbt/awesome-free-ai-stack：Curated, searchable list of AI you can use for $0: LLM APIs, coding agents, media models,",
       "url": "https://github.com/cyrilxbt/awesome-free-ai-stack",
@@ -602,48 +657,6 @@
       "fetched_at": 1797510268,
       "summary": "",
       "title_zh": "Show HN: Swipe Street – 无广告滑动益智游戏 (iOS)"
-    },
-    {
-      "id": "3d1d8ba677a2",
-      "title": "Best Free Website Security Scanner in 2026: 7 Tools Compared for Non-Technical Owners",
-      "url": "https://dev.to/hackerme/best-free-website-security-scanner-in-2026-7-tools-compared-for-non-technical-owners-54k8",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797504988,
-      "fetched_at": 1797505785,
-      "summary": "Originally published on the HackerMe blog . If you want one free tool to start with, use HackerMe for a plain-English check of the whole out",
-      "summary_zh": "最初发布于 HackerMe 博客。如果您想要一个免费工具作为开始，请使用 HackerMe 对整个过程进行简单的英语检查",
-      "title_zh": "2026 年最佳免费网站安全扫描器：针对非技术所有者的 7 种工具比较"
-    },
-    {
-      "id": "5c4b92170688",
-      "title": "Free Manufacturing Calculators: OEE, Takt Time, Cycle Time & CNC Speeds and Feeds (60 Tools, No Signup)",
-      "url": "https://dev.to/bellal_hossain_057bfd620a/free-manufacturing-calculators-oee-takt-time-cycle-time-cnc-speeds-and-feeds-60-tools-no-5den",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797502470,
-      "fetched_at": 1797502945,
-      "summary": "Manufacturing performance comes down to a handful of numbers: how much time is available, how fast each part is made, how many parts are goo",
-      "summary_zh": "制造绩效归结为几个数字：可用时间有多少、每个零件的制造速度有多快、有多少零件是合格的",
-      "title_zh": "免费制造计算器：OEE、节拍时间、周期时间以及 CNC 速度和进给（60 个工具，无需注册）"
-    },
-    {
-      "id": "772e74c27860",
-      "title": "60 Free Legal & Contract Calculators: Deadlines, Late Fees & Contract Value (No Signup)",
-      "url": "https://dev.to/bellal_hossain_057bfd620a/60-free-legal-contract-calculators-deadlines-late-fees-contract-value-no-signup-4gli",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797502322,
-      "fetched_at": 1797502945,
-      "summary": "Contracts are full of numbers that are surprisingly easy to get wrong under time pressure: A notice period counted from the wrong day An aut",
-      "summary_zh": "合同中充满了在时间压力下很容易出错的数字：通知期从错误的日期开始计算",
-      "title_zh": "60 个免费法律和合同计算器：截止日期、滞纳金和合同价值（无需注册）"
     },
     {
       "id": "e15021074178",
@@ -897,19 +910,6 @@
       "fetched_at": 1797423087,
       "summary": "",
       "title_zh": "Show HN：Counted Time – 无需注册的免费本地优先焦点计时器"
-    },
-    {
-      "id": "d0e82e1e8dd1",
-      "title": "做了个浏览器本地运行的视频转文字工具",
-      "url": "https://www.v2ex.com/t/1265267",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797419388,
-      "fetched_at": 1797420151,
-      "summary": "最近做了一个浏览器端的视频/音频转文字工具，分享一下。 核心特点是本地运行，文件不上传，不用注册，免费。 支持常见音视频格式，多种语言，能导出常用的文本和字幕格式。 适合整理采访、课程、会议、播客之类的素材。 有需要的可以试试，有问题欢迎反馈。 https://cuelumo.c",
-      "summary_zh": "最近做了一个浏览器端的视频/音频转文字工具，分享一下。 核心特点是本地运行，文件不上传，不用注册，免费。 支持常见音视频格式，多种语言，能导出常用的文本和字幕格式。 适合整理采访、课程、会议、播客之类的素材。 有需要的可以试试，有问题欢迎反馈。"
     },
     {
       "id": "5ce45f524267",
