@@ -1,8 +1,36 @@
 {
-  "version": 208,
-  "updatedAt": "2026-12-18T20:57:06+08:00",
-  "fingerprint": "89f97edab96c86c23ff9d2887a3328b1f3f20effd83dfa8626f3809c035c4ad5",
+  "version": 209,
+  "updatedAt": "2026-12-18T21:47:01+08:00",
+  "fingerprint": "665c313beac3df32d828e4d3a47d3a6ac96cc6ef42b88973255c1581cda6c1cc",
   "items": [
+    {
+      "id": "730e79ba43f4",
+      "title": "Prepare for Job Interviews With Free AI Tools: A Simple Practice Workflow",
+      "url": "https://dev.to/muthasif_khan_76c5a316563/prepare-for-job-interviews-with-free-ai-tools-a-simple-practice-workflow-1eaf",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797601099,
+      "fetched_at": 1797601563,
+      "summary": "Interview prep feels huge when you try to do everything at once. A smaller loop works better, especially if you are a beginner developer or",
+      "summary_zh": "当你尝试同时完成所有事情时，面试准备的感觉非常重要。较小的循环效果更好，特别是如果您是初学者开发人员或",
+      "title_zh": "使用免费人工智能工具准备工作面试：简单的练习工作流程"
+    },
+    {
+      "id": "cd0183f2aa57",
+      "title": "Heedeo",
+      "url": "https://www.producthunt.com/products/heedeo",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797600647,
+      "fetched_at": 1797582542,
+      "summary": "Stop free trial abuse without asking users for a card",
+      "title_zh": "Heedeo：停止免费试用而不向用户索要卡的滥用",
+      "summary_zh": "停止免费试用而不向用户索要卡的滥用"
+    },
     {
       "id": "ec844efceb38",
       "title": "免费送10亿token的公益站",
@@ -15,20 +43,6 @@
       "fetched_at": 1797598577,
       "summary": "注册一个小时就送10亿token走aff多送一个亿https://dshapi.icu/register?aff=M4PXSCLCW5RN",
       "summary_zh": "注册一个小时就送10亿token走aff多送一个亿"
-    },
-    {
-      "id": "cd0183f2aa57",
-      "title": "Heedeo",
-      "url": "https://www.producthunt.com/products/heedeo",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797598461,
-      "fetched_at": 1797582542,
-      "summary": "Stop free trial abuse without asking users for a card",
-      "title_zh": "Heedeo：停止免费试用而不向用户索要卡的滥用",
-      "summary_zh": "停止免费试用而不向用户索要卡的滥用"
     },
     {
       "id": "f5051b22bc39",
@@ -631,20 +645,6 @@
       "summary": "When building calculators, invoicing tools, or administrative helpers for Germany, developers repeatedly run into the same friction: officia",
       "summary_zh": "在为德国构建计算器、发票工具或行政助手时，开发人员反复遇到同样的摩擦：官方",
       "title_zh": "6 个德国开放 CC-BY-4.0 参考数据集 (2026/2027) 和 79 个无广告嵌入式浏览器工具"
-    },
-    {
-      "id": "d08a760cf57e",
-      "title": "Free woodworking design software",
-      "url": "https://dev.to/frediker/free-woodworking-design-software-153d",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797523073,
-      "fetched_at": 1797523023,
-      "summary": "BenchUp is free woodworking design software for Windows that lets you design furniture in 3D, create wood joints, and generate cutting plans",
-      "summary_zh": "BenchUp 是适用于 Windows 的免费木工设计软件，可让您以 3D 方式设计家具、创建木接头并生成切割计划",
-      "title_zh": "免费木工设计软件"
     },
     {
       "id": "274394b66805",
