@@ -1,7 +1,7 @@
 {
-  "version": 213,
-  "updatedAt": "2026-12-19T00:43:19+08:00",
-  "fingerprint": "dab3f5de3c629d6ea78b3025ccb400e7d9938353a16a3b10b50bacf08a2b7f80",
+  "version": 214,
+  "updatedAt": "2026-12-19T01:21:43+08:00",
+  "fingerprint": "b32ac587982b8d04472f7d404ca5d5548456178fd048284f2dfa6c947cda662c",
   "items": [
     {
       "id": "cd0183f2aa57",
@@ -11,11 +11,52 @@
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1797612060,
+      "ts": 1797614323,
       "fetched_at": 1797582542,
       "summary": "Stop free trial abuse without asking users for a card",
       "title_zh": "Heedeo：停止免费试用而不向用户索要卡的滥用",
       "summary_zh": "停止免费试用而不向用户索要卡的滥用"
+    },
+    {
+      "id": "651721d734a1",
+      "title": "Add an in-app notifications to your app ($0 per message)",
+      "url": "https://dev.to/coo1estguy/add-an-in-app-notifications-to-your-app-0-per-message-3pa2",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797613575,
+      "fetched_at": 1797614440,
+      "summary": "The little bell icon in your app needs a lot of engineering to get right. At surface it looks like a weekend job, here are a few problems yo",
+      "summary_zh": "应用程序中的小铃铛图标需要大量工程才能正确使用。表面上看起来像是一份周末工作，这里有一些问题你",
+      "title_zh": "向您的应用添加应用内通知（每条消息 0 美元）"
+    },
+    {
+      "id": "0ec556ff0865",
+      "title": "免费muse.ai自动注册机+muse刷词token词元工具。",
+      "url": "https://www.nodeseek.com/post-1140051-1",
+      "source": "NodeSeek",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797613471,
+      "fetched_at": 1797614440,
+      "summary": "全部功能免费，刚刚更新最新版本muse-client-20261218-v1.3.13.zip支持imap邮箱登录无限刷词元就是速度慢一些支持手动或者自动注册账号支持域名邮箱批量注册账号支持批量登录活跃账号防止长期不登录的账号列为僵尸账号全程自动操作浏览器模拟人工点击注册，非ap",
+      "summary_zh": "全部功能免费，刚刚更新最新版本muse-client-20261218-v1.3.13.zip支持imap邮箱登录无限刷词元就是速度慢一些支持手动或者自动注册账号支持域名邮箱批量注册账号支持批量登录活跃账号防止长期不登录的账号列为僵尸账号全程自动操作浏览器模拟人工点击注册，非ap"
+    },
+    {
+      "id": "6fcba5905f88",
+      "title": "stefaniaeth2/uncensored-ai-photo-video-generator：Best AI For Generating Images And Videos For Free. Realistic results, f",
+      "url": "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797610320,
+      "fetched_at": 1797614440,
+      "summary": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aic",
+      "title_zh": "stefaniaeth2/uncensored-ai-photo-video-generator：免费生成图像和视频的最佳人工智能。现实的结果，快速的生成，数百万人每天都在使用它：https://aic",
+      "summary_zh": "免费生成图像和视频的最佳人工智能。现实的结果，快速的生成，数百万人每天都在使用它：https://aic"
     },
     {
       "id": "7d9a02e28482",
@@ -499,6 +540,20 @@
       "summary_zh": "需要你注册账号，push给你，我包push费用各位大哥送点免费的鸡腿吧，谢谢开奖链接明天中午抽一个多伦多的牛马云2c2g的，12点左右吧ns邮箱的直接转让"
     },
     {
+      "id": "4b99d7849b14",
+      "title": "corysimmons/pbr：667 free PBR materials. Preview and edit in 3D, export for Unreal Engine or Blender, query the JSON API,",
+      "url": "https://github.com/corysimmons/pbr",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797569497,
+      "fetched_at": 1797614440,
+      "summary": "667 free PBR materials. Preview and edit in 3D, export for Unreal Engine or Blender, query the JSON API, or self-host the library.",
+      "title_zh": "corysimmons/pbr：667 种免费 PBR 材料。以 3D 形式预览和编辑、导出为 Unreal Engine 或 Blender、查询 JSON API 或自托管库。",
+      "summary_zh": "667 种免费 PBR 材料。以 3D 形式预览和编辑、导出为 Unreal Engine 或 Blender、查询 JSON API 或自托管库。"
+    },
+    {
       "id": "dd25464efa26",
       "title": "做了个 2027 运势推演，给大家试用一下 [送 2027 积分]",
       "url": "https://www.v2ex.com/t/1265678",
@@ -618,19 +673,6 @@
       "summary_zh": "刚收到Codemagic发来的邮件通知，免费额度直接被砍了，大家看到了吗？先给不太了解的兄弟简单科普一下：Codemagic是一个主打移动端（比如Flutter、iOS/Android）的云端CI/CD自动构建平台，最大优势就是不用自己买Mac也能用它的云端M2机器打包iOS应用"
     },
     {
-      "id": "aa3e13c51238",
-      "title": "gpt dot chat还是免费的",
-      "url": "https://www.nodeseek.com/post-1137771-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797555248,
-      "fetched_at": 1797555559,
-      "summary": "虽然chat合并后占额度了，不过dot还在免费期。用dot可以替代大部分chat的工作吧。不过dot不能选模型和思考强度，这是个问题",
-      "summary_zh": "虽然chat合并后占额度了，不过dot还在免费期。用dot可以替代大部分chat的工作吧。不过dot不能选模型和思考强度，这是个问题"
-    },
-    {
       "id": "89ee6991f9ce",
       "title": "折腾了几个月，做了一个偏 AI 工具和独立开发者的社区 devs.you",
       "url": "https://www.v2ex.com/t/1265584",
@@ -725,20 +767,6 @@
       "summary": "Most \"free LLM API\" lists blur two completely different things together: Standing permanent free tiers (rate-limited, $0/month forever, no c",
       "summary_zh": "大多数“免费 LLM API”列表将两个完全不同的东西模糊在一起： 常设永久免费套餐（费率有限，永远 0 美元/月，无 c",
       "title_zh": "2026 年免费 AI API 学分和永久无卡 LLM 等级（诚实比较）"
-    },
-    {
-      "id": "4c8fcfbbd05c",
-      "title": "A free MCP server that tells your AI agent what's actually bookable right now",
-      "url": "https://dev.to/tosh_koevoets_c167a1efc0b/a-free-mcp-server-that-tells-your-ai-agent-whats-actually-bookable-right-now-202k",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797527787,
-      "fetched_at": 1797527807,
-      "summary": "Ask any AI assistant \"which sauna in Amsterdam still has room for two tonight?\" and you'll get a polite list of venue names, followed by som",
-      "summary_zh": "询问人工智能助手“阿姆斯特丹哪家桑拿浴室今晚还有空间容纳两个人？”你会得到一份礼貌的场地名称列表，后面是一些",
-      "title_zh": "免费的 MCP 服务器，告诉您的 AI 代理现在实际可预订的商品"
     },
     {
       "id": "274394b66805",
@@ -1092,34 +1120,6 @@
       "summary": "Hi everyone, After a lot of building and testing on 12 different Linux systems, I want to share CoreHostCP — a free, open-source (GPL-3.0) h",
       "title_zh": "[发布] CoreHostCP – 免费开源 Linux 控制面板，具有一键更新回滚和内置功能",
       "summary_zh": "大家好，在 12 个不同的 Linux 系统上进行了大量的构建和测试之后，我想分享 CoreHostCP——一个免费的开源 (GPL-3.0) h"
-    },
-    {
-      "id": "2e2a72ec40e3",
-      "title": "LocalMaxxer/LocalMaxxer：Run Qwen 4 on an 8 GB GPU at 70 tok/s and 240 tok/s prefill. Private, offline, free. Built for t",
-      "url": "https://github.com/LocalMaxxer/LocalMaxxer",
-      "source": "GitHub",
-      "category": "GPU算力",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797331722,
-      "fetched_at": 1797490395,
-      "summary": "Run Qwen 4 on an 8 GB GPU at 70 tok/s and 240 tok/s prefill. Private, offline, free. Built for the most common GPU on Earth.",
-      "title_zh": "LocalMaxxer/LocalMaxxer：在 8 GB GPU 上以 70 tok/s 和 240 tok/s 预填充运行 Qwen 4。私密、离线、免费。专为地球上最常见的 GPU 打造。",
-      "summary_zh": "在 8 GB GPU 上以 70 tok/s 和 240 tok/s 预填充运行 Qwen 4。私密、离线、免费。专为地球上最常见的 GPU 打造。"
-    },
-    {
-      "id": "8e99ed5810e9",
-      "title": "LearningPathX/ccao-f-study-guide：Free CCAO-F Study Guide for Anthropic Claude Certified Associate – Foundations. 18 less",
-      "url": "https://github.com/LearningPathX/ccao-f-study-guide",
-      "source": "GitHub",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797328783,
-      "fetched_at": 1797400760,
-      "summary": "Free CCAO-F Study Guide for Anthropic Claude Certified Associate – Foundations. 18 lessons, 25 scenario-based practice exercises with answer",
-      "title_zh": "LearningPathX/ccao-f-study-guide：人类克劳德认证助理的免费 CCAO-F 学习指南 - 基础。 18 节课程，25 个基于情景的练习并附有答案",
-      "summary_zh": "人类克劳德认证助理的免费 CCAO-F 学习指南 - 基础。 18 节课程，25 个基于情景的练习并附有答案"
     },
     {
       "id": "10c0285793e3",
