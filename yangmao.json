@@ -1,7 +1,7 @@
 {
-  "version": 220,
-  "updatedAt": "2026-12-19T05:28:02+08:00",
-  "fingerprint": "4633517e7dd62dd5b4f82c4e8598e965f508acea2b9902f46441493a27451828",
+  "version": 221,
+  "updatedAt": "2026-12-19T06:04:10+08:00",
+  "fingerprint": "8ef14c49fb1fb96313124ebed33be18a3bbf4d19ece87d92566c1e07112cfda5",
   "items": [
     {
       "id": "cd0183f2aa57",
@@ -11,7 +11,7 @@
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1797629012,
+      "ts": 1797631201,
       "fetched_at": 1797582542,
       "summary": "Stop free trial abuse without asking users for a card",
       "title_zh": "Heedeo：停止免费试用而不向用户索要卡的滥用",
@@ -98,6 +98,20 @@
       "fetched_at": 1797614440,
       "summary": "全部功能免费，刚刚更新最新版本muse-client-20261218-v1.3.13.zip支持imap邮箱登录无限刷词元就是速度慢一些支持手动或者自动注册账号支持域名邮箱批量注册账号支持批量登录活跃账号防止长期不登录的账号列为僵尸账号全程自动操作浏览器模拟人工点击注册，非ap",
       "summary_zh": "全部功能免费，刚刚更新最新版本muse-client-20261218-v1.3.13.zip支持imap邮箱登录无限刷词元就是速度慢一些支持手动或者自动注册账号支持域名邮箱批量注册账号支持批量登录活跃账号防止长期不登录的账号列为僵尸账号全程自动操作浏览器模拟人工点击注册，非ap"
+    },
+    {
+      "id": "826d2bf9298b",
+      "title": "nekt0/free-trading-apis：OpenTape — Free trading APIs for spot prices, order books, funding rates and on-chain data. Expl",
+      "url": "https://github.com/nekt0/free-trading-apis",
+      "source": "GitHub",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797612856,
+      "fetched_at": 1797631398,
+      "summary": "OpenTape — Free trading APIs for spot prices, order books, funding rates and on-chain data. Explore 42 public endpoints in your browser or t",
+      "title_zh": "nekt0/free-trading-apis：OpenTape — 用于现货价格、订单簿、资金费率和链上数据的免费交易 API。在浏览器中探索 42 个公共端点或",
+      "summary_zh": "OpenTape — 用于现货价格、订单簿、资金费率和链上数据的免费交易 API。在浏览器中探索 42 个公共端点或"
     },
     {
       "id": "6fcba5905f88",
@@ -1078,20 +1092,6 @@
       "summary": "Curated factory of every free AI service: 142 verified free services, 94 free LLM APIs & 110 model endpoints that cost $0",
       "title_zh": "KhairallahA/awesome-free-ai：每个免费 AI 服务的精心策划工厂：142 个经过验证的免费服务、94 个免费 LLM API 和 110 个成本为 0 美元的模型端点",
       "summary_zh": "每个免费 AI 服务的精心策划工厂：142 个经过验证的免费服务、94 个免费 LLM API 和 110 个成本为 0 美元的模型端点"
-    },
-    {
-      "id": "d2d543505f32",
-      "title": "caralhoa5de5-blip/Gemini-Canvas-Proxy：Free unlimited Gemini API for any OpenAI-compatible app",
-      "url": "https://github.com/caralhoa5de5-blip/Gemini-Canvas-Proxy",
-      "source": "GitHub",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797339946,
-      "fetched_at": 1797357614,
-      "summary": "Free unlimited Gemini API for any OpenAI-compatible app",
-      "title_zh": "caralhoa5de5-blip/Gemini-Canvas-Proxy：适用于任何 OpenAI 兼容应用程序的免费无限 Gemini API",
-      "summary_zh": "适用于任何 OpenAI 兼容应用程序的免费无限 Gemini API"
     },
     {
       "id": "3b153d50c7bd",
