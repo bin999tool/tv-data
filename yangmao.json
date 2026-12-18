@@ -1,7 +1,7 @@
 {
-  "version": 203,
-  "updatedAt": "2026-12-18T17:20:55+08:00",
-  "fingerprint": "5b0d749aa16caaac046b2fe93ecd428f7e71861dd192d26a4ff6c34ec9fb2df2",
+  "version": 204,
+  "updatedAt": "2026-12-18T18:08:27+08:00",
+  "fingerprint": "e426e5eca528b73e07c37ad947f9d6b0ec28a930a31e38aa8d054339dd30feca",
   "items": [
     {
       "id": "cd0183f2aa57",
@@ -11,11 +11,50 @@
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1797585561,
+      "ts": 1797588271,
       "fetched_at": 1797582542,
       "summary": "Stop free trial abuse without asking users for a card",
       "title_zh": "Heedeo：停止免费试用而不向用户索要卡的滥用",
       "summary_zh": "停止免费试用而不向用户索要卡的滥用"
+    },
+    {
+      "id": "5a3b396705c9",
+      "title": "新羊毛免费用国产模型",
+      "url": "https://www.nodeseek.com/post-1139204-1",
+      "source": "NodeSeek",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797588265,
+      "fetched_at": 1797588457,
+      "summary": "https://maas.antdigital.com/invite/UYDQ7JHU蚂蚁集团的中转站送2000积分不知道值多少token但是反正领了吧大概就是一些国模可调用api",
+      "summary_zh": "（图片内容，点原帖查看）"
+    },
+    {
+      "id": "eadab4d4f4d8",
+      "title": "muse.ai免费自动刷token+自动注册机",
+      "url": "https://www.nodeseek.com/post-1139200-1",
+      "source": "NodeSeek",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797588153,
+      "fetched_at": 1797588457,
+      "summary": "全部功能免费，刚刚更新最新版本muse-client-20261218-v1.3.13.zip支持imap邮箱登录无限刷词元就是速度慢一些支持手动或者自动注册账号支持域名邮箱批量注册账号支持批量登录活跃账号防止长期不登录的账号列为僵尸账号muse.ai自动注册机+刷词元工具下载地",
+      "summary_zh": "全部功能免费，刚刚更新最新版本muse-client-20261218-v1.3.13.zip支持imap邮箱登录无限刷词元就是速度慢一些支持手动或者自动注册账号支持域名邮箱批量注册账号支持批量登录活跃账号防止长期不登录的账号列为僵尸账号muse.ai自动注册机+刷词元工具下载地"
+    },
+    {
+      "id": "e1347b98b424",
+      "title": "Show HN: 25-city ad-free iOS subway strategy game built with Flutter and Flame",
+      "url": "https://metrobraid.web.app/",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797587251,
+      "fetched_at": 1797588457,
+      "summary": "",
+      "title_zh": "Show HN：使用 Flutter 和 Flame 构建的 25 个城市无广告 iOS 地铁策略游戏"
     },
     {
       "id": "5ab105620ce8",
@@ -374,19 +413,6 @@
       "summary_zh": "刚刚测试一次挺流畅"
     },
     {
-      "id": "9870579e5d88",
-      "title": "DeepSeek低倍率中转",
-      "url": "https://www.nodeseek.com/post-1137662-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797543991,
-      "fetched_at": 1797544482,
-      "summary": "老哥们，我感觉0.2倍以下的全是免费api代的，用了几个0.1倍中转老是400报错并且慢的出奇，感觉国模ds还是得自己开个啥订阅比中转啥所谓的0.3倍200/tok官key强，CommandCode算个0.15折也有100/tok便宜一半",
-      "summary_zh": "老哥们，我感觉0.2倍以下的全是免费api代的，用了几个0.1倍的中转这老是400报错并且慢的出奇，感觉国模ds还是得自己开个啥订阅比中转啥所谓的0.3倍200/tok官key强"
-    },
-    {
       "id": "ab69e66f414a",
       "title": "cyrilxbt/awesome-free-ai-stack：Curated, searchable list of AI you can use for $0: LLM APIs, coding agents, media models,",
       "url": "https://github.com/cyrilxbt/awesome-free-ai-stack",
@@ -440,19 +466,6 @@
       "summary": "PSL Scale is a free web tool that rates faces on the 1–8 PSL scale using AI. Upload a photo, get a score in seconds — plus a breakdown acros",
       "title_zh": "使用 AI 对面孔进行 1-8 PSL 评分：PSL 评分的工作原理",
       "summary_zh": "PSL Scale 是一款免费的网络工具，可使用 AI 对面孔进行 1-8 PSL 评分。上传照片，几秒钟内即可获得分数 - 以及详细的 acros"
-    },
-    {
-      "id": "1c6e9e03536e",
-      "title": "40出独享Gemini Pro，只招一个人",
-      "url": "https://www.nodeseek.com/post-1137581-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "2027-06-15",
-      "ts": 1797529067,
-      "fetched_at": 1797530037,
-      "summary": "英区，全模型可用。花钱买的，非免费的学生pro。到27年6月15号。40/月",
-      "summary_zh": "英区，全模型可用。花钱买的，非免费的学生pro。到27年6月15号。40/月"
     },
     {
       "id": "605cc7a38e82",
@@ -1037,20 +1050,6 @@
       "summary": "Curated factory of every free AI service: 142 verified free services, 94 free LLM APIs & 110 model endpoints that cost $0",
       "title_zh": "KhairallahA/awesome-free-ai：每个免费 AI 服务的精心策划工厂：142 个经过验证的免费服务、94 个免费 LLM API 和 110 个成本为 0 美元的模型端点",
       "summary_zh": "每个免费 AI 服务的精心策划工厂：142 个经过验证的免费服务、94 个免费 LLM API 和 110 个成本为 0 美元的模型端点"
-    },
-    {
-      "id": "61e86e9808d6",
-      "title": "Show HN: Ownz – slop free social platform; speak to cam, be human, speech > text",
-      "url": "https://ownz.io",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797343285,
-      "fetched_at": 1797473590,
-      "summary": "I built ownz as a non-profit bot and slop free platform, using my own money and frankly because I started to haste Reddit, Twitter and all o",
-      "title_zh": "Show HN：Ownz——免费社交平台；与摄像头交谈，做人，语音 > 文本",
-      "summary_zh": "我用自己的钱建立了 ownz 作为一个非盈利机器人和免费平台，坦率地说，因为我开始急于使用 Reddit、Twitter 和所有其他平台。"
     },
     {
       "id": "d2d543505f32",
