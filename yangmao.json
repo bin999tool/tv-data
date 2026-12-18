@@ -1,8 +1,22 @@
 {
-  "version": 196,
-  "updatedAt": "2026-12-18T11:25:03+08:00",
-  "fingerprint": "59f1fadcb993ed3249e4e45dd60b2c3e6703502f3c3bee44abfcd161b03cd97b",
+  "version": 197,
+  "updatedAt": "2026-12-18T12:16:51+08:00",
+  "fingerprint": "8a328ff6869f63c2987b7985371cee9e4cf3ac024957e71c1a8598b83b83549c",
   "items": [
+    {
+      "id": "753143f3ff60",
+      "title": "OneStats",
+      "url": "https://www.producthunt.com/products/onestats",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797566172,
+      "fetched_at": 1797502945,
+      "summary": "37 million official statistics on a 3D globe, free API",
+      "title_zh": "OneStats：3700 万个 3D 地球官方统计数据，免费 API",
+      "summary_zh": "3700 万个 3D 地球官方统计数据，免费 API"
+    },
     {
       "id": "92d90d831f6f",
       "title": "Verified Free Software, Checked Before You Download",
@@ -43,20 +57,6 @@
       "fetched_at": 1797564239,
       "summary": "先交代下背景：日常写代码、写文档一直用 86 五笔，但离开高频字还是会遇到“提笔忘码”的瞬间。网上查码网站要么广告满屏、86/98 混着写，要么只扔给你四个字母——知道打 `TGKH`，但过两天遇到「衙」还是想不起中间那个「五」和「口」怎么切分。 于是自己用原生 SwiftUI",
       "summary_zh": "先交代下背景：日常写代码、写文档一直用 86 五笔，但离开高频字还是会遇到“提笔忘码”的瞬间。网上查码网站要么广告满屏、86/98 混着写，要么只扔给你四个字母——知道打 `TGKH`，但过两天遇到「衙」还是想不起中间那个「五」和「口」怎么切分。 于是自己用原生 SwiftUI"
-    },
-    {
-      "id": "753143f3ff60",
-      "title": "OneStats",
-      "url": "https://www.producthunt.com/products/onestats",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797562461,
-      "fetched_at": 1797502945,
-      "summary": "37 million official statistics on a 3D globe, free API",
-      "title_zh": "OneStats：3700 万个 3D 地球官方统计数据，免费 API",
-      "summary_zh": "3700 万个 3D 地球官方统计数据，免费 API"
     },
     {
       "id": "cb16141b84e0",
