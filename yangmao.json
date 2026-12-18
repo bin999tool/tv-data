@@ -1,8 +1,36 @@
 {
-  "version": 199,
-  "updatedAt": "2026-12-18T13:47:19+08:00",
-  "fingerprint": "c1bd24dcd56f4d93880ce0f47e54a3e39072dfd5aa18ace9ec240be07624c60a",
+  "version": 200,
+  "updatedAt": "2026-12-18T14:25:37+08:00",
+  "fingerprint": "60d4cd972e44e2eb8f703c4e994ea9c7d15a4058dffafc91cd0694c71fc20287",
   "items": [
+    {
+      "id": "753143f3ff60",
+      "title": "OneStats",
+      "url": "https://www.producthunt.com/products/onestats",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797575054,
+      "fetched_at": 1797502945,
+      "summary": "37 million official statistics on a 3D globe, free API",
+      "title_zh": "OneStats：3700 万个 3D 地球官方统计数据，免费 API",
+      "summary_zh": "3700 万个 3D 地球官方统计数据，免费 API"
+    },
+    {
+      "id": "bef2fd981677",
+      "title": "I Made an Alternative to IDM Free Open Source 3X Faster",
+      "url": "https://news.ycombinator.com/item?id=50947509",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797573444,
+      "fetched_at": 1797575087,
+      "summary": "COMBINING ONLINE FREE TOOLS AND RUST LANGUAGE I MANAGED TO OPENSOURCE A DOWNLOAD MANAGER THAT IS 5 TIMES FASTER THAN THE NORMAL BROWSER DOWN",
+      "summary_zh": "结合在线免费工具和 Rust 语言，我成功地开源了一个比普通浏览器下载速度快 5 倍的下载管理器",
+      "title_zh": "我制作了 IDM 免费开源的替代方案，速度提高了 3 倍"
+    },
     {
       "id": "dd4056691381",
       "title": "Muse免费撸的31B tokens。你觉得你能用多久才能用完？",
@@ -28,20 +56,6 @@
       "fetched_at": 1797572796,
       "summary": "9929+cmin2联通移动快乐机，永久免费月流量300+20g要vip2接受",
       "summary_zh": "9929+cmin2联通移动快乐机，永久免费月流量300+20g要vip2接受"
-    },
-    {
-      "id": "753143f3ff60",
-      "title": "OneStats",
-      "url": "https://www.producthunt.com/products/onestats",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797571770,
-      "fetched_at": 1797502945,
-      "summary": "37 million official statistics on a 3D globe, free API",
-      "title_zh": "OneStats：3700 万个 3D 地球官方统计数据，免费 API",
-      "summary_zh": "3700 万个 3D 地球官方统计数据，免费 API"
     },
     {
       "id": "ba547b91651f",
@@ -1024,20 +1038,6 @@
       "summary": "I built ownz as a non-profit bot and slop free platform, using my own money and frankly because I started to haste Reddit, Twitter and all o",
       "title_zh": "Show HN：Ownz——免费社交平台；与摄像头交谈，做人，语音 > 文本",
       "summary_zh": "我用自己的钱建立了 ownz 作为一个非盈利机器人和免费平台，坦率地说，因为我开始急于使用 Reddit、Twitter 和所有其他平台。"
-    },
-    {
-      "id": "9da393da4090",
-      "title": "Show HN: Easle – Daily game, can you guess the artist from 1 colour?",
-      "url": "https://easle.net/",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797340892,
-      "fetched_at": 1797473590,
-      "summary": "Hi all, I made a free daily game called Easle where you guess the artist from as few colours as you can from one of their artworks. It alway",
-      "title_zh": "Show HN：Easle – 每日游戏，你能从一种颜色中猜出艺术家吗？",
-      "summary_zh": "大家好，我制作了一款名为 Easle 的免费每日游戏，您可以从艺术家的作品中尽可能少的颜色来猜测艺术家。它总是"
     },
     {
       "id": "d2d543505f32",
