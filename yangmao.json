@@ -1,8 +1,20 @@
 {
-  "version": 221,
-  "updatedAt": "2026-12-19T06:04:10+08:00",
-  "fingerprint": "8ef14c49fb1fb96313124ebed33be18a3bbf4d19ece87d92566c1e07112cfda5",
+  "version": 222,
+  "updatedAt": "2026-12-19T06:39:55+08:00",
+  "fingerprint": "793c77f102808629f705c43205e8696feb0730c00c45b9936725acfd645a63e2",
   "items": [
+    {
+      "id": "ce7dc453b48d",
+      "title": "Gemini Teams 30天免费 5账号 反重力订阅教程（免费5x）",
+      "url": "https://www.nodeseek.com/post-1140208-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797632156,
+      "fetched_at": 1797633550,
+      "summary": ""
+    },
     {
       "id": "cd0183f2aa57",
       "title": "Heedeo",
@@ -688,19 +700,6 @@
       "fetched_at": 1797561507,
       "summary": "你的Gemini学生计划可能已经结束了，但我们再为你提供一年的支持。领取12个月的GoogleAIPro免费使用权，解锁4倍Gemini使用权限、GeminiOmni以及5TB云存储空间，助你大幅提升工作效率。看看你的邮件里有没有，点击就直接又是pro了太好了又多了一个学生pro",
       "summary_zh": "你的Gemini学生计划可能已经结束了，但我们再为你提供一年的支持。领取12个月的GoogleAIPro免费使用权，解锁4倍Gemini使用权限、GeminiOmni以及5TB云存储空间，助你大幅提升工作效率。看看你的邮件里有没有，点击就直接又是pro了太好了又多了一个学生pro"
-    },
-    {
-      "id": "eac14bc8492f",
-      "title": "有教育邮箱搞起来",
-      "url": "https://www.nodeseek.com/post-1137987-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797561119,
-      "fetched_at": 1797561507,
-      "summary": "使用.edu.cn邮箱免费申请Craft教育版，支持任意文档数量和250GB存储。有效期12个月，到期可重新验证续期，只要邮箱可用理论上可永久使用。https://www.craft.do/zh-CN/education",
-      "summary_zh": "使用.edu.cn邮箱免费申请Craft教育版，支持任意文档数量和250GB存储。有效期12个月，到期可重新验证续期，只要邮箱可用理论上可永久使用。"
     },
     {
       "id": "517934a49bf9",
