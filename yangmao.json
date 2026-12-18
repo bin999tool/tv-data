@@ -1,8 +1,21 @@
 {
-  "version": 207,
-  "updatedAt": "2026-12-18T20:06:34+08:00",
-  "fingerprint": "40079d1160f6dc81b4da9b7e43907c8cb8b5006acb6ddecf486198fcd544b4a6",
+  "version": 208,
+  "updatedAt": "2026-12-18T20:57:06+08:00",
+  "fingerprint": "89f97edab96c86c23ff9d2887a3328b1f3f20effd83dfa8626f3809c035c4ad5",
   "items": [
+    {
+      "id": "ec844efceb38",
+      "title": "免费送10亿token的公益站",
+      "url": "https://www.nodeseek.com/post-1139537-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797598560,
+      "fetched_at": 1797598577,
+      "summary": "注册一个小时就送10亿token走aff多送一个亿https://dshapi.icu/register?aff=M4PXSCLCW5RN",
+      "summary_zh": "注册一个小时就送10亿token走aff多送一个亿"
+    },
     {
       "id": "cd0183f2aa57",
       "title": "Heedeo",
@@ -11,11 +24,24 @@
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1797595543,
+      "ts": 1797598461,
       "fetched_at": 1797582542,
       "summary": "Stop free trial abuse without asking users for a card",
       "title_zh": "Heedeo：停止免费试用而不向用户索要卡的滥用",
       "summary_zh": "停止免费试用而不向用户索要卡的滥用"
+    },
+    {
+      "id": "f5051b22bc39",
+      "title": "Show HN: Colorize.photos – Free AI tool to colorize black and white photos",
+      "url": "https://colorize.photos/",
+      "source": "Hacker News",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797597388,
+      "fetched_at": 1797598577,
+      "summary": "",
+      "title_zh": "Show HN：Colorize.photos – 免费 AI 工具，用于为黑白照片着色"
     },
     {
       "id": "a9db343082d3",
@@ -55,8 +81,8 @@
       "ts": 1797593270,
       "fetched_at": 1797595521,
       "summary": "Hello HN! In ~ 2001 there was a small Software shop in Vienna (Software Dschungel) that offered 100mb free web space for anyone who asked fo",
-      "summary_zh": "你好，HN！大约 2001 年，维也纳有一家小型软件商店 (Software Dschungel)，为任何需要的人提供 100mb 的免费网络空间。",
-      "title_zh": "Show HN：Zipsite，欧盟免费 100mb 静态站点托管，用于个人项目"
+      "title_zh": "Show HN：Zipsite，欧盟免费 100mb 静态站点托管，用于个人项目",
+      "summary_zh": "你好，HN！大约 2001 年，维也纳有一家小型软件商店 (Software Dschungel)，为任何需要的人提供 100mb 的免费网络空间。"
     },
     {
       "id": "413ba370a84a",
@@ -497,19 +523,6 @@
       "summary_zh": "虽然chat合并后占额度了，不过dot还在免费期。用dot可以替代大部分chat的工作吧。不过dot不能选模型和思考强度，这是个问题"
     },
     {
-      "id": "a8d9c605dfca",
-      "title": "白嫖 Craft 教育版，可续期，支持 .edu.cn 邮箱",
-      "url": "https://www.nodeseek.com/post-1137765-1",
-      "source": "NodeSeek",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797555158,
-      "fetched_at": 1797555559,
-      "summary": "使用包含.edu.cn等学校域名的教育邮箱可以免费申请Craft的教育版，有效期12个月，到期可重新验证，因此只要教育邮箱一直可用，理论上可以永久。教育版核心权益文档数量：支持任意文档（基础版限制10个文档、每周新增2个）存储空间：最高可达250GB（基础版为1GB）发布与导出：",
-      "summary_zh": "使用包含.edu.cn等学校域名的教育邮箱可以免费申请Craft的教育版，有效期12个月，到期可重新验证，因此只要教育邮箱一直可用，理论上可以永久。教育版核心权益文档数量：支持任意文档（基础版限制10个文档、每周新增2个）存储空间：最高可达250GB（基础版为1GB）发布与导出："
-    },
-    {
       "id": "89ee6991f9ce",
       "title": "折腾了几个月，做了一个偏 AI 工具和独立开发者的社区 devs.you",
       "url": "https://www.v2ex.com/t/1265584",
@@ -870,19 +883,6 @@
       "fetched_at": 1797441240,
       "summary": "",
       "title_zh": "韩国推出免费人工智能服务挑战ChatGPT"
-    },
-    {
-      "id": "3c41ac28d9a3",
-      "title": "Show HN: Free Security Scanner for Model Context Protocol (MCP) Servers",
-      "url": "https://genesis-agent-tools.genesisagenttools.workers.dev/",
-      "source": "Hacker News",
-      "category": "服务器与容器",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797439963,
-      "fetched_at": 1797441240,
-      "summary": "",
-      "title_zh": "Show HN：模型上下文协议 (MCP) 服务器的免费安全扫描器"
     },
     {
       "id": "a8abcf017217",
