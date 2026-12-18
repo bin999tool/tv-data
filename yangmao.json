@@ -1,8 +1,49 @@
 {
-  "version": 205,
-  "updatedAt": "2026-12-18T18:51:04+08:00",
-  "fingerprint": "d754fd72ce521c8ad6181005967b5d7e7ffc805f9818a2503670fafde57275d0",
+  "version": 206,
+  "updatedAt": "2026-12-18T19:24:44+08:00",
+  "fingerprint": "2e8f53240bba264eb2e45288fb3320f414dbafd01b8a2d3c0ea251271d99a2eb",
   "items": [
+    {
+      "id": "c8b0984b7881",
+      "title": "苹果有免费好用的 代理软件 吗，能自动分流的",
+      "url": "https://www.nodeseek.com/post-1139346-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797592806,
+      "fetched_at": 1797593047,
+      "summary": "小火箭需要自己配置，苹果小火箭id封了，不想买了",
+      "summary_zh": "小火箭需要自己配置，苹果小火箭id封了，不想买了"
+    },
+    {
+      "id": "cd0183f2aa57",
+      "title": "Heedeo",
+      "url": "https://www.producthunt.com/products/heedeo",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797592806,
+      "fetched_at": 1797582542,
+      "summary": "Stop free trial abuse without asking users for a card",
+      "title_zh": "Heedeo：停止免费试用而不向用户索要卡的滥用",
+      "summary_zh": "停止免费试用而不向用户索要卡的滥用"
+    },
+    {
+      "id": "416eb96ea026",
+      "title": "Korea Pet Food Labeling Rules Are Changing in 2028: 사료관리법 별표 15의2 · 14 Label Items · 674 Standard Ingredients · Free Che",
+      "url": "https://dev.to/ongyeollab/korea-pet-food-labeling-rules-are-changing-in-2028-saryogwanribeob-byeolpyo-15yi2-14-label-items-674-standard-4mkg",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797592217,
+      "fetched_at": 1797593047,
+      "summary": "Disclosure: I build Ongyeol Lab, the free PetLabel label-check tool linked in this post. Korea is rewriting the labelling standard for dog a",
+      "summary_zh": "披露：我构建了 Ongyeol Lab，这是本文中链接的免费 PetLabel 标签检查工具。韩国正在重写狗a标签标准",
+      "title_zh": "韩国宠物食品标签规则2028年发生变化：饲料管理法附件表15 2 · 14项标签项目 · 674项标准成分 · 免费Che"
+    },
     {
       "id": "31fe2c70fa9f",
       "title": "【TQ】VIP Cloud 12月新免费三网精品机 1H2G：带宽升到 30Mbps",
@@ -28,20 +69,6 @@
       "fetched_at": 1797591008,
       "summary": "他给我的感觉就是在高精度视觉视频 + 长程推理 + 实时音频识别都突破到一个临界点以后，三个能力在一个模型身上有机的融合后，真正开始解决现实世界的复杂问题了。我们看到的听音识字、推理马赛克、圆明园恢复等等都是融合带来的突破。单纯说推理能力，从我 coding 体感上跟 neon",
       "summary_zh": "他给我的感觉就是在高精度视觉视频 + 长程推理 + 实时音频识别都突破到一个临界点以后，三个能力在一个模型身上有机的融合后，真正开始解决现实世界的复杂问题了。我们看到的听音识字、推理马赛克、圆明园恢复等等都是融合带来的突破。单纯说推理能力，从我 coding 体感上跟 neon"
-    },
-    {
-      "id": "cd0183f2aa57",
-      "title": "Heedeo",
-      "url": "https://www.producthunt.com/products/heedeo",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797589986,
-      "fetched_at": 1797582542,
-      "summary": "Stop free trial abuse without asking users for a card",
-      "title_zh": "Heedeo：停止免费试用而不向用户索要卡的滥用",
-      "summary_zh": "停止免费试用而不向用户索要卡的滥用"
     },
     {
       "id": "f8f32a05c71c",
@@ -442,19 +469,6 @@
       "summary_zh": "使用包含.edu.cn等学校域名的教育邮箱可以免费申请Craft的教育版，有效期12个月，到期可重新验证，因此只要教育邮箱一直可用，理论上可以永久。教育版核心权益文档数量：支持任意文档（基础版限制10个文档、每周新增2个）存储空间：最高可达250GB（基础版为1GB）发布与导出："
     },
     {
-      "id": "f868ef3487fc",
-      "title": "感觉这次的学生认证有机会成功。。（并没有。。）",
-      "url": "https://www.nodeseek.com/post-1137757-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797554825,
-      "fetched_at": 1797555559,
-      "summary": "看看能不能成功。要不有可以白嫖个Pro。",
-      "summary_zh": "看看能不能成功。要不有可以白嫖个Pro。"
-    },
-    {
       "id": "89ee6991f9ce",
       "title": "折腾了几个月，做了一个偏 AI 工具和独立开发者的社区 devs.you",
       "url": "https://www.v2ex.com/t/1265584",
@@ -617,20 +631,6 @@
       "fetched_at": 1797517514,
       "summary": "",
       "title_zh": "Ultron AI 免费 API GROQ"
-    },
-    {
-      "id": "b10098ff67b7",
-      "title": "Free AI Tools for Spreadsheets and Data Cleanup: A Beginner's Workflow",
-      "url": "https://dev.to/muthasif_khan_76c5a316563/free-ai-tools-for-spreadsheets-and-data-cleanup-a-beginners-workflow-30p7",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797514384,
-      "fetched_at": 1797514330,
-      "summary": "Messy spreadsheets are rarely messy in an interesting way. Dates arrive in three formats, the same city is spelled four ways, a column mixes",
-      "summary_zh": "凌乱的电子表格很少以有趣的方式凌乱。日期以三种格式到达，同一城市有四种拼写方式，一列混合",
-      "title_zh": "用于电子表格和数据清理的免费 AI 工具：初学者的工作流程"
     },
     {
       "id": "5c726540b7ff",
