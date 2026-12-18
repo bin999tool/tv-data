@@ -1,7 +1,7 @@
 {
-  "version": 219,
-  "updatedAt": "2026-12-19T04:55:54+08:00",
-  "fingerprint": "c09731efbe1a718e5ed2e0c1ef393d8bd66ec4e0e2c8911fc877972c76c4105d",
+  "version": 220,
+  "updatedAt": "2026-12-19T05:28:02+08:00",
+  "fingerprint": "4633517e7dd62dd5b4f82c4e8598e965f508acea2b9902f46441493a27451828",
   "items": [
     {
       "id": "cd0183f2aa57",
@@ -11,7 +11,7 @@
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1797626090,
+      "ts": 1797629012,
       "fetched_at": 1797582542,
       "summary": "Stop free trial abuse without asking users for a card",
       "title_zh": "Heedeo：停止免费试用而不向用户索要卡的滥用",
