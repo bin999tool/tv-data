@@ -1,8 +1,74 @@
 {
-  "version": 192,
-  "updatedAt": "2026-12-18T08:04:49+08:00",
-  "fingerprint": "5d9253bfe2fd48a5c6d2dea643bffb913b58b6e2d035bf54e34e869dfee94ef2",
+  "version": 193,
+  "updatedAt": "2026-12-18T08:59:59+08:00",
+  "fingerprint": "6896758059d95ea1b95e40a129d5717e95b52c317337808d3a41709de71312cf",
   "items": [
+    {
+      "id": "8eb7fe41a976",
+      "title": "Codemagic 免费 Mac mini M2 时长砍半了（500分钟变250分钟），有啥替代方案吗？",
+      "url": "https://www.nodeseek.com/post-1137778-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797555528,
+      "fetched_at": 1797555559,
+      "summary": "刚收到Codemagic发来的邮件通知，免费额度直接被砍了，大家看到了吗？先给不太了解的兄弟简单科普一下：Codemagic是一个主打移动端（比如Flutter、iOS/Android）的云端CI/CD自动构建平台，最大优势就是不用自己买Mac也能用它的云端M2机器打包iOS应用",
+      "summary_zh": "刚收到Codemagic发来的邮件通知，免费额度直接被砍了，大家看到了吗？先给不太了解的兄弟简单科普一下：Codemagic是一个主打移动端（比如Flutter、iOS/Android）的云端CI/CD自动构建平台，最大优势就是不用自己买Mac也能用它的云端M2机器打包iOS应用"
+    },
+    {
+      "id": "aa3e13c51238",
+      "title": "gpt dot chat还是免费的",
+      "url": "https://www.nodeseek.com/post-1137771-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797555248,
+      "fetched_at": 1797555559,
+      "summary": "虽然chat合并后占额度了，不过dot还在免费期。用dot可以替代大部分chat的工作吧。不过dot不能选模型和思考强度，这是个问题",
+      "summary_zh": "虽然chat合并后占额度了，不过dot还在免费期。用dot可以替代大部分chat的工作吧。不过dot不能选模型和思考强度，这是个问题"
+    },
+    {
+      "id": "753143f3ff60",
+      "title": "OneStats",
+      "url": "https://www.producthunt.com/products/onestats",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797555176,
+      "fetched_at": 1797502945,
+      "summary": "37 million official statistics on a 3D globe, free API",
+      "title_zh": "OneStats：3700 万个 3D 地球官方统计数据，免费 API",
+      "summary_zh": "3700 万个 3D 地球官方统计数据，免费 API"
+    },
+    {
+      "id": "a8d9c605dfca",
+      "title": "白嫖 Craft 教育版，可续期，支持 .edu.cn 邮箱",
+      "url": "https://www.nodeseek.com/post-1137765-1",
+      "source": "NodeSeek",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797555158,
+      "fetched_at": 1797555559,
+      "summary": "使用包含.edu.cn等学校域名的教育邮箱可以免费申请Craft的教育版，有效期12个月，到期可重新验证，因此只要教育邮箱一直可用，理论上可以永久。教育版核心权益文档数量：支持任意文档（基础版限制10个文档、每周新增2个）存储空间：最高可达250GB（基础版为1GB）发布与导出：",
+      "summary_zh": "使用包含.edu.cn等学校域名的教育邮箱可以免费申请Craft的教育版，有效期12个月，到期可重新验证，因此只要教育邮箱一直可用，理论上可以永久。教育版核心权益文档数量：支持任意文档（基础版限制10个文档、每周新增2个）存储空间：最高可达250GB（基础版为1GB）发布与导出："
+    },
+    {
+      "id": "f868ef3487fc",
+      "title": "感觉这次的学生认证有机会成功。。（并没有。。）",
+      "url": "https://www.nodeseek.com/post-1137757-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797554825,
+      "fetched_at": 1797555559,
+      "summary": "看看能不能成功。要不有可以白嫖个Pro。",
+      "summary_zh": "看看能不能成功。要不有可以白嫖个Pro。"
+    },
     {
       "id": "89ee6991f9ce",
       "title": "折腾了几个月，做了一个偏 AI 工具和独立开发者的社区 devs.you",
@@ -28,20 +94,6 @@
       "fetched_at": 1797550277,
       "summary": "刚刚测试一次挺流畅",
       "summary_zh": "刚刚测试一次挺流畅"
-    },
-    {
-      "id": "753143f3ff60",
-      "title": "OneStats",
-      "url": "https://www.producthunt.com/products/onestats",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797546686,
-      "fetched_at": 1797502945,
-      "summary": "37 million official statistics on a 3D globe, free API",
-      "title_zh": "OneStats：3700 万个 3D 地球官方统计数据，免费 API",
-      "summary_zh": "3700 万个 3D 地球官方统计数据，免费 API"
     },
     {
       "id": "9870579e5d88",
@@ -351,19 +403,6 @@
       "title_zh": "Show HN: Swipe Street – 无广告滑动益智游戏 (iOS)"
     },
     {
-      "id": "b63fc9f9a794",
-      "title": "让muse控制instabox的机器全自动做了一个信息收集的导航站",
-      "url": "https://www.nodeseek.com/post-1136746-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797505506,
-      "fetched_at": 1797505785,
-      "summary": "几分钟不到muse就自己做好了，包括自动到哪吒收集JJ数据，到telegram收集emby订阅数据，BGPsession的状态，等等。全自动，非常丝滑，几分钟就搞定。包括instabox的免费机器也是muse自己注册的。",
-      "summary_zh": "几分钟不到muse就自己做好了，包括自动到哪吒收集JJ数据，到telegram收集emby订阅数据，BGPsession的状态，等等。全自动，非常丝滑，几分钟就搞定。包括instabox的免费机器也是muse自己注册的。"
-    },
-    {
       "id": "3d1d8ba677a2",
       "title": "Best Free Website Security Scanner in 2026: 7 Tools Compared for Non-Technical Owners",
       "url": "https://dev.to/hackerme/best-free-website-security-scanner-in-2026-7-tools-compared-for-non-technical-owners-54k8",
@@ -376,19 +415,6 @@
       "summary": "Originally published on the HackerMe blog . If you want one free tool to start with, use HackerMe for a plain-English check of the whole out",
       "summary_zh": "最初发布于 HackerMe 博客。如果您想要一个免费工具作为开始，请使用 HackerMe 对整个过程进行简单的英语检查",
       "title_zh": "2026 年最佳免费网站安全扫描器：针对非技术所有者的 7 种工具比较"
-    },
-    {
-      "id": "9b2d40a20bfa",
-      "title": "基于nndesk深度二开了一个远程程序 大家说取什么名字好听呢",
-      "url": "https://www.nodeseek.com/post-1136639-1",
-      "source": "NodeSeek",
-      "category": "服务器与容器",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797502556,
-      "fetched_at": 1797502945,
-      "summary": "开发一个远程程序原因有以下几点：1、起因是国内远程都很糊，不开会员没法用2、uu远程收费，免费版太糊了3、个人远程工作较多，需要一个特别清晰的远程，轻量好用4、苦天下远程旧已5、自己本身也在学习uu的一些巧妙的设计，刚好nndesk也发布出来，于我的思想不谋而合，索性直接基于nn",
-      "summary_zh": "开发一个远程程序原因有以下几点：1、起因是国内远程都很糊，不开会员没法用2、uu远程收费，免费版太糊了3、个人远程工作较多，需要一个特别清晰的远程，轻量好用4、苦天下远程旧已5、自己本身也在学习uu的一些巧妙的设计，刚好nndesk也发布出来，于我的思想不谋而合，索性直接基于nn"
     },
     {
       "id": "5c4b92170688",
@@ -433,19 +459,6 @@
       "title_zh": "在 OpenAI 兼容 API 上将副项目切换为 1 亿免费代币"
     },
     {
-      "id": "1f1cbbee2b48",
-      "title": "dot也有额度的，有图为证",
-      "url": "https://www.nodeseek.com/post-1136424-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797496951,
-      "fetched_at": 1797497008,
-      "summary": "大家白嫖的时候注意",
-      "summary_zh": "大家白嫖的时候注意"
-    },
-    {
       "id": "e15021074178",
       "title": "Show HN: Kycle, a free and open-source window switcher for macOS",
       "url": "https://kycle.app/",
@@ -484,19 +497,6 @@
       "summary": "The 54 GB Qwen 3.8 27B AI now fits in 6 GB. Run it free on your laptop and chat with it from your phone. Private, offline, step-by-step guid",
       "title_zh": "RitOnchain/awesome-free-private-ai：54 GB Qwen 3.8 27B AI 现在可容纳 6 GB。在您的笔记本电脑上免费运行它，并通过手机与它聊天。私人、离线、分步指南",
       "summary_zh": "54 GB Qwen 3.8 27B AI 现在可容纳 6 GB。在您的笔记本电脑上免费运行它，并通过手机与它聊天。私人、离线、分步指南"
-    },
-    {
-      "id": "68c618480d45",
-      "title": "chatgpt gpt 1.5倍速度免费？ 1月1日前",
-      "url": "https://www.nodeseek.com/post-1136146-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "2027-01-01",
-      "ts": 1797489922,
-      "fetched_at": 1797490395,
-      "summary": "我是只有家庭组个人空间里1.5倍不免费席位是标准双倍席位不是高级席位",
-      "summary_zh": "我是只有家庭组个人空间里1.5倍不免费席位是标准双倍席位不是高级席位"
     },
     {
       "id": "fd44cce4794a",
