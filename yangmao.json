@@ -1,8 +1,35 @@
 {
-  "version": 201,
-  "updatedAt": "2026-12-18T15:39:48+08:00",
-  "fingerprint": "77ba2b40cc0215d7f4c0dccd5ad85f9b5d8afd2ae4ba5d52634d829dcb6ce6ff",
+  "version": 202,
+  "updatedAt": "2026-12-18T16:29:51+08:00",
+  "fingerprint": "699a5f9bce7c1e2f7dd4482357b5cd3821b6e0c8bf21d64caffc835bb065e46c",
   "items": [
+    {
+      "id": "cd0183f2aa57",
+      "title": "Heedeo",
+      "url": "https://www.producthunt.com/products/heedeo",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797582547,
+      "fetched_at": 1797582542,
+      "summary": "Stop free trial abuse without asking users for a card",
+      "summary_zh": "停止免费试用而不向用户索要卡的滥用",
+      "title_zh": "Heedeo：停止免费试用而不向用户索要卡的滥用"
+    },
+    {
+      "id": "3ad0a9fa59fc",
+      "title": "改邮出大妈LAX.AS3.Pro.TINY 未付账单 有aff的免费送 无aff的5元 需要私我",
+      "url": "https://www.nodeseek.com/post-1138956-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797582481,
+      "fetched_at": 1797582542,
+      "summary": "rt",
+      "summary_zh": "（图片内容，点原帖查看）"
+    },
     {
       "id": "753143f3ff60",
       "title": "OneStats",
@@ -359,19 +386,6 @@
       "fetched_at": 1797532295,
       "summary": "",
       "title_zh": "Mothers&Sisters – 一款供女性建立社区和教学的免费应用程序"
-    },
-    {
-      "id": "bab1b07defea",
-      "title": "未经开发的muse道德站在制高点",
-      "url": "https://www.nodeseek.com/post-1137592-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797529838,
-      "fetched_at": 1797530037,
-      "summary": "手上三个号一个天天在用另外两个一直吃灰今天常用的号免费额度见底就用了个一直没用的号构建做个IPTV的APK结果就这？无奈现在老号消耗邀请额度继续用老号构建APK",
-      "summary_zh": "手上三个号一个天天在用另外两个一直吃灰今天常用的号免费额度见底就用了个一直没用的号构建做个IPTV的APK结果就这？无奈现在老号消耗邀请额度继续用老号构建APK"
     },
     {
       "id": "3bbbebd21ade",
