@@ -1,7 +1,7 @@
 {
-  "version": 202,
-  "updatedAt": "2026-12-18T16:29:51+08:00",
-  "fingerprint": "699a5f9bce7c1e2f7dd4482357b5cd3821b6e0c8bf21d64caffc835bb065e46c",
+  "version": 203,
+  "updatedAt": "2026-12-18T17:20:55+08:00",
+  "fingerprint": "5b0d749aa16caaac046b2fe93ecd428f7e71861dd192d26a4ff6c34ec9fb2df2",
   "items": [
     {
       "id": "cd0183f2aa57",
@@ -11,11 +11,64 @@
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1797582547,
+      "ts": 1797585561,
       "fetched_at": 1797582542,
       "summary": "Stop free trial abuse without asking users for a card",
-      "summary_zh": "停止免费试用而不向用户索要卡的滥用",
-      "title_zh": "Heedeo：停止免费试用而不向用户索要卡的滥用"
+      "title_zh": "Heedeo：停止免费试用而不向用户索要卡的滥用",
+      "summary_zh": "停止免费试用而不向用户索要卡的滥用"
+    },
+    {
+      "id": "5ab105620ce8",
+      "title": "梳理下最近半年聊的私活项目 都没后续",
+      "url": "https://www.v2ex.com/t/1265759",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797585506,
+      "fetched_at": 1797585594,
+      "summary": "梳理下最近半年聊的私活项目 都没后续 5 月：2B 电商 AI 生图站 客户逼事多 时间短 需求多 放弃 9 月：教育机构想要弄一个 Agent 来辅助大学生当私教给学生做辅导，想白嫖 Agent。 9 月：古董小程序 也是分阶段交付 报价 1-3w 没后续 10 月：一个财经自",
+      "summary_zh": "梳理下最近半年聊的私活项目 都没后续 5 月：2B 电商 AI 生图站 客户逼事多 时间短 需求多 放弃 9 月：教育机构想要弄一个 Agent 来辅助大学生当私教给学生做辅导，想白嫖 Agent。 9 月：古董小程序 也是分阶段交付 报价 1-3w 没后续 10 月：一个财经自"
+    },
+    {
+      "id": "2e5b19de8082",
+      "title": "原邮送 6 个 DMIT 未付 Aff 订单，不白吃 Aff 可返还佣金",
+      "url": "https://www.nodeseek.com/post-1139086-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797585477,
+      "fetched_at": 1797585594,
+      "summary": ""
+    },
+    {
+      "id": "efc934baccc2",
+      "title": "6 free browser tools for hidden text and red flags",
+      "url": "https://dev.to/kularr_wind/6-free-browser-tools-for-hidden-text-and-red-flags-5c57",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797585101,
+      "fetched_at": 1797585594,
+      "summary": "6 free browser tools for hidden text and red flags I built 6 small tools that run in the browser. No upload. No account. 1. Ghostread Scan r",
+      "summary_zh": "6 个用于隐藏文本和危险信号的免费浏览器工具 我构建了 6 个在浏览器中运行的小工具。没有上传。没有帐户。 1. 鬼读扫描",
+      "title_zh": "6 个用于隐藏文本和危险信号的免费浏览器工具"
+    },
+    {
+      "id": "f20d640e7cc0",
+      "title": "K-Beauty Export Label Compliance: EU 81 Fragrance Allergens & US FDA Color/UV Rules in One Free Checklist",
+      "url": "https://dev.to/ongyeollab/k-beauty-export-label-compliance-eu-81-fragrance-allergens-us-fda-coloruv-rules-in-one-free-4p87",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797584855,
+      "fetched_at": 1797585594,
+      "summary": "Disclosure: I build Ongyeol Lab, the free checklist and label-check tool linked in this post. When a Korean cosmetics brand prepares a US or",
+      "summary_zh": "披露：我构建了 Ongyeol Lab，这是本文中链接的免费清单和标签检查工具。当韩国化妆品品牌准备美国或",
+      "title_zh": "K-Beauty 出口标签合规性：欧盟 81 种香水过敏原和美国 FDA 颜色/紫外线规则合一免费清单"
     },
     {
       "id": "3ad0a9fa59fc",
@@ -362,19 +415,6 @@
       "title_zh": "11 天内 100 个分叉：从目录中删除 160 个工具后发生了什么"
     },
     {
-      "id": "9ba271275b08",
-      "title": "jio或免费学生已无法调用aistudio里的4n",
-      "url": "https://www.nodeseek.com/post-1137639-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797536765,
-      "fetched_at": 1797537521,
-      "summary": "刚刚得知噩耗，目前应该只有APP端的可以用了",
-      "summary_zh": "刚刚得知噩耗，目前应该只有APP端的可以用了"
-    },
-    {
       "id": "4c22dfc16544",
       "title": "Mothers&Sisters – a free app for women to build communities and teach",
       "url": "https://mothersnsisters.com/",
@@ -593,20 +633,6 @@
       "title_zh": "60 个免费法律和合同计算器：截止日期、滞纳金和合同价值（无需注册）"
     },
     {
-      "id": "80d8960c0af2",
-      "title": "Switching a side project to 100M free tokens on an OpenAI-compatible API",
-      "url": "https://dev.to/eslamsayed/switching-a-side-project-to-100m-free-tokens-on-an-openai-compatible-api-4b8m",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797499942,
-      "fetched_at": 1797502945,
-      "summary": "I have been testing a free tier that gives 100 million tokens on DeepSeek V4.1 Flash. The part worth writing about is not the size of the qu",
-      "summary_zh": "我一直在 DeepSeek V4.1 Flash 上测试提供 1 亿代币的免费套餐。值得写的部分不是 qu 的大小",
-      "title_zh": "在 OpenAI 兼容 API 上将副项目切换为 1 亿免费代币"
-    },
-    {
       "id": "e15021074178",
       "title": "Show HN: Kycle, a free and open-source window switcher for macOS",
       "url": "https://kycle.app/",
@@ -658,20 +684,6 @@
       "fetched_at": 1797490395,
       "summary": "多并发跑起来很容易突然撞 5 小时窗或每周上限，尤其 Codex 账号里带到期日的重置卡用早了浪费、用晚了过期。 切到浏览器或别的窗口干活时，根本不知道后台的状态，经常遇到卡在某条终端命令上等你点确认。 先放一个不装能直接用的免费网页小工具： https://quotaview.",
       "summary_zh": "多并发跑起来很容易突然撞 5 小时窗或每周上限，尤其 Codex 账号里带到期日的重置卡用早了浪费、用晚了过期。 切到浏览器或别的窗口干活时，根本不知道后台的状态，经常遇到卡在某条终端命令上等你点确认。 先放一个不装能直接用的免费网页小工具："
-    },
-    {
-      "id": "e030a7ef4e9a",
-      "title": "Three more tools: a Sri Lanka NIC decoder, a Malaysia MyKad decoder, and a Japanese era date converter",
-      "url": "https://dev.to/zaidi617796/three-more-tools-a-sri-lanka-nic-decoder-a-malaysia-mykad-decoder-and-a-japanese-era-date-59a",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797488597,
-      "fetched_at": 1797490395,
-      "summary": "Today's additions take RozKaTool — free, no sign-up, everything runs in your browser — from 160 to 163 free tools. All three read informatio",
-      "summary_zh": "今天添加的内容将 RozKaTool（免费、无需注册、一切都在浏览器中运行）从 160 个免费工具增加到 163 个。三人都阅读信息",
-      "title_zh": "另外三个工具：斯里兰卡NIC解码器、马来西亚MyKad解码器和日本纪元日期转换器"
     },
     {
       "id": "6254a540c002",
@@ -885,19 +897,6 @@
       "fetched_at": 1797420151,
       "summary": "最近做了一个浏览器端的视频/音频转文字工具，分享一下。 核心特点是本地运行，文件不上传，不用注册，免费。 支持常见音视频格式，多种语言，能导出常用的文本和字幕格式。 适合整理采访、课程、会议、播客之类的素材。 有需要的可以试试，有问题欢迎反馈。 https://cuelumo.c",
       "summary_zh": "最近做了一个浏览器端的视频/音频转文字工具，分享一下。 核心特点是本地运行，文件不上传，不用注册，免费。 支持常见音视频格式，多种语言，能导出常用的文本和字幕格式。 适合整理采访、课程、会议、播客之类的素材。 有需要的可以试试，有问题欢迎反馈。"
-    },
-    {
-      "id": "0f28a19dc7f1",
-      "title": "做了一个免费的 AI 工程信号雷达：50+ 源 AI 打分去水、多源共振、支持中英双语和精选 RSS",
-      "url": "https://www.v2ex.com/t/1265261",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797417404,
-      "fetched_at": 1797420151,
-      "summary": "最近 AI Agent、MCP、新模型和开发者工具更新实在太快，每天刷 GitHub、Show HN、Lobsters 和各家官方博客既费时间，又经常被水文和几千字英文 README 劝退。 干脆自己撸了一个免费的 AI 工程与开发者信号雷达 —— Fathom，主打「5 分钟刷",
-      "summary_zh": "最近 AI Agent、MCP、新模型和开发者工具更新实在太快，每天刷 GitHub、Show HN、Lobsters 和各家官方博客既费时间，又经常被水文和几千字英文 README 劝退。 干脆自己撸了一个免费的 AI 工程与开发者信号雷达 —— Fathom，主打「5 分钟刷"
     },
     {
       "id": "5ce45f524267",
