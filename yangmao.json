@@ -1,7 +1,7 @@
 {
-  "version": 210,
-  "updatedAt": "2026-12-18T22:32:32+08:00",
-  "fingerprint": "080aeb8615becb3473836d93653d667ab2cdde2c4bb176c6824fe9c2f206141d",
+  "version": 211,
+  "updatedAt": "2026-12-18T23:22:08+08:00",
+  "fingerprint": "f6927c62cc6e31700e04441c65cdcf60f73f764d447bf123d70db3e980a39df6",
   "items": [
     {
       "id": "cd0183f2aa57",
@@ -11,11 +11,24 @@
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1797604240,
+      "ts": 1797607196,
       "fetched_at": 1797582542,
       "summary": "Stop free trial abuse without asking users for a card",
       "title_zh": "Heedeo：停止免费试用而不向用户索要卡的滥用",
       "summary_zh": "停止免费试用而不向用户索要卡的滥用"
+    },
+    {
+      "id": "139677b874c4",
+      "title": "Show HN: Self-hosted antifraud that stops bot farms from abusing free trials",
+      "url": "https://github.com/SignalGate/signalgate",
+      "source": "Hacker News",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797606867,
+      "fetched_at": 1797607279,
+      "summary": "",
+      "title_zh": "Show HN：自托管反欺诈可阻止机器人农场滥用免费试用"
     },
     {
       "id": "13fdd773be40",
@@ -870,19 +883,6 @@
       "summary": "Free subdomains under mh-apo.com by MeghLabs",
       "title_zh": "meghlabs/mh-apo-domains：MeghLabs 提供的 mh-apo.com 下的免费子域名",
       "summary_zh": "MeghLabs 提供的 mh-apo.com 下的免费子域名"
-    },
-    {
-      "id": "4e59a9e11565",
-      "title": "South Korea takes on ChatGPT with its own free AI service",
-      "url": "https://www.ft.com/content/afccdd30-4dc7-4f22-91e4-2749d60fc13e",
-      "source": "Hacker News",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797441149,
-      "fetched_at": 1797441240,
-      "summary": "",
-      "title_zh": "韩国推出免费人工智能服务挑战ChatGPT"
     },
     {
       "id": "a8abcf017217",
