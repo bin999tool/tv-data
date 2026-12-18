@@ -1,8 +1,76 @@
 {
-  "version": 206,
-  "updatedAt": "2026-12-18T19:24:44+08:00",
-  "fingerprint": "2e8f53240bba264eb2e45288fb3320f414dbafd01b8a2d3c0ea251271d99a2eb",
+  "version": 207,
+  "updatedAt": "2026-12-18T20:06:34+08:00",
+  "fingerprint": "40079d1160f6dc81b4da9b7e43907c8cb8b5006acb6ddecf486198fcd544b4a6",
   "items": [
+    {
+      "id": "cd0183f2aa57",
+      "title": "Heedeo",
+      "url": "https://www.producthunt.com/products/heedeo",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797595543,
+      "fetched_at": 1797582542,
+      "summary": "Stop free trial abuse without asking users for a card",
+      "title_zh": "Heedeo：停止免费试用而不向用户索要卡的滥用",
+      "summary_zh": "停止免费试用而不向用户索要卡的滥用"
+    },
+    {
+      "id": "a9db343082d3",
+      "title": "测完 23 家 GPT-6.3-Astra 中转站：同一道题隔 5 秒就能翻转",
+      "url": "https://www.v2ex.com/t/1265803",
+      "source": "V2EX",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797595167,
+      "fetched_at": 1797595521,
+      "summary": "大家平时测 GPT-6.3-Astra 是不是真模型，应该都试过问一句 2026 年 4–5 月的新闻——要是它答「还没发生」，基本就直接判假了。 我把自己做的免费监测站「中转查」（zhongzhuancha.com，无返佣、无邀请码）里的 23 家中转站对齐跑了一遍：3 道 4",
+      "summary_zh": "大家平时测 GPT-6.3-Astra 是不是真模型，应该都试过问一句 2026 年 4–5 月的新闻——要是它答「还没发生」，基本就直接判假了。 我把自己做的免费监测站「中转查」（zhongzhuancha.com，无返佣、无邀请码）里的 23 家中转站对齐跑了一遍：3 道 4"
+    },
+    {
+      "id": "800b6accbfb0",
+      "title": "Claude Code forgets between sessions: what to do about it",
+      "url": "https://dev.to/doan_idriz/claude-code-forgets-between-sessions-what-to-do-about-it-2nai",
+      "source": "Dev.to",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797593560,
+      "fetched_at": 1797595521,
+      "summary": "Originally published on the Mozuk docs . Mozuk is free and open source: github.com/Aransok/mozuk . You spent an afternoon with Claude Code d",
+      "summary_zh": "最初发布于 Mozuk 文档。 Mozuk 是免费且开源的：github.com/Aransok/mozuk。你和 Claude Code d 一起度过了一个下午",
+      "title_zh": "克劳德·科德 (Claude Code) 在会议期间忘记了：该怎么办"
+    },
+    {
+      "id": "99934c6e504e",
+      "title": "Show HN: Zipsite, free 100mb static site hosting in the EU for personal projects",
+      "url": "https://zipsite.eu/",
+      "source": "Hacker News",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797593270,
+      "fetched_at": 1797595521,
+      "summary": "Hello HN! In ~ 2001 there was a small Software shop in Vienna (Software Dschungel) that offered 100mb free web space for anyone who asked fo",
+      "summary_zh": "你好，HN！大约 2001 年，维也纳有一家小型软件商店 (Software Dschungel)，为任何需要的人提供 100mb 的免费网络空间。",
+      "title_zh": "Show HN：Zipsite，欧盟免费 100mb 静态站点托管，用于个人项目"
+    },
+    {
+      "id": "413ba370a84a",
+      "title": "[开源分享] 给大家推荐我平时在 mac 上用的全免费 4MB 多的 typeless ai 语音输入法工具-Tarobird Voice-清语。",
+      "url": "https://www.v2ex.com/t/1265795",
+      "source": "V2EX",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797593036,
+      "fetched_at": 1797595521,
+      "summary": "https://github.com/cloveric/tarobird-voice ![image](https://i.postimg.cc/Twcj2k8Z/voice-1-cover.jpg) 其实就是一个 typeless 语音输入一个工具。它支持本地 qwen3 as",
+      "summary_zh": "其实就是一个 typeless 语音输入一个工具。它支持本地 qwen3 as"
+    },
     {
       "id": "c8b0984b7881",
       "title": "苹果有免费好用的 代理软件 吗，能自动分流的",
@@ -15,20 +83,6 @@
       "fetched_at": 1797593047,
       "summary": "小火箭需要自己配置，苹果小火箭id封了，不想买了",
       "summary_zh": "小火箭需要自己配置，苹果小火箭id封了，不想买了"
-    },
-    {
-      "id": "cd0183f2aa57",
-      "title": "Heedeo",
-      "url": "https://www.producthunt.com/products/heedeo",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797592806,
-      "fetched_at": 1797582542,
-      "summary": "Stop free trial abuse without asking users for a card",
-      "title_zh": "Heedeo：停止免费试用而不向用户索要卡的滥用",
-      "summary_zh": "停止免费试用而不向用户索要卡的滥用"
     },
     {
       "id": "416eb96ea026",
@@ -56,19 +110,6 @@
       "fetched_at": 1797591008,
       "summary": "官网首页：https://www.vipserver.cloud/免费机产品直达：https://www.vipserver.cloud/cart/goods.htm?id=77续期规则公告：https://www.vipserver.cloud/plugin/21/news_d",
       "summary_zh": "官网首页："
-    },
-    {
-      "id": "a669a326b912",
-      "title": "6.3 Astra 是真的让我觉得 AGI 临近了",
-      "url": "https://www.v2ex.com/t/1265791",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "",
-      "expiry": "",
-      "ts": 1797590514,
-      "fetched_at": 1797591008,
-      "summary": "他给我的感觉就是在高精度视觉视频 + 长程推理 + 实时音频识别都突破到一个临界点以后，三个能力在一个模型身上有机的融合后，真正开始解决现实世界的复杂问题了。我们看到的听音识字、推理马赛克、圆明园恢复等等都是融合带来的突破。单纯说推理能力，从我 coding 体感上跟 neon",
-      "summary_zh": "他给我的感觉就是在高精度视觉视频 + 长程推理 + 实时音频识别都突破到一个临界点以后，三个能力在一个模型身上有机的融合后，真正开始解决现实世界的复杂问题了。我们看到的听音识字、推理马赛克、圆明园恢复等等都是融合带来的突破。单纯说推理能力，从我 coding 体感上跟 neon"
     },
     {
       "id": "f8f32a05c71c",
@@ -593,20 +634,6 @@
       "title_zh": "免费木工设计软件"
     },
     {
-      "id": "ca357329837c",
-      "title": "Three GitHub projects for design rules, local inference and interactive diagrams",
-      "url": "https://dev.to/jaevisbuildlog/three-github-projects-for-design-rules-local-inference-and-interactive-diagrams-25pj",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797516853,
-      "fetched_at": 1797517514,
-      "summary": "This week on GitHub, three free open-source AI tools added stars quickly: screen design rules, a large-model inference engine, and a tool th",
-      "summary_zh": "本周，GitHub 上三款免费开源 AI 工具迅速加星：屏幕设计规则、大模型推理引擎和工具",
-      "title_zh": "三个用于设计规则、局部推理和交互式图表的 GitHub 项目"
-    },
-    {
       "id": "274394b66805",
       "title": "Show HN: Free time zone API (no key, CORS, DST next-change)",
       "url": "https://www.worldclock.com/time-api/",
@@ -858,19 +885,6 @@
       "title_zh": "Show HN：模型上下文协议 (MCP) 服务器的免费安全扫描器"
     },
     {
-      "id": "6de7b528a52c",
-      "title": "做了个 3 MB 的 Mac 清理工具，免费开源",
-      "url": "https://www.v2ex.com/t/1265320",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797436765,
-      "fetched_at": 1797438548,
-      "summary": "Mac 硬盘小，Xcode 和各种包管理器的缓存又很能长，隔段时间就得手动清一遍。清理软件试过一些，要么订阅，要么太重，就自己写了一个，叫「轻扫清理」，英文名 Whisk。 安装包 3 MB 多，Swift + SwiftUI 写的，我自己的机器上扫一遍不到 2 秒。 ![扫描]",
-      "summary_zh": "Mac 硬盘小，Xcode 和各种包管理器的缓存又很能长，隔段时间就得手动清一遍。清理软件试过一些，要么订阅，要么太重，就自己写了一个，叫「轻扫清理」，英文名 Whisk。 安装包 3 MB 多，Swift + SwiftUI 写的，我自己的机器上扫一遍不到 2 秒。 ![扫描]"
-    },
-    {
       "id": "a8abcf017217",
       "title": "chuongmep/bim-skills：Turned a whole BIM team's know-how into skills for AI agents. Free and open source.",
       "url": "https://github.com/chuongmep/bim-skills",
@@ -897,19 +911,6 @@
       "summary": "slight update on free plan desc",
       "title_zh": "免费服务清单更新：免费计划描述略有更新",
       "summary_zh": "免费计划描述略有更新"
-    },
-    {
-      "id": "3c45ceba1e63",
-      "title": "Show HN: Counted Time – A free, local-first focus timer with no sign-up",
-      "url": "https://www.countedtime.com/",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797422063,
-      "fetched_at": 1797423087,
-      "summary": "",
-      "title_zh": "Show HN：Counted Time – 无需注册的免费本地优先焦点计时器"
     },
     {
       "id": "5ce45f524267",
