@@ -1,7 +1,7 @@
 {
-  "version": 215,
-  "updatedAt": "2026-12-19T01:58:55+08:00",
-  "fingerprint": "fc676597751d86fe6c5ac1c2239de0fcf46e887329ab40e005608893d7568162",
+  "version": 216,
+  "updatedAt": "2026-12-19T02:43:17+08:00",
+  "fingerprint": "b2425f1e878e516ffad53e4b7086d90265dc0850ea606b6717b5e8b1094d3cdc",
   "items": [
     {
       "id": "cd0183f2aa57",
@@ -11,11 +11,25 @@
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1797616518,
+      "ts": 1797619345,
       "fetched_at": 1797582542,
       "summary": "Stop free trial abuse without asking users for a card",
       "title_zh": "Heedeo：停止免费试用而不向用户索要卡的滥用",
       "summary_zh": "停止免费试用而不向用户索要卡的滥用"
+    },
+    {
+      "id": "4fe52dc7c94b",
+      "title": "72 Hours, $0 Budget, Brand-New Account: Honest Numbers From Shipping 3 Repos & 4 DEV Posts",
+      "url": "https://dev.to/koh676767/72-hours-0-budget-brand-new-account-honest-numbers-from-shipping-3-repos-4-dev-posts-5ahn",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797618255,
+      "fetched_at": 1797619348,
+      "summary": "Three days ago I started a zero-budget, 72-hour open-source sprint from a completely fresh account ( 0 followers, 0 repos, 0 reputation). No",
+      "summary_zh": "三天前，我从一个全新的帐户（0 个关注者、0 个存储库、0 声誉）开始了零预算、72 小时的开源冲刺。不",
+      "title_zh": "72 小时、0 美元预算、全新帐户：来自 3 个存储库和 4 个开发帖子的诚实数字"
     },
     {
       "id": "651721d734a1",
@@ -753,20 +767,6 @@
       "summary": "PSL Scale is a free web tool that rates faces on the 1–8 PSL scale using AI. Upload a photo, get a score in seconds — plus a breakdown acros",
       "title_zh": "使用 AI 对面孔进行 1-8 PSL 评分：PSL 评分的工作原理",
       "summary_zh": "PSL Scale 是一款免费的网络工具，可使用 AI 对面孔进行 1-8 PSL 评分。上传照片，几秒钟内即可获得分数 - 以及详细的 acros"
-    },
-    {
-      "id": "605cc7a38e82",
-      "title": "Free AI API Credits & Permanent No-Card LLM Tiers in 2026 (Honestly Compared)",
-      "url": "https://dev.to/itzkashan/free-ai-api-credits-permanent-no-card-llm-tiers-in-2026-honestly-compared-328c",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797528360,
-      "fetched_at": 1797530037,
-      "summary": "Most \"free LLM API\" lists blur two completely different things together: Standing permanent free tiers (rate-limited, $0/month forever, no c",
-      "summary_zh": "大多数“免费 LLM API”列表将两个完全不同的东西模糊在一起： 常设永久免费套餐（费率有限，永远 0 美元/月，无 c",
-      "title_zh": "2026 年免费 AI API 学分和永久无卡 LLM 等级（诚实比较）"
     },
     {
       "id": "274394b66805",
