@@ -1,8 +1,22 @@
 {
-  "version": 222,
-  "updatedAt": "2026-12-19T06:39:55+08:00",
-  "fingerprint": "793c77f102808629f705c43205e8696feb0730c00c45b9936725acfd645a63e2",
+  "version": 223,
+  "updatedAt": "2026-12-19T07:11:46+08:00",
+  "fingerprint": "f4af552f09b76a4a8ba44ee90906ea9ccc10bb8ce34919bacfd7d4eb445604ac",
   "items": [
+    {
+      "id": "cd0183f2aa57",
+      "title": "Heedeo",
+      "url": "https://www.producthunt.com/products/heedeo",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797635276,
+      "fetched_at": 1797582542,
+      "summary": "Stop free trial abuse without asking users for a card",
+      "title_zh": "Heedeo：停止免费试用而不向用户索要卡的滥用",
+      "summary_zh": "停止免费试用而不向用户索要卡的滥用"
+    },
     {
       "id": "ce7dc453b48d",
       "title": "Gemini Teams 30天免费 5账号 反重力订阅教程（免费5x）",
@@ -14,20 +28,6 @@
       "ts": 1797632156,
       "fetched_at": 1797633550,
       "summary": ""
-    },
-    {
-      "id": "cd0183f2aa57",
-      "title": "Heedeo",
-      "url": "https://www.producthunt.com/products/heedeo",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797631201,
-      "fetched_at": 1797582542,
-      "summary": "Stop free trial abuse without asking users for a card",
-      "title_zh": "Heedeo：停止免费试用而不向用户索要卡的滥用",
-      "summary_zh": "停止免费试用而不向用户索要卡的滥用"
     },
     {
       "id": "991b06abdde0",
@@ -55,6 +55,20 @@
       "summary": "When we started building Citeium (a free technical checker for AI search crawler access and page readability), most people we talked to assu",
       "summary_zh": "当我们开始构建 Citeium（一个用于人工智能搜索爬虫访问和页面可读性的免费技术检查器）时，我们采访的大多数人都表示",
       "title_zh": "浏览器中的 200 OK 并不意味着 AI 爬虫会看到同一页面：来自 130 次主页扫描的注释"
+    },
+    {
+      "id": "a89931b7d154",
+      "title": "Shaan-Chinnappa/free-nsfw-ai-generators-unlimited-uncensored-video-image-tools：Generate uncensored adult stills and clip",
+      "url": "https://github.com/Shaan-Chinnappa/free-nsfw-ai-generators-unlimited-uncensored-video-image-tools",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797619627,
+      "fetched_at": 1797635444,
+      "summary": "Generate uncensored adult stills and clips from prompts; animate a selected frame.",
+      "summary_zh": "根据提示生成未经审查的成人剧照和剪辑；为选定的帧设置动画。",
+      "title_zh": "Shaan-Chinnappa/free-nsfw-ai-generators-unlimited-uncensored-video-image-tools：生成未经审查的成人剧照和剪辑"
     },
     {
       "id": "4fe52dc7c94b",
@@ -1077,20 +1091,6 @@
       "summary": "Free, open-source AI code reviewer that catches real bugs and security leaks—with zero nitpicks.",
       "title_zh": "NitpickCode/Nitpick：免费的开源 AI 代码审查器，可以零挑剔地发现真正的错误和安全漏洞。",
       "summary_zh": "免费的开源 AI 代码审查器，可以零挑剔地发现真正的错误和安全漏洞。"
-    },
-    {
-      "id": "c7699663b637",
-      "title": "KhairallahA/awesome-free-ai：Curated factory of every free AI service: 142 verified free services, 94 free LLM APIs & 110",
-      "url": "https://github.com/KhairallahA/awesome-free-ai",
-      "source": "GitHub",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797347756,
-      "fetched_at": 1797448753,
-      "summary": "Curated factory of every free AI service: 142 verified free services, 94 free LLM APIs & 110 model endpoints that cost $0",
-      "title_zh": "KhairallahA/awesome-free-ai：每个免费 AI 服务的精心策划工厂：142 个经过验证的免费服务、94 个免费 LLM API 和 110 个成本为 0 美元的模型端点",
-      "summary_zh": "每个免费 AI 服务的精心策划工厂：142 个经过验证的免费服务、94 个免费 LLM API 和 110 个成本为 0 美元的模型端点"
     },
     {
       "id": "3b153d50c7bd",
