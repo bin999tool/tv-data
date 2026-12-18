@@ -1,8 +1,47 @@
 {
-  "version": 194,
-  "updatedAt": "2026-12-18T09:52:32+08:00",
-  "fingerprint": "58d0b8e1a929b6fe2295df26ce7433659b18c595eb6f6294bb9bf749e265d2e2",
+  "version": 195,
+  "updatedAt": "2026-12-18T10:39:13+08:00",
+  "fingerprint": "d408f1527c5aa098cbe8e169944d703d23aa233ffd30892f91f976021ed01a1e",
   "items": [
+    {
+      "id": "cb16141b84e0",
+      "title": "谷歌大善人又送免费一年学生pro",
+      "url": "https://www.nodeseek.com/post-1138000-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797561380,
+      "fetched_at": 1797561507,
+      "summary": "你的Gemini学生计划可能已经结束了，但我们再为你提供一年的支持。领取12个月的GoogleAIPro免费使用权，解锁4倍Gemini使用权限、GeminiOmni以及5TB云存储空间，助你大幅提升工作效率。看看你的邮件里有没有，点击就直接又是pro了太好了又多了一个学生pro",
+      "summary_zh": "你的Gemini学生计划可能已经结束了，但我们再为你提供一年的支持。领取12个月的GoogleAIPro免费使用权，解锁4倍Gemini使用权限、GeminiOmni以及5TB云存储空间，助你大幅提升工作效率。看看你的邮件里有没有，点击就直接又是pro了太好了又多了一个学生pro"
+    },
+    {
+      "id": "eac14bc8492f",
+      "title": "有教育邮箱搞起来",
+      "url": "https://www.nodeseek.com/post-1137987-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797561119,
+      "fetched_at": 1797561507,
+      "summary": "使用.edu.cn邮箱免费申请Craft教育版，支持任意文档数量和250GB存储。有效期12个月，到期可重新验证续期，只要邮箱可用理论上可永久使用。https://www.craft.do/zh-CN/education",
+      "summary_zh": "使用.edu.cn邮箱免费申请Craft教育版，支持任意文档数量和250GB存储。有效期12个月，到期可重新验证续期，只要邮箱可用理论上可永久使用。"
+    },
+    {
+      "id": "517934a49bf9",
+      "title": "给妙记加了个 AI 纪要整理工具，送 500 积分体验",
+      "url": "https://www.v2ex.com/t/1265623",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797560900,
+      "fetched_at": 1797561507,
+      "summary": "大家好，我是妙笔的作者。之前在这里发过一次浏览器扩展，这次主要分享一个新功能：妙记摘要。 平时开完会，飞书妙记里有一整段很长的逐字稿，想看结论、待办和关键分歧，往往要开会员。妙笔现在可以在妙记页面直接读取转写文字，生成一份结构化中文纪要： - 会议总览，2-4 句话说明会议围绕什",
+      "summary_zh": "大家好，我是妙笔的作者。之前在这里发过一次浏览器扩展，这次主要分享一个新功能：妙记摘要。 平时开完会，飞书妙记里有一整段很长的逐字稿，想看结论、待办和关键分歧，往往要开会员。妙笔现在可以在妙记页面直接读取转写文字，生成一份结构化中文纪要： - 会议总览，2-4 句话说明会议围绕什"
+    },
     {
       "id": "753143f3ff60",
       "title": "OneStats",
@@ -364,19 +403,6 @@
       "title_zh": "用于电子表格和数据清理的免费 AI 工具：初学者的工作流程"
     },
     {
-      "id": "d8e42e7e13ad",
-      "title": "最全的免费esim,永久免费流量esim,个人收藏用(有些有aff)",
-      "url": "https://www.nodeseek.com/post-1137077-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797514109,
-      "fetched_at": 1797514330,
-      "summary": "①Eskimo：注册填YX68296，送500MB全球流量，不过期Eskimo②Nomad：新用户领1GB，激活后用3天，80个目的地，可开热点https://www.getnomad.app/documents/la...③Roamless：新用户送1.25美元余额(最多约50",
-      "summary_zh": "①Eskimo：注册填YX68296，送500MB全球流量，不过期Eskimo②Nomad：新用户领1GB，激活后用3天，80个目的地，可开热点"
-    },
-    {
       "id": "5c726540b7ff",
       "title": "Show HN: Free online tools run locally on your device",
       "url": "https://pcdiy.com/",
@@ -388,19 +414,6 @@
       "fetched_at": 1797514330,
       "summary": "",
       "title_zh": "Show HN：在您的设备上本地运行的免费在线工具"
-    },
-    {
-      "id": "f4abae4e8abf",
-      "title": "这个光帆没有线路优化但是感觉还挺好用的",
-      "url": "https://www.nodeseek.com/post-1136902-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797509904,
-      "fetched_at": 1797510268,
-      "summary": "前几天发了个帖子，需要一个亚洲的，大流量的不需要网络优化的设备。然后有人推光帆，我才知道是亚马逊的，然后开了一个日本的12$一个月，这几天用下来，感觉即使是高峰期网络都挺好的。而且，还是免费的，赠金100$用6个月，慈善呀。6个月以后再找朋友们注册，不是能一直用下去，用个五六年感",
-      "summary_zh": "前几天发了个帖子，需要一个亚洲的，大流量的不需要网络优化的设备。然后有人推光帆，我才知道是亚马逊的，然后开了一个日本的12$一个月，这几天用下来，感觉即使是高峰期网络都挺好的。而且，还是免费的，赠金100$用6个月，慈善呀。6个月以后再找朋友们注册，不是能一直用下去，用个五六年感"
     },
     {
       "id": "9aeddce28848",
@@ -885,19 +898,6 @@
       "summary": "Verified free cloud, GPU and AI credits — landing-page claims vs what actually lands in your account, with card traps and region limits. 免费云",
       "title_zh": "olivia-1106/verified-free-credits：经过验证的免费云、GPU 和 AI 积分 — 登陆页面声明与实际登陆您帐户的内容，以及卡陷阱和区域限制。 免费云",
       "summary_zh": "经过验证的免费云、GPU 和 AI 积分 — 登陆页面声明与实际登陆您帐户的内容，以及卡陷阱和区域限制。 免费云"
-    },
-    {
-      "id": "c367cbcfef1c",
-      "title": "白嫖 KVM VPS 邀请注册",
-      "url": "https://www.v2ex.com/t/1265131",
-      "source": "V2EX",
-      "category": "服务器与容器",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797395558,
-      "fetched_at": 1797398347,
-      "summary": "白嫖到一台免费 KVM VPS，配置还不差：5GB 内存、25GB 硬盘、真 Root+SSH，不用绑卡。 玩法：注册送 5 Sun 积分，每天签到再领 5 Sun（连签最高 +60%），攒够 200 Sun 解锁洛杉矶节点。做小游戏任务还能把内存升到 8GB、CPU 升到 15",
-      "summary_zh": "白嫖到一台免费 KVM VPS，配置还不差：5GB 内存、25GB 硬盘、真 Root+SSH，不用绑卡。 玩法：注册送 5 Sun 积分，每天签到再领 5 Sun（连签最高 +60%），攒够 200 Sun 解锁洛杉矶节点。做小游戏任务还能把内存升到 8GB、CPU 升到 15"
     },
     {
       "id": "3e25f02cb7a9",
