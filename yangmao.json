@@ -1,8 +1,48 @@
 {
-  "version": 209,
-  "updatedAt": "2026-12-18T21:47:01+08:00",
-  "fingerprint": "665c313beac3df32d828e4d3a47d3a6ac96cc6ef42b88973255c1581cda6c1cc",
+  "version": 210,
+  "updatedAt": "2026-12-18T22:32:32+08:00",
+  "fingerprint": "080aeb8615becb3473836d93653d667ab2cdde2c4bb176c6824fe9c2f206141d",
   "items": [
+    {
+      "id": "cd0183f2aa57",
+      "title": "Heedeo",
+      "url": "https://www.producthunt.com/products/heedeo",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797604240,
+      "fetched_at": 1797582542,
+      "summary": "Stop free trial abuse without asking users for a card",
+      "title_zh": "Heedeo：停止免费试用而不向用户索要卡的滥用",
+      "summary_zh": "停止免费试用而不向用户索要卡的滥用"
+    },
+    {
+      "id": "13fdd773be40",
+      "title": "喜欢刷 X 的兄弟有福了：TweeTok 安卓也正式上架，送 40 个 Pro 买断兑换码，iOS 再给 V 友打折",
+      "url": "https://www.v2ex.com/t/1265825",
+      "source": "V2EX",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797603646,
+      "fetched_at": 1797604314,
+      "summary": "TweeTok 是我做的第三方 X（Twitter）客户端，专门用来刷图片和视频：一屏一条全屏看，或者排成双列瀑布流。 [上一帖](https://www.v2ex.com/t/1254275) 发的时候 iOS 刚上架、安卓还在封闭测试，谢谢进组帮忙凑满 14 天测试的各位。现",
+      "summary_zh": "TweeTok 是我做的第三方 X（Twitter）客户端，专门用来刷图片和视频：一屏一条全屏看，或者排成双列瀑布流。 [上一帖]( 发的时候 iOS 刚上架、安卓还在封闭测试，谢谢进组帮忙凑满 14 天测试的各位。现"
+    },
+    {
+      "id": "e240476c1a14",
+      "title": "做了一个复古文字江湖聊天室「天涯客栈」，带一键终端老板键、现代经济与策略 PK，现开放公开内测",
+      "url": "https://www.v2ex.com/t/1265823",
+      "source": "V2EX",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797602814,
+      "fetched_at": 1797604314,
+      "summary": "大家好，来分享一个自己最近折腾的独立项目 —— **天涯客栈**，目前刚进入**公开内测阶段**，不限号、免费、免安装，欢迎各位 V 友来内测捉虫、提建议。 体验地址：https://tianyainn.com/?ref=v2ex （支持游客直接围观并试切老板键；点「立即入栈」起",
+      "summary_zh": "大家好，来分享一个自己最近折腾的独立项目 —— **天涯客栈**，目前刚进入**公开内测阶段**，不限号、免费、免安装，欢迎各位 V 友来内测捉虫、提建议。 体验地址： （支持游客直接围观并试切老板键；点「立即入栈」起"
+    },
     {
       "id": "730e79ba43f4",
       "title": "Prepare for Job Interviews With Free AI Tools: A Simple Practice Workflow",
@@ -16,20 +56,6 @@
       "summary": "Interview prep feels huge when you try to do everything at once. A smaller loop works better, especially if you are a beginner developer or",
       "summary_zh": "当你尝试同时完成所有事情时，面试准备的感觉非常重要。较小的循环效果更好，特别是如果您是初学者开发人员或",
       "title_zh": "使用免费人工智能工具准备工作面试：简单的练习工作流程"
-    },
-    {
-      "id": "cd0183f2aa57",
-      "title": "Heedeo",
-      "url": "https://www.producthunt.com/products/heedeo",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797600647,
-      "fetched_at": 1797582542,
-      "summary": "Stop free trial abuse without asking users for a card",
-      "title_zh": "Heedeo：停止免费试用而不向用户索要卡的滥用",
-      "summary_zh": "停止免费试用而不向用户索要卡的滥用"
     },
     {
       "id": "ec844efceb38",
@@ -791,19 +817,6 @@
       "title_zh": "AI免费套餐将被滥用。这是我们对此所做的"
     },
     {
-      "id": "3987fd2cebef",
-      "title": "再开源一个本地优先，免费的数据可视化和分析软件 Sive",
-      "url": "https://www.v2ex.com/t/1265362",
-      "source": "V2EX",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797473675,
-      "fetched_at": 1797476396,
-      "summary": "### 先说重点 - 开源地址：https://github.com/antvis/sive 感谢关注 ⭐️⭐️ - 官网：https://sive.antv.vision/ ### 简单说说，特性： 1. **极致数据安全**：完全本地做数据分析的，完全不用担心数据上传到云端被",
-      "summary_zh": "### 先说重点 - 开源地址： 感谢关注 ⭐️⭐️ - 官网： ### 简单说说，特性： 1. **极致数据安全**：完全本地做数据分析的，完全不用担心数据上传到云端被"
-    },
-    {
       "id": "19cabb02484b",
       "title": "Tabbit",
       "url": "https://www.producthunt.com/products/tabbit-3",
@@ -816,19 +829,6 @@
       "summary": "Free AI autocomplete for every app on your Mac",
       "title_zh": "Tabbit：适用于 Mac 上每个应用程序的免费 AI 自动完成功能",
       "summary_zh": "适用于 Mac 上每个应用程序的免费 AI 自动完成功能"
-    },
-    {
-      "id": "567d4fc73d39",
-      "title": "[开源自荐] Meeting.rs：我认为视频会议隐私是一种基本人权，所以做了一个永久免费的视频会议工具",
-      "url": "https://www.v2ex.com/t/1265334",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797468772,
-      "fetched_at": 1797470772,
-      "summary": "一直以来，我有一个想法： **隐私不应该是一种付费特权，视频会议也不应该例外。** 我们每天都在使用视频会议工具，但很多服务都需要注册账号、订阅付费套餐，甚至需要把自己的音视频交给第三方平台处理。 我觉得这件事不应该是理所当然的。 所以我做了一个开源项目：**Meeting.rs",
-      "summary_zh": "一直以来，我有一个想法： **隐私不应该是一种付费特权，视频会议也不应该例外。** 我们每天都在使用视频会议工具，但很多服务都需要注册账号、订阅付费套餐，甚至需要把自己的音视频交给第三方平台处理。 我觉得这件事不应该是理所当然的。 所以我做了一个开源项目：**Meeting.rs"
     },
     {
       "id": "c7af80957892",
