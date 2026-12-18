@@ -1,8 +1,35 @@
 {
-  "version": 193,
-  "updatedAt": "2026-12-18T08:59:59+08:00",
-  "fingerprint": "6896758059d95ea1b95e40a129d5717e95b52c317337808d3a41709de71312cf",
+  "version": 194,
+  "updatedAt": "2026-12-18T09:52:32+08:00",
+  "fingerprint": "58d0b8e1a929b6fe2295df26ce7433659b18c595eb6f6294bb9bf749e265d2e2",
   "items": [
+    {
+      "id": "753143f3ff60",
+      "title": "OneStats",
+      "url": "https://www.producthunt.com/products/onestats",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797557475,
+      "fetched_at": 1797502945,
+      "summary": "37 million official statistics on a 3D globe, free API",
+      "title_zh": "OneStats：3700 万个 3D 地球官方统计数据，免费 API",
+      "summary_zh": "3700 万个 3D 地球官方统计数据，免费 API"
+    },
+    {
+      "id": "11a2f27a69e3",
+      "title": "Squarespace Forma is now live - free credits",
+      "url": "http://www.squarespace.com/forma",
+      "source": "Hacker News",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797556624,
+      "fetched_at": 1797558710,
+      "summary": "",
+      "title_zh": "Squarespace Forma 现已上线 - 免费积分"
+    },
     {
       "id": "8eb7fe41a976",
       "title": "Codemagic 免费 Mac mini M2 时长砍半了（500分钟变250分钟），有啥替代方案吗？",
@@ -28,20 +55,6 @@
       "fetched_at": 1797555559,
       "summary": "虽然chat合并后占额度了，不过dot还在免费期。用dot可以替代大部分chat的工作吧。不过dot不能选模型和思考强度，这是个问题",
       "summary_zh": "虽然chat合并后占额度了，不过dot还在免费期。用dot可以替代大部分chat的工作吧。不过dot不能选模型和思考强度，这是个问题"
-    },
-    {
-      "id": "753143f3ff60",
-      "title": "OneStats",
-      "url": "https://www.producthunt.com/products/onestats",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797555176,
-      "fetched_at": 1797502945,
-      "summary": "37 million official statistics on a 3D globe, free API",
-      "title_zh": "OneStats：3700 万个 3D 地球官方统计数据，免费 API",
-      "summary_zh": "3700 万个 3D 地球官方统计数据，免费 API"
     },
     {
       "id": "a8d9c605dfca",
@@ -1095,19 +1108,6 @@
       "summary": "Free ~17.6 MB open-source 4K & 3D live wallpaper engine & native GPU desktop clock for Windows 10/11 in pure Rust (0% GPU in games, no Elect",
       "title_zh": "itsALONE/OurWallpaper：用纯 Rust 编写的适用于 Windows 10/11 的免费 16 MB 开源 4K 和 3D 动态壁纸引擎（游戏中 0% GPU，无 Electron）",
       "summary_zh": "用纯 Rust 编写的适用于 Windows 10/11 的免费 16 MB 开源 4K 和 3D 动态壁纸引擎（游戏中 0% GPU，无 Electron）"
-    },
-    {
-      "id": "1697cd99a37e",
-      "title": "Deploying NixOS to Oracle Cloud Free Tier ARM Instances (2025)",
-      "url": "https://erikparawell.com/oracle-cloud-nixos.html",
-      "source": "Hacker News",
-      "category": "服务器与容器",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797305584,
-      "fetched_at": 1797473590,
-      "summary": "",
-      "title_zh": "将 NixOS 部署到 Oracle Cloud 免费层级 ARM 实例 (2025)"
     },
     {
       "id": "10c0285793e3",
