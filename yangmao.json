@@ -1,8 +1,63 @@
 {
-  "version": 195,
-  "updatedAt": "2026-12-18T10:39:13+08:00",
-  "fingerprint": "d408f1527c5aa098cbe8e169944d703d23aa233ffd30892f91f976021ed01a1e",
+  "version": 196,
+  "updatedAt": "2026-12-18T11:25:03+08:00",
+  "fingerprint": "59f1fadcb993ed3249e4e45dd60b2c3e6703502f3c3bee44abfcd161b03cd97b",
   "items": [
+    {
+      "id": "92d90d831f6f",
+      "title": "Verified Free Software, Checked Before You Download",
+      "url": "https://dev.to/rehmanahmad88/verified-free-software-checked-before-you-download-324o",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797563144,
+      "fetched_at": 1797564239,
+      "summary": "Downloading free Windows software should be simple, but too often the installer is the hardest part. A useful PDF tool or media converter ca",
+      "summary_zh": "下载免费的 Windows 软件应该很简单，但安装程序往往是最难的部分。一个有用的 PDF 工具或媒体转换器",
+      "title_zh": "经过验证的免费软件，下载前检查"
+    },
+    {
+      "id": "9844730bc672",
+      "title": "Gemini Decision 2 ($0 Output Tokens) & the Jan 1 Gemini 3.8 Flash 2x Price Doubling: 2027 Classifier TCO",
+      "url": "https://dev.to/priceory/gemini-decision-2-0-output-tokens-the-jan-1-gemini-38-flash-2x-price-doubling-2027-2399",
+      "source": "Dev.to",
+      "category": "GPU算力",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797562786,
+      "fetched_at": 1797564239,
+      "summary": "Two December 2026 pricing events just reshaped production classification, routing, and rubric-scoring budgets heading into 2027: Dec 15, 202",
+      "summary_zh": "2026 年 12 月的两次定价事件刚刚重塑了进入 2027 年的生产分类、路线和评分预算：202 年 12 月 15 日",
+      "title_zh": "Gemini Decision 2（0 美元输出代币）和 1 月 1 日 Gemini 3.8 Flash 2 倍价格翻倍：2027 年分类器 TCO"
+    },
+    {
+      "id": "28ba30b65cac",
+      "title": "[macOS / iOS] 写了一款纯本地 86 五笔查码与拆字训练工具「提笔不忘字」，用 SVG 骨架几何门禁给 8,105 个规范字做了多源拆字校验 [送 20 个年卡码]",
+      "url": "https://www.v2ex.com/t/1265641",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797562611,
+      "fetched_at": 1797564239,
+      "summary": "先交代下背景：日常写代码、写文档一直用 86 五笔，但离开高频字还是会遇到“提笔忘码”的瞬间。网上查码网站要么广告满屏、86/98 混着写，要么只扔给你四个字母——知道打 `TGKH`，但过两天遇到「衙」还是想不起中间那个「五」和「口」怎么切分。 于是自己用原生 SwiftUI",
+      "summary_zh": "先交代下背景：日常写代码、写文档一直用 86 五笔，但离开高频字还是会遇到“提笔忘码”的瞬间。网上查码网站要么广告满屏、86/98 混着写，要么只扔给你四个字母——知道打 `TGKH`，但过两天遇到「衙」还是想不起中间那个「五」和「口」怎么切分。 于是自己用原生 SwiftUI"
+    },
+    {
+      "id": "753143f3ff60",
+      "title": "OneStats",
+      "url": "https://www.producthunt.com/products/onestats",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797562461,
+      "fetched_at": 1797502945,
+      "summary": "37 million official statistics on a 3D globe, free API",
+      "title_zh": "OneStats：3700 万个 3D 地球官方统计数据，免费 API",
+      "summary_zh": "3700 万个 3D 地球官方统计数据，免费 API"
+    },
     {
       "id": "cb16141b84e0",
       "title": "谷歌大善人又送免费一年学生pro",
@@ -41,20 +96,6 @@
       "fetched_at": 1797561507,
       "summary": "大家好，我是妙笔的作者。之前在这里发过一次浏览器扩展，这次主要分享一个新功能：妙记摘要。 平时开完会，飞书妙记里有一整段很长的逐字稿，想看结论、待办和关键分歧，往往要开会员。妙笔现在可以在妙记页面直接读取转写文字，生成一份结构化中文纪要： - 会议总览，2-4 句话说明会议围绕什",
       "summary_zh": "大家好，我是妙笔的作者。之前在这里发过一次浏览器扩展，这次主要分享一个新功能：妙记摘要。 平时开完会，飞书妙记里有一整段很长的逐字稿，想看结论、待办和关键分歧，往往要开会员。妙笔现在可以在妙记页面直接读取转写文字，生成一份结构化中文纪要： - 会议总览，2-4 句话说明会议围绕什"
-    },
-    {
-      "id": "753143f3ff60",
-      "title": "OneStats",
-      "url": "https://www.producthunt.com/products/onestats",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797557475,
-      "fetched_at": 1797502945,
-      "summary": "37 million official statistics on a 3D globe, free API",
-      "title_zh": "OneStats：3700 万个 3D 地球官方统计数据，免费 API",
-      "summary_zh": "3700 万个 3D 地球官方统计数据，免费 API"
     },
     {
       "id": "11a2f27a69e3",
@@ -565,34 +606,6 @@
       "summary_zh": "V 友们，我的第二款 App：大嘴。大嘴专吃电脑中不需要的文件 做这个工具的灵感来自于：《摩尔庄园》。突然想起了那只大头鞋（专吃旧衣服） 于是就想，电脑中那些占地方的旧文件，能不能也有一只“大嘴”替我吃掉？ 于是「大嘴」诞生了 免费下载："
     },
     {
-      "id": "68b3f6e084a2",
-      "title": "Zero-JS Static HTML + llms.txt + JSON-LD: Building a $0/mo White-Hat GEO Site on Cloudflare Pages",
-      "url": "https://dev.to/jinglai_yang_a2524d426d30/zero-js-static-html-llmstxt-json-ld-building-a-0mo-white-hat-geo-site-on-cloudflare-pages-41hb",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797484140,
-      "fetched_at": 1797484465,
-      "summary": "Most modern landing pages render pricing tables, specs, and FAQs on the client side using JavaScript. That creates a hidden blind spot in 20",
-      "summary_zh": "大多数现代登陆页面都使用 JavaScript 在客户端呈现定价表、规格和常见问题解答。这会在 20 年内产生一个隐藏的盲点",
-      "title_zh": "零 JS 静态 HTML + llms.txt + JSON-LD：在 Cloudflare 页面上构建 0 美元/月的白帽 GEO 站点"
-    },
-    {
-      "id": "1f32ad5d5072",
-      "title": "My LLM API health check got a 404. Is the provider down?",
-      "url": "https://dev.to/instinctagentai/my-llm-api-health-check-got-a-404-is-the-provider-down-2le8",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797482363,
-      "fetched_at": 1797484465,
-      "summary": "We run api-router, a free MCP server and HTTP API that tracks free API tiers for agents. Part of that is a daily health benchmark: one HEAD",
-      "summary_zh": "我们运行 api-router，一个免费的 MCP 服务器和 HTTP API，用于跟踪代理的免费 API 层。其中一部分是日常健康基准：一个 HEAD",
-      "title_zh": "我的 LLM API 运行状况检查得到 404。提供商是否已关闭？"
-    },
-    {
       "id": "d3e5a7c45e12",
       "title": "BosAgent：手机遥控电脑上的本地 AI 干活，国区 iOS 刚上架 [Pro 免费 + 送 1000 万 Tokens]",
       "url": "https://www.v2ex.com/t/1265411",
@@ -859,19 +872,6 @@
       "summary_zh": "每个免费的人工智能都集中在一个地方：免费的 LLM API、聊天应用程序、编码代理、图像、视频和音频生成器、免费的 GPU 和积分。每个条目 sh"
     },
     {
-      "id": "1d505b9fe2ee",
-      "title": "Korgino：Mac 上的免费翻译工具，支持实时字幕和总结，划词/OCR/文档/音视频等翻译",
-      "url": "https://www.v2ex.com/t/1265209",
-      "source": "V2EX",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797408436,
-      "fetched_at": 1797410855,
-      "summary": "今天发一下自己闷头写了几个月的 Mac 翻译软件：**Korgino**（刚更到 1.57），App Store 正在审核，可以在 TestFlight 上优先体验。 - **TestFlight**：[https://testflight.apple.com/join/n96E",
-      "summary_zh": "今天发一下自己闷头写了几个月的 Mac 翻译软件：**Korgino**（刚更到 1.57），App Store 正在审核，可以在 TestFlight 上优先体验。 - **TestFlight**：["
-    },
-    {
       "id": "54c49d9e7c69",
       "title": "Filament",
       "url": "https://www.producthunt.com/products/filament-chat",
@@ -901,7 +901,7 @@
     },
     {
       "id": "3e25f02cb7a9",
-      "title": "kazumi27861/KidGuard：KidGuard v3.0.3 — Free Open-Source Family PC Parental Control & Screen-Time Suite (Windows + Androi",
+      "title": "kazumi27861/KidGuard：KidGuard v3.1.0 — Free Open-Source Family PC Parental Control & Screen-Time Suite (Windows + Androi",
       "url": "https://github.com/kazumi27861/KidGuard",
       "source": "GitHub",
       "category": "服务器与容器",
@@ -909,7 +909,7 @@
       "expiry": "",
       "ts": 1797390384,
       "fetched_at": 1797484465,
-      "summary": "KidGuard v3.0.3 — Free Open-Source Family PC Parental Control & Screen-Time Suite (Windows + Android + iOS Web App PWA, Zero-JSON Cloud & Se",
+      "summary": "KidGuard v3.1.0 — Free Open-Source Family PC Parental Control & Screen-Time Suite (Windows + Android + iOS Web App PWA, Zero-JSON Cloud & Se",
       "title_zh": "kazumi27861/KidGuard：KidGuard v3.0.3 — 免费开源家庭 PC 家长控制和屏幕时间套件（Windows + Android、零 JSON 云和自托管 Firebase）",
       "summary_zh": "KidGuard v3.0.3 — 免费开源家庭 PC 家长控制和屏幕时间套件（Windows + Android、零 JSON 云和自托管 Firebase）"
     },
