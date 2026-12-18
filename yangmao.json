@@ -1,8 +1,47 @@
 {
-  "version": 197,
-  "updatedAt": "2026-12-18T12:16:51+08:00",
-  "fingerprint": "8a328ff6869f63c2987b7985371cee9e4cf3ac024957e71c1a8598b83b83549c",
+  "version": 198,
+  "updatedAt": "2026-12-18T13:04:59+08:00",
+  "fingerprint": "711c8bbc6833dbd04a89dfeda9386d0a37bc3ce3186fd8d2b2dc5c7a30249e68",
   "items": [
+    {
+      "id": "ba547b91651f",
+      "title": "GPT TEAM席位，19-13开的，15r一个席位",
+      "url": "https://www.nodeseek.com/post-1138326-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797570255,
+      "fetched_at": 1797570258,
+      "summary": "0刀team,需要的私我，",
+      "summary_zh": "0刀team,需要的私我，"
+    },
+    {
+      "id": "96cc7f6dfec9",
+      "title": "(抽奖)Shlii家的HK动态家宽 13.30开奖",
+      "url": "https://www.nodeseek.com/post-1138311-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797569644,
+      "fetched_at": 1797570258,
+      "summary": "需要你注册账号，push给你，我包push费用各位大哥送点免费的鸡腿吧，谢谢开奖链接明天中午抽一个多伦多的牛马云2c2g的，12点左右吧ns邮箱的直接转让",
+      "summary_zh": "需要你注册账号，push给你，我包push费用各位大哥送点免费的鸡腿吧，谢谢开奖链接明天中午抽一个多伦多的牛马云2c2g的，12点左右吧ns邮箱的直接转让"
+    },
+    {
+      "id": "dd25464efa26",
+      "title": "做了个 2027 运势推演，给大家试用一下 [送 2027 积分]",
+      "url": "https://www.v2ex.com/t/1265678",
+      "source": "V2EX",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797569400,
+      "fetched_at": 1797570258,
+      "summary": "快到年底了，我给自己的小站「天机爻」加了个 2027 运势推演，想请 V 友们试试。 [https://tianjiyao.com/zh/2027-forecast](https://tianjiyao.com/zh/2027-forecast) ---链接在这里 ![天机爻 2",
+      "summary_zh": "快到年底了，我给自己的小站「天机爻」加了个 2027 运势推演，想请 V 友们试试。 [ ---链接在这里"
+    },
     {
       "id": "753143f3ff60",
       "title": "OneStats",
@@ -11,7 +50,7 @@
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1797566172,
+      "ts": 1797567949,
       "fetched_at": 1797502945,
       "summary": "37 million official statistics on a 3D globe, free API",
       "title_zh": "OneStats：3700 万个 3D 地球官方统计数据，免费 API",
@@ -202,6 +241,20 @@
       "summary_zh": "老哥们，我感觉0.2倍以下的全是免费api代的，用了几个0.1倍的中转这老是400报错并且慢的出奇，感觉国模ds还是得自己开个啥订阅比中转啥所谓的0.3倍200/tok官key强"
     },
     {
+      "id": "ab69e66f414a",
+      "title": "cyrilxbt/awesome-free-ai-stack：Curated, searchable list of AI you can use for $0: LLM APIs, coding agents, media models,",
+      "url": "https://github.com/cyrilxbt/awesome-free-ai-stack",
+      "source": "GitHub",
+      "category": "GPU算力",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797541575,
+      "fetched_at": 1797570258,
+      "summary": "Curated, searchable list of AI you can use for $0: LLM APIs, coding agents, media models, embeddings, search, free GPUs and local runtimes.",
+      "title_zh": "cyrilxbt/awesome-free-ai-stack：您可以花 0 美元使用精选的、可搜索的 AI 列表：LLM API、编码代理、媒体模型、嵌入、搜索、免费 GPU 和本地运行时。",
+      "summary_zh": "您可以花 0 美元使用精选的、可搜索的 AI 列表：LLM API、编码代理、媒体模型、嵌入、搜索、免费 GPU 和本地运行时。"
+    },
+    {
       "id": "1f950331dec6",
       "title": "100 Forks in 11 Days: What Happened After I Deleted 160 Tools From My Directory",
       "url": "https://dev.to/utilzyhub/100-forks-in-11-days-what-happened-after-i-deleted-160-tools-from-my-directory-3glk",
@@ -334,32 +387,6 @@
       "fetched_at": 1797527807,
       "summary": "普通号每周就只能6条多点了要继续生成就得买会员了看来Muse已死2个月免费战略圈粉全球还是迎来了转变商业模式有了人就要割韭菜了",
       "summary_zh": "普通号每周就只能6条多点了要继续生成就得买会员了看来Muse已死2个月免费战略圈粉全球还是迎来了转变商业模式有了人就要割韭菜了"
-    },
-    {
-      "id": "a9ea3eb1998f",
-      "title": "115薅羊毛福利",
-      "url": "https://www.nodeseek.com/post-1137511-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797525450,
-      "fetched_at": 1797525457,
-      "summary": "去闲鱼、贴吧、NodeSeek、V2EX、恩山、知乎、B站或者任意论坛，宣传咱们的选115靓号网址：https://hotclaw.site口令：115888就可以免费领取一个80T永久空间的账号",
-      "summary_zh": "去闲鱼、贴吧、NodeSeek、V2EX、恩山、知乎、B站或者任意论坛，宣传咱们的选115靓号网址："
-    },
-    {
-      "id": "69354090a9e0",
-      "title": "115商家最新活动",
-      "url": "https://www.nodeseek.com/post-1137501-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797525218,
-      "fetched_at": 1797525457,
-      "summary": "狗头保命，我先给大家试试水在闲鱼、贴吧、NodeSeek、V2EX、恩山、知乎、B站或者任意论坛，宣传的115靓号网址：https://hotclaw.site口令：115888就可以免费领取一个80T永久空间的账号",
-      "summary_zh": "狗头保命，我先给大家试试水在闲鱼、贴吧、NodeSeek、V2EX、恩山、知乎、B站或者任意论坛，宣传的115靓号网址："
     },
     {
       "id": "6b3c991c5158",
@@ -845,19 +872,6 @@
       "summary_zh": "@dotmail.com 的前缀可以用纯数字，长度 1 到 30 位，抢注了一个 3 位数字。 前几天是只能 Pro 以上套餐用户设置，今天已经逐批下放到 Plus 用户，免费用户不行。 方法：直接在 Dot 聊天里说「给你自己设置一个邮箱」。 （每个 Dot 只能注册一个，设置"
     },
     {
-      "id": "ec656854d421",
-      "title": "新人做了一个免费离线网页游戏「执红 · 中国象棋」希望能有些吐槽或者反馈",
-      "url": "https://www.v2ex.com/t/1265229",
-      "source": "V2EX",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797411433,
-      "fetched_at": 1797413906,
-      "summary": "找不到人下棋，所以手搓了一个 游戏地址：[执红 · 中国象棋](https://v87.827381.xyz/games/xiangqi/index.html) ![松烟夜案](https://r2.uploads.tw/2026/12/inGbu7wQnQ.webp) ![天青",
-      "summary_zh": "找不到人下棋，所以手搓了一个 游戏地址：[执红 · 中国象棋]("
-    },
-    {
       "id": "5ce45f524267",
       "title": "yanstd888/awesome-free-ai：Every free AI in one place: free LLM APIs, chat apps, coding agents, image, video and audio ge",
       "url": "https://github.com/yanstd888/awesome-free-ai",
@@ -1094,20 +1108,6 @@
       "summary": "Free CCAO-F Study Guide for Anthropic Claude Certified Associate – Foundations. 18 lessons, 25 scenario-based practice exercises with answer",
       "title_zh": "LearningPathX/ccao-f-study-guide：人类克劳德认证助理的免费 CCAO-F 学习指南 - 基础。 18 节课程，25 个基于情景的练习并附有答案",
       "summary_zh": "人类克劳德认证助理的免费 CCAO-F 学习指南 - 基础。 18 节课程，25 个基于情景的练习并附有答案"
-    },
-    {
-      "id": "848d04315ef4",
-      "title": "itsALONE/OurWallpaper：Free ~17.6 MB open-source 4K & 3D live wallpaper engine & native GPU desktop clock for Windows 10/",
-      "url": "https://github.com/itsALONE/OurWallpaper",
-      "source": "GitHub",
-      "category": "GPU算力",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797327909,
-      "fetched_at": 1797490395,
-      "summary": "Free ~17.6 MB open-source 4K & 3D live wallpaper engine & native GPU desktop clock for Windows 10/11 in pure Rust (0% GPU in games, no Elect",
-      "title_zh": "itsALONE/OurWallpaper：用纯 Rust 编写的适用于 Windows 10/11 的免费 16 MB 开源 4K 和 3D 动态壁纸引擎（游戏中 0% GPU，无 Electron）",
-      "summary_zh": "用纯 Rust 编写的适用于 Windows 10/11 的免费 16 MB 开源 4K 和 3D 动态壁纸引擎（游戏中 0% GPU，无 Electron）"
     },
     {
       "id": "10c0285793e3",
