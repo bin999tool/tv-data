@@ -1,8 +1,21 @@
 {
-  "version": 191,
-  "updatedAt": "2026-12-18T07:32:06+08:00",
-  "fingerprint": "1dfae473f45d4b51ed5455555defd066d47902f69f7817e6b0d9f757942fd7f6",
+  "version": 192,
+  "updatedAt": "2026-12-18T08:04:49+08:00",
+  "fingerprint": "5d9253bfe2fd48a5c6d2dea643bffb913b58b6e2d035bf54e34e869dfee94ef2",
   "items": [
+    {
+      "id": "89ee6991f9ce",
+      "title": "折腾了几个月，做了一个偏 AI 工具和独立开发者的社区 devs.you",
+      "url": "https://www.v2ex.com/t/1265584",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797551883,
+      "fetched_at": 1797552134,
+      "summary": "自己平时写项目、跟新模型和工具动态，经常要在 X、HN、GitHub Release 还有各种群里来回翻。很多时候前几天刚看到的某个报错解法、或者某个工具的限时免费额度，过两天想用的时候就死活找不着了。 还有 ai 的时代信息太嘈杂了，突然觉得贴吧的模式非常舒服，把帖子归属到产品",
+      "summary_zh": "自己平时写项目、跟新模型和工具动态，经常要在 X、HN、GitHub Release 还有各种群里来回翻。很多时候前几天刚看到的某个报错解法、或者某个工具的限时免费额度，过两天想用的时候就死活找不着了。 还有 ai 的时代信息太嘈杂了，突然觉得贴吧的模式非常舒服，把帖子归属到产品"
+    },
     {
       "id": "d69f70d55fc4",
       "title": "muse免费版也可以一次生成30秒视频了",
@@ -872,19 +885,6 @@
       "fetched_at": 1797398347,
       "summary": "白嫖到一台免费 KVM VPS，配置还不差：5GB 内存、25GB 硬盘、真 Root+SSH，不用绑卡。 玩法：注册送 5 Sun 积分，每天签到再领 5 Sun（连签最高 +60%），攒够 200 Sun 解锁洛杉矶节点。做小游戏任务还能把内存升到 8GB、CPU 升到 15",
       "summary_zh": "白嫖到一台免费 KVM VPS，配置还不差：5GB 内存、25GB 硬盘、真 Root+SSH，不用绑卡。 玩法：注册送 5 Sun 积分，每天签到再领 5 Sun（连签最高 +60%），攒够 200 Sun 解锁洛杉矶节点。做小游戏任务还能把内存升到 8GB、CPU 升到 15"
-    },
-    {
-      "id": "ee35c82dcf1c",
-      "title": "做了个聚合免费每日网页解谜游戏的导航站 Puzzlday，不用登录，每天 10 分钟摸鱼刚刚好",
-      "url": "https://www.v2ex.com/t/1265128",
-      "source": "V2EX",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797394871,
-      "fetched_at": 1797395417,
-      "summary": "平时上班摸鱼或者早上喝咖啡的时候，习惯刷几局 Wordle 、Connections 这类「每天一题」的浏览器小游戏。但最近发现这类游戏越来越多，除了经典的猜词，还冒出来不少挺有意思的新玩法，比如比谁答案冷门的 Krillion 、3x3 开放网格 Anything Grid 、",
-      "summary_zh": "平时上班摸鱼或者早上喝咖啡的时候，习惯刷几局 Wordle 、Connections 这类「每天一题」的浏览器小游戏。但最近发现这类游戏越来越多，除了经典的猜词，还冒出来不少挺有意思的新玩法，比如比谁答案冷门的 Krillion 、3x3 开放网格 Anything Grid 、"
     },
     {
       "id": "3e25f02cb7a9",
