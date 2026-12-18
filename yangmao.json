@@ -1,7 +1,7 @@
 {
-  "version": 200,
-  "updatedAt": "2026-12-18T14:25:37+08:00",
-  "fingerprint": "60d4cd972e44e2eb8f703c4e994ea9c7d15a4058dffafc91cd0694c71fc20287",
+  "version": 201,
+  "updatedAt": "2026-12-18T15:39:48+08:00",
+  "fingerprint": "77ba2b40cc0215d7f4c0dccd5ad85f9b5d8afd2ae4ba5d52634d829dcb6ce6ff",
   "items": [
     {
       "id": "753143f3ff60",
@@ -11,11 +11,37 @@
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1797575054,
+      "ts": 1797578684,
       "fetched_at": 1797502945,
       "summary": "37 million official statistics on a 3D globe, free API",
       "title_zh": "OneStats：3700 万个 3D 地球官方统计数据，免费 API",
       "summary_zh": "3700 万个 3D 地球官方统计数据，免费 API"
+    },
+    {
+      "id": "ddb86e6b2979",
+      "title": "[AetherPDF] 做了 Mac 下全能 PDF 编辑器 ：连更 1.3→1.5：智能压缩、字体级真涂黑、PDF 文件包都做完了，继续找 V 友挑刺（送 20 个一年会员）",
+      "url": "https://www.v2ex.com/t/1265721",
+      "source": "V2EX",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797578376,
+      "fetched_at": 1797579529,
+      "summary": "距离上次在 V 站发 1.2.0（多文档多 Agent）招测试，不知不觉又埋头肝了三个大版本（1.3.0 / 1.4.0 / 1.5.0）。 先简单自我介绍下，给没看过前几帖的朋友：AetherPDF 是我业余折腾了 16 年的纯 C++ 自研 PDF 核心 + 原生 macOS",
+      "summary_zh": "距离上次在 V 站发 1.2.0（多文档多 Agent）招测试，不知不觉又埋头肝了三个大版本（1.3.0 / 1.4.0 / 1.5.0）。 先简单自我介绍下，给没看过前几帖的朋友：AetherPDF 是我业余折腾了 16 年的纯 C++ 自研 PDF 核心 + 原生 macOS"
+    },
+    {
+      "id": "de04c781ece1",
+      "title": "做了个把 Google Drive 变成 Jellyfin 媒体库的工具，招一批种子用户（送永久授权）",
+      "url": "https://www.v2ex.com/t/1265705",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797575120,
+      "fetched_at": 1797579529,
+      "summary": "先说明：这是我在做的一个付费软件，现在招种子用户，测试完送永久授权，不是白嫖贴，介意的可以划走。 ## 它解决什么问题 很多人手上有大容量网盘（比如之前那波 Google One 5T），但网盘只是个文件仓库： - 文件夹乱，没有海报墙、没有元数据 - 想用 Infuse / S",
+      "summary_zh": "先说明：这是我在做的一个付费软件，现在招种子用户，测试完送永久授权，不是白嫖贴，介意的可以划走。 ## 它解决什么问题 很多人手上有大容量网盘（比如之前那波 Google One 5T），但网盘只是个文件仓库： - 文件夹乱，没有海报墙、没有元数据 - 想用 Infuse / S"
     },
     {
       "id": "bef2fd981677",
@@ -28,8 +54,8 @@
       "ts": 1797573444,
       "fetched_at": 1797575087,
       "summary": "COMBINING ONLINE FREE TOOLS AND RUST LANGUAGE I MANAGED TO OPENSOURCE A DOWNLOAD MANAGER THAT IS 5 TIMES FASTER THAN THE NORMAL BROWSER DOWN",
-      "summary_zh": "结合在线免费工具和 Rust 语言，我成功地开源了一个比普通浏览器下载速度快 5 倍的下载管理器",
-      "title_zh": "我制作了 IDM 免费开源的替代方案，速度提高了 3 倍"
+      "title_zh": "我制作了 IDM 免费开源的替代方案，速度提高了 3 倍",
+      "summary_zh": "结合在线免费工具和 Rust 语言，我成功地开源了一个比普通浏览器下载速度快 5 倍的下载管理器"
     },
     {
       "id": "dd4056691381",
@@ -858,32 +884,6 @@
       "fetched_at": 1797420151,
       "summary": "最近 AI Agent、MCP、新模型和开发者工具更新实在太快，每天刷 GitHub、Show HN、Lobsters 和各家官方博客既费时间，又经常被水文和几千字英文 README 劝退。 干脆自己撸了一个免费的 AI 工程与开发者信号雷达 —— Fathom，主打「5 分钟刷",
       "summary_zh": "最近 AI Agent、MCP、新模型和开发者工具更新实在太快，每天刷 GitHub、Show HN、Lobsters 和各家官方博客既费时间，又经常被水文和几千字英文 README 劝退。 干脆自己撸了一个免费的 AI 工程与开发者信号雷达 —— Fathom，主打「5 分钟刷"
-    },
-    {
-      "id": "7e64532965f4",
-      "title": "又做了两个交易游戏：市场迷宫、百万挑战（完全免费）",
-      "url": "https://www.v2ex.com/t/1265244",
-      "source": "V2EX",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797413849,
-      "fetched_at": 1797413906,
-      "summary": "市场迷宫：https://maze.broyustudio.com/ 百万挑战：https://million.broyustudio.com/ 如果不清楚期权概念，可以先去期权决策学院学习一下：https://play-options.broyustudio.com/",
-      "summary_zh": "市场迷宫： 百万挑战： 如果不清楚期权概念，可以先去期权决策学院学习一下："
-    },
-    {
-      "id": "590e585fcbee",
-      "title": "ChatGPT 可以认领 @dotmail.com 邮箱了",
-      "url": "https://www.v2ex.com/t/1265240",
-      "source": "V2EX",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797412787,
-      "fetched_at": 1797413906,
-      "summary": "@dotmail.com 的前缀可以用纯数字，长度 1 到 30 位，抢注了一个 3 位数字。 前几天是只能 Pro 以上套餐用户设置，今天已经逐批下放到 Plus 用户，免费用户不行。 方法：直接在 Dot 聊天里说「给你自己设置一个邮箱」。 （每个 Dot 只能注册一个，设置",
-      "summary_zh": "@dotmail.com 的前缀可以用纯数字，长度 1 到 30 位，抢注了一个 3 位数字。 前几天是只能 Pro 以上套餐用户设置，今天已经逐批下放到 Plus 用户，免费用户不行。 方法：直接在 Dot 聊天里说「给你自己设置一个邮箱」。 （每个 Dot 只能注册一个，设置"
     },
     {
       "id": "5ce45f524267",
