@@ -1,8 +1,22 @@
 {
-  "version": 253,
-  "updatedAt": "2026-12-20T03:15:20+08:00",
-  "fingerprint": "92add196b33ce37ada8ba85bb4f5f66c297efe37684e723ea91d8818e7a9def1",
+  "version": 254,
+  "updatedAt": "2026-12-20T03:50:20+08:00",
+  "fingerprint": "1a36027ad59f957635bb848b7e2fdb64d12385cb1d9911881701a7847745d42b",
   "items": [
+    {
+      "id": "cd0183f2aa57",
+      "title": "Heedeo",
+      "url": "https://www.producthunt.com/products/heedeo",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797708000,
+      "fetched_at": 1797582542,
+      "summary": "Stop free trial abuse without asking users for a card",
+      "title_zh": "Heedeo：停止免费试用而不向用户索要卡的滥用",
+      "summary_zh": "停止免费试用而不向用户索要卡的滥用"
+    },
     {
       "id": "b71eab841fc5",
       "title": "GPT 免费试用教程",
@@ -40,20 +54,6 @@
       "ts": 1797700762,
       "fetched_at": 1797700955,
       "summary": ""
-    },
-    {
-      "id": "cd0183f2aa57",
-      "title": "Heedeo",
-      "url": "https://www.producthunt.com/products/heedeo",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797700412,
-      "fetched_at": 1797582542,
-      "summary": "Stop free trial abuse without asking users for a card",
-      "title_zh": "Heedeo：停止免费试用而不向用户索要卡的滥用",
-      "summary_zh": "停止免费试用而不向用户索要卡的滥用"
     },
     {
       "id": "c9309dc441b6",
