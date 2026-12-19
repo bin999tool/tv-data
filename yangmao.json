@@ -1,8 +1,74 @@
 {
-  "version": 227,
-  "updatedAt": "2026-12-19T10:12:51+08:00",
-  "fingerprint": "f97e23394bb1889ceb606169a4d307442733eff02703e763f86eb16dba3bdd58",
+  "version": 228,
+  "updatedAt": "2026-12-19T10:59:26+08:00",
+  "fingerprint": "e3bc0fb8bf46b902e634a025a1b01c2191786fb3c6fc0a724261a8fe522c38b7",
   "items": [
+    {
+      "id": "a75a745f7139",
+      "title": "Epic 今日免费 PlateUp!《速速上菜！》仅24小时",
+      "url": "https://www.nodeseek.com/post-1140464-1",
+      "source": "NodeSeek",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797648910,
+      "fetched_at": 1797649122,
+      "summary": "Epic假日特卖神秘游戏3，PlateUp!（速速上菜！）PC版免费领取，原价$19.99，北京时间今晚24:00截止，中国区可领。1-4人合作餐厅经营游戏，入库永久保留。领取地址https://store.epicgames.com/free-games",
+      "summary_zh": "Epic假日特卖神秘游戏3，PlateUp!（速速上菜！）PC版免费领取，原价$19.99，北京时间今晚24:00截止，中国区可领。1-4人合作餐厅经营游戏，入库永久保留。领取地址"
+    },
+    {
+      "id": "a743511ddf79",
+      "title": "快讯-Skydive 上线 ChatGPT 桌面 App 的 Windows 版。同时放出一个限时福利：Plus 和 Business Standard 用户在 Windows 和 Mac 上，每周最多可以免费试用 Skydive 1 小时",
+      "url": "https://www.nodeseek.com/post-1140456-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797648585,
+      "fetched_at": 1797649122,
+      "summary": "RT",
+      "summary_zh": "（图片内容，点原帖查看）"
+    },
+    {
+      "id": "d2c0d2a595ef",
+      "title": "GPT Plus 用户也能免费使用 Skydive",
+      "url": "https://www.v2ex.com/t/1265862",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797648226,
+      "fetched_at": 1797649122,
+      "summary": "今天打开 Codex，发现我的 Plus 账户也能用 Skydive 了。太神奇了。 ![图片](https://record-voice.toolsba.top/media/image-de731021ed3d.png)",
+      "summary_zh": "今天打开 Codex，发现我的 Plus 账户也能用 Skydive 了。太神奇了。"
+    },
+    {
+      "id": "cd0183f2aa57",
+      "title": "Heedeo",
+      "url": "https://www.producthunt.com/products/heedeo",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797646967,
+      "fetched_at": 1797582542,
+      "summary": "Stop free trial abuse without asking users for a card",
+      "title_zh": "Heedeo：停止免费试用而不向用户索要卡的滥用",
+      "summary_zh": "停止免费试用而不向用户索要卡的滥用"
+    },
+    {
+      "id": "6247ca8ad769",
+      "title": "做了一个免费邮箱验证工具，批量清洗外贸开发名单，求拍砖",
+      "url": "https://www.v2ex.com/t/1265857",
+      "source": "V2EX",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797646882,
+      "fetched_at": 1797649122,
+      "summary": "做外贸开发最怕退信，域名信誉一坏，邮件全进垃圾箱。试过几个付费工具，要么贵，要么要注册。 自己做了 [CustMax MailCheck](https://mailcheck.custmax.com) 免费、无需注册，单个+批量验证，CSV/Excel 导入导出，异步任务关页面回",
+      "summary_zh": "做外贸开发最怕退信，域名信誉一坏，邮件全进垃圾箱。试过几个付费工具，要么贵，要么要注册。 自己做了 [CustMax MailCheck]( 免费、无需注册，单个+批量验证，CSV/Excel 导入导出，异步任务关页面回"
+    },
     {
       "id": "e2539829c3d9",
       "title": "devs.you 开放产品收录（不限开源 / 公益站 / 独立产品 / 工具）",
@@ -15,20 +81,6 @@
       "fetched_at": 1797646313,
       "summary": "**完全免费、不设粉丝/商业化门槛**，欢迎大家把自己在做或者长期维护的好东西都丢过来。 ### 收录并认领后，你会直接获得什么？ 1. **独立产品主页**：拥有专属链接（例如 `https://devs.you/products/你的项目名`），集中展示产品简介、官网/开源仓",
       "summary_zh": "**完全免费、不设粉丝/商业化门槛**，欢迎大家把自己在做或者长期维护的好东西都丢过来。 ### 收录并认领后，你会直接获得什么？ 1. **独立产品主页**：拥有专属链接（例如 `"
-    },
-    {
-      "id": "cd0183f2aa57",
-      "title": "Heedeo",
-      "url": "https://www.producthunt.com/products/heedeo",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797644795,
-      "fetched_at": 1797582542,
-      "summary": "Stop free trial abuse without asking users for a card",
-      "title_zh": "Heedeo：停止免费试用而不向用户索要卡的滥用",
-      "summary_zh": "停止免费试用而不向用户索要卡的滥用"
     },
     {
       "id": "e1e9ceb21f6c",
@@ -635,32 +687,6 @@
       "summary_zh": "结合在线免费工具和 Rust 语言，我成功地开源了一个比普通浏览器下载速度快 5 倍的下载管理器"
     },
     {
-      "id": "dd4056691381",
-      "title": "Muse免费撸的31B tokens。你觉得你能用多久才能用完？",
-      "url": "https://www.nodeseek.com/post-1138388-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797572793,
-      "fetched_at": 1797572796,
-      "summary": "是目前已经动了，感觉31B都不够用。。。还是说一点都没动，额度还是满的？",
-      "summary_zh": "是目前已经动了，感觉31B都不够用。。。还是说一点都没动，额度还是满的？"
-    },
-    {
-      "id": "d68275bca057",
-      "title": "总价60出懒猫us-pro免费机",
-      "url": "https://www.nodeseek.com/post-1138371-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797572317,
-      "fetched_at": 1797572796,
-      "summary": "9929+cmin2联通移动快乐机，永久免费月流量300+20g要vip2接受",
-      "summary_zh": "9929+cmin2联通移动快乐机，永久免费月流量300+20g要vip2接受"
-    },
-    {
       "id": "4b99d7849b14",
       "title": "corysimmons/pbr：667 free PBR materials. Preview and edit in 3D, export for Unreal Engine or Blender, query the JSON API,",
       "url": "https://github.com/corysimmons/pbr",
@@ -899,32 +925,6 @@
       "summary": "The 54 GB Qwen 3.8 27B AI now fits in 6 GB. Run it free on your laptop and chat with it from your phone. Private, offline, step-by-step guid",
       "title_zh": "RitOnchain/awesome-free-private-ai：54 GB Qwen 3.8 27B AI 现在可容纳 6 GB。在您的笔记本电脑上免费运行它，并通过手机与它聊天。私人、离线、分步指南",
       "summary_zh": "54 GB Qwen 3.8 27B AI 现在可容纳 6 GB。在您的笔记本电脑上免费运行它，并通过手机与它聊天。私人、离线、分步指南"
-    },
-    {
-      "id": "fd44cce4794a",
-      "title": "最近在 Mac 上经常同时开多个 Claude Code、Codex 和 Antigravity 终端，踩得最多的两个痛点",
-      "url": "https://www.v2ex.com/t/1265455",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797489643,
-      "fetched_at": 1797490395,
-      "summary": "多并发跑起来很容易突然撞 5 小时窗或每周上限，尤其 Codex 账号里带到期日的重置卡用早了浪费、用晚了过期。 切到浏览器或别的窗口干活时，根本不知道后台的状态，经常遇到卡在某条终端命令上等你点确认。 先放一个不装能直接用的免费网页小工具： https://quotaview.",
-      "summary_zh": "多并发跑起来很容易突然撞 5 小时窗或每周上限，尤其 Codex 账号里带到期日的重置卡用早了浪费、用晚了过期。 切到浏览器或别的窗口干活时，根本不知道后台的状态，经常遇到卡在某条终端命令上等你点确认。 先放一个不装能直接用的免费网页小工具："
-    },
-    {
-      "id": "6254a540c002",
-      "title": "我是大嘴，把你电脑中不需要的文件交给我！",
-      "url": "https://www.v2ex.com/t/1265434",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797484610,
-      "fetched_at": 1797487089,
-      "summary": "V 友们，我的第二款 App：大嘴。大嘴专吃电脑中不需要的文件 做这个工具的灵感来自于：《摩尔庄园》。突然想起了那只大头鞋（专吃旧衣服） 于是就想，电脑中那些占地方的旧文件，能不能也有一只“大嘴”替我吃掉？ 于是「大嘴」诞生了 免费下载：https://dazui.wellliv",
-      "summary_zh": "V 友们，我的第二款 App：大嘴。大嘴专吃电脑中不需要的文件 做这个工具的灵感来自于：《摩尔庄园》。突然想起了那只大头鞋（专吃旧衣服） 于是就想，电脑中那些占地方的旧文件，能不能也有一只“大嘴”替我吃掉？ 于是「大嘴」诞生了 免费下载："
     },
     {
       "id": "870bea9a3f07",
