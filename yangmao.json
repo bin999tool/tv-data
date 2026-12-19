@@ -1,8 +1,21 @@
 {
-  "version": 244,
-  "updatedAt": "2026-12-19T21:23:56+08:00",
-  "fingerprint": "eac644e36ad1f3562759847ae4c6b551e4d145749c8db85141e1c28aefe69251",
+  "version": 245,
+  "updatedAt": "2026-12-19T22:03:34+08:00",
+  "fingerprint": "defaccf98f4689fa9ed87abddef91d8429058326b66a1f44d3d938ab22436de6",
   "items": [
+    {
+      "id": "cef9ee679f0e",
+      "title": "[开源] Reelay: 115 网盘最佳影视助手，自动识别并转存 TG 影视",
+      "url": "https://www.v2ex.com/t/1265969",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797687568,
+      "fetched_at": 1797688783,
+      "summary": "趁最近 115 网盘 18 周年活动人多，宣传下自己开发并使用的开源免费项目：Reelay ![image](https://imgs.derrors.cn/api/images/IMG_20261219-132842_220e0f0b.png?t=1797686922) 简单介",
+      "summary_zh": "趁最近 115 网盘 18 周年活动人多，宣传下自己开发并使用的开源免费项目：Reelay 简单介"
+    },
     {
       "id": "57eba9ba5511",
       "title": "免费115账号",
@@ -905,19 +918,6 @@
       "title_zh": "Squarespace Forma 现已上线 - 免费积分"
     },
     {
-      "id": "89ee6991f9ce",
-      "title": "折腾了几个月，做了一个偏 AI 工具和独立开发者的社区 devs.you",
-      "url": "https://www.v2ex.com/t/1265584",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797551883,
-      "fetched_at": 1797552134,
-      "summary": "自己平时写项目、跟新模型和工具动态，经常要在 X、HN、GitHub Release 还有各种群里来回翻。很多时候前几天刚看到的某个报错解法、或者某个工具的限时免费额度，过两天想用的时候就死活找不着了。 还有 ai 的时代信息太嘈杂了，突然觉得贴吧的模式非常舒服，把帖子归属到产品",
-      "summary_zh": "自己平时写项目、跟新模型和工具动态，经常要在 X、HN、GitHub Release 还有各种群里来回翻。很多时候前几天刚看到的某个报错解法、或者某个工具的限时免费额度，过两天想用的时候就死活找不着了。 还有 ai 的时代信息太嘈杂了，突然觉得贴吧的模式非常舒服，把帖子归属到产品"
-    },
-    {
       "id": "ab69e66f414a",
       "title": "cyrilxbt/awesome-free-ai-stack：Curated, searchable list of AI you can use for $0: LLM APIs, coding agents, media models,",
       "url": "https://github.com/cyrilxbt/awesome-free-ai-stack",
@@ -1137,6 +1137,20 @@
       "summary_zh": "大家好，在 12 个不同的 Linux 系统上进行了大量的构建和测试之后，我想分享 CoreHostCP——一个免费的开源 (GPL-3.0) h"
     },
     {
+      "id": "244dad2f49ff",
+      "title": "andyanthoine/LazyPoe2：Crafting overlay for Path of Exile 2: hover an item, press a key, and see its tiers, free affixes,",
+      "url": "https://github.com/andyanthoine/LazyPoe2",
+      "source": "GitHub",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797317372,
+      "fetched_at": 1797688783,
+      "summary": "Crafting overlay for Path of Exile 2: hover an item, press a key, and see its tiers, free affixes, the mods that can still roll and their ch",
+      "title_zh": "andyanthoine/LazyPoe2：流亡之路 2 的制作叠加层：悬停一个项目，按下一个键，然后查看它的等级、免费词缀、仍然可以滚动的 mod 及其 ch",
+      "summary_zh": "流亡之路 2 的制作叠加层：悬停一个项目，按下一个键，然后查看它的等级、免费词缀、仍然可以滚动的 mod 及其 ch"
+    },
+    {
       "id": "10c0285793e3",
       "title": "SysLock Agent – AI-assisted Linux server monitoring – Free plan ($0/mo, 5 servers) – public beta",
       "url": "https://lowendtalk.com/discussion/225041/syslock-agent-ai-assisted-linux-server-monitoring-free-plan-0-mo-5-servers-public-beta",
@@ -1177,20 +1191,6 @@
       "summary": "I need a cheap or free US proxy for streaming. It just needs to be a US IP (I use a VPS for it which is really low end) but I really want to",
       "title_zh": "具有美国 IP 的廉价或免费 HTTP/Socks 代理",
       "summary_zh": "我需要一个便宜或免费的美国流媒体代理。它只需要是一个美国 IP（我使用的是 VPS，这确实是低端的），但我真的很想要"
-    },
-    {
-      "id": "57930e49e298",
-      "title": "kmkarakaya/qwen-subagent-for-claude：Let a local, free model (Qwen Code) write real code in your repo while Claude plans ",
-      "url": "https://github.com/kmkarakaya/qwen-subagent-for-claude",
-      "source": "GitHub",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797083339,
-      "fetched_at": 1797450904,
-      "summary": "Let a local, free model (Qwen Code) write real code in your repo while Claude plans each task and checks the result",
-      "title_zh": "kmkarakaya/qwen-subagent-for-claude：让本地免费模型（Qwen Code）在您的存储库中编写真实代码，而 Claude 计划每个任务并检查结果",
-      "summary_zh": "让本地免费模型（Qwen Code）在您的存储库中编写真实代码，而 Claude 计划每个任务并检查结果"
     }
   ],
   "held": [
