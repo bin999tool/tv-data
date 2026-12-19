@@ -1,8 +1,35 @@
 {
-  "version": 230,
-  "updatedAt": "2026-12-19T12:21:05+08:00",
-  "fingerprint": "786c86b5bb61da93511bc6c69a11dc261f2004d5e13a6316dd1fbf154280ebce",
+  "version": 231,
+  "updatedAt": "2026-12-19T12:59:12+08:00",
+  "fingerprint": "589d7dece9d0718e6ed3ab250b8433310d5bfb6937463f0a5b53c71f78ac6141",
   "items": [
+    {
+      "id": "10cd15f3376e",
+      "title": "不用敲键盘，我用嘴写了这篇帖子",
+      "url": "https://www.nodeseek.com/post-1140646-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "2027-01-02",
+      "ts": 1797656106,
+      "fetched_at": 1797656316,
+      "summary": "这篇帖子没敲键盘，是我靠说话让Skydive帮我写的。顺便分享一下：现在符合条件的Plus用户可以免费试用Skydive，每周最多1小时，用的是默认速度。活动到2027年1月2日上午10点（太平洋时间）结束。Plus用户需要在欧洲经济区、英国和瑞士以外，活动还在逐步向符合条件的用",
+      "summary_zh": "这篇帖子没敲键盘，是我靠说话让Skydive帮我写的。顺便分享一下：现在符合条件的Plus用户可以免费试用Skydive，每周最多1小时，用的是默认速度。活动到2027年1月2日上午10点（太平洋时间）结束。Plus用户需要在欧洲经济区、英国和瑞士以外，活动还在逐步向符合条件的用"
+    },
+    {
+      "id": "cd0183f2aa57",
+      "title": "Heedeo",
+      "url": "https://www.producthunt.com/products/heedeo",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797656003,
+      "fetched_at": 1797582542,
+      "summary": "Stop free trial abuse without asking users for a card",
+      "title_zh": "Heedeo：停止免费试用而不向用户索要卡的滥用",
+      "summary_zh": "停止免费试用而不向用户索要卡的滥用"
+    },
     {
       "id": "5eee6bb423f3",
       "title": "不明白一些人的心态，别人卖东西，你管人家底价干什么？吃饱撑的，阴阳别人干什么？想买你就买，不想买你就不买啊，买卖自由",
@@ -15,20 +42,6 @@
       "fetched_at": 1797654002,
       "summary": "不明白一些人的心态，别人卖东西，你管人家底价干什么？吃饱撑的，阴阳别人干什么？想买你就买，不想买你就不买啊，买卖自由哪怕别人0元买的，卖100，怎么了？？没人强迫你买卖！！！0刀5席位的team，有账号有卡的，还是0成本的一分钱不需要花，你怎么不说了？0刀48team，也是0成本",
       "summary_zh": "不明白一些人的心态，别人卖东西，你管人家底价干什么？吃饱撑的，阴阳别人干什么？想买你就买，不想买你就不买啊，买卖自由哪怕别人0元买的，卖100，怎么了？？没人强迫你买卖！！！0刀5席位的team，有账号有卡的，还是0成本的一分钱不需要花，你怎么不说了？0刀48team，也是0成本"
-    },
-    {
-      "id": "cd0183f2aa57",
-      "title": "Heedeo",
-      "url": "https://www.producthunt.com/products/heedeo",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797653310,
-      "fetched_at": 1797582542,
-      "summary": "Stop free trial abuse without asking users for a card",
-      "title_zh": "Heedeo：停止免费试用而不向用户索要卡的滥用",
-      "summary_zh": "停止免费试用而不向用户索要卡的滥用"
     },
     {
       "id": "d882dbb3dd15",
@@ -579,19 +592,6 @@
       "fetched_at": 1797588457,
       "summary": "https://maas.antdigital.com/invite/UYDQ7JHU蚂蚁集团的中转站送2000积分不知道值多少token但是反正领了吧大概就是一些国模可调用api",
       "summary_zh": "（图片内容，点原帖查看）"
-    },
-    {
-      "id": "eadab4d4f4d8",
-      "title": "muse.ai免费自动刷token+自动注册机",
-      "url": "https://www.nodeseek.com/post-1139200-1",
-      "source": "NodeSeek",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797588153,
-      "fetched_at": 1797588457,
-      "summary": "全部功能免费，刚刚更新最新版本muse-client-20261218-v1.3.13.zip支持imap邮箱登录无限刷词元就是速度慢一些支持手动或者自动注册账号支持域名邮箱批量注册账号支持批量登录活跃账号防止长期不登录的账号列为僵尸账号muse.ai自动注册机+刷词元工具下载地",
-      "summary_zh": "全部功能免费，刚刚更新最新版本muse-client-20261218-v1.3.13.zip支持imap邮箱登录无限刷词元就是速度慢一些支持手动或者自动注册账号支持域名邮箱批量注册账号支持批量登录活跃账号防止长期不登录的账号列为僵尸账号muse.ai自动注册机+刷词元工具下载地"
     },
     {
       "id": "e1347b98b424",
@@ -1190,20 +1190,6 @@
       "summary": "Sharing a few practical lessons after deploying lightweight Go services on several 256 MB RAM free/low-end containers recently: * Set GOMEML",
       "title_zh": "在严格的 256 MB RAM 容器上可靠运行 Go 服务的技巧（OOM 和 DNS 陷阱）",
       "summary_zh": "分享最近在几个 256 MB RAM 免费/低端容器上部署轻量级 Go 服务后的一些实践经验： * 设置 GOMEML"
-    },
-    {
-      "id": "007bb2d2009b",
-      "title": "camelRun by camelAI",
-      "url": "https://www.producthunt.com/products/camelai",
-      "source": "Product Hunt",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797051272,
-      "fetched_at": 1796893639,
-      "summary": "Spin up reliable AI agents fast. Any model. $0 when idle.",
-      "title_zh": "camelRun by camelAI：快速启动可靠的人工智能代理。任何型号。闲置时 0 美元。",
-      "summary_zh": "快速启动可靠的人工智能代理。任何型号。闲置时 0 美元。"
     }
   ],
   "held": [
