@@ -1,8 +1,59 @@
 {
-  "version": 256,
-  "updatedAt": "2026-12-20T05:57:03+08:00",
-  "fingerprint": "ab50ed08515be5abad4aefb88a2ee48542c566e4d993f419176633b9e3bbf5d4",
+  "version": 257,
+  "updatedAt": "2026-12-20T07:23:53+08:00",
+  "fingerprint": "ec181a4db6c681dee66f79c64faca6bea4a71d5938980c4fafe663c3227000d6",
   "items": [
+    {
+      "id": "dd8fd151cf6b",
+      "title": "约合6.67折，bero果然是至少续费8折+充赠20％叠加",
+      "url": "https://www.nodeseek.com/post-1142244-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797721410,
+      "fetched_at": 1797722597,
+      "summary": "性价比爆棚",
+      "summary_zh": "性价比爆棚"
+    },
+    {
+      "id": "c3943926dc7d",
+      "title": "Bero 今日开门活动 幸运转盘+充值多送20%",
+      "url": "https://www.nodeseek.com/post-1142243-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797721408,
+      "fetched_at": 1797722597,
+      "summary": ""
+    },
+    {
+      "id": "c628d2ac7949",
+      "title": "bero今日开门，充赠20％+转盘抽奖",
+      "url": "https://www.nodeseek.com/post-1142242-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797721311,
+      "fetched_at": 1797722597,
+      "summary": "不是特价机，充赠提前了",
+      "summary_zh": "不是特价机，充赠提前了"
+    },
+    {
+      "id": "0b6d07336d16",
+      "title": "Show HN: A free tool that explains medical bills in plain English",
+      "url": "https://patient-companion-nu.vercel.app/",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797720026,
+      "fetched_at": 1797722597,
+      "summary": "",
+      "title_zh": "Show HN：一个免费工具，用简单的英语解释医疗费用"
+    },
     {
       "id": "79843b0db8c2",
       "title": "MLGB的，Claude连免费号都封，服了，没事不要乱点Claude弹窗",
@@ -321,19 +372,6 @@
       "summary_zh": "收到邮件，不用重新认证"
     },
     {
-      "id": "1db22d6c4d3c",
-      "title": "有什么能看4k视频的，最好免费或者月20元内的",
-      "url": "https://www.nodeseek.com/post-1141584-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797683838,
-      "fetched_at": 1797683919,
-      "summary": "DMIT每月1T流量根本用不完，最多也就用300G，用着优化网络看720的视频，太浪费了，有什么推荐的app，最好片源丰富的，奈飞片源不行。",
-      "summary_zh": "DMIT每月1T流量根本用不完，最多也就用300G，用着优化网络看720的视频，太浪费了，有什么推荐的app，最好片源丰富的，奈飞片源不行。"
-    },
-    {
       "id": "b3ff97b0a9da",
       "title": "Show HN: Formhint, free address autocomplete and checks for checkout forms",
       "url": "https://github.com/formhint",
@@ -359,19 +397,6 @@
       "summary": "Best And Realistic AI Image And Video Generators of 2026. No Signup, free lists. https://huggingface.co/nsfw-ai-generator. https://huggingfa",
       "title_zh": "andrianapoplavskaya923-arch/ai-video-training：2026 年最佳、最真实的人工智能图像和视频生成器。无需注册，免费列表。 https://huggingface.co/nsfw-ai-genera",
       "summary_zh": "2026 年最佳、最真实的人工智能图像和视频生成器。无需注册，免费列表。 https://huggingface.co/nsfw-ai-generator。 https://huggingfa"
-    },
-    {
-      "id": "a19edac4252e",
-      "title": "gpt 赠送的 api 积分额度 有什么用?",
-      "url": "https://www.nodeseek.com/post-1141397-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797677341,
-      "fetched_at": 1797677470,
-      "summary": "gpt赠送的api积分额度能用到cpa或者sub2api上用在codex里吗?",
-      "summary_zh": "gpt赠送的api积分额度能用到cpa或者sub2api上用在codex里吗?"
     },
     {
       "id": "82d1ecb66a24",
@@ -440,19 +465,6 @@
       "summary": "Hello everyone, I am from Vietnam and I am currently working on a personal Vietnamese localization project for an older mobile MMORPG called",
       "title_zh": "为个人游戏本地化项目寻找免费赞助的 Linux VPS",
       "summary_zh": "大家好，我来自越南，目前正在为一款名为 MMORPG 的旧手机进行个人越南本地化项目"
-    },
-    {
-      "id": "d247d5d95c3c",
-      "title": "关于skydive的详细使用费用",
-      "url": "https://www.nodeseek.com/post-1140896-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "2027-01-03",
-      "ts": 1797663367,
-      "fetched_at": 1797663475,
-      "summary": "-目前BusinessStandard和GPTplus用户用完每周免费的一小时后，即使Codex额度剩余100%，也无法继续使用Skydive。(每周免费试用1小时活动截止1月3号)-Pro用户没有额外赠送的独立免费时长，从使用Skydive的第一秒开始，就会消耗订阅的共享额度。",
-      "summary_zh": "-目前BusinessStandard和GPTplus用户用完每周免费的一小时后，即使Codex额度剩余100%，也无法继续使用Skydive。(每周免费试用1小时活动截止1月3号)-Pro用户没有额外赠送的独立免费时长，从使用Skydive的第一秒开始，就会消耗订阅的共享额度。"
     },
     {
       "id": "4407bf561205",
@@ -1024,19 +1036,6 @@
       "title_zh": "显示 HN：免费时区 API（无密钥、CORS、DST 下次更改）"
     },
     {
-      "id": "42bca9657a51",
-      "title": "Ultron AI Free API GROQ",
-      "url": "https://ultronaifla.netlify.app",
-      "source": "Hacker News",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797515446,
-      "fetched_at": 1797517514,
-      "summary": "",
-      "title_zh": "Ultron AI 免费 API GROQ"
-    },
-    {
       "id": "1c287b8907df",
       "title": "RitOnchain/awesome-free-private-ai：The 54 GB Qwen 3.8 27B AI now fits in 6 GB. Run it free on your laptop and chat with ",
       "url": "https://github.com/RitOnchain/awesome-free-private-ai",
@@ -1175,20 +1174,6 @@
       "summary": "Hi everyone, I'm trying to sign up for Oracle Cloud Free Tier, but the account creation process keeps failing with an ABC error. I'm based i",
       "title_zh": "**标题：Oracle 云免费套餐注册 – 近期体验和 ABC 错误**",
       "summary_zh": "大家好，我正在尝试注册 Oracle Cloud 免费套餐，但帐户创建过程不断失败，并出现 ABC 错误。我立足于我"
-    },
-    {
-      "id": "1e63b718e21e",
-      "title": "Cheap or free HTTP/Socks proxy with US IP",
-      "url": "https://lowendtalk.com/discussion/224964/cheap-or-free-http-socks-proxy-with-us-ip",
-      "source": "LowEndTalk",
-      "category": "服务器与容器",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797116359,
-      "fetched_at": 1797119829,
-      "summary": "I need a cheap or free US proxy for streaming. It just needs to be a US IP (I use a VPS for it which is really low end) but I really want to",
-      "title_zh": "具有美国 IP 的廉价或免费 HTTP/Socks 代理",
-      "summary_zh": "我需要一个便宜或免费的美国流媒体代理。它只需要是一个美国 IP（我使用的是 VPS，这确实是低端的），但我真的很想要"
     }
   ],
   "held": [
