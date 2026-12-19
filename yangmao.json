@@ -1,7 +1,7 @@
 {
-  "version": 237,
-  "updatedAt": "2026-12-19T17:04:10+08:00",
-  "fingerprint": "8422db6ece112ef7bd9d8617efd3651cbe9a4f88f211d5a3e545835a32236f0b",
+  "version": 238,
+  "updatedAt": "2026-12-19T17:41:59+08:00",
+  "fingerprint": "77fed9e4c0c61ec26ed91aaf2ccf406a6f2ca4731c76f2214be342f2745fce44",
   "items": [
     {
       "id": "cd0183f2aa57",
@@ -11,11 +11,64 @@
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1797670723,
+      "ts": 1797673227,
       "fetched_at": 1797582542,
       "summary": "Stop free trial abuse without asking users for a card",
       "title_zh": "Heedeo：停止免费试用而不向用户索要卡的滥用",
       "summary_zh": "停止免费试用而不向用户索要卡的滥用"
+    },
+    {
+      "id": "c0925d0f6c09",
+      "title": "免费申请edu邮箱",
+      "url": "https://www.nodeseek.com/post-1141245-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797672894,
+      "fetched_at": 1797673266,
+      "summary": ""
+    },
+    {
+      "id": "c940033bb21f",
+      "title": "Free Datasets for Social Science and Economics Research",
+      "url": "https://github.com/toddrjones/datasets",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797672510,
+      "fetched_at": 1797673266,
+      "summary": "",
+      "title_zh": "用于社会科学和经济学研究的免费数据集"
+    },
+    {
+      "id": "e95f05be1a30",
+      "title": "Show HN: Share E2E encrypted files, free and open",
+      "url": "https://github.com/abusedmedia/fff-shar-e2e",
+      "source": "Hacker News",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797672095,
+      "fetched_at": 1797673266,
+      "summary": "Browser-encrypted file and text sharing on Cloudflare. It's also API based and Agent ready. Share credentials and secrets e2e encrypted.",
+      "summary_zh": "Cloudflare 上的浏览​​器加密文件和文本共享。它还基于 API 并支持代理。共享加密的凭证和秘密。",
+      "title_zh": "Show HN：分享端到端加密文件，免费开放"
+    },
+    {
+      "id": "03d8d30baf8a",
+      "title": "A free mirror that keeps your archive alive through a host blackout",
+      "url": "https://dev.to/slime_scout/a-free-mirror-that-keeps-your-archive-alive-through-a-host-blackout-346k",
+      "source": "Dev.to",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797671848,
+      "fetched_at": 1797673266,
+      "summary": "Made by SLIME. We are offering one archive a free trial: a copy of one public-domain silent short with a written audio description, kept run",
+      "summary_zh": "由史莱姆制作。我们为一份档案提供免费试用：一份带有书面音频描述的公共领域无声短片的副本，并持续运行",
+      "title_zh": "一个免费的镜像，让您的档案在主机停电时保持活力"
     },
     {
       "id": "a40f3c57385b",
@@ -595,19 +648,6 @@
       "title_zh": "韩国宠物食品标签规则2028年发生变化：饲料管理法附件表15 2 · 14项标签项目 · 674项标准成分 · 免费Che"
     },
     {
-      "id": "31fe2c70fa9f",
-      "title": "【TQ】VIP Cloud 12月新免费三网精品机 1H2G：带宽升到 30Mbps",
-      "url": "https://www.nodeseek.com/post-1139277-1",
-      "source": "NodeSeek",
-      "category": "服务器与容器",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797590682,
-      "fetched_at": 1797591008,
-      "summary": "官网首页：https://www.vipserver.cloud/免费机产品直达：https://www.vipserver.cloud/cart/goods.htm?id=77续期规则公告：https://www.vipserver.cloud/plugin/21/news_d",
-      "summary_zh": "官网首页："
-    },
-    {
       "id": "f8f32a05c71c",
       "title": "Mistral 5 مجانًا: كيفية استخدام Nano و Flash بدون أي تكلفة",
       "url": "https://dev.to/yusuf_khalidd/mistral-5-mjnan-kyfy-stkhdm-nano-w-flash-bdwn-y-tklf-ej5",
@@ -688,20 +728,6 @@
       "summary": "6 free browser tools for hidden text and red flags I built 6 small tools that run in the browser. No upload. No account. 1. Ghostread Scan r",
       "summary_zh": "6 个用于隐藏文本和危险信号的免费浏览器工具 我构建了 6 个在浏览器中运行的小工具。没有上传。没有帐户。 1. 鬼读扫描",
       "title_zh": "6 个用于隐藏文本和危险信号的免费浏览器工具"
-    },
-    {
-      "id": "f20d640e7cc0",
-      "title": "K-Beauty Export Label Compliance: EU 81 Fragrance Allergens & US FDA Color/UV Rules in One Free Checklist",
-      "url": "https://dev.to/ongyeollab/k-beauty-export-label-compliance-eu-81-fragrance-allergens-us-fda-coloruv-rules-in-one-free-4p87",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797584855,
-      "fetched_at": 1797585594,
-      "summary": "Disclosure: I build Ongyeol Lab, the free checklist and label-check tool linked in this post. When a Korean cosmetics brand prepares a US or",
-      "summary_zh": "披露：我构建了 Ongyeol Lab，这是本文中链接的免费清单和标签检查工具。当韩国化妆品品牌准备美国或",
-      "title_zh": "K-Beauty 出口标签合规性：欧盟 81 种香水过敏原和美国 FDA 颜色/紫外线规则合一免费清单"
     },
     {
       "id": "753143f3ff60",
@@ -970,19 +996,6 @@
       "summary_zh": "54 GB Qwen 3.8 27B AI 现在可容纳 6 GB。在您的笔记本电脑上免费运行它，并通过手机与它聊天。私人、离线、分步指南"
     },
     {
-      "id": "870bea9a3f07",
-      "title": "AI free tier will be abused. Here's what we did about it",
-      "url": "https://trytex.ai/blog/free-credit-is-cash",
-      "source": "Hacker News",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797476786,
-      "fetched_at": 1797478811,
-      "summary": "",
-      "title_zh": "AI免费套餐将被滥用。这是我们对此所做的"
-    },
-    {
       "id": "19cabb02484b",
       "title": "Tabbit",
       "url": "https://www.producthunt.com/products/tabbit-3",
@@ -995,19 +1008,6 @@
       "summary": "Free AI autocomplete for every app on your Mac",
       "title_zh": "Tabbit：适用于 Mac 上每个应用程序的免费 AI 自动完成功能",
       "summary_zh": "适用于 Mac 上每个应用程序的免费 AI 自动完成功能"
-    },
-    {
-      "id": "c7af80957892",
-      "title": "Sucree – A free platform for actionable help, not just advice",
-      "url": "https://sucree.app/",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797451984,
-      "fetched_at": 1797453063,
-      "summary": "",
-      "title_zh": "Sucree – 一个免费平台，提供可操作的帮助，而不仅仅是建议"
     },
     {
       "id": "d369ed0b1b07",
