@@ -1,8 +1,34 @@
 {
-  "version": 224,
-  "updatedAt": "2026-12-19T07:49:35+08:00",
-  "fingerprint": "8098e0428b0c1553b1802ed857bfbcd1dc76c398ae94e1b677d016125bb27210",
+  "version": 225,
+  "updatedAt": "2026-12-19T08:19:49+08:00",
+  "fingerprint": "0d5b32476571e06526fc0e786b57b4ea4f5bcadf63828b40c673d389911f3e22",
   "items": [
+    {
+      "id": "e1e9ceb21f6c",
+      "title": "发现一个新网站 【每邀 1 位好友注册送 3.10亿 Tokens （好友同享 2.10亿）白嫖一下deepseek的api吧】",
+      "url": "https://www.nodeseek.com/post-1140255-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797639037,
+      "fetched_at": 1797639542,
+      "summary": "https://dshapi.icu/register?aff=LGPKWRKB65SX",
+      "summary_zh": "（图片内容，点原帖查看）"
+    },
+    {
+      "id": "93cbde90f5e6",
+      "title": "龟壳小鸡延迟，求大佬解惑",
+      "url": "https://www.nodeseek.com/post-1140253-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797638871,
+      "fetched_at": 1797639542,
+      "summary": "圣何塞同一账号下的两台amd免费小鸡一台（152.67.xx.xx)延迟~170ms,另一台(138.2.xx.xx)~340ms为什么会相差几乎一倍？",
+      "summary_zh": "圣何塞同一账号下的两台amd免费小鸡一台（152.67.xx.xx)延迟~170ms,另一台(138.2.xx.xx)~340ms为什么会相差几乎一倍？"
+    },
     {
       "id": "cd0183f2aa57",
       "title": "Heedeo",
@@ -11,11 +37,24 @@
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1797636498,
+      "ts": 1797638528,
       "fetched_at": 1797582542,
       "summary": "Stop free trial abuse without asking users for a card",
       "title_zh": "Heedeo：停止免费试用而不向用户索要卡的滥用",
       "summary_zh": "停止免费试用而不向用户索要卡的滥用"
+    },
+    {
+      "id": "0287731b35e0",
+      "title": "Windows也支持skydive了",
+      "url": "https://www.nodeseek.com/post-1140248-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797638310,
+      "fetched_at": 1797639542,
+      "summary": "plus、businessstandard用户每周免费60分钟，直到1.3",
+      "summary_zh": "plus、businessstandard用户每周免费60分钟，直到1.3"
     },
     {
       "id": "ce7dc453b48d",
@@ -609,32 +648,6 @@
       "summary_zh": "9929+cmin2联通移动快乐机，永久免费月流量300+20g要vip2接受"
     },
     {
-      "id": "ba547b91651f",
-      "title": "GPT TEAM席位，19-13开的，15r一个席位",
-      "url": "https://www.nodeseek.com/post-1138326-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797570255,
-      "fetched_at": 1797570258,
-      "summary": "0刀team,需要的私我，",
-      "summary_zh": "0刀team,需要的私我，"
-    },
-    {
-      "id": "96cc7f6dfec9",
-      "title": "(抽奖)Shlii家的HK动态家宽 13.30开奖",
-      "url": "https://www.nodeseek.com/post-1138311-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797569644,
-      "fetched_at": 1797570258,
-      "summary": "需要你注册账号，push给你，我包push费用各位大哥送点免费的鸡腿吧，谢谢开奖链接明天中午抽一个多伦多的牛马云2c2g的，12点左右吧ns邮箱的直接转让",
-      "summary_zh": "需要你注册账号，push给你，我包push费用各位大哥送点免费的鸡腿吧，谢谢开奖链接明天中午抽一个多伦多的牛马云2c2g的，12点左右吧ns邮箱的直接转让"
-    },
-    {
       "id": "4b99d7849b14",
       "title": "corysimmons/pbr：667 free PBR materials. Preview and edit in 3D, export for Unreal Engine or Blender, query the JSON API,",
       "url": "https://github.com/corysimmons/pbr",
@@ -701,19 +714,6 @@
       "fetched_at": 1797564239,
       "summary": "先交代下背景：日常写代码、写文档一直用 86 五笔，但离开高频字还是会遇到“提笔忘码”的瞬间。网上查码网站要么广告满屏、86/98 混着写，要么只扔给你四个字母——知道打 `TGKH`，但过两天遇到「衙」还是想不起中间那个「五」和「口」怎么切分。 于是自己用原生 SwiftUI",
       "summary_zh": "先交代下背景：日常写代码、写文档一直用 86 五笔，但离开高频字还是会遇到“提笔忘码”的瞬间。网上查码网站要么广告满屏、86/98 混着写，要么只扔给你四个字母——知道打 `TGKH`，但过两天遇到「衙」还是想不起中间那个「五」和「口」怎么切分。 于是自己用原生 SwiftUI"
-    },
-    {
-      "id": "cb16141b84e0",
-      "title": "谷歌大善人又送免费一年学生pro",
-      "url": "https://www.nodeseek.com/post-1138000-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797561380,
-      "fetched_at": 1797561507,
-      "summary": "你的Gemini学生计划可能已经结束了，但我们再为你提供一年的支持。领取12个月的GoogleAIPro免费使用权，解锁4倍Gemini使用权限、GeminiOmni以及5TB云存储空间，助你大幅提升工作效率。看看你的邮件里有没有，点击就直接又是pro了太好了又多了一个学生pro",
-      "summary_zh": "你的Gemini学生计划可能已经结束了，但我们再为你提供一年的支持。领取12个月的GoogleAIPro免费使用权，解锁4倍Gemini使用权限、GeminiOmni以及5TB云存储空间，助你大幅提升工作效率。看看你的邮件里有没有，点击就直接又是pro了太好了又多了一个学生pro"
     },
     {
       "id": "517934a49bf9",
