@@ -1,8 +1,22 @@
 {
-  "version": 241,
-  "updatedAt": "2026-12-19T19:24:51+08:00",
-  "fingerprint": "4868b004b7f98506b3ef762c6eb630e7c4219e6458d0a2ae91df4a42242b87f5",
+  "version": 242,
+  "updatedAt": "2026-12-19T19:57:52+08:00",
+  "fingerprint": "e12b862795af336fdeb567de87c3125a24c073ed02af28c2f7ddb4a5310ac834",
   "items": [
+    {
+      "id": "cd0183f2aa57",
+      "title": "Heedeo",
+      "url": "https://www.producthunt.com/products/heedeo",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797681257,
+      "fetched_at": 1797582542,
+      "summary": "Stop free trial abuse without asking users for a card",
+      "title_zh": "Heedeo：停止免费试用而不向用户索要卡的滥用",
+      "summary_zh": "停止免费试用而不向用户索要卡的滥用"
+    },
     {
       "id": "b3ff97b0a9da",
       "title": "Show HN: Formhint, free address autocomplete and checks for checkout forms",
@@ -41,20 +55,6 @@
       "fetched_at": 1797677470,
       "summary": "业余时间用 Rust + 原生系统壳（macOS AppKit / Windows Win32 + WebView2）写的开源启动器 Lumen（MIT，完全免费无订阅）正式发了 v0.13.0（build 85），顺手做了一支 60 秒中英双语宣传片串了一遍核心用法： - B",
       "summary_zh": "业余时间用 Rust + 原生系统壳（macOS AppKit / Windows Win32 + WebView2）写的开源启动器 Lumen（MIT，完全免费无订阅）正式发了 v0.13.0（build 85），顺手做了一支 60 秒中英双语宣传片串了一遍核心用法： - B"
-    },
-    {
-      "id": "cd0183f2aa57",
-      "title": "Heedeo",
-      "url": "https://www.producthunt.com/products/heedeo",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797676032,
-      "fetched_at": 1797582542,
-      "summary": "Stop free trial abuse without asking users for a card",
-      "title_zh": "Heedeo：停止免费试用而不向用户索要卡的滥用",
-      "summary_zh": "停止免费试用而不向用户索要卡的滥用"
     },
     {
       "id": "aacbc9dc326b",
