@@ -1,8 +1,21 @@
 {
-  "version": 247,
-  "updatedAt": "2026-12-19T23:06:35+08:00",
-  "fingerprint": "a1f275d133521e30ee38e8c8cecb9f079f9d55181a28047f385934105643fc08",
+  "version": 248,
+  "updatedAt": "2026-12-19T23:38:52+08:00",
+  "fingerprint": "a984aaf79f80e67b93664f01d098c532a9c06b82efd940d8de0b68f52f19354b",
   "items": [
+    {
+      "id": "97bd619afac2",
+      "title": "Needtoken 无审模型上线",
+      "url": "https://www.nodeseek.com/post-1141935-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797694369,
+      "fetched_at": 1797694689,
+      "summary": "https://needtoken.shop免费1美金测试额度找下游",
+      "summary_zh": "（图片内容，点原帖查看）"
+    },
     {
       "id": "59a07d9c0d19",
       "title": "[自荐] 回声 EchoVoice：本地识别的 macOS 听写替代品，送 10 个永久激活码",
@@ -441,19 +454,6 @@
       "summary_zh": "添加 SiteDetour URL 重定向服务"
     },
     {
-      "id": "e1e9ceb21f6c",
-      "title": "发现一个新网站 【每邀 1 位好友注册送 3.10亿 Tokens （好友同享 2.10亿）白嫖一下deepseek的api吧】",
-      "url": "https://www.nodeseek.com/post-1140255-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797639037,
-      "fetched_at": 1797639542,
-      "summary": "https://dshapi.icu/register?aff=LGPKWRKB65SX",
-      "summary_zh": "（图片内容，点原帖查看）"
-    },
-    {
       "id": "74c5302b08f1",
       "title": "A 200 OK in your browser doesn't mean AI crawlers see the same page: notes from 130 homepage scans",
       "url": "https://dev.to/citeium/a-200-ok-in-your-browser-doesnt-mean-ai-crawlers-see-the-same-page-notes-from-130-homepage-scans-1chm",
@@ -525,7 +525,7 @@
     },
     {
       "id": "826d2bf9298b",
-      "title": "nekt0/free-trading-apis：OpenTape — Free trading APIs for spot prices, order books, funding rates and on-chain data. Expl",
+      "title": "nekt0/free-trading-apis：OpenTape — 42 free trading API endpoints from 12 providers. Check BTC, ETH, SOL and XRP price ra",
       "url": "https://github.com/nekt0/free-trading-apis",
       "source": "GitHub",
       "category": "其他免费",
@@ -533,7 +533,7 @@
       "expiry": "",
       "ts": 1797612856,
       "fetched_at": 1797631398,
-      "summary": "OpenTape — Free trading APIs for spot prices, order books, funding rates and on-chain data. Explore 42 public endpoints in your browser or t",
+      "summary": "OpenTape — 42 free trading API endpoints from 12 providers. Check BTC, ETH, SOL and XRP price ranges, backtest six spot strategies and expor",
       "title_zh": "nekt0/free-trading-apis：OpenTape — 用于现货价格、订单簿、资金费率和链上数据的免费交易 API。在浏览器中探索 42 个公共端点或",
       "summary_zh": "OpenTape — 用于现货价格、订单簿、资金费率和链上数据的免费交易 API。在浏览器中探索 42 个公共端点或"
     },
