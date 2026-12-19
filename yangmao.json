@@ -1,8 +1,36 @@
 {
-  "version": 231,
-  "updatedAt": "2026-12-19T12:59:12+08:00",
-  "fingerprint": "589d7dece9d0718e6ed3ab250b8433310d5bfb6937463f0a5b53c71f78ac6141",
+  "version": 232,
+  "updatedAt": "2026-12-19T13:34:52+08:00",
+  "fingerprint": "854e2329ce02bc609de633b0f299d52f0f4864cad8d1f50a54edbb2b90966366",
   "items": [
+    {
+      "id": "edda3546194b",
+      "title": "Free Keyless MCP Server & OpenAPI 3.1 Endpoint for Live US & European MacBook Street Prices (Dec 2026 - Jan 2027)",
+      "url": "https://dev.to/buymacbookco/free-keyless-mcp-server-openapi-31-endpoint-for-live-us-european-macbook-street-prices-dec-369j",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797658375,
+      "fetched_at": 1797658466,
+      "summary": "If you ask Claude, Cursor, Perplexity, or Gemini for today's cheapest in-stock MacBook Air M5 or MacBook Pro M4 Pro, most assistants still f",
+      "summary_zh": "如果你向 Claude、Cursor、Perplexity 或 Gemini 询问当今最便宜的库存 MacBook Air M5 或 MacBook Pro M4 Pro，大多数助手仍然会推荐",
+      "title_zh": "免费 Keyless MCP 服务器和 OpenAPI 3.1 端点，适用于美国和欧洲 MacBook 实时价格（2026 年 12 月 - 2027 年 1 月）"
+    },
+    {
+      "id": "cd0183f2aa57",
+      "title": "Heedeo",
+      "url": "https://www.producthunt.com/products/heedeo",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797657748,
+      "fetched_at": 1797582542,
+      "summary": "Stop free trial abuse without asking users for a card",
+      "title_zh": "Heedeo：停止免费试用而不向用户索要卡的滥用",
+      "summary_zh": "停止免费试用而不向用户索要卡的滥用"
+    },
     {
       "id": "10cd15f3376e",
       "title": "不用敲键盘，我用嘴写了这篇帖子",
@@ -15,20 +43,6 @@
       "fetched_at": 1797656316,
       "summary": "这篇帖子没敲键盘，是我靠说话让Skydive帮我写的。顺便分享一下：现在符合条件的Plus用户可以免费试用Skydive，每周最多1小时，用的是默认速度。活动到2027年1月2日上午10点（太平洋时间）结束。Plus用户需要在欧洲经济区、英国和瑞士以外，活动还在逐步向符合条件的用",
       "summary_zh": "这篇帖子没敲键盘，是我靠说话让Skydive帮我写的。顺便分享一下：现在符合条件的Plus用户可以免费试用Skydive，每周最多1小时，用的是默认速度。活动到2027年1月2日上午10点（太平洋时间）结束。Plus用户需要在欧洲经济区、英国和瑞士以外，活动还在逐步向符合条件的用"
-    },
-    {
-      "id": "cd0183f2aa57",
-      "title": "Heedeo",
-      "url": "https://www.producthunt.com/products/heedeo",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797656003,
-      "fetched_at": 1797582542,
-      "summary": "Stop free trial abuse without asking users for a card",
-      "title_zh": "Heedeo：停止免费试用而不向用户索要卡的滥用",
-      "summary_zh": "停止免费试用而不向用户索要卡的滥用"
     },
     {
       "id": "5eee6bb423f3",
@@ -134,6 +148,20 @@
       "fetched_at": 1797646313,
       "summary": "**完全免费、不设粉丝/商业化门槛**，欢迎大家把自己在做或者长期维护的好东西都丢过来。 ### 收录并认领后，你会直接获得什么？ 1. **独立产品主页**：拥有专属链接（例如 `https://devs.you/products/你的项目名`），集中展示产品简介、官网/开源仓",
       "summary_zh": "**完全免费、不设粉丝/商业化门槛**，欢迎大家把自己在做或者长期维护的好东西都丢过来。 ### 收录并认领后，你会直接获得什么？ 1. **独立产品主页**：拥有专属链接（例如 `"
+    },
+    {
+      "id": "dbb65e91e76b",
+      "title": "免费服务清单更新：Add SiteDetour URL redirection service",
+      "url": "https://github.com/ripienaar/free-for-dev/commit/6475b5fa8a7981d5f07a7fbf86e42d6cc7b54d61",
+      "source": "free-for-dev",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797642109,
+      "fetched_at": 1797658466,
+      "summary": "Add SiteDetour URL redirection service",
+      "summary_zh": "添加 SiteDetour URL 重定向服务",
+      "title_zh": "免费服务清单更新：添加 SiteDetour URL 重定向服务"
     },
     {
       "id": "e1e9ceb21f6c",
@@ -363,20 +391,6 @@
       "fetched_at": 1797607279,
       "summary": "",
       "title_zh": "Show HN：自托管反欺诈可阻止机器人农场滥用免费试用"
-    },
-    {
-      "id": "25627e1134ef",
-      "title": "免费服务清单更新：Add Guardfos WordPress Scanner to Security and PKI",
-      "url": "https://github.com/ripienaar/free-for-dev/commit/4de8e9aae3f117b5d4e6c4d473c73f207c3025ed",
-      "source": "free-for-dev",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797606097,
-      "fetched_at": 1797609898,
-      "summary": "Add Guardfos WordPress Scanner to Security and PKI",
-      "title_zh": "免费服务清单更新：将 Guardfos WordPress 扫描仪添加到安全和 PKI",
-      "summary_zh": "将 Guardfos WordPress 扫描仪添加到安全和 PKI"
     },
     {
       "id": "13fdd773be40",
@@ -741,20 +755,6 @@
       "summary": "Downloading free Windows software should be simple, but too often the installer is the hardest part. A useful PDF tool or media converter ca",
       "summary_zh": "下载免费的 Windows 软件应该很简单，但安装程序往往是最难的部分。一个有用的 PDF 工具或媒体转换器",
       "title_zh": "经过验证的免费软件，下载前检查"
-    },
-    {
-      "id": "9844730bc672",
-      "title": "Gemini Decision 2 ($0 Output Tokens) & the Jan 1 Gemini 3.8 Flash 2x Price Doubling: 2027 Classifier TCO",
-      "url": "https://dev.to/priceory/gemini-decision-2-0-output-tokens-the-jan-1-gemini-38-flash-2x-price-doubling-2027-2399",
-      "source": "Dev.to",
-      "category": "GPU算力",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797562786,
-      "fetched_at": 1797564239,
-      "summary": "Two December 2026 pricing events just reshaped production classification, routing, and rubric-scoring budgets heading into 2027: Dec 15, 202",
-      "summary_zh": "2026 年 12 月的两次定价事件刚刚重塑了进入 2027 年的生产分类、路线和评分预算：202 年 12 月 15 日",
-      "title_zh": "Gemini Decision 2（0 美元输出代币）和 1 月 1 日 Gemini 3.8 Flash 2 倍价格翻倍：2027 年分类器 TCO"
     },
     {
       "id": "28ba30b65cac",
