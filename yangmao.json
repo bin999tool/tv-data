@@ -1,8 +1,60 @@
 {
-  "version": 250,
-  "updatedAt": "2026-12-20T00:55:38+08:00",
-  "fingerprint": "91668acce931b7089692265d94e6ce2fddfa6882ad1e4535bb0b28b1cdb6abd4",
+  "version": 251,
+  "updatedAt": "2026-12-20T01:23:28+08:00",
+  "fingerprint": "6d3b990cb13942f24d1d998103799adeb7c6d258d3d024a9c4b653ce7e2503d7",
   "items": [
+    {
+      "id": "73479aa6be2d",
+      "title": "一些BIN 查询工具和免费API整理 留档",
+      "url": "https://www.nodeseek.com/post-1142104-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797700762,
+      "fetched_at": 1797700955,
+      "summary": ""
+    },
+    {
+      "id": "cd0183f2aa57",
+      "title": "Heedeo",
+      "url": "https://www.producthunt.com/products/heedeo",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797700412,
+      "fetched_at": 1797582542,
+      "summary": "Stop free trial abuse without asking users for a card",
+      "title_zh": "Heedeo：停止免费试用而不向用户索要卡的滥用",
+      "summary_zh": "停止免费试用而不向用户索要卡的滥用"
+    },
+    {
+      "id": "c9309dc441b6",
+      "title": "Root 你自己的电视：免费应用、tvOS 风格主页、无广告 留档",
+      "url": "https://www.nodeseek.com/post-1142091-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797699997,
+      "fetched_at": 1797700955,
+      "summary": "通过Root获取LG智能电视的完整控制权。目前webOS电视可以通过漏洞获取Root权限，无需付费或LG账号，部分机型约十分钟即可完成。固件更新可能修补漏洞，操作前请检查版本。检查电视版本设置→支持→电视信息，记录webOS主版本。设置→支持→软件更新，记录固件Build版本。打",
+      "summary_zh": "通过Root获取LG智能电视的完整控制权。目前webOS电视可以通过漏洞获取Root权限，无需付费或LG账号，部分机型约十分钟即可完成。固件更新可能修补漏洞，操作前请检查版本。检查电视版本设置→支持→电视信息，记录webOS主版本。设置→支持→软件更新，记录固件Build版本。打"
+    },
+    {
+      "id": "67c18f84cf6e",
+      "title": "Cursor送的免费云电脑有啥特别之处",
+      "url": "https://www.nodeseek.com/post-1142090-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797699926,
+      "fetched_at": 1797700955,
+      "summary": "除了给agent用以外，还有什么功能是muse、grokbot做不了的",
+      "summary_zh": "除了给agent用以外，还有什么功能是muse、grokbot做不了的"
+    },
     {
       "id": "96a567dcb49b",
       "title": "Dev News Digest: 19 Dec 2026, 18:00",
@@ -29,20 +81,6 @@
       "fetched_at": 1797699282,
       "summary": "proxy-scraper-checker：开源代理抓取与检测工具，不限住宅IP。proxy-list：免费公开HTTP/SOCKS代理IP列表，出口类型不固定。residential-proxyTopic：GitHub住宅代理相关项目合集，并非全部提供家庭宽带IP。reside",
       "summary_zh": "proxy-scraper-checker：开源代理抓取与检测工具，不限住宅IP。proxy-list：免费公开HTTP/SOCKS代理IP列表，出口类型不固定。residential-proxyTopic：GitHub住宅代理相关项目合集，并非全部提供家庭宽带IP。reside"
-    },
-    {
-      "id": "cd0183f2aa57",
-      "title": "Heedeo",
-      "url": "https://www.producthunt.com/products/heedeo",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797697229,
-      "fetched_at": 1797582542,
-      "summary": "Stop free trial abuse without asking users for a card",
-      "title_zh": "Heedeo：停止免费试用而不向用户索要卡的滥用",
-      "summary_zh": "停止免费试用而不向用户索要卡的滥用"
     },
     {
       "id": "843d4ec18712",
@@ -72,6 +110,20 @@
       "title_zh": "在没有 INTERNET 许可的情况下为 Android 构建动态岛"
     },
     {
+      "id": "86dcacb9530a",
+      "title": "免费服务清单更新：fix yugabyte url",
+      "url": "https://github.com/ripienaar/free-for-dev/commit/ae78c38bc665cb39d94b42591dc4a5465181438f",
+      "source": "free-for-dev",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797694961,
+      "fetched_at": 1797700955,
+      "summary": "fix yugabyte url important: i only got 1c8g even though the docs reports 2c16g; storage unchanged",
+      "summary_zh": "修复 yugabyte url 重要：即使文档报告 2c16g，我也只得到 1c8g；存储不变",
+      "title_zh": "免费服务清单更新：修复 yugabyte url 重要：即使文档报告 2c16g，我也只得到 1c"
+    },
+    {
       "id": "97bd619afac2",
       "title": "Needtoken 无审模型上线",
       "url": "https://www.nodeseek.com/post-1141935-1",
@@ -83,6 +135,20 @@
       "fetched_at": 1797694689,
       "summary": "https://needtoken.shop免费1美金测试额度找下游",
       "summary_zh": "（图片内容，点原帖查看）"
+    },
+    {
+      "id": "029f501fe8ca",
+      "title": "免费服务清单更新：updated a few providers",
+      "url": "https://github.com/ripienaar/free-for-dev/commit/fbe9b6e32ecf8cc199ecf0afb50e36c4a0bce998",
+      "source": "free-for-dev",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797693393,
+      "fetched_at": 1797700955,
+      "summary": "updated a few providers note on yugabytedb: they recently deprecated legacy 2c4g10g sandbox cluster",
+      "summary_zh": "更新了 yugabytedb 上的一些提供商注释：他们最近弃用了旧版 2c4g10g 沙箱集群",
+      "title_zh": "免费服务清单更新：更新了 yugabytedb 上的一些提供商注释：他们最近弃用了旧版 2c4g1"
     },
     {
       "id": "59a07d9c0d19",
@@ -375,32 +441,6 @@
       "summary_zh": "这篇帖子没敲键盘，是我靠说话让Skydive帮我写的。顺便分享一下：现在符合条件的Plus用户可以免费试用Skydive，每周最多1小时，用的是默认速度。活动到2027年1月2日上午10点（太平洋时间）结束。Plus用户需要在欧洲经济区、英国和瑞士以外，活动还在逐步向符合条件的用"
     },
     {
-      "id": "5eee6bb423f3",
-      "title": "不明白一些人的心态，别人卖东西，你管人家底价干什么？吃饱撑的，阴阳别人干什么？想买你就买，不想买你就不买啊，买卖自由",
-      "url": "https://www.nodeseek.com/post-1140578-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797653648,
-      "fetched_at": 1797654002,
-      "summary": "不明白一些人的心态，别人卖东西，你管人家底价干什么？吃饱撑的，阴阳别人干什么？想买你就买，不想买你就不买啊，买卖自由哪怕别人0元买的，卖100，怎么了？？没人强迫你买卖！！！0刀5席位的team，有账号有卡的，还是0成本的一分钱不需要花，你怎么不说了？0刀48team，也是0成本",
-      "summary_zh": "不明白一些人的心态，别人卖东西，你管人家底价干什么？吃饱撑的，阴阳别人干什么？想买你就买，不想买你就不买啊，买卖自由哪怕别人0元买的，卖100，怎么了？？没人强迫你买卖！！！0刀5席位的team，有账号有卡的，还是0成本的一分钱不需要花，你怎么不说了？0刀48team，也是0成本"
-    },
-    {
-      "id": "d882dbb3dd15",
-      "title": "今天发现openai的skydive给免费试用了",
-      "url": "https://www.nodeseek.com/post-1140512-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "2027-01-02",
-      "ts": 1797650890,
-      "fetched_at": 1797651532,
-      "summary": "从今天到1月2日，每周可以免费试用Skydive一小时",
-      "summary_zh": "从今天到1月2日，每周可以免费试用Skydive一小时"
-    },
-    {
       "id": "0bb09f9b7d8b",
       "title": "Cloud free tiers tighten identity and abuse controls · What automation on free quotas can trigger",
       "url": "https://dev.to/rqyzohplndbt/cloud-free-tiers-tighten-identity-and-abuse-controls-what-automation-on-free-quotas-can-trigger-2n9p",
@@ -413,19 +453,6 @@
       "summary": "AI disclosure: Wistelo uses AI agents in its content production workflow. This DEV edition was converted from the English original using an",
       "title_zh": "云免费层级加强了身份和滥用控制 · 免费配额的自动化会触发什么",
       "summary_zh": "AI披露：Wistelo在其内容制作工作流程中使用AI代理。此 DEV 版本是使用英文原版转换而来的"
-    },
-    {
-      "id": "a75a745f7139",
-      "title": "Epic 今日免费 PlateUp!《速速上菜！》仅24小时",
-      "url": "https://www.nodeseek.com/post-1140464-1",
-      "source": "NodeSeek",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797648910,
-      "fetched_at": 1797649122,
-      "summary": "Epic假日特卖神秘游戏3，PlateUp!（速速上菜！）PC版免费领取，原价$19.99，北京时间今晚24:00截止，中国区可领。1-4人合作餐厅经营游戏，入库永久保留。领取地址https://store.epicgames.com/free-games",
-      "summary_zh": "Epic假日特卖神秘游戏3，PlateUp!（速速上菜！）PC版免费领取，原价$19.99，北京时间今晚24:00截止，中国区可领。1-4人合作餐厅经营游戏，入库永久保留。领取地址"
     },
     {
       "id": "d2c0d2a595ef",
@@ -537,20 +564,6 @@
       "title_zh": "72 小时、0 美元预算、全新帐户：来自 3 个存储库和 4 个开发帖子的诚实数字"
     },
     {
-      "id": "fccc79e5b416",
-      "title": "免费服务清单更新：Add Underpass",
-      "url": "https://github.com/ripienaar/free-for-dev/commit/5a3bf675740f8baa78be881755a41c081bbde1e4",
-      "source": "free-for-dev",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797615324,
-      "fetched_at": 1797624998,
-      "summary": "Add Underpass",
-      "title_zh": "免费服务清单更新：添加地下通道",
-      "summary_zh": "添加地下通道"
-    },
-    {
       "id": "651721d734a1",
       "title": "Add an in-app notifications to your app ($0 per message)",
       "url": "https://dev.to/coo1estguy/add-an-in-app-notifications-to-your-app-0-per-message-3pa2",
@@ -618,20 +631,6 @@
       "fetched_at": 1797609898,
       "summary": "",
       "title_zh": "PiCockpit 将于一月一号结束免费套餐"
-    },
-    {
-      "id": "2f75c0130f06",
-      "title": "免费服务清单更新：Add Hollowbeat to Monitoring",
-      "url": "https://github.com/ripienaar/free-for-dev/commit/42fc9ebebc3b01a78bb7aeb0a1eb0371b862adca",
-      "source": "free-for-dev",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797608904,
-      "fetched_at": 1797609898,
-      "summary": "Add Hollowbeat to Monitoring",
-      "title_zh": "免费服务清单更新：将 Hollowbeat 添加到监控",
-      "summary_zh": "将 Hollowbeat 添加到监控"
     },
     {
       "id": "139677b874c4",
