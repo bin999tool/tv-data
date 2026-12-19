@@ -1,8 +1,21 @@
 {
-  "version": 233,
-  "updatedAt": "2026-12-19T14:10:52+08:00",
-  "fingerprint": "3704f99a75df21d90932d6345bb589c3d5ebae63c4a878524101b408e88942ca",
+  "version": 234,
+  "updatedAt": "2026-12-19T14:58:40+08:00",
+  "fingerprint": "b1d240fc4858036fd76bf576e24480e00798927dfa597b27e0f267a4d2b487d6",
   "items": [
+    {
+      "id": "d247d5d95c3c",
+      "title": "关于skydive的详细使用费用",
+      "url": "https://www.nodeseek.com/post-1140896-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "2027-01-03",
+      "ts": 1797663367,
+      "fetched_at": 1797663475,
+      "summary": "-目前BusinessStandard和GPTplus用户用完每周免费的一小时后，即使Codex额度剩余100%，也无法继续使用Skydive。(每周免费试用1小时活动截止1月3号)-Pro用户没有额外赠送的独立免费时长，从使用Skydive的第一秒开始，就会消耗订阅的共享额度。",
+      "summary_zh": "-目前BusinessStandard和GPTplus用户用完每周免费的一小时后，即使Codex额度剩余100%，也无法继续使用Skydive。(每周免费试用1小时活动截止1月3号)-Pro用户没有额外赠送的独立免费时长，从使用Skydive的第一秒开始，就会消耗订阅的共享额度。"
+    },
     {
       "id": "cd0183f2aa57",
       "title": "Heedeo",
@@ -11,11 +24,25 @@
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1797658806,
+      "ts": 1797663231,
       "fetched_at": 1797582542,
       "summary": "Stop free trial abuse without asking users for a card",
       "title_zh": "Heedeo：停止免费试用而不向用户索要卡的滥用",
       "summary_zh": "停止免费试用而不向用户索要卡的滥用"
+    },
+    {
+      "id": "4407bf561205",
+      "title": "Best Free CRM Software for Small Businesses: What You Really Get",
+      "url": "https://dev.to/mubashira_mubi/best-free-crm-software-for-small-businesses-what-you-really-get-39fk",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797662672,
+      "fetched_at": 1797663475,
+      "summary": "Free CRM software means a CRM you can use without paying a licence or subscription fee, but \"free\" can mean very different things. For a sma",
+      "summary_zh": "免费 CRM 软件意味着您无需支付许可证或订阅费即可使用 CRM，但“免费”可能意味着非常不同的含义。对于一个sma",
+      "title_zh": "适合小型企业的最佳免费 CRM 软件：您真正得到的"
     },
     {
       "id": "edda3546194b",
@@ -595,19 +622,6 @@
       "title_zh": "Mistral 5 免费：如何以 0 美元使用 Nano 和 Flash"
     },
     {
-      "id": "5a3b396705c9",
-      "title": "新羊毛免费用国产模型",
-      "url": "https://www.nodeseek.com/post-1139204-1",
-      "source": "NodeSeek",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797588265,
-      "fetched_at": 1797588457,
-      "summary": "https://maas.antdigital.com/invite/UYDQ7JHU蚂蚁集团的中转站送2000积分不知道值多少token但是反正领了吧大概就是一些国模可调用api",
-      "summary_zh": "（图片内容，点原帖查看）"
-    },
-    {
       "id": "e1347b98b424",
       "title": "Show HN: 25-city ad-free iOS subway strategy game built with Flutter and Flame",
       "url": "https://metrobraid.web.app/",
@@ -755,20 +769,6 @@
       "fetched_at": 1797570258,
       "summary": "快到年底了，我给自己的小站「天机爻」加了个 2027 运势推演，想请 V 友们试试。 [https://tianjiyao.com/zh/2027-forecast](https://tianjiyao.com/zh/2027-forecast) ---链接在这里 ![天机爻 2",
       "summary_zh": "快到年底了，我给自己的小站「天机爻」加了个 2027 运势推演，想请 V 友们试试。 [ ---链接在这里"
-    },
-    {
-      "id": "92d90d831f6f",
-      "title": "Verified Free Software, Checked Before You Download",
-      "url": "https://dev.to/rehmanahmad88/verified-free-software-checked-before-you-download-324o",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797563144,
-      "fetched_at": 1797564239,
-      "summary": "Downloading free Windows software should be simple, but too often the installer is the hardest part. A useful PDF tool or media converter ca",
-      "summary_zh": "下载免费的 Windows 软件应该很简单，但安装程序往往是最难的部分。一个有用的 PDF 工具或媒体转换器",
-      "title_zh": "经过验证的免费软件，下载前检查"
     },
     {
       "id": "28ba30b65cac",
