@@ -1,8 +1,35 @@
 {
-  "version": 255,
-  "updatedAt": "2026-12-20T04:52:56+08:00",
-  "fingerprint": "c08477160bac0ec2a830307942bdc174dd7851f7b2ba0def16885cc2f2fb99f7",
+  "version": 256,
+  "updatedAt": "2026-12-20T05:57:03+08:00",
+  "fingerprint": "ab50ed08515be5abad4aefb88a2ee48542c566e4d993f419176633b9e3bbf5d4",
   "items": [
+    {
+      "id": "79843b0db8c2",
+      "title": "MLGB的，Claude连免费号都封，服了，没事不要乱点Claude弹窗",
+      "url": "https://www.nodeseek.com/post-1142215-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797715912,
+      "fetched_at": 1797717365,
+      "summary": "同志们避坑吧，上次Pro被封后，手痒搞了个免费号，用了大概2周吧，今天光荣牺牲了。细节是，之前都挺正常的。但是今天用着用着突然给我弹升级Pro（还优化2刀，18刀每月），我就点进去了，然后担心被封就叉掉了结果他娘的，没过5分钟就给老子封了",
+      "summary_zh": "同志们避坑吧，上次Pro被封后，手痒搞了个免费号，用了大概2周吧，今天光荣牺牲了。细节是，之前都挺正常的。但是今天用着用着突然给我弹升级Pro（还优化2刀，18刀每月），我就点进去了，然后担心被封就叉掉了结果他娘的，没过5分钟就给老子封了"
+    },
+    {
+      "id": "18fedcadc33d",
+      "title": "URL to Markdown APIs compared (December 2026): price per 1,000 pages, JavaScript and free tiers",
+      "url": "https://dev.to/fishpondtools/url-to-markdown-apis-compared-december-2026-price-per-1000-pages-javascript-and-free-tiers-2igc",
+      "source": "Dev.to",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797714877,
+      "fetched_at": 1797717365,
+      "summary": "Originally published at fishpondtools.com . Short answer: for plain pages that don't need a browser, turning 1,000 web pages into Markdown c",
+      "summary_zh": "最初发布于fishpondtools.com。简短回答：对于不需要浏览器的普通页面，将 1,000 个网页转换为 Markdown c",
+      "title_zh": "URL 与 Markdown API 的比较（2026 年 12 月）：每 1,000 个页面的价格、JavaScript 和免费套餐"
+    },
     {
       "id": "9958239a94ac",
       "title": "GPT 免费试用白嫖失败",
@@ -358,19 +385,6 @@
       "fetched_at": 1797677470,
       "summary": "业余时间用 Rust + 原生系统壳（macOS AppKit / Windows Win32 + WebView2）写的开源启动器 Lumen（MIT，完全免费无订阅）正式发了 v0.13.0（build 85），顺手做了一支 60 秒中英双语宣传片串了一遍核心用法： - B",
       "summary_zh": "业余时间用 Rust + 原生系统壳（macOS AppKit / Windows Win32 + WebView2）写的开源启动器 Lumen（MIT，完全免费无订阅）正式发了 v0.13.0（build 85），顺手做了一支 60 秒中英双语宣传片串了一遍核心用法： - B"
-    },
-    {
-      "id": "aacbc9dc326b",
-      "title": "来白嫖115网盘账号（内含类似aff口令",
-      "url": "https://www.nodeseek.com/post-1141313-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797674892,
-      "fetched_at": 1797675390,
-      "summary": "从某鱼看到的，好多账号都是80t，不知道是否靠谱网址：hotclaw.site进入需要口令（不是aff邀请码，但是提一嘴吧）：115888",
-      "summary_zh": "从某鱼看到的，好多账号都是80t，不知道是否靠谱网址：hotclaw.site进入需要口令（不是aff邀请码，但是提一嘴吧）：115888"
     },
     {
       "id": "c940033bb21f",
@@ -807,20 +821,6 @@
       "summary": "هل Mistral 5 مجاني بالفعل؟ المسار الوحيد الموثّق بـ $0 وكيفية اختباره محليًا يمكنك استخدام Mistral 5 مجانًا بطريقة واحدة موثّقة: تنزيل الأوز",
       "summary_zh": "米斯特拉尔 5 真的免费吗？唯一记录的 0 美元路径以及如何在本地测试它您可以免费使用 Mistral 5 一种记录的方法：下载 Oz",
       "title_zh": "Mistral 5 免费：如何免费使用 Nano 和 Flash"
-    },
-    {
-      "id": "103653d4689e",
-      "title": "Mistral 5 Grátis: Como Usar Nano e Flash por $0",
-      "url": "https://dev.to/lucas_ferreira/mistral-5-gratis-como-usar-nano-e-flash-por-0-314d",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797589127,
-      "fetched_at": 1797591008,
-      "summary": "O Mistral 5 é gratuito? O que é gratuito (e o que não é) e como testar sua cópia local Você pode usar o Mistral 5 gratuitamente de uma única",
-      "summary_zh": "米斯特拉尔 5 是免费的吗？什么是免费的（什么不是）以及如何测试您的本地副本您可以一次性免费使用 Mistral 5",
-      "title_zh": "Mistral 5 免费：如何以 0 美元使用 Nano 和 Flash"
     },
     {
       "id": "e1347b98b424",
