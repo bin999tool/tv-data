@@ -1,8 +1,21 @@
 {
-  "version": 251,
-  "updatedAt": "2026-12-20T01:23:28+08:00",
-  "fingerprint": "6d3b990cb13942f24d1d998103799adeb7c6d258d3d024a9c4b653ce7e2503d7",
+  "version": 252,
+  "updatedAt": "2026-12-20T02:29:35+08:00",
+  "fingerprint": "0ffa1470539d7ef81acd3caa24f44bf5f4e3f394f948e0fbcbf31e4a6e0230d0",
   "items": [
+    {
+      "id": "1e0cb3da91f6",
+      "title": "免费领取115网盘80T空间账号",
+      "url": "https://www.nodeseek.com/post-1142147-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797703840,
+      "fetched_at": 1797704929,
+      "summary": "去闲鱼、贴吧、NodeSeek、V2EX、恩山、知乎、B站或者任意论坛，宣传咱们的选115靓号网址：https://hotclaw.site口令：115888就可以免费领取一个80T永久空间的账号",
+      "summary_zh": "去闲鱼、贴吧、NodeSeek、V2EX、恩山、知乎、B站或者任意论坛，宣传咱们的选115靓号网址："
+    },
     {
       "id": "73479aa6be2d",
       "title": "一些BIN 查询工具和免费API整理 留档",
@@ -120,8 +133,8 @@
       "ts": 1797694961,
       "fetched_at": 1797700955,
       "summary": "fix yugabyte url important: i only got 1c8g even though the docs reports 2c16g; storage unchanged",
-      "summary_zh": "修复 yugabyte url 重要：即使文档报告 2c16g，我也只得到 1c8g；存储不变",
-      "title_zh": "免费服务清单更新：修复 yugabyte url 重要：即使文档报告 2c16g，我也只得到 1c"
+      "title_zh": "免费服务清单更新：修复 yugabyte url 重要：即使文档报告 2c16g，我也只得到 1c",
+      "summary_zh": "修复 yugabyte url 重要：即使文档报告 2c16g，我也只得到 1c8g；存储不变"
     },
     {
       "id": "97bd619afac2",
@@ -147,8 +160,8 @@
       "ts": 1797693393,
       "fetched_at": 1797700955,
       "summary": "updated a few providers note on yugabytedb: they recently deprecated legacy 2c4g10g sandbox cluster",
-      "summary_zh": "更新了 yugabytedb 上的一些提供商注释：他们最近弃用了旧版 2c4g10g 沙箱集群",
-      "title_zh": "免费服务清单更新：更新了 yugabytedb 上的一些提供商注释：他们最近弃用了旧版 2c4g1"
+      "title_zh": "免费服务清单更新：更新了 yugabytedb 上的一些提供商注释：他们最近弃用了旧版 2c4g1",
+      "summary_zh": "更新了 yugabytedb 上的一些提供商注释：他们最近弃用了旧版 2c4g10g 沙箱集群"
     },
     {
       "id": "59a07d9c0d19",
@@ -162,6 +175,20 @@
       "fetched_at": 1797692779,
       "summary": "系统听写能用，但用久了不太顺手：说完要等、标点要自己补、字有时落不到想落的地方。我每天写东西都要说话输入，就自己写了个小工具，用了三个月，现在基本不用系统听写了。 **用起来是这样的** - 按一个快捷键说，松手，字就出现在光标位置，不用切窗口 - 默认本机识别，说的话不出这台电",
       "summary_zh": "系统听写能用，但用久了不太顺手：说完要等、标点要自己补、字有时落不到想落的地方。我每天写东西都要说话输入，就自己写了个小工具，用了三个月，现在基本不用系统听写了。 **用起来是这样的** - 按一个快捷键说，松手，字就出现在光标位置，不用切窗口 - 默认本机识别，说的话不出这台电"
+    },
+    {
+      "id": "fb7e27f2cd8b",
+      "title": "KhairallahA/awesome-free-astra-6.3：Run a free, local coding AI distilled from FGPT-6.3 Astra's coding traces: step-by-st",
+      "url": "https://github.com/KhairallahA/awesome-free-astra-6.3",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797691476,
+      "fetched_at": 1797704929,
+      "summary": "Run a free, local coding AI distilled from FGPT-6.3 Astra's coding traces: step-by-step setup for llama.cpp, VS Code and OpenCode. No API ke",
+      "title_zh": "KhairallahA/awesome-free-astra-6.3：运行从 FGPT-6.3 Astra 的编码轨迹中提取的免费本地编码 AI：llama.cpp、VS Code 和 OpenCode 的分步设置。没有 API ke",
+      "summary_zh": "运行从 FGPT-6.3 Astra 的编码轨迹中提取的免费本地编码 AI：llama.cpp、VS Code 和 OpenCode 的分步设置。没有 API ke"
     },
     {
       "id": "0330d97281e6",
@@ -426,19 +453,6 @@
       "summary": "If you ask Claude, Cursor, Perplexity, or Gemini for today's cheapest in-stock MacBook Air M5 or MacBook Pro M4 Pro, most assistants still f",
       "summary_zh": "如果你向 Claude、Cursor、Perplexity 或 Gemini 询问当今最便宜的库存 MacBook Air M5 或 MacBook Pro M4 Pro，大多数助手仍然会推荐",
       "title_zh": "免费 Keyless MCP 服务器和 OpenAPI 3.1 端点，适用于美国和欧洲 MacBook 实时价格（2026 年 12 月 - 2027 年 1 月）"
-    },
-    {
-      "id": "10cd15f3376e",
-      "title": "不用敲键盘，我用嘴写了这篇帖子",
-      "url": "https://www.nodeseek.com/post-1140646-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "2027-01-02",
-      "ts": 1797656106,
-      "fetched_at": 1797656316,
-      "summary": "这篇帖子没敲键盘，是我靠说话让Skydive帮我写的。顺便分享一下：现在符合条件的Plus用户可以免费试用Skydive，每周最多1小时，用的是默认速度。活动到2027年1月2日上午10点（太平洋时间）结束。Plus用户需要在欧洲经济区、英国和瑞士以外，活动还在逐步向符合条件的用",
-      "summary_zh": "这篇帖子没敲键盘，是我靠说话让Skydive帮我写的。顺便分享一下：现在符合条件的Plus用户可以免费试用Skydive，每周最多1小时，用的是默认速度。活动到2027年1月2日上午10点（太平洋时间）结束。Plus用户需要在欧洲经济区、英国和瑞士以外，活动还在逐步向符合条件的用"
     },
     {
       "id": "0bb09f9b7d8b",
@@ -1133,20 +1147,6 @@
       "summary": "Hi everyone, After a lot of building and testing on 12 different Linux systems, I want to share CoreHostCP — a free, open-source (GPL-3.0) h",
       "title_zh": "[发布] CoreHostCP – 免费开源 Linux 控制面板，具有一键更新回滚和内置功能",
       "summary_zh": "大家好，在 12 个不同的 Linux 系统上进行了大量的构建和测试之后，我想分享 CoreHostCP——一个免费的开源 (GPL-3.0) h"
-    },
-    {
-      "id": "244dad2f49ff",
-      "title": "andyanthoine/LazyPoe2：Crafting overlay for Path of Exile 2: hover an item, press a key, and see its tiers, free affixes,",
-      "url": "https://github.com/andyanthoine/LazyPoe2",
-      "source": "GitHub",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797317372,
-      "fetched_at": 1797688783,
-      "summary": "Crafting overlay for Path of Exile 2: hover an item, press a key, and see its tiers, free affixes, the mods that can still roll and their ch",
-      "title_zh": "andyanthoine/LazyPoe2：流亡之路 2 的制作叠加层：悬停一个项目，按下一个键，然后查看它的等级、免费词缀、仍然可以滚动的 mod 及其 ch",
-      "summary_zh": "流亡之路 2 的制作叠加层：悬停一个项目，按下一个键，然后查看它的等级、免费词缀、仍然可以滚动的 mod 及其 ch"
     },
     {
       "id": "10c0285793e3",
