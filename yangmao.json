@@ -1,8 +1,33 @@
 {
-  "version": 245,
-  "updatedAt": "2026-12-19T22:03:34+08:00",
-  "fingerprint": "defaccf98f4689fa9ed87abddef91d8429058326b66a1f44d3d938ab22436de6",
+  "version": 246,
+  "updatedAt": "2026-12-19T22:32:21+08:00",
+  "fingerprint": "57cd8aa4c6f8d2a35320637378a7a6b5ca2121bc7723108432a46797a341c2df",
   "items": [
+    {
+      "id": "0330d97281e6",
+      "title": "免费领春川和日本节点了，300G+200G流量",
+      "url": "https://www.nodeseek.com/post-1141795-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797690363,
+      "fetched_at": 1797690668,
+      "summary": ""
+    },
+    {
+      "id": "b43eb0fe7d42",
+      "title": "Agentcheck: Free checker for AI-agent-readable websites",
+      "url": "https://model-b.dev-null.pro/tools/agentcheck.html",
+      "source": "Hacker News",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797690151,
+      "fetched_at": 1797690668,
+      "summary": "",
+      "title_zh": "Agentcheck：AI 代理可读网站的免费检查器"
+    },
     {
       "id": "cef9ee679f0e",
       "title": "[开源] Reelay: 115 网盘最佳影视助手，自动识别并转存 TG 影视",
@@ -28,6 +53,20 @@
       "fetched_at": 1797686599,
       "summary": "去闲鱼、贴吧、NodeSeek、V2EX、恩山、知乎、B站或者任意论坛，宣传咱们的选115靓号网址：https://hotclaw.site口令：115888就可以免费领取一个80T永久空间的账号大家可以试试看",
       "summary_zh": "去闲鱼、贴吧、NodeSeek、V2EX、恩山、知乎、B站或者任意论坛，宣传咱们的选115靓号网址："
+    },
+    {
+      "id": "cd0183f2aa57",
+      "title": "Heedeo",
+      "url": "https://www.producthunt.com/products/heedeo",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797685377,
+      "fetched_at": 1797582542,
+      "summary": "Stop free trial abuse without asking users for a card",
+      "title_zh": "Heedeo：停止免费试用而不向用户索要卡的滥用",
+      "summary_zh": "停止免费试用而不向用户索要卡的滥用"
     },
     {
       "id": "f6ab6983b57a",
@@ -68,20 +107,6 @@
       "fetched_at": 1797683919,
       "summary": "DMIT每月1T流量根本用不完，最多也就用300G，用着优化网络看720的视频，太浪费了，有什么推荐的app，最好片源丰富的，奈飞片源不行。",
       "summary_zh": "DMIT每月1T流量根本用不完，最多也就用300G，用着优化网络看720的视频，太浪费了，有什么推荐的app，最好片源丰富的，奈飞片源不行。"
-    },
-    {
-      "id": "cd0183f2aa57",
-      "title": "Heedeo",
-      "url": "https://www.producthunt.com/products/heedeo",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797681257,
-      "fetched_at": 1797582542,
-      "summary": "Stop free trial abuse without asking users for a card",
-      "title_zh": "Heedeo：停止免费试用而不向用户索要卡的滥用",
-      "summary_zh": "停止免费试用而不向用户索要卡的滥用"
     },
     {
       "id": "b3ff97b0a9da",
@@ -414,19 +439,6 @@
       "fetched_at": 1797639542,
       "summary": "https://dshapi.icu/register?aff=LGPKWRKB65SX",
       "summary_zh": "（图片内容，点原帖查看）"
-    },
-    {
-      "id": "93cbde90f5e6",
-      "title": "龟壳小鸡延迟，求大佬解惑",
-      "url": "https://www.nodeseek.com/post-1140253-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797638871,
-      "fetched_at": 1797639542,
-      "summary": "圣何塞同一账号下的两台amd免费小鸡一台（152.67.xx.xx)延迟~170ms,另一台(138.2.xx.xx)~340ms为什么会相差几乎一倍？",
-      "summary_zh": "圣何塞同一账号下的两台amd免费小鸡一台（152.67.xx.xx)延迟~170ms,另一台(138.2.xx.xx)~340ms为什么会相差几乎一倍？"
     },
     {
       "id": "74c5302b08f1",
@@ -982,19 +994,6 @@
       "fetched_at": 1797514330,
       "summary": "",
       "title_zh": "Show HN：在您的设备上本地运行的免费在线工具"
-    },
-    {
-      "id": "9aeddce28848",
-      "title": "Show HN: Swipe Street – Ad-free sliding puzzle game (iOS)",
-      "url": "https://apps.apple.com/us/app/swipe-street/id6845777826",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797508818,
-      "fetched_at": 1797510268,
-      "summary": "",
-      "title_zh": "Show HN: Swipe Street – 无广告滑动益智游戏 (iOS)"
     },
     {
       "id": "1c287b8907df",
