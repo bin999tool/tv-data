@@ -1,8 +1,21 @@
 {
-  "version": 226,
-  "updatedAt": "2026-12-19T09:26:51+08:00",
-  "fingerprint": "c1c677de2d4908dc7d84d560d3ca7c8ff7f98bb98e4e8345c7af91cbcbf8dc6a",
+  "version": 227,
+  "updatedAt": "2026-12-19T10:12:51+08:00",
+  "fingerprint": "f97e23394bb1889ceb606169a4d307442733eff02703e763f86eb16dba3bdd58",
   "items": [
+    {
+      "id": "e2539829c3d9",
+      "title": "devs.you 开放产品收录（不限开源 / 公益站 / 独立产品 / 工具）",
+      "url": "https://www.v2ex.com/t/1265856",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797646068,
+      "fetched_at": 1797646313,
+      "summary": "**完全免费、不设粉丝/商业化门槛**，欢迎大家把自己在做或者长期维护的好东西都丢过来。 ### 收录并认领后，你会直接获得什么？ 1. **独立产品主页**：拥有专属链接（例如 `https://devs.you/products/你的项目名`），集中展示产品简介、官网/开源仓",
+      "summary_zh": "**完全免费、不设粉丝/商业化门槛**，欢迎大家把自己在做或者长期维护的好东西都丢过来。 ### 收录并认领后，你会直接获得什么？ 1. **独立产品主页**：拥有专属链接（例如 `"
+    },
     {
       "id": "cd0183f2aa57",
       "title": "Heedeo",
@@ -11,7 +24,7 @@
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1797642598,
+      "ts": 1797644795,
       "fetched_at": 1797582542,
       "summary": "Stop free trial abuse without asking users for a card",
       "title_zh": "Heedeo：停止免费试用而不向用户索要卡的滥用",
@@ -912,19 +925,6 @@
       "fetched_at": 1797487089,
       "summary": "V 友们，我的第二款 App：大嘴。大嘴专吃电脑中不需要的文件 做这个工具的灵感来自于：《摩尔庄园》。突然想起了那只大头鞋（专吃旧衣服） 于是就想，电脑中那些占地方的旧文件，能不能也有一只“大嘴”替我吃掉？ 于是「大嘴」诞生了 免费下载：https://dazui.wellliv",
       "summary_zh": "V 友们，我的第二款 App：大嘴。大嘴专吃电脑中不需要的文件 做这个工具的灵感来自于：《摩尔庄园》。突然想起了那只大头鞋（专吃旧衣服） 于是就想，电脑中那些占地方的旧文件，能不能也有一只“大嘴”替我吃掉？ 于是「大嘴」诞生了 免费下载："
-    },
-    {
-      "id": "d3e5a7c45e12",
-      "title": "BosAgent：手机遥控电脑上的本地 AI 干活，国区 iOS 刚上架 [Pro 免费 + 送 1000 万 Tokens]",
-      "url": "https://www.v2ex.com/t/1265411",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797479664,
-      "fetched_at": 1797481551,
-      "summary": "做了个本地 AI Agent「BosAgent」，这两天国区 iOS 刚过审，Mac / Win / iOS / Android 全平台齐活了。 一句话介绍：活 100% 跑在你自己电脑的本地目录里（代码和 Key 不上传、核心 MIT 开源），出门在外可以用手机端到端加密远程派",
-      "summary_zh": "做了个本地 AI Agent「BosAgent」，这两天国区 iOS 刚过审，Mac / Win / iOS / Android 全平台齐活了。 一句话介绍：活 100% 跑在你自己电脑的本地目录里（代码和 Key 不上传、核心 MIT 开源），出门在外可以用手机端到端加密远程派"
     },
     {
       "id": "870bea9a3f07",
