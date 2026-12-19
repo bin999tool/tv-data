@@ -1,8 +1,22 @@
 {
-  "version": 235,
-  "updatedAt": "2026-12-19T15:45:30+08:00",
-  "fingerprint": "36d53b64e071faf19a82a94189eff5afd6595db0260dc4d39921661ad4970104",
+  "version": 236,
+  "updatedAt": "2026-12-19T16:24:51+08:00",
+  "fingerprint": "33b899ecdb82ead9ddd7208e4dd78f25d162eb928c2f8385d7c948a1ba33deea",
   "items": [
+    {
+      "id": "a40f3c57385b",
+      "title": "Looking for a free sponsored Linux VPS for a personal game localization project",
+      "url": "https://lowendtalk.com/discussion/225218/looking-for-a-free-sponsored-linux-vps-for-a-personal-game-localization-project",
+      "source": "LowEndTalk",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797668042,
+      "fetched_at": 1797668635,
+      "summary": "Hello everyone, I am from Vietnam and I am currently working on a personal Vietnamese localization project for an older mobile MMORPG called",
+      "summary_zh": "大家好，我来自越南，目前正在为一款名为 MMORPG 的旧手机进行个人越南本地化项目",
+      "title_zh": "为个人游戏本地化项目寻找免费赞助的 Linux VPS"
+    },
     {
       "id": "cd0183f2aa57",
       "title": "Heedeo",
@@ -11,7 +25,7 @@
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1797665751,
+      "ts": 1797667470,
       "fetched_at": 1797582542,
       "summary": "Stop free trial abuse without asking users for a card",
       "title_zh": "Heedeo：停止免费试用而不向用户索要卡的滥用",
