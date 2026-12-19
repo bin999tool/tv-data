@@ -1,8 +1,21 @@
 {
-  "version": 240,
-  "updatedAt": "2026-12-19T18:52:01+08:00",
-  "fingerprint": "48f977feb55ca3e8aa7a0c83fc2c6170f46272393040e9ffd36e3f8fe99ab27c",
+  "version": 241,
+  "updatedAt": "2026-12-19T19:24:51+08:00",
+  "fingerprint": "4868b004b7f98506b3ef762c6eb630e7c4219e6458d0a2ae91df4a42242b87f5",
   "items": [
+    {
+      "id": "b3ff97b0a9da",
+      "title": "Show HN: Formhint, free address autocomplete and checks for checkout forms",
+      "url": "https://github.com/formhint",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797678857,
+      "fetched_at": 1797679452,
+      "summary": "",
+      "title_zh": "显示 HN：表单提示、免费地址自动填写和结帐表格检查"
+    },
     {
       "id": "a19edac4252e",
       "title": "gpt 赠送的 api 积分额度 有什么用?",
@@ -967,19 +980,6 @@
       "fetched_at": 1797510268,
       "summary": "",
       "title_zh": "Show HN: Swipe Street – 无广告滑动益智游戏 (iOS)"
-    },
-    {
-      "id": "e15021074178",
-      "title": "Show HN: Kycle, a free and open-source window switcher for macOS",
-      "url": "https://kycle.app/",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797492987,
-      "fetched_at": 1797493876,
-      "summary": "",
-      "title_zh": "Show HN：Kycle，一款适用于 macOS 的免费开源窗口切换器"
     },
     {
       "id": "1c287b8907df",
