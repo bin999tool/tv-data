@@ -1,8 +1,22 @@
 {
-  "version": 236,
-  "updatedAt": "2026-12-19T16:24:51+08:00",
-  "fingerprint": "33b899ecdb82ead9ddd7208e4dd78f25d162eb928c2f8385d7c948a1ba33deea",
+  "version": 237,
+  "updatedAt": "2026-12-19T17:04:10+08:00",
+  "fingerprint": "8422db6ece112ef7bd9d8617efd3651cbe9a4f88f211d5a3e545835a32236f0b",
   "items": [
+    {
+      "id": "cd0183f2aa57",
+      "title": "Heedeo",
+      "url": "https://www.producthunt.com/products/heedeo",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797670723,
+      "fetched_at": 1797582542,
+      "summary": "Stop free trial abuse without asking users for a card",
+      "title_zh": "Heedeo：停止免费试用而不向用户索要卡的滥用",
+      "summary_zh": "停止免费试用而不向用户索要卡的滥用"
+    },
     {
       "id": "a40f3c57385b",
       "title": "Looking for a free sponsored Linux VPS for a personal game localization project",
@@ -14,22 +28,8 @@
       "ts": 1797668042,
       "fetched_at": 1797668635,
       "summary": "Hello everyone, I am from Vietnam and I am currently working on a personal Vietnamese localization project for an older mobile MMORPG called",
-      "summary_zh": "大家好，我来自越南，目前正在为一款名为 MMORPG 的旧手机进行个人越南本地化项目",
-      "title_zh": "为个人游戏本地化项目寻找免费赞助的 Linux VPS"
-    },
-    {
-      "id": "cd0183f2aa57",
-      "title": "Heedeo",
-      "url": "https://www.producthunt.com/products/heedeo",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797667470,
-      "fetched_at": 1797582542,
-      "summary": "Stop free trial abuse without asking users for a card",
-      "title_zh": "Heedeo：停止免费试用而不向用户索要卡的滥用",
-      "summary_zh": "停止免费试用而不向用户索要卡的滥用"
+      "title_zh": "为个人游戏本地化项目寻找免费赞助的 Linux VPS",
+      "summary_zh": "大家好，我来自越南，目前正在为一款名为 MMORPG 的旧手机进行个人越南本地化项目"
     },
     {
       "id": "d247d5d95c3c",
@@ -1190,20 +1190,6 @@
       "summary": "Let a local, free model (Qwen Code) write real code in your repo while Claude plans each task and checks the result",
       "title_zh": "kmkarakaya/qwen-subagent-for-claude：让本地免费模型（Qwen Code）在您的存储库中编写真实代码，而 Claude 计划每个任务并检查结果",
       "summary_zh": "让本地免费模型（Qwen Code）在您的存储库中编写真实代码，而 Claude 计划每个任务并检查结果"
-    },
-    {
-      "id": "c5d8cfb44576",
-      "title": "Tips for running Go services reliably on strict 256 MB RAM containers (OOM & DNS gotchas)",
-      "url": "https://lowendtalk.com/discussion/224939/tips-for-running-go-services-reliably-on-strict-256-mb-ram-containers-oom-dns-gotchas",
-      "source": "LowEndTalk",
-      "category": "建站与域名",
-      "price": "",
-      "expiry": "",
-      "ts": 1797065803,
-      "fetched_at": 1797070642,
-      "summary": "Sharing a few practical lessons after deploying lightweight Go services on several 256 MB RAM free/low-end containers recently: * Set GOMEML",
-      "title_zh": "在严格的 256 MB RAM 容器上可靠运行 Go 服务的技巧（OOM 和 DNS 陷阱）",
-      "summary_zh": "分享最近在几个 256 MB RAM 免费/低端容器上部署轻量级 Go 服务后的一些实践经验： * 设置 GOMEML"
     }
   ],
   "held": [
