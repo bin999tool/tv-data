@@ -1,8 +1,34 @@
 {
-  "version": 242,
-  "updatedAt": "2026-12-19T19:57:52+08:00",
-  "fingerprint": "e12b862795af336fdeb567de87c3125a24c073ed02af28c2f7ddb4a5310ac834",
+  "version": 243,
+  "updatedAt": "2026-12-19T20:39:25+08:00",
+  "fingerprint": "02ef13579d785769a3941c087f8cbc34c9f51bb07ae80dd2e13259c918682038",
   "items": [
+    {
+      "id": "6f722cf131a9",
+      "title": "Gemini Pro学生订阅收到免费续期",
+      "url": "https://www.nodeseek.com/post-1141585-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797683865,
+      "fetched_at": 1797683919,
+      "summary": "收到邮件，不用重新认证",
+      "summary_zh": "收到邮件，不用重新认证"
+    },
+    {
+      "id": "1db22d6c4d3c",
+      "title": "有什么能看4k视频的，最好免费或者月20元内的",
+      "url": "https://www.nodeseek.com/post-1141584-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797683838,
+      "fetched_at": 1797683919,
+      "summary": "DMIT每月1T流量根本用不完，最多也就用300G，用着优化网络看720的视频，太浪费了，有什么推荐的app，最好片源丰富的，奈飞片源不行。",
+      "summary_zh": "DMIT每月1T流量根本用不完，最多也就用300G，用着优化网络看720的视频，太浪费了，有什么推荐的app，最好片源丰富的，奈飞片源不行。"
+    },
     {
       "id": "cd0183f2aa57",
       "title": "Heedeo",
@@ -374,31 +400,6 @@
       "fetched_at": 1797639542,
       "summary": "plus、businessstandard用户每周免费60分钟，直到1.3",
       "summary_zh": "plus、businessstandard用户每周免费60分钟，直到1.3"
-    },
-    {
-      "id": "ce7dc453b48d",
-      "title": "Gemini Teams 30天免费 5账号 反重力订阅教程（免费5x）",
-      "url": "https://www.nodeseek.com/post-1140208-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797632156,
-      "fetched_at": 1797633550,
-      "summary": ""
-    },
-    {
-      "id": "991b06abdde0",
-      "title": "Telegram被人转了0.1ton",
-      "url": "https://www.nodeseek.com/post-1140163-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797623417,
-      "fetched_at": 1797624998,
-      "summary": "如题，那个人就是纯广告号，我的钱包还显示了他的ID，感觉被免费打广告了，这个被转账别人能看到吗，能不能屏蔽或者删除，我不想被打广告有用的给鸡腿和点赞",
-      "summary_zh": "如题，那个人就是纯广告号，我的钱包还显示了他的ID，感觉被免费打广告了，这个被转账别人能看到吗，能不能屏蔽或者删除，我不想被打广告有用的给鸡腿和点赞"
     },
     {
       "id": "74c5302b08f1",
