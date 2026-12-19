@@ -1,8 +1,49 @@
 {
-  "version": 228,
-  "updatedAt": "2026-12-19T10:59:26+08:00",
-  "fingerprint": "e3bc0fb8bf46b902e634a025a1b01c2191786fb3c6fc0a724261a8fe522c38b7",
+  "version": 229,
+  "updatedAt": "2026-12-19T11:39:56+08:00",
+  "fingerprint": "6cb72ef255b0208564c9d5356f3b6649fc80816cdd0da0ac11e54d77192adc40",
   "items": [
+    {
+      "id": "cd0183f2aa57",
+      "title": "Heedeo",
+      "url": "https://www.producthunt.com/products/heedeo",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797651190,
+      "fetched_at": 1797582542,
+      "summary": "Stop free trial abuse without asking users for a card",
+      "title_zh": "Heedeo：停止免费试用而不向用户索要卡的滥用",
+      "summary_zh": "停止免费试用而不向用户索要卡的滥用"
+    },
+    {
+      "id": "d882dbb3dd15",
+      "title": "今天发现openai的skydive给免费试用了",
+      "url": "https://www.nodeseek.com/post-1140512-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "2027-01-02",
+      "ts": 1797650890,
+      "fetched_at": 1797651532,
+      "summary": "从今天到1月2日，每周可以免费试用Skydive一小时",
+      "summary_zh": "从今天到1月2日，每周可以免费试用Skydive一小时"
+    },
+    {
+      "id": "0bb09f9b7d8b",
+      "title": "Cloud free tiers tighten identity and abuse controls · What automation on free quotas can trigger",
+      "url": "https://dev.to/rqyzohplndbt/cloud-free-tiers-tighten-identity-and-abuse-controls-what-automation-on-free-quotas-can-trigger-2n9p",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797649260,
+      "fetched_at": 1797651532,
+      "summary": "AI disclosure: Wistelo uses AI agents in its content production workflow. This DEV edition was converted from the English original using an",
+      "summary_zh": "AI披露：Wistelo在其内容制作工作流程中使用AI代理。此 DEV 版本是使用英文原版转换而来的",
+      "title_zh": "云免费层级加强了身份和滥用控制 · 免费配额的自动化会触发什么"
+    },
     {
       "id": "a75a745f7139",
       "title": "Epic 今日免费 PlateUp!《速速上菜！》仅24小时",
@@ -41,20 +82,6 @@
       "fetched_at": 1797649122,
       "summary": "今天打开 Codex，发现我的 Plus 账户也能用 Skydive 了。太神奇了。 ![图片](https://record-voice.toolsba.top/media/image-de731021ed3d.png)",
       "summary_zh": "今天打开 Codex，发现我的 Plus 账户也能用 Skydive 了。太神奇了。"
-    },
-    {
-      "id": "cd0183f2aa57",
-      "title": "Heedeo",
-      "url": "https://www.producthunt.com/products/heedeo",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797646967,
-      "fetched_at": 1797582542,
-      "summary": "Stop free trial abuse without asking users for a card",
-      "title_zh": "Heedeo：停止免费试用而不向用户索要卡的滥用",
-      "summary_zh": "停止免费试用而不向用户索要卡的滥用"
     },
     {
       "id": "6247ca8ad769",
@@ -171,8 +198,8 @@
       "ts": 1797619627,
       "fetched_at": 1797635444,
       "summary": "Generate uncensored adult stills and clips from prompts; animate a selected frame.",
-      "summary_zh": "根据提示生成未经审查的成人剧照和剪辑；为选定的帧设置动画。",
-      "title_zh": "Shaan-Chinnappa/free-nsfw-ai-generators-unlimited-uncensored-video-image-tools：生成未经审查的成人剧照和剪辑"
+      "title_zh": "Shaan-Chinnappa/free-nsfw-ai-generators-unlimited-uncensored-video-image-tools：生成未经审查的成人剧照和剪辑",
+      "summary_zh": "根据提示生成未经审查的成人剧照和剪辑；为选定的帧设置动画。"
     },
     {
       "id": "4fe52dc7c94b",
@@ -620,19 +647,6 @@
       "title_zh": "K-Beauty 出口标签合规性：欧盟 81 种香水过敏原和美国 FDA 颜色/紫外线规则合一免费清单"
     },
     {
-      "id": "3ad0a9fa59fc",
-      "title": "改邮出大妈LAX.AS3.Pro.TINY 未付账单 有aff的免费送 无aff的5元 需要私我",
-      "url": "https://www.nodeseek.com/post-1138956-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797582481,
-      "fetched_at": 1797582542,
-      "summary": "rt",
-      "summary_zh": "（图片内容，点原帖查看）"
-    },
-    {
       "id": "753143f3ff60",
       "title": "OneStats",
       "url": "https://www.producthunt.com/products/onestats",
@@ -806,20 +820,6 @@
       "summary": "Curated, searchable list of AI you can use for $0: LLM APIs, coding agents, media models, embeddings, search, free GPUs and local runtimes.",
       "title_zh": "cyrilxbt/awesome-free-ai-stack：您可以花 0 美元使用精选的、可搜索的 AI 列表：LLM API、编码代理、媒体模型、嵌入、搜索、免费 GPU 和本地运行时。",
       "summary_zh": "您可以花 0 美元使用精选的、可搜索的 AI 列表：LLM API、编码代理、媒体模型、嵌入、搜索、免费 GPU 和本地运行时。"
-    },
-    {
-      "id": "1f950331dec6",
-      "title": "100 Forks in 11 Days: What Happened After I Deleted 160 Tools From My Directory",
-      "url": "https://dev.to/utilzyhub/100-forks-in-11-days-what-happened-after-i-deleted-160-tools-from-my-directory-3glk",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797541054,
-      "fetched_at": 1797542160,
-      "summary": "Eleven days ago I created a GitHub repo for a small idea: a directory of free online tools that anyone could add their tool to with a pull r",
-      "summary_zh": "十一天前，我为一个小想法创建了一个 GitHub 存储库：一个免费在线工具的目录，任何人都可以通过 pull r 添加他们的工具。",
-      "title_zh": "11 天内 100 个分叉：从目录中删除 160 个工具后发生了什么"
     },
     {
       "id": "4c22dfc16544",
