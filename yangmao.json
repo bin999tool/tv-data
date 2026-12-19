@@ -1,8 +1,49 @@
 {
-  "version": 249,
-  "updatedAt": "2026-12-20T00:11:45+08:00",
-  "fingerprint": "5bab275e2cfb32b1649844d4f6f469e9fff4d7e9766d8b305d064e89079f451c",
+  "version": 250,
+  "updatedAt": "2026-12-20T00:55:38+08:00",
+  "fingerprint": "91668acce931b7089692265d94e6ce2fddfa6882ad1e4535bb0b28b1cdb6abd4",
   "items": [
+    {
+      "id": "96a567dcb49b",
+      "title": "Dev News Digest: 19 Dec 2026, 18:00",
+      "url": "https://dev.to/magnus_ferm/dev-news-digest-19-dec-2026-1800-17bp",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797698900,
+      "fetched_at": 1797699282,
+      "summary": "A quick roundup of AI and developer news since the last digest. AI tools & agents OpenAI's Skydive reaches Windows, with a free trial for Pl",
+      "summary_zh": "自上次摘要以来人工智能和开发者新闻的快速综述。 AI 工具和代理 OpenAI 的 Skydive 登陆 Windows，并为 Pl 提供免费试用",
+      "title_zh": "开发新闻摘要：2026 年 12 月 19 日，18:00"
+    },
+    {
+      "id": "ae8bfd6ca811",
+      "title": "GitHub上一些家宽与家宽asn筛选项目 留档",
+      "url": "https://www.nodeseek.com/post-1142064-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797698782,
+      "fetched_at": 1797699282,
+      "summary": "proxy-scraper-checker：开源代理抓取与检测工具，不限住宅IP。proxy-list：免费公开HTTP/SOCKS代理IP列表，出口类型不固定。residential-proxyTopic：GitHub住宅代理相关项目合集，并非全部提供家庭宽带IP。reside",
+      "summary_zh": "proxy-scraper-checker：开源代理抓取与检测工具，不限住宅IP。proxy-list：免费公开HTTP/SOCKS代理IP列表，出口类型不固定。residential-proxyTopic：GitHub住宅代理相关项目合集，并非全部提供家庭宽带IP。reside"
+    },
+    {
+      "id": "cd0183f2aa57",
+      "title": "Heedeo",
+      "url": "https://www.producthunt.com/products/heedeo",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797697229,
+      "fetched_at": 1797582542,
+      "summary": "Stop free trial abuse without asking users for a card",
+      "title_zh": "Heedeo：停止免费试用而不向用户索要卡的滥用",
+      "summary_zh": "停止免费试用而不向用户索要卡的滥用"
+    },
     {
       "id": "843d4ec18712",
       "title": "Show HN: MyEnhancer – AI photo enhancer with daily free credits",
@@ -106,20 +147,6 @@
       "fetched_at": 1797686599,
       "summary": "去闲鱼、贴吧、NodeSeek、V2EX、恩山、知乎、B站或者任意论坛，宣传咱们的选115靓号网址：https://hotclaw.site口令：115888就可以免费领取一个80T永久空间的账号大家可以试试看",
       "summary_zh": "去闲鱼、贴吧、NodeSeek、V2EX、恩山、知乎、B站或者任意论坛，宣传咱们的选115靓号网址："
-    },
-    {
-      "id": "cd0183f2aa57",
-      "title": "Heedeo",
-      "url": "https://www.producthunt.com/products/heedeo",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797685377,
-      "fetched_at": 1797582542,
-      "summary": "Stop free trial abuse without asking users for a card",
-      "title_zh": "Heedeo：停止免费试用而不向用户索要卡的滥用",
-      "summary_zh": "停止免费试用而不向用户索要卡的滥用"
     },
     {
       "id": "f6ab6983b57a",
@@ -399,19 +426,6 @@
       "fetched_at": 1797649122,
       "summary": "Epic假日特卖神秘游戏3，PlateUp!（速速上菜！）PC版免费领取，原价$19.99，北京时间今晚24:00截止，中国区可领。1-4人合作餐厅经营游戏，入库永久保留。领取地址https://store.epicgames.com/free-games",
       "summary_zh": "Epic假日特卖神秘游戏3，PlateUp!（速速上菜！）PC版免费领取，原价$19.99，北京时间今晚24:00截止，中国区可领。1-4人合作餐厅经营游戏，入库永久保留。领取地址"
-    },
-    {
-      "id": "a743511ddf79",
-      "title": "快讯-Skydive 上线 ChatGPT 桌面 App 的 Windows 版。同时放出一个限时福利：Plus 和 Business Standard 用户在 Windows 和 Mac 上，每周最多可以免费试用 Skydive 1 小时",
-      "url": "https://www.nodeseek.com/post-1140456-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797648585,
-      "fetched_at": 1797649122,
-      "summary": "RT",
-      "summary_zh": "（图片内容，点原帖查看）"
     },
     {
       "id": "d2c0d2a595ef",
@@ -779,20 +793,6 @@
       "fetched_at": 1797591008,
       "summary": "O Mistral 5 é gratuito? O que é gratuito (e o que não é) e como testar sua cópia local Você pode usar o Mistral 5 gratuitamente de uma única",
       "summary_zh": "米斯特拉尔 5 是免费的吗？什么是免费的（什么不是）以及如何测试您的本地副本您可以一次性免费使用 Mistral 5",
-      "title_zh": "Mistral 5 免费：如何以 0 美元使用 Nano 和 Flash"
-    },
-    {
-      "id": "4472204b93c9",
-      "title": "Mistral 5 Free: How to Use Nano and Flash at $0",
-      "url": "https://dev.to/hassann/mistral-5-free-how-to-use-nano-and-flash-at-0-2ke8",
-      "source": "Dev.to",
-      "category": "GPU算力",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797589082,
-      "fetched_at": 1797591008,
-      "summary": "You can use Mistral 5 free in one verified way: download the open weights from Hugging Face and run them on a GPU you already have. Both Nan",
-      "summary_zh": "您可以通过一种经过验证的方式免费使用 Mistral 5：从 Hugging Face 下载开放权重并在您已有的 GPU 上运行它们。都南",
       "title_zh": "Mistral 5 免费：如何以 0 美元使用 Nano 和 Flash"
     },
     {
