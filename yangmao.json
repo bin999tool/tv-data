@@ -1,8 +1,21 @@
 {
-  "version": 229,
-  "updatedAt": "2026-12-19T11:39:56+08:00",
-  "fingerprint": "6cb72ef255b0208564c9d5356f3b6649fc80816cdd0da0ac11e54d77192adc40",
+  "version": 230,
+  "updatedAt": "2026-12-19T12:21:05+08:00",
+  "fingerprint": "786c86b5bb61da93511bc6c69a11dc261f2004d5e13a6316dd1fbf154280ebce",
   "items": [
+    {
+      "id": "5eee6bb423f3",
+      "title": "不明白一些人的心态，别人卖东西，你管人家底价干什么？吃饱撑的，阴阳别人干什么？想买你就买，不想买你就不买啊，买卖自由",
+      "url": "https://www.nodeseek.com/post-1140578-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797653648,
+      "fetched_at": 1797654002,
+      "summary": "不明白一些人的心态，别人卖东西，你管人家底价干什么？吃饱撑的，阴阳别人干什么？想买你就买，不想买你就不买啊，买卖自由哪怕别人0元买的，卖100，怎么了？？没人强迫你买卖！！！0刀5席位的team，有账号有卡的，还是0成本的一分钱不需要花，你怎么不说了？0刀48team，也是0成本",
+      "summary_zh": "不明白一些人的心态，别人卖东西，你管人家底价干什么？吃饱撑的，阴阳别人干什么？想买你就买，不想买你就不买啊，买卖自由哪怕别人0元买的，卖100，怎么了？？没人强迫你买卖！！！0刀5席位的team，有账号有卡的，还是0成本的一分钱不需要花，你怎么不说了？0刀48team，也是0成本"
+    },
     {
       "id": "cd0183f2aa57",
       "title": "Heedeo",
@@ -11,7 +24,7 @@
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1797651190,
+      "ts": 1797653310,
       "fetched_at": 1797582542,
       "summary": "Stop free trial abuse without asking users for a card",
       "title_zh": "Heedeo：停止免费试用而不向用户索要卡的滥用",
@@ -41,8 +54,8 @@
       "ts": 1797649260,
       "fetched_at": 1797651532,
       "summary": "AI disclosure: Wistelo uses AI agents in its content production workflow. This DEV edition was converted from the English original using an",
-      "summary_zh": "AI披露：Wistelo在其内容制作工作流程中使用AI代理。此 DEV 版本是使用英文原版转换而来的",
-      "title_zh": "云免费层级加强了身份和滥用控制 · 免费配额的自动化会触发什么"
+      "title_zh": "云免费层级加强了身份和滥用控制 · 免费配额的自动化会触发什么",
+      "summary_zh": "AI披露：Wistelo在其内容制作工作流程中使用AI代理。此 DEV 版本是使用英文原版转换而来的"
     },
     {
       "id": "a75a745f7139",
@@ -605,18 +618,6 @@
       "fetched_at": 1797585594,
       "summary": "梳理下最近半年聊的私活项目 都没后续 5 月：2B 电商 AI 生图站 客户逼事多 时间短 需求多 放弃 9 月：教育机构想要弄一个 Agent 来辅助大学生当私教给学生做辅导，想白嫖 Agent。 9 月：古董小程序 也是分阶段交付 报价 1-3w 没后续 10 月：一个财经自",
       "summary_zh": "梳理下最近半年聊的私活项目 都没后续 5 月：2B 电商 AI 生图站 客户逼事多 时间短 需求多 放弃 9 月：教育机构想要弄一个 Agent 来辅助大学生当私教给学生做辅导，想白嫖 Agent。 9 月：古董小程序 也是分阶段交付 报价 1-3w 没后续 10 月：一个财经自"
-    },
-    {
-      "id": "2e5b19de8082",
-      "title": "原邮送 6 个 DMIT 未付 Aff 订单，不白吃 Aff 可返还佣金",
-      "url": "https://www.nodeseek.com/post-1139086-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797585477,
-      "fetched_at": 1797585594,
-      "summary": ""
     },
     {
       "id": "efc934baccc2",
