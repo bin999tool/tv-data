@@ -1,8 +1,22 @@
 {
-  "version": 225,
-  "updatedAt": "2026-12-19T08:19:49+08:00",
-  "fingerprint": "0d5b32476571e06526fc0e786b57b4ea4f5bcadf63828b40c673d389911f3e22",
+  "version": 226,
+  "updatedAt": "2026-12-19T09:26:51+08:00",
+  "fingerprint": "c1c677de2d4908dc7d84d560d3ca7c8ff7f98bb98e4e8345c7af91cbcbf8dc6a",
   "items": [
+    {
+      "id": "cd0183f2aa57",
+      "title": "Heedeo",
+      "url": "https://www.producthunt.com/products/heedeo",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797642598,
+      "fetched_at": 1797582542,
+      "summary": "Stop free trial abuse without asking users for a card",
+      "title_zh": "Heedeo：停止免费试用而不向用户索要卡的滥用",
+      "summary_zh": "停止免费试用而不向用户索要卡的滥用"
+    },
     {
       "id": "e1e9ceb21f6c",
       "title": "发现一个新网站 【每邀 1 位好友注册送 3.10亿 Tokens （好友同享 2.10亿）白嫖一下deepseek的api吧】",
@@ -28,20 +42,6 @@
       "fetched_at": 1797639542,
       "summary": "圣何塞同一账号下的两台amd免费小鸡一台（152.67.xx.xx)延迟~170ms,另一台(138.2.xx.xx)~340ms为什么会相差几乎一倍？",
       "summary_zh": "圣何塞同一账号下的两台amd免费小鸡一台（152.67.xx.xx)延迟~170ms,另一台(138.2.xx.xx)~340ms为什么会相差几乎一倍？"
-    },
-    {
-      "id": "cd0183f2aa57",
-      "title": "Heedeo",
-      "url": "https://www.producthunt.com/products/heedeo",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797638528,
-      "fetched_at": 1797582542,
-      "summary": "Stop free trial abuse without asking users for a card",
-      "title_zh": "Heedeo：停止免费试用而不向用户索要卡的滥用",
-      "summary_zh": "停止免费试用而不向用户索要卡的滥用"
     },
     {
       "id": "0287731b35e0",
