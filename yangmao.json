@@ -1,8 +1,21 @@
 {
-  "version": 252,
-  "updatedAt": "2026-12-20T02:29:35+08:00",
-  "fingerprint": "0ffa1470539d7ef81acd3caa24f44bf5f4e3f394f948e0fbcbf31e4a6e0230d0",
+  "version": 253,
+  "updatedAt": "2026-12-20T03:15:20+08:00",
+  "fingerprint": "92add196b33ce37ada8ba85bb4f5f66c297efe37684e723ea91d8818e7a9def1",
   "items": [
+    {
+      "id": "b71eab841fc5",
+      "title": "GPT 免费试用教程",
+      "url": "https://www.nodeseek.com/post-1142167-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797706261,
+      "fetched_at": 1797707650,
+      "summary": "支付宝左上角改美国，搜pockytshop进去点chatgpt，有个虚拟卡，买最低20刀地址随便生成一个免税州真实地址，然后，手里的试用号就能直接0元订阅了。甚至那个20刀的卡都能出了，直接0元白嫖",
+      "summary_zh": "支付宝左上角改美国，搜pockytshop进去点chatgpt，有个虚拟卡，买最低20刀地址随便生成一个免税州真实地址，然后，手里的试用号就能直接0元订阅了。甚至那个20刀的卡都能出了，直接0元白嫖"
+    },
     {
       "id": "1e0cb3da91f6",
       "title": "免费领取115网盘80T空间账号",
@@ -178,7 +191,7 @@
     },
     {
       "id": "fb7e27f2cd8b",
-      "title": "KhairallahA/awesome-free-astra-6.3：Run a free, local coding AI distilled from FGPT-6.3 Astra's coding traces: step-by-st",
+      "title": "KhairallahA/awesome-free-astra-6.3：Run a free, local coding AI distilled from GPT-6.3 Astra's coding traces: step-by-ste",
       "url": "https://github.com/KhairallahA/awesome-free-astra-6.3",
       "source": "GitHub",
       "category": "AI额度与工具",
@@ -186,7 +199,7 @@
       "expiry": "",
       "ts": 1797691476,
       "fetched_at": 1797704929,
-      "summary": "Run a free, local coding AI distilled from FGPT-6.3 Astra's coding traces: step-by-step setup for llama.cpp, VS Code and OpenCode. No API ke",
+      "summary": "Run a free, local coding AI distilled from GPT-6.3 Astra's coding traces: step-by-step setup for llama.cpp, VS Code and OpenCode. No API key",
       "title_zh": "KhairallahA/awesome-free-astra-6.3：运行从 FGPT-6.3 Astra 的编码轨迹中提取的免费本地编码 AI：llama.cpp、VS Code 和 OpenCode 的分步设置。没有 API ke",
       "summary_zh": "运行从 FGPT-6.3 Astra 的编码轨迹中提取的免费本地编码 AI：llama.cpp、VS Code 和 OpenCode 的分步设置。没有 API ke"
     },
@@ -295,6 +308,20 @@
       "title_zh": "显示 HN：表单提示、免费地址自动填写和结帐表格检查"
     },
     {
+      "id": "dd71969a28be",
+      "title": "andrianapoplavskaya923-arch/ai-video-training：Best And Realistic AI Image And Video Generators of 2026. No Signup, free ",
+      "url": "https://github.com/andrianapoplavskaya923-arch/ai-video-training",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797677662,
+      "fetched_at": 1797707650,
+      "summary": "Best And Realistic AI Image And Video Generators of 2026. No Signup, free lists. https://huggingface.co/nsfw-ai-generator. https://huggingfa",
+      "title_zh": "andrianapoplavskaya923-arch/ai-video-training：2026 年最佳、最真实的人工智能图像和视频生成器。无需注册，免费列表。 https://huggingface.co/nsfw-ai-genera",
+      "summary_zh": "2026 年最佳、最真实的人工智能图像和视频生成器。无需注册，免费列表。 https://huggingface.co/nsfw-ai-generator。 https://huggingfa"
+    },
+    {
       "id": "a19edac4252e",
       "title": "gpt 赠送的 api 积分额度 有什么用?",
       "url": "https://www.nodeseek.com/post-1141397-1",
@@ -345,18 +372,6 @@
       "fetched_at": 1797675390,
       "summary": "蚂蚁数科国产模型免费5000积分，支持API接入DS1214直达：https://maas.antdigital.com/invite/45XCEWNQ邀请码：45XCEWNQ1、走邀请注册2000积分2、可以开通免费版1000积分3、支付宝搜“AI福利社”-“蚂蚁Mass”20",
       "summary_zh": "蚂蚁数科国产模型免费5000积分，支持API接入DS1214直达："
-    },
-    {
-      "id": "c0925d0f6c09",
-      "title": "免费申请edu邮箱",
-      "url": "https://www.nodeseek.com/post-1141245-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797672894,
-      "fetched_at": 1797673266,
-      "summary": ""
     },
     {
       "id": "c940033bb21f",
@@ -956,6 +971,20 @@
       "title_zh": "Squarespace Forma 现已上线 - 免费积分"
     },
     {
+      "id": "081713f9e054",
+      "title": "empatraai/mcp-open-fast-websearch：Open, key-free web search MCP server in Rust — 9 tools: multi-engine search, recursive",
+      "url": "https://github.com/empatraai/mcp-open-fast-websearch",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797548066,
+      "fetched_at": 1797707650,
+      "summary": "Open, key-free web search MCP server in Rust — 9 tools: multi-engine search, recursive docs search, arXiv, Hugging Face, Telegram + optional",
+      "title_zh": "empatraai/mcp-open-fast-websearch：Rust 中的开放式无密钥网络搜索 MCP 服务器 — 9 个工具：多引擎搜索、递归文档搜索、arXiv、Hugging Face、Telegram + 可选",
+      "summary_zh": "Rust 中的开放式无密钥网络搜索 MCP 服务器 — 9 个工具：多引擎搜索、递归文档搜索、arXiv、Hugging Face、Telegram + 可选"
+    },
+    {
       "id": "ab69e66f414a",
       "title": "cyrilxbt/awesome-free-ai-stack：Curated, searchable list of AI you can use for $0: LLM APIs, coding agents, media models,",
       "url": "https://github.com/cyrilxbt/awesome-free-ai-stack",
@@ -1091,34 +1120,6 @@
       "summary": "The free group chat for friends and their agents",
       "title_zh": "Filament：朋友及其代理人的免费群聊",
       "summary_zh": "朋友及其代理人的免费群聊"
-    },
-    {
-      "id": "44924d8d4b65",
-      "title": "olivia-1106/verified-free-credits：Verified free cloud, GPU and AI credits — landing-page claims vs what actually lands i",
-      "url": "https://github.com/olivia-1106/verified-free-credits",
-      "source": "GitHub",
-      "category": "GPU算力",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797399863,
-      "fetched_at": 1797462543,
-      "summary": "Verified free cloud, GPU and AI credits — landing-page claims vs what actually lands in your account, with card traps and region limits. 免费云",
-      "title_zh": "olivia-1106/verified-free-credits：经过验证的免费云、GPU 和 AI 积分 — 登陆页面声明与实际登陆您帐户的内容，以及卡陷阱和区域限制。 免费云",
-      "summary_zh": "经过验证的免费云、GPU 和 AI 积分 — 登陆页面声明与实际登陆您帐户的内容，以及卡陷阱和区域限制。 免费云"
-    },
-    {
-      "id": "3e25f02cb7a9",
-      "title": "kazumi27861/KidGuard：KidGuard v3.1.0 — Free Open-Source Family PC Parental Control & Screen-Time Suite (Windows + Androi",
-      "url": "https://github.com/kazumi27861/KidGuard",
-      "source": "GitHub",
-      "category": "服务器与容器",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797390384,
-      "fetched_at": 1797484465,
-      "summary": "KidGuard v3.1.0 — Free Open-Source Family PC Parental Control & Screen-Time Suite (Windows + Android + iOS Web App PWA, Zero-JSON Cloud & Se",
-      "title_zh": "kazumi27861/KidGuard：KidGuard v3.0.3 — 免费开源家庭 PC 家长控制和屏幕时间套件（Windows + Android、零 JSON 云和自托管 Firebase）",
-      "summary_zh": "KidGuard v3.0.3 — 免费开源家庭 PC 家长控制和屏幕时间套件（Windows + Android、零 JSON 云和自托管 Firebase）"
     },
     {
       "id": "3b153d50c7bd",
