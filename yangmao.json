@@ -1,8 +1,35 @@
 {
-  "version": 248,
-  "updatedAt": "2026-12-19T23:38:52+08:00",
-  "fingerprint": "a984aaf79f80e67b93664f01d098c532a9c06b82efd940d8de0b68f52f19354b",
+  "version": 249,
+  "updatedAt": "2026-12-20T00:11:45+08:00",
+  "fingerprint": "5bab275e2cfb32b1649844d4f6f469e9fff4d7e9766d8b305d064e89079f451c",
   "items": [
+    {
+      "id": "843d4ec18712",
+      "title": "Show HN: MyEnhancer – AI photo enhancer with daily free credits",
+      "url": "https://myenhancer.com",
+      "source": "Hacker News",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797696356,
+      "fetched_at": 1797696654,
+      "summary": "",
+      "title_zh": "Show HN：MyEnhancer – 具有每日免费积分的 AI 照片增强器"
+    },
+    {
+      "id": "c5bba26dc4b6",
+      "title": "Building a Dynamic Island for Android without the INTERNET permission",
+      "url": "https://dev.to/mohnishydv/building-a-dynamic-island-for-android-without-the-internet-permission-2kdm",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797695573,
+      "fetched_at": 1797696654,
+      "summary": "I am the developer of Mohnish Island, a free and open source Dynamic Island style live activity pill for Android. I built it with AI assista",
+      "summary_zh": "我是 Mohnish Island 的开发者，这是一款适用于 Android 的免费开源 Dynamic Island 风格实时活动平板电脑。我用 AI Assista 构建了它",
+      "title_zh": "在没有 INTERNET 许可的情况下为 Android 构建动态岛"
+    },
     {
       "id": "97bd619afac2",
       "title": "Needtoken 无审模型上线",
@@ -525,7 +552,7 @@
     },
     {
       "id": "826d2bf9298b",
-      "title": "nekt0/free-trading-apis：OpenTape — 42 free trading API endpoints from 12 providers. Check BTC, ETH, SOL and XRP price ra",
+      "title": "nekt0/free-trading-apis：OpenTape — 42 free trading API endpoints from 12 providers. Track forecasts for 20 crypto market",
       "url": "https://github.com/nekt0/free-trading-apis",
       "source": "GitHub",
       "category": "其他免费",
@@ -533,7 +560,7 @@
       "expiry": "",
       "ts": 1797612856,
       "fetched_at": 1797631398,
-      "summary": "OpenTape — 42 free trading API endpoints from 12 providers. Check BTC, ETH, SOL and XRP price ranges, backtest six spot strategies and expor",
+      "summary": "OpenTape — 42 free trading API endpoints from 12 providers. Track forecasts for 20 crypto markets, backtest six spot strategies with adjusta",
       "title_zh": "nekt0/free-trading-apis：OpenTape — 用于现货价格、订单簿、资金费率和链上数据的免费交易 API。在浏览器中探索 42 个公共端点或",
       "summary_zh": "OpenTape — 用于现货价格、订单簿、资金费率和链上数据的免费交易 API。在浏览器中探索 42 个公共端点或"
     },
@@ -795,20 +822,6 @@
       "summary_zh": "梳理下最近半年聊的私活项目 都没后续 5 月：2B 电商 AI 生图站 客户逼事多 时间短 需求多 放弃 9 月：教育机构想要弄一个 Agent 来辅助大学生当私教给学生做辅导，想白嫖 Agent。 9 月：古董小程序 也是分阶段交付 报价 1-3w 没后续 10 月：一个财经自"
     },
     {
-      "id": "efc934baccc2",
-      "title": "6 free browser tools for hidden text and red flags",
-      "url": "https://dev.to/kularr_wind/6-free-browser-tools-for-hidden-text-and-red-flags-5c57",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797585101,
-      "fetched_at": 1797585594,
-      "summary": "6 free browser tools for hidden text and red flags I built 6 small tools that run in the browser. No upload. No account. 1. Ghostread Scan r",
-      "summary_zh": "6 个用于隐藏文本和危险信号的免费浏览器工具 我构建了 6 个在浏览器中运行的小工具。没有上传。没有帐户。 1. 鬼读扫描",
-      "title_zh": "6 个用于隐藏文本和危险信号的免费浏览器工具"
-    },
-    {
       "id": "753143f3ff60",
       "title": "OneStats",
       "url": "https://www.producthunt.com/products/onestats",
@@ -981,19 +994,6 @@
       "fetched_at": 1797517514,
       "summary": "",
       "title_zh": "Ultron AI 免费 API GROQ"
-    },
-    {
-      "id": "5c726540b7ff",
-      "title": "Show HN: Free online tools run locally on your device",
-      "url": "https://pcdiy.com/",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797510854,
-      "fetched_at": 1797514330,
-      "summary": "",
-      "title_zh": "Show HN：在您的设备上本地运行的免费在线工具"
     },
     {
       "id": "1c287b8907df",
