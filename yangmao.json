@@ -1,8 +1,48 @@
 {
-  "version": 239,
-  "updatedAt": "2026-12-19T18:17:10+08:00",
-  "fingerprint": "272febaf7e0902a2041bf92ebbfe39de5bed05fe70fb44fa3f0f6d6849f4861a",
+  "version": 240,
+  "updatedAt": "2026-12-19T18:52:01+08:00",
+  "fingerprint": "48f977feb55ca3e8aa7a0c83fc2c6170f46272393040e9ffd36e3f8fe99ab27c",
   "items": [
+    {
+      "id": "a19edac4252e",
+      "title": "gpt 赠送的 api 积分额度 有什么用?",
+      "url": "https://www.nodeseek.com/post-1141397-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797677341,
+      "fetched_at": 1797677470,
+      "summary": "gpt赠送的api积分额度能用到cpa或者sub2api上用在codex里吗?",
+      "summary_zh": "gpt赠送的api积分额度能用到cpa或者sub2api上用在codex里吗?"
+    },
+    {
+      "id": "82d1ecb66a24",
+      "title": "[开源] 跨端原生 Rust 启动器 Lumen 发了 v0.13.0（60s 演示片）：双击 Ctrl、局域网模型、剪贴板多选连贴",
+      "url": "https://www.v2ex.com/t/1265948",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797677113,
+      "fetched_at": 1797677470,
+      "summary": "业余时间用 Rust + 原生系统壳（macOS AppKit / Windows Win32 + WebView2）写的开源启动器 Lumen（MIT，完全免费无订阅）正式发了 v0.13.0（build 85），顺手做了一支 60 秒中英双语宣传片串了一遍核心用法： - B",
+      "summary_zh": "业余时间用 Rust + 原生系统壳（macOS AppKit / Windows Win32 + WebView2）写的开源启动器 Lumen（MIT，完全免费无订阅）正式发了 v0.13.0（build 85），顺手做了一支 60 秒中英双语宣传片串了一遍核心用法： - B"
+    },
+    {
+      "id": "cd0183f2aa57",
+      "title": "Heedeo",
+      "url": "https://www.producthunt.com/products/heedeo",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797676032,
+      "fetched_at": 1797582542,
+      "summary": "Stop free trial abuse without asking users for a card",
+      "title_zh": "Heedeo：停止免费试用而不向用户索要卡的滥用",
+      "summary_zh": "停止免费试用而不向用户索要卡的滥用"
+    },
     {
       "id": "aacbc9dc326b",
       "title": "来白嫖115网盘账号（内含类似aff口令",
@@ -28,20 +68,6 @@
       "fetched_at": 1797675390,
       "summary": "蚂蚁数科国产模型免费5000积分，支持API接入DS1214直达：https://maas.antdigital.com/invite/45XCEWNQ邀请码：45XCEWNQ1、走邀请注册2000积分2、可以开通免费版1000积分3、支付宝搜“AI福利社”-“蚂蚁Mass”20",
       "summary_zh": "蚂蚁数科国产模型免费5000积分，支持API接入DS1214直达："
-    },
-    {
-      "id": "cd0183f2aa57",
-      "title": "Heedeo",
-      "url": "https://www.producthunt.com/products/heedeo",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797674460,
-      "fetched_at": 1797582542,
-      "summary": "Stop free trial abuse without asking users for a card",
-      "title_zh": "Heedeo：停止免费试用而不向用户索要卡的滥用",
-      "summary_zh": "停止免费试用而不向用户索要卡的滥用"
     },
     {
       "id": "c0925d0f6c09",
@@ -430,19 +456,6 @@
       "summary": "The little bell icon in your app needs a lot of engineering to get right. At surface it looks like a weekend job, here are a few problems yo",
       "title_zh": "向您的应用添加应用内通知（每条消息 0 美元）",
       "summary_zh": "应用程序中的小铃铛图标需要大量工程才能正确使用。表面上看起来像是一份周末工作，这里有一些问题你"
-    },
-    {
-      "id": "0ec556ff0865",
-      "title": "免费muse.ai自动注册机+muse刷词token词元工具。",
-      "url": "https://www.nodeseek.com/post-1140051-1",
-      "source": "NodeSeek",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797613471,
-      "fetched_at": 1797614440,
-      "summary": "全部功能免费，刚刚更新最新版本muse-client-20261218-v1.3.13.zip支持imap邮箱登录无限刷词元就是速度慢一些支持手动或者自动注册账号支持域名邮箱批量注册账号支持批量登录活跃账号防止长期不登录的账号列为僵尸账号全程自动操作浏览器模拟人工点击注册，非ap",
-      "summary_zh": "全部功能免费，刚刚更新最新版本muse-client-20261218-v1.3.13.zip支持imap邮箱登录无限刷词元就是速度慢一些支持手动或者自动注册账号支持域名邮箱批量注册账号支持批量登录活跃账号防止长期不登录的账号列为僵尸账号全程自动操作浏览器模拟人工点击注册，非ap"
     },
     {
       "id": "826d2bf9298b",
@@ -967,19 +980,6 @@
       "fetched_at": 1797493876,
       "summary": "",
       "title_zh": "Show HN：Kycle，一款适用于 macOS 的免费开源窗口切换器"
-    },
-    {
-      "id": "ebb38ff5b39e",
-      "title": "做了一个 5 步可控的 AI 产品原型工作台 Alinea（简界）：先定 DESIGN.md 再出多页，导出给 Cursor/Claude Code，BYOK 免费开放",
-      "url": "https://www.v2ex.com/t/1265465",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797491591,
-      "fetched_at": 1797493876,
-      "summary": "大家好，之前用 Cursor / Claude Code 做项目前期原型时，一直遇到三个很折磨人的问题： 1. 直接让大模型聊着写多页 HTML，写到第 3 页配色和字体就开始漂移； 2. 局部想改一个按钮或卡片，让 AI 重写经常把旁边本来好好的布局改崩； 3. 画完的原型很难",
-      "summary_zh": "大家好，之前用 Cursor / Claude Code 做项目前期原型时，一直遇到三个很折磨人的问题： 1. 直接让大模型聊着写多页 HTML，写到第 3 页配色和字体就开始漂移； 2. 局部想改一个按钮或卡片，让 AI 重写经常把旁边本来好好的布局改崩； 3. 画完的原型很难"
     },
     {
       "id": "1c287b8907df",
