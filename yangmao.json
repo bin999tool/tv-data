@@ -1,8 +1,22 @@
 {
-  "version": 234,
-  "updatedAt": "2026-12-19T14:58:40+08:00",
-  "fingerprint": "b1d240fc4858036fd76bf576e24480e00798927dfa597b27e0f267a4d2b487d6",
+  "version": 235,
+  "updatedAt": "2026-12-19T15:45:30+08:00",
+  "fingerprint": "36d53b64e071faf19a82a94189eff5afd6595db0260dc4d39921661ad4970104",
   "items": [
+    {
+      "id": "cd0183f2aa57",
+      "title": "Heedeo",
+      "url": "https://www.producthunt.com/products/heedeo",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797665751,
+      "fetched_at": 1797582542,
+      "summary": "Stop free trial abuse without asking users for a card",
+      "title_zh": "Heedeo：停止免费试用而不向用户索要卡的滥用",
+      "summary_zh": "停止免费试用而不向用户索要卡的滥用"
+    },
     {
       "id": "d247d5d95c3c",
       "title": "关于skydive的详细使用费用",
@@ -15,20 +29,6 @@
       "fetched_at": 1797663475,
       "summary": "-目前BusinessStandard和GPTplus用户用完每周免费的一小时后，即使Codex额度剩余100%，也无法继续使用Skydive。(每周免费试用1小时活动截止1月3号)-Pro用户没有额外赠送的独立免费时长，从使用Skydive的第一秒开始，就会消耗订阅的共享额度。",
       "summary_zh": "-目前BusinessStandard和GPTplus用户用完每周免费的一小时后，即使Codex额度剩余100%，也无法继续使用Skydive。(每周免费试用1小时活动截止1月3号)-Pro用户没有额外赠送的独立免费时长，从使用Skydive的第一秒开始，就会消耗订阅的共享额度。"
-    },
-    {
-      "id": "cd0183f2aa57",
-      "title": "Heedeo",
-      "url": "https://www.producthunt.com/products/heedeo",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797663231,
-      "fetched_at": 1797582542,
-      "summary": "Stop free trial abuse without asking users for a card",
-      "title_zh": "Heedeo：停止免费试用而不向用户索要卡的滥用",
-      "summary_zh": "停止免费试用而不向用户索要卡的滥用"
     },
     {
       "id": "4407bf561205",
@@ -175,6 +175,20 @@
       "fetched_at": 1797646313,
       "summary": "**完全免费、不设粉丝/商业化门槛**，欢迎大家把自己在做或者长期维护的好东西都丢过来。 ### 收录并认领后，你会直接获得什么？ 1. **独立产品主页**：拥有专属链接（例如 `https://devs.you/products/你的项目名`），集中展示产品简介、官网/开源仓",
       "summary_zh": "**完全免费、不设粉丝/商业化门槛**，欢迎大家把自己在做或者长期维护的好东西都丢过来。 ### 收录并认领后，你会直接获得什么？ 1. **独立产品主页**：拥有专属链接（例如 `"
+    },
+    {
+      "id": "fc60da608b78",
+      "title": "TkgJamuKeliling/gretong：Local OpenAI-compatible gateway for free-tier models",
+      "url": "https://github.com/TkgJamuKeliling/gretong",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797645912,
+      "fetched_at": 1797666286,
+      "summary": "Local OpenAI-compatible gateway for free-tier models",
+      "title_zh": "TkgJamuKeliling/gretong：适用于免费套餐模型的本地 OpenAI 兼容网关",
+      "summary_zh": "适用于免费套餐模型的本地 OpenAI 兼容网关"
     },
     {
       "id": "dbb65e91e76b",
@@ -1078,20 +1092,6 @@
       "summary": "Free 2027 GH-700 Study Guide for GitHub Certified: Agentic AI Business Professional (beta). 16 lessons, 40 practice exercises with explanati",
       "title_zh": "LearningPathX/gh-700-study-guide：GitHub 认证的免费 2027 GH-700 学习指南：Agentic AI Business Professional（测试版）。 16 节课，40 个带解释的练习",
       "summary_zh": "GitHub 认证的免费 2027 GH-700 学习指南：Agentic AI Business Professional（测试版）。 16 节课，40 个带解释的练习"
-    },
-    {
-      "id": "c78c080ecb10",
-      "title": "LearningPathX/az-401-study-guide：Free 2027 AZ-401 Study Guide for Microsoft Certified: Agentic DevOps Engineer Expert (b",
-      "url": "https://github.com/LearningPathX/az-401-study-guide",
-      "source": "GitHub",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797385813,
-      "fetched_at": 1797466701,
-      "summary": "Free 2027 AZ-401 Study Guide for Microsoft Certified: Agentic DevOps Engineer Expert (beta). 20 lessons, 63 practice exercises with explanat",
-      "title_zh": "LearningPathX/az-401-study-guide：Microsoft 认证的免费 2027 AZ-401 学习指南：Agentic DevOps 工程师专家（测试版）。 20 节课，63 个带解释的练习",
-      "summary_zh": "Microsoft 认证的免费 2027 AZ-401 学习指南：Agentic DevOps 工程师专家（测试版）。 20 节课，63 个带解释的练习"
     },
     {
       "id": "3b153d50c7bd",
