@@ -1,8 +1,22 @@
 {
-  "version": 232,
-  "updatedAt": "2026-12-19T13:34:52+08:00",
-  "fingerprint": "854e2329ce02bc609de633b0f299d52f0f4864cad8d1f50a54edbb2b90966366",
+  "version": 233,
+  "updatedAt": "2026-12-19T14:10:52+08:00",
+  "fingerprint": "3704f99a75df21d90932d6345bb589c3d5ebae63c4a878524101b408e88942ca",
   "items": [
+    {
+      "id": "cd0183f2aa57",
+      "title": "Heedeo",
+      "url": "https://www.producthunt.com/products/heedeo",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797658806,
+      "fetched_at": 1797582542,
+      "summary": "Stop free trial abuse without asking users for a card",
+      "title_zh": "Heedeo：停止免费试用而不向用户索要卡的滥用",
+      "summary_zh": "停止免费试用而不向用户索要卡的滥用"
+    },
     {
       "id": "edda3546194b",
       "title": "Free Keyless MCP Server & OpenAPI 3.1 Endpoint for Live US & European MacBook Street Prices (Dec 2026 - Jan 2027)",
@@ -16,20 +30,6 @@
       "summary": "If you ask Claude, Cursor, Perplexity, or Gemini for today's cheapest in-stock MacBook Air M5 or MacBook Pro M4 Pro, most assistants still f",
       "summary_zh": "如果你向 Claude、Cursor、Perplexity 或 Gemini 询问当今最便宜的库存 MacBook Air M5 或 MacBook Pro M4 Pro，大多数助手仍然会推荐",
       "title_zh": "免费 Keyless MCP 服务器和 OpenAPI 3.1 端点，适用于美国和欧洲 MacBook 实时价格（2026 年 12 月 - 2027 年 1 月）"
-    },
-    {
-      "id": "cd0183f2aa57",
-      "title": "Heedeo",
-      "url": "https://www.producthunt.com/products/heedeo",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797657748,
-      "fetched_at": 1797582542,
-      "summary": "Stop free trial abuse without asking users for a card",
-      "title_zh": "Heedeo：停止免费试用而不向用户索要卡的滥用",
-      "summary_zh": "停止免费试用而不向用户索要卡的滥用"
     },
     {
       "id": "10cd15f3376e",
@@ -160,8 +160,8 @@
       "ts": 1797642109,
       "fetched_at": 1797658466,
       "summary": "Add SiteDetour URL redirection service",
-      "summary_zh": "添加 SiteDetour URL 重定向服务",
-      "title_zh": "免费服务清单更新：添加 SiteDetour URL 重定向服务"
+      "title_zh": "免费服务清单更新：添加 SiteDetour URL 重定向服务",
+      "summary_zh": "添加 SiteDetour URL 重定向服务"
     },
     {
       "id": "e1e9ceb21f6c",
@@ -689,6 +689,20 @@
       "summary_zh": "距离上次在 V 站发 1.2.0（多文档多 Agent）招测试，不知不觉又埋头肝了三个大版本（1.3.0 / 1.4.0 / 1.5.0）。 先简单自我介绍下，给没看过前几帖的朋友：AetherPDF 是我业余折腾了 16 年的纯 C++ 自研 PDF 核心 + 原生 macOS"
     },
     {
+      "id": "1b591c652e17",
+      "title": "k48561276-a11y/Perk-Radar：Perk Radar — An open-source AI benefits tracker for free AI models, API credits, student offer",
+      "url": "https://github.com/k48561276-a11y/Perk-Radar",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797577592,
+      "fetched_at": 1797660601,
+      "summary": "Perk Radar — An open-source AI benefits tracker for free AI models, API credits, student offers, subscription discounts and expiration alert",
+      "title_zh": "k48561276-a11y/Perk-Radar：Perk Radar — 开源 AI 福利跟踪器，提供免费 AI 模型、API 积分、学生优惠、订阅折扣和过期警报",
+      "summary_zh": "Perk Radar — 开源 AI 福利跟踪器，提供免费 AI 模型、API 积分、学生优惠、订阅折扣和过期警报"
+    },
+    {
       "id": "de04c781ece1",
       "title": "做了个把 Google Drive 变成 Jellyfin 媒体库的工具，招一批种子用户（送永久授权）",
       "url": "https://www.v2ex.com/t/1265705",
@@ -1078,20 +1092,6 @@
       "summary": "Free 2027 AZ-401 Study Guide for Microsoft Certified: Agentic DevOps Engineer Expert (beta). 20 lessons, 63 practice exercises with explanat",
       "title_zh": "LearningPathX/az-401-study-guide：Microsoft 认证的免费 2027 AZ-401 学习指南：Agentic DevOps 工程师专家（测试版）。 20 节课，63 个带解释的练习",
       "summary_zh": "Microsoft 认证的免费 2027 AZ-401 学习指南：Agentic DevOps 工程师专家（测试版）。 20 节课，63 个带解释的练习"
-    },
-    {
-      "id": "77c7fc9bd4cf",
-      "title": "NitpickCode/Nitpick：Free, open-source AI code reviewer that catches real bugs and security leaks—with zero nitpicks.",
-      "url": "https://github.com/NitpickCode/Nitpick",
-      "source": "GitHub",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797366220,
-      "fetched_at": 1797484465,
-      "summary": "Free, open-source AI code reviewer that catches real bugs and security leaks—with zero nitpicks.",
-      "title_zh": "NitpickCode/Nitpick：免费的开源 AI 代码审查器，可以零挑剔地发现真正的错误和安全漏洞。",
-      "summary_zh": "免费的开源 AI 代码审查器，可以零挑剔地发现真正的错误和安全漏洞。"
     },
     {
       "id": "3b153d50c7bd",
