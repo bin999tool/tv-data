@@ -1,8 +1,34 @@
 {
-  "version": 281,
-  "updatedAt": "2026-12-21T02:23:04+08:00",
-  "fingerprint": "088fcd053103e583dcc38674a7f1d00b386b26b1ca1c0f7ac936754b75659059",
+  "version": 282,
+  "updatedAt": "2026-12-21T03:15:57+08:00",
+  "fingerprint": "972ed3f0f5c1ad741a86bbb222aee25095ed918a5c593452e8305d4a155a8d17",
   "items": [
+    {
+      "id": "818f70a1d3e4",
+      "title": "甲骨文升级 PAYG 秒开 2H12G ARM，原来是真的！！！",
+      "url": "https://www.nodeseek.com/post-1144074-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797793284,
+      "fetched_at": 1797794104,
+      "summary": "今天先抢到了AMD小鸡，又查了免费号和升级号的区别，纠结半天，最后让Muse给我拿了主意：升。刚收到升级邮件，进后台打算手动抢一下，抢不到再挂脚本。找到之前建的堆栈，点运行，一次出金！！！34秒建完。圣何塞，2核12G，50G硬盘。明天再附NQ。",
+      "summary_zh": "今天先抢到了AMD小鸡，又查了免费号和升级号的区别，纠结半天，最后让Muse给我拿了主意：升。刚收到升级邮件，进后台打算手动抢一下，抢不到再挂脚本。找到之前建的堆栈，点运行，一次出金！！！34秒建完。圣何塞，2核12G，50G硬盘。明天再附NQ。"
+    },
+    {
+      "id": "fae29c76966e",
+      "title": "已严肃参与Bero充值赠送20%",
+      "url": "https://www.nodeseek.com/post-1144061-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797791275,
+      "fetched_at": 1797794104,
+      "summary": "趁今天充值送20%，叠加之前吃上的20%圣诞续费折，把手里这台Bero69€的下期续费安排上了续费原价：69€/年叠20%续费折：55.2€叠今日充值送20%：实付46€，到账刚好55.2€（强迫症极度舒适）折下来相当于原价6.67折，直接省了23€。自动续费已开启，到期日顺延到",
+      "summary_zh": "趁今天充值送20%，叠加之前吃上的20%圣诞续费折，把手里这台Bero69€的下期续费安排上了续费原价：69€/年叠20%续费折：55.2€叠今日充值送20%：实付46€，到账刚好55.2€（强迫症极度舒适）折下来相当于原价6.67折，直接省了23€。自动续费已开启，到期日顺延到"
+    },
     {
       "id": "b7d284a87181",
       "title": "Won something in the ServerHost giveaway!",
@@ -14,8 +40,8 @@
       "ts": 1797789824,
       "fetched_at": 1797790939,
       "summary": "(Sorry in advance, my English isn't great, so I asked Gemini to help translate this!) Hey everyone, I'm still pretty new here on LET, and th",
-      "summary_zh": "（提前抱歉，我的英语不太好，所以我请 Gemini 帮忙翻译一下！）大家好，我在 LET 上还是个新手，而且",
-      "title_zh": "在 ServerHost 赠品中赢得了一些东西！"
+      "title_zh": "在 ServerHost 赠品中赢得了一些东西！",
+      "summary_zh": "（提前抱歉，我的英语不太好，所以我请 Gemini 帮忙翻译一下！）大家好，我在 LET 上还是个新手，而且"
     },
     {
       "id": "5e9eb5bfa0f7",
@@ -323,19 +349,6 @@
       "summary_zh": "添加虚拟主机"
     },
     {
-      "id": "d13834d8b0fc",
-      "title": "Maxlayer Cloud 免费赠送 $100 额度，无需绑定银行卡，BaaS 留档",
-      "url": "https://www.nodeseek.com/post-1142775-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797746064,
-      "fetched_at": 1797746695,
-      "summary": "📣Maxlayer是一个云平台，可以直接部署应用和数据库，无需自行管理服务器。💯🆓✍️可以用来做什么？☑️托管网站、API、机器人和后端服务☑️直接从GitHub/GitLab部署代码，每次推送代码自动更新☑️为应用搭配PostgreSQL、MySQL、MongoDB或Redis",
-      "summary_zh": "📣Maxlayer是一个云平台，可以直接部署应用和数据库，无需自行管理服务器。💯🆓✍️可以用来做什么？☑️托管网站、API、机器人和后端服务☑️直接从GitHub/GitLab部署代码，每次推送代码自动更新☑️为应用搭配PostgreSQL、MySQL、MongoDB或Redis"
-    },
-    {
       "id": "bcd565bf5bfc",
       "title": "美国家庭纯净 IP，纯净度 99%，适合申请 OpenAI、Claude 和美国信用卡，测试期免费送 1GB",
       "url": "https://www.v2ex.com/t/1266040",
@@ -347,19 +360,6 @@
       "fetched_at": 1797746695,
       "summary": "美国家庭 IP。 家庭宽带级纯净 IP，纯净度 99%。 不是机房 IP，也不是广播 IP。 连上之后可以自己查纯净度，ip.kyzroaming.com 就能测。 这个产品适合三类人群。 1、想申请 OpenAI、Claude 这些 AI 账号的人 2、云居民，长期维护美国线上",
       "summary_zh": "美国家庭 IP。 家庭宽带级纯净 IP，纯净度 99%。 不是机房 IP，也不是广播 IP。 连上之后可以自己查纯净度，ip.kyzroaming.com 就能测。 这个产品适合三类人群。 1、想申请 OpenAI、Claude 这些 AI 账号的人 2、云居民，长期维护美国线上"
-    },
-    {
-      "id": "a3b9d3d27c23",
-      "title": "6.6r出一台 Kurun us免费月抛鸡",
-      "url": "https://www.nodeseek.com/post-1142676-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797742582,
-      "fetched_at": 1797742602,
-      "summary": "NQRT,口令，改邮出",
-      "summary_zh": "NQRT,口令，改邮出"
     },
     {
       "id": "0c6c022fbd8b",
