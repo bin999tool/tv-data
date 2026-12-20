@@ -1,7 +1,7 @@
 {
-  "version": 270,
-  "updatedAt": "2026-12-20T17:44:33+08:00",
-  "fingerprint": "f645556492aac93291e7514c688ac40d4a0b4fbd243a9445d9fa4280112a8fcc",
+  "version": 271,
+  "updatedAt": "2026-12-20T18:17:10+08:00",
+  "fingerprint": "8397be94884245f01a8c79b2592acad91ee84651e86d1bf7f3fb77f68234e33a",
   "items": [
     {
       "id": "d640afc4730f",
@@ -16,6 +16,20 @@
       "summary": "If you want to build real AI Agents in Python without paying for API credits upfront, Google Agent Development Kit (ADK) paired with the Gem",
       "summary_zh": "如果您想在 Python 中构建真正的 AI 代理而无需预先支付 API 积分，则可以将 Google Agent 开发套件 (ADK) 与 Gem 搭配使用",
       "title_zh": "使用 Python 中的 Google ADK 构建您的第一个 AI 代理（免费套餐分步）"
+    },
+    {
+      "id": "cd0183f2aa57",
+      "title": "Heedeo",
+      "url": "https://www.producthunt.com/products/heedeo",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797759237,
+      "fetched_at": 1797582542,
+      "summary": "Stop free trial abuse without asking users for a card",
+      "title_zh": "Heedeo：停止免费试用而不向用户索要卡的滥用",
+      "summary_zh": "停止免费试用而不向用户索要卡的滥用"
     },
     {
       "id": "d7a8ec77a582",
@@ -388,20 +402,6 @@
       "summary": "Originally published at fishpondtools.com . Short answer: for plain pages that don't need a browser, turning 1,000 web pages into Markdown c",
       "summary_zh": "最初发布于fishpondtools.com。简短回答：对于不需要浏览器的普通页面，将 1,000 个网页转换为 Markdown c",
       "title_zh": "URL 与 Markdown API 的比较（2026 年 12 月）：每 1,000 个页面的价格、JavaScript 和免费套餐"
-    },
-    {
-      "id": "cd0183f2aa57",
-      "title": "Heedeo",
-      "url": "https://www.producthunt.com/products/heedeo",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797708000,
-      "fetched_at": 1797582542,
-      "summary": "Stop free trial abuse without asking users for a card",
-      "title_zh": "Heedeo：停止免费试用而不向用户索要卡的滥用",
-      "summary_zh": "停止免费试用而不向用户索要卡的滥用"
     },
     {
       "id": "96a567dcb49b",
