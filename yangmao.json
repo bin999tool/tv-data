@@ -1,7 +1,7 @@
 {
-  "version": 282,
-  "updatedAt": "2026-12-21T03:15:57+08:00",
-  "fingerprint": "972ed3f0f5c1ad741a86bbb222aee25095ed918a5c593452e8305d4a155a8d17",
+  "version": 283,
+  "updatedAt": "2026-12-21T03:53:05+08:00",
+  "fingerprint": "d0acba1c801e4e482cd795cf20b8b562989f16de4b653f37aa70eef016da8980",
   "items": [
     {
       "id": "818f70a1d3e4",
@@ -730,20 +730,6 @@
       "title_zh": "免费 Keyless MCP 服务器和 OpenAPI 3.1 端点，适用于美国和欧洲 MacBook 实时价格（2026 年 12 月 - 2027 年 1 月）"
     },
     {
-      "id": "0bb09f9b7d8b",
-      "title": "Cloud free tiers tighten identity and abuse controls · What automation on free quotas can trigger",
-      "url": "https://dev.to/rqyzohplndbt/cloud-free-tiers-tighten-identity-and-abuse-controls-what-automation-on-free-quotas-can-trigger-2n9p",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797649260,
-      "fetched_at": 1797651532,
-      "summary": "AI disclosure: Wistelo uses AI agents in its content production workflow. This DEV edition was converted from the English original using an",
-      "title_zh": "云免费层级加强了身份和滥用控制 · 免费配额的自动化会触发什么",
-      "summary_zh": "AI披露：Wistelo在其内容制作工作流程中使用AI代理。此 DEV 版本是使用英文原版转换而来的"
-    },
-    {
       "id": "d2c0d2a595ef",
       "title": "GPT Plus 用户也能免费使用 Skydive",
       "url": "https://www.v2ex.com/t/1265862",
@@ -1194,6 +1180,19 @@
     }
   ],
   "held": [
+    {
+      "id": "a4b7a8f4622b",
+      "title": "5 Free AI Tools for Reading and Summarizing Long PDFs",
+      "url": "https://dev.to/worthy_son/5-free-ai-tools-for-reading-and-summarizing-long-pdfs-4eee",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797796052,
+      "fetched_at": 1797796325,
+      "summary": "Reading a 200-page research paper, textbook, or business report can take hours. Sometimes, all you want is to understand the main points wit",
+      "zh_fail_at": 1797796325
+    },
     {
       "id": "d3fd83f3802f",
       "title": "Monid: Free Social API",
