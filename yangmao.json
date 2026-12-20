@@ -1,7 +1,7 @@
 {
-  "version": 268,
-  "updatedAt": "2026-12-20T15:44:46+08:00",
-  "fingerprint": "2e063892b2455fa160463c3762d844167c6262efb029dee66ea1cf4406ff4f25",
+  "version": 269,
+  "updatedAt": "2026-12-20T16:28:02+08:00",
+  "fingerprint": "0b49ac8a300ba36d4996a8792a22e5c4db3c31a01b29c1c036ceb8444ef5ac04",
   "items": [
     {
       "id": "d7a8ec77a582",
@@ -68,6 +68,20 @@
       "fetched_at": 1797749700,
       "summary": "今天手气不佳，转到0.5欧赠金，不过充值活动出来了，可惜不是8折充值，是充值送20%，100/120=83.3%，大概就八三折的样子。之前和大伙讨论的是今年先充值，明年搭着折扣续费，有些小伙伴到期时间在明年12.24以前的，充值后直接就可以达成目标了，我的话还得蹲明年的折扣续费活",
       "summary_zh": "今天手气不佳，转到0.5欧赠金，不过充值活动出来了，可惜不是8折充值，是充值送20%，100/120=83.3%，大概就八三折的样子。之前和大伙讨论的是今年先充值，明年搭着折扣续费，有些小伙伴到期时间在明年12.24以前的，充值后直接就可以达成目标了，我的话还得蹲明年的折扣续费活"
+    },
+    {
+      "id": "011e7d3e7cca",
+      "title": "免费服务清单更新：Add Reverhost",
+      "url": "https://github.com/ripienaar/free-for-dev/commit/d6b06e0e2597ce9a75b47e4bd68492d20849fda8",
+      "source": "free-for-dev",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797748964,
+      "fetched_at": 1797755233,
+      "summary": "Add Reverhost",
+      "summary_zh": "添加虚拟主机",
+      "title_zh": "免费服务清单更新：添加虚拟主机"
     },
     {
       "id": "d13834d8b0fc",
@@ -700,20 +714,6 @@
       "summary": "Local OpenAI-compatible gateway for free-tier models",
       "title_zh": "TkgJamuKeliling/gretong：适用于免费套餐模型的本地 OpenAI 兼容网关",
       "summary_zh": "适用于免费套餐模型的本地 OpenAI 兼容网关"
-    },
-    {
-      "id": "dbb65e91e76b",
-      "title": "免费服务清单更新：Add SiteDetour URL redirection service",
-      "url": "https://github.com/ripienaar/free-for-dev/commit/6475b5fa8a7981d5f07a7fbf86e42d6cc7b54d61",
-      "source": "free-for-dev",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797642109,
-      "fetched_at": 1797658466,
-      "summary": "Add SiteDetour URL redirection service",
-      "title_zh": "免费服务清单更新：添加 SiteDetour URL 重定向服务",
-      "summary_zh": "添加 SiteDetour URL 重定向服务"
     },
     {
       "id": "74c5302b08f1",
