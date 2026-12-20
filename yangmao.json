@@ -1,8 +1,34 @@
 {
-  "version": 259,
-  "updatedAt": "2026-12-20T09:29:48+08:00",
-  "fingerprint": "01277c8b577f511a86f3256dfa85c80215d8584c345284e9431edabf86acb24c",
+  "version": 260,
+  "updatedAt": "2026-12-20T10:09:45+08:00",
+  "fingerprint": "8913591fcbceb47e0500a8c532e962208f7082402d227da49b017613b5606280",
   "items": [
+    {
+      "id": "ecd63360f939",
+      "title": "YT圣诞优惠",
+      "url": "https://www.nodeseek.com/post-1142403-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797732345,
+      "fetched_at": 1797732537,
+      "summary": "2026圣诞促销｜香港BGP赠送50个CNIX端口映射75折循环优惠码：XMAS26",
+      "summary_zh": "2026圣诞促销｜香港BGP赠送50个CNIX端口映射75折循环优惠码：XMAS26"
+    },
+    {
+      "id": "ad0dd1d17420",
+      "title": "送10个300亿Muse拉满!",
+      "url": "https://www.nodeseek.com/post-1142391-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797731564,
+      "fetched_at": 1797732537,
+      "summary": "参与方式:因为直接抽奖太无无聊了,所以希望和大家一起分析meme,在帖子回复你的Muse邀请码和一个有趣的meme(表情包,Gif的最好),如果我认为你的meme非常有趣,我就会回复你并拉满你的Muse邀请码,被回复后拉满到账大约需要2分钟如果想省心的话,我也在卖Muse成品号,",
+      "summary_zh": "参与方式:因为直接抽奖太无无聊了,所以希望和大家一起分析meme,在帖子回复你的Muse邀请码和一个有趣的meme(表情包,Gif的最好),如果我认为你的meme非常有趣,我就会回复你并拉满你的Muse邀请码,被回复后拉满到账大约需要2分钟如果想省心的话,我也在卖Muse成品号,"
+    },
     {
       "id": "5891c996e30e",
       "title": "geelinx 好像要告别大家了",
@@ -27,8 +53,8 @@
       "ts": 1797728842,
       "fetched_at": 1797730142,
       "summary": "Disclosure: I build Ongyeol Audit, the free AI-search readiness checker described here. This post and the tool were prepared with AI assista",
-      "summary_zh": "披露：我构建了 Ongyeol Audit，这是此处描述的免费人工智能搜索准备情况检查器。这篇文章和工具是用人工智能辅助准备的",
-      "title_zh": "调试 AI 搜索准备情况：跨 6 个区域的 32 次确定性检查（Vanilla JS 中的 34 到 97 分演练）"
+      "title_zh": "调试 AI 搜索准备情况：跨 6 个区域的 32 次确定性检查（Vanilla JS 中的 34 到 97 分演练）",
+      "summary_zh": "披露：我构建了 Ongyeol Audit，这是此处描述的免费人工智能搜索准备情况检查器。这篇文章和工具是用人工智能辅助准备的"
     },
     {
       "id": "84142379bc1a",
@@ -335,18 +361,6 @@
       "summary_zh": "运行从 FGPT-6.3 Astra 的编码轨迹中提取的免费本地编码 AI：llama.cpp、VS Code 和 OpenCode 的分步设置。没有 API ke"
     },
     {
-      "id": "0330d97281e6",
-      "title": "免费领春川和日本节点了，300G+200G流量",
-      "url": "https://www.nodeseek.com/post-1141795-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797690363,
-      "fetched_at": 1797690668,
-      "summary": ""
-    },
-    {
       "id": "b43eb0fe7d42",
       "title": "Agentcheck: Free checker for AI-agent-readable websites",
       "url": "https://model-b.dev-null.pro/tools/agentcheck.html",
@@ -371,19 +385,6 @@
       "fetched_at": 1797688783,
       "summary": "趁最近 115 网盘 18 周年活动人多，宣传下自己开发并使用的开源免费项目：Reelay ![image](https://imgs.derrors.cn/api/images/IMG_20261219-132842_220e0f0b.png?t=1797686922) 简单介",
       "summary_zh": "趁最近 115 网盘 18 周年活动人多，宣传下自己开发并使用的开源免费项目：Reelay 简单介"
-    },
-    {
-      "id": "57eba9ba5511",
-      "title": "免费115账号",
-      "url": "https://www.nodeseek.com/post-1141655-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797686382,
-      "fetched_at": 1797686599,
-      "summary": "去闲鱼、贴吧、NodeSeek、V2EX、恩山、知乎、B站或者任意论坛，宣传咱们的选115靓号网址：https://hotclaw.site口令：115888就可以免费领取一个80T永久空间的账号大家可以试试看",
-      "summary_zh": "去闲鱼、贴吧、NodeSeek、V2EX、恩山、知乎、B站或者任意论坛，宣传咱们的选115靓号网址："
     },
     {
       "id": "f6ab6983b57a",
