@@ -1,8 +1,21 @@
 {
-  "version": 277,
-  "updatedAt": "2026-12-20T23:15:08+08:00",
-  "fingerprint": "e41430ff85130ad6fb52c9d0cb5705823e745e67ec2b10cad4adf520b624c19c",
+  "version": 278,
+  "updatedAt": "2026-12-20T23:55:08+08:00",
+  "fingerprint": "ca3724797784ef205cbe70b6ffce4e3f9a23ea15db8542cf7d557275f289a91a",
   "items": [
+    {
+      "id": "766f06fe3eeb",
+      "title": "TransferGo 新人奖励更新：£10 + 12月特别奖励£5，合计15英镑！",
+      "url": "https://www.nodeseek.com/post-1143890-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797781975,
+      "fetched_at": 1797782061,
+      "summary": "🔥TransferGo新人奖励更新：£10+£5，合计15英镑！既能薅汇款奖励，还能顺便开通海外账户，最近又发现了几个非常实用的新功能！邀请码：316888TransferGo不仅支持跨境汇款，还提供英国个人账户、欧元IBAN和免费英国Visa卡。带地址的账户对账单也可以用于Su",
+      "summary_zh": "🔥TransferGo新人奖励更新：£10+£5，合计15英镑！既能薅汇款奖励，还能顺便开通海外账户，最近又发现了几个非常实用的新功能！邀请码：316888TransferGo不仅支持跨境汇款，还提供英国个人账户、欧元IBAN和免费英国Visa卡。带地址的账户对账单也可以用于Su"
+    },
     {
       "id": "0483e402e044",
       "title": "Gemini学生验证相关",
@@ -79,8 +92,8 @@
       "ts": 1797768287,
       "fetched_at": 1797776937,
       "summary": "fix url typo",
-      "summary_zh": "修复网址拼写错误",
-      "title_zh": "免费服务清单更新：修复网址拼写错误"
+      "title_zh": "免费服务清单更新：修复网址拼写错误",
+      "summary_zh": "修复网址拼写错误"
     },
     {
       "id": "c862d48002dc",
@@ -306,19 +319,6 @@
       "fetched_at": 1797739865,
       "summary": "合着我明年续费才花59.3o就可以了，立省30o，虽然超售，但是59o一年的这么高配置还要什么自行车",
       "summary_zh": "合着我明年续费才花59.3o就可以了，立省30o，虽然超售，但是59o一年的这么高配置还要什么自行车"
-    },
-    {
-      "id": "592034d89f9d",
-      "title": "gemini ultra 5x 没有拉闸啊",
-      "url": "https://www.nodeseek.com/post-1142575-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797739436,
-      "fetched_at": 1797739865,
-      "summary": "刚升级的，依然可以免费升级",
-      "summary_zh": "刚升级的，依然可以免费升级"
     },
     {
       "id": "0c6c022fbd8b",
