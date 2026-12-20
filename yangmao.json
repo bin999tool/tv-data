@@ -1,8 +1,47 @@
 {
-  "version": 263,
-  "updatedAt": "2026-12-20T12:11:42+08:00",
-  "fingerprint": "cfc8e496d1e33c4cce991a06a0910d8ee8beccbedc73f1398092ae13ea984d0e",
+  "version": 264,
+  "updatedAt": "2026-12-20T12:57:09+08:00",
+  "fingerprint": "0a59ade40fc7cc00898cce127f6f97bd4354a72551e8c83f3ecdc80c9ce23a44",
   "items": [
+    {
+      "id": "a3b9d3d27c23",
+      "title": "6.6r出一台 Kurun us免费月抛鸡",
+      "url": "https://www.nodeseek.com/post-1142676-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797742582,
+      "fetched_at": 1797742602,
+      "summary": "NQRT,口令，改邮出",
+      "summary_zh": "NQRT,口令，改邮出"
+    },
+    {
+      "id": "4b0083ceb1b0",
+      "title": "[NQ] Kurun US三网精品 月抛免费鸡",
+      "url": "https://www.nodeseek.com/post-1142668-1",
+      "source": "NodeSeek",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797742390,
+      "fetched_at": 1797742602,
+      "summary": "💻基本信息++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[1m硬件质量体检报告：[36m154.31.*.*[0m[4mhttps://github.com/xykt",
+      "summary_zh": "💻基本信息++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[1m硬件质量体检报告：[36m154.31.*.*[0m[4m"
+    },
+    {
+      "id": "df114e799e5f",
+      "title": "免费的地址证明生成网站",
+      "url": "https://www.nodeseek.com/post-1142657-1",
+      "source": "NodeSeek",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797742111,
+      "fetched_at": 1797742602,
+      "summary": "兄弟们群里大佬@ajaxliu做的公益地址生成网站。原帖https://www.nodeseek.com/post-1142652-1限制ip1免费次数，换个ip就刷新了。大佬说本来就公益不管了。让我吃点aff用oneTool制作排版测试和教学用的账单样例，预览免费。新IP接受邀",
+      "summary_zh": "兄弟们群里大佬@ajaxliu做的公益地址生成网站。原帖"
+    },
     {
       "id": "62daccdbfa19",
       "title": "bero也太爽了，89o的机器，自动续费8折，现在充值余额送20%",
@@ -40,8 +79,8 @@
       "ts": 1797739251,
       "fetched_at": 1797739865,
       "summary": "Google DeepMind has released EmbeddingGemma for Biomedicine, a free AI model that lets hospitals search X-rays, doctors' notes and genetic d",
-      "summary_zh": "谷歌 DeepMind 发布了 EmbeddingGemma for Biomedicine，这是一个免费的人工智能模型，可以让医院搜索 X 光片、医生笔记和基因数据",
-      "title_zh": "谷歌为医院提供免费人工智能，将患者数据保留在内部"
+      "title_zh": "谷歌为医院提供免费人工智能，将患者数据保留在内部",
+      "summary_zh": "谷歌 DeepMind 发布了 EmbeddingGemma for Biomedicine，这是一个免费的人工智能模型，可以让医院搜索 X 光片、医生笔记和基因数据"
     },
     {
       "id": "194fd8f02033",
@@ -293,44 +332,6 @@
       "summary": "Stop free trial abuse without asking users for a card",
       "title_zh": "Heedeo：停止免费试用而不向用户索要卡的滥用",
       "summary_zh": "停止免费试用而不向用户索要卡的滥用"
-    },
-    {
-      "id": "b71eab841fc5",
-      "title": "GPT 免费试用教程",
-      "url": "https://www.nodeseek.com/post-1142167-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797706261,
-      "fetched_at": 1797707650,
-      "summary": "支付宝左上角改美国，搜pockytshop进去点chatgpt，有个虚拟卡，买最低20刀地址随便生成一个免税州真实地址，然后，手里的试用号就能直接0元订阅了。甚至那个20刀的卡都能出了，直接0元白嫖",
-      "summary_zh": "支付宝左上角改美国，搜pockytshop进去点chatgpt，有个虚拟卡，买最低20刀地址随便生成一个免税州真实地址，然后，手里的试用号就能直接0元订阅了。甚至那个20刀的卡都能出了，直接0元白嫖"
-    },
-    {
-      "id": "1e0cb3da91f6",
-      "title": "免费领取115网盘80T空间账号",
-      "url": "https://www.nodeseek.com/post-1142147-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797703840,
-      "fetched_at": 1797704929,
-      "summary": "去闲鱼、贴吧、NodeSeek、V2EX、恩山、知乎、B站或者任意论坛，宣传咱们的选115靓号网址：https://hotclaw.site口令：115888就可以免费领取一个80T永久空间的账号",
-      "summary_zh": "去闲鱼、贴吧、NodeSeek、V2EX、恩山、知乎、B站或者任意论坛，宣传咱们的选115靓号网址："
-    },
-    {
-      "id": "73479aa6be2d",
-      "title": "一些BIN 查询工具和免费API整理 留档",
-      "url": "https://www.nodeseek.com/post-1142104-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797700762,
-      "fetched_at": 1797700955,
-      "summary": ""
     },
     {
       "id": "96a567dcb49b",
