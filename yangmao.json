@@ -1,8 +1,22 @@
 {
-  "version": 257,
-  "updatedAt": "2026-12-20T07:23:53+08:00",
-  "fingerprint": "ec181a4db6c681dee66f79c64faca6bea4a71d5938980c4fafe663c3227000d6",
+  "version": 258,
+  "updatedAt": "2026-12-20T08:33:55+08:00",
+  "fingerprint": "1fbea8ef585897866b0e36ca83b4d3359ff5bf23ba1bf49e154a367e79e35009",
   "items": [
+    {
+      "id": "84142379bc1a",
+      "title": "AI Presentation Makers in 2026: Free Plans Compared",
+      "url": "https://dev.to/korealivingguide/ai-presentation-makers-in-2026-free-plans-compared-2loj",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797726039,
+      "fetched_at": 1797726788,
+      "summary": "If you make slides regularly, the important question is not which AI presentation tool creates the prettiest first draft. It is what the fre",
+      "summary_zh": "如果您定期制作幻灯片，重要的问题不是哪种人工智能演示工具可以创建最漂亮的初稿。这就是自由",
+      "title_zh": "2026 年 AI 演示制作者：免费计划比较"
+    },
     {
       "id": "dd8fd151cf6b",
       "title": "约合6.67折，bero果然是至少续费8折+充赠20％叠加",
@@ -819,20 +833,6 @@
       "summary": "Disclosure: I build Ongyeol Lab, the free PetLabel label-check tool linked in this post. Korea is rewriting the labelling standard for dog a",
       "summary_zh": "披露：我构建了 Ongyeol Lab，这是本文中链接的免费 PetLabel 标签检查工具。韩国正在重写狗a标签标准",
       "title_zh": "韩国宠物食品标签规则2028年发生变化：饲料管理法附件表15 2 · 14项标签项目 · 674项标准成分 · 免费Che"
-    },
-    {
-      "id": "f8f32a05c71c",
-      "title": "Mistral 5 مجانًا: كيفية استخدام Nano و Flash بدون أي تكلفة",
-      "url": "https://dev.to/yusuf_khalidd/mistral-5-mjnan-kyfy-stkhdm-nano-w-flash-bdwn-y-tklf-ej5",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797589179,
-      "fetched_at": 1797591008,
-      "summary": "هل Mistral 5 مجاني بالفعل؟ المسار الوحيد الموثّق بـ $0 وكيفية اختباره محليًا يمكنك استخدام Mistral 5 مجانًا بطريقة واحدة موثّقة: تنزيل الأوز",
-      "summary_zh": "米斯特拉尔 5 真的免费吗？唯一记录的 0 美元路径以及如何在本地测试它您可以免费使用 Mistral 5 一种记录的方法：下载 Oz",
-      "title_zh": "Mistral 5 免费：如何免费使用 Nano 和 Flash"
     },
     {
       "id": "e1347b98b424",
