@@ -1,8 +1,35 @@
 {
-  "version": 258,
-  "updatedAt": "2026-12-20T08:33:55+08:00",
-  "fingerprint": "1fbea8ef585897866b0e36ca83b4d3359ff5bf23ba1bf49e154a367e79e35009",
+  "version": 259,
+  "updatedAt": "2026-12-20T09:29:48+08:00",
+  "fingerprint": "01277c8b577f511a86f3256dfa85c80215d8584c345284e9431edabf86acb24c",
   "items": [
+    {
+      "id": "5891c996e30e",
+      "title": "geelinx 好像要告别大家了",
+      "url": "https://www.nodeseek.com/post-1142346-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797729405,
+      "fetched_at": 1797730142,
+      "summary": "老板之前还照顾那些买了抽奖机的朋友，赠送了一台Geelinx-Lion，性能挺强的不过从昨天下午到现在已经失联了，估计也是时候要告别大家了https://monitor.onapi.cc/node/25",
+      "summary_zh": "老板之前还照顾那些买了抽奖机的朋友，赠送了一台Geelinx-Lion，性能挺强的不过从昨天下午到现在已经失联了，估计也是时候要告别大家了"
+    },
+    {
+      "id": "335dd889f9ab",
+      "title": "Debugging AI Search Readiness: 32 Deterministic Checks Across 6 Areas (34 to 97 Score Walkthrough in Vanilla JS)",
+      "url": "https://dev.to/ongyeollab/debugging-ai-search-readiness-32-deterministic-checks-across-6-areas-34-97-score-walkthrough-in-30pp",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797728842,
+      "fetched_at": 1797730142,
+      "summary": "Disclosure: I build Ongyeol Audit, the free AI-search readiness checker described here. This post and the tool were prepared with AI assista",
+      "summary_zh": "披露：我构建了 Ongyeol Audit，这是此处描述的免费人工智能搜索准备情况检查器。这篇文章和工具是用人工智能辅助准备的",
+      "title_zh": "调试 AI 搜索准备情况：跨 6 个区域的 32 次确定性检查（Vanilla JS 中的 34 到 97 分演练）"
+    },
     {
       "id": "84142379bc1a",
       "title": "AI Presentation Makers in 2026: Free Plans Compared",
@@ -371,19 +398,6 @@
       "summary": "Free Fire Jwt Api source Code Ob56",
       "title_zh": "xpowner99090/Free-Fire-Jwt-Api-：免费 Fire Jwt Api 源代码 Ob56",
       "summary_zh": "免费 Fire Jwt Api 源代码 Ob56"
-    },
-    {
-      "id": "6f722cf131a9",
-      "title": "Gemini Pro学生订阅收到免费续期",
-      "url": "https://www.nodeseek.com/post-1141585-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797683865,
-      "fetched_at": 1797683919,
-      "summary": "收到邮件，不用重新认证",
-      "summary_zh": "收到邮件，不用重新认证"
     },
     {
       "id": "b3ff97b0a9da",
@@ -819,20 +833,6 @@
       "fetched_at": 1797595521,
       "summary": "https://github.com/cloveric/tarobird-voice ![image](https://i.postimg.cc/Twcj2k8Z/voice-1-cover.jpg) 其实就是一个 typeless 语音输入一个工具。它支持本地 qwen3 as",
       "summary_zh": "其实就是一个 typeless 语音输入一个工具。它支持本地 qwen3 as"
-    },
-    {
-      "id": "416eb96ea026",
-      "title": "Korea Pet Food Labeling Rules Are Changing in 2028: 사료관리법 별표 15의2 · 14 Label Items · 674 Standard Ingredients · Free Che",
-      "url": "https://dev.to/ongyeollab/korea-pet-food-labeling-rules-are-changing-in-2028-saryogwanribeob-byeolpyo-15yi2-14-label-items-674-standard-4mkg",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797592217,
-      "fetched_at": 1797593047,
-      "summary": "Disclosure: I build Ongyeol Lab, the free PetLabel label-check tool linked in this post. Korea is rewriting the labelling standard for dog a",
-      "summary_zh": "披露：我构建了 Ongyeol Lab，这是本文中链接的免费 PetLabel 标签检查工具。韩国正在重写狗a标签标准",
-      "title_zh": "韩国宠物食品标签规则2028年发生变化：饲料管理法附件表15 2 · 14项标签项目 · 674项标准成分 · 免费Che"
     },
     {
       "id": "e1347b98b424",
