@@ -1,8 +1,34 @@
 {
-  "version": 272,
-  "updatedAt": "2026-12-20T19:24:39+08:00",
-  "fingerprint": "c5e20eec15e9f59d437cd1d9b9b4b21837676d72a5ba917e9d998fe9c538d650",
+  "version": 273,
+  "updatedAt": "2026-12-20T19:58:00+08:00",
+  "fingerprint": "8a32aa14fdb321717677810b23bcddfddd033bbda96591eac55b7f3fd31b3e68",
   "items": [
+    {
+      "id": "c862d48002dc",
+      "title": "嘉立创有好几张免费卷，开着3d打印机，后台挂着ai，感觉自己是造物主了。",
+      "url": "https://www.nodeseek.com/post-1143401-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797767622,
+      "fetched_at": 1797767809,
+      "summary": "RT当一下嘉豪，感慨一下以前大一的时候手搓的时候是真的难，老一辈的工程师怎么过来的。",
+      "summary_zh": "RT当一下嘉豪，感慨一下以前大一的时候手搓的时候是真的难，老一辈的工程师怎么过来的。"
+    },
+    {
+      "id": "1bb13228c3db",
+      "title": "猜bero圣诞24号",
+      "url": "https://www.nodeseek.com/post-1143391-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797767402,
+      "fetched_at": 1797767809,
+      "summary": "纯猜有24有关epyc6c24g89o充值赠送20%到25号前看10周年和圣诞9950x，首购和续费都有优惠老板活动就是让买1年并且充值完下一年续费金额活动先出续费优惠后出充值赠送这样才是最优折上折（前一年充值赠送加续费优惠）",
+      "summary_zh": "纯猜有24有关epyc6c24g89o充值赠送20%到25号前看10周年和圣诞9950x，首购和续费都有优惠老板活动就是让买1年并且充值完下一年续费金额活动先出续费优惠后出充值赠送这样才是最优折上折（前一年充值赠送加续费优惠）"
+    },
     {
       "id": "17e822552341",
       "title": "免费出懒猫HK-Lite Basic 2027/1/15 (25天)",
@@ -335,32 +361,6 @@
       "fetched_at": 1797732537,
       "summary": "2026圣诞促销｜香港BGP赠送50个CNIX端口映射75折循环优惠码：XMAS26",
       "summary_zh": "2026圣诞促销｜香港BGP赠送50个CNIX端口映射75折循环优惠码：XMAS26"
-    },
-    {
-      "id": "ad0dd1d17420",
-      "title": "送10个300亿Muse拉满!",
-      "url": "https://www.nodeseek.com/post-1142391-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797731564,
-      "fetched_at": 1797732537,
-      "summary": "参与方式:因为直接抽奖太无无聊了,所以希望和大家一起分析meme,在帖子回复你的Muse邀请码和一个有趣的meme(表情包,Gif的最好),如果我认为你的meme非常有趣,我就会回复你并拉满你的Muse邀请码,被回复后拉满到账大约需要2分钟如果想省心的话,我也在卖Muse成品号,",
-      "summary_zh": "参与方式:因为直接抽奖太无无聊了,所以希望和大家一起分析meme,在帖子回复你的Muse邀请码和一个有趣的meme(表情包,Gif的最好),如果我认为你的meme非常有趣,我就会回复你并拉满你的Muse邀请码,被回复后拉满到账大约需要2分钟如果想省心的话,我也在卖Muse成品号,"
-    },
-    {
-      "id": "5891c996e30e",
-      "title": "geelinx 好像要告别大家了",
-      "url": "https://www.nodeseek.com/post-1142346-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797729405,
-      "fetched_at": 1797730142,
-      "summary": "老板之前还照顾那些买了抽奖机的朋友，赠送了一台Geelinx-Lion，性能挺强的不过从昨天下午到现在已经失联了，估计也是时候要告别大家了https://monitor.onapi.cc/node/25",
-      "summary_zh": "老板之前还照顾那些买了抽奖机的朋友，赠送了一台Geelinx-Lion，性能挺强的不过从昨天下午到现在已经失联了，估计也是时候要告别大家了"
     },
     {
       "id": "335dd889f9ab",
