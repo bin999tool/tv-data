@@ -1,8 +1,75 @@
 {
-  "version": 262,
-  "updatedAt": "2026-12-20T11:24:52+08:00",
-  "fingerprint": "d7010a122ddb1f4a2eb59180ac2fdfe89560acb485858118aa19fefdf427e17b",
+  "version": 263,
+  "updatedAt": "2026-12-20T12:11:42+08:00",
+  "fingerprint": "cfc8e496d1e33c4cce991a06a0910d8ee8beccbedc73f1398092ae13ea984d0e",
   "items": [
+    {
+      "id": "62daccdbfa19",
+      "title": "bero也太爽了，89o的机器，自动续费8折，现在充值余额送20%",
+      "url": "https://www.nodeseek.com/post-1142579-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797739515,
+      "fetched_at": 1797739865,
+      "summary": "合着我明年续费才花59.3o就可以了，立省30o，虽然超售，但是59o一年的这么高配置还要什么自行车",
+      "summary_zh": "合着我明年续费才花59.3o就可以了，立省30o，虽然超售，但是59o一年的这么高配置还要什么自行车"
+    },
+    {
+      "id": "592034d89f9d",
+      "title": "gemini ultra 5x 没有拉闸啊",
+      "url": "https://www.nodeseek.com/post-1142575-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797739436,
+      "fetched_at": 1797739865,
+      "summary": "刚升级的，依然可以免费升级",
+      "summary_zh": "刚升级的，依然可以免费升级"
+    },
+    {
+      "id": "0c6c022fbd8b",
+      "title": "Google Gives Hospitals A Free AI That Keeps Patient Data In-House",
+      "url": "https://dev.to/fathomnews/google-gives-hospitals-a-free-ai-that-keeps-patient-data-in-house-33da",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797739251,
+      "fetched_at": 1797739865,
+      "summary": "Google DeepMind has released EmbeddingGemma for Biomedicine, a free AI model that lets hospitals search X-rays, doctors' notes and genetic d",
+      "summary_zh": "谷歌 DeepMind 发布了 EmbeddingGemma for Biomedicine，这是一个免费的人工智能模型，可以让医院搜索 X 光片、医生笔记和基因数据",
+      "title_zh": "谷歌为医院提供免费人工智能，将患者数据保留在内部"
+    },
+    {
+      "id": "194fd8f02033",
+      "title": "5 Free LLM API Tiers That Actually Work for Developers in 2026 (No Credit Card Needed)",
+      "url": "https://dev.to/myusernameis_ai/5-free-llm-api-tiers-that-actually-work-for-developers-in-2026-no-credit-card-needed-3hj",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797737915,
+      "fetched_at": 1797739865,
+      "summary": "If you've been waiting for the perfect excuse to integrate an LLM into your side project, prototype, or internal tool without touching a cre",
+      "summary_zh": "如果您一直在等待完美的借口将法学硕士整合到您的业余项目、原型或内部工具中，而无需接触创意",
+      "title_zh": "2026 年对开发人员实际有效的 5 个免费 LLM API 层级（无需信用卡）"
+    },
+    {
+      "id": "d12714661c2a",
+      "title": "大家知道 Skydive 用量在哪里看",
+      "url": "https://www.v2ex.com/t/1266023",
+      "source": "V2EX",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797737027,
+      "fetched_at": 1797739865,
+      "summary": "我是 plus，听说现在每周赠送 1 小时的 Skydive 使用，但是我没找到在哪里看使用量，只能自己心里大概算下，有点摸瞎",
+      "summary_zh": "我是 plus，听说现在每周赠送 1 小时的 Skydive 使用，但是我没找到在哪里看使用量，只能自己心里大概算下，有点摸瞎"
+    },
     {
       "id": "a76e99602f17",
       "title": "在 Cloudflare Workers 上同时接 Creem 和支付宝，我踩过的 10 个坑（附免费清单）",
@@ -264,32 +331,6 @@
       "ts": 1797700762,
       "fetched_at": 1797700955,
       "summary": ""
-    },
-    {
-      "id": "c9309dc441b6",
-      "title": "Root 你自己的电视：免费应用、tvOS 风格主页、无广告 留档",
-      "url": "https://www.nodeseek.com/post-1142091-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797699997,
-      "fetched_at": 1797700955,
-      "summary": "通过Root获取LG智能电视的完整控制权。目前webOS电视可以通过漏洞获取Root权限，无需付费或LG账号，部分机型约十分钟即可完成。固件更新可能修补漏洞，操作前请检查版本。检查电视版本设置→支持→电视信息，记录webOS主版本。设置→支持→软件更新，记录固件Build版本。打",
-      "summary_zh": "通过Root获取LG智能电视的完整控制权。目前webOS电视可以通过漏洞获取Root权限，无需付费或LG账号，部分机型约十分钟即可完成。固件更新可能修补漏洞，操作前请检查版本。检查电视版本设置→支持→电视信息，记录webOS主版本。设置→支持→软件更新，记录固件Build版本。打"
-    },
-    {
-      "id": "67c18f84cf6e",
-      "title": "Cursor送的免费云电脑有啥特别之处",
-      "url": "https://www.nodeseek.com/post-1142090-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797699926,
-      "fetched_at": 1797700955,
-      "summary": "除了给agent用以外，还有什么功能是muse、grokbot做不了的",
-      "summary_zh": "除了给agent用以外，还有什么功能是muse、grokbot做不了的"
     },
     {
       "id": "96a567dcb49b",
@@ -716,20 +757,6 @@
       "summary_zh": "免费生成图像和视频的最佳人工智能。现实的结果，快速的生成，数百万人每天都在使用它：https://aic"
     },
     {
-      "id": "7d9a02e28482",
-      "title": "Give your AI assistant coupon codes that were tested at a real checkout (free MCP server)",
-      "url": "https://dev.to/cartmavo/give-your-ai-assistant-coupon-codes-that-were-tested-at-a-real-checkout-free-mcp-server-309p",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797609667,
-      "fetched_at": 1797609898,
-      "summary": "Ask an AI assistant for a promo code and it will usually give you one. Whether the store accepts it is another matter: the assistant is repe",
-      "summary_zh": "向人工智能助手索要促销代码，它通常会给你一个。店家是否接受另当别论：助理是repe",
-      "title_zh": "提供在真实结帐时测试过的 AI 助手优惠券代码（免费 MCP 服务器）"
-    },
-    {
       "id": "6cdc6cae259b",
       "title": "PiCockpit is ending their free tier Jan first",
       "url": "https://picockpit.com/raspberry-pi/picockpit-pricing/",
@@ -780,20 +807,6 @@
       "fetched_at": 1797604314,
       "summary": "大家好，来分享一个自己最近折腾的独立项目 —— **天涯客栈**，目前刚进入**公开内测阶段**，不限号、免费、免安装，欢迎各位 V 友来内测捉虫、提建议。 体验地址：https://tianyainn.com/?ref=v2ex （支持游客直接围观并试切老板键；点「立即入栈」起",
       "summary_zh": "大家好，来分享一个自己最近折腾的独立项目 —— **天涯客栈**，目前刚进入**公开内测阶段**，不限号、免费、免安装，欢迎各位 V 友来内测捉虫、提建议。 体验地址： （支持游客直接围观并试切老板键；点「立即入栈」起"
-    },
-    {
-      "id": "730e79ba43f4",
-      "title": "Prepare for Job Interviews With Free AI Tools: A Simple Practice Workflow",
-      "url": "https://dev.to/muthasif_khan_76c5a316563/prepare-for-job-interviews-with-free-ai-tools-a-simple-practice-workflow-1eaf",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797601099,
-      "fetched_at": 1797601563,
-      "summary": "Interview prep feels huge when you try to do everything at once. A smaller loop works better, especially if you are a beginner developer or",
-      "summary_zh": "当你尝试同时完成所有事情时，面试准备的感觉非常重要。较小的循环效果更好，特别是如果您是初学者开发人员或",
-      "title_zh": "使用免费人工智能工具准备工作面试：简单的练习工作流程"
     },
     {
       "id": "f5051b22bc39",
@@ -955,19 +968,6 @@
       "summary": "667 free PBR materials. Preview and edit in 3D, export for Unreal Engine or Blender, query the JSON API, or self-host the library.",
       "title_zh": "corysimmons/pbr：667 种免费 PBR 材料。以 3D 形式预览和编辑、导出为 Unreal Engine 或 Blender、查询 JSON API 或自托管库。",
       "summary_zh": "667 种免费 PBR 材料。以 3D 形式预览和编辑、导出为 Unreal Engine 或 Blender、查询 JSON API 或自托管库。"
-    },
-    {
-      "id": "dd25464efa26",
-      "title": "做了个 2027 运势推演，给大家试用一下 [送 2027 积分]",
-      "url": "https://www.v2ex.com/t/1265678",
-      "source": "V2EX",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797569400,
-      "fetched_at": 1797570258,
-      "summary": "快到年底了，我给自己的小站「天机爻」加了个 2027 运势推演，想请 V 友们试试。 [https://tianjiyao.com/zh/2027-forecast](https://tianjiyao.com/zh/2027-forecast) ---链接在这里 ![天机爻 2",
-      "summary_zh": "快到年底了，我给自己的小站「天机爻」加了个 2027 运势推演，想请 V 友们试试。 [ ---链接在这里"
     },
     {
       "id": "11a2f27a69e3",
