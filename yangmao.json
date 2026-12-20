@@ -1,8 +1,36 @@
 {
-  "version": 283,
-  "updatedAt": "2026-12-21T03:53:05+08:00",
-  "fingerprint": "d0acba1c801e4e482cd795cf20b8b562989f16de4b653f37aa70eef016da8980",
+  "version": 284,
+  "updatedAt": "2026-12-21T04:42:41+08:00",
+  "fingerprint": "110a4267109c2152093968ae646801030d75ff3c0168b42522b2f4405aec796e",
   "items": [
+    {
+      "id": "405deeae23ca",
+      "title": "VDS Germany - 2 vCPUs - 8GB DDR4 - 120GB NVMe - Free Backup - 1Gbps @ 5.99EUR [Limited QTY]",
+      "url": "https://lowendtalk.com/discussion/225271/vds-germany-2-vcpus-8gb-ddr4-120gb-nvme-free-backup-1gbps-5-99eur-limited-qty",
+      "source": "LowEndTalk",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797797052,
+      "fetched_at": 1797799312,
+      "summary": "Hello, community! It’s been a while since I last posted an offer, but the time has come to do so once again. To kick things off, HAZI.ro is",
+      "summary_zh": "你好，社区！自从我上次发布报价以来已经有一段时间了，但现在是时候再次发布报价了。首先，HAZI.ro 是",
+      "title_zh": "VDS 德国 - 2 个 vCPU - 8GB DDR4 - 120GB NVMe - 免费备份 - 1Gbps @ 5.99 欧元 [数量有限]"
+    },
+    {
+      "id": "a4b7a8f4622b",
+      "title": "5 Free AI Tools for Reading and Summarizing Long PDFs",
+      "url": "https://dev.to/worthy_son/5-free-ai-tools-for-reading-and-summarizing-long-pdfs-4eee",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797796052,
+      "fetched_at": 1797796325,
+      "summary": "Reading a 200-page research paper, textbook, or business report can take hours. Sometimes, all you want is to understand the main points wit",
+      "summary_zh": "阅读 200 页的研究论文、教科书或商业报告可能需要几个小时。有时候，你想要的只是了解要点",
+      "title_zh": "5 个用于阅读和总结长 PDF 的免费 AI 工具"
+    },
     {
       "id": "818f70a1d3e4",
       "title": "甲骨文升级 PAYG 秒开 2H12G ARM，原来是真的！！！",
@@ -108,6 +136,20 @@
       "summary": "Hi LET! LiveTerminal.ai – A different kind of VPS Why pay for a big VPS 24/7 when you only need that extra power occasionally? With LiveTerm",
       "title_zh": "LiveTerminal.ai - 12 个月免费试用 2vCPU + 4GB |新年优惠",
       "summary_zh": "嗨，让！ LiveTerminal.ai – 一种不同类型的 VPS 当您只是偶尔需要额外的电源时，为什么要花钱购买大型 VPS 24/7 呢？使用 LiveTerm"
+    },
+    {
+      "id": "35fadc0509c6",
+      "title": "免费服务清单更新：Add xip.nz to DNS services",
+      "url": "https://github.com/ripienaar/free-for-dev/commit/3756bc41e40674eafc1553558b3e26fd83ced386",
+      "source": "free-for-dev",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797783150,
+      "fetched_at": 1797799312,
+      "summary": "Add xip.nz to DNS services",
+      "summary_zh": "将 xip.nz 添加到 DNS 服务",
+      "title_zh": "免费服务清单更新：将 xip.nz 添加到 DNS 服务"
     },
     {
       "id": "cd0183f2aa57",
@@ -524,20 +566,6 @@
       "summary": "I am the developer of Mohnish Island, a free and open source Dynamic Island style live activity pill for Android. I built it with AI assista",
       "summary_zh": "我是 Mohnish Island 的开发者，这是一款适用于 Android 的免费开源 Dynamic Island 风格实时活动平板电脑。我用 AI Assista 构建了它",
       "title_zh": "在没有 INTERNET 许可的情况下为 Android 构建动态岛"
-    },
-    {
-      "id": "86dcacb9530a",
-      "title": "免费服务清单更新：fix yugabyte url",
-      "url": "https://github.com/ripienaar/free-for-dev/commit/ae78c38bc665cb39d94b42591dc4a5465181438f",
-      "source": "free-for-dev",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797694961,
-      "fetched_at": 1797700955,
-      "summary": "fix yugabyte url important: i only got 1c8g even though the docs reports 2c16g; storage unchanged",
-      "title_zh": "免费服务清单更新：修复 yugabyte url 重要：即使文档报告 2c16g，我也只得到 1c",
-      "summary_zh": "修复 yugabyte url 重要：即使文档报告 2c16g，我也只得到 1c8g；存储不变"
     },
     {
       "id": "59a07d9c0d19",
@@ -1180,19 +1208,6 @@
     }
   ],
   "held": [
-    {
-      "id": "a4b7a8f4622b",
-      "title": "5 Free AI Tools for Reading and Summarizing Long PDFs",
-      "url": "https://dev.to/worthy_son/5-free-ai-tools-for-reading-and-summarizing-long-pdfs-4eee",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797796052,
-      "fetched_at": 1797796325,
-      "summary": "Reading a 200-page research paper, textbook, or business report can take hours. Sometimes, all you want is to understand the main points wit",
-      "zh_fail_at": 1797796325
-    },
     {
       "id": "d3fd83f3802f",
       "title": "Monid: Free Social API",
