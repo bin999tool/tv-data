@@ -1,8 +1,35 @@
 {
-  "version": 267,
-  "updatedAt": "2026-12-20T14:55:53+08:00",
-  "fingerprint": "d6e6ddeb5f357c52583df12f1dac1eccc7951a3a666793e58a6dffc5c1f0c04c",
+  "version": 268,
+  "updatedAt": "2026-12-20T15:44:46+08:00",
+  "fingerprint": "2e063892b2455fa160463c3762d844167c6262efb029dee66ea1cf4406ff4f25",
   "items": [
+    {
+      "id": "d7a8ec77a582",
+      "title": "亚马逊的VPS没啥人搞吗?",
+      "url": "https://www.nodeseek.com/post-1142968-1",
+      "source": "NodeSeek",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797752269,
+      "fetched_at": 1797752644,
+      "summary": "亚马逊的VPS没啥人搞吗?很少看到有搞亚马逊的VPS,还是免费的,为啥没看到啥贴子呢呢?",
+      "summary_zh": "亚马逊的VPS没啥人搞吗?很少看到有搞亚马逊的VPS,还是免费的,为啥没看到啥贴子呢呢?"
+    },
+    {
+      "id": "66d3c9865872",
+      "title": "A $0 Homelab Stack: Self-Hosting on Hardware You Already Own",
+      "url": "https://dev.to/northtraildownloads/a-0-homelab-stack-self-hosting-on-hardware-you-already-own-en3",
+      "source": "Dev.to",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797751071,
+      "fetched_at": 1797752644,
+      "summary": "Most homelabs start the same way: an old desktop, a spare drive or two, and a weekend. You don't need to buy anything to get a solid setup r",
+      "summary_zh": "大多数家庭实验室的开始方式都是一样的：一个旧台式机、一两个备用驱动器和一个周末。您无需购买任何东西即可获得可靠的设置",
+      "title_zh": "0 美元的 Homelab 堆栈：在您已经拥有的硬件上自行托管"
+    },
     {
       "id": "bb1b8fb2b8c1",
       "title": "120出Alice&yuusei 永久免费1c1g10g HK v6小鸡",
@@ -306,18 +333,6 @@
       "fetched_at": 1797722597,
       "summary": "性价比爆棚",
       "summary_zh": "性价比爆棚"
-    },
-    {
-      "id": "c3943926dc7d",
-      "title": "Bero 今日开门活动 幸运转盘+充值多送20%",
-      "url": "https://www.nodeseek.com/post-1142243-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797721408,
-      "fetched_at": 1797722597,
-      "summary": ""
     },
     {
       "id": "0b6d07336d16",
@@ -741,20 +756,6 @@
       "summary": "Three days ago I started a zero-budget, 72-hour open-source sprint from a completely fresh account ( 0 followers, 0 repos, 0 reputation). No",
       "summary_zh": "三天前，我从一个全新的帐户（0 个关注者、0 个存储库、0 声誉）开始了零预算、72 小时的开源冲刺。不",
       "title_zh": "72 小时、0 美元预算、全新帐户：来自 3 个存储库和 4 个开发帖子的诚实数字"
-    },
-    {
-      "id": "651721d734a1",
-      "title": "Add an in-app notifications to your app ($0 per message)",
-      "url": "https://dev.to/coo1estguy/add-an-in-app-notifications-to-your-app-0-per-message-3pa2",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797613575,
-      "fetched_at": 1797614440,
-      "summary": "The little bell icon in your app needs a lot of engineering to get right. At surface it looks like a weekend job, here are a few problems yo",
-      "title_zh": "向您的应用添加应用内通知（每条消息 0 美元）",
-      "summary_zh": "应用程序中的小铃铛图标需要大量工程才能正确使用。表面上看起来像是一份周末工作，这里有一些问题你"
     },
     {
       "id": "826d2bf9298b",
