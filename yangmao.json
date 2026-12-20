@@ -1,8 +1,21 @@
 {
-  "version": 264,
-  "updatedAt": "2026-12-20T12:57:09+08:00",
-  "fingerprint": "0a59ade40fc7cc00898cce127f6f97bd4354a72551e8c83f3ecdc80c9ce23a44",
+  "version": 265,
+  "updatedAt": "2026-12-20T13:31:50+08:00",
+  "fingerprint": "0b6b1252dceb670accf5077058e4c178dc72f58d8d82d619c1ca4ca19db090c6",
   "items": [
+    {
+      "id": "17b5c76140b8",
+      "title": "做了个开会时把手机放桌上就能实时画会议地图的 App：MeetCue（不用拉机器人进会）",
+      "url": "https://www.v2ex.com/t/1266038",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "",
+      "expiry": "",
+      "ts": 1797744063,
+      "fetched_at": 1797744592,
+      "summary": "和 V 友分享一下我们做的一款手机端会议辅助 App：**MeetCue**（支持 iPhone、iPad 和 Android）。 之前试过不少 AI 会议纪要工具，实际用下来主要有两个别扭的地方： 1. 很多工具需要往 Zoom / Teams 里拉一个显眼的录音机器人，线下见",
+      "summary_zh": "和 V 友分享一下我们做的一款手机端会议辅助 App：**MeetCue**（支持 iPhone、iPad 和 Android）。 之前试过不少 AI 会议纪要工具，实际用下来主要有两个别扭的地方： 1. 很多工具需要往 Zoom / Teams 里拉一个显眼的录音机器人，线下见"
+    },
     {
       "id": "a3b9d3d27c23",
       "title": "6.6r出一台 Kurun us免费月抛鸡",
@@ -928,19 +941,6 @@
       "summary": "Perk Radar — An open-source AI benefits tracker for free AI models, API credits, student offers, subscription discounts and expiration alert",
       "title_zh": "k48561276-a11y/Perk-Radar：Perk Radar — 开源 AI 福利跟踪器，提供免费 AI 模型、API 积分、学生优惠、订阅折扣和过期警报",
       "summary_zh": "Perk Radar — 开源 AI 福利跟踪器，提供免费 AI 模型、API 积分、学生优惠、订阅折扣和过期警报"
-    },
-    {
-      "id": "de04c781ece1",
-      "title": "做了个把 Google Drive 变成 Jellyfin 媒体库的工具，招一批种子用户（送永久授权）",
-      "url": "https://www.v2ex.com/t/1265705",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797575120,
-      "fetched_at": 1797579529,
-      "summary": "先说明：这是我在做的一个付费软件，现在招种子用户，测试完送永久授权，不是白嫖贴，介意的可以划走。 ## 它解决什么问题 很多人手上有大容量网盘（比如之前那波 Google One 5T），但网盘只是个文件仓库： - 文件夹乱，没有海报墙、没有元数据 - 想用 Infuse / S",
-      "summary_zh": "先说明：这是我在做的一个付费软件，现在招种子用户，测试完送永久授权，不是白嫖贴，介意的可以划走。 ## 它解决什么问题 很多人手上有大容量网盘（比如之前那波 Google One 5T），但网盘只是个文件仓库： - 文件夹乱，没有海报墙、没有元数据 - 想用 Infuse / S"
     },
     {
       "id": "bef2fd981677",
