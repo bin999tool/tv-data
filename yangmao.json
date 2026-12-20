@@ -1,8 +1,62 @@
 {
-  "version": 278,
-  "updatedAt": "2026-12-20T23:55:08+08:00",
-  "fingerprint": "ca3724797784ef205cbe70b6ffce4e3f9a23ea15db8542cf7d557275f289a91a",
+  "version": 279,
+  "updatedAt": "2026-12-21T00:47:27+08:00",
+  "fingerprint": "9d0d02b515c400c23cf1f50121cc6b645d8bdab9951d7342bdfda81e9ca4bfde",
   "items": [
+    {
+      "id": "5ca3718409d7",
+      "title": "有好用的生视频中转站吗",
+      "url": "https://www.nodeseek.com/post-1143973-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797785047,
+      "fetched_at": 1797785202,
+      "summary": "豆包最近标准套餐里没有每天免费的seedence2.5额度了，官价太贵了，求推荐性价比高的中转站",
+      "summary_zh": "豆包最近标准套餐里没有每天免费的seedence2.5额度了，官价太贵了，求推荐性价比高的中转站"
+    },
+    {
+      "id": "ae92561bfe52",
+      "title": "两年前发过的 Cloudflare 免费博客项目 Rin，最近彻底重写发布了 v1",
+      "url": "https://www.v2ex.com/t/1266124",
+      "source": "V2EX",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797784680,
+      "fetched_at": 1797785202,
+      "summary": "两年前在 V 站发过一次 [Rin 的初版帖子](https://www.v2ex.com/t/1047473)，当时只是因为自己频繁重装系统、懒得在本地维护静态博客仓库，顺手用 Cloudflare Pages + Workers + D1 + R2 手搓了一个能在线写文章的小",
+      "summary_zh": "两年前在 V 站发过一次 [Rin 的初版帖子]( Cloudflare Pages + Workers + D1 + R2 手搓了一个能在线写文章的小"
+    },
+    {
+      "id": "756229d40ba5",
+      "title": "LiveTerminal.ai - 12 months FREE-TRIAL 2vCPU + 4GB | NEW YEAR OFFER",
+      "url": "https://lowendtalk.com/discussion/225255/liveterminal-ai-12-months-free-trial-2vcpu-4gb-new-year-offer",
+      "source": "LowEndTalk",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797784370,
+      "fetched_at": 1797785202,
+      "summary": "Hi LET! LiveTerminal.ai – A different kind of VPS Why pay for a big VPS 24/7 when you only need that extra power occasionally? With LiveTerm",
+      "summary_zh": "嗨，让！ LiveTerminal.ai – 一种不同类型的 VPS 当您只是偶尔需要额外的电源时，为什么要花钱购买大型 VPS 24/7 呢？使用 LiveTerm",
+      "title_zh": "LiveTerminal.ai - 12 个月免费试用 2vCPU + 4GB |新年优惠"
+    },
+    {
+      "id": "cd0183f2aa57",
+      "title": "Heedeo",
+      "url": "https://www.producthunt.com/products/heedeo",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797782990,
+      "fetched_at": 1797582542,
+      "summary": "Stop free trial abuse without asking users for a card",
+      "title_zh": "Heedeo：停止免费试用而不向用户索要卡的滥用",
+      "summary_zh": "停止免费试用而不向用户索要卡的滥用"
+    },
     {
       "id": "766f06fe3eeb",
       "title": "TransferGo 新人奖励更新：£10 + 12月特别奖励£5，合计15英镑！",
@@ -28,20 +82,6 @@
       "fetched_at": 1797779658,
       "summary": "是不是因为年底12月马上关闭免费一年geminiplus的渠道，所以收紧了认证难度，等到明年是不是能放开？",
       "summary_zh": "是不是因为年底12月马上关闭免费一年geminiplus的渠道，所以收紧了认证难度，等到明年是不是能放开？"
-    },
-    {
-      "id": "cd0183f2aa57",
-      "title": "Heedeo",
-      "url": "https://www.producthunt.com/products/heedeo",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797776641,
-      "fetched_at": 1797582542,
-      "summary": "Stop free trial abuse without asking users for a card",
-      "title_zh": "Heedeo：停止免费试用而不向用户索要卡的滥用",
-      "summary_zh": "停止免费试用而不向用户索要卡的滥用"
     },
     {
       "id": "368941516e41",
@@ -306,19 +346,6 @@
       "fetched_at": 1797742602,
       "summary": "兄弟们群里大佬@ajaxliu做的公益地址生成网站。原帖https://www.nodeseek.com/post-1142652-1限制ip1免费次数，换个ip就刷新了。大佬说本来就公益不管了。让我吃点aff用oneTool制作排版测试和教学用的账单样例，预览免费。新IP接受邀",
       "summary_zh": "兄弟们群里大佬@ajaxliu做的公益地址生成网站。原帖"
-    },
-    {
-      "id": "62daccdbfa19",
-      "title": "bero也太爽了，89o的机器，自动续费8折，现在充值余额送20%",
-      "url": "https://www.nodeseek.com/post-1142579-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797739515,
-      "fetched_at": 1797739865,
-      "summary": "合着我明年续费才花59.3o就可以了，立省30o，虽然超售，但是59o一年的这么高配置还要什么自行车",
-      "summary_zh": "合着我明年续费才花59.3o就可以了，立省30o，虽然超售，但是59o一年的这么高配置还要什么自行车"
     },
     {
       "id": "0c6c022fbd8b",
@@ -888,19 +915,6 @@
       "summary": "Hello HN! In ~ 2001 there was a small Software shop in Vienna (Software Dschungel) that offered 100mb free web space for anyone who asked fo",
       "title_zh": "Show HN：Zipsite，欧盟免费 100mb 静态站点托管，用于个人项目",
       "summary_zh": "你好，HN！大约 2001 年，维也纳有一家小型软件商店 (Software Dschungel)，为任何需要的人提供 100mb 的免费网络空间。"
-    },
-    {
-      "id": "413ba370a84a",
-      "title": "[开源分享] 给大家推荐我平时在 mac 上用的全免费 4MB 多的 typeless ai 语音输入法工具-Tarobird Voice-清语。",
-      "url": "https://www.v2ex.com/t/1265795",
-      "source": "V2EX",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797593036,
-      "fetched_at": 1797595521,
-      "summary": "https://github.com/cloveric/tarobird-voice ![image](https://i.postimg.cc/Twcj2k8Z/voice-1-cover.jpg) 其实就是一个 typeless 语音输入一个工具。它支持本地 qwen3 as",
-      "summary_zh": "其实就是一个 typeless 语音输入一个工具。它支持本地 qwen3 as"
     },
     {
       "id": "e1347b98b424",
