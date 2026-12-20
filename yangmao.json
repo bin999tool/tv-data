@@ -1,8 +1,47 @@
 {
-  "version": 266,
-  "updatedAt": "2026-12-20T14:05:54+08:00",
-  "fingerprint": "52c19986f50aed9eb0a9ce451d13189fd6e9abc0aa16ad1e90292d787fb078a6",
+  "version": 267,
+  "updatedAt": "2026-12-20T14:55:53+08:00",
+  "fingerprint": "d6e6ddeb5f357c52583df12f1dac1eccc7951a3a666793e58a6dffc5c1f0c04c",
   "items": [
+    {
+      "id": "bb1b8fb2b8c1",
+      "title": "120出Alice&yuusei 永久免费1c1g10g HK v6小鸡",
+      "url": "https://www.nodeseek.com/post-1142891-1",
+      "source": "NodeSeek",
+      "category": "GPU算力",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797749651,
+      "fetched_at": 1797749700,
+      "summary": "规格1vCPU1GB内存10GB磁盘300m带宽ipv6loli.hostpush给你永久免费不限流量正常运行配置合理cpu性能出色硬盘也不错不限流量注意！没有NQ测试里得ipv4NQhttps://nodequality.com/r/6qNPVMlB9DDU0Y5gUd3gAE",
+      "summary_zh": "规格1vCPU1GB内存10GB磁盘300m带宽ipv6loli.hostpush给你永久免费不限流量正常运行配置合理cpu性能出色硬盘也不错不限流量注意！没有NQ测试里得ipv4NQ"
+    },
+    {
+      "id": "340dab8184aa",
+      "title": "做了一个免登录的浏览器端自定义万智牌/衍生物卡牌编辑器 Magic Card Maker",
+      "url": "https://www.v2ex.com/t/1266048",
+      "source": "V2EX",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797749553,
+      "fetched_at": 1797749700,
+      "summary": "平时玩桌游/实体卡牌测试自制衍生物（Token）或自定义卡面时，经常要开 PS 调边框、对齐文字、再手工拼 A4 打印排版，比较麻烦。 于是做了一个纯浏览器运行的免费工具 **Magic Card Maker**：https://www.magiccardmaker.com/ 主",
+      "summary_zh": "平时玩桌游/实体卡牌测试自制衍生物（Token）或自定义卡面时，经常要开 PS 调边框、对齐文字、再手工拼 A4 打印排版，比较麻烦。 于是做了一个纯浏览器运行的免费工具 **Magic Card Maker**： 主"
+    },
+    {
+      "id": "cadc55c17b23",
+      "title": "BERO今日转盘+充值送20%（大约67折续费吧）",
+      "url": "https://www.nodeseek.com/post-1142881-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797749253,
+      "fetched_at": 1797749700,
+      "summary": "今天手气不佳，转到0.5欧赠金，不过充值活动出来了，可惜不是8折充值，是充值送20%，100/120=83.3%，大概就八三折的样子。之前和大伙讨论的是今年先充值，明年搭着折扣续费，有些小伙伴到期时间在明年12.24以前的，充值后直接就可以达成目标了，我的话还得蹲明年的折扣续费活",
+      "summary_zh": "今天手气不佳，转到0.5欧赠金，不过充值活动出来了，可惜不是8折充值，是充值送20%，100/120=83.3%，大概就八三折的样子。之前和大伙讨论的是今年先充值，明年搭着折扣续费，有些小伙伴到期时间在明年12.24以前的，充值后直接就可以达成目标了，我的话还得蹲明年的折扣续费活"
+    },
     {
       "id": "d13834d8b0fc",
       "title": "Maxlayer Cloud 免费赠送 $100 额度，无需绑定银行卡，BaaS 留档",
@@ -28,19 +67,6 @@
       "fetched_at": 1797746695,
       "summary": "美国家庭 IP。 家庭宽带级纯净 IP，纯净度 99%。 不是机房 IP，也不是广播 IP。 连上之后可以自己查纯净度，ip.kyzroaming.com 就能测。 这个产品适合三类人群。 1、想申请 OpenAI、Claude 这些 AI 账号的人 2、云居民，长期维护美国线上",
       "summary_zh": "美国家庭 IP。 家庭宽带级纯净 IP，纯净度 99%。 不是机房 IP，也不是广播 IP。 连上之后可以自己查纯净度，ip.kyzroaming.com 就能测。 这个产品适合三类人群。 1、想申请 OpenAI、Claude 这些 AI 账号的人 2、云居民，长期维护美国线上"
-    },
-    {
-      "id": "17b5c76140b8",
-      "title": "做了个开会时把手机放桌上就能实时画会议地图的 App：MeetCue（不用拉机器人进会）",
-      "url": "https://www.v2ex.com/t/1266038",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "",
-      "expiry": "",
-      "ts": 1797744063,
-      "fetched_at": 1797744592,
-      "summary": "和 V 友分享一下我们做的一款手机端会议辅助 App：**MeetCue**（支持 iPhone、iPad 和 Android）。 之前试过不少 AI 会议纪要工具，实际用下来主要有两个别扭的地方： 1. 很多工具需要往 Zoom / Teams 里拉一个显眼的录音机器人，线下见",
-      "summary_zh": "和 V 友分享一下我们做的一款手机端会议辅助 App：**MeetCue**（支持 iPhone、iPad 和 Android）。 之前试过不少 AI 会议纪要工具，实际用下来主要有两个别扭的地方： 1. 很多工具需要往 Zoom / Teams 里拉一个显眼的录音机器人，线下见"
     },
     {
       "id": "a3b9d3d27c23",
@@ -294,19 +320,6 @@
       "summary": ""
     },
     {
-      "id": "c628d2ac7949",
-      "title": "bero今日开门，充赠20％+转盘抽奖",
-      "url": "https://www.nodeseek.com/post-1142242-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797721311,
-      "fetched_at": 1797722597,
-      "summary": "不是特价机，充赠提前了",
-      "summary_zh": "不是特价机，充赠提前了"
-    },
-    {
       "id": "0b6d07336d16",
       "title": "Show HN: A free tool that explains medical bills in plain English",
       "url": "https://patient-companion-nu.vercel.app/",
@@ -318,19 +331,6 @@
       "fetched_at": 1797722597,
       "summary": "",
       "title_zh": "Show HN：一个免费工具，用简单的英语解释医疗费用"
-    },
-    {
-      "id": "79843b0db8c2",
-      "title": "MLGB的，Claude连免费号都封，服了，没事不要乱点Claude弹窗",
-      "url": "https://www.nodeseek.com/post-1142215-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797715912,
-      "fetched_at": 1797717365,
-      "summary": "同志们避坑吧，上次Pro被封后，手痒搞了个免费号，用了大概2周吧，今天光荣牺牲了。细节是，之前都挺正常的。但是今天用着用着突然给我弹升级Pro（还优化2刀，18刀每月），我就点进去了，然后担心被封就叉掉了结果他娘的，没过5分钟就给老子封了",
-      "summary_zh": "同志们避坑吧，上次Pro被封后，手痒搞了个免费号，用了大概2周吧，今天光荣牺牲了。细节是，之前都挺正常的。但是今天用着用着突然给我弹升级Pro（还优化2刀，18刀每月），我就点进去了，然后担心被封就叉掉了结果他娘的，没过5分钟就给老子封了"
     },
     {
       "id": "18fedcadc33d",
