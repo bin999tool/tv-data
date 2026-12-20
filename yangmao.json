@@ -1,8 +1,48 @@
 {
-  "version": 260,
-  "updatedAt": "2026-12-20T10:09:45+08:00",
-  "fingerprint": "8913591fcbceb47e0500a8c532e962208f7082402d227da49b017613b5606280",
+  "version": 261,
+  "updatedAt": "2026-12-20T10:50:22+08:00",
+  "fingerprint": "9618809d51c5887bd1a3414d05bc6d080feed1a8cec6c2718c907bbeca29185e",
   "items": [
+    {
+      "id": "bd96471b4008",
+      "title": "让AI帮我做了个线报聚合工具，抓便宜VPS和白嫖信息",
+      "url": "https://www.nodeseek.com/post-1142465-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797734925,
+      "fetched_at": 1797734970,
+      "summary": "纯小白，之前想蹲便宜VPS和免费机，每天手动刷NodeSeek、V2EX、linux.do三个论坛，刷到眼睛花，好价帖子还老是错过。后来干脆让AI帮我写了个小工具，把这几个论坛的新帖子抓到一起，专门挑便宜VPS、白嫖、限免这类信息，抓到就推到我的飞书上，手机上就能看。英文标题会自",
+      "summary_zh": "纯小白，之前想蹲便宜VPS和免费机，每天手动刷NodeSeek、V2EX、linux.do三个论坛，刷到眼睛花，好价帖子还老是错过。后来干脆让AI帮我写了个小工具，把这几个论坛的新帖子抓到一起，专门挑便宜VPS、白嫖、限免这类信息，抓到就推到我的飞书上，手机上就能看。英文标题会自"
+    },
+    {
+      "id": "bb2bf7465d0c",
+      "title": "自己做的AI对话网站，大家可以免费体验一下。",
+      "url": "https://www.nodeseek.com/post-1142463-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797734695,
+      "fetched_at": 1797734970,
+      "summary": "SELF/AI",
+      "summary_zh": "（图片内容，点原帖查看）"
+    },
+    {
+      "id": "fdd7b1a2ef08",
+      "title": "Free AI API Tiers: The 8 Checks Before You Depend on One",
+      "url": "https://dev.to/daymethod/free-ai-api-tiers-the-8-checks-before-you-depend-on-one-5hlg",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797734484,
+      "fetched_at": 1797734970,
+      "summary": "Free AI API tiers are great for prototypes, but they become production dependencies fast. My pre-flight checklist: Requests per minute and p",
+      "summary_zh": "免费的 AI API 层非常适合原型，但它们很快就会成为生产依赖项。我的飞行前清单：每分钟请求数和 p",
+      "title_zh": "免费 AI API 层级：依赖其中一项之前的 8 项检查"
+    },
     {
       "id": "ecd63360f939",
       "title": "YT圣诞优惠",
@@ -253,19 +293,6 @@
       "title_zh": "开发新闻摘要：2026 年 12 月 19 日，18:00"
     },
     {
-      "id": "ae8bfd6ca811",
-      "title": "GitHub上一些家宽与家宽asn筛选项目 留档",
-      "url": "https://www.nodeseek.com/post-1142064-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797698782,
-      "fetched_at": 1797699282,
-      "summary": "proxy-scraper-checker：开源代理抓取与检测工具，不限住宅IP。proxy-list：免费公开HTTP/SOCKS代理IP列表，出口类型不固定。residential-proxyTopic：GitHub住宅代理相关项目合集，并非全部提供家庭宽带IP。reside",
-      "summary_zh": "proxy-scraper-checker：开源代理抓取与检测工具，不限住宅IP。proxy-list：免费公开HTTP/SOCKS代理IP列表，出口类型不固定。residential-proxyTopic：GitHub住宅代理相关项目合集，并非全部提供家庭宽带IP。reside"
-    },
-    {
       "id": "843d4ec18712",
       "title": "Show HN: MyEnhancer – AI photo enhancer with daily free credits",
       "url": "https://myenhancer.com",
@@ -305,19 +332,6 @@
       "summary": "fix yugabyte url important: i only got 1c8g even though the docs reports 2c16g; storage unchanged",
       "title_zh": "免费服务清单更新：修复 yugabyte url 重要：即使文档报告 2c16g，我也只得到 1c",
       "summary_zh": "修复 yugabyte url 重要：即使文档报告 2c16g，我也只得到 1c8g；存储不变"
-    },
-    {
-      "id": "97bd619afac2",
-      "title": "Needtoken 无审模型上线",
-      "url": "https://www.nodeseek.com/post-1141935-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797694369,
-      "fetched_at": 1797694689,
-      "summary": "https://needtoken.shop免费1美金测试额度找下游",
-      "summary_zh": "（图片内容，点原帖查看）"
     },
     {
       "id": "029f501fe8ca",
@@ -793,20 +807,6 @@
       "fetched_at": 1797595521,
       "summary": "大家平时测 GPT-6.3-Astra 是不是真模型，应该都试过问一句 2026 年 4–5 月的新闻——要是它答「还没发生」，基本就直接判假了。 我把自己做的免费监测站「中转查」（zhongzhuancha.com，无返佣、无邀请码）里的 23 家中转站对齐跑了一遍：3 道 4",
       "summary_zh": "大家平时测 GPT-6.3-Astra 是不是真模型，应该都试过问一句 2026 年 4–5 月的新闻——要是它答「还没发生」，基本就直接判假了。 我把自己做的免费监测站「中转查」（zhongzhuancha.com，无返佣、无邀请码）里的 23 家中转站对齐跑了一遍：3 道 4"
-    },
-    {
-      "id": "800b6accbfb0",
-      "title": "Claude Code forgets between sessions: what to do about it",
-      "url": "https://dev.to/doan_idriz/claude-code-forgets-between-sessions-what-to-do-about-it-2nai",
-      "source": "Dev.to",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797593560,
-      "fetched_at": 1797595521,
-      "summary": "Originally published on the Mozuk docs . Mozuk is free and open source: github.com/Aransok/mozuk . You spent an afternoon with Claude Code d",
-      "summary_zh": "最初发布于 Mozuk 文档。 Mozuk 是免费且开源的：github.com/Aransok/mozuk。你和 Claude Code d 一起度过了一个下午",
-      "title_zh": "克劳德·科德 (Claude Code) 在会议期间忘记了：该怎么办"
     },
     {
       "id": "99934c6e504e",
