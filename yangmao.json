@@ -1,8 +1,35 @@
 {
-  "version": 271,
-  "updatedAt": "2026-12-20T18:17:10+08:00",
-  "fingerprint": "8397be94884245f01a8c79b2592acad91ee84651e86d1bf7f3fb77f68234e33a",
+  "version": 272,
+  "updatedAt": "2026-12-20T19:24:39+08:00",
+  "fingerprint": "c5e20eec15e9f59d437cd1d9b9b4b21837676d72a5ba917e9d998fe9c538d650",
   "items": [
+    {
+      "id": "17e822552341",
+      "title": "免费出懒猫HK-Lite Basic 2027/1/15 (25天)",
+      "url": "https://www.nodeseek.com/post-1143339-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "2027-01-15",
+      "ts": 1797765766,
+      "fetched_at": 1797765844,
+      "summary": "instance-mxogp6xvhk-lite-8jNtx2节点HK-Lite套餐/方案HK-LiteBasic模式LXCIPv4+IPv6NAT配置1核/384MB/1GB带宽2000Mbps流量270.7GB/1.5TB订购时间2026/12/15到期时间2027/1/15",
+      "summary_zh": "instance-mxogp6xvhk-lite-8jNtx2节点HK-Lite套餐/方案HK-LiteBasic模式LXCIPv4+IPv6NAT配置1核/384MB/1GB带宽2000Mbps流量270.7GB/1.5TB订购时间2026/12/15到期时间2027/1/15"
+    },
+    {
+      "id": "aefa0cc99068",
+      "title": "Building a $0/Month Offline AI Video & Photo Blur Studio with WebGPU, ONNX, WebCodecs & Mediabunny",
+      "url": "https://dev.to/saifbinyusuf/building-a-0month-offline-ai-video-photo-blur-studio-with-webgpu-onnx-webcodecs-mediabunny-fbj",
+      "source": "Dev.to",
+      "category": "GPU算力",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797765735,
+      "fetched_at": 1797765844,
+      "summary": "Cloud video redaction tools ask you to upload hundreds of megabytes of unblurred personal, journalistic, or sensitive footage to remote serv",
+      "summary_zh": "云视频编辑工具要求您将数百兆字节的清晰个人、新闻或敏感镜头上传到远程服务",
+      "title_zh": "使用 WebGPU、ONNX、WebCodecs 和 Mediabunny 构建每月 0 美元的离线 AI 视频和照片模糊工作室"
+    },
     {
       "id": "d640afc4730f",
       "title": "Build Your First AI Agent with Google ADK in Python (Free Tier Step-by-Step)",
@@ -364,19 +391,6 @@
       "title_zh": "2026 年 AI 演示制作者：免费计划比较"
     },
     {
-      "id": "dd8fd151cf6b",
-      "title": "约合6.67折，bero果然是至少续费8折+充赠20％叠加",
-      "url": "https://www.nodeseek.com/post-1142244-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797721410,
-      "fetched_at": 1797722597,
-      "summary": "性价比爆棚",
-      "summary_zh": "性价比爆棚"
-    },
-    {
       "id": "0b6d07336d16",
       "title": "Show HN: A free tool that explains medical bills in plain English",
       "url": "https://patient-companion-nu.vercel.app/",
@@ -728,20 +742,6 @@
       "summary": "Local OpenAI-compatible gateway for free-tier models",
       "title_zh": "TkgJamuKeliling/gretong：适用于免费套餐模型的本地 OpenAI 兼容网关",
       "summary_zh": "适用于免费套餐模型的本地 OpenAI 兼容网关"
-    },
-    {
-      "id": "74c5302b08f1",
-      "title": "A 200 OK in your browser doesn't mean AI crawlers see the same page: notes from 130 homepage scans",
-      "url": "https://dev.to/citeium/a-200-ok-in-your-browser-doesnt-mean-ai-crawlers-see-the-same-page-notes-from-130-homepage-scans-1chm",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797620071,
-      "fetched_at": 1797622174,
-      "summary": "When we started building Citeium (a free technical checker for AI search crawler access and page readability), most people we talked to assu",
-      "summary_zh": "当我们开始构建 Citeium（一个用于人工智能搜索爬虫访问和页面可读性的免费技术检查器）时，我们采访的大多数人都表示",
-      "title_zh": "浏览器中的 200 OK 并不意味着 AI 爬虫会看到同一页面：来自 130 次主页扫描的注释"
     },
     {
       "id": "a89931b7d154",
