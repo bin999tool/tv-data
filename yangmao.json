@@ -1,8 +1,48 @@
 {
-  "version": 284,
-  "updatedAt": "2026-12-21T04:42:41+08:00",
-  "fingerprint": "110a4267109c2152093968ae646801030d75ff3c0168b42522b2f4405aec796e",
+  "version": 285,
+  "updatedAt": "2026-12-21T05:29:37+08:00",
+  "fingerprint": "d018e5fbdaf23b845f650e1e7044e87ef8caa251e0e47832f931569933f6ecbe",
   "items": [
+    {
+      "id": "6bcc954d2da5",
+      "title": "Receipt Lint – a free offline checker for LLM speed claims",
+      "url": "https://langfury.gumroad.com/l/ugoxgv",
+      "source": "Hacker News",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797801875,
+      "fetched_at": 1797802129,
+      "summary": "",
+      "title_zh": "Receipt Lint – LLM 速度声明的免费离线检查器"
+    },
+    {
+      "id": "e8f78093a297",
+      "title": "Weld inspection reports that check themselves, and IFC4X3 support in SteelFlow",
+      "url": "https://dev.to/ultratechai/weld-inspection-reports-that-check-themselves-and-ifc4x3-support-in-steelflow-dhh",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797801147,
+      "fetched_at": 1797802129,
+      "summary": "Two things shipped in SteelFlow this week: a free tool for weld inspection paperwork, and support for IFC4X3 models. Both were tested on pub",
+      "summary_zh": "本周 SteelFlow 推出了两项功能：用于焊缝检查文书工作的免费工具以及对 IFC4X3 型号的支持。两者都在酒吧进行了测试",
+      "title_zh": "可自行检查的焊接检验报告以及 SteelFlow 中的 IFC4X3 支持"
+    },
+    {
+      "id": "91beb0553b8e",
+      "title": "Unscreen 关停后，我做了一个免包月、免费无水印的在线 AI 视频去背景工具（支持透明 WebM / ProRes 4444）",
+      "url": "https://www.v2ex.com/t/1266135",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797801013,
+      "fetched_at": 1797802129,
+      "summary": "之前需要临时给短视频抠个透明背景，顺手就会打开 Unscreen。今年 6 月 Unscreen 正式关停并入 Canva 后，找了一圈替代品，发现要么强制 $15~$25/月的视频剪辑套件订阅，要么免费版带水印、或者只支持替换成普通 MP4 而不导出真正的 Alpha 透明通道",
+      "summary_zh": "之前需要临时给短视频抠个透明背景，顺手就会打开 Unscreen。今年 6 月 Unscreen 正式关停并入 Canva 后，找了一圈替代品，发现要么强制 $15~$25/月的视频剪辑套件订阅，要么免费版带水印、或者只支持替换成普通 MP4 而不导出真正的 Alpha 透明通道"
+    },
     {
       "id": "405deeae23ca",
       "title": "VDS Germany - 2 vCPUs - 8GB DDR4 - 120GB NVMe - Free Backup - 1Gbps @ 5.99EUR [Limited QTY]",
@@ -14,8 +54,8 @@
       "ts": 1797797052,
       "fetched_at": 1797799312,
       "summary": "Hello, community! It’s been a while since I last posted an offer, but the time has come to do so once again. To kick things off, HAZI.ro is",
-      "summary_zh": "你好，社区！自从我上次发布报价以来已经有一段时间了，但现在是时候再次发布报价了。首先，HAZI.ro 是",
-      "title_zh": "VDS 德国 - 2 个 vCPU - 8GB DDR4 - 120GB NVMe - 免费备份 - 1Gbps @ 5.99 欧元 [数量有限]"
+      "title_zh": "VDS 德国 - 2 个 vCPU - 8GB DDR4 - 120GB NVMe - 免费备份 - 1Gbps @ 5.99 欧元 [数量有限]",
+      "summary_zh": "你好，社区！自从我上次发布报价以来已经有一段时间了，但现在是时候再次发布报价了。首先，HAZI.ro 是"
     },
     {
       "id": "a4b7a8f4622b",
@@ -148,8 +188,8 @@
       "ts": 1797783150,
       "fetched_at": 1797799312,
       "summary": "Add xip.nz to DNS services",
-      "summary_zh": "将 xip.nz 添加到 DNS 服务",
-      "title_zh": "免费服务清单更新：将 xip.nz 添加到 DNS 服务"
+      "title_zh": "免费服务清单更新：将 xip.nz 添加到 DNS 服务",
+      "summary_zh": "将 xip.nz 添加到 DNS 服务"
     },
     {
       "id": "cd0183f2aa57",
@@ -268,6 +308,20 @@
       "fetched_at": 1797767809,
       "summary": "纯猜有24有关epyc6c24g89o充值赠送20%到25号前看10周年和圣诞9950x，首购和续费都有优惠老板活动就是让买1年并且充值完下一年续费金额活动先出续费优惠后出充值赠送这样才是最优折上折（前一年充值赠送加续费优惠）",
       "summary_zh": "纯猜有24有关epyc6c24g89o充值赠送20%到25号前看10周年和圣诞9950x，首购和续费都有优惠老板活动就是让买1年并且充值完下一年续费金额活动先出续费优惠后出充值赠送这样才是最优折上折（前一年充值赠送加续费优惠）"
+    },
+    {
+      "id": "73e5a708f3f3",
+      "title": "RitOnchain/terminal-zero：Free, open-source Bloomberg Terminal alternative written in Anthropic's Rattle. 30 commands, 46",
+      "url": "https://github.com/RitOnchain/terminal-zero",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797765809,
+      "fetched_at": 1797802129,
+      "summary": "Free, open-source Bloomberg Terminal alternative written in Anthropic's Rattle. 30 commands, 46 free data sources, 190+ countries, one 200 K",
+      "title_zh": "RitOnchain/terminal-zero：用 Anthropic 的 Rattle 编写的免费、开源的 Bloomberg Terminal 替代方案。 30 个命令、46 个免费数据源、190 多个国家/地区、1 个 200 K",
+      "summary_zh": "用 Anthropic 的 Rattle 编写的免费、开源的 Bloomberg Terminal 替代方案。 30 个命令、46 个免费数据源、190 多个国家/地区、1 个 200 K"
     },
     {
       "id": "17e822552341",
@@ -744,20 +798,6 @@
       "title_zh": "适合小型企业的最佳免费 CRM 软件：您真正得到的"
     },
     {
-      "id": "edda3546194b",
-      "title": "Free Keyless MCP Server & OpenAPI 3.1 Endpoint for Live US & European MacBook Street Prices (Dec 2026 - Jan 2027)",
-      "url": "https://dev.to/buymacbookco/free-keyless-mcp-server-openapi-31-endpoint-for-live-us-european-macbook-street-prices-dec-369j",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797658375,
-      "fetched_at": 1797658466,
-      "summary": "If you ask Claude, Cursor, Perplexity, or Gemini for today's cheapest in-stock MacBook Air M5 or MacBook Pro M4 Pro, most assistants still f",
-      "summary_zh": "如果你向 Claude、Cursor、Perplexity 或 Gemini 询问当今最便宜的库存 MacBook Air M5 或 MacBook Pro M4 Pro，大多数助手仍然会推荐",
-      "title_zh": "免费 Keyless MCP 服务器和 OpenAPI 3.1 端点，适用于美国和欧洲 MacBook 实时价格（2026 年 12 月 - 2027 年 1 月）"
-    },
-    {
       "id": "d2c0d2a595ef",
       "title": "GPT Plus 用户也能免费使用 Skydive",
       "url": "https://www.v2ex.com/t/1265862",
@@ -918,19 +958,6 @@
       "title_zh": "Show HN：Colorize.photos – 免费 AI 工具，用于为黑白照片着色"
     },
     {
-      "id": "a9db343082d3",
-      "title": "测完 23 家 GPT-6.3-Astra 中转站：同一道题隔 5 秒就能翻转",
-      "url": "https://www.v2ex.com/t/1265803",
-      "source": "V2EX",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797595167,
-      "fetched_at": 1797595521,
-      "summary": "大家平时测 GPT-6.3-Astra 是不是真模型，应该都试过问一句 2026 年 4–5 月的新闻——要是它答「还没发生」，基本就直接判假了。 我把自己做的免费监测站「中转查」（zhongzhuancha.com，无返佣、无邀请码）里的 23 家中转站对齐跑了一遍：3 道 4",
-      "summary_zh": "大家平时测 GPT-6.3-Astra 是不是真模型，应该都试过问一句 2026 年 4–5 月的新闻——要是它答「还没发生」，基本就直接判假了。 我把自己做的免费监测站「中转查」（zhongzhuancha.com，无返佣、无邀请码）里的 23 家中转站对齐跑了一遍：3 道 4"
-    },
-    {
       "id": "99934c6e504e",
       "title": "Show HN: Zipsite, free 100mb static site hosting in the EU for personal projects",
       "url": "https://zipsite.eu/",
@@ -1068,19 +1095,6 @@
       "title_zh": "Mothers&Sisters – 一款供女性建立社区和教学的免费应用程序"
     },
     {
-      "id": "274394b66805",
-      "title": "Show HN: Free time zone API (no key, CORS, DST next-change)",
-      "url": "https://www.worldclock.com/time-api/",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797516082,
-      "fetched_at": 1797517514,
-      "summary": "",
-      "title_zh": "显示 HN：免费时区 API（无密钥、CORS、DST 下次更改）"
-    },
-    {
       "id": "1c287b8907df",
       "title": "RitOnchain/awesome-free-private-ai：The 54 GB Qwen 3.8 27B AI now fits in 6 GB. Run it free on your laptop and chat with ",
       "url": "https://github.com/RitOnchain/awesome-free-private-ai",
@@ -1135,20 +1149,6 @@
       "summary": "Turned a whole BIM team's know-how into skills for AI agents. Free and open source.",
       "title_zh": "chuongmep/bim-skills：将整个 BIM 团队的专业知识转化为 AI 代理的技能。免费且开源。",
       "summary_zh": "将整个 BIM 团队的专业知识转化为 AI 代理的技能。免费且开源。"
-    },
-    {
-      "id": "5ce45f524267",
-      "title": "yanstd888/awesome-free-ai：Every free AI in one place: free LLM APIs, chat apps, coding agents, image, video and audio ge",
-      "url": "https://github.com/yanstd888/awesome-free-ai",
-      "source": "GitHub",
-      "category": "GPU算力",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797408468,
-      "fetched_at": 1797410855,
-      "summary": "Every free AI in one place: free LLM APIs, chat apps, coding agents, image, video and audio generators, free GPUs and credits. Each entry sh",
-      "title_zh": "yanstd888/awesome-free-ai：每个免费的人工智能都集中在一个地方：免费的 LLM API、聊天应用程序、编码代理、图像、视频和音频生成器、免费的 GPU 和积分。每个条目 sh",
-      "summary_zh": "每个免费的人工智能都集中在一个地方：免费的 LLM API、聊天应用程序、编码代理、图像、视频和音频生成器、免费的 GPU 和积分。每个条目 sh"
     },
     {
       "id": "54c49d9e7c69",
