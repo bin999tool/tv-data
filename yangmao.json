@@ -1,8 +1,22 @@
 {
-  "version": 275,
-  "updatedAt": "2026-12-20T21:34:19+08:00",
-  "fingerprint": "ae8d3629c1983c923cc9da5859d59c62ed4d6650a94db1fcd002a14cc3d07a95",
+  "version": 276,
+  "updatedAt": "2026-12-20T22:29:53+08:00",
+  "fingerprint": "4af43bf23c4c5d959a5c1ce37ae01d71657d23e44f44c7966a765e50a76c95a0",
   "items": [
+    {
+      "id": "cd0183f2aa57",
+      "title": "Heedeo",
+      "url": "https://www.producthunt.com/products/heedeo",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797776641,
+      "fetched_at": 1797582542,
+      "summary": "Stop free trial abuse without asking users for a card",
+      "title_zh": "Heedeo：停止免费试用而不向用户索要卡的滥用",
+      "summary_zh": "停止免费试用而不向用户索要卡的滥用"
+    },
     {
       "id": "368941516e41",
       "title": "为了一个人去岩馆拍 15 米高墙不求人，我给大疆/影石/智云云台写了个免费攀岩跟拍 App「岩片」",
@@ -40,6 +54,19 @@
       "ts": 1797769485,
       "fetched_at": 1797770465,
       "summary": ""
+    },
+    {
+      "id": "e606c9e09a59",
+      "title": "免费服务清单更新：fix url typo",
+      "url": "https://github.com/ripienaar/free-for-dev/commit/ab40c9192efa21f620339c56cc5aa1005e72da11",
+      "source": "free-for-dev",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797768287,
+      "fetched_at": 1797776937,
+      "summary": "fix url typo",
+      "zh_fail_at": 1797776937
     },
     {
       "id": "c862d48002dc",
@@ -107,20 +134,6 @@
       "summary": "If you want to build real AI Agents in Python without paying for API credits upfront, Google Agent Development Kit (ADK) paired with the Gem",
       "summary_zh": "如果您想在 Python 中构建真正的 AI 代理而无需预先支付 API 积分，则可以将 Google Agent 开发套件 (ADK) 与 Gem 搭配使用",
       "title_zh": "使用 Python 中的 Google ADK 构建您的第一个 AI 代理（免费套餐分步）"
-    },
-    {
-      "id": "cd0183f2aa57",
-      "title": "Heedeo",
-      "url": "https://www.producthunt.com/products/heedeo",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797759237,
-      "fetched_at": 1797582542,
-      "summary": "Stop free trial abuse without asking users for a card",
-      "title_zh": "Heedeo：停止免费试用而不向用户索要卡的滥用",
-      "summary_zh": "停止免费试用而不向用户索要卡的滥用"
     },
     {
       "id": "d7a8ec77a582",
@@ -483,20 +496,6 @@
       "summary": "fix yugabyte url important: i only got 1c8g even though the docs reports 2c16g; storage unchanged",
       "title_zh": "免费服务清单更新：修复 yugabyte url 重要：即使文档报告 2c16g，我也只得到 1c",
       "summary_zh": "修复 yugabyte url 重要：即使文档报告 2c16g，我也只得到 1c8g；存储不变"
-    },
-    {
-      "id": "029f501fe8ca",
-      "title": "免费服务清单更新：updated a few providers",
-      "url": "https://github.com/ripienaar/free-for-dev/commit/fbe9b6e32ecf8cc199ecf0afb50e36c4a0bce998",
-      "source": "free-for-dev",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797693393,
-      "fetched_at": 1797700955,
-      "summary": "updated a few providers note on yugabytedb: they recently deprecated legacy 2c4g10g sandbox cluster",
-      "title_zh": "免费服务清单更新：更新了 yugabytedb 上的一些提供商注释：他们最近弃用了旧版 2c4g1",
-      "summary_zh": "更新了 yugabytedb 上的一些提供商注释：他们最近弃用了旧版 2c4g10g 沙箱集群"
     },
     {
       "id": "59a07d9c0d19",
