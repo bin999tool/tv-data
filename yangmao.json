@@ -1,8 +1,21 @@
 {
-  "version": 276,
-  "updatedAt": "2026-12-20T22:29:53+08:00",
-  "fingerprint": "4af43bf23c4c5d959a5c1ce37ae01d71657d23e44f44c7966a765e50a76c95a0",
+  "version": 277,
+  "updatedAt": "2026-12-20T23:15:08+08:00",
+  "fingerprint": "e41430ff85130ad6fb52c9d0cb5705823e745e67ec2b10cad4adf520b624c19c",
   "items": [
+    {
+      "id": "0483e402e044",
+      "title": "Gemini学生验证相关",
+      "url": "https://www.nodeseek.com/post-1143822-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797779609,
+      "fetched_at": 1797779658,
+      "summary": "是不是因为年底12月马上关闭免费一年geminiplus的渠道，所以收紧了认证难度，等到明年是不是能放开？",
+      "summary_zh": "是不是因为年底12月马上关闭免费一年geminiplus的渠道，所以收紧了认证难度，等到明年是不是能放开？"
+    },
     {
       "id": "cd0183f2aa57",
       "title": "Heedeo",
@@ -66,7 +79,8 @@
       "ts": 1797768287,
       "fetched_at": 1797776937,
       "summary": "fix url typo",
-      "zh_fail_at": 1797776937
+      "summary_zh": "修复网址拼写错误",
+      "title_zh": "免费服务清单更新：修复网址拼写错误"
     },
     {
       "id": "c862d48002dc",
@@ -359,19 +373,6 @@
       "fetched_at": 1797737024,
       "summary": "做出海小产品的时候，我想让海外用户刷卡、国内用户用支付宝，订单放在同一张表里，整个后端跑在 Cloudflare Workers + D1 上，不用服务器。结果踩了不少坑，我把它们整理成了一份免费清单： https://payharbor.alpstar.dev/checklis",
       "summary_zh": "做出海小产品的时候，我想让海外用户刷卡、国内用户用支付宝，订单放在同一张表里，整个后端跑在 Cloudflare Workers + D1 上，不用服务器。结果踩了不少坑，我把它们整理成了一份免费清单："
-    },
-    {
-      "id": "bd96471b4008",
-      "title": "让AI帮我做了个线报聚合工具，抓便宜VPS和白嫖信息",
-      "url": "https://www.nodeseek.com/post-1142465-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797734925,
-      "fetched_at": 1797734970,
-      "summary": "纯小白，之前想蹲便宜VPS和免费机，每天手动刷NodeSeek、V2EX、linux.do三个论坛，刷到眼睛花，好价帖子还老是错过。后来干脆让AI帮我写了个小工具，把这几个论坛的新帖子抓到一起，专门挑便宜VPS、白嫖、限免这类信息，抓到就推到我的飞书上，手机上就能看。英文标题会自",
-      "summary_zh": "纯小白，之前想蹲便宜VPS和免费机，每天手动刷NodeSeek、V2EX、linux.do三个论坛，刷到眼睛花，好价帖子还老是错过。后来干脆让AI帮我写了个小工具，把这几个论坛的新帖子抓到一起，专门挑便宜VPS、白嫖、限免这类信息，抓到就推到我的飞书上，手机上就能看。英文标题会自"
     },
     {
       "id": "fdd7b1a2ef08",
