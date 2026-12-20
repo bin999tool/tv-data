@@ -1,8 +1,34 @@
 {
-  "version": 279,
-  "updatedAt": "2026-12-21T00:47:27+08:00",
-  "fingerprint": "9d0d02b515c400c23cf1f50121cc6b645d8bdab9951d7342bdfda81e9ca4bfde",
+  "version": 280,
+  "updatedAt": "2026-12-21T01:37:50+08:00",
+  "fingerprint": "1c08a10a4f8e12b1edbf278760f962c74d8b51ec30dbe4922a01b369067d9abf",
   "items": [
+    {
+      "id": "5e9eb5bfa0f7",
+      "title": "还有没有白嫖 Gemini Pro的方法了",
+      "url": "https://www.nodeseek.com/post-1144024-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797787754,
+      "fetched_at": 1797788231,
+      "summary": "有没有那个大佬，分享一下还有没有白嫖的方法了",
+      "summary_zh": "有没有那个大佬，分享一下还有没有白嫖的方法了"
+    },
+    {
+      "id": "076bdd47d716",
+      "title": "快讯 Google 向所有计划（包括免费）开放反重力 agy 的远程代理权限",
+      "url": "https://www.nodeseek.com/post-1144009-1",
+      "source": "NodeSeek",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797786893,
+      "fetched_at": 1797788231,
+      "summary": "https://x.com/_mohansolo/status/2134686491343569189此前仅Pro及以上可用反重力AntigravityRemoteAgent。",
+      "summary_zh": "（图片内容，点原帖查看）"
+    },
     {
       "id": "5ca3718409d7",
       "title": "有好用的生视频中转站吗",
@@ -320,32 +346,6 @@
       "fetched_at": 1797742602,
       "summary": "NQRT,口令，改邮出",
       "summary_zh": "NQRT,口令，改邮出"
-    },
-    {
-      "id": "4b0083ceb1b0",
-      "title": "[NQ] Kurun US三网精品 月抛免费鸡",
-      "url": "https://www.nodeseek.com/post-1142668-1",
-      "source": "NodeSeek",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797742390,
-      "fetched_at": 1797742602,
-      "summary": "💻基本信息++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[1m硬件质量体检报告：[36m154.31.*.*[0m[4mhttps://github.com/xykt",
-      "summary_zh": "💻基本信息++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[1m硬件质量体检报告：[36m154.31.*.*[0m[4m"
-    },
-    {
-      "id": "df114e799e5f",
-      "title": "免费的地址证明生成网站",
-      "url": "https://www.nodeseek.com/post-1142657-1",
-      "source": "NodeSeek",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797742111,
-      "fetched_at": 1797742602,
-      "summary": "兄弟们群里大佬@ajaxliu做的公益地址生成网站。原帖https://www.nodeseek.com/post-1142652-1限制ip1免费次数，换个ip就刷新了。大佬说本来就公益不管了。让我吃点aff用oneTool制作排版测试和教学用的账单样例，预览免费。新IP接受邀",
-      "summary_zh": "兄弟们群里大佬@ajaxliu做的公益地址生成网站。原帖"
     },
     {
       "id": "0c6c022fbd8b",
