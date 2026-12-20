@@ -1,8 +1,36 @@
 {
-  "version": 285,
-  "updatedAt": "2026-12-21T05:29:37+08:00",
-  "fingerprint": "d018e5fbdaf23b845f650e1e7044e87ef8caa251e0e47832f931569933f6ecbe",
+  "version": 286,
+  "updatedAt": "2026-12-21T06:16:18+08:00",
+  "fingerprint": "8d3c258b1513720280c0598dd698ee60c1aca26fb31af7cd2a89da686bddf327",
   "items": [
+    {
+      "id": "6baab76a4168",
+      "title": "A Simple Checklist for Choosing a Free AI Writing Tool",
+      "url": "https://dev.to/aitoolmind/a-simple-checklist-for-choosing-a-free-ai-writing-tool-21fm",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797804267,
+      "fetched_at": 1797804927,
+      "summary": "There are many AI writing tools, but students do not need to use all of them. The right choice depends on the task. If grammar is your main",
+      "summary_zh": "AI写作工具有很多，但学生并不需要全部使用。正确的选择取决于任务。如果语法是你的主要内容",
+      "title_zh": "选择免费人工智能写作工具的简单清单"
+    },
+    {
+      "id": "23574c9a401e",
+      "title": "TrendTorList: An All-in-One Open-Source Torrent App with List Search & Free Built-in VPN",
+      "url": "https://dev.to/rampoldijr/trendtorlist-an-all-in-one-open-source-torrent-app-with-list-search-free-built-in-vpn-21cm",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797802427,
+      "fetched_at": 1797804927,
+      "summary": "TrendTorList — An all-in-one torrent app so you can stop jumping between sketchy torrent websites, multiple apps, and risky downloads. Searc",
+      "summary_zh": "TrendTorList — 一款一体化的 torrent 应用程序，让您不再在粗略的 torrent 网站、多个应用程序和有风险的下载之间跳转。搜索",
+      "title_zh": "TrendTorList：一款具有列表搜索和免费内置 VPN 功能的一体化开源 Torrent 应用程序"
+    },
     {
       "id": "6bcc954d2da5",
       "title": "Receipt Lint – a free offline checker for LLM speed claims",
@@ -27,8 +55,8 @@
       "ts": 1797801147,
       "fetched_at": 1797802129,
       "summary": "Two things shipped in SteelFlow this week: a free tool for weld inspection paperwork, and support for IFC4X3 models. Both were tested on pub",
-      "summary_zh": "本周 SteelFlow 推出了两项功能：用于焊缝检查文书工作的免费工具以及对 IFC4X3 型号的支持。两者都在酒吧进行了测试",
-      "title_zh": "可自行检查的焊接检验报告以及 SteelFlow 中的 IFC4X3 支持"
+      "title_zh": "可自行检查的焊接检验报告以及 SteelFlow 中的 IFC4X3 支持",
+      "summary_zh": "本周 SteelFlow 推出了两项功能：用于焊缝检查文书工作的免费工具以及对 IFC4X3 型号的支持。两者都在酒吧进行了测试"
     },
     {
       "id": "91beb0553b8e",
@@ -756,20 +784,6 @@
       "summary_zh": "Cloudflare 上的浏览​​器加密文件和文本共享。它还基于 API 并支持代理。共享加密的凭证和秘密。"
     },
     {
-      "id": "03d8d30baf8a",
-      "title": "A free mirror that keeps your archive alive through a host blackout",
-      "url": "https://dev.to/slime_scout/a-free-mirror-that-keeps-your-archive-alive-through-a-host-blackout-346k",
-      "source": "Dev.to",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797671848,
-      "fetched_at": 1797673266,
-      "summary": "Made by SLIME. We are offering one archive a free trial: a copy of one public-domain silent short with a written audio description, kept run",
-      "summary_zh": "由史莱姆制作。我们为一份档案提供免费试用：一份带有书面音频描述的公共领域无声短片的副本，并持续运行",
-      "title_zh": "一个免费的镜像，让您的档案在主机停电时保持活力"
-    },
-    {
       "id": "a40f3c57385b",
       "title": "Looking for a free sponsored Linux VPS for a personal game localization project",
       "url": "https://lowendtalk.com/discussion/225218/looking-for-a-free-sponsored-linux-vps-for-a-personal-game-localization-project",
@@ -782,20 +796,6 @@
       "summary": "Hello everyone, I am from Vietnam and I am currently working on a personal Vietnamese localization project for an older mobile MMORPG called",
       "title_zh": "为个人游戏本地化项目寻找免费赞助的 Linux VPS",
       "summary_zh": "大家好，我来自越南，目前正在为一款名为 MMORPG 的旧手机进行个人越南本地化项目"
-    },
-    {
-      "id": "4407bf561205",
-      "title": "Best Free CRM Software for Small Businesses: What You Really Get",
-      "url": "https://dev.to/mubashira_mubi/best-free-crm-software-for-small-businesses-what-you-really-get-39fk",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797662672,
-      "fetched_at": 1797663475,
-      "summary": "Free CRM software means a CRM you can use without paying a licence or subscription fee, but \"free\" can mean very different things. For a sma",
-      "summary_zh": "免费 CRM 软件意味着您无需支付许可证或订阅费即可使用 CRM，但“免费”可能意味着非常不同的含义。对于一个sma",
-      "title_zh": "适合小型企业的最佳免费 CRM 软件：您真正得到的"
     },
     {
       "id": "d2c0d2a595ef",
