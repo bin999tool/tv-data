@@ -1,8 +1,20 @@
 {
-  "version": 273,
-  "updatedAt": "2026-12-20T19:58:00+08:00",
-  "fingerprint": "8a32aa14fdb321717677810b23bcddfddd033bbda96591eac55b7f3fd31b3e68",
+  "version": 274,
+  "updatedAt": "2026-12-20T20:42:03+08:00",
+  "fingerprint": "38c9a5bc3047fca5222fece1a6d1ea933d2340636e0aee3e024ab1caabea79f0",
   "items": [
+    {
+      "id": "113b508630b2",
+      "title": "235出一个yuusei免费鸡",
+      "url": "https://www.nodeseek.com/post-1143467-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797769485,
+      "fetched_at": 1797770465,
+      "summary": ""
+    },
     {
       "id": "c862d48002dc",
       "title": "嘉立创有好几张免费卷，开着3d打印机，后台挂着ai，感觉自己是造物主了。",
@@ -348,19 +360,6 @@
       "summary": "Free AI API tiers are great for prototypes, but they become production dependencies fast. My pre-flight checklist: Requests per minute and p",
       "summary_zh": "免费的 AI API 层非常适合原型，但它们很快就会成为生产依赖项。我的飞行前清单：每分钟请求数和 p",
       "title_zh": "免费 AI API 层级：依赖其中一项之前的 8 项检查"
-    },
-    {
-      "id": "ecd63360f939",
-      "title": "YT圣诞优惠",
-      "url": "https://www.nodeseek.com/post-1142403-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797732345,
-      "fetched_at": 1797732537,
-      "summary": "2026圣诞促销｜香港BGP赠送50个CNIX端口映射75折循环优惠码：XMAS26",
-      "summary_zh": "2026圣诞促销｜香港BGP赠送50个CNIX端口映射75折循环优惠码：XMAS26"
     },
     {
       "id": "335dd889f9ab",
