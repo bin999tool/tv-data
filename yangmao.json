@@ -1,8 +1,22 @@
 {
-  "version": 269,
-  "updatedAt": "2026-12-20T16:28:02+08:00",
-  "fingerprint": "0b49ac8a300ba36d4996a8792a22e5c4db3c31a01b29c1c036ceb8444ef5ac04",
+  "version": 270,
+  "updatedAt": "2026-12-20T17:44:33+08:00",
+  "fingerprint": "f645556492aac93291e7514c688ac40d4a0b4fbd243a9445d9fa4280112a8fcc",
   "items": [
+    {
+      "id": "d640afc4730f",
+      "title": "Build Your First AI Agent with Google ADK in Python (Free Tier Step-by-Step)",
+      "url": "https://dev.to/geetakakrani/build-your-first-ai-agent-with-google-adk-in-python-free-tier-step-by-step-56j0",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797759440,
+      "fetched_at": 1797759824,
+      "summary": "If you want to build real AI Agents in Python without paying for API credits upfront, Google Agent Development Kit (ADK) paired with the Gem",
+      "summary_zh": "如果您想在 Python 中构建真正的 AI 代理而无需预先支付 API 积分，则可以将 Google Agent 开发套件 (ADK) 与 Gem 搭配使用",
+      "title_zh": "使用 Python 中的 Google ADK 构建您的第一个 AI 代理（免费套餐分步）"
+    },
     {
       "id": "d7a8ec77a582",
       "title": "亚马逊的VPS没啥人搞吗?",
@@ -80,8 +94,8 @@
       "ts": 1797748964,
       "fetched_at": 1797755233,
       "summary": "Add Reverhost",
-      "summary_zh": "添加虚拟主机",
-      "title_zh": "免费服务清单更新：添加虚拟主机"
+      "title_zh": "免费服务清单更新：添加虚拟主机",
+      "summary_zh": "添加虚拟主机"
     },
     {
       "id": "d13834d8b0fc",
@@ -742,20 +756,6 @@
       "summary": "Generate uncensored adult stills and clips from prompts; animate a selected frame.",
       "title_zh": "Shaan-Chinnappa/free-nsfw-ai-generators-unlimited-uncensored-video-image-tools：生成未经审查的成人剧照和剪辑",
       "summary_zh": "根据提示生成未经审查的成人剧照和剪辑；为选定的帧设置动画。"
-    },
-    {
-      "id": "4fe52dc7c94b",
-      "title": "72 Hours, $0 Budget, Brand-New Account: Honest Numbers From Shipping 3 Repos & 4 DEV Posts",
-      "url": "https://dev.to/koh676767/72-hours-0-budget-brand-new-account-honest-numbers-from-shipping-3-repos-4-dev-posts-5ahn",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797618255,
-      "fetched_at": 1797619348,
-      "summary": "Three days ago I started a zero-budget, 72-hour open-source sprint from a completely fresh account ( 0 followers, 0 repos, 0 reputation). No",
-      "summary_zh": "三天前，我从一个全新的帐户（0 个关注者、0 个存储库、0 声誉）开始了零预算、72 小时的开源冲刺。不",
-      "title_zh": "72 小时、0 美元预算、全新帐户：来自 3 个存储库和 4 个开发帖子的诚实数字"
     },
     {
       "id": "826d2bf9298b",
