@@ -1,8 +1,22 @@
 {
-  "version": 280,
-  "updatedAt": "2026-12-21T01:37:50+08:00",
-  "fingerprint": "1c08a10a4f8e12b1edbf278760f962c74d8b51ec30dbe4922a01b369067d9abf",
+  "version": 281,
+  "updatedAt": "2026-12-21T02:23:04+08:00",
+  "fingerprint": "088fcd053103e583dcc38674a7f1d00b386b26b1ca1c0f7ac936754b75659059",
   "items": [
+    {
+      "id": "b7d284a87181",
+      "title": "Won something in the ServerHost giveaway!",
+      "url": "https://lowendtalk.com/discussion/225262/won-something-in-the-serverhost-giveaway",
+      "source": "LowEndTalk",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797789824,
+      "fetched_at": 1797790939,
+      "summary": "(Sorry in advance, my English isn't great, so I asked Gemini to help translate this!) Hey everyone, I'm still pretty new here on LET, and th",
+      "summary_zh": "（提前抱歉，我的英语不太好，所以我请 Gemini 帮忙翻译一下！）大家好，我在 LET 上还是个新手，而且",
+      "title_zh": "在 ServerHost 赠品中赢得了一些东西！"
+    },
     {
       "id": "5e9eb5bfa0f7",
       "title": "还有没有白嫖 Gemini Pro的方法了",
@@ -66,8 +80,8 @@
       "ts": 1797784370,
       "fetched_at": 1797785202,
       "summary": "Hi LET! LiveTerminal.ai – A different kind of VPS Why pay for a big VPS 24/7 when you only need that extra power occasionally? With LiveTerm",
-      "summary_zh": "嗨，让！ LiveTerminal.ai – 一种不同类型的 VPS 当您只是偶尔需要额外的电源时，为什么要花钱购买大型 VPS 24/7 呢？使用 LiveTerm",
-      "title_zh": "LiveTerminal.ai - 12 个月免费试用 2vCPU + 4GB |新年优惠"
+      "title_zh": "LiveTerminal.ai - 12 个月免费试用 2vCPU + 4GB |新年优惠",
+      "summary_zh": "嗨，让！ LiveTerminal.ai – 一种不同类型的 VPS 当您只是偶尔需要额外的电源时，为什么要花钱购买大型 VPS 24/7 呢？使用 LiveTerm"
     },
     {
       "id": "cd0183f2aa57",
