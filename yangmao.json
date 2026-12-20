@@ -1,8 +1,34 @@
 {
-  "version": 265,
-  "updatedAt": "2026-12-20T13:31:50+08:00",
-  "fingerprint": "0b6b1252dceb670accf5077058e4c178dc72f58d8d82d619c1ca4ca19db090c6",
+  "version": 266,
+  "updatedAt": "2026-12-20T14:05:54+08:00",
+  "fingerprint": "52c19986f50aed9eb0a9ce451d13189fd6e9abc0aa16ad1e90292d787fb078a6",
   "items": [
+    {
+      "id": "d13834d8b0fc",
+      "title": "Maxlayer Cloud 免费赠送 $100 额度，无需绑定银行卡，BaaS 留档",
+      "url": "https://www.nodeseek.com/post-1142775-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797746064,
+      "fetched_at": 1797746695,
+      "summary": "📣Maxlayer是一个云平台，可以直接部署应用和数据库，无需自行管理服务器。💯🆓✍️可以用来做什么？☑️托管网站、API、机器人和后端服务☑️直接从GitHub/GitLab部署代码，每次推送代码自动更新☑️为应用搭配PostgreSQL、MySQL、MongoDB或Redis",
+      "summary_zh": "📣Maxlayer是一个云平台，可以直接部署应用和数据库，无需自行管理服务器。💯🆓✍️可以用来做什么？☑️托管网站、API、机器人和后端服务☑️直接从GitHub/GitLab部署代码，每次推送代码自动更新☑️为应用搭配PostgreSQL、MySQL、MongoDB或Redis"
+    },
+    {
+      "id": "bcd565bf5bfc",
+      "title": "美国家庭纯净 IP，纯净度 99%，适合申请 OpenAI、Claude 和美国信用卡，测试期免费送 1GB",
+      "url": "https://www.v2ex.com/t/1266040",
+      "source": "V2EX",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797744938,
+      "fetched_at": 1797746695,
+      "summary": "美国家庭 IP。 家庭宽带级纯净 IP，纯净度 99%。 不是机房 IP，也不是广播 IP。 连上之后可以自己查纯净度，ip.kyzroaming.com 就能测。 这个产品适合三类人群。 1、想申请 OpenAI、Claude 这些 AI 账号的人 2、云居民，长期维护美国线上",
+      "summary_zh": "美国家庭 IP。 家庭宽带级纯净 IP，纯净度 99%。 不是机房 IP，也不是广播 IP。 连上之后可以自己查纯净度，ip.kyzroaming.com 就能测。 这个产品适合三类人群。 1、想申请 OpenAI、Claude 这些 AI 账号的人 2、云居民，长期维护美国线上"
+    },
     {
       "id": "17b5c76140b8",
       "title": "做了个开会时把手机放桌上就能实时画会议地图的 App：MeetCue（不用拉机器人进会）",
@@ -319,18 +345,6 @@
       "summary": "Originally published at fishpondtools.com . Short answer: for plain pages that don't need a browser, turning 1,000 web pages into Markdown c",
       "summary_zh": "最初发布于fishpondtools.com。简短回答：对于不需要浏览器的普通页面，将 1,000 个网页转换为 Markdown c",
       "title_zh": "URL 与 Markdown API 的比较（2026 年 12 月）：每 1,000 个页面的价格、JavaScript 和免费套餐"
-    },
-    {
-      "id": "9958239a94ac",
-      "title": "GPT 免费试用白嫖失败",
-      "url": "https://www.nodeseek.com/post-1142200-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797711518,
-      "fetched_at": 1797713521,
-      "summary": ""
     },
     {
       "id": "cd0183f2aa57",
@@ -914,19 +928,6 @@
       "summary": "37 million official statistics on a 3D globe, free API",
       "title_zh": "OneStats：3700 万个 3D 地球官方统计数据，免费 API",
       "summary_zh": "3700 万个 3D 地球官方统计数据，免费 API"
-    },
-    {
-      "id": "ddb86e6b2979",
-      "title": "[AetherPDF] 做了 Mac 下全能 PDF 编辑器 ：连更 1.3→1.5：智能压缩、字体级真涂黑、PDF 文件包都做完了，继续找 V 友挑刺（送 20 个一年会员）",
-      "url": "https://www.v2ex.com/t/1265721",
-      "source": "V2EX",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797578376,
-      "fetched_at": 1797579529,
-      "summary": "距离上次在 V 站发 1.2.0（多文档多 Agent）招测试，不知不觉又埋头肝了三个大版本（1.3.0 / 1.4.0 / 1.5.0）。 先简单自我介绍下，给没看过前几帖的朋友：AetherPDF 是我业余折腾了 16 年的纯 C++ 自研 PDF 核心 + 原生 macOS",
-      "summary_zh": "距离上次在 V 站发 1.2.0（多文档多 Agent）招测试，不知不觉又埋头肝了三个大版本（1.3.0 / 1.4.0 / 1.5.0）。 先简单自我介绍下，给没看过前几帖的朋友：AetherPDF 是我业余折腾了 16 年的纯 C++ 自研 PDF 核心 + 原生 macOS"
     },
     {
       "id": "1b591c652e17",
