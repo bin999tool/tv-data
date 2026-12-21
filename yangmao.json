@@ -1,8 +1,35 @@
 {
-  "version": 295,
-  "updatedAt": "2026-12-21T16:08:10+08:00",
-  "fingerprint": "a89e3dee98db2ad34bdf4beed422493f147fe4389cdcfcc211bac9087dbfb849",
+  "version": 296,
+  "updatedAt": "2026-12-21T17:06:11+08:00",
+  "fingerprint": "c7b4c30a0e1263a7a340fd921bbc4ba098dc7bd2a24b6e67d5ab25efa5f8dae3",
   "items": [
+    {
+      "id": "33574f69e792",
+      "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
+      "url": "https://sparcero.com/apis/eu-uk-exchanges/",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797843301,
+      "fetched_at": 1797843912,
+      "summary": "This is a project I started building in mid 2025 and I believe could be of interest for people building stock related apps or do backtesting",
+      "summary_zh": "这是我在 2025 年中期开始构建的一个项目，我相信构建股票相关应用程序或进行回溯测试的人们可能会感兴趣",
+      "title_zh": "显示 HN：得益于欧盟法规，免费的欧盟股票价格 API。金融工具市场指令II"
+    },
+    {
+      "id": "43457cb1554c",
+      "title": "花了 2 个月做 AI 菜谱书排版工具，先看成品效果，留邮箱送 600 积分",
+      "url": "https://www.v2ex.com/t/1266355",
+      "source": "V2EX",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797840973,
+      "fetched_at": 1797843912,
+      "summary": "老规矩，先放一本刚生成的成品截图给大家看看： ![The Corner Oven 封面与目录](https://oss.bookletai.org/booklet/v2ex/748030615035.png) ![The Corner Oven 第 3-4 页](https://",
+      "summary_zh": "老规矩，先放一本刚生成的成品截图给大家看看： ![The Corner Oven 第 3-4 页](https://"
+    },
     {
       "id": "a1a7da89c121",
       "title": "【美国WORKBUDDY——Hey·momo】内测期间仅限邀请！",
@@ -701,19 +728,6 @@
       "title_zh": "0 美元的 Homelab 堆栈：在您已经拥有的硬件上自行托管"
     },
     {
-      "id": "340dab8184aa",
-      "title": "做了一个免登录的浏览器端自定义万智牌/衍生物卡牌编辑器 Magic Card Maker",
-      "url": "https://www.v2ex.com/t/1266048",
-      "source": "V2EX",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797749553,
-      "fetched_at": 1797749700,
-      "summary": "平时玩桌游/实体卡牌测试自制衍生物（Token）或自定义卡面时，经常要开 PS 调边框、对齐文字、再手工拼 A4 打印排版，比较麻烦。 于是做了一个纯浏览器运行的免费工具 **Magic Card Maker**：https://www.magiccardmaker.com/ 主",
-      "summary_zh": "平时玩桌游/实体卡牌测试自制衍生物（Token）或自定义卡面时，经常要开 PS 调边框、对齐文字、再手工拼 A4 打印排版，比较麻烦。 于是做了一个纯浏览器运行的免费工具 **Magic Card Maker**： 主"
-    },
-    {
       "id": "b40b52bf4c97",
       "title": "makusi66725/muse-windows-github-actions-skill：Muse skill: run a Windows workload on a free GitHub Actions windows-latest",
       "url": "https://github.com/makusi66725/muse-windows-github-actions-skill",
@@ -1094,19 +1108,6 @@
       "summary": "Curated, searchable list of AI you can use for $0: LLM APIs, coding agents, media models, embeddings, search, free GPUs and local runtimes.",
       "title_zh": "cyrilxbt/awesome-free-ai-stack：您可以花 0 美元使用精选的、可搜索的 AI 列表：LLM API、编码代理、媒体模型、嵌入、搜索、免费 GPU 和本地运行时。",
       "summary_zh": "您可以花 0 美元使用精选的、可搜索的 AI 列表：LLM API、编码代理、媒体模型、嵌入、搜索、免费 GPU 和本地运行时。"
-    },
-    {
-      "id": "4c22dfc16544",
-      "title": "Mothers&Sisters – a free app for women to build communities and teach",
-      "url": "https://mothersnsisters.com/",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797530137,
-      "fetched_at": 1797532295,
-      "summary": "",
-      "title_zh": "Mothers&Sisters – 一款供女性建立社区和教学的免费应用程序"
     },
     {
       "id": "1c287b8907df",
