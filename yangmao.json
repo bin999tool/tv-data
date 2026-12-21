@@ -1,8 +1,21 @@
 {
-  "version": 298,
-  "updatedAt": "2026-12-21T18:57:44+08:00",
-  "fingerprint": "405d3b3c9bee6fd79718fff4840f0ce951767a25e4c5de4b871e97335a038e37",
+  "version": 299,
+  "updatedAt": "2026-12-21T19:42:44+08:00",
+  "fingerprint": "2cdedb8a3be55036a281fdebecca146c670004684a614c703ae7a1118fb9176d",
   "items": [
+    {
+      "id": "a313c26c3724",
+      "title": "套免费CF，是不是除了大陆都是近源解析？",
+      "url": "https://www.nodeseek.com/post-1145670-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797853307,
+      "fetched_at": 1797853310,
+      "summary": "美国的解析为美国节点，法国的解析为法国节点，大陆除外全球飘移。是这样吗？",
+      "summary_zh": "美国的解析为美国节点，法国的解析为法国节点，大陆除外全球飘移。是这样吗？"
+    },
     {
       "id": "568b2dced39c",
       "title": "[送 20 个年码] 给抖音做了个 LSPosed 模块 Doula：横屏视频全屏沉浸，直播礼物特效本地免费预览",
@@ -671,19 +684,6 @@
       "summary": "(Sorry in advance, my English isn't great, so I asked Gemini to help translate this!) Hey everyone, I'm still pretty new here on LET, and th",
       "title_zh": "在 ServerHost 赠品中赢得了一些东西！",
       "summary_zh": "（提前抱歉，我的英语不太好，所以我请 Gemini 帮忙翻译一下！）大家好，我在 LET 上还是个新手，而且"
-    },
-    {
-      "id": "5e9eb5bfa0f7",
-      "title": "还有没有白嫖 Gemini Pro的方法了",
-      "url": "https://www.nodeseek.com/post-1144024-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797787754,
-      "fetched_at": 1797788231,
-      "summary": "有没有那个大佬，分享一下还有没有白嫖的方法了",
-      "summary_zh": "有没有那个大佬，分享一下还有没有白嫖的方法了"
     },
     {
       "id": "756229d40ba5",
