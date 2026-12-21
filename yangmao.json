@@ -1,8 +1,112 @@
 {
-  "version": 300,
-  "updatedAt": "2026-12-21T20:33:25+08:00",
-  "fingerprint": "47a369f011ebe888b5a38d30d33ba33ca091d978de9affe4294394d0aae10f2e",
+  "version": 301,
+  "updatedAt": "2026-12-21T21:42:00+08:00",
+  "fingerprint": "2841598f0f0c3a33c8bf26789ae5de83f86e497c673c13f78e2ee5c213dc8583",
   "items": [
+    {
+      "id": "95eebee2f74e",
+      "title": "70收0刀team码",
+      "url": "https://www.nodeseek.com/post-1146009-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797860450,
+      "fetched_at": 1797860473,
+      "summary": "70收0刀team码，跟风试试",
+      "summary_zh": "70收0刀team码，跟风试试"
+    },
+    {
+      "id": "7a3f89dfc2dd",
+      "title": "A Simple Weekly Content Workflow for a One-Person Shop Using Free AI Tools",
+      "url": "https://dev.to/muthasif_khan_76c5a316563/a-simple-weekly-content-workflow-for-a-one-person-shop-using-free-ai-tools-4m6m",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797860383,
+      "fetched_at": 1797860473,
+      "summary": "Running a one-person shop means content competes with packing orders, answering messages, fixing listings, and doing the actual work custome",
+      "summary_zh": "经营一家单人商店意味着内容与包装订单、回复消息、修复列表和完成客户的实际工作竞争。",
+      "title_zh": "使用免费 AI 工具为单人商店提供简单的每周内容工作流程"
+    },
+    {
+      "id": "497d62db4b29",
+      "title": "70出一个0元gpt优惠码，我实在付不了，有能力搞定的带走吧",
+      "url": "https://www.nodeseek.com/post-1145998-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797860223,
+      "fetched_at": 1797860473,
+      "summary": "购买前请确定你有能力正常订阅GPT！！！我是真无语了，我怎么也付不了，想要的联系我，就一个码",
+      "summary_zh": "购买前请确定你有能力正常订阅GPT！！！我是真无语了，我怎么也付不了，想要的联系我，就一个码"
+    },
+    {
+      "id": "2909d37386d7",
+      "title": "0 刀 GPT team 你们用的哪家的卡，要挂 us 地址吗",
+      "url": "https://www.nodeseek.com/post-1145994-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797860135,
+      "fetched_at": 1797860473,
+      "summary": "有码了，帮不上卡。",
+      "summary_zh": "有码了，帮不上卡。"
+    },
+    {
+      "id": "f1f4c541ec51",
+      "title": "我宣布0刀Team，所有人速速上车！9点仍可下单！",
+      "url": "https://www.nodeseek.com/post-1145993-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797860130,
+      "fetched_at": 1797860473,
+      "summary": ""
+    },
+    {
+      "id": "b8eaae62c056",
+      "title": "Show HN: Search engine for 39k active RSS feeds (open data, $0 hosting)",
+      "url": "https://feedrule.github.io/indexer/",
+      "source": "Hacker News",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797860060,
+      "fetched_at": 1797860473,
+      "summary": "",
+      "title_zh": "Show HN：39k 活跃 RSS 源的搜索引擎（开放数据，0 美元托管）"
+    },
+    {
+      "id": "765947de77c1",
+      "title": "做了个在世界地图上给国家打 1 到 10 分的小游戏 Rate Country",
+      "url": "https://www.v2ex.com/t/1266430",
+      "source": "V2EX",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797856898,
+      "fetched_at": 1797860473,
+      "summary": "最近业余时间做了个网页小游戏 **Rate Country**：在世界地图上给 207 个国家和地区打 1 到 10 分，免费，不用注册。 玩法很直接。点地图上的国家，或者按名字搜，点 1 到 10 就会保存分数并跳到下一个。没去过的地方也可以打分，也可以跳过。 全球排名、Wor",
+      "summary_zh": "最近业余时间做了个网页小游戏 **Rate Country**：在世界地图上给 207 个国家和地区打 1 到 10 分，免费，不用注册。 玩法很直接。点地图上的国家，或者按名字搜，点 1 到 10 就会保存分数并跳到下一个。没去过的地方也可以打分，也可以跳过。 全球排名、Wor"
+    },
+    {
+      "id": "6a4241a4d1dd",
+      "title": "做了 6 款 100% 离线、无订阅、零云端上传的 VS Code / Cursor / JetBrains 效率插件（附免费浏览器版）",
+      "url": "https://www.v2ex.com/t/1266428",
+      "source": "V2EX",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797856516,
+      "fetched_at": 1797860473,
+      "summary": "平时写代码、看内网业务数据、排查 AI Eval 日志、脱敏生产 `.har` 抓包或检查 `.pem/.crt/.jks` TLS 证书和 Java KeyStore 时，经常被现有工具的几个老毛病劝退： 1. 看 `.xlsx` / `.csv` 的热门插件动不动弹商业水印横",
+      "summary_zh": "平时写代码、看内网业务数据、排查 AI Eval 日志、脱敏生产 `.har` 抓包或检查 `.pem/.crt/.jks` TLS 证书和 Java KeyStore 时，经常被现有工具的几个老毛病劝退： 1. 看 `.xlsx` / `.csv` 的热门插件动不动弹商业水印横"
+    },
     {
       "id": "662efb6e04b1",
       "title": "180出HubSpot 12个月免费gpt team优惠码",
@@ -29,6 +133,20 @@
       "summary": "We built two free SEO tools. Google started showing them in search results, but something strange happened. After 28 days, we had 2,667 impr",
       "summary_zh": "我们构建了两个免费的 SEO 工具。谷歌开始在搜索结果中显示它们，但奇怪的事情发生了。 28 天后，我们的展示次数为 2,667",
       "title_zh": "我们分析了 115 个 Google 搜索查询 - 页面对，以了解为什么没有人点击"
+    },
+    {
+      "id": "7d3cc6247787",
+      "title": "samiahraf/proxy-server：Free proxy collector, health-checker and API server. Scrapes 500+ public sources, verifies proxie",
+      "url": "https://github.com/samiahraf/proxy-server",
+      "source": "GitHub",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797854143,
+      "fetched_at": 1797860473,
+      "summary": "Free proxy collector, health-checker and API server. Scrapes 500+ public sources, verifies proxies with real HTTP checks, serves live result",
+      "title_zh": "samiahraf/proxy-server：免费代理收集器、健康检查器和 API 服务器。抓取 500 多个公共资源，通过真实的 HTTP 检查来验证代理，提供实时结果",
+      "summary_zh": "免费代理收集器、健康检查器和 API 服务器。抓取 500 多个公共资源，通过真实的 HTTP 检查来验证代理，提供实时结果"
     },
     {
       "id": "a313c26c3724",
@@ -431,18 +549,6 @@
       "summary_zh": "大家好，我是 Pixlean 的开发者。平时手机相册越积越满，市面上的清理工具大多只解决“左右滑动删照片”这一件事，用久了还是觉得不太够用。所以做了 **Pixlean**，想往更完整的本地相册管理方向做，后面也会持续加新功能。 ![Imgur]("
     },
     {
-      "id": "e910cdc0fcb3",
-      "title": "阿里的私网连接（PrivateLink）有啥用处，是不是没免费的？",
-      "url": "https://www.nodeseek.com/post-1144478-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797821334,
-      "fetched_at": 1797821435,
-      "summary": ""
-    },
-    {
       "id": "8592334ba4dd",
       "title": "独立开发了一个本地免费工作台「班底 Bandy」：把 Codex / Claude Code 等 20+ CLI 拉进一个项目群，做审修闭环和 Worktree 并行赛马",
       "url": "https://www.v2ex.com/t/1266190",
@@ -454,19 +560,6 @@
       "fetched_at": 1797821435,
       "summary": "平时同时用 Codex、Claude Code 和 Antigravity 写项目，经常开四五个终端窗口来回切： - 让一个 AI 审另一个 AI 写的代码，要反复复制修改意见和报错； - 想让两个模型同时实现同一需求对比，手动建删 Git Worktree 很繁琐； - 改坏了",
       "summary_zh": "平时同时用 Codex、Claude Code 和 Antigravity 写项目，经常开四五个终端窗口来回切： - 让一个 AI 审另一个 AI 写的代码，要反复复制修改意见和报错； - 想让两个模型同时实现同一需求对比，手动建删 Git Worktree 很繁琐； - 改坏了"
-    },
-    {
-      "id": "e04739547f60",
-      "title": "400出25号的gpt team",
-      "url": "https://www.nodeseek.com/post-1144340-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797818199,
-      "fetched_at": 1797818254,
-      "summary": "没有拉过人，不是非盈利，不是0刀",
-      "summary_zh": "没有拉过人，不是非盈利，不是0刀"
     },
     {
       "id": "9bfe5b6a717d",
@@ -523,19 +616,6 @@
       "summary_zh": "在本系列的前一篇文章中，我写道，为我的评估 API 获取任务列表不会消耗您的评分配额 - 仅得分"
     },
     {
-      "id": "a45e359c7b30",
-      "title": "做了个免费开源的 Typora 平替，Windows 安装包 3.33 MB，这次把 Mermaid 也补上了",
-      "url": "https://www.v2ex.com/t/1266141",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797811850,
-      "fetched_at": 1797812986,
-      "summary": "**在线试写：[https://betterblueblue.github.io/blue-editor/](https://betterblueblue.github.io/blue-editor/)** 刚把官网做完，纯静态页面，托管在 GitHub Pages 上。不用下载",
-      "summary_zh": "**在线试写：[ 刚把官网做完，纯静态页面，托管在 GitHub Pages 上。不用下载"
-    },
-    {
       "id": "fda498fd486f",
       "title": "Model Reciprocity License (MRL): MIT-style permissions with reciprocity for AI models",
       "url": "https://dev.to/kalileo/model-reciprocity-license-mrl-mit-style-permissions-with-reciprocity-for-ai-models-4h50",
@@ -562,19 +642,6 @@
       "summary": "Oracle halved its free Ampere A1 allowance in June 2026. An Always Free account now gets 2 OCPUs and 12 GB of memory for the month, where it",
       "title_zh": "Oracle 免费套餐限制 2026 年：A1 减半",
       "summary_zh": "Oracle 在 2026 年 6 月将其免费 Ampere A1 配额减半。Always Free 帐户现在当月可获得 2 个 OCPU 和 12 GB 内存，其中"
-    },
-    {
-      "id": "c1df2a7e25a1",
-      "title": "免费muse.ai自动注册机+免费刷token词元工具",
-      "url": "https://www.nodeseek.com/post-1144118-1",
-      "source": "NodeSeek",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797807807,
-      "fetched_at": 1797810041,
-      "summary": "全部功能免费，刚刚更新最新版本muse-client-20261219-v1.3.43.zip支持imap邮箱登录无限刷词元就是速度慢一些支持手动或者自动注册账号支持域名邮箱批量注册账号支持批量登录活跃账号防止长期不登录的账号列为僵尸账号全程自动操作浏览器模拟人工点击注册，非ap",
-      "summary_zh": "全部功能免费，刚刚更新最新版本muse-client-20261219-v1.3.43.zip支持imap邮箱登录无限刷词元就是速度慢一些支持手动或者自动注册账号支持域名邮箱批量注册账号支持批量登录活跃账号防止长期不登录的账号列为僵尸账号全程自动操作浏览器模拟人工点击注册，非ap"
     },
     {
       "id": "6baab76a4168",
@@ -632,19 +699,6 @@
       "summary_zh": "本周 SteelFlow 推出了两项功能：用于焊缝检查文书工作的免费工具以及对 IFC4X3 型号的支持。两者都在酒吧进行了测试"
     },
     {
-      "id": "91beb0553b8e",
-      "title": "Unscreen 关停后，我做了一个免包月、免费无水印的在线 AI 视频去背景工具（支持透明 WebM / ProRes 4444）",
-      "url": "https://www.v2ex.com/t/1266135",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797801013,
-      "fetched_at": 1797802129,
-      "summary": "之前需要临时给短视频抠个透明背景，顺手就会打开 Unscreen。今年 6 月 Unscreen 正式关停并入 Canva 后，找了一圈替代品，发现要么强制 $15~$25/月的视频剪辑套件订阅，要么免费版带水印、或者只支持替换成普通 MP4 而不导出真正的 Alpha 透明通道",
-      "summary_zh": "之前需要临时给短视频抠个透明背景，顺手就会打开 Unscreen。今年 6 月 Unscreen 正式关停并入 Canva 后，找了一圈替代品，发现要么强制 $15~$25/月的视频剪辑套件订阅，要么免费版带水印、或者只支持替换成普通 MP4 而不导出真正的 Alpha 透明通道"
-    },
-    {
       "id": "405deeae23ca",
       "title": "VDS Germany - 2 vCPUs - 8GB DDR4 - 120GB NVMe - Free Backup - 1Gbps @ 5.99EUR [Limited QTY]",
       "url": "https://lowendtalk.com/discussion/225271/vds-germany-2-vcpus-8gb-ddr4-120gb-nvme-free-backup-1gbps-5-99eur-limited-qty",
@@ -671,19 +725,6 @@
       "summary": "Reading a 200-page research paper, textbook, or business report can take hours. Sometimes, all you want is to understand the main points wit",
       "summary_zh": "阅读 200 页的研究论文、教科书或商业报告可能需要几个小时。有时候，你想要的只是了解要点",
       "title_zh": "5 个用于阅读和总结长 PDF 的免费 AI 工具"
-    },
-    {
-      "id": "818f70a1d3e4",
-      "title": "甲骨文升级 PAYG 秒开 2H12G ARM，原来是真的！！！",
-      "url": "https://www.nodeseek.com/post-1144074-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797793284,
-      "fetched_at": 1797794104,
-      "summary": "今天先抢到了AMD小鸡，又查了免费号和升级号的区别，纠结半天，最后让Muse给我拿了主意：升。刚收到升级邮件，进后台打算手动抢一下，抢不到再挂脚本。找到之前建的堆栈，点运行，一次出金！！！34秒建完。圣何塞，2核12G，50G硬盘。明天再附NQ。",
-      "summary_zh": "今天先抢到了AMD小鸡，又查了免费号和升级号的区别，纠结半天，最后让Muse给我拿了主意：升。刚收到升级邮件，进后台打算手动抢一下，抢不到再挂脚本。找到之前建的堆栈，点运行，一次出金！！！34秒建完。圣何塞，2核12G，50G硬盘。明天再附NQ。"
     },
     {
       "id": "b7d284a87181",
@@ -754,20 +795,6 @@
       "summary": "Cloud video redaction tools ask you to upload hundreds of megabytes of unblurred personal, journalistic, or sensitive footage to remote serv",
       "summary_zh": "云视频编辑工具要求您将数百兆字节的清晰个人、新闻或敏感镜头上传到远程服务",
       "title_zh": "使用 WebGPU、ONNX、WebCodecs 和 Mediabunny 构建每月 0 美元的离线 AI 视频和照片模糊工作室"
-    },
-    {
-      "id": "d640afc4730f",
-      "title": "Build Your First AI Agent with Google ADK in Python (Free Tier Step-by-Step)",
-      "url": "https://dev.to/geetakakrani/build-your-first-ai-agent-with-google-adk-in-python-free-tier-step-by-step-56j0",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797759440,
-      "fetched_at": 1797759824,
-      "summary": "If you want to build real AI Agents in Python without paying for API credits upfront, Google Agent Development Kit (ADK) paired with the Gem",
-      "summary_zh": "如果您想在 Python 中构建真正的 AI 代理而无需预先支付 API 积分，则可以将 Google Agent 开发套件 (ADK) 与 Gem 搭配使用",
-      "title_zh": "使用 Python 中的 Google ADK 构建您的第一个 AI 代理（免费套餐分步）"
     },
     {
       "id": "b40b52bf4c97",
@@ -1097,19 +1124,6 @@
       "summary_zh": "667 种免费 PBR 材料。以 3D 形式预览和编辑、导出为 Unreal Engine 或 Blender、查询 JSON API 或自托管库。"
     },
     {
-      "id": "11a2f27a69e3",
-      "title": "Squarespace Forma is now live - free credits",
-      "url": "http://www.squarespace.com/forma",
-      "source": "Hacker News",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797556624,
-      "fetched_at": 1797558710,
-      "summary": "",
-      "title_zh": "Squarespace Forma 现已上线 - 免费积分"
-    },
-    {
       "id": "081713f9e054",
       "title": "empatraai/mcp-open-fast-websearch：Open, key-free web search MCP server in Rust — 9 tools: multi-engine search, recursive",
       "url": "https://github.com/empatraai/mcp-open-fast-websearch",
@@ -1136,20 +1150,6 @@
       "summary": "Curated, searchable list of AI you can use for $0: LLM APIs, coding agents, media models, embeddings, search, free GPUs and local runtimes.",
       "title_zh": "cyrilxbt/awesome-free-ai-stack：您可以花 0 美元使用精选的、可搜索的 AI 列表：LLM API、编码代理、媒体模型、嵌入、搜索、免费 GPU 和本地运行时。",
       "summary_zh": "您可以花 0 美元使用精选的、可搜索的 AI 列表：LLM API、编码代理、媒体模型、嵌入、搜索、免费 GPU 和本地运行时。"
-    },
-    {
-      "id": "1c287b8907df",
-      "title": "RitOnchain/awesome-free-private-ai：The 54 GB Qwen 3.8 27B AI now fits in 6 GB. Run it free on your laptop and chat with ",
-      "url": "https://github.com/RitOnchain/awesome-free-private-ai",
-      "source": "GitHub",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797490478,
-      "fetched_at": 1797546425,
-      "summary": "The 54 GB Qwen 3.8 27B AI now fits in 6 GB. Run it free on your laptop and chat with it from your phone. Private, offline, step-by-step guid",
-      "title_zh": "RitOnchain/awesome-free-private-ai：54 GB Qwen 3.8 27B AI 现在可容纳 6 GB。在您的笔记本电脑上免费运行它，并通过手机与它聊天。私人、离线、分步指南",
-      "summary_zh": "54 GB Qwen 3.8 27B AI 现在可容纳 6 GB。在您的笔记本电脑上免费运行它，并通过手机与它聊天。私人、离线、分步指南"
     },
     {
       "id": "19cabb02484b",
