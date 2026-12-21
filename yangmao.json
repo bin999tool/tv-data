@@ -1,8 +1,61 @@
 {
-  "version": 288,
-  "updatedAt": "2026-12-21T08:30:16+08:00",
-  "fingerprint": "9aa75daf869bc9670d4e89415955cdb366358a148a8da09765475fe94ac0c7df",
+  "version": 289,
+  "updatedAt": "2026-12-21T09:58:06+08:00",
+  "fingerprint": "e7e6a271868e95b3198160fa0224f4b2bac691c2bd1a64dd9e8d27629f4d14b3",
   "items": [
+    {
+      "id": "e04739547f60",
+      "title": "400出25号的gpt team",
+      "url": "https://www.nodeseek.com/post-1144340-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797818199,
+      "fetched_at": 1797818254,
+      "summary": "没有拉过人，不是非盈利，不是0刀",
+      "summary_zh": "没有拉过人，不是非盈利，不是0刀"
+    },
+    {
+      "id": "9bfe5b6a717d",
+      "title": "[Bero 2026]圣诞活动一览表(持续更新)",
+      "url": "https://www.nodeseek.com/post-1144326-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797817906,
+      "fetched_at": 1797818254,
+      "summary": "DAY1de域名仅需2.99€DAY2KVMRootServer续费8折DAY3Discord机器人托管,享双倍时长DAY47.5折买KVMvServerDAY5vServer或者ipv6-onlysever续费可享受25%折扣(十周年貌似不能参加)DAY6随机1-30天免费延期",
+      "summary_zh": "DAY1de域名仅需2.99€DAY2KVMRootServer续费8折DAY3Discord机器人托管,享双倍时长DAY47.5折买KVMvServerDAY5vServer或者ipv6-onlysever续费可享受25%折扣(十周年貌似不能参加)DAY6随机1-30天免费延期"
+    },
+    {
+      "id": "4951eb0fbd85",
+      "title": "手搓了个企业功能免费的开源 ai 网关 zooway，单机+pg 就能跑",
+      "url": "https://www.v2ex.com/t/1266175",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797817491,
+      "fetched_at": 1797818254,
+      "summary": "折腾 AI 网关的落地，发现几个大坑，账对齐费劲，细粒度管控就要收费，还得盯着服务器和中间件有没有爆炸.... 失败重试的模型要是上游不是同一家，这计费就不一定能对上了 一旦配置团队计费和权限管控还有 key 啥的，就得自己二开了，否则企业付费墙这玩意审批肯定过不了 服务器和 r",
+      "summary_zh": "折腾 AI 网关的落地，发现几个大坑，账对齐费劲，细粒度管控就要收费，还得盯着服务器和中间件有没有爆炸.... 失败重试的模型要是上游不是同一家，这计费就不一定能对上了 一旦配置团队计费和权限管控还有 key 啥的，就得自己二开了，否则企业付费墙这玩意审批肯定过不了 服务器和 r"
+    },
+    {
+      "id": "aced953a934c",
+      "title": "My free tier didn't mean what I wrote: what \"100 calls a month\" actually counts",
+      "url": "https://dev.to/springofwindslabs/my-free-tier-didnt-mean-what-i-wrote-what-100-calls-a-month-actually-counts-4f8f",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797815412,
+      "fetched_at": 1797818254,
+      "summary": "In an earlier post in this series, I wrote that fetching the task list for my evaluation API does not consume your scoring quota — only scor",
+      "summary_zh": "在本系列的前一篇文章中，我写道，为我的评估 API 获取任务列表不会消耗您的评分配额 - 仅得分",
+      "title_zh": "我的免费套餐并不意味着我写的：“每月 100 个电话”实际上算什么"
+    },
     {
       "id": "a45e359c7b30",
       "title": "做了个免费开源的 Typora 平替，Windows 安装包 3.33 MB，这次把 Mermaid 也补上了",
@@ -41,8 +94,8 @@
       "ts": 1797809163,
       "fetched_at": 1797810041,
       "summary": "Oracle halved its free Ampere A1 allowance in June 2026. An Always Free account now gets 2 OCPUs and 12 GB of memory for the month, where it",
-      "summary_zh": "Oracle 在 2026 年 6 月将其免费 Ampere A1 配额减半。Always Free 帐户现在当月可获得 2 个 OCPU 和 12 GB 内存，其中",
-      "title_zh": "Oracle 免费套餐限制 2026 年：A1 减半"
+      "title_zh": "Oracle 免费套餐限制 2026 年：A1 减半",
+      "summary_zh": "Oracle 在 2026 年 6 月将其免费 Ampere A1 配额减半。Always Free 帐户现在当月可获得 2 个 OCPU 和 12 GB 内存，其中"
     },
     {
       "id": "c1df2a7e25a1",
@@ -447,19 +500,6 @@
       "title_zh": "使用 Python 中的 Google ADK 构建您的第一个 AI 代理（免费套餐分步）"
     },
     {
-      "id": "d7a8ec77a582",
-      "title": "亚马逊的VPS没啥人搞吗?",
-      "url": "https://www.nodeseek.com/post-1142968-1",
-      "source": "NodeSeek",
-      "category": "服务器与容器",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797752269,
-      "fetched_at": 1797752644,
-      "summary": "亚马逊的VPS没啥人搞吗?很少看到有搞亚马逊的VPS,还是免费的,为啥没看到啥贴子呢呢?",
-      "summary_zh": "亚马逊的VPS没啥人搞吗?很少看到有搞亚马逊的VPS,还是免费的,为啥没看到啥贴子呢呢?"
-    },
-    {
       "id": "66d3c9865872",
       "title": "A $0 Homelab Stack: Self-Hosting on Hardware You Already Own",
       "url": "https://dev.to/northtraildownloads/a-0-homelab-stack-self-hosting-on-hardware-you-already-own-en3",
@@ -472,19 +512,6 @@
       "summary": "Most homelabs start the same way: an old desktop, a spare drive or two, and a weekend. You don't need to buy anything to get a solid setup r",
       "summary_zh": "大多数家庭实验室的开始方式都是一样的：一个旧台式机、一两个备用驱动器和一个周末。您无需购买任何东西即可获得可靠的设置",
       "title_zh": "0 美元的 Homelab 堆栈：在您已经拥有的硬件上自行托管"
-    },
-    {
-      "id": "bb1b8fb2b8c1",
-      "title": "120出Alice&yuusei 永久免费1c1g10g HK v6小鸡",
-      "url": "https://www.nodeseek.com/post-1142891-1",
-      "source": "NodeSeek",
-      "category": "GPU算力",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797749651,
-      "fetched_at": 1797749700,
-      "summary": "规格1vCPU1GB内存10GB磁盘300m带宽ipv6loli.hostpush给你永久免费不限流量正常运行配置合理cpu性能出色硬盘也不错不限流量注意！没有NQ测试里得ipv4NQhttps://nodequality.com/r/6qNPVMlB9DDU0Y5gUd3gAE",
-      "summary_zh": "规格1vCPU1GB内存10GB磁盘300m带宽ipv6loli.hostpush给你永久免费不限流量正常运行配置合理cpu性能出色硬盘也不错不限流量注意！没有NQ测试里得ipv4NQ"
     },
     {
       "id": "340dab8184aa",
@@ -634,20 +661,6 @@
       "fetched_at": 1797722597,
       "summary": "",
       "title_zh": "Show HN：一个免费工具，用简单的英语解释医疗费用"
-    },
-    {
-      "id": "18fedcadc33d",
-      "title": "URL to Markdown APIs compared (December 2026): price per 1,000 pages, JavaScript and free tiers",
-      "url": "https://dev.to/fishpondtools/url-to-markdown-apis-compared-december-2026-price-per-1000-pages-javascript-and-free-tiers-2igc",
-      "source": "Dev.to",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797714877,
-      "fetched_at": 1797717365,
-      "summary": "Originally published at fishpondtools.com . Short answer: for plain pages that don't need a browser, turning 1,000 web pages into Markdown c",
-      "summary_zh": "最初发布于fishpondtools.com。简短回答：对于不需要浏览器的普通页面，将 1,000 个网页转换为 Markdown c",
-      "title_zh": "URL 与 Markdown API 的比较（2026 年 12 月）：每 1,000 个页面的价格、JavaScript 和免费套餐"
     },
     {
       "id": "843d4ec18712",
@@ -930,19 +943,6 @@
       "fetched_at": 1797607279,
       "summary": "",
       "title_zh": "Show HN：自托管反欺诈可阻止机器人农场滥用免费试用"
-    },
-    {
-      "id": "13fdd773be40",
-      "title": "喜欢刷 X 的兄弟有福了：TweeTok 安卓也正式上架，送 40 个 Pro 买断兑换码，iOS 再给 V 友打折",
-      "url": "https://www.v2ex.com/t/1265825",
-      "source": "V2EX",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797603646,
-      "fetched_at": 1797604314,
-      "summary": "TweeTok 是我做的第三方 X（Twitter）客户端，专门用来刷图片和视频：一屏一条全屏看，或者排成双列瀑布流。 [上一帖](https://www.v2ex.com/t/1254275) 发的时候 iOS 刚上架、安卓还在封闭测试，谢谢进组帮忙凑满 14 天测试的各位。现",
-      "summary_zh": "TweeTok 是我做的第三方 X（Twitter）客户端，专门用来刷图片和视频：一屏一条全屏看，或者排成双列瀑布流。 [上一帖]( 发的时候 iOS 刚上架、安卓还在封闭测试，谢谢进组帮忙凑满 14 天测试的各位。现"
     },
     {
       "id": "f5051b22bc39",
