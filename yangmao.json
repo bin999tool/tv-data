@@ -1,8 +1,21 @@
 {
-  "version": 312,
-  "updatedAt": "2026-12-22T06:47:28+08:00",
-  "fingerprint": "71e75cda9ec5818d593f836e9032356080fcbfa726ba9d952215cdfd8b768ae7",
+  "version": 313,
+  "updatedAt": "2026-12-22T07:22:56+08:00",
+  "fingerprint": "daed6d09a03f3cd41d9af65ebd9feec2bba4a453f841f59184cbe94abbc47e06",
   "items": [
+    {
+      "id": "998ff9c03086",
+      "title": "Claude 开启双倍额度，截止 2027 年 1 月 4 日 08:00",
+      "url": "https://www.nodeseek.com/post-1146685-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "2027-01-04",
+      "ts": 1797894150,
+      "fetched_at": 1797895234,
+      "summary": "Anthropic配合ClaudeOpus5.6/Sonnet5.6发布推出的2026年节日限时活动，用量计费减半，附赠一次性免费重置。节日快乐！我们将在1月3日太平洋时间下午4点前，为你提供最高2倍的使用额度❄️如果你使用的是符合条件的Pro、Max、Ultra或Team套餐，",
+      "summary_zh": "Anthropic配合ClaudeOpus5.6/Sonnet5.6发布推出的2026年节日限时活动，用量计费减半，附赠一次性免费重置。节日快乐！我们将在1月3日太平洋时间下午4点前，为你提供最高2倍的使用额度❄️如果你使用的是符合条件的Pro、Max、Ultra或Team套餐，"
+    },
     {
       "id": "48f4cd406658",
       "title": "claude 又发免费贴纸了",
@@ -336,19 +349,6 @@
       "summary": "Running a one-person shop means content competes with packing orders, answering messages, fixing listings, and doing the actual work custome",
       "summary_zh": "经营一家单人商店意味着内容与包装订单、回复消息、修复列表和完成客户的实际工作竞争。",
       "title_zh": "使用免费 AI 工具为单人商店提供简单的每周内容工作流程"
-    },
-    {
-      "id": "497d62db4b29",
-      "title": "70出一个0元gpt优惠码，我实在付不了，有能力搞定的带走吧",
-      "url": "https://www.nodeseek.com/post-1145998-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797860223,
-      "fetched_at": 1797860473,
-      "summary": "购买前请确定你有能力正常订阅GPT！！！我是真无语了，我怎么也付不了，想要的联系我，就一个码",
-      "summary_zh": "购买前请确定你有能力正常订阅GPT！！！我是真无语了，我怎么也付不了，想要的联系我，就一个码"
     },
     {
       "id": "b8eaae62c056",
