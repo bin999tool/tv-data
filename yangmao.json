@@ -1,8 +1,21 @@
 {
-  "version": 311,
-  "updatedAt": "2026-12-22T06:08:57+08:00",
-  "fingerprint": "52f4ccca869be890ceaa7f18b8c270fa1d4e8dbb4482fa5254a44feccd31a384",
+  "version": 312,
+  "updatedAt": "2026-12-22T06:47:28+08:00",
+  "fingerprint": "71e75cda9ec5818d593f836e9032356080fcbfa726ba9d952215cdfd8b768ae7",
   "items": [
+    {
+      "id": "48f4cd406658",
+      "title": "claude 又发免费贴纸了",
+      "url": "https://www.nodeseek.com/post-1146673-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797891743,
+      "fetched_at": 1797893199,
+      "summary": "刚刚成功领到了，期待收货哈哈哈只能在cli里面用/letter命令获得领取链接，desktop不行",
+      "summary_zh": "刚刚成功领到了，期待收货哈哈哈只能在cli里面用/letter命令获得领取链接，desktop不行"
+    },
     {
       "id": "334eb0464eef",
       "title": "BoostSSH for Android – SSH and Kubernetes from your phone, 50 free copies for LET",
@@ -14,8 +27,8 @@
       "ts": 1797889782,
       "fetched_at": 1797890873,
       "summary": "Hi LET, Over the past 12 monthls I have built BoostSSH for the times when a server needs attention and the only thing I have with me is my p",
-      "summary_zh": "大家好，请让，在过去的 12 个月里，我构建了 BoostSSH，以应对服务器需要关注的情况，而我随身携带的唯一东西就是我的 p",
-      "title_zh": "Android 版 BoostSSH – 通过手机使用 SSH 和 Kubernetes，LET 50 个免费副本"
+      "title_zh": "Android 版 BoostSSH – 通过手机使用 SSH 和 Kubernetes，LET 50 个免费副本",
+      "summary_zh": "大家好，请让，在过去的 12 个月里，我构建了 BoostSSH，以应对服务器需要关注的情况，而我随身携带的唯一东西就是我的 p"
     },
     {
       "id": "026912b89751",
@@ -336,19 +349,6 @@
       "fetched_at": 1797860473,
       "summary": "购买前请确定你有能力正常订阅GPT！！！我是真无语了，我怎么也付不了，想要的联系我，就一个码",
       "summary_zh": "购买前请确定你有能力正常订阅GPT！！！我是真无语了，我怎么也付不了，想要的联系我，就一个码"
-    },
-    {
-      "id": "2909d37386d7",
-      "title": "0 刀 GPT team 你们用的哪家的卡，要挂 us 地址吗",
-      "url": "https://www.nodeseek.com/post-1145994-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797860135,
-      "fetched_at": 1797860473,
-      "summary": "有码了，帮不上卡。",
-      "summary_zh": "有码了，帮不上卡。"
     },
     {
       "id": "b8eaae62c056",
