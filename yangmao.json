@@ -1,8 +1,49 @@
 {
-  "version": 302,
-  "updatedAt": "2026-12-21T22:35:28+08:00",
-  "fingerprint": "6e1870b3f94437f0b07181b5406498eadaf8c2de7994401fe1af09f2eae93183",
+  "version": 303,
+  "updatedAt": "2026-12-21T23:26:37+08:00",
+  "fingerprint": "f12de77bcd6a60a388574e791386903f7a9aa32b82cf3bd5e6b6e064b54df270",
   "items": [
+    {
+      "id": "6b2c348cb19a",
+      "title": "부업 시작 전 3일 점검 — 세금·시간·지속가능성",
+      "url": "https://dev.to/moneyarchivelab/bueob-sijag-jeon-3il-jeomgeom-segeumsiganjisogganeungseong-2882",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797866460,
+      "fetched_at": 1797866742,
+      "summary": "▸ Buy / read more 👉 Read the full guide 🧾 Free guides and tools ▶ 이어서 볼 곳 · 👉 자세히 보기 — 전체 내용 ( https://wewinjps.github.io/nighthawk-command/",
+      "summary_zh": "▸ 购买/阅读更多 👉 阅读完整指南 🧾 免费指南和工具 ▶ 从哪里继续 · 👉 阅读更多 — 完整内容 (",
+      "title_zh": "在开始副业之前检查 3 天——税收、时间、可持续性"
+    },
+    {
+      "id": "0312054e92c9",
+      "title": "125每个 收 0刀team优惠码12个月 收四个",
+      "url": "https://www.nodeseek.com/post-1146296-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797866420,
+      "fetched_at": 1797866742,
+      "summary": "rt",
+      "summary_zh": "（图片内容，点原帖查看）"
+    },
+    {
+      "id": "b58f89a6df4b",
+      "title": "UK Ryzen 9 9950X Web Hosting from £6/y | NVMe | Daily Backups | Free Migration | WordPress Manager!",
+      "url": "https://lowendtalk.com/discussion/225306/uk-ryzen-9-9950x-web-hosting-from-6-y-nvme-daily-backups-free-migration-wordpress-manager",
+      "source": "LowEndTalk",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797865289,
+      "fetched_at": 1797866742,
+      "summary": "Hi All, VM6 Networks, a UK registered company (no. 16553775). Most of you will know us from our VPS offers. Our shared hosting has now been",
+      "summary_zh": "大家好，VM6 Networks，一家英国注册公司（编号 16553775）。大多数人都会通过我们的 VPS 优惠了解我们。我们的共享主机现在已经",
+      "title_zh": "英国 Ryzen 9 9950X 虚拟主机每年 6 英镑起 | NVMe |每日备份 |免费迁移| WordPress 管理器！"
+    },
     {
       "id": "385f05584b46",
       "title": "栖图 Qitu：一个能自部署的图床，个人版免费开源，支持对象存储/AI 审核/多用户",
@@ -28,6 +69,20 @@
       "fetched_at": 1797863682,
       "summary": "两个稳妥方案：方案一,用有付款历史的老号开，别拿纯白号硬刚；方案二,放弃纯0刀，先开两座实付25刀，扣款成功后再改回下月单座0刀。顺便发个车：双座Team招1位车友，75/月，有意私信",
       "summary_zh": "两个稳妥方案：方案一,用有付款历史的老号开，别拿纯白号硬刚；方案二,放弃纯0刀，先开两座实付25刀，扣款成功后再改回下月单座0刀。顺便发个车：双座Team招1位车友，75/月，有意私信"
+    },
+    {
+      "id": "c38dd92f55e6",
+      "title": "免费服务清单更新：Add WolfSMS",
+      "url": "https://github.com/ripienaar/free-for-dev/commit/088db45c382abd3f927325ef1d100d3b18323c11",
+      "source": "free-for-dev",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797863362,
+      "fetched_at": 1797866742,
+      "summary": "Add WolfSMS",
+      "summary_zh": "添加狼短信",
+      "title_zh": "免费服务清单更新：添加狼短信"
     },
     {
       "id": "9317daf52071",
@@ -402,19 +457,6 @@
       "summary_zh": "大家好，我是 Trustshift 的开发者。 之前试了几款排班 App，不是广告多，就是导出 PDF、桌面小组件或者工时统计都要开订阅。干脆自己用原生写了 iOS 和 Android 双端。因为是纯客户端功能，就没必要做订阅和广告了。 官网："
     },
     {
-      "id": "8fe5ffafff46",
-      "title": "[互助] DNSHE 免费永久域名互助",
-      "url": "https://www.nodeseek.com/post-1144785-1",
-      "source": "NodeSeek",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797831348,
-      "fetched_at": 1797831847,
-      "summary": "我在DNSHE注册了一个免费域名，还差你一次助力就能升级为永久有效(免续期)了！助力码：EVHFAW5W5X",
-      "summary_zh": "我在DNSHE注册了一个免费域名，还差你一次助力就能升级为永久有效(免续期)了！助力码：EVHFAW5W5X"
-    },
-    {
       "id": "ead55b5e86a0",
       "title": "The benchmark said 17 notes were missing. The engine showed 14.",
       "url": "https://dev.to/ongyeollab/the-benchmark-said-17-notes-were-missing-the-engine-showed-14-2d0h",
@@ -755,20 +797,6 @@
       "summary_zh": "嗨，让！ LiveTerminal.ai – 一种不同类型的 VPS 当您只是偶尔需要额外的电源时，为什么要花钱购买大型 VPS 24/7 呢？使用 LiveTerm"
     },
     {
-      "id": "35fadc0509c6",
-      "title": "免费服务清单更新：Add xip.nz to DNS services",
-      "url": "https://github.com/ripienaar/free-for-dev/commit/3756bc41e40674eafc1553558b3e26fd83ced386",
-      "source": "free-for-dev",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797783150,
-      "fetched_at": 1797799312,
-      "summary": "Add xip.nz to DNS services",
-      "title_zh": "免费服务清单更新：将 xip.nz 添加到 DNS 服务",
-      "summary_zh": "将 xip.nz 添加到 DNS 服务"
-    },
-    {
       "id": "73e5a708f3f3",
       "title": "RitOnchain/terminal-zero：Free, open-source Bloomberg Terminal alternative written in Anthropic's Rattle. 30 commands, 46",
       "url": "https://github.com/RitOnchain/terminal-zero",
@@ -781,20 +809,6 @@
       "summary": "Free, open-source Bloomberg Terminal alternative written in Anthropic's Rattle. 30 commands, 46 free data sources, 190+ countries, one 200 K",
       "title_zh": "RitOnchain/terminal-zero：用 Anthropic 的 Rattle 编写的免费、开源的 Bloomberg Terminal 替代方案。 30 个命令、46 个免费数据源、190 多个国家/地区、1 个 200 K",
       "summary_zh": "用 Anthropic 的 Rattle 编写的免费、开源的 Bloomberg Terminal 替代方案。 30 个命令、46 个免费数据源、190 多个国家/地区、1 个 200 K"
-    },
-    {
-      "id": "aefa0cc99068",
-      "title": "Building a $0/Month Offline AI Video & Photo Blur Studio with WebGPU, ONNX, WebCodecs & Mediabunny",
-      "url": "https://dev.to/saifbinyusuf/building-a-0month-offline-ai-video-photo-blur-studio-with-webgpu-onnx-webcodecs-mediabunny-fbj",
-      "source": "Dev.to",
-      "category": "GPU算力",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797765735,
-      "fetched_at": 1797765844,
-      "summary": "Cloud video redaction tools ask you to upload hundreds of megabytes of unblurred personal, journalistic, or sensitive footage to remote serv",
-      "summary_zh": "云视频编辑工具要求您将数百兆字节的清晰个人、新闻或敏感镜头上传到远程服务",
-      "title_zh": "使用 WebGPU、ONNX、WebCodecs 和 Mediabunny 构建每月 0 美元的离线 AI 视频和照片模糊工作室"
     },
     {
       "id": "b40b52bf4c97",
