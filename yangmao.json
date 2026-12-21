@@ -1,8 +1,21 @@
 {
-  "version": 306,
-  "updatedAt": "2026-12-22T01:47:21+08:00",
-  "fingerprint": "6f98801decfef7f84b8830a0f16edcfe47d7b86a22141e07da45b16b8ed5cc16",
+  "version": 307,
+  "updatedAt": "2026-12-22T02:22:46+08:00",
+  "fingerprint": "3b3177bdc08cd9b25b3c912600649568e81482eebba22e366f41688122907fa3",
   "items": [
+    {
+      "id": "322ef6587243",
+      "title": "gpt team（hubspot）终于成了",
+      "url": "https://www.nodeseek.com/post-1146584-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797876595,
+      "fetched_at": 1797877304,
+      "summary": "roogoo乐享ⅠⅠ卡，美国账单，dmit美国ip，电脑chrome，绑定谷歌pay支付，换了几个环境，多个IP只要是0刀都不行，换一个老号给卡充25U，开双席位25刀支付过了，然后在减1席位。用Infini卡0刀和25刀都不行，成本优惠码110，25刀（168），开了2个U卡花",
+      "summary_zh": "roogoo乐享ⅠⅠ卡，美国账单，dmit美国ip，电脑chrome，绑定谷歌pay支付，换了几个环境，多个IP只要是0刀都不行，换一个老号给卡充25U，开双席位25刀支付过了，然后在减1席位。用Infini卡0刀和25刀都不行，成本优惠码110，25刀（168），开了2个U卡花"
+    },
     {
       "id": "66887f55cde9",
       "title": "gpt 0刀12个月如果现在收兑换码还有用吗",
@@ -26,8 +39,8 @@
       "ts": 1797874526,
       "fetched_at": 1797875198,
       "summary": "Limitless Inbox beta: 20 free places for business email on your own domain Approved by @jbiloh. I'm Lampard from Limitless Hosting (est. 201",
-      "summary_zh": "无限收件箱测试版：您自己的域上有 20 个免费的商业电子邮件位置由 @jbiloh 批准。我是来自 Limitless Hosting 的兰帕德（预计 201",
-      "title_zh": "无限收件箱测试版：您自己的域上有 20 个免费的商业电子邮件位置"
+      "title_zh": "无限收件箱测试版：您自己的域上有 20 个免费的商业电子邮件位置",
+      "summary_zh": "无限收件箱测试版：您自己的域上有 20 个免费的商业电子邮件位置由 @jbiloh 批准。我是来自 Limitless Hosting 的兰帕德（预计 201"
     },
     {
       "id": "b6b4ebf6cba6",
@@ -53,8 +66,8 @@
       "ts": 1797873813,
       "fetched_at": 1797875198,
       "summary": "I'm building investi.ge, a free website that teaches personal finance and investing in Georgian. Everything is free and needs no sign-up: -",
-      "summary_zh": "我正在建立investi.ge，这是一个用格鲁吉亚语教授个人理财和投资的免费网站。一切都是免费的，无需注册：-",
-      "title_zh": "Show HN：Investi.ge – 格鲁吉亚语的免费个人理财和投资网站"
+      "title_zh": "Show HN：Investi.ge – 格鲁吉亚语的免费个人理财和投资网站",
+      "summary_zh": "我正在建立investi.ge，这是一个用格鲁吉亚语教授个人理财和投资的免费网站。一切都是免费的，无需注册：-"
     },
     {
       "id": "fafb5b69aff9",
@@ -122,6 +135,20 @@
       "fetched_at": 1797866742,
       "summary": "rt",
       "summary_zh": "（图片内容，点原帖查看）"
+    },
+    {
+      "id": "0c5ca97d8b81",
+      "title": "RitOnchain/open-fable-alternatives：Every free way to replace Claude Fable 5.2 for coding and agent work, ranked. 38 rank",
+      "url": "https://github.com/RitOnchain/open-fable-alternatives",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797865402,
+      "fetched_at": 1797877304,
+      "summary": "Every free way to replace Claude Fable 5.2 for coding and agent work, ranked. 38 ranked + 24 more: chat apps, free APIs, local models, codin",
+      "title_zh": "RitOnchain/open-fable-alternatives：每种替代 Claude Fable 5.2 进行编码和代理工作的免费方法均已排名。排名 38 名 + 24 名其他：聊天应用程序、免费 API、本地模型、codin",
+      "summary_zh": "每种替代 Claude Fable 5.2 进行编码和代理工作的免费方法均已排名。排名 38 名 + 24 名其他：聊天应用程序、免费 API、本地模型、codin"
     },
     {
       "id": "b58f89a6df4b",
@@ -374,19 +401,6 @@
       "summary": "Your team connected Claude Code to GitHub. Then Slack. Then Linear, Sentry and the internal docs server. Now there are 5 MCP servers, 10 dev",
       "summary_zh": "您的团队将 Claude Code 连接到 GitHub。然后是松弛。然后是 Linear、Sentry 和内部文档服务器。现在有 5 台 MCP 服务器，10 台开发人员",
       "title_zh": "2026 年 7 个最佳 MCP 网关：定价、授权和免费套餐"
-    },
-    {
-      "id": "758257f58ae6",
-      "title": "30出个甲骨文新加坡免费号，二验很可能会死",
-      "url": "https://www.nodeseek.com/post-1145427-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797847182,
-      "fetched_at": 1797847344,
-      "summary": "有人赌一把吗无原邮2天了paypal注册的，但是paypal被风控了，我不能确定二验能不能扣款成功有没有想赌一下的要是不能扣款成功那基本就死了目前无机",
-      "summary_zh": "有人赌一把吗无原邮2天了paypal注册的，但是paypal被风控了，我不能确定二验能不能扣款成功有没有想赌一下的要是不能扣款成功那基本就死了目前无机"
     },
     {
       "id": "c4d8a659146a",
@@ -796,6 +810,20 @@
       "summary_zh": "你好，社区！自从我上次发布报价以来已经有一段时间了，但现在是时候再次发布报价了。首先，HAZI.ro 是"
     },
     {
+      "id": "e28310e09030",
+      "title": "OpenIteration/PerfLimiter：Free, open-source Apple Silicon menu-bar utility: monitor CPU/GPU, set an approximate CPU-time",
+      "url": "https://github.com/OpenIteration/PerfLimiter",
+      "source": "GitHub",
+      "category": "GPU算力",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797791031,
+      "fetched_at": 1797877304,
+      "summary": "Free, open-source Apple Silicon menu-bar utility: monitor CPU/GPU, set an approximate CPU-time budget and an experimental GPU power target.",
+      "title_zh": "OpenIteration/PerfLimiter：免费、开源的 Apple Silicon 菜单栏实用程序：监控 CPU/GPU、设置大致的 CPU 时间预算和实验性 GPU 功率目标。",
+      "summary_zh": "免费、开源的 Apple Silicon 菜单栏实用程序：监控 CPU/GPU、设置大致的 CPU 时间预算和实验性 GPU 功率目标。"
+    },
+    {
       "id": "b7d284a87181",
       "title": "Won something in the ServerHost giveaway!",
       "url": "https://lowendtalk.com/discussion/225262/won-something-in-the-serverhost-giveaway",
@@ -1149,34 +1177,6 @@
       "summary": "667 free PBR materials. Preview and edit in 3D, export for Unreal Engine or Blender, query the JSON API, or self-host the library.",
       "title_zh": "corysimmons/pbr：667 种免费 PBR 材料。以 3D 形式预览和编辑、导出为 Unreal Engine 或 Blender、查询 JSON API 或自托管库。",
       "summary_zh": "667 种免费 PBR 材料。以 3D 形式预览和编辑、导出为 Unreal Engine 或 Blender、查询 JSON API 或自托管库。"
-    },
-    {
-      "id": "081713f9e054",
-      "title": "empatraai/mcp-open-fast-websearch：Open, key-free web search MCP server in Rust — 9 tools: multi-engine search, recursive",
-      "url": "https://github.com/empatraai/mcp-open-fast-websearch",
-      "source": "GitHub",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797548066,
-      "fetched_at": 1797707650,
-      "summary": "Open, key-free web search MCP server in Rust — 9 tools: multi-engine search, recursive docs search, arXiv, Hugging Face, Telegram + optional",
-      "title_zh": "empatraai/mcp-open-fast-websearch：Rust 中的开放式无密钥网络搜索 MCP 服务器 — 9 个工具：多引擎搜索、递归文档搜索、arXiv、Hugging Face、Telegram + 可选",
-      "summary_zh": "Rust 中的开放式无密钥网络搜索 MCP 服务器 — 9 个工具：多引擎搜索、递归文档搜索、arXiv、Hugging Face、Telegram + 可选"
-    },
-    {
-      "id": "ab69e66f414a",
-      "title": "cyrilxbt/awesome-free-ai-stack：Curated, searchable list of AI you can use for $0: LLM APIs, coding agents, media models,",
-      "url": "https://github.com/cyrilxbt/awesome-free-ai-stack",
-      "source": "GitHub",
-      "category": "GPU算力",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797541575,
-      "fetched_at": 1797570258,
-      "summary": "Curated, searchable list of AI you can use for $0: LLM APIs, coding agents, media models, embeddings, search, free GPUs and local runtimes.",
-      "title_zh": "cyrilxbt/awesome-free-ai-stack：您可以花 0 美元使用精选的、可搜索的 AI 列表：LLM API、编码代理、媒体模型、嵌入、搜索、免费 GPU 和本地运行时。",
-      "summary_zh": "您可以花 0 美元使用精选的、可搜索的 AI 列表：LLM API、编码代理、媒体模型、嵌入、搜索、免费 GPU 和本地运行时。"
     },
     {
       "id": "19cabb02484b",
