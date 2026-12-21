@@ -1,8 +1,22 @@
 {
-  "version": 303,
-  "updatedAt": "2026-12-21T23:26:37+08:00",
-  "fingerprint": "f12de77bcd6a60a388574e791386903f7a9aa32b82cf3bd5e6b6e064b54df270",
+  "version": 304,
+  "updatedAt": "2026-12-22T00:17:02+08:00",
+  "fingerprint": "b2fa6b755d8512de8265ddf979bbb6f5fa211a30077c3b8a44dfc52048b2d432",
   "items": [
+    {
+      "id": "69f89d99539f",
+      "title": "5 Best Free 3D Printing Resources to Save Time, Filament, and Money",
+      "url": "https://dev.to/julianneagu/5-best-free-3d-printing-resources-to-save-time-filament-and-money-15na",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797869512,
+      "fetched_at": 1797869773,
+      "summary": "TL;DR: Five free tools take you from idea to finished print: UltiMaker Cura, PrusaSlicer, OrcaSlicer, Bambu Studio and Tinkercad. All five a",
+      "summary_zh": "TL;DR：五种免费工具可带您从创意到完成打印：UltiMaker Cura、PrusaSlicer、OrcaSlicer、Bambu Studio 和 Tinkercad。五个都一个",
+      "title_zh": "5 个最佳免费 3D 打印资源，可节省时间、耗材和金钱"
+    },
     {
       "id": "6b2c348cb19a",
       "title": "부업 시작 전 3일 점검 — 세금·시간·지속가능성",
@@ -41,8 +55,8 @@
       "ts": 1797865289,
       "fetched_at": 1797866742,
       "summary": "Hi All, VM6 Networks, a UK registered company (no. 16553775). Most of you will know us from our VPS offers. Our shared hosting has now been",
-      "summary_zh": "大家好，VM6 Networks，一家英国注册公司（编号 16553775）。大多数人都会通过我们的 VPS 优惠了解我们。我们的共享主机现在已经",
-      "title_zh": "英国 Ryzen 9 9950X 虚拟主机每年 6 英镑起 | NVMe |每日备份 |免费迁移| WordPress 管理器！"
+      "title_zh": "英国 Ryzen 9 9950X 虚拟主机每年 6 英镑起 | NVMe |每日备份 |免费迁移| WordPress 管理器！",
+      "summary_zh": "大家好，VM6 Networks，一家英国注册公司（编号 16553775）。大多数人都会通过我们的 VPS 优惠了解我们。我们的共享主机现在已经"
     },
     {
       "id": "385f05584b46",
@@ -81,8 +95,8 @@
       "ts": 1797863362,
       "fetched_at": 1797866742,
       "summary": "Add WolfSMS",
-      "summary_zh": "添加狼短信",
-      "title_zh": "免费服务清单更新：添加狼短信"
+      "title_zh": "免费服务清单更新：添加狼短信",
+      "summary_zh": "添加狼短信"
     },
     {
       "id": "9317daf52071",
@@ -755,20 +769,6 @@
       "summary_zh": "你好，社区！自从我上次发布报价以来已经有一段时间了，但现在是时候再次发布报价了。首先，HAZI.ro 是"
     },
     {
-      "id": "a4b7a8f4622b",
-      "title": "5 Free AI Tools for Reading and Summarizing Long PDFs",
-      "url": "https://dev.to/worthy_son/5-free-ai-tools-for-reading-and-summarizing-long-pdfs-4eee",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797796052,
-      "fetched_at": 1797796325,
-      "summary": "Reading a 200-page research paper, textbook, or business report can take hours. Sometimes, all you want is to understand the main points wit",
-      "summary_zh": "阅读 200 页的研究论文、教科书或商业报告可能需要几个小时。有时候，你想要的只是了解要点",
-      "title_zh": "5 个用于阅读和总结长 PDF 的免费 AI 工具"
-    },
-    {
       "id": "b7d284a87181",
       "title": "Won something in the ServerHost giveaway!",
       "url": "https://lowendtalk.com/discussion/225262/won-something-in-the-serverhost-giveaway",
@@ -1220,20 +1220,6 @@
       "summary": "Hi everyone, After a lot of building and testing on 12 different Linux systems, I want to share CoreHostCP — a free, open-source (GPL-3.0) h",
       "title_zh": "[发布] CoreHostCP – 免费开源 Linux 控制面板，具有一键更新回滚和内置功能",
       "summary_zh": "大家好，在 12 个不同的 Linux 系统上进行了大量的构建和测试之后，我想分享 CoreHostCP——一个免费的开源 (GPL-3.0) h"
-    },
-    {
-      "id": "10c0285793e3",
-      "title": "SysLock Agent – AI-assisted Linux server monitoring – Free plan ($0/mo, 5 servers) – public beta",
-      "url": "https://lowendtalk.com/discussion/225041/syslock-agent-ai-assisted-linux-server-monitoring-free-plan-0-mo-5-servers-public-beta",
-      "source": "LowEndTalk",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797263342,
-      "fetched_at": 1797268006,
-      "summary": "Hi LET, I'm Levente, co-managing director of SystemLock Kft., a small Hungarian hosting company. We built SysLock Agent to look after our ow",
-      "title_zh": "SysLock Agent – AI 辅助 Linux 服务器监控 – 免费计划（0 美元/月，5 台服务器） – 公开测试版",
-      "summary_zh": "大家好，LET，我是 Levente，是一家匈牙利小型托管公司 SystemLock Kft. 的联席董事总经理。我们构建了 SysLock 代理来管理我们的流程"
     }
   ],
   "held": [
