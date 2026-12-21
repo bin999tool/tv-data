@@ -1,8 +1,33 @@
 {
-  "version": 289,
-  "updatedAt": "2026-12-21T09:58:06+08:00",
-  "fingerprint": "e7e6a271868e95b3198160fa0224f4b2bac691c2bd1a64dd9e8d27629f4d14b3",
+  "version": 290,
+  "updatedAt": "2026-12-21T10:51:15+08:00",
+  "fingerprint": "b8a82965699e6c97aeaf1986cb9c5beac0a1f3b405f8ab19d4b19cab4247c580",
   "items": [
+    {
+      "id": "e910cdc0fcb3",
+      "title": "阿里的私网连接（PrivateLink）有啥用处，是不是没免费的？",
+      "url": "https://www.nodeseek.com/post-1144478-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797821334,
+      "fetched_at": 1797821435,
+      "summary": ""
+    },
+    {
+      "id": "8592334ba4dd",
+      "title": "独立开发了一个本地免费工作台「班底 Bandy」：把 Codex / Claude Code 等 20+ CLI 拉进一个项目群，做审修闭环和 Worktree 并行赛马",
+      "url": "https://www.v2ex.com/t/1266190",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797819017,
+      "fetched_at": 1797821435,
+      "summary": "平时同时用 Codex、Claude Code 和 Antigravity 写项目，经常开四五个终端窗口来回切： - 让一个 AI 审另一个 AI 写的代码，要反复复制修改意见和报错； - 想让两个模型同时实现同一需求对比，手动建删 Git Worktree 很繁琐； - 改坏了",
+      "summary_zh": "平时同时用 Codex、Claude Code 和 Antigravity 写项目，经常开四五个终端窗口来回切： - 让一个 AI 审另一个 AI 写的代码，要反复复制修改意见和报错； - 想让两个模型同时实现同一需求对比，手动建删 Git Worktree 很繁琐； - 改坏了"
+    },
     {
       "id": "e04739547f60",
       "title": "400出25号的gpt team",
@@ -53,8 +78,8 @@
       "ts": 1797815412,
       "fetched_at": 1797818254,
       "summary": "In an earlier post in this series, I wrote that fetching the task list for my evaluation API does not consume your scoring quota — only scor",
-      "summary_zh": "在本系列的前一篇文章中，我写道，为我的评估 API 获取任务列表不会消耗您的评分配额 - 仅得分",
-      "title_zh": "我的免费套餐并不意味着我写的：“每月 100 个电话”实际上算什么"
+      "title_zh": "我的免费套餐并不意味着我写的：“每月 100 个电话”实际上算什么",
+      "summary_zh": "在本系列的前一篇文章中，我写道，为我的评估 API 获取任务列表不会消耗您的评分配额 - 仅得分"
     },
     {
       "id": "a45e359c7b30",
@@ -430,19 +455,6 @@
       "fetched_at": 1797767809,
       "summary": "RT当一下嘉豪，感慨一下以前大一的时候手搓的时候是真的难，老一辈的工程师怎么过来的。",
       "summary_zh": "RT当一下嘉豪，感慨一下以前大一的时候手搓的时候是真的难，老一辈的工程师怎么过来的。"
-    },
-    {
-      "id": "1bb13228c3db",
-      "title": "猜bero圣诞24号",
-      "url": "https://www.nodeseek.com/post-1143391-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797767402,
-      "fetched_at": 1797767809,
-      "summary": "纯猜有24有关epyc6c24g89o充值赠送20%到25号前看10周年和圣诞9950x，首购和续费都有优惠老板活动就是让买1年并且充值完下一年续费金额活动先出续费优惠后出充值赠送这样才是最优折上折（前一年充值赠送加续费优惠）",
-      "summary_zh": "纯猜有24有关epyc6c24g89o充值赠送20%到25号前看10周年和圣诞9950x，首购和续费都有优惠老板活动就是让买1年并且充值完下一年续费金额活动先出续费优惠后出充值赠送这样才是最优折上折（前一年充值赠送加续费优惠）"
     },
     {
       "id": "73e5a708f3f3",
@@ -848,19 +860,6 @@
       "fetched_at": 1797649122,
       "summary": "做外贸开发最怕退信，域名信誉一坏，邮件全进垃圾箱。试过几个付费工具，要么贵，要么要注册。 自己做了 [CustMax MailCheck](https://mailcheck.custmax.com) 免费、无需注册，单个+批量验证，CSV/Excel 导入导出，异步任务关页面回",
       "summary_zh": "做外贸开发最怕退信，域名信誉一坏，邮件全进垃圾箱。试过几个付费工具，要么贵，要么要注册。 自己做了 [CustMax MailCheck]( 免费、无需注册，单个+批量验证，CSV/Excel 导入导出，异步任务关页面回"
-    },
-    {
-      "id": "e2539829c3d9",
-      "title": "devs.you 开放产品收录（不限开源 / 公益站 / 独立产品 / 工具）",
-      "url": "https://www.v2ex.com/t/1265856",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797646068,
-      "fetched_at": 1797646313,
-      "summary": "**完全免费、不设粉丝/商业化门槛**，欢迎大家把自己在做或者长期维护的好东西都丢过来。 ### 收录并认领后，你会直接获得什么？ 1. **独立产品主页**：拥有专属链接（例如 `https://devs.you/products/你的项目名`），集中展示产品简介、官网/开源仓",
-      "summary_zh": "**完全免费、不设粉丝/商业化门槛**，欢迎大家把自己在做或者长期维护的好东西都丢过来。 ### 收录并认领后，你会直接获得什么？ 1. **独立产品主页**：拥有专属链接（例如 `"
     },
     {
       "id": "fc60da608b78",
