@@ -1,8 +1,48 @@
 {
-  "version": 291,
-  "updatedAt": "2026-12-21T11:48:51+08:00",
-  "fingerprint": "df9f29d48b57e8d0374bea385f8157c12e8e012a5db18c4c85d9556280fbbbdb",
+  "version": 292,
+  "updatedAt": "2026-12-21T12:46:31+08:00",
+  "fingerprint": "1a9c61ac4389ef36637145323980382f88a24956890b1316b21609b229bc2adf",
   "items": [
+    {
+      "id": "b190f220b592",
+      "title": "免费或补差价收个11.9的 dmit 机器",
+      "url": "https://www.nodeseek.com/post-1144707-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797828245,
+      "fetched_at": 1797828299,
+      "summary": "免费或补差价收个11.9的dmit机器我拿来临时用",
+      "summary_zh": "免费或补差价收个11.9的dmit机器我拿来临时用"
+    },
+    {
+      "id": "5b02711f9cb7",
+      "title": "圣诞活动Team 席位买1送1 一年优惠",
+      "url": "https://www.nodeseek.com/post-1144696-1",
+      "source": "NodeSeek",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797827762,
+      "fetched_at": 1797828299,
+      "summary": "原文：https://x.com/jackluos3lpo/status/2134854988694446432?a=OEXUQVptzhU0ijZ0G9s&s=46活动链接：https://offers.hubspot.com/gtm-tech-stack-2026OpenAI",
+      "summary_zh": "原文："
+    },
+    {
+      "id": "cd0183f2aa57",
+      "title": "Heedeo",
+      "url": "https://www.producthunt.com/products/heedeo",
+      "source": "Product Hunt",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797827723,
+      "fetched_at": 1797582542,
+      "summary": "Stop free trial abuse without asking users for a card",
+      "title_zh": "Heedeo：停止免费试用而不向用户索要卡的滥用",
+      "summary_zh": "停止免费试用而不向用户索要卡的滥用"
+    },
     {
       "id": "12512e122015",
       "title": "甲骨文免费机到底该不该抢啊？？？",
@@ -430,20 +470,6 @@
       "summary_zh": "将 xip.nz 添加到 DNS 服务"
     },
     {
-      "id": "cd0183f2aa57",
-      "title": "Heedeo",
-      "url": "https://www.producthunt.com/products/heedeo",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797782990,
-      "fetched_at": 1797582542,
-      "summary": "Stop free trial abuse without asking users for a card",
-      "title_zh": "Heedeo：停止免费试用而不向用户索要卡的滥用",
-      "summary_zh": "停止免费试用而不向用户索要卡的滥用"
-    },
-    {
       "id": "766f06fe3eeb",
       "title": "TransferGo 新人奖励更新：£10 + 12月特别奖励£5，合计15英镑！",
       "url": "https://www.nodeseek.com/post-1143890-1",
@@ -481,31 +507,6 @@
       "fetched_at": 1797773628,
       "summary": "平时喜欢一个人去岩馆爬难度和自保（12–18 米高墙），录视频复盘一直挺头疼： 1. 固定三脚架用广角放远了，爬到顶部人糊成蚂蚁看不清脚点；拉近了爬两步就出画。 2. 买了大疆 OM / 影石 Flow 云台，但原厂 App 主要是按「正脸 + 水平走动」调的，攀岩全程背身、地面",
       "summary_zh": "平时喜欢一个人去岩馆爬难度和自保（12–18 米高墙），录视频复盘一直挺头疼： 1. 固定三脚架用广角放远了，爬到顶部人糊成蚂蚁看不清脚点；拉近了爬两步就出画。 2. 买了大疆 OM / 影石 Flow 云台，但原厂 App 主要是按「正脸 + 水平走动」调的，攀岩全程背身、地面"
-    },
-    {
-      "id": "1d2542c33808",
-      "title": "AWS是否有和甲骨文一样的免费使用套餐啊？",
-      "url": "https://www.nodeseek.com/post-1143577-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797772856,
-      "fetched_at": 1797773628,
-      "summary": "逛了一圈，好像只看到AWS是送什么体验金，但是并没有看到说像甲骨文那样一直免费的，这个是真的没有还是我找不到入口啊？",
-      "summary_zh": "逛了一圈，好像只看到AWS是送什么体验金，但是并没有看到说像甲骨文那样一直免费的，这个是真的没有还是我找不到入口啊？"
-    },
-    {
-      "id": "113b508630b2",
-      "title": "235出一个yuusei免费鸡",
-      "url": "https://www.nodeseek.com/post-1143467-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797769485,
-      "fetched_at": 1797770465,
-      "summary": ""
     },
     {
       "id": "e606c9e09a59",
