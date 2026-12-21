@@ -1,8 +1,35 @@
 {
-  "version": 309,
-  "updatedAt": "2026-12-22T04:07:37+08:00",
-  "fingerprint": "ebde253e84e41ba68d044987a4805f83ec68fe2e2ab5f7c1877fd54af4f73935",
+  "version": 310,
+  "updatedAt": "2026-12-22T04:48:02+08:00",
+  "fingerprint": "204660b20ec80283e94ff6d7bf761c2db95924e319de4716cf86225df2f84673",
   "items": [
+    {
+      "id": "026912b89751",
+      "title": "喜讯：凌晨4:00准时发布Opus5.6，2 倍用量及一次免费重置",
+      "url": "https://www.nodeseek.com/post-1146647-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797884202,
+      "fetched_at": 1797886020,
+      "summary": "数据显示，Opus5.6Max已经超过昂贵的Fable5.2Max窃喜：我就知道A/还算半个人",
+      "summary_zh": "数据显示，Opus5.6Max已经超过昂贵的Fable5.2Max窃喜：我就知道A/还算半个人"
+    },
+    {
+      "id": "0029f43c1600",
+      "title": "免费服务清单更新：docs: simplify Google AI Studio entry per maintainer review",
+      "url": "https://github.com/ripienaar/free-for-dev/commit/8c7170ff3f76ff911df1e166cd399d7c109991b0",
+      "source": "free-for-dev",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797883497,
+      "fetched_at": 1797886020,
+      "summary": "docs: simplify Google AI Studio entry per maintainer review",
+      "summary_zh": "文档：简化每个维护者审查的 Google AI Studio 条目",
+      "title_zh": "免费服务清单更新：文档：简化每个维护者审查的 Google AI Studio 条目"
+    },
     {
       "id": "e672efc02a73",
       "title": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6",
@@ -308,18 +335,6 @@
       "fetched_at": 1797860473,
       "summary": "有码了，帮不上卡。",
       "summary_zh": "有码了，帮不上卡。"
-    },
-    {
-      "id": "f1f4c541ec51",
-      "title": "我宣布0刀Team，所有人速速上车！9点仍可下单！",
-      "url": "https://www.nodeseek.com/post-1145993-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797860130,
-      "fetched_at": 1797860473,
-      "summary": ""
     },
     {
       "id": "b8eaae62c056",
@@ -683,20 +698,6 @@
       "fetched_at": 1797821435,
       "summary": "平时同时用 Codex、Claude Code 和 Antigravity 写项目，经常开四五个终端窗口来回切： - 让一个 AI 审另一个 AI 写的代码，要反复复制修改意见和报错； - 想让两个模型同时实现同一需求对比，手动建删 Git Worktree 很繁琐； - 改坏了",
       "summary_zh": "平时同时用 Codex、Claude Code 和 Antigravity 写项目，经常开四五个终端窗口来回切： - 让一个 AI 审另一个 AI 写的代码，要反复复制修改意见和报错； - 想让两个模型同时实现同一需求对比，手动建删 Git Worktree 很繁琐； - 改坏了"
-    },
-    {
-      "id": "b54d16ecdeed",
-      "title": "免费服务清单更新：Add UrlChart to Storage and Media Processing",
-      "url": "https://github.com/ripienaar/free-for-dev/commit/8e3c21b70591096c46a9d11c0b40c7b272a60eaa",
-      "source": "free-for-dev",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797817314,
-      "fetched_at": 1797831847,
-      "summary": "Add UrlChart to Storage and Media Processing",
-      "title_zh": "免费服务清单更新：将 UrlChart 添加到存储和媒体处理",
-      "summary_zh": "将 UrlChart 添加到存储和媒体处理"
     },
     {
       "id": "aced953a934c",
