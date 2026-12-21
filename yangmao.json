@@ -1,8 +1,34 @@
 {
-  "version": 304,
-  "updatedAt": "2026-12-22T00:17:02+08:00",
-  "fingerprint": "b2fa6b755d8512de8265ddf979bbb6f5fa211a30077c3b8a44dfc52048b2d432",
+  "version": 305,
+  "updatedAt": "2026-12-22T01:05:38+08:00",
+  "fingerprint": "7037bc70ed01e301ecd357b8d268d86e6a678d764406f9bfddf72a537f7fd682",
   "items": [
+    {
+      "id": "fafb5b69aff9",
+      "title": "JFrog 发现 skills.sh 上超 4000 个恶意 agent skills 投放 Windows 信息窃取…",
+      "url": "https://www.nodeseek.com/post-1146508-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797872405,
+      "fetched_at": 1797872696,
+      "summary": "JFrog研究团队披露skills.sh目录遭大规模投毒，共发现5,050个恶意skills，其中3,778个发布在33个免费surge.sh站点上，累计约1.01亿次可疑安装，攻击者通过伪造安装量把这些skills推上Hot和Trending榜首。全文：https://aico",
+      "summary_zh": "JFrog研究团队披露skills.sh目录遭大规模投毒，共发现5,050个恶意skills，其中3,778个发布在33个免费surge.sh站点上，累计约1.01亿次可疑安装，攻击者通过伪造安装量把这些skills推上Hot和Trending榜首。全文："
+    },
+    {
+      "id": "af4b7330124e",
+      "title": "做了个能抄平底锅砸人和垫底掀桌的 3D 网页立直麻将「雀拳」（Three.js + WebSocket 好友房）",
+      "url": "https://www.v2ex.com/t/1266467",
+      "source": "V2EX",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797869910,
+      "fetched_at": 1797872696,
+      "summary": "平时打立直麻将，遇到被碰牌断一发、连续摸切、或者点大炮被飞的时候，经常真想隔着网线给对面一平底锅。于是做了个能真正抄家伙打人和掀桌的 3D 网页日麻，叫《雀拳》（Jong Fu）。 在线试玩（免费、免登录，电脑和手机横屏都能直接打）： https://majo.day/?from",
+      "summary_zh": "平时打立直麻将，遇到被碰牌断一发、连续摸切、或者点大炮被飞的时候，经常真想隔着网线给对面一平底锅。于是做了个能真正抄家伙打人和掀桌的 3D 网页日麻，叫《雀拳》（Jong Fu）。 在线试玩（免费、免登录，电脑和手机横屏都能直接打）："
+    },
     {
       "id": "69f89d99539f",
       "title": "5 Best Free 3D Printing Resources to Save Time, Filament, and Money",
@@ -616,32 +642,6 @@
       "fetched_at": 1797821435,
       "summary": "平时同时用 Codex、Claude Code 和 Antigravity 写项目，经常开四五个终端窗口来回切： - 让一个 AI 审另一个 AI 写的代码，要反复复制修改意见和报错； - 想让两个模型同时实现同一需求对比，手动建删 Git Worktree 很繁琐； - 改坏了",
       "summary_zh": "平时同时用 Codex、Claude Code 和 Antigravity 写项目，经常开四五个终端窗口来回切： - 让一个 AI 审另一个 AI 写的代码，要反复复制修改意见和报错； - 想让两个模型同时实现同一需求对比，手动建删 Git Worktree 很繁琐； - 改坏了"
-    },
-    {
-      "id": "9bfe5b6a717d",
-      "title": "[Bero 2026]圣诞活动一览表(持续更新)",
-      "url": "https://www.nodeseek.com/post-1144326-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797817906,
-      "fetched_at": 1797818254,
-      "summary": "DAY1de域名仅需2.99€DAY2KVMRootServer续费8折DAY3Discord机器人托管,享双倍时长DAY47.5折买KVMvServerDAY5vServer或者ipv6-onlysever续费可享受25%折扣(十周年貌似不能参加)DAY6随机1-30天免费延期",
-      "summary_zh": "DAY1de域名仅需2.99€DAY2KVMRootServer续费8折DAY3Discord机器人托管,享双倍时长DAY47.5折买KVMvServerDAY5vServer或者ipv6-onlysever续费可享受25%折扣(十周年貌似不能参加)DAY6随机1-30天免费延期"
-    },
-    {
-      "id": "4951eb0fbd85",
-      "title": "手搓了个企业功能免费的开源 ai 网关 zooway，单机+pg 就能跑",
-      "url": "https://www.v2ex.com/t/1266175",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797817491,
-      "fetched_at": 1797818254,
-      "summary": "折腾 AI 网关的落地，发现几个大坑，账对齐费劲，细粒度管控就要收费，还得盯着服务器和中间件有没有爆炸.... 失败重试的模型要是上游不是同一家，这计费就不一定能对上了 一旦配置团队计费和权限管控还有 key 啥的，就得自己二开了，否则企业付费墙这玩意审批肯定过不了 服务器和 r",
-      "summary_zh": "折腾 AI 网关的落地，发现几个大坑，账对齐费劲，细粒度管控就要收费，还得盯着服务器和中间件有没有爆炸.... 失败重试的模型要是上游不是同一家，这计费就不一定能对上了 一旦配置团队计费和权限管控还有 key 啥的，就得自己二开了，否则企业付费墙这玩意审批肯定过不了 服务器和 r"
     },
     {
       "id": "b54d16ecdeed",
