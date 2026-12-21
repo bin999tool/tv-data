@@ -1,8 +1,21 @@
 {
-  "version": 308,
-  "updatedAt": "2026-12-22T03:21:44+08:00",
-  "fingerprint": "6122b98918d3f28b064f14d202490685d3488d00134c8c6dc5028b4a3d3ccdce",
+  "version": 309,
+  "updatedAt": "2026-12-22T04:07:37+08:00",
+  "fingerprint": "ebde253e84e41ba68d044987a4805f83ec68fe2e2ab5f7c1877fd54af4f73935",
   "items": [
+    {
+      "id": "e672efc02a73",
+      "title": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6",
+      "url": "https://www.nodeseek.com/post-1146638-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797883204,
+      "fetched_at": 1797883606,
+      "summary": "Anthropic发布ClaudeOpus5.6和ClaudeSonnet5.6，主打更强的编码、分析与视觉空间能力，定价与前代持平，Sonnet5.6成为claude.ai免费计划新默认模型。官方公告给出两代新模型的基准对比、定价与安全防护细节，读者可据此评估升级或换用哪款模型",
+      "summary_zh": "Anthropic发布ClaudeOpus5.6和ClaudeSonnet5.6，主打更强的编码、分析与视觉空间能力，定价与前代持平，Sonnet5.6成为claude.ai免费计划新默认模型。官方公告给出两代新模型的基准对比、定价与安全防护细节，读者可据此评估升级或换用哪款模型"
+    },
     {
       "id": "2b63bf268587",
       "title": "以前找个人写Wordpress主题得花几百几千块。现在喊Muse之类的普通AI都能免费帮忙快速设计主题了。",
@@ -346,19 +359,6 @@
       "fetched_at": 1797860473,
       "summary": "平时写代码、看内网业务数据、排查 AI Eval 日志、脱敏生产 `.har` 抓包或检查 `.pem/.crt/.jks` TLS 证书和 Java KeyStore 时，经常被现有工具的几个老毛病劝退： 1. 看 `.xlsx` / `.csv` 的热门插件动不动弹商业水印横",
       "summary_zh": "平时写代码、看内网业务数据、排查 AI Eval 日志、脱敏生产 `.har` 抓包或检查 `.pem/.crt/.jks` TLS 证书和 Java KeyStore 时，经常被现有工具的几个老毛病劝退： 1. 看 `.xlsx` / `.csv` 的热门插件动不动弹商业水印横"
-    },
-    {
-      "id": "662efb6e04b1",
-      "title": "180出HubSpot 12个月免费gpt team优惠码",
-      "url": "https://www.nodeseek.com/post-1145790-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797856065,
-      "fetched_at": 1797856360,
-      "summary": "HubSpot12个月免费team优惠码仅保证优惠码可用无售后站内私信或联系TG：@SeeKoi",
-      "summary_zh": "HubSpot12个月免费team优惠码仅保证优惠码可用无售后站内私信或联系TG：@SeeKoi"
     },
     {
       "id": "dfa98e1dd134",
