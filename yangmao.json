@@ -1,8 +1,47 @@
 {
-  "version": 313,
-  "updatedAt": "2026-12-22T07:22:56+08:00",
-  "fingerprint": "daed6d09a03f3cd41d9af65ebd9feec2bba4a453f841f59184cbe94abbc47e06",
+  "version": 314,
+  "updatedAt": "2026-12-22T07:59:56+08:00",
+  "fingerprint": "97fe4bc6700c24f5715756d8d1c35ad2eb86679a63ec901bb833d7079bf1080a",
   "items": [
+    {
+      "id": "5a45e60f8dbc",
+      "title": "2026 中文电报群与频道实时搜索指南：320 万+ 索引、免费防骗验真与群主拉群领 VIP（DianSou）",
+      "url": "https://dev.to/diansou/2026-zhong-wen-dian-bao-qun-yu-pin-dao-shi-shi-sou-suo-zhi-nan-320-mo-suo-yin-mian-fei-fang-pian-yan-zhen-yu-qun-zhu-la-qun-ling-vipdiansou-aoa",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797896612,
+      "fetched_at": 1797897565,
+      "summary": "中文 Telegram 用户越来越多地通过群组和频道获取资讯、技术资源、学习资料、跨境电商和同城信息。但 Telegram 自带搜索结果很少，也看不出一个频道是真活跃，还是靠刷量、买粉（僵尸粉）堆起来的。 电搜 DianSou 是一个免费的 Telegram 搜索引擎和频道真假粉",
+      "summary_zh": "中文 Telegram 用户越来越多地通过群组和频道获取资讯、技术资源、学习资料、跨境电商和同城信息。但 Telegram 自带搜索结果很少，也看不出一个频道是真活跃，还是靠刷量、买粉（僵尸粉）堆起来的。 电搜 DianSou 是一个免费的 Telegram 搜索引擎和频道真假粉"
+    },
+    {
+      "id": "5ef33d75706e",
+      "title": "Anthropic推出Opus 5.6和Sonnet 5.6 ，并将额度翻倍至 1 月 3 日，同时赠送一张Full reset重置卡",
+      "url": "https://www.nodeseek.com/post-1146699-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "2027-01-03",
+      "ts": 1797896524,
+      "fetched_at": 1797897565,
+      "summary": "如果你使用的是符合条件的Pro、Max、Ultra或Team订阅用户，且你的账户在太平洋时间12月21日上午10点前创建，就会自动获得这项福利。本周已使用的额度不会自动重置，剩余的额度进度条的填充速度会减半。如果你的本周额度已用完，可以使用重置卡以两倍额度继续使用。",
+      "summary_zh": "如果你使用的是符合条件的Pro、Max、Ultra或Team订阅用户，且你的账户在太平洋时间12月21日上午10点前创建，就会自动获得这项福利。本周已使用的额度不会自动重置，剩余的额度进度条的填充速度会减半。如果你的本周额度已用完，可以使用重置卡以两倍额度继续使用。"
+    },
+    {
+      "id": "79769eb414ab",
+      "title": "Show HN: Anticapitalism Christmas – $0 mystery gifts under a growing tree",
+      "url": "https://anticapitalism.christmas/en",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797895491,
+      "fetched_at": 1797897565,
+      "summary": "",
+      "title_zh": "Show HN：反资本主义圣诞节——一棵正在生长的树下的 0 美元神秘礼物"
+    },
     {
       "id": "998ff9c03086",
       "title": "Claude 开启双倍额度，截止 2027 年 1 月 4 日 08:00",
@@ -322,19 +361,6 @@
       "fetched_at": 1797863682,
       "summary": "太挑账号了新注册账号不行需要可以联系我是卡过不了，不想弄了",
       "summary_zh": "太挑账号了新注册账号不行需要可以联系我是卡过不了，不想弄了"
-    },
-    {
-      "id": "95eebee2f74e",
-      "title": "70收0刀team码",
-      "url": "https://www.nodeseek.com/post-1146009-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797860450,
-      "fetched_at": 1797860473,
-      "summary": "70收0刀team码，跟风试试",
-      "summary_zh": "70收0刀team码，跟风试试"
     },
     {
       "id": "7a3f89dfc2dd",
@@ -797,20 +823,6 @@
       "title_zh": "Receipt Lint – LLM 速度声明的免费离线检查器"
     },
     {
-      "id": "e8f78093a297",
-      "title": "Weld inspection reports that check themselves, and IFC4X3 support in SteelFlow",
-      "url": "https://dev.to/ultratechai/weld-inspection-reports-that-check-themselves-and-ifc4x3-support-in-steelflow-dhh",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797801147,
-      "fetched_at": 1797802129,
-      "summary": "Two things shipped in SteelFlow this week: a free tool for weld inspection paperwork, and support for IFC4X3 models. Both were tested on pub",
-      "title_zh": "可自行检查的焊接检验报告以及 SteelFlow 中的 IFC4X3 支持",
-      "summary_zh": "本周 SteelFlow 推出了两项功能：用于焊缝检查文书工作的免费工具以及对 IFC4X3 型号的支持。两者都在酒吧进行了测试"
-    },
-    {
       "id": "405deeae23ca",
       "title": "VDS Germany - 2 vCPUs - 8GB DDR4 - 120GB NVMe - Free Backup - 1Gbps @ 5.99EUR [Limited QTY]",
       "url": "https://lowendtalk.com/discussion/225271/vds-germany-2-vcpus-8gb-ddr4-120gb-nvme-free-backup-1gbps-5-99eur-limited-qty",
@@ -1137,19 +1149,6 @@
       "summary": "Hello HN! In ~ 2001 there was a small Software shop in Vienna (Software Dschungel) that offered 100mb free web space for anyone who asked fo",
       "title_zh": "Show HN：Zipsite，欧盟免费 100mb 静态站点托管，用于个人项目",
       "summary_zh": "你好，HN！大约 2001 年，维也纳有一家小型软件商店 (Software Dschungel)，为任何需要的人提供 100mb 的免费网络空间。"
-    },
-    {
-      "id": "e1347b98b424",
-      "title": "Show HN: 25-city ad-free iOS subway strategy game built with Flutter and Flame",
-      "url": "https://metrobraid.web.app/",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797587251,
-      "fetched_at": 1797588457,
-      "summary": "",
-      "title_zh": "Show HN：使用 Flutter 和 Flame 构建的 25 个城市无广告 iOS 地铁策略游戏"
     },
     {
       "id": "753143f3ff60",
