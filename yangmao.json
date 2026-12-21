@@ -1,8 +1,75 @@
 {
-  "version": 296,
-  "updatedAt": "2026-12-21T17:06:11+08:00",
-  "fingerprint": "c7b4c30a0e1263a7a340fd921bbc4ba098dc7bd2a24b6e67d5ab25efa5f8dae3",
+  "version": 297,
+  "updatedAt": "2026-12-21T18:03:44+08:00",
+  "fingerprint": "507e16511ae855c3d763ee65bd36f81e81db9b8fa3c4a2b453211cedb533ce7b",
   "items": [
+    {
+      "id": "1ea47b109e57",
+      "title": "7 Best MCP Gateways in 2026: Pricing, Auth & Free Tiers",
+      "url": "https://dev.to/kevin_menesesgonzlez/7-best-mcp-gateways-in-2026-pricing-auth-free-tiers-3bpf",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797847200,
+      "fetched_at": 1797847344,
+      "summary": "Your team connected Claude Code to GitHub. Then Slack. Then Linear, Sentry and the internal docs server. Now there are 5 MCP servers, 10 dev",
+      "summary_zh": "您的团队将 Claude Code 连接到 GitHub。然后是松弛。然后是 Linear、Sentry 和内部文档服务器。现在有 5 台 MCP 服务器，10 台开发人员",
+      "title_zh": "2026 年 7 个最佳 MCP 网关：定价、授权和免费套餐"
+    },
+    {
+      "id": "758257f58ae6",
+      "title": "30出个甲骨文新加坡免费号，二验很可能会死",
+      "url": "https://www.nodeseek.com/post-1145427-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797847182,
+      "fetched_at": 1797847344,
+      "summary": "有人赌一把吗无原邮2天了paypal注册的，但是paypal被风控了，我不能确定二验能不能扣款成功有没有想赌一下的要是不能扣款成功那基本就死了目前无机",
+      "summary_zh": "有人赌一把吗无原邮2天了paypal注册的，但是paypal被风控了，我不能确定二验能不能扣款成功有没有想赌一下的要是不能扣款成功那基本就死了目前无机"
+    },
+    {
+      "id": "c4d8a659146a",
+      "title": "Request for Free VPS Sponsorship – NIKO Mining Network",
+      "url": "https://lowendtalk.com/discussion/225290/request-for-free-vps-sponsorship-niko-mining-network",
+      "source": "LowEndTalk",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797847061,
+      "fetched_at": 1797847344,
+      "summary": "Subject: Request for Free VPS Sponsorship – NIKO Mining Network Hello LowEndTalk Community, My name is Aleksandar, and I am the creator of N",
+      "summary_zh": "主题：请求免费 VPS 赞助 – NIKO 挖矿网络 你好 LowEndTalk 社区，我的名字是 Aleksandar，我是 N 的创建者",
+      "title_zh": "请求免费 VPS 赞助 – NIKO 挖矿网络"
+    },
+    {
+      "id": "e7d5c5170776",
+      "title": "cf 免费Snippets又放出来了",
+      "url": "https://www.nodeseek.com/post-1145418-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797846905,
+      "fetched_at": 1797847344,
+      "summary": "您的套餐不包含Snippets您现有的Snippets和Snippet规则仍会对您的流量生效。您可以查看其代码并将其删除。升级套餐即可创建或编辑Snippets。不过无法编辑了，只要我不删就还能一直用，之前是看不到的，但是还是可以正常访问，现在又能看了。",
+      "summary_zh": "您的套餐不包含Snippets您现有的Snippets和Snippet规则仍会对您的流量生效。您可以查看其代码并将其删除。升级套餐即可创建或编辑Snippets。不过无法编辑了，只要我不删就还能一直用，之前是看不到的，但是还是可以正常访问，现在又能看了。"
+    },
+    {
+      "id": "5aa62d494369",
+      "title": "一款免费在线数字逻辑推理网页游戏",
+      "url": "https://www.v2ex.com/t/1266400",
+      "source": "V2EX",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797846349,
+      "fetched_at": 1797847344,
+      "summary": "guess.zorezoro.com（Password Cracker）网站介绍 该网站是一款免费在线数字逻辑推理网页游戏，改编自经典纸笔游戏「公牛与母牛（Bulls and Cows）」，中文页面地址为：https://guess.zorezoro.com/zh 。它不是真实密",
+      "summary_zh": "guess.zorezoro.com（Password Cracker）网站介绍 该网站是一款免费在线数字逻辑推理网页游戏，改编自经典纸笔游戏「公牛与母牛（Bulls and Cows）」，中文页面地址为： 。它不是真实密"
+    },
     {
       "id": "33574f69e792",
       "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
@@ -14,8 +81,8 @@
       "ts": 1797843301,
       "fetched_at": 1797843912,
       "summary": "This is a project I started building in mid 2025 and I believe could be of interest for people building stock related apps or do backtesting",
-      "summary_zh": "这是我在 2025 年中期开始构建的一个项目，我相信构建股票相关应用程序或进行回溯测试的人们可能会感兴趣",
-      "title_zh": "显示 HN：得益于欧盟法规，免费的欧盟股票价格 API。金融工具市场指令II"
+      "title_zh": "显示 HN：得益于欧盟法规，免费的欧盟股票价格 API。金融工具市场指令II",
+      "summary_zh": "这是我在 2025 年中期开始构建的一个项目，我相信构建股票相关应用程序或进行回溯测试的人们可能会感兴趣"
     },
     {
       "id": "43457cb1554c",
@@ -42,6 +109,20 @@
       "fetched_at": 1797840447,
       "summary": "Heymomo登录送5000万token，ClaudeOpus5.5模型现在的邀请形式和小豆差不多邀请链接（视同发送了AFF？）https://hey-momo.com/join/ZI7Dj_YyouLJjwDYK01sxspFrcFZVZrQI5mUCHVM4yg",
       "summary_zh": "Heymomo登录送5000万token，ClaudeOpus5.5模型现在的邀请形式和小豆差不多邀请链接（视同发送了AFF？）"
+    },
+    {
+      "id": "5bdde562d47e",
+      "title": "免费服务清单更新：Add NetAPI",
+      "url": "https://github.com/ripienaar/free-for-dev/commit/6c800c06659bf4d9fbfc555c962541d66c2ad746",
+      "source": "free-for-dev",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797840131,
+      "fetched_at": 1797847344,
+      "summary": "Add NetAPI",
+      "summary_zh": "添加网络API",
+      "title_zh": "免费服务清单更新：添加网络API"
     },
     {
       "id": "ccee2cd11d06",
@@ -578,32 +659,6 @@
       "summary_zh": "有没有那个大佬，分享一下还有没有白嫖的方法了"
     },
     {
-      "id": "076bdd47d716",
-      "title": "快讯 Google 向所有计划（包括免费）开放反重力 agy 的远程代理权限",
-      "url": "https://www.nodeseek.com/post-1144009-1",
-      "source": "NodeSeek",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797786893,
-      "fetched_at": 1797788231,
-      "summary": "https://x.com/_mohansolo/status/2134686491343569189此前仅Pro及以上可用反重力AntigravityRemoteAgent。",
-      "summary_zh": "（图片内容，点原帖查看）"
-    },
-    {
-      "id": "5ca3718409d7",
-      "title": "有好用的生视频中转站吗",
-      "url": "https://www.nodeseek.com/post-1143973-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797785047,
-      "fetched_at": 1797785202,
-      "summary": "豆包最近标准套餐里没有每天免费的seedence2.5额度了，官价太贵了，求推荐性价比高的中转站",
-      "summary_zh": "豆包最近标准套餐里没有每天免费的seedence2.5额度了，官价太贵了，求推荐性价比高的中转站"
-    },
-    {
       "id": "ae92561bfe52",
       "title": "两年前发过的 Cloudflare 免费博客项目 Rin，最近彻底重写发布了 v1",
       "url": "https://www.v2ex.com/t/1266124",
@@ -643,33 +698,6 @@
       "summary": "Add xip.nz to DNS services",
       "title_zh": "免费服务清单更新：将 xip.nz 添加到 DNS 服务",
       "summary_zh": "将 xip.nz 添加到 DNS 服务"
-    },
-    {
-      "id": "368941516e41",
-      "title": "为了一个人去岩馆拍 15 米高墙不求人，我给大疆/影石/智云云台写了个免费攀岩跟拍 App「岩片」",
-      "url": "https://www.v2ex.com/t/1266100",
-      "source": "V2EX",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797772995,
-      "fetched_at": 1797773628,
-      "summary": "平时喜欢一个人去岩馆爬难度和自保（12–18 米高墙），录视频复盘一直挺头疼： 1. 固定三脚架用广角放远了，爬到顶部人糊成蚂蚁看不清脚点；拉近了爬两步就出画。 2. 买了大疆 OM / 影石 Flow 云台，但原厂 App 主要是按「正脸 + 水平走动」调的，攀岩全程背身、地面",
-      "summary_zh": "平时喜欢一个人去岩馆爬难度和自保（12–18 米高墙），录视频复盘一直挺头疼： 1. 固定三脚架用广角放远了，爬到顶部人糊成蚂蚁看不清脚点；拉近了爬两步就出画。 2. 买了大疆 OM / 影石 Flow 云台，但原厂 App 主要是按「正脸 + 水平走动」调的，攀岩全程背身、地面"
-    },
-    {
-      "id": "e606c9e09a59",
-      "title": "免费服务清单更新：fix url typo",
-      "url": "https://github.com/ripienaar/free-for-dev/commit/ab40c9192efa21f620339c56cc5aa1005e72da11",
-      "source": "free-for-dev",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797768287,
-      "fetched_at": 1797776937,
-      "summary": "fix url typo",
-      "title_zh": "免费服务清单更新：修复网址拼写错误",
-      "summary_zh": "修复网址拼写错误"
     },
     {
       "id": "73e5a708f3f3",
@@ -712,20 +740,6 @@
       "summary": "If you want to build real AI Agents in Python without paying for API credits upfront, Google Agent Development Kit (ADK) paired with the Gem",
       "summary_zh": "如果您想在 Python 中构建真正的 AI 代理而无需预先支付 API 积分，则可以将 Google Agent 开发套件 (ADK) 与 Gem 搭配使用",
       "title_zh": "使用 Python 中的 Google ADK 构建您的第一个 AI 代理（免费套餐分步）"
-    },
-    {
-      "id": "66d3c9865872",
-      "title": "A $0 Homelab Stack: Self-Hosting on Hardware You Already Own",
-      "url": "https://dev.to/northtraildownloads/a-0-homelab-stack-self-hosting-on-hardware-you-already-own-en3",
-      "source": "Dev.to",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797751071,
-      "fetched_at": 1797752644,
-      "summary": "Most homelabs start the same way: an old desktop, a spare drive or two, and a weekend. You don't need to buy anything to get a solid setup r",
-      "summary_zh": "大多数家庭实验室的开始方式都是一样的：一个旧台式机、一两个备用驱动器和一个周末。您无需购买任何东西即可获得可靠的设置",
-      "title_zh": "0 美元的 Homelab 堆栈：在您已经拥有的硬件上自行托管"
     },
     {
       "id": "b40b52bf4c97",
