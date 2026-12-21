@@ -1,8 +1,22 @@
 {
-  "version": 310,
-  "updatedAt": "2026-12-22T04:48:02+08:00",
-  "fingerprint": "204660b20ec80283e94ff6d7bf761c2db95924e319de4716cf86225df2f84673",
+  "version": 311,
+  "updatedAt": "2026-12-22T06:08:57+08:00",
+  "fingerprint": "52f4ccca869be890ceaa7f18b8c270fa1d4e8dbb4482fa5254a44feccd31a384",
   "items": [
+    {
+      "id": "334eb0464eef",
+      "title": "BoostSSH for Android – SSH and Kubernetes from your phone, 50 free copies for LET",
+      "url": "https://lowendtalk.com/discussion/225327/boostssh-for-android-ssh-and-kubernetes-from-your-phone-50-free-copies-for-let",
+      "source": "LowEndTalk",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797889782,
+      "fetched_at": 1797890873,
+      "summary": "Hi LET, Over the past 12 monthls I have built BoostSSH for the times when a server needs attention and the only thing I have with me is my p",
+      "summary_zh": "大家好，请让，在过去的 12 个月里，我构建了 BoostSSH，以应对服务器需要关注的情况，而我随身携带的唯一东西就是我的 p",
+      "title_zh": "Android 版 BoostSSH – 通过手机使用 SSH 和 Kubernetes，LET 50 个免费副本"
+    },
     {
       "id": "026912b89751",
       "title": "喜讯：凌晨4:00准时发布Opus5.6，2 倍用量及一次免费重置",
@@ -27,8 +41,8 @@
       "ts": 1797883497,
       "fetched_at": 1797886020,
       "summary": "docs: simplify Google AI Studio entry per maintainer review",
-      "summary_zh": "文档：简化每个维护者审查的 Google AI Studio 条目",
-      "title_zh": "免费服务清单更新：文档：简化每个维护者审查的 Google AI Studio 条目"
+      "title_zh": "免费服务清单更新：文档：简化每个维护者审查的 Google AI Studio 条目",
+      "summary_zh": "文档：简化每个维护者审查的 Google AI Studio 条目"
     },
     {
       "id": "e672efc02a73",
