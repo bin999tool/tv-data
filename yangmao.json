@@ -1,8 +1,49 @@
 {
-  "version": 287,
-  "updatedAt": "2026-12-21T07:41:31+08:00",
-  "fingerprint": "13a6a639100b122d6ddaf5ceb0be4cf8ec7d10be19401e8bfdd064e0f73f845c",
+  "version": 288,
+  "updatedAt": "2026-12-21T08:30:16+08:00",
+  "fingerprint": "9aa75daf869bc9670d4e89415955cdb366358a148a8da09765475fe94ac0c7df",
   "items": [
+    {
+      "id": "a45e359c7b30",
+      "title": "做了个免费开源的 Typora 平替，Windows 安装包 3.33 MB，这次把 Mermaid 也补上了",
+      "url": "https://www.v2ex.com/t/1266141",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797811850,
+      "fetched_at": 1797812986,
+      "summary": "**在线试写：[https://betterblueblue.github.io/blue-editor/](https://betterblueblue.github.io/blue-editor/)** 刚把官网做完，纯静态页面，托管在 GitHub Pages 上。不用下载",
+      "summary_zh": "**在线试写：[ 刚把官网做完，纯静态页面，托管在 GitHub Pages 上。不用下载"
+    },
+    {
+      "id": "fda498fd486f",
+      "title": "Model Reciprocity License (MRL): MIT-style permissions with reciprocity for AI models",
+      "url": "https://dev.to/kalileo/model-reciprocity-license-mrl-mit-style-permissions-with-reciprocity-for-ai-models-4h50",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797811421,
+      "fetched_at": 1797812986,
+      "summary": "Free software helped make modern AI possible. Communities have shared code, documentation, and knowledge for years. Model developers use tha",
+      "summary_zh": "自由软件使现代人工智能成为可能。社区多年来一直共享代码、文档和知识。模型开发人员使用",
+      "title_zh": "模型互惠许可 (MRL)：具有 AI 模型互惠的 MIT 风格权限"
+    },
+    {
+      "id": "1d2856a08aa9",
+      "title": "Oracle Free Tier Limits 2026: The A1 Halving",
+      "url": "https://dev.to/tinyvpslab/oracle-free-tier-limits-2026-the-a1-halving-15ki",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797809163,
+      "fetched_at": 1797810041,
+      "summary": "Oracle halved its free Ampere A1 allowance in June 2026. An Always Free account now gets 2 OCPUs and 12 GB of memory for the month, where it",
+      "summary_zh": "Oracle 在 2026 年 6 月将其免费 Ampere A1 配额减半。Always Free 帐户现在当月可获得 2 个 OCPU 和 12 GB 内存，其中",
+      "title_zh": "Oracle 免费套餐限制 2026 年：A1 减半"
+    },
     {
       "id": "c1df2a7e25a1",
       "title": "免费muse.ai自动注册机+免费刷token词元工具",
@@ -609,20 +650,6 @@
       "title_zh": "URL 与 Markdown API 的比较（2026 年 12 月）：每 1,000 个页面的价格、JavaScript 和免费套餐"
     },
     {
-      "id": "96a567dcb49b",
-      "title": "Dev News Digest: 19 Dec 2026, 18:00",
-      "url": "https://dev.to/magnus_ferm/dev-news-digest-19-dec-2026-1800-17bp",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797698900,
-      "fetched_at": 1797699282,
-      "summary": "A quick roundup of AI and developer news since the last digest. AI tools & agents OpenAI's Skydive reaches Windows, with a free trial for Pl",
-      "summary_zh": "自上次摘要以来人工智能和开发者新闻的快速综述。 AI 工具和代理 OpenAI 的 Skydive 登陆 Windows，并为 Pl 提供免费试用",
-      "title_zh": "开发新闻摘要：2026 年 12 月 19 日，18:00"
-    },
-    {
       "id": "843d4ec18712",
       "title": "Show HN: MyEnhancer – AI photo enhancer with daily free credits",
       "url": "https://myenhancer.com",
@@ -918,19 +945,6 @@
       "summary_zh": "TweeTok 是我做的第三方 X（Twitter）客户端，专门用来刷图片和视频：一屏一条全屏看，或者排成双列瀑布流。 [上一帖]( 发的时候 iOS 刚上架、安卓还在封闭测试，谢谢进组帮忙凑满 14 天测试的各位。现"
     },
     {
-      "id": "e240476c1a14",
-      "title": "做了一个复古文字江湖聊天室「天涯客栈」，带一键终端老板键、现代经济与策略 PK，现开放公开内测",
-      "url": "https://www.v2ex.com/t/1265823",
-      "source": "V2EX",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797602814,
-      "fetched_at": 1797604314,
-      "summary": "大家好，来分享一个自己最近折腾的独立项目 —— **天涯客栈**，目前刚进入**公开内测阶段**，不限号、免费、免安装，欢迎各位 V 友来内测捉虫、提建议。 体验地址：https://tianyainn.com/?ref=v2ex （支持游客直接围观并试切老板键；点「立即入栈」起",
-      "summary_zh": "大家好，来分享一个自己最近折腾的独立项目 —— **天涯客栈**，目前刚进入**公开内测阶段**，不限号、免费、免安装，欢迎各位 V 友来内测捉虫、提建议。 体验地址： （支持游客直接围观并试切老板键；点「立即入栈」起"
-    },
-    {
       "id": "f5051b22bc39",
       "title": "Show HN: Colorize.photos – Free AI tool to colorize black and white photos",
       "url": "https://colorize.photos/",
@@ -1194,19 +1208,6 @@
     }
   ],
   "held": [
-    {
-      "id": "1d2856a08aa9",
-      "title": "Oracle Free Tier Limits 2026: The A1 Halving",
-      "url": "https://dev.to/tinyvpslab/oracle-free-tier-limits-2026-the-a1-halving-15ki",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797809163,
-      "fetched_at": 1797810041,
-      "summary": "Oracle halved its free Ampere A1 allowance in June 2026. An Always Free account now gets 2 OCPUs and 12 GB of memory for the month, where it",
-      "zh_fail_at": 1797810041
-    },
     {
       "id": "d3fd83f3802f",
       "title": "Monid: Free Social API",
