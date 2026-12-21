@@ -1,8 +1,35 @@
 {
-  "version": 299,
-  "updatedAt": "2026-12-21T19:42:44+08:00",
-  "fingerprint": "2cdedb8a3be55036a281fdebecca146c670004684a614c703ae7a1118fb9176d",
+  "version": 300,
+  "updatedAt": "2026-12-21T20:33:25+08:00",
+  "fingerprint": "47a369f011ebe888b5a38d30d33ba33ca091d978de9affe4294394d0aae10f2e",
   "items": [
+    {
+      "id": "662efb6e04b1",
+      "title": "180出HubSpot 12个月免费gpt team优惠码",
+      "url": "https://www.nodeseek.com/post-1145790-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797856065,
+      "fetched_at": 1797856360,
+      "summary": "HubSpot12个月免费team优惠码仅保证优惠码可用无售后站内私信或联系TG：@SeeKoi",
+      "summary_zh": "HubSpot12个月免费team优惠码仅保证优惠码可用无售后站内私信或联系TG：@SeeKoi"
+    },
+    {
+      "id": "dfa98e1dd134",
+      "title": "We Analyzed 115 Google Search Query–Page Pairs to Understand Why Nobody Clicked",
+      "url": "https://dev.to/seoglintofficial/we-analyzed-115-google-search-query-page-pairs-to-understand-why-nobody-clicked-45n1",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797855743,
+      "fetched_at": 1797856360,
+      "summary": "We built two free SEO tools. Google started showing them in search results, but something strange happened. After 28 days, we had 2,667 impr",
+      "summary_zh": "我们构建了两个免费的 SEO 工具。谷歌开始在搜索结果中显示它们，但奇怪的事情发生了。 28 天后，我们的展示次数为 2,667",
+      "title_zh": "我们分析了 115 个 Google 搜索查询 - 页面对，以了解为什么没有人点击"
+    },
     {
       "id": "a313c26c3724",
       "title": "套免费CF，是不是除了大陆都是近源解析？",
@@ -659,19 +686,6 @@
       "summary_zh": "今天先抢到了AMD小鸡，又查了免费号和升级号的区别，纠结半天，最后让Muse给我拿了主意：升。刚收到升级邮件，进后台打算手动抢一下，抢不到再挂脚本。找到之前建的堆栈，点运行，一次出金！！！34秒建完。圣何塞，2核12G，50G硬盘。明天再附NQ。"
     },
     {
-      "id": "fae29c76966e",
-      "title": "已严肃参与Bero充值赠送20%",
-      "url": "https://www.nodeseek.com/post-1144061-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797791275,
-      "fetched_at": 1797794104,
-      "summary": "趁今天充值送20%，叠加之前吃上的20%圣诞续费折，把手里这台Bero69€的下期续费安排上了续费原价：69€/年叠20%续费折：55.2€叠今日充值送20%：实付46€，到账刚好55.2€（强迫症极度舒适）折下来相当于原价6.67折，直接省了23€。自动续费已开启，到期日顺延到",
-      "summary_zh": "趁今天充值送20%，叠加之前吃上的20%圣诞续费折，把手里这台Bero69€的下期续费安排上了续费原价：69€/年叠20%续费折：55.2€叠今日充值送20%：实付46€，到账刚好55.2€（强迫症极度舒适）折下来相当于原价6.67折，直接省了23€。自动续费已开启，到期日顺延到"
-    },
-    {
       "id": "b7d284a87181",
       "title": "Won something in the ServerHost giveaway!",
       "url": "https://lowendtalk.com/discussion/225262/won-something-in-the-serverhost-giveaway",
@@ -768,20 +782,6 @@
       "summary": "Muse skill: run a Windows workload on a free GitHub Actions windows-latest runner via CLI/API",
       "title_zh": "makusi66725/muse-windows-github-actions-skill：Muse 技能：通过 CLI/API 在免费的 GitHub Actions windows-latest 运行器上运行 Windows 工作负载",
       "summary_zh": "Muse 技能：通过 CLI/API 在免费的 GitHub Actions windows-latest 运行器上运行 Windows 工作负载"
-    },
-    {
-      "id": "0c6c022fbd8b",
-      "title": "Google Gives Hospitals A Free AI That Keeps Patient Data In-House",
-      "url": "https://dev.to/fathomnews/google-gives-hospitals-a-free-ai-that-keeps-patient-data-in-house-33da",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797739251,
-      "fetched_at": 1797739865,
-      "summary": "Google DeepMind has released EmbeddingGemma for Biomedicine, a free AI model that lets hospitals search X-rays, doctors' notes and genetic d",
-      "title_zh": "谷歌为医院提供免费人工智能，将患者数据保留在内部",
-      "summary_zh": "谷歌 DeepMind 发布了 EmbeddingGemma for Biomedicine，这是一个免费的人工智能模型，可以让医院搜索 X 光片、医生笔记和基因数据"
     },
     {
       "id": "0b6d07336d16",
