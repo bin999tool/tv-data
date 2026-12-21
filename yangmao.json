@@ -1,8 +1,86 @@
 {
-  "version": 290,
-  "updatedAt": "2026-12-21T10:51:15+08:00",
-  "fingerprint": "b8a82965699e6c97aeaf1986cb9c5beac0a1f3b405f8ab19d4b19cab4247c580",
+  "version": 291,
+  "updatedAt": "2026-12-21T11:48:51+08:00",
+  "fingerprint": "df9f29d48b57e8d0374bea385f8157c12e8e012a5db18c4c85d9556280fbbbdb",
   "items": [
+    {
+      "id": "12512e122015",
+      "title": "甲骨文免费机到底该不该抢啊？？？",
+      "url": "https://www.nodeseek.com/post-1144612-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797824729,
+      "fetched_at": 1797824886,
+      "summary": "看大家都在抢秀开出来的，又有人说抢到也不好用，做中转落地都不行，犹豫要不要费劲去申请",
+      "summary_zh": "看大家都在抢秀开出来的，又有人说抢到也不好用，做中转落地都不行，犹豫要不要费劲去申请"
+    },
+    {
+      "id": "d567f314c2d6",
+      "title": "[抽 10 个终身授权] 自己做了一款本地优先的知识管理软件 Hikabase，支持无限白板、PDF 阅读、RSS 和 AI",
+      "url": "https://www.v2ex.com/t/1266258",
+      "source": "V2EX",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797824062,
+      "fetched_at": 1797824886,
+      "summary": "大家好，最近做了一款自己也在重度使用的知识管理软件，叫 Hikabase，刚刚发布了 v1.0.0，来 V 站分享一下，顺便送 100 个永久激活码。 官网：https://hikabase.hika.fyi 下载：https://github.com/atlas-comstoc",
+      "summary_zh": "大家好，最近做了一款自己也在重度使用的知识管理软件，叫 Hikabase，刚刚发布了 v1.0.0，来 V 站分享一下，顺便送 100 个永久激活码。 官网： 下载："
+    },
+    {
+      "id": "f778ccd2f294",
+      "title": "零推理成本，零幻觉，完全免费，不限次数",
+      "url": "https://www.v2ex.com/t/1266249",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797823467,
+      "fetched_at": 1797824886,
+      "summary": "经过反复思考，还是决定开源自己的大模型项目 零推理成本，零幻觉，完全免费，不限次数 单方面宣布，人类通往 AGI 的路，多了一条 https://deepsleep.gagalang.cn",
+      "summary_zh": "经过反复思考，还是决定开源自己的大模型项目 零推理成本，零幻觉，完全免费，不限次数 单方面宣布，人类通往 AGI 的路，多了一条"
+    },
+    {
+      "id": "533510696d14",
+      "title": "做了一个免费工具 AIRove：手机端到端加密直连本地 Mac，继续操控 Codex 和 Antigravity",
+      "url": "https://www.v2ex.com/t/1266237",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797822866,
+      "fetched_at": 1797824886,
+      "summary": "平时在 Mac 上重度双修 Codex 和 Antigravity 写代码，一直有个很烦的痛点：任务跑到一半要下班、吃饭或者开会，人一离开工位就彻底失联；更尴尬的是，经常跑到一半卡在 macOS 权限弹窗或者浏览器扫码登录页，官方自带远程或者纯命令行根本救不了。 自己实在受不了，",
+      "summary_zh": "平时在 Mac 上重度双修 Codex 和 Antigravity 写代码，一直有个很烦的痛点：任务跑到一半要下班、吃饭或者开会，人一离开工位就彻底失联；更尴尬的是，经常跑到一半卡在 macOS 权限弹窗或者浏览器扫码登录页，官方自带远程或者纯命令行根本救不了。 自己实在受不了，"
+    },
+    {
+      "id": "619dd4ceed71",
+      "title": "有免费可用的 docker 镜像加速吗？",
+      "url": "https://www.v2ex.com/t/1266234",
+      "source": "V2EX",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797822759,
+      "fetched_at": 1797824886,
+      "summary": "要拉镜像，代理兜不住（流量不够用），一个镜像 4、5 个 G",
+      "summary_zh": "要拉镜像，代理兜不住（流量不够用），一个镜像 4、5 个 G"
+    },
+    {
+      "id": "84b743b5a49e",
+      "title": "分享自己写的一个全能的相册整理工具：Pixlean，送 10 个终身会员码",
+      "url": "https://www.v2ex.com/t/1266221",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797821507,
+      "fetched_at": 1797824886,
+      "summary": "大家好，我是 Pixlean 的开发者。平时手机相册越积越满，市面上的清理工具大多只解决“左右滑动删照片”这一件事，用久了还是觉得不太够用。所以做了 **Pixlean**，想往更完整的本地相册管理方向做，后面也会持续加新功能。 ![Imgur](https://i.imgur.",
+      "summary_zh": "大家好，我是 Pixlean 的开发者。平时手机相册越积越满，市面上的清理工具大多只解决“左右滑动删照片”这一件事，用久了还是觉得不太够用。所以做了 **Pixlean**，想往更完整的本地相册管理方向做，后面也会持续加新功能。 ![Imgur]("
+    },
     {
       "id": "e910cdc0fcb3",
       "title": "阿里的私网连接（PrivateLink）有啥用处，是不是没免费的？",
@@ -444,19 +522,6 @@
       "summary_zh": "修复网址拼写错误"
     },
     {
-      "id": "c862d48002dc",
-      "title": "嘉立创有好几张免费卷，开着3d打印机，后台挂着ai，感觉自己是造物主了。",
-      "url": "https://www.nodeseek.com/post-1143401-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797767622,
-      "fetched_at": 1797767809,
-      "summary": "RT当一下嘉豪，感慨一下以前大一的时候手搓的时候是真的难，老一辈的工程师怎么过来的。",
-      "summary_zh": "RT当一下嘉豪，感慨一下以前大一的时候手搓的时候是真的难，老一辈的工程师怎么过来的。"
-    },
-    {
       "id": "73e5a708f3f3",
       "title": "RitOnchain/terminal-zero：Free, open-source Bloomberg Terminal alternative written in Anthropic's Rattle. 30 commands, 46",
       "url": "https://github.com/RitOnchain/terminal-zero",
@@ -688,19 +753,6 @@
       "title_zh": "Show HN：MyEnhancer – 具有每日免费积分的 AI 照片增强器"
     },
     {
-      "id": "59a07d9c0d19",
-      "title": "[自荐] 回声 EchoVoice：本地识别的 macOS 听写替代品，送 10 个永久激活码",
-      "url": "https://www.v2ex.com/t/1265977",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797691744,
-      "fetched_at": 1797692779,
-      "summary": "系统听写能用，但用久了不太顺手：说完要等、标点要自己补、字有时落不到想落的地方。我每天写东西都要说话输入，就自己写了个小工具，用了三个月，现在基本不用系统听写了。 **用起来是这样的** - 按一个快捷键说，松手，字就出现在光标位置，不用切窗口 - 默认本机识别，说的话不出这台电",
-      "summary_zh": "系统听写能用，但用久了不太顺手：说完要等、标点要自己补、字有时落不到想落的地方。我每天写东西都要说话输入，就自己写了个小工具，用了三个月，现在基本不用系统听写了。 **用起来是这样的** - 按一个快捷键说，松手，字就出现在光标位置，不用切窗口 - 默认本机识别，说的话不出这台电"
-    },
-    {
       "id": "fb7e27f2cd8b",
       "title": "KhairallahA/awesome-free-astra-6.3：Run a free, local coding AI distilled from GPT-6.3 Astra's coding traces: step-by-ste",
       "url": "https://github.com/KhairallahA/awesome-free-astra-6.3",
@@ -726,19 +778,6 @@
       "fetched_at": 1797690668,
       "summary": "",
       "title_zh": "Agentcheck：AI 代理可读网站的免费检查器"
-    },
-    {
-      "id": "cef9ee679f0e",
-      "title": "[开源] Reelay: 115 网盘最佳影视助手，自动识别并转存 TG 影视",
-      "url": "https://www.v2ex.com/t/1265969",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797687568,
-      "fetched_at": 1797688783,
-      "summary": "趁最近 115 网盘 18 周年活动人多，宣传下自己开发并使用的开源免费项目：Reelay ![image](https://imgs.derrors.cn/api/images/IMG_20261219-132842_220e0f0b.png?t=1797686922) 简单介",
-      "summary_zh": "趁最近 115 网盘 18 周年活动人多，宣传下自己开发并使用的开源免费项目：Reelay 简单介"
     },
     {
       "id": "f6ab6983b57a",
@@ -782,19 +821,6 @@
       "summary_zh": "2026 年最佳、最真实的人工智能图像和视频生成器。无需注册，免费列表。 https://huggingface.co/nsfw-ai-generator。 https://huggingfa"
     },
     {
-      "id": "82d1ecb66a24",
-      "title": "[开源] 跨端原生 Rust 启动器 Lumen 发了 v0.13.0（60s 演示片）：双击 Ctrl、局域网模型、剪贴板多选连贴",
-      "url": "https://www.v2ex.com/t/1265948",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797677113,
-      "fetched_at": 1797677470,
-      "summary": "业余时间用 Rust + 原生系统壳（macOS AppKit / Windows Win32 + WebView2）写的开源启动器 Lumen（MIT，完全免费无订阅）正式发了 v0.13.0（build 85），顺手做了一支 60 秒中英双语宣传片串了一遍核心用法： - B",
-      "summary_zh": "业余时间用 Rust + 原生系统壳（macOS AppKit / Windows Win32 + WebView2）写的开源启动器 Lumen（MIT，完全免费无订阅）正式发了 v0.13.0（build 85），顺手做了一支 60 秒中英双语宣传片串了一遍核心用法： - B"
-    },
-    {
       "id": "c940033bb21f",
       "title": "Free Datasets for Social Science and Economics Research",
       "url": "https://github.com/toddrjones/datasets",
@@ -834,32 +860,6 @@
       "summary": "Hello everyone, I am from Vietnam and I am currently working on a personal Vietnamese localization project for an older mobile MMORPG called",
       "title_zh": "为个人游戏本地化项目寻找免费赞助的 Linux VPS",
       "summary_zh": "大家好，我来自越南，目前正在为一款名为 MMORPG 的旧手机进行个人越南本地化项目"
-    },
-    {
-      "id": "d2c0d2a595ef",
-      "title": "GPT Plus 用户也能免费使用 Skydive",
-      "url": "https://www.v2ex.com/t/1265862",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797648226,
-      "fetched_at": 1797649122,
-      "summary": "今天打开 Codex，发现我的 Plus 账户也能用 Skydive 了。太神奇了。 ![图片](https://record-voice.toolsba.top/media/image-de731021ed3d.png)",
-      "summary_zh": "今天打开 Codex，发现我的 Plus 账户也能用 Skydive 了。太神奇了。"
-    },
-    {
-      "id": "6247ca8ad769",
-      "title": "做了一个免费邮箱验证工具，批量清洗外贸开发名单，求拍砖",
-      "url": "https://www.v2ex.com/t/1265857",
-      "source": "V2EX",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797646882,
-      "fetched_at": 1797649122,
-      "summary": "做外贸开发最怕退信，域名信誉一坏，邮件全进垃圾箱。试过几个付费工具，要么贵，要么要注册。 自己做了 [CustMax MailCheck](https://mailcheck.custmax.com) 免费、无需注册，单个+批量验证，CSV/Excel 导入导出，异步任务关页面回",
-      "summary_zh": "做外贸开发最怕退信，域名信誉一坏，邮件全进垃圾箱。试过几个付费工具，要么贵，要么要注册。 自己做了 [CustMax MailCheck]( 免费、无需注册，单个+批量验证，CSV/Excel 导入导出，异步任务关页面回"
     },
     {
       "id": "fc60da608b78",
