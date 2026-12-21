@@ -1,8 +1,76 @@
 {
-  "version": 292,
-  "updatedAt": "2026-12-21T12:46:31+08:00",
-  "fingerprint": "1a9c61ac4389ef36637145323980382f88a24956890b1316b21609b229bc2adf",
+  "version": 293,
+  "updatedAt": "2026-12-21T13:45:00+08:00",
+  "fingerprint": "57ee7ea97c1142a02f7c7da4c49e322bc70332c81810f0d40d33fa53d4ae0259",
   "items": [
+    {
+      "id": "8fe5ffafff46",
+      "title": "[互助] DNSHE 免费永久域名互助",
+      "url": "https://www.nodeseek.com/post-1144785-1",
+      "source": "NodeSeek",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797831348,
+      "fetched_at": 1797831847,
+      "summary": "我在DNSHE注册了一个免费域名，还差你一次助力就能升级为永久有效(免续期)了！助力码：EVHFAW5W5X",
+      "summary_zh": "我在DNSHE注册了一个免费域名，还差你一次助力就能升级为永久有效(免续期)了！助力码：EVHFAW5W5X"
+    },
+    {
+      "id": "ead55b5e86a0",
+      "title": "The benchmark said 17 notes were missing. The engine showed 14.",
+      "url": "https://dev.to/ongyeollab/the-benchmark-said-17-notes-were-missing-the-engine-showed-14-2d0h",
+      "source": "Dev.to",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797831253,
+      "fetched_at": 1797831847,
+      "summary": "Disclosure: I build the tool on this domain (PetLabel, a free Korean pet-food label checker) and this article was prepared with AI assistanc",
+      "summary_zh": "披露：我在此域上构建了该工具（PetLabel，一个免费的韩国宠物食品标签检查器），本文是在人工智能协助下编写的",
+      "title_zh": "该基准称有 17 张纸币缺失。发动机显示14。"
+    },
+    {
+      "id": "d835f53cd638",
+      "title": "Meta Cut Cost per Task to $0.077. Token Pricing Is the Wrong Scoreboard.",
+      "url": "https://dev.to/bx166/meta-cut-cost-per-task-to-0077-token-pricing-is-the-wrong-scoreboard-2fm9",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797829923,
+      "fetched_at": 1797831847,
+      "summary": "On December 15, Meta's Muse Ember 1.1 stopped being free on the Meta Model API. Its list price is $0.07 per million input tokens and $0.35 p",
+      "summary_zh": "12 月 15 日，Meta 的 Muse Ember 1.1 在 Meta Model API 上停止免费。其标价为每百万输入代币 0.07 美元，每百万个输入代币 0.35 美元",
+      "title_zh": "Meta 将每项任务的成本削减至 0.077 美元。代币定价是错误的计分板。"
+    },
+    {
+      "id": "b68cb8ccd34d",
+      "title": "I Launched DevToolkit: 5 Free Developer Tools and 41 Open-Source Contribution Opportunities",
+      "url": "https://dev.to/zikrullah_faizan_77c55d72/i-launched-devtoolkit-5-free-developer-tools-and-41-open-source-contribution-opportunities-86a",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797829517,
+      "fetched_at": 1797831847,
+      "summary": "As a Computer Science student, I frequently need small developer utilities to format JSON, encode URLs, convert text and generate hashes. Th",
+      "summary_zh": "作为一名计算机科学专业的学生，​​我经常需要小型开发实用程序来格式化 JSON、编码 URL、转换文本和生成哈希值。钍",
+      "title_zh": "我推出了 DevToolkit：5 个免费开发者工具和 41 个开源贡献机会"
+    },
+    {
+      "id": "c7ac20c792fb",
+      "title": "做个免费短链接，支持批量导入旧链接保留原短码 外贸必备",
+      "url": "https://www.v2ex.com/t/1266276",
+      "source": "V2EX",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797829239,
+      "fetched_at": 1797831847,
+      "summary": "换工具链接全失效、 统计看不到转化。 cusob 免费、 批量导入、 点击转化统计、 无需注册可先试。 https://cusob.com/",
+      "summary_zh": "换工具链接全失效、 统计看不到转化。 cusob 免费、 批量导入、 点击转化统计、 无需注册可先试。"
+    },
     {
       "id": "b190f220b592",
       "title": "免费或补差价收个11.9的 dmit 机器",
@@ -184,6 +252,20 @@
       "fetched_at": 1797818254,
       "summary": "折腾 AI 网关的落地，发现几个大坑，账对齐费劲，细粒度管控就要收费，还得盯着服务器和中间件有没有爆炸.... 失败重试的模型要是上游不是同一家，这计费就不一定能对上了 一旦配置团队计费和权限管控还有 key 啥的，就得自己二开了，否则企业付费墙这玩意审批肯定过不了 服务器和 r",
       "summary_zh": "折腾 AI 网关的落地，发现几个大坑，账对齐费劲，细粒度管控就要收费，还得盯着服务器和中间件有没有爆炸.... 失败重试的模型要是上游不是同一家，这计费就不一定能对上了 一旦配置团队计费和权限管控还有 key 啥的，就得自己二开了，否则企业付费墙这玩意审批肯定过不了 服务器和 r"
+    },
+    {
+      "id": "b54d16ecdeed",
+      "title": "免费服务清单更新：Add UrlChart to Storage and Media Processing",
+      "url": "https://github.com/ripienaar/free-for-dev/commit/8e3c21b70591096c46a9d11c0b40c7b272a60eaa",
+      "source": "free-for-dev",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797817314,
+      "fetched_at": 1797831847,
+      "summary": "Add UrlChart to Storage and Media Processing",
+      "summary_zh": "将 UrlChart 添加到存储和媒体处理",
+      "title_zh": "免费服务清单更新：将 UrlChart 添加到存储和媒体处理"
     },
     {
       "id": "aced953a934c",
@@ -483,19 +565,6 @@
       "summary_zh": "🔥TransferGo新人奖励更新：£10+£5，合计15英镑！既能薅汇款奖励，还能顺便开通海外账户，最近又发现了几个非常实用的新功能！邀请码：316888TransferGo不仅支持跨境汇款，还提供英国个人账户、欧元IBAN和免费英国Visa卡。带地址的账户对账单也可以用于Su"
     },
     {
-      "id": "0483e402e044",
-      "title": "Gemini学生验证相关",
-      "url": "https://www.nodeseek.com/post-1143822-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797779609,
-      "fetched_at": 1797779658,
-      "summary": "是不是因为年底12月马上关闭免费一年geminiplus的渠道，所以收紧了认证难度，等到明年是不是能放开？",
-      "summary_zh": "是不是因为年底12月马上关闭免费一年geminiplus的渠道，所以收紧了认证难度，等到明年是不是能放开？"
-    },
-    {
       "id": "368941516e41",
       "title": "为了一个人去岩馆拍 15 米高墙不求人，我给大疆/影石/智云云台写了个免费攀岩跟拍 App「岩片」",
       "url": "https://www.v2ex.com/t/1266100",
@@ -605,20 +674,6 @@
       "summary_zh": "平时玩桌游/实体卡牌测试自制衍生物（Token）或自定义卡面时，经常要开 PS 调边框、对齐文字、再手工拼 A4 打印排版，比较麻烦。 于是做了一个纯浏览器运行的免费工具 **Magic Card Maker**： 主"
     },
     {
-      "id": "011e7d3e7cca",
-      "title": "免费服务清单更新：Add Reverhost",
-      "url": "https://github.com/ripienaar/free-for-dev/commit/d6b06e0e2597ce9a75b47e4bd68492d20849fda8",
-      "source": "free-for-dev",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797748964,
-      "fetched_at": 1797755233,
-      "summary": "Add Reverhost",
-      "title_zh": "免费服务清单更新：添加虚拟主机",
-      "summary_zh": "添加虚拟主机"
-    },
-    {
       "id": "bcd565bf5bfc",
       "title": "美国家庭纯净 IP，纯净度 99%，适合申请 OpenAI、Claude 和美国信用卡，测试期免费送 1GB",
       "url": "https://www.v2ex.com/t/1266040",
@@ -671,61 +726,6 @@
       "fetched_at": 1797739865,
       "summary": "我是 plus，听说现在每周赠送 1 小时的 Skydive 使用，但是我没找到在哪里看使用量，只能自己心里大概算下，有点摸瞎",
       "summary_zh": "我是 plus，听说现在每周赠送 1 小时的 Skydive 使用，但是我没找到在哪里看使用量，只能自己心里大概算下，有点摸瞎"
-    },
-    {
-      "id": "a76e99602f17",
-      "title": "在 Cloudflare Workers 上同时接 Creem 和支付宝，我踩过的 10 个坑（附免费清单）",
-      "url": "https://www.v2ex.com/t/1266016",
-      "source": "V2EX",
-      "category": "服务器与容器",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797735184,
-      "fetched_at": 1797737024,
-      "summary": "做出海小产品的时候，我想让海外用户刷卡、国内用户用支付宝，订单放在同一张表里，整个后端跑在 Cloudflare Workers + D1 上，不用服务器。结果踩了不少坑，我把它们整理成了一份免费清单： https://payharbor.alpstar.dev/checklis",
-      "summary_zh": "做出海小产品的时候，我想让海外用户刷卡、国内用户用支付宝，订单放在同一张表里，整个后端跑在 Cloudflare Workers + D1 上，不用服务器。结果踩了不少坑，我把它们整理成了一份免费清单："
-    },
-    {
-      "id": "fdd7b1a2ef08",
-      "title": "Free AI API Tiers: The 8 Checks Before You Depend on One",
-      "url": "https://dev.to/daymethod/free-ai-api-tiers-the-8-checks-before-you-depend-on-one-5hlg",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797734484,
-      "fetched_at": 1797734970,
-      "summary": "Free AI API tiers are great for prototypes, but they become production dependencies fast. My pre-flight checklist: Requests per minute and p",
-      "summary_zh": "免费的 AI API 层非常适合原型，但它们很快就会成为生产依赖项。我的飞行前清单：每分钟请求数和 p",
-      "title_zh": "免费 AI API 层级：依赖其中一项之前的 8 项检查"
-    },
-    {
-      "id": "335dd889f9ab",
-      "title": "Debugging AI Search Readiness: 32 Deterministic Checks Across 6 Areas (34 to 97 Score Walkthrough in Vanilla JS)",
-      "url": "https://dev.to/ongyeollab/debugging-ai-search-readiness-32-deterministic-checks-across-6-areas-34-97-score-walkthrough-in-30pp",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797728842,
-      "fetched_at": 1797730142,
-      "summary": "Disclosure: I build Ongyeol Audit, the free AI-search readiness checker described here. This post and the tool were prepared with AI assista",
-      "title_zh": "调试 AI 搜索准备情况：跨 6 个区域的 32 次确定性检查（Vanilla JS 中的 34 到 97 分演练）",
-      "summary_zh": "披露：我构建了 Ongyeol Audit，这是此处描述的免费人工智能搜索准备情况检查器。这篇文章和工具是用人工智能辅助准备的"
-    },
-    {
-      "id": "84142379bc1a",
-      "title": "AI Presentation Makers in 2026: Free Plans Compared",
-      "url": "https://dev.to/korealivingguide/ai-presentation-makers-in-2026-free-plans-compared-2loj",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797726039,
-      "fetched_at": 1797726788,
-      "summary": "If you make slides regularly, the important question is not which AI presentation tool creates the prettiest first draft. It is what the fre",
-      "summary_zh": "如果您定期制作幻灯片，重要的问题不是哪种人工智能演示工具可以创建最漂亮的初稿。这就是自由",
-      "title_zh": "2026 年 AI 演示制作者：免费计划比较"
     },
     {
       "id": "0b6d07336d16",
