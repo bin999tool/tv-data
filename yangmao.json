@@ -1,8 +1,61 @@
 {
-  "version": 293,
-  "updatedAt": "2026-12-21T13:45:00+08:00",
-  "fingerprint": "57ee7ea97c1142a02f7c7da4c49e322bc70332c81810f0d40d33fa53d4ae0259",
+  "version": 294,
+  "updatedAt": "2026-12-21T14:46:30+08:00",
+  "fingerprint": "a11fb8249e2007621cf09c340eedaee51c7fb83e73a9843376836d68e7066a03",
   "items": [
+    {
+      "id": "ccee2cd11d06",
+      "title": "OpenCode 免绑卡免登录就能白嫖内置免费模型，只是限客户端里用且部分会留日志，别喂隐私代码...",
+      "url": "https://www.nodeseek.com/post-1144944-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797835332,
+      "fetched_at": 1797835493,
+      "summary": "自取哈https://opencode.ai/docs",
+      "summary_zh": "自取哈"
+    },
+    {
+      "id": "a46dc748657a",
+      "title": "orca 设计的太重了，有没有比较轻量一点的 ADE 做 agent 编排的",
+      "url": "https://www.v2ex.com/t/1266301",
+      "source": "V2EX",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797834608,
+      "fetched_at": 1797835493,
+      "summary": "orca 用了一段时间后，感觉 bot 太多根本没法管理，而且交互实在让人太难受了，手机端也是各种问题，索性自己做了个一个 ADE（https://github.com/amesh-dev/A.ME ），支持局域网自动发现，自己用免费的 cloudfare 就能做手机中继，天然就",
+      "summary_zh": "orca 用了一段时间后，感觉 bot 太多根本没法管理，而且交互实在让人太难受了，手机端也是各种问题，索性自己做了个一个 ADE（ ），支持局域网自动发现，自己用免费的 cloudfare 就能做手机中继，天然就"
+    },
+    {
+      "id": "a8377453b94d",
+      "title": "Three more tools, three more everyday questions: an afghani amount in Dari words, a dram amount in Armenian, and a Promp",
+      "url": "https://dev.to/zaidi617796/three-more-tools-three-more-everyday-questions-an-afghani-amount-in-dari-words-a-dram-amount-in-43ki",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797834125,
+      "fetched_at": 1797835493,
+      "summary": "Today's additions take RozKaTool — free, no sign-up, everything runs in your browser — from 172 to 175 free tools. Two of them write money a",
+      "summary_zh": "今天添加的内容将 RozKaTool（免费、无需注册、一切都在浏览器中运行）从 172 个免费工具增加到 175 个。两个人写钱a",
+      "title_zh": "另外三个工具，另外三个日常问题：达里语中的阿富汗尼金额、亚美尼亚语中的德拉姆金额以及提示"
+    },
+    {
+      "id": "fe5cc10edb82",
+      "title": "自己写了个免费无广告的双端排班/倒班 App：Trustshift，求 V 友体验和评价",
+      "url": "https://www.v2ex.com/t/1266294",
+      "source": "V2EX",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797833550,
+      "fetched_at": 1797835493,
+      "summary": "大家好，我是 Trustshift 的开发者。 之前试了几款排班 App，不是广告多，就是导出 PDF、桌面小组件或者工时统计都要开订阅。干脆自己用原生写了 iOS 和 Android 双端。因为是纯客户端功能，就没必要做订阅和广告了。 官网：https://shift.trus",
+      "summary_zh": "大家好，我是 Trustshift 的开发者。 之前试了几款排班 App，不是广告多，就是导出 PDF、桌面小组件或者工时统计都要开订阅。干脆自己用原生写了 iOS 和 Android 双端。因为是纯客户端功能，就没必要做订阅和广告了。 官网："
+    },
     {
       "id": "8fe5ffafff46",
       "title": "[互助] DNSHE 免费永久域名互助",
@@ -264,8 +317,8 @@
       "ts": 1797817314,
       "fetched_at": 1797831847,
       "summary": "Add UrlChart to Storage and Media Processing",
-      "summary_zh": "将 UrlChart 添加到存储和媒体处理",
-      "title_zh": "免费服务清单更新：将 UrlChart 添加到存储和媒体处理"
+      "title_zh": "免费服务清单更新：将 UrlChart 添加到存储和媒体处理",
+      "summary_zh": "将 UrlChart 添加到存储和媒体处理"
     },
     {
       "id": "aced953a934c",
@@ -606,19 +659,6 @@
       "summary_zh": "用 Anthropic 的 Rattle 编写的免费、开源的 Bloomberg Terminal 替代方案。 30 个命令、46 个免费数据源、190 多个国家/地区、1 个 200 K"
     },
     {
-      "id": "17e822552341",
-      "title": "免费出懒猫HK-Lite Basic 2027/1/15 (25天)",
-      "url": "https://www.nodeseek.com/post-1143339-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "2027-01-15",
-      "ts": 1797765766,
-      "fetched_at": 1797765844,
-      "summary": "instance-mxogp6xvhk-lite-8jNtx2节点HK-Lite套餐/方案HK-LiteBasic模式LXCIPv4+IPv6NAT配置1核/384MB/1GB带宽2000Mbps流量270.7GB/1.5TB订购时间2026/12/15到期时间2027/1/15",
-      "summary_zh": "instance-mxogp6xvhk-lite-8jNtx2节点HK-Lite套餐/方案HK-LiteBasic模式LXCIPv4+IPv6NAT配置1核/384MB/1GB带宽2000Mbps流量270.7GB/1.5TB订购时间2026/12/15到期时间2027/1/15"
-    },
-    {
       "id": "aefa0cc99068",
       "title": "Building a $0/Month Offline AI Video & Photo Blur Studio with WebGPU, ONNX, WebCodecs & Mediabunny",
       "url": "https://dev.to/saifbinyusuf/building-a-0month-offline-ai-video-photo-blur-studio-with-webgpu-onnx-webcodecs-mediabunny-fbj",
@@ -674,19 +714,6 @@
       "summary_zh": "平时玩桌游/实体卡牌测试自制衍生物（Token）或自定义卡面时，经常要开 PS 调边框、对齐文字、再手工拼 A4 打印排版，比较麻烦。 于是做了一个纯浏览器运行的免费工具 **Magic Card Maker**： 主"
     },
     {
-      "id": "bcd565bf5bfc",
-      "title": "美国家庭纯净 IP，纯净度 99%，适合申请 OpenAI、Claude 和美国信用卡，测试期免费送 1GB",
-      "url": "https://www.v2ex.com/t/1266040",
-      "source": "V2EX",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797744938,
-      "fetched_at": 1797746695,
-      "summary": "美国家庭 IP。 家庭宽带级纯净 IP，纯净度 99%。 不是机房 IP，也不是广播 IP。 连上之后可以自己查纯净度，ip.kyzroaming.com 就能测。 这个产品适合三类人群。 1、想申请 OpenAI、Claude 这些 AI 账号的人 2、云居民，长期维护美国线上",
-      "summary_zh": "美国家庭 IP。 家庭宽带级纯净 IP，纯净度 99%。 不是机房 IP，也不是广播 IP。 连上之后可以自己查纯净度，ip.kyzroaming.com 就能测。 这个产品适合三类人群。 1、想申请 OpenAI、Claude 这些 AI 账号的人 2、云居民，长期维护美国线上"
-    },
-    {
       "id": "0c6c022fbd8b",
       "title": "Google Gives Hospitals A Free AI That Keeps Patient Data In-House",
       "url": "https://dev.to/fathomnews/google-gives-hospitals-a-free-ai-that-keeps-patient-data-in-house-33da",
@@ -699,33 +726,6 @@
       "summary": "Google DeepMind has released EmbeddingGemma for Biomedicine, a free AI model that lets hospitals search X-rays, doctors' notes and genetic d",
       "title_zh": "谷歌为医院提供免费人工智能，将患者数据保留在内部",
       "summary_zh": "谷歌 DeepMind 发布了 EmbeddingGemma for Biomedicine，这是一个免费的人工智能模型，可以让医院搜索 X 光片、医生笔记和基因数据"
-    },
-    {
-      "id": "194fd8f02033",
-      "title": "5 Free LLM API Tiers That Actually Work for Developers in 2026 (No Credit Card Needed)",
-      "url": "https://dev.to/myusernameis_ai/5-free-llm-api-tiers-that-actually-work-for-developers-in-2026-no-credit-card-needed-3hj",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797737915,
-      "fetched_at": 1797739865,
-      "summary": "If you've been waiting for the perfect excuse to integrate an LLM into your side project, prototype, or internal tool without touching a cre",
-      "summary_zh": "如果您一直在等待完美的借口将法学硕士整合到您的业余项目、原型或内部工具中，而无需接触创意",
-      "title_zh": "2026 年对开发人员实际有效的 5 个免费 LLM API 层级（无需信用卡）"
-    },
-    {
-      "id": "d12714661c2a",
-      "title": "大家知道 Skydive 用量在哪里看",
-      "url": "https://www.v2ex.com/t/1266023",
-      "source": "V2EX",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797737027,
-      "fetched_at": 1797739865,
-      "summary": "我是 plus，听说现在每周赠送 1 小时的 Skydive 使用，但是我没找到在哪里看使用量，只能自己心里大概算下，有点摸瞎",
-      "summary_zh": "我是 plus，听说现在每周赠送 1 小时的 Skydive 使用，但是我没找到在哪里看使用量，只能自己心里大概算下，有点摸瞎"
     },
     {
       "id": "0b6d07336d16",
