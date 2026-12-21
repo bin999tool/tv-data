@@ -1,8 +1,21 @@
 {
-  "version": 297,
-  "updatedAt": "2026-12-21T18:03:44+08:00",
-  "fingerprint": "507e16511ae855c3d763ee65bd36f81e81db9b8fa3c4a2b453211cedb533ce7b",
+  "version": 298,
+  "updatedAt": "2026-12-21T18:57:44+08:00",
+  "fingerprint": "405d3b3c9bee6fd79718fff4840f0ce951767a25e4c5de4b871e97335a038e37",
   "items": [
+    {
+      "id": "568b2dced39c",
+      "title": "[送 20 个年码] 给抖音做了个 LSPosed 模块 Doula：横屏视频全屏沉浸，直播礼物特效本地免费预览",
+      "url": "https://www.v2ex.com/t/1266406",
+      "source": "V2EX",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797847422,
+      "fetched_at": 1797850607,
+      "summary": "横着拍的视频，竖着拿手机看，上下空了好大两块。放大吧，左右两边又被裁掉了。能不能把视频原样留着，拿它自己的画面填一下空白？ 这就是我给 **Doula** 做的「全屏沉浸」。中间的视频不拉伸、不裁边，上下铺一层跟着视频动的模糊背景。这个是 Pro 功能。如果你只是嫌右边那排按钮挡",
+      "summary_zh": "横着拍的视频，竖着拿手机看，上下空了好大两块。放大吧，左右两边又被裁掉了。能不能把视频原样留着，拿它自己的画面填一下空白？ 这就是我给 **Doula** 做的「全屏沉浸」。中间的视频不拉伸、不裁边，上下铺一层跟着视频动的模糊背景。这个是 Pro 功能。如果你只是嫌右边那排按钮挡"
+    },
     {
       "id": "1ea47b109e57",
       "title": "7 Best MCP Gateways in 2026: Pricing, Auth & Free Tiers",
@@ -41,8 +54,8 @@
       "ts": 1797847061,
       "fetched_at": 1797847344,
       "summary": "Subject: Request for Free VPS Sponsorship – NIKO Mining Network Hello LowEndTalk Community, My name is Aleksandar, and I am the creator of N",
-      "summary_zh": "主题：请求免费 VPS 赞助 – NIKO 挖矿网络 你好 LowEndTalk 社区，我的名字是 Aleksandar，我是 N 的创建者",
-      "title_zh": "请求免费 VPS 赞助 – NIKO 挖矿网络"
+      "title_zh": "请求免费 VPS 赞助 – NIKO 挖矿网络",
+      "summary_zh": "主题：请求免费 VPS 赞助 – NIKO 挖矿网络 你好 LowEndTalk 社区，我的名字是 Aleksandar，我是 N 的创建者"
     },
     {
       "id": "e7d5c5170776",
@@ -85,6 +98,20 @@
       "summary_zh": "这是我在 2025 年中期开始构建的一个项目，我相信构建股票相关应用程序或进行回溯测试的人们可能会感兴趣"
     },
     {
+      "id": "afa153149de0",
+      "title": "devyasinx/free-video-downloader-api：Free & unlimited Universal Video, Audio (MP3), Photo & Profile Picture Downloader RE",
+      "url": "https://github.com/devyasinx/free-video-downloader-api",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797842039,
+      "fetched_at": 1797850607,
+      "summary": "Free & unlimited Universal Video, Audio (MP3), Photo & Profile Picture Downloader REST API (1,400+ websites, no API key required) — includes",
+      "title_zh": "devyasinx/free-video-downloader-api：免费且无限制的通用视频、音频 (MP3)、照片和个人资料图片下载器 REST API（1,400 多个网站，无需 API 密钥） — 包括",
+      "summary_zh": "免费且无限制的通用视频、音频 (MP3)、照片和个人资料图片下载器 REST API（1,400 多个网站，无需 API 密钥） — 包括"
+    },
+    {
       "id": "43457cb1554c",
       "title": "花了 2 个月做 AI 菜谱书排版工具，先看成品效果，留邮箱送 600 积分",
       "url": "https://www.v2ex.com/t/1266355",
@@ -121,8 +148,8 @@
       "ts": 1797840131,
       "fetched_at": 1797847344,
       "summary": "Add NetAPI",
-      "summary_zh": "添加网络API",
-      "title_zh": "免费服务清单更新：添加网络API"
+      "title_zh": "免费服务清单更新：添加网络API",
+      "summary_zh": "添加网络API"
     },
     {
       "id": "ccee2cd11d06",
@@ -659,19 +686,6 @@
       "summary_zh": "有没有那个大佬，分享一下还有没有白嫖的方法了"
     },
     {
-      "id": "ae92561bfe52",
-      "title": "两年前发过的 Cloudflare 免费博客项目 Rin，最近彻底重写发布了 v1",
-      "url": "https://www.v2ex.com/t/1266124",
-      "source": "V2EX",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797784680,
-      "fetched_at": 1797785202,
-      "summary": "两年前在 V 站发过一次 [Rin 的初版帖子](https://www.v2ex.com/t/1047473)，当时只是因为自己频繁重装系统、懒得在本地维护静态博客仓库，顺手用 Cloudflare Pages + Workers + D1 + R2 手搓了一个能在线写文章的小",
-      "summary_zh": "两年前在 V 站发过一次 [Rin 的初版帖子]( Cloudflare Pages + Workers + D1 + R2 手搓了一个能在线写文章的小"
-    },
-    {
       "id": "756229d40ba5",
       "title": "LiveTerminal.ai - 12 months FREE-TRIAL 2vCPU + 4GB | NEW YEAR OFFER",
       "url": "https://lowendtalk.com/discussion/225255/liveterminal-ai-12-months-free-trial-2vcpu-4gb-new-year-offer",
@@ -1150,20 +1164,6 @@
       "summary": "Free AI autocomplete for every app on your Mac",
       "title_zh": "Tabbit：适用于 Mac 上每个应用程序的免费 AI 自动完成功能",
       "summary_zh": "适用于 Mac 上每个应用程序的免费 AI 自动完成功能"
-    },
-    {
-      "id": "d369ed0b1b07",
-      "title": "meghlabs/mh-apo-domains：Free subdomains under mh-apo.com by MeghLabs",
-      "url": "https://github.com/meghlabs/mh-apo-domains",
-      "source": "GitHub",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797441592,
-      "fetched_at": 1797448753,
-      "summary": "Free subdomains under mh-apo.com by MeghLabs",
-      "title_zh": "meghlabs/mh-apo-domains：MeghLabs 提供的 mh-apo.com 下的免费子域名",
-      "summary_zh": "MeghLabs 提供的 mh-apo.com 下的免费子域名"
     },
     {
       "id": "54c49d9e7c69",
