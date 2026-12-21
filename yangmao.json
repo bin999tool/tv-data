@@ -1,8 +1,21 @@
 {
-  "version": 294,
-  "updatedAt": "2026-12-21T14:46:30+08:00",
-  "fingerprint": "a11fb8249e2007621cf09c340eedaee51c7fb83e73a9843376836d68e7066a03",
+  "version": 295,
+  "updatedAt": "2026-12-21T16:08:10+08:00",
+  "fingerprint": "a89e3dee98db2ad34bdf4beed422493f147fe4389cdcfcc211bac9087dbfb849",
   "items": [
+    {
+      "id": "a1a7da89c121",
+      "title": "【美国WORKBUDDY——Hey·momo】内测期间仅限邀请！",
+      "url": "https://www.nodeseek.com/post-1145141-1",
+      "source": "NodeSeek",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797840299,
+      "fetched_at": 1797840447,
+      "summary": "Heymomo登录送5000万token，ClaudeOpus5.5模型现在的邀请形式和小豆差不多邀请链接（视同发送了AFF？）https://hey-momo.com/join/ZI7Dj_YyouLJjwDYK01sxspFrcFZVZrQI5mUCHVM4yg",
+      "summary_zh": "Heymomo登录送5000万token，ClaudeOpus5.5模型现在的邀请形式和小豆差不多邀请链接（视同发送了AFF？）"
+    },
     {
       "id": "ccee2cd11d06",
       "title": "OpenCode 免绑卡免登录就能白嫖内置免费模型，只是限客户端里用且部分会留日志，别喂隐私代码...",
@@ -605,19 +618,6 @@
       "summary_zh": "将 xip.nz 添加到 DNS 服务"
     },
     {
-      "id": "766f06fe3eeb",
-      "title": "TransferGo 新人奖励更新：£10 + 12月特别奖励£5，合计15英镑！",
-      "url": "https://www.nodeseek.com/post-1143890-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797781975,
-      "fetched_at": 1797782061,
-      "summary": "🔥TransferGo新人奖励更新：£10+£5，合计15英镑！既能薅汇款奖励，还能顺便开通海外账户，最近又发现了几个非常实用的新功能！邀请码：316888TransferGo不仅支持跨境汇款，还提供英国个人账户、欧元IBAN和免费英国Visa卡。带地址的账户对账单也可以用于Su",
-      "summary_zh": "🔥TransferGo新人奖励更新：£10+£5，合计15英镑！既能薅汇款奖励，还能顺便开通海外账户，最近又发现了几个非常实用的新功能！邀请码：316888TransferGo不仅支持跨境汇款，还提供英国个人账户、欧元IBAN和免费英国Visa卡。带地址的账户对账单也可以用于Su"
-    },
-    {
       "id": "368941516e41",
       "title": "为了一个人去岩馆拍 15 米高墙不求人，我给大疆/影石/智云云台写了个免费攀岩跟拍 App「岩片」",
       "url": "https://www.v2ex.com/t/1266100",
@@ -712,6 +712,20 @@
       "fetched_at": 1797749700,
       "summary": "平时玩桌游/实体卡牌测试自制衍生物（Token）或自定义卡面时，经常要开 PS 调边框、对齐文字、再手工拼 A4 打印排版，比较麻烦。 于是做了一个纯浏览器运行的免费工具 **Magic Card Maker**：https://www.magiccardmaker.com/ 主",
       "summary_zh": "平时玩桌游/实体卡牌测试自制衍生物（Token）或自定义卡面时，经常要开 PS 调边框、对齐文字、再手工拼 A4 打印排版，比较麻烦。 于是做了一个纯浏览器运行的免费工具 **Magic Card Maker**： 主"
+    },
+    {
+      "id": "b40b52bf4c97",
+      "title": "makusi66725/muse-windows-github-actions-skill：Muse skill: run a Windows workload on a free GitHub Actions windows-latest",
+      "url": "https://github.com/makusi66725/muse-windows-github-actions-skill",
+      "source": "GitHub",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797739771,
+      "fetched_at": 1797840447,
+      "summary": "Muse skill: run a Windows workload on a free GitHub Actions windows-latest runner via CLI/API",
+      "title_zh": "makusi66725/muse-windows-github-actions-skill：Muse 技能：通过 CLI/API 在免费的 GitHub Actions windows-latest 运行器上运行 Windows 工作负载",
+      "summary_zh": "Muse 技能：通过 CLI/API 在免费的 GitHub Actions windows-latest 运行器上运行 Windows 工作负载"
     },
     {
       "id": "0c6c022fbd8b",
@@ -1135,20 +1149,6 @@
       "summary": "Free subdomains under mh-apo.com by MeghLabs",
       "title_zh": "meghlabs/mh-apo-domains：MeghLabs 提供的 mh-apo.com 下的免费子域名",
       "summary_zh": "MeghLabs 提供的 mh-apo.com 下的免费子域名"
-    },
-    {
-      "id": "a8abcf017217",
-      "title": "chuongmep/bim-skills：Turned a whole BIM team's know-how into skills for AI agents. Free and open source.",
-      "url": "https://github.com/chuongmep/bim-skills",
-      "source": "GitHub",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797428191,
-      "fetched_at": 1797484465,
-      "summary": "Turned a whole BIM team's know-how into skills for AI agents. Free and open source.",
-      "title_zh": "chuongmep/bim-skills：将整个 BIM 团队的专业知识转化为 AI 代理的技能。免费且开源。",
-      "summary_zh": "将整个 BIM 团队的专业知识转化为 AI 代理的技能。免费且开源。"
     },
     {
       "id": "54c49d9e7c69",
