@@ -1,8 +1,47 @@
 {
-  "version": 327,
-  "updatedAt": "2026-12-22T20:32:00+08:00",
-  "fingerprint": "08d46511449a748fb4910e74e22a521aa60033af98bb3338c91688018d8eccb1",
+  "version": 328,
+  "updatedAt": "2026-12-22T21:41:35+08:00",
+  "fingerprint": "002b37610a1d2cc9dfdc805b4d6df0ff6f91e41adb0dbe1e2e80e6214ca5a158",
   "items": [
+    {
+      "id": "e61920a718fa",
+      "title": "分享下我的 24 小时健身私教，微信搜记运动，功能比训记，练练健身更强，坚持训练可以兑换健身用品",
+      "url": "https://www.v2ex.com/t/1266773",
+      "source": "V2EX",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797946543,
+      "fetched_at": 1797946836,
+      "summary": "首页加群，进群送订阅，反馈也送订阅。免费体验 https://i.imgur.com/JDIwiAD.png https://i.imgur.com/628Z00h.png https://i.imgur.com/SjerGW2.png https://i.imgur.com/0",
+      "summary_zh": "首页加群，进群送订阅，反馈也送订阅。免费体验"
+    },
+    {
+      "id": "437f10a271f3",
+      "title": "还是腾讯大气直接随便用阿里模型",
+      "url": "https://www.nodeseek.com/post-1148496-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797946525,
+      "fetched_at": 1797946836,
+      "summary": "腾讯上新qwen4-max，虽然模型垃圾。没事啊但是我们阿里很大方，直接把qoder免费用户签到都砍完了腾讯直接偷家上新随便用，不像阿里还有隐藏风控排队",
+      "summary_zh": "腾讯上新qwen4-max，虽然模型垃圾。没事啊但是我们阿里很大方，直接把qoder免费用户签到都砍完了腾讯直接偷家上新随便用，不像阿里还有隐藏风控排队"
+    },
+    {
+      "id": "4a85869a3964",
+      "title": "刚注册了亚马逊云默认选了悉尼",
+      "url": "https://www.nodeseek.com/post-1148491-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797946462,
+      "fetched_at": 1797946836,
+      "summary": "一直在找区域的选项，就是没看到。然后注册完跑到了悉尼，没法切换地区，然后我把项目都删了，现在只能找客服恢复。是不是要升级账号才能换地区，换了地区是不是也一样先消耗赠送的100刀，我看赠送的金额只有半年可用。",
+      "summary_zh": "一直在找区域的选项，就是没看到。然后注册完跑到了悉尼，没法切换地区，然后我把项目都删了，现在只能找客服恢复。是不是要升级账号才能换地区，换了地区是不是也一样先消耗赠送的100刀，我看赠送的金额只有半年可用。"
+    },
     {
       "id": "73d3220f9660",
       "title": "关于我白嫖半个月 gpt pro 这件事",
@@ -416,19 +455,6 @@
       "summary_zh": "Anthropic配合ClaudeOpus5.6/Sonnet5.6发布推出的2026年节日限时活动，用量计费减半，附赠一次性免费重置。节日快乐！我们将在1月3日太平洋时间下午4点前，为你提供最高2倍的使用额度❄️如果你使用的是符合条件的Pro、Max、Ultra或Team套餐，"
     },
     {
-      "id": "48f4cd406658",
-      "title": "claude 又发免费贴纸了",
-      "url": "https://www.nodeseek.com/post-1146673-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797891743,
-      "fetched_at": 1797893199,
-      "summary": "刚刚成功领到了，期待收货哈哈哈只能在cli里面用/letter命令获得领取链接，desktop不行",
-      "summary_zh": "刚刚成功领到了，期待收货哈哈哈只能在cli里面用/letter命令获得领取链接，desktop不行"
-    },
-    {
       "id": "334eb0464eef",
       "title": "BoostSSH for Android – SSH and Kubernetes from your phone, 50 free copies for LET",
       "url": "https://lowendtalk.com/discussion/225327/boostssh-for-android-ssh-and-kubernetes-from-your-phone-50-free-copies-for-let",
@@ -455,19 +481,6 @@
       "summary": "docs: simplify Google AI Studio entry per maintainer review",
       "title_zh": "免费服务清单更新：文档：简化每个维护者审查的 Google AI Studio 条目",
       "summary_zh": "文档：简化每个维护者审查的 Google AI Studio 条目"
-    },
-    {
-      "id": "464f228da55b",
-      "title": "小羊毛, 注册送3000积分, 蚂蚁数科大模型 deepseek, glm还有视频模型什么的",
-      "url": "https://www.nodeseek.com/post-1146621-1",
-      "source": "NodeSeek",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797880317,
-      "fetched_at": 1797880862,
-      "summary": "邀请链接含aff:https://maas.antdigital.com/invite/B4DHQZJD注册开个免费套餐有1000,然后走aff送2000.自己拉人,每拉一个送2000,每天上限10个.笑,现在每家都开中转,腾讯云的tokenhub,联通的元景等等.速度还行,中转",
-      "summary_zh": "邀请链接含aff:"
     },
     {
       "id": "c0278dbb1460",
@@ -509,6 +522,20 @@
       "fetched_at": 1797872696,
       "summary": "平时打立直麻将，遇到被碰牌断一发、连续摸切、或者点大炮被飞的时候，经常真想隔着网线给对面一平底锅。于是做了个能真正抄家伙打人和掀桌的 3D 网页日麻，叫《雀拳》（Jong Fu）。 在线试玩（免费、免登录，电脑和手机横屏都能直接打）： https://majo.day/?from",
       "summary_zh": "平时打立直麻将，遇到被碰牌断一发、连续摸切、或者点大炮被飞的时候，经常真想隔着网线给对面一平底锅。于是做了个能真正抄家伙打人和掀桌的 3D 网页日麻，叫《雀拳》（Jong Fu）。 在线试玩（免费、免登录，电脑和手机横屏都能直接打）："
+    },
+    {
+      "id": "8421f42d5c4a",
+      "title": "OpenSourceAds/developer-spotlight：Free open-source gallery & daily leaderboard of GitHub profile READMEs. AI judges ever",
+      "url": "https://github.com/OpenSourceAds/developer-spotlight",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797869621,
+      "fetched_at": 1797946836,
+      "summary": "Free open-source gallery & daily leaderboard of GitHub profile READMEs. AI judges every profile on new categories each day: verdicts, README",
+      "title_zh": "OpenSourceAds/developer-spotlight：免费的开源库和 GitHub 个人资料自述文件的每日排行榜。人工智能每天都会对新类别的每个个人资料进行评判：判决、自述文件",
+      "summary_zh": "免费的开源库和 GitHub 个人资料自述文件的每日排行榜。人工智能每天都会对新类别的每个个人资料进行评判：判决、自述文件"
     },
     {
       "id": "69f89d99539f",
@@ -798,19 +825,6 @@
       "title_zh": "另外三个工具，另外三个日常问题：达里语中的阿富汗尼金额、亚美尼亚语中的德拉姆金额以及提示"
     },
     {
-      "id": "fe5cc10edb82",
-      "title": "自己写了个免费无广告的双端排班/倒班 App：Trustshift，求 V 友体验和评价",
-      "url": "https://www.v2ex.com/t/1266294",
-      "source": "V2EX",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797833550,
-      "fetched_at": 1797835493,
-      "summary": "大家好，我是 Trustshift 的开发者。 之前试了几款排班 App，不是广告多，就是导出 PDF、桌面小组件或者工时统计都要开订阅。干脆自己用原生写了 iOS 和 Android 双端。因为是纯客户端功能，就没必要做订阅和广告了。 官网：https://shift.trus",
-      "summary_zh": "大家好，我是 Trustshift 的开发者。 之前试了几款排班 App，不是广告多，就是导出 PDF、桌面小组件或者工时统计都要开订阅。干脆自己用原生写了 iOS 和 Android 双端。因为是纯客户端功能，就没必要做订阅和广告了。 官网："
-    },
-    {
       "id": "cd0183f2aa57",
       "title": "Heedeo",
       "url": "https://www.producthunt.com/products/heedeo",
@@ -1098,20 +1112,6 @@
       "summary_zh": "根据提示生成未经审查的成人剧照和剪辑；为选定的帧设置动画。"
     },
     {
-      "id": "826d2bf9298b",
-      "title": "nekt0/free-trading-apis：OpenTape — 42 free trading API endpoints from 12 providers. Track forecasts for 20 crypto market",
-      "url": "https://github.com/nekt0/free-trading-apis",
-      "source": "GitHub",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797612856,
-      "fetched_at": 1797631398,
-      "summary": "OpenTape — 42 free trading API endpoints from 12 providers. Track forecasts for 20 crypto markets, backtest six spot strategies with adjusta",
-      "title_zh": "nekt0/free-trading-apis：OpenTape — 用于现货价格、订单簿、资金费率和链上数据的免费交易 API。在浏览器中探索 42 个公共端点或",
-      "summary_zh": "OpenTape — 用于现货价格、订单簿、资金费率和链上数据的免费交易 API。在浏览器中探索 42 个公共端点或"
-    },
-    {
       "id": "6cdc6cae259b",
       "title": "PiCockpit is ending their free tier Jan first",
       "url": "https://picockpit.com/raspberry-pi/picockpit-pricing/",
@@ -1219,20 +1219,6 @@
       "summary": "The free group chat for friends and their agents",
       "title_zh": "Filament：朋友及其代理人的免费群聊",
       "summary_zh": "朋友及其代理人的免费群聊"
-    },
-    {
-      "id": "3b153d50c7bd",
-      "title": "Looking for affiliates for my new PostQuantum VPN service!",
-      "url": "https://lowendtalk.com/discussion/225075/looking-for-affiliates-for-my-new-postquantum-vpn-service",
-      "source": "LowEndTalk",
-      "category": "建站与域名",
-      "price": "",
-      "expiry": "",
-      "ts": 1797339510,
-      "fetched_at": 1797339973,
-      "summary": "Hi LET, I've just launched PostQPN (PostQuantum Private Network) - https://postqpn.com: a free, open-source (MIT) VPN that people host thems",
-      "title_zh": "正在为我的新 PostQuantum VPN 服务寻找附属机构！",
-      "summary_zh": "大家好，让我们来看看，我刚刚推出了 PostQPN（PostQuantum 专用网络）——一个由人们托管的免费开源 (MIT) VPN"
     }
   ],
   "held": [
