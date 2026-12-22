@@ -1,8 +1,36 @@
 {
-  "version": 321,
-  "updatedAt": "2026-12-22T14:18:12+08:00",
-  "fingerprint": "6867dcf4aad562299223402fae0f21f7a41e18392dcbffe3b6d3b6e1c4891cff",
+  "version": 322,
+  "updatedAt": "2026-12-22T16:31:33+08:00",
+  "fingerprint": "d9df3a0dbb2c945a387ad30dfe63e98425dd77f6f5856078186fe74fd72eeff6",
   "items": [
+    {
+      "id": "c5fcac251884",
+      "title": "Claude Opus 5.6 and Sonnet 5.6: Prices, Free Plan, Limits",
+      "url": "https://dev.to/abdullah_almania_be4b69d4/claude-opus-56-and-sonnet-56-prices-free-plan-limits-ib3",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797925190,
+      "fetched_at": 1797928199,
+      "summary": "Originally published on ClueTrove . Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6 on Dec. 21, 2026. Opus 5.6 is a substantial ste",
+      "summary_zh": "最初发表在 ClueTrove 上。 Anthropic 于 2026 年 12 月 21 日发布了 Claude Opus 5.6 和 Claude Sonnet 5.6。Opus 5.6 是一个实质性的版本",
+      "title_zh": "Claude Opus 5.6 和 Sonnet 5.6：价格、免费计划、限制"
+    },
+    {
+      "id": "a0d8ba2c911a",
+      "title": "Free YouTube Transcript Generator With No Sign-Up",
+      "url": "https://dev.to/wang_fei/free-youtube-transcript-generator-with-no-sign-up-m23",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797924838,
+      "fetched_at": 1797928199,
+      "summary": "Getting the words out of a YouTube video is often harder than finding the video. Lectures, conference talks and podcasts are full of useful",
+      "summary_zh": "从 YouTube 视频中提取文字通常比找到视频更难。讲座、会议演讲和播客充满了有用的内容",
+      "title_zh": "免费 YouTube 脚本生成器，无需注册"
+    },
     {
       "id": "e312b939e9ba",
       "title": "Gemini API Free Tier: The Real Limits (and the Data Catch)",
@@ -703,20 +731,6 @@
       "title_zh": "Meta 将每项任务的成本削减至 0.077 美元。代币定价是错误的计分板。"
     },
     {
-      "id": "b68cb8ccd34d",
-      "title": "I Launched DevToolkit: 5 Free Developer Tools and 41 Open-Source Contribution Opportunities",
-      "url": "https://dev.to/zikrullah_faizan_77c55d72/i-launched-devtoolkit-5-free-developer-tools-and-41-open-source-contribution-opportunities-86a",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797829517,
-      "fetched_at": 1797831847,
-      "summary": "As a Computer Science student, I frequently need small developer utilities to format JSON, encode URLs, convert text and generate hashes. Th",
-      "summary_zh": "作为一名计算机科学专业的学生，​​我经常需要小型开发实用程序来格式化 JSON、编码 URL、转换文本和生成哈希值。钍",
-      "title_zh": "我推出了 DevToolkit：5 个免费开发者工具和 41 个开源贡献机会"
-    },
-    {
       "id": "c7ac20c792fb",
       "title": "做个免费短链接，支持批量导入旧链接保留原短码 外贸必备",
       "url": "https://www.v2ex.com/t/1266276",
@@ -794,20 +808,6 @@
       "fetched_at": 1797824886,
       "summary": "要拉镜像，代理兜不住（流量不够用），一个镜像 4、5 个 G",
       "summary_zh": "要拉镜像，代理兜不住（流量不够用），一个镜像 4、5 个 G"
-    },
-    {
-      "id": "aced953a934c",
-      "title": "My free tier didn't mean what I wrote: what \"100 calls a month\" actually counts",
-      "url": "https://dev.to/springofwindslabs/my-free-tier-didnt-mean-what-i-wrote-what-100-calls-a-month-actually-counts-4f8f",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797815412,
-      "fetched_at": 1797818254,
-      "summary": "In an earlier post in this series, I wrote that fetching the task list for my evaluation API does not consume your scoring quota — only scor",
-      "title_zh": "我的免费套餐并不意味着我写的：“每月 100 个电话”实际上算什么",
-      "summary_zh": "在本系列的前一篇文章中，我写道，为我的评估 API 获取任务列表不会消耗您的评分配额 - 仅得分"
     },
     {
       "id": "6bcc954d2da5",
