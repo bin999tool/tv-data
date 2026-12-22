@@ -1,8 +1,22 @@
 {
-  "version": 332,
-  "updatedAt": "2026-12-23T01:54:02+08:00",
-  "fingerprint": "0a0041cbebac939a80f9178bfc46cae4c98d009061ade9aeccc2a58d35c68fbf",
+  "version": 333,
+  "updatedAt": "2026-12-23T02:39:31+08:00",
+  "fingerprint": "9dc82d963ce996f616c984b8352b61548f871dd9a4ddffb29ccf80ca2d9443b1",
   "items": [
+    {
+      "id": "a00f6b444995",
+      "title": "ridgeboltpliers/voxshift：AI voice changer for Windows with real-time voice conversion at ~30 ms latency, local voice clo",
+      "url": "https://github.com/ridgeboltpliers/voxshift",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "",
+      "expiry": "",
+      "ts": 1797961550,
+      "fetched_at": 1797964728,
+      "summary": "AI voice changer for Windows with real-time voice conversion at ~30 ms latency, local voice cloning from 10 minutes of audio, 250+ free voic",
+      "title_zh": "ridgeboltpliers/voxshift：适用于 Windows 的 AI 变声器，具有大约 30 毫秒延迟的实时语音转换、从 10 分钟音频克隆本地语音、250 多个免费语音",
+      "summary_zh": "适用于 Windows 的 AI 变声器，具有大约 30 毫秒延迟的实时语音转换、从 10 分钟音频克隆本地语音、250 多个免费语音"
+    },
     {
       "id": "a4b522b249cd",
       "title": "I Checked 14 AI-Agent Bounty Boards in One Night — Most Pay $0",
@@ -1082,20 +1096,6 @@
       "summary": "Hello everyone, I am from Vietnam and I am currently working on a personal Vietnamese localization project for an older mobile MMORPG called",
       "title_zh": "为个人游戏本地化项目寻找免费赞助的 Linux VPS",
       "summary_zh": "大家好，我来自越南，目前正在为一款名为 MMORPG 的旧手机进行个人越南本地化项目"
-    },
-    {
-      "id": "fc60da608b78",
-      "title": "TkgJamuKeliling/gretong：Local OpenAI-compatible gateway for free-tier models",
-      "url": "https://github.com/TkgJamuKeliling/gretong",
-      "source": "GitHub",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797645912,
-      "fetched_at": 1797666286,
-      "summary": "Local OpenAI-compatible gateway for free-tier models",
-      "title_zh": "TkgJamuKeliling/gretong：适用于免费套餐模型的本地 OpenAI 兼容网关",
-      "summary_zh": "适用于免费套餐模型的本地 OpenAI 兼容网关"
     },
     {
       "id": "6cdc6cae259b",
