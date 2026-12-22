@@ -1,8 +1,34 @@
 {
-  "version": 330,
-  "updatedAt": "2026-12-23T00:19:22+08:00",
-  "fingerprint": "29fa35e7e365b6bca5e7c9050b6add1b6b4422f82df396052b33e7c9d64e89bc",
+  "version": 331,
+  "updatedAt": "2026-12-23T01:10:35+08:00",
+  "fingerprint": "21103ecb1e6c9741d83b3779a3c11d4501670590c218afe786a0273632e71075",
   "items": [
+    {
+      "id": "526d3dde5048",
+      "title": "所谓的大盘鸡在pt站面前弱不禁风",
+      "url": "https://www.nodeseek.com/post-1148938-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797959171,
+      "fetched_at": 1797959379,
+      "summary": "昨天发帖问佬现在都用什么pt站有个佬非常慷慨的赠送了我个pt邀请码我120g的磁盘现在还剩6g瞬间填满了剧",
+      "summary_zh": "昨天发帖问佬现在都用什么pt站有个佬非常慷慨的赠送了我个pt邀请码我120g的磁盘现在还剩6g瞬间填满了剧"
+    },
+    {
+      "id": "b8a663cb8b36",
+      "title": "Hey Momo，免费用 Claude Opus 5.5 🎁",
+      "url": "https://www.nodeseek.com/post-1148928-1",
+      "source": "NodeSeek",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797958577,
+      "fetched_at": 1797959379,
+      "summary": "https://hey-momo.com/waitlist?invite=a67v2wgts3HeyMomo目前是内测阶段，登录就送5000万Token，背后的模型是ClaudeOpus5.5邀请活动与Muse一模一样每邀请1人，双方各得5000万Token每周可获得10.5亿T",
+      "summary_zh": "（图片内容，点原帖查看）"
+    },
     {
       "id": "edef74dcbf1e",
       "title": "谷歌账号解封了，去年买的四个ACCK 29/年HK也过期了",
@@ -375,19 +401,6 @@
       "fetched_at": 1797904576,
       "summary": "rt",
       "summary_zh": "（图片内容，点原帖查看）"
-    },
-    {
-      "id": "52685cdc84f6",
-      "title": "0元team已经拉闸了？",
-      "url": "https://www.nodeseek.com/post-1146752-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797900609,
-      "fetched_at": 1797901015,
-      "summary": "昨天晚上九点半左右付款，现在都没收到兑换码，听说现在兑换码也失效了？",
-      "summary_zh": "昨天晚上九点半左右付款，现在都没收到兑换码，听说现在兑换码也失效了？"
     },
     {
       "id": "5a45e60f8dbc",
