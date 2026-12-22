@@ -1,7 +1,7 @@
 {
-  "version": 329,
-  "updatedAt": "2026-12-22T23:26:08+08:00",
-  "fingerprint": "7de058509256c6fa650064918c26ebda3c2eb1eca5906030fb707bf96cf77199",
+  "version": 330,
+  "updatedAt": "2026-12-23T00:19:22+08:00",
+  "fingerprint": "29fa35e7e365b6bca5e7c9050b6add1b6b4422f82df396052b33e7c9d64e89bc",
   "items": [
     {
       "id": "edef74dcbf1e",
@@ -374,19 +374,6 @@
       "ts": 1797904303,
       "fetched_at": 1797904576,
       "summary": "rt",
-      "summary_zh": "（图片内容，点原帖查看）"
-    },
-    {
-      "id": "3887a506a17b",
-      "title": "(抽奖)牛马云 西雅图 2c2g20g 2026/12/22 上午 9:30开奖",
-      "url": "https://www.nodeseek.com/post-1146753-1",
-      "source": "NodeSeek",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "2026-12-22",
-      "ts": 1797900647,
-      "fetched_at": 1797901015,
-      "summary": "https://www.nodeseek.com/post-1146750-1nqns邮箱转移，这款是0.99$月付开奖链接有免费鸡腿的大哥大姐给小弟投喂一口吧，谢谢",
       "summary_zh": "（图片内容，点原帖查看）"
     },
     {
@@ -1098,20 +1085,6 @@
       "summary_zh": "适用于免费套餐模型的本地 OpenAI 兼容网关"
     },
     {
-      "id": "a89931b7d154",
-      "title": "Shaan-Chinnappa/free-nsfw-ai-generators-unlimited-uncensored-video-image-tools：Generate uncensored adult stills and clip",
-      "url": "https://github.com/Shaan-Chinnappa/free-nsfw-ai-generators-unlimited-uncensored-video-image-tools",
-      "source": "GitHub",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797619627,
-      "fetched_at": 1797635444,
-      "summary": "Generate uncensored adult stills and clips from prompts; animate a selected frame.",
-      "title_zh": "Shaan-Chinnappa/free-nsfw-ai-generators-unlimited-uncensored-video-image-tools：生成未经审查的成人剧照和剪辑",
-      "summary_zh": "根据提示生成未经审查的成人剧照和剪辑；为选定的帧设置动画。"
-    },
-    {
       "id": "6cdc6cae259b",
       "title": "PiCockpit is ending their free tier Jan first",
       "url": "https://picockpit.com/raspberry-pi/picockpit-pricing/",
@@ -1191,6 +1164,20 @@
       "summary": "Perk Radar — An open-source AI benefits tracker for free AI models, API credits, student offers, subscription discounts and expiration alert",
       "title_zh": "k48561276-a11y/Perk-Radar：Perk Radar — 开源 AI 福利跟踪器，提供免费 AI 模型、API 积分、学生优惠、订阅折扣和过期警报",
       "summary_zh": "Perk Radar — 开源 AI 福利跟踪器，提供免费 AI 模型、API 积分、学生优惠、订阅折扣和过期警报"
+    },
+    {
+      "id": "6877ecb06fea",
+      "title": "stanwaw052010-coder/facechanger：Real-time webcam face swap for Windows. Free, local, open source",
+      "url": "https://github.com/stanwaw052010-coder/facechanger",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797546440,
+      "fetched_at": 1797956312,
+      "summary": "Real-time webcam face swap for Windows. Free, local, open source",
+      "title_zh": "stanwaw052010-coder/facechanger：适用于 Windows 的实时网络摄像头面部交换。免费、本地、开源",
+      "summary_zh": "适用于 Windows 的实时网络摄像头面部交换。免费、本地、开源"
     },
     {
       "id": "19cabb02484b",
