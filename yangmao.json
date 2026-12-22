@@ -1,8 +1,34 @@
 {
-  "version": 328,
-  "updatedAt": "2026-12-22T21:41:35+08:00",
-  "fingerprint": "002b37610a1d2cc9dfdc805b4d6df0ff6f91e41adb0dbe1e2e80e6214ca5a158",
+  "version": 329,
+  "updatedAt": "2026-12-22T23:26:08+08:00",
+  "fingerprint": "7de058509256c6fa650064918c26ebda3c2eb1eca5906030fb707bf96cf77199",
   "items": [
+    {
+      "id": "edef74dcbf1e",
+      "title": "谷歌账号解封了，去年买的四个ACCK 29/年HK也过期了",
+      "url": "https://www.nodeseek.com/post-1148740-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797952837,
+      "fetched_at": 1797953128,
+      "summary": "去年抢了四台29/年的HK,一次没用过，上个月准备登上去看看结果发现要求更新密码需要邮箱验证码，谷歌账号又登不上，就开始申诉邮箱账号。昨天第二次申诉解开了，刚刚登上发现前几天四个小鸡全到期了虽然感觉有点亏，但想想也无所谓了，这一年我都用的免费代理过来的，有鸡也没搭",
+      "summary_zh": "去年抢了四台29/年的HK,一次没用过，上个月准备登上去看看结果发现要求更新密码需要邮箱验证码，谷歌账号又登不上，就开始申诉邮箱账号。昨天第二次申诉解开了，刚刚登上发现前几天四个小鸡全到期了虽然感觉有点亏，但想想也无所谓了，这一年我都用的免费代理过来的，有鸡也没搭"
+    },
+    {
+      "id": "60e7f13381d7",
+      "title": "白嫖大半年KFC T1",
+      "url": "https://www.nodeseek.com/post-1148739-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797952834,
+      "fetched_at": 1797953128,
+      "summary": "运气爆棚",
+      "summary_zh": "运气爆棚"
+    },
     {
       "id": "e61920a718fa",
       "title": "分享下我的 24 小时健身私教，微信搜记运动，功能比训记，练练健身更强，坚持训练可以兑换健身用品",
@@ -375,32 +401,6 @@
       "fetched_at": 1797901015,
       "summary": "昨天晚上九点半左右付款，现在都没收到兑换码，听说现在兑换码也失效了？",
       "summary_zh": "昨天晚上九点半左右付款，现在都没收到兑换码，听说现在兑换码也失效了？"
-    },
-    {
-      "id": "c769f5fade17",
-      "title": "Kiro又送积分了",
-      "url": "https://www.nodeseek.com/post-1146748-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797900409,
-      "fetched_at": 1797901015,
-      "summary": "Kiro这个月赠送2W积分了,实现Opus自由",
-      "summary_zh": "Kiro这个月赠送2W积分了,实现Opus自由"
-    },
-    {
-      "id": "d55c55877513",
-      "title": "epic15连免费送,第六款:我在地府打麻将,想学麻将的可以试试",
-      "url": "https://www.nodeseek.com/post-1146743-1",
-      "source": "NodeSeek",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797900117,
-      "fetched_at": 1797901015,
-      "summary": "《我在地府打麻将》(DemonicMahjong)领取地址：https://store.epicgames.com/p/demonic-mahjong-b2778d",
-      "summary_zh": "《我在地府打麻将》(DemonicMahjong)领取地址："
     },
     {
       "id": "5a45e60f8dbc",
