@@ -1,8 +1,22 @@
 {
-  "version": 320,
-  "updatedAt": "2026-12-22T13:24:09+08:00",
-  "fingerprint": "c3b9029bfdfac6d676ade44c4eb2f15bdd661268c588b6f4e220a3cfd6b26639",
+  "version": 321,
+  "updatedAt": "2026-12-22T14:18:12+08:00",
+  "fingerprint": "6867dcf4aad562299223402fae0f21f7a41e18392dcbffe3b6d3b6e1c4891cff",
   "items": [
+    {
+      "id": "e312b939e9ba",
+      "title": "Gemini API Free Tier: The Real Limits (and the Data Catch)",
+      "url": "https://dev.to/yangkai/gemini-api-free-tier-the-real-limits-and-the-data-catch-ji1",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797918127,
+      "fetched_at": 1797920140,
+      "summary": "Originally published at meetblogging.tech TL;DR Google's Gemini API has a free tier, and you can use it without a credit card: you generate",
+      "summary_zh": "最初发布于 meetblogging.tech TL;DR Google 的 Gemini API 有一个免费层，您无需信用卡即可使用它：您生成",
+      "title_zh": "Gemini API 免费套餐：真正的限制（和数据捕获）"
+    },
     {
       "id": "b3b300c534be",
       "title": "claude已经人人喊打了",
@@ -794,20 +808,6 @@
       "summary": "In an earlier post in this series, I wrote that fetching the task list for my evaluation API does not consume your scoring quota — only scor",
       "title_zh": "我的免费套餐并不意味着我写的：“每月 100 个电话”实际上算什么",
       "summary_zh": "在本系列的前一篇文章中，我写道，为我的评估 API 获取任务列表不会消耗您的评分配额 - 仅得分"
-    },
-    {
-      "id": "fda498fd486f",
-      "title": "Model Reciprocity License (MRL): MIT-style permissions with reciprocity for AI models",
-      "url": "https://dev.to/kalileo/model-reciprocity-license-mrl-mit-style-permissions-with-reciprocity-for-ai-models-4h50",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797811421,
-      "fetched_at": 1797812986,
-      "summary": "Free software helped make modern AI possible. Communities have shared code, documentation, and knowledge for years. Model developers use tha",
-      "summary_zh": "自由软件使现代人工智能成为可能。社区多年来一直共享代码、文档和知识。模型开发人员使用",
-      "title_zh": "模型互惠许可 (MRL)：具有 AI 模型互惠的 MIT 风格权限"
     },
     {
       "id": "6bcc954d2da5",
