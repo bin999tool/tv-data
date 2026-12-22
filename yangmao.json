@@ -1,8 +1,35 @@
 {
-  "version": 336,
-  "updatedAt": "2026-12-23T05:12:19+08:00",
-  "fingerprint": "6ab0718562a62bf28772f5dcf1def1205d17c4e165bbf6e56b459a4152437115",
+  "version": 337,
+  "updatedAt": "2026-12-23T05:56:28+08:00",
+  "fingerprint": "35ad32c32089a464ea0e8080255d07f9455c6ecea413f3485b93708d5650d85e",
   "items": [
+    {
+      "id": "46519cf1c25b",
+      "title": "Best Telegram Channels & Groups in 2026 (60 Curated Categories: Crypto, AI, Movies, Jobs) + Free Fake-Sub Checker",
+      "url": "https://dev.to/diansou/best-telegram-channels-groups-in-2026-60-curated-categories-crypto-ai-movies-jobs-free-52ce",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797975053,
+      "fetched_at": 1797976511,
+      "summary": "Finding good Telegram channels and groups in 2026 is harder than it looks. Search inside Telegram is limited, random invite links get shared",
+      "summary_zh": "2026 年寻找好的 Telegram 频道和群组比看起来更难。 Telegram 内部搜索有限，随机邀请链接被共享",
+      "title_zh": "2026 年最佳 Telegram 频道和群组（60 个精选类别：加密货币、人工智能、电影、工作）+ 免费 Fake-Sub Checker"
+    },
+    {
+      "id": "9ca538b41e76",
+      "title": "【投票】 HubSpot 0元12个月 gpt team 退款情况",
+      "url": "https://www.nodeseek.com/post-1149105-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797974005,
+      "fetched_at": 1797976511,
+      "summary": "HubSpot已承认活动过期、是他们的失误、全额退款、不再发码、相关工单全部关闭。不确定后续OpenAI官方会不会收回这一批已激活的Team（目前0元48个月的Team还未收回）nsapp://vote?id=3783",
+      "summary_zh": "HubSpot已承认活动过期、是他们的失误、全额退款、不再发码、相关工单全部关闭。不确定后续OpenAI官方会不会收回这一批已激活的Team（目前0元48个月的Team还未收回）nsapp://vote?id=3783"
+    },
     {
       "id": "a45b7c17520e",
       "title": "Check an Instagram Reel on your own computer before you upload it",
@@ -57,20 +84,6 @@
       "summary": "A supplier sends a shop its new price list. It's a 7-page PDF, and the shop needs it in Excel. So somebody types in 210 products by hand. Yo",
       "summary_zh": "供应商向商店发送新的价目表。这是一个 7 页的 PDF，商店需要 Excel 格式。因此有人手动输入 210 个产品。哟",
       "title_zh": "将杂乱的 PDF 转换为干净的电子表格即可获得报酬（使用 2 个免费工具）"
-    },
-    {
-      "id": "a00f6b444995",
-      "title": "ridgeboltpliers/voxshift：AI voice changer for Windows with real-time voice conversion at ~30 ms latency, local voice clo",
-      "url": "https://github.com/ridgeboltpliers/voxshift",
-      "source": "GitHub",
-      "category": "AI额度与工具",
-      "price": "",
-      "expiry": "",
-      "ts": 1797961550,
-      "fetched_at": 1797964728,
-      "summary": "AI voice changer for Windows with real-time voice conversion at ~30 ms latency, local voice cloning from 10 minutes of audio, 250+ free voic",
-      "title_zh": "ridgeboltpliers/voxshift：适用于 Windows 的 AI 变声器，具有大约 30 毫秒延迟的实时语音转换、从 10 分钟音频克隆本地语音、250 多个免费语音",
-      "summary_zh": "适用于 Windows 的 AI 变声器，具有大约 30 毫秒延迟的实时语音转换、从 10 分钟音频克隆本地语音、250 多个免费语音"
     },
     {
       "id": "a4b522b249cd",
@@ -473,19 +486,6 @@
       "summary_zh": "昨天看都在说甲骨文一时心血来潮收了个甲骨文免费号，区域东京，热情劲过去了感觉好麻烦，还得抢机器……原价出，有人收不？带着原邮，但是原邮登录需要手机号码验证了%&$@……可以小刀。"
     },
     {
-      "id": "be6882e9038e",
-      "title": "0元team是长期的吗？没赶上啊，懊恼",
-      "url": "https://www.nodeseek.com/post-1146878-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797904303,
-      "fetched_at": 1797904576,
-      "summary": "rt",
-      "summary_zh": "（图片内容，点原帖查看）"
-    },
-    {
       "id": "5a45e60f8dbc",
       "title": "2026 中文电报群与频道实时搜索指南：320 万+ 索引、免费防骗验真与群主拉群领 VIP（DianSou）",
       "url": "https://dev.to/diansou/2026-zhong-wen-dian-bao-qun-yu-pin-dao-shi-shi-sou-suo-zhi-nan-320-mo-suo-yin-mian-fei-fang-pian-yan-zhen-yu-qun-zhu-la-qun-ling-vipdiansou-aoa",
@@ -633,20 +633,6 @@
       "summary": "TL;DR: Five free tools take you from idea to finished print: UltiMaker Cura, PrusaSlicer, OrcaSlicer, Bambu Studio and Tinkercad. All five a",
       "summary_zh": "TL;DR：五种免费工具可带您从创意到完成打印：UltiMaker Cura、PrusaSlicer、OrcaSlicer、Bambu Studio 和 Tinkercad。五个都一个",
       "title_zh": "5 个最佳免费 3D 打印资源，可节省时间、耗材和金钱"
-    },
-    {
-      "id": "6b2c348cb19a",
-      "title": "부업 시작 전 3일 점검 — 세금·시간·지속가능성",
-      "url": "https://dev.to/moneyarchivelab/bueob-sijag-jeon-3il-jeomgeom-segeumsiganjisogganeungseong-2882",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797866460,
-      "fetched_at": 1797866742,
-      "summary": "▸ Buy / read more 👉 Read the full guide 🧾 Free guides and tools ▶ 이어서 볼 곳 · 👉 자세히 보기 — 전체 내용 ( https://wewinjps.github.io/nighthawk-command/",
-      "summary_zh": "▸ 购买/阅读更多 👉 阅读完整指南 🧾 免费指南和工具 ▶ 从哪里继续 · 👉 阅读更多 — 完整内容 (",
-      "title_zh": "在开始副业之前检查 3 天——税收、时间、可持续性"
     },
     {
       "id": "0c5ca97d8b81",
@@ -1109,6 +1095,20 @@
       "summary": "Hello everyone, I am from Vietnam and I am currently working on a personal Vietnamese localization project for an older mobile MMORPG called",
       "title_zh": "为个人游戏本地化项目寻找免费赞助的 Linux VPS",
       "summary_zh": "大家好，我来自越南，目前正在为一款名为 MMORPG 的旧手机进行个人越南本地化项目"
+    },
+    {
+      "id": "fc60da608b78",
+      "title": "TkgJamuKeliling/gretong：Local OpenAI-compatible gateway for free-tier models",
+      "url": "https://github.com/TkgJamuKeliling/gretong",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797645912,
+      "fetched_at": 1797976511,
+      "summary": "Local OpenAI-compatible gateway for free-tier models",
+      "title_zh": "TkgJamuKeliling/gretong：适用于免费套餐模型的本地 OpenAI 兼容网关",
+      "summary_zh": "适用于免费套餐模型的本地 OpenAI 兼容网关"
     },
     {
       "id": "6cdc6cae259b",
