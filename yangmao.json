@@ -1,8 +1,33 @@
 {
-  "version": 317,
-  "updatedAt": "2026-12-22T10:47:33+08:00",
-  "fingerprint": "569f4b3b6fbaddf77c6557348605251749084ba8ea4ed196b331012bda8df1f2",
+  "version": 318,
+  "updatedAt": "2026-12-22T11:34:32+08:00",
+  "fingerprint": "35947c94c0c9ff52359a101aea1c5206422c65d37079b287a6dd1c17f157d832",
   "items": [
+    {
+      "id": "5e01a33cfe8b",
+      "title": "Claude 节日活动完整整理：用量 ×2 + 一次免费重置（北京时间 12/25 15:59 前用掉），附各套餐对照",
+      "url": "https://www.nodeseek.com/post-1147138-1",
+      "source": "NodeSeek",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797910266,
+      "fetched_at": 1797910429,
+      "summary": "潜水了挺久，第一次在NodeSeek发分享帖，各位佬友多多指教🙏我是萌社区的EliHe，平时在社区里折腾网盘、域名这些小项目，自己也是Claude重度用户。看到站里已经有好几个帖子在聊Claude送双倍和重置卡，但都比较零散，我对着官方说明整理了一份完整版，方便大家对号入座：📌一",
+      "summary_zh": "潜水了挺久，第一次在NodeSeek发分享帖，各位佬友多多指教🙏我是萌社区的EliHe，平时在社区里折腾网盘、域名这些小项目，自己也是Claude重度用户。看到站里已经有好几个帖子在聊Claude送双倍和重置卡，但都比较零散，我对着官方说明整理了一份完整版，方便大家对号入座：📌一"
+    },
+    {
+      "id": "86ded50958eb",
+      "title": "115免费会员是不是用不了云下载？",
+      "url": "https://www.nodeseek.com/post-1147130-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797909992,
+      "fetched_at": 1797910429,
+      "summary": ""
+    },
     {
       "id": "b9b865c047be",
       "title": "180收个成品0刀team，昨晚的狂欢没赶上",
@@ -227,19 +252,6 @@
       "summary_zh": "Anthropic发布ClaudeOpus5.6和ClaudeSonnet5.6，主打更强的编码、分析与视觉空间能力，定价与前代持平，Sonnet5.6成为claude.ai免费计划新默认模型。官方公告给出两代新模型的基准对比、定价与安全防护细节，读者可据此评估升级或换用哪款模型"
     },
     {
-      "id": "2b63bf268587",
-      "title": "以前找个人写Wordpress主题得花几百几千块。现在喊Muse之类的普通AI都能免费帮忙快速设计主题了。",
-      "url": "https://www.nodeseek.com/post-1146622-1",
-      "source": "NodeSeek",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797880623,
-      "fetched_at": 1797880862,
-      "summary": "指哪打哪。想怎么弄就怎么弄。都不用看脸色和额外花钱了。感叹科技真是进步神速。",
-      "summary_zh": "指哪打哪。想怎么弄就怎么弄。都不用看脸色和额外花钱了。感叹科技真是进步神速。"
-    },
-    {
       "id": "464f228da55b",
       "title": "小羊毛, 注册送3000积分, 蚂蚁数科大模型 deepseek, glm还有视频模型什么的",
       "url": "https://www.nodeseek.com/post-1146621-1",
@@ -251,19 +263,6 @@
       "fetched_at": 1797880862,
       "summary": "邀请链接含aff:https://maas.antdigital.com/invite/B4DHQZJD注册开个免费套餐有1000,然后走aff送2000.自己拉人,每拉一个送2000,每天上限10个.笑,现在每家都开中转,腾讯云的tokenhub,联通的元景等等.速度还行,中转",
       "summary_zh": "邀请链接含aff:"
-    },
-    {
-      "id": "322ef6587243",
-      "title": "gpt team（hubspot）终于成了",
-      "url": "https://www.nodeseek.com/post-1146584-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797876595,
-      "fetched_at": 1797877304,
-      "summary": "roogoo乐享ⅠⅠ卡，美国账单，dmit美国ip，电脑chrome，绑定谷歌pay支付，换了几个环境，多个IP只要是0刀都不行，换一个老号给卡充25U，开双席位25刀支付过了，然后在减1席位。用Infini卡0刀和25刀都不行，成本优惠码110，25刀（168），开了2个U卡花",
-      "summary_zh": "roogoo乐享ⅠⅠ卡，美国账单，dmit美国ip，电脑chrome，绑定谷歌pay支付，换了几个环境，多个IP只要是0刀都不行，换一个老号给卡充25U，开双席位25刀支付过了，然后在减1席位。用Infini卡0刀和25刀都不行，成本优惠码110，25刀（168），开了2个U卡花"
     },
     {
       "id": "c0278dbb1460",
