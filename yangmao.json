@@ -1,8 +1,34 @@
 {
-  "version": 326,
-  "updatedAt": "2026-12-22T19:48:54+08:00",
-  "fingerprint": "7c986c406aaf791c9b193597dc4eafd3f5cd3266253e2879d212830cb93ebbb3",
+  "version": 327,
+  "updatedAt": "2026-12-22T20:32:00+08:00",
+  "fingerprint": "08d46511449a748fb4910e74e22a521aa60033af98bb3338c91688018d8eccb1",
   "items": [
+    {
+      "id": "73d3220f9660",
+      "title": "关于我白嫖半个月 gpt pro 这件事",
+      "url": "https://www.v2ex.com/t/1266755",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797942314,
+      "fetched_at": 1797942626,
+      "summary": "告诉大家一个冷知识 GPT 如果在网页端订阅的话，是有宽限期的 你开着自动续费，但卡里不留钱，或者把卡冻结后，它会一直尝试扣费。 在这期间，你还是能正常使用订阅功能的 一般来说，宽限期在 15~25 天之间 理论上讲，你从 12.1 开始订阅 Pro，1.1 到期 但实际上，权益",
+      "summary_zh": "告诉大家一个冷知识 GPT 如果在网页端订阅的话，是有宽限期的 你开着自动续费，但卡里不留钱，或者把卡冻结后，它会一直尝试扣费。 在这期间，你还是能正常使用订阅功能的 一般来说，宽限期在 15~25 天之间 理论上讲，你从 12.1 开始订阅 Pro，1.1 到期 但实际上，权益"
+    },
+    {
+      "id": "09adac34fa2d",
+      "title": "[推广] Claude Code 独享账号 + 独立 VPS，免费协助申诉，可选 30 天或永久质保",
+      "url": "https://www.v2ex.com/t/1266752",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797941707,
+      "fetched_at": 1797942626,
+      "summary": "大家好，我是 XClaude 的开发者。最近根据用户反馈，我们推出了三种账号保障方案。 ## 一、三种保障方案 - **免费申诉**：订阅期间免费协助申诉，结果由官方决定，不含退款或换号。 - **30 天普通质保**：交付后 30 天内封号，官方退款到账后，扣除已使用的账号及",
+      "summary_zh": "大家好，我是 XClaude 的开发者。最近根据用户反馈，我们推出了三种账号保障方案。 ## 一、三种保障方案 - **免费申诉**：订阅期间免费协助申诉，结果由官方决定，不含退款或换号。 - **30 天普通质保**：交付后 30 天内封号，官方退款到账后，扣除已使用的账号及"
+    },
     {
       "id": "53c3e0edc882",
       "title": "Best Free AI Coding Tools (Dec 2026): Skip Cody, Watch Cline",
@@ -785,19 +811,6 @@
       "summary_zh": "大家好，我是 Trustshift 的开发者。 之前试了几款排班 App，不是广告多，就是导出 PDF、桌面小组件或者工时统计都要开订阅。干脆自己用原生写了 iOS 和 Android 双端。因为是纯客户端功能，就没必要做订阅和广告了。 官网："
     },
     {
-      "id": "c7ac20c792fb",
-      "title": "做个免费短链接，支持批量导入旧链接保留原短码 外贸必备",
-      "url": "https://www.v2ex.com/t/1266276",
-      "source": "V2EX",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797829239,
-      "fetched_at": 1797831847,
-      "summary": "换工具链接全失效、 统计看不到转化。 cusob 免费、 批量导入、 点击转化统计、 无需注册可先试。 https://cusob.com/",
-      "summary_zh": "换工具链接全失效、 统计看不到转化。 cusob 免费、 批量导入、 点击转化统计、 无需注册可先试。"
-    },
-    {
       "id": "cd0183f2aa57",
       "title": "Heedeo",
       "url": "https://www.producthunt.com/products/heedeo",
@@ -810,19 +823,6 @@
       "summary": "Stop free trial abuse without asking users for a card",
       "title_zh": "Heedeo：停止免费试用而不向用户索要卡的滥用",
       "summary_zh": "停止免费试用而不向用户索要卡的滥用"
-    },
-    {
-      "id": "d567f314c2d6",
-      "title": "[抽 10 个终身授权] 自己做了一款本地优先的知识管理软件 Hikabase，支持无限白板、PDF 阅读、RSS 和 AI",
-      "url": "https://www.v2ex.com/t/1266258",
-      "source": "V2EX",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797824062,
-      "fetched_at": 1797824886,
-      "summary": "大家好，最近做了一款自己也在重度使用的知识管理软件，叫 Hikabase，刚刚发布了 v1.0.0，来 V 站分享一下，顺便送 100 个永久激活码。 官网：https://hikabase.hika.fyi 下载：https://github.com/atlas-comstoc",
-      "summary_zh": "大家好，最近做了一款自己也在重度使用的知识管理软件，叫 Hikabase，刚刚发布了 v1.0.0，来 V 站分享一下，顺便送 100 个永久激活码。 官网： 下载："
     },
     {
       "id": "f778ccd2f294",
@@ -1233,20 +1233,6 @@
       "summary": "Hi LET, I've just launched PostQPN (PostQuantum Private Network) - https://postqpn.com: a free, open-source (MIT) VPN that people host thems",
       "title_zh": "正在为我的新 PostQuantum VPN 服务寻找附属机构！",
       "summary_zh": "大家好，让我们来看看，我刚刚推出了 PostQPN（PostQuantum 专用网络）——一个由人们托管的免费开源 (MIT) VPN"
-    },
-    {
-      "id": "00aae4024219",
-      "title": "[Release] CoreHostCP – Free open-source Linux control panel with 1-click update rollbacks & built-in",
-      "url": "https://lowendtalk.com/discussion/225072/release-corehostcp-free-open-source-linux-control-panel-with-1-click-update-rollbacks-built-in",
-      "source": "LowEndTalk",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797337731,
-      "fetched_at": 1797339973,
-      "summary": "Hi everyone, After a lot of building and testing on 12 different Linux systems, I want to share CoreHostCP — a free, open-source (GPL-3.0) h",
-      "title_zh": "[发布] CoreHostCP – 免费开源 Linux 控制面板，具有一键更新回滚和内置功能",
-      "summary_zh": "大家好，在 12 个不同的 Linux 系统上进行了大量的构建和测试之后，我想分享 CoreHostCP——一个免费的开源 (GPL-3.0) h"
     }
   ],
   "held": [
