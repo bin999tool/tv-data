@@ -1,8 +1,35 @@
 {
-  "version": 322,
-  "updatedAt": "2026-12-22T16:31:33+08:00",
-  "fingerprint": "d9df3a0dbb2c945a387ad30dfe63e98425dd77f6f5856078186fe74fd72eeff6",
+  "version": 323,
+  "updatedAt": "2026-12-22T17:21:47+08:00",
+  "fingerprint": "21f5b9526f884e297134fc84130ffeafa8593fdf3f3cca07b5478ad09639766b",
   "items": [
+    {
+      "id": "2b227faecb4e",
+      "title": "Cómo usar Claude Opus 5.6 y Sonnet 5.6 gratis para agentes de programación (y alternativas seguras)",
+      "url": "https://dev.to/roobia/como-usar-claude-opus-56-y-sonnet-56-gratis-para-agentes-de-programacion-y-alternativas-seguras-2ofa",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797930717,
+      "fetched_at": 1797931259,
+      "summary": "Respuesta rápida: Puedes usar Claude Sonnet 5.6 a $0 en el plan gratuito de claude.ai , y puedes ejecutar tanto Claude Opus 5.6 ( claude-opu",
+      "summary_zh": "快速回答：您可以在 claude.ai 的免费计划中以 0 美元的价格使用 Claude Sonnet 5.6，并且您可以运行 Claude Opus 5.6 ( claude-opu",
+      "title_zh": "如何免费使用 Claude Opus 5.6 和 Sonnet 5.6 作为调度代理（以及安全的替代方案）"
+    },
+    {
+      "id": "a01ea8750a0d",
+      "title": "Muqun 现在也有个免费的桌面版 app 了",
+      "url": "https://www.v2ex.com/t/1266691",
+      "source": "V2EX",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797928241,
+      "fetched_at": 1797931259,
+      "summary": "我平时会同时开几个编程 agent，Claude Code、Codex、OpenCode 都有，还分散在不同的电脑上。终端标签一多，就分不清哪个跑完了，哪个停在那里等我批准。 所以做了 Muqun（牧群）。之前只有手机 App，上一篇 https://v2ex.com/t/124",
+      "summary_zh": "我平时会同时开几个编程 agent，Claude Code、Codex、OpenCode 都有，还分散在不同的电脑上。终端标签一多，就分不清哪个跑完了，哪个停在那里等我批准。 所以做了 Muqun（牧群）。之前只有手机 App，上一篇"
+    },
     {
       "id": "c5fcac251884",
       "title": "Claude Opus 5.6 and Sonnet 5.6: Prices, Free Plan, Limits",
@@ -717,20 +744,6 @@
       "title_zh": "该基准称有 17 张纸币缺失。发动机显示14。"
     },
     {
-      "id": "d835f53cd638",
-      "title": "Meta Cut Cost per Task to $0.077. Token Pricing Is the Wrong Scoreboard.",
-      "url": "https://dev.to/bx166/meta-cut-cost-per-task-to-0077-token-pricing-is-the-wrong-scoreboard-2fm9",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797829923,
-      "fetched_at": 1797831847,
-      "summary": "On December 15, Meta's Muse Ember 1.1 stopped being free on the Meta Model API. Its list price is $0.07 per million input tokens and $0.35 p",
-      "summary_zh": "12 月 15 日，Meta 的 Muse Ember 1.1 在 Meta Model API 上停止免费。其标价为每百万输入代币 0.07 美元，每百万个输入代币 0.35 美元",
-      "title_zh": "Meta 将每项任务的成本削减至 0.077 美元。代币定价是错误的计分板。"
-    },
-    {
       "id": "c7ac20c792fb",
       "title": "做个免费短链接，支持批量导入旧链接保留原短码 外贸必备",
       "url": "https://www.v2ex.com/t/1266276",
@@ -795,19 +808,6 @@
       "fetched_at": 1797824886,
       "summary": "平时在 Mac 上重度双修 Codex 和 Antigravity 写代码，一直有个很烦的痛点：任务跑到一半要下班、吃饭或者开会，人一离开工位就彻底失联；更尴尬的是，经常跑到一半卡在 macOS 权限弹窗或者浏览器扫码登录页，官方自带远程或者纯命令行根本救不了。 自己实在受不了，",
       "summary_zh": "平时在 Mac 上重度双修 Codex 和 Antigravity 写代码，一直有个很烦的痛点：任务跑到一半要下班、吃饭或者开会，人一离开工位就彻底失联；更尴尬的是，经常跑到一半卡在 macOS 权限弹窗或者浏览器扫码登录页，官方自带远程或者纯命令行根本救不了。 自己实在受不了，"
-    },
-    {
-      "id": "619dd4ceed71",
-      "title": "有免费可用的 docker 镜像加速吗？",
-      "url": "https://www.v2ex.com/t/1266234",
-      "source": "V2EX",
-      "category": "服务器与容器",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797822759,
-      "fetched_at": 1797824886,
-      "summary": "要拉镜像，代理兜不住（流量不够用），一个镜像 4、5 个 G",
-      "summary_zh": "要拉镜像，代理兜不住（流量不够用），一个镜像 4、5 个 G"
     },
     {
       "id": "6bcc954d2da5",
