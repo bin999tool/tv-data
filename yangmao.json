@@ -1,8 +1,21 @@
 {
-  "version": 324,
-  "updatedAt": "2026-12-22T18:18:05+08:00",
-  "fingerprint": "9fa36d2d174864c0bdd630c76fc8ddecfd0662f249e3cbbd801cf8b83ad49579",
+  "version": 325,
+  "updatedAt": "2026-12-22T19:05:59+08:00",
+  "fingerprint": "12e87c7c4579353fba4e3ef9bc217f189b9c060ade189ba7dee5b979be9fd8e8",
   "items": [
+    {
+      "id": "93ead2517cc8",
+      "title": "做了 3 个免注册的免费音频小工具：AI 去鼓、AI 去人声、音频自动生成鼓谱（可导 PDF/MIDI）",
+      "url": "https://www.v2ex.com/t/1266732",
+      "source": "V2EX",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797934641,
+      "fetched_at": 1797937392,
+      "summary": "最近把我自己做的手指鼓 App（FingerDrum）背后的音频分离和扒谱能力单独拆了出来，做成了 3 个网页免费工具，打开浏览器就能用： https://playfingerdrum.com/zh/tools/ 主要解决平时练鼓、扒谱或做伴奏时最常见的三个需求： 1. **AI",
+      "summary_zh": "最近把我自己做的手指鼓 App（FingerDrum）背后的音频分离和扒谱能力单独拆了出来，做成了 3 个网页免费工具，打开浏览器就能用： 主要解决平时练鼓、扒谱或做伴奏时最常见的三个需求： 1. **AI"
+    },
     {
       "id": "a901ef0e99b3",
       "title": "【快领】grok免费一个月",
@@ -27,8 +40,8 @@
       "ts": 1797931597,
       "fetched_at": 1797934613,
       "summary": "enough with the form hosts Signed-off-by: R.I.Pienaar <rip@devco.net>",
-      "summary_zh": "主机表单就足够了 签署人：R.I.Pienaar",
-      "title_zh": "免费服务清单更新：主机表单就足够了 签署人：R.I.Pienaar"
+      "title_zh": "免费服务清单更新：主机表单就足够了 签署人：R.I.Pienaar",
+      "summary_zh": "主机表单就足够了 签署人：R.I.Pienaar"
     },
     {
       "id": "2b227faecb4e",
@@ -823,19 +836,6 @@
       "fetched_at": 1797824886,
       "summary": "经过反复思考，还是决定开源自己的大模型项目 零推理成本，零幻觉，完全免费，不限次数 单方面宣布，人类通往 AGI 的路，多了一条 https://deepsleep.gagalang.cn",
       "summary_zh": "经过反复思考，还是决定开源自己的大模型项目 零推理成本，零幻觉，完全免费，不限次数 单方面宣布，人类通往 AGI 的路，多了一条"
-    },
-    {
-      "id": "533510696d14",
-      "title": "做了一个免费工具 AIRove：手机端到端加密直连本地 Mac，继续操控 Codex 和 Antigravity",
-      "url": "https://www.v2ex.com/t/1266237",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797822866,
-      "fetched_at": 1797824886,
-      "summary": "平时在 Mac 上重度双修 Codex 和 Antigravity 写代码，一直有个很烦的痛点：任务跑到一半要下班、吃饭或者开会，人一离开工位就彻底失联；更尴尬的是，经常跑到一半卡在 macOS 权限弹窗或者浏览器扫码登录页，官方自带远程或者纯命令行根本救不了。 自己实在受不了，",
-      "summary_zh": "平时在 Mac 上重度双修 Codex 和 Antigravity 写代码，一直有个很烦的痛点：任务跑到一半要下班、吃饭或者开会，人一离开工位就彻底失联；更尴尬的是，经常跑到一半卡在 macOS 权限弹窗或者浏览器扫码登录页，官方自带远程或者纯命令行根本救不了。 自己实在受不了，"
     },
     {
       "id": "6bcc954d2da5",
