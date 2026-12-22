@@ -1,8 +1,49 @@
 {
-  "version": 335,
-  "updatedAt": "2026-12-23T04:23:39+08:00",
-  "fingerprint": "d2ab1c315ee50f97a6a6b50ef3d3be9a098db82617d4c312f28d7086ac2b75cc",
+  "version": 336,
+  "updatedAt": "2026-12-23T05:12:19+08:00",
+  "fingerprint": "6ab0718562a62bf28772f5dcf1def1205d17c4e165bbf6e56b459a4152437115",
   "items": [
+    {
+      "id": "a45b7c17520e",
+      "title": "Check an Instagram Reel on your own computer before you upload it",
+      "url": "https://dev.to/slime_scout/check-an-instagram-reel-on-your-own-computer-before-you-upload-it-50kl",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797970589,
+      "fetched_at": 1797970945,
+      "summary": "Made by SLIME. hit is a free command-line tool that checks and prepares Instagram Reels on your own computer, with no account needed to star",
+      "summary_zh": "由史莱姆制作。 hit 是一个免费的命令行工具，可以在您自己的计算机上检查和准备 Instagram Reels，无需帐户即可加星",
+      "title_zh": "上传之前在您自己的计算机上检查 Instagram Reel"
+    },
+    {
+      "id": "4fb2f48d0a51",
+      "title": "Building Practical AI Automation Workflows and 15 Free Browser-Based SEO Tools at SAIL Labs",
+      "url": "https://dev.to/saillabs/building-practical-ai-automation-workflows-and-15-free-browser-based-seo-tools-at-sail-labs-5a89",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797970323,
+      "fetched_at": 1797970945,
+      "summary": "At SAIL Labs (Safal AI Labs), based in Ahmedabad, India, our team focuses on building practical AI automation workflows, digital products, a",
+      "summary_zh": "在位于印度艾哈迈达巴德的 SAIL Labs（Safal AI Labs），我们的团队专注于构建实用的人工智能自动化工作流程、数字产品、",
+      "title_zh": "在 SAIL 实验室构建实用的 AI 自动化工作流程和 15 个基于浏览器的免费 SEO 工具"
+    },
+    {
+      "id": "fc8a4a752b40",
+      "title": "Show HN: Free in-browser tools for AI devs–token counter, JSON Schema,robots.txt",
+      "url": "https://geteverydaytools.com/ai/token-counter",
+      "source": "Hacker News",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797969893,
+      "fetched_at": 1797970945,
+      "summary": "",
+      "title_zh": "Show HN：为 AI 开发人员提供的免费浏览器内工具 - 令牌计数器、JSON 架构、robots.txt"
+    },
     {
       "id": "c0188ccc34e6",
       "title": "Get paid to turn messy PDFs into clean spreadsheets (with 2 free tools)",
@@ -1180,45 +1221,6 @@
     }
   ],
   "held": [
-    {
-      "id": "a45b7c17520e",
-      "title": "Check an Instagram Reel on your own computer before you upload it",
-      "url": "https://dev.to/slime_scout/check-an-instagram-reel-on-your-own-computer-before-you-upload-it-50kl",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797970589,
-      "fetched_at": 1797970945,
-      "summary": "Made by SLIME. hit is a free command-line tool that checks and prepares Instagram Reels on your own computer, with no account needed to star",
-      "zh_fail_at": 1797970945
-    },
-    {
-      "id": "4fb2f48d0a51",
-      "title": "Building Practical AI Automation Workflows and 15 Free Browser-Based SEO Tools at SAIL Labs",
-      "url": "https://dev.to/saillabs/building-practical-ai-automation-workflows-and-15-free-browser-based-seo-tools-at-sail-labs-5a89",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797970323,
-      "fetched_at": 1797970945,
-      "summary": "At SAIL Labs (Safal AI Labs), based in Ahmedabad, India, our team focuses on building practical AI automation workflows, digital products, a",
-      "zh_fail_at": 1797970945
-    },
-    {
-      "id": "fc8a4a752b40",
-      "title": "Show HN: Free in-browser tools for AI devs–token counter, JSON Schema,robots.txt",
-      "url": "https://geteverydaytools.com/ai/token-counter",
-      "source": "Hacker News",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797969893,
-      "fetched_at": 1797970945,
-      "summary": "",
-      "zh_fail_at": 1797970945
-    },
     {
       "id": "d3fd83f3802f",
       "title": "Monid: Free Social API",
