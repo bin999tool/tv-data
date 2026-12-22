@@ -1,8 +1,34 @@
 {
-  "version": 315,
-  "updatedAt": "2026-12-22T08:57:55+08:00",
-  "fingerprint": "98d0983fee215261476873ba37b19c4024df8b67cecc15706bc944febb7386e5",
+  "version": 316,
+  "updatedAt": "2026-12-22T09:57:01+08:00",
+  "fingerprint": "f58e7bd37de1cf0e86dce510bf0c15df7f5340065bc3f9a928b479cabd9e6feb",
   "items": [
+    {
+      "id": "b1988e0bc4ac",
+      "title": "昨天150收的甲骨文免费号，原价出",
+      "url": "https://www.nodeseek.com/post-1146892-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797904545,
+      "fetched_at": 1797904576,
+      "summary": "昨天看都在说甲骨文一时心血来潮收了个甲骨文免费号，区域东京，热情劲过去了感觉好麻烦，还得抢机器……原价出，有人收不？带着原邮，但是原邮登录需要手机号码验证了%&$@……可以小刀。",
+      "summary_zh": "昨天看都在说甲骨文一时心血来潮收了个甲骨文免费号，区域东京，热情劲过去了感觉好麻烦，还得抢机器……原价出，有人收不？带着原邮，但是原邮登录需要手机号码验证了%&$@……可以小刀。"
+    },
+    {
+      "id": "be6882e9038e",
+      "title": "0元team是长期的吗？没赶上啊，懊恼",
+      "url": "https://www.nodeseek.com/post-1146878-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797904303,
+      "fetched_at": 1797904576,
+      "summary": "rt",
+      "summary_zh": "（图片内容，点原帖查看）"
+    },
     {
       "id": "3887a506a17b",
       "title": "(抽奖)牛马云 西雅图 2c2g20g 2026/12/22 上午 9:30开奖",
@@ -240,19 +266,6 @@
       "summary_zh": "无限收件箱测试版：您自己的域上有 20 个免费的商业电子邮件位置由 @jbiloh 批准。我是来自 Limitless Hosting 的兰帕德（预计 201"
     },
     {
-      "id": "b6b4ebf6cba6",
-      "title": "0元team！！我成功了！！！",
-      "url": "https://www.nodeseek.com/post-1146544-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797874171,
-      "fetched_at": 1797875198,
-      "summary": "可以看看历史帖子，折磨了三个小时了！！！换了七八个号、5、6个环境，3个卡，就在刚刚，我成功了！",
-      "summary_zh": "可以看看历史帖子，折磨了三个小时了！！！换了七八个号、5、6个环境，3个卡，就在刚刚，我成功了！"
-    },
-    {
       "id": "d44a324f6664",
       "title": "Show HN: Investi.ge – a free personal finance and investing site in Georgian",
       "url": "https://investi.ge",
@@ -265,19 +278,6 @@
       "summary": "I'm building investi.ge, a free website that teaches personal finance and investing in Georgian. Everything is free and needs no sign-up: -",
       "title_zh": "Show HN：Investi.ge – 格鲁吉亚语的免费个人理财和投资网站",
       "summary_zh": "我正在建立investi.ge，这是一个用格鲁吉亚语教授个人理财和投资的免费网站。一切都是免费的，无需注册：-"
-    },
-    {
-      "id": "fafb5b69aff9",
-      "title": "JFrog 发现 skills.sh 上超 4000 个恶意 agent skills 投放 Windows 信息窃取…",
-      "url": "https://www.nodeseek.com/post-1146508-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797872405,
-      "fetched_at": 1797872696,
-      "summary": "JFrog研究团队披露skills.sh目录遭大规模投毒，共发现5,050个恶意skills，其中3,778个发布在33个免费surge.sh站点上，累计约1.01亿次可疑安装，攻击者通过伪造安装量把这些skills推上Hot和Trending榜首。全文：https://aico",
-      "summary_zh": "JFrog研究团队披露skills.sh目录遭大规模投毒，共发现5,050个恶意skills，其中3,778个发布在33个免费surge.sh站点上，累计约1.01亿次可疑安装，攻击者通过伪造安装量把这些skills推上Hot和Trending榜首。全文："
     },
     {
       "id": "af4b7330124e",
