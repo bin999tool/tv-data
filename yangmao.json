@@ -1,7 +1,7 @@
 {
-  "version": 334,
-  "updatedAt": "2026-12-23T03:32:22+08:00",
-  "fingerprint": "fa8e5972852a07b61d2d7a0211d8e90a9bc46bbd8662fd3aa7ec78d2c051385a",
+  "version": 335,
+  "updatedAt": "2026-12-23T04:23:39+08:00",
+  "fingerprint": "d2ab1c315ee50f97a6a6b50ef3d3be9a098db82617d4c312f28d7086ac2b75cc",
   "items": [
     {
       "id": "c0188ccc34e6",
@@ -650,20 +650,6 @@
       "summary_zh": "添加狼短信"
     },
     {
-      "id": "7a3f89dfc2dd",
-      "title": "A Simple Weekly Content Workflow for a One-Person Shop Using Free AI Tools",
-      "url": "https://dev.to/muthasif_khan_76c5a316563/a-simple-weekly-content-workflow-for-a-one-person-shop-using-free-ai-tools-4m6m",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797860383,
-      "fetched_at": 1797860473,
-      "summary": "Running a one-person shop means content competes with packing orders, answering messages, fixing listings, and doing the actual work custome",
-      "summary_zh": "经营一家单人商店意味着内容与包装订单、回复消息、修复列表和完成客户的实际工作竞争。",
-      "title_zh": "使用免费 AI 工具为单人商店提供简单的每周内容工作流程"
-    },
-    {
       "id": "b8eaae62c056",
       "title": "Show HN: Search engine for 39k active RSS feeds (open data, $0 hosting)",
       "url": "https://feedrule.github.io/indexer/",
@@ -701,20 +687,6 @@
       "fetched_at": 1797860473,
       "summary": "平时写代码、看内网业务数据、排查 AI Eval 日志、脱敏生产 `.har` 抓包或检查 `.pem/.crt/.jks` TLS 证书和 Java KeyStore 时，经常被现有工具的几个老毛病劝退： 1. 看 `.xlsx` / `.csv` 的热门插件动不动弹商业水印横",
       "summary_zh": "平时写代码、看内网业务数据、排查 AI Eval 日志、脱敏生产 `.har` 抓包或检查 `.pem/.crt/.jks` TLS 证书和 Java KeyStore 时，经常被现有工具的几个老毛病劝退： 1. 看 `.xlsx` / `.csv` 的热门插件动不动弹商业水印横"
-    },
-    {
-      "id": "dfa98e1dd134",
-      "title": "We Analyzed 115 Google Search Query–Page Pairs to Understand Why Nobody Clicked",
-      "url": "https://dev.to/seoglintofficial/we-analyzed-115-google-search-query-page-pairs-to-understand-why-nobody-clicked-45n1",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797855743,
-      "fetched_at": 1797856360,
-      "summary": "We built two free SEO tools. Google started showing them in search results, but something strange happened. After 28 days, we had 2,667 impr",
-      "summary_zh": "我们构建了两个免费的 SEO 工具。谷歌开始在搜索结果中显示它们，但奇怪的事情发生了。 28 天后，我们的展示次数为 2,667",
-      "title_zh": "我们分析了 115 个 Google 搜索查询 - 页面对，以了解为什么没有人点击"
     },
     {
       "id": "7d3cc6247787",
@@ -1137,20 +1109,6 @@
       "title_zh": "Show HN：Colorize.photos – 免费 AI 工具，用于为黑白照片着色"
     },
     {
-      "id": "99934c6e504e",
-      "title": "Show HN: Zipsite, free 100mb static site hosting in the EU for personal projects",
-      "url": "https://zipsite.eu/",
-      "source": "Hacker News",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797593270,
-      "fetched_at": 1797595521,
-      "summary": "Hello HN! In ~ 2001 there was a small Software shop in Vienna (Software Dschungel) that offered 100mb free web space for anyone who asked fo",
-      "title_zh": "Show HN：Zipsite，欧盟免费 100mb 静态站点托管，用于个人项目",
-      "summary_zh": "你好，HN！大约 2001 年，维也纳有一家小型软件商店 (Software Dschungel)，为任何需要的人提供 100mb 的免费网络空间。"
-    },
-    {
       "id": "753143f3ff60",
       "title": "OneStats",
       "url": "https://www.producthunt.com/products/onestats",
@@ -1222,6 +1180,45 @@
     }
   ],
   "held": [
+    {
+      "id": "a45b7c17520e",
+      "title": "Check an Instagram Reel on your own computer before you upload it",
+      "url": "https://dev.to/slime_scout/check-an-instagram-reel-on-your-own-computer-before-you-upload-it-50kl",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797970589,
+      "fetched_at": 1797970945,
+      "summary": "Made by SLIME. hit is a free command-line tool that checks and prepares Instagram Reels on your own computer, with no account needed to star",
+      "zh_fail_at": 1797970945
+    },
+    {
+      "id": "4fb2f48d0a51",
+      "title": "Building Practical AI Automation Workflows and 15 Free Browser-Based SEO Tools at SAIL Labs",
+      "url": "https://dev.to/saillabs/building-practical-ai-automation-workflows-and-15-free-browser-based-seo-tools-at-sail-labs-5a89",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797970323,
+      "fetched_at": 1797970945,
+      "summary": "At SAIL Labs (Safal AI Labs), based in Ahmedabad, India, our team focuses on building practical AI automation workflows, digital products, a",
+      "zh_fail_at": 1797970945
+    },
+    {
+      "id": "fc8a4a752b40",
+      "title": "Show HN: Free in-browser tools for AI devs–token counter, JSON Schema,robots.txt",
+      "url": "https://geteverydaytools.com/ai/token-counter",
+      "source": "Hacker News",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797969893,
+      "fetched_at": 1797970945,
+      "summary": "",
+      "zh_fail_at": 1797970945
+    },
     {
       "id": "d3fd83f3802f",
       "title": "Monid: Free Social API",
