@@ -1,8 +1,22 @@
 {
-  "version": 333,
-  "updatedAt": "2026-12-23T02:39:31+08:00",
-  "fingerprint": "9dc82d963ce996f616c984b8352b61548f871dd9a4ddffb29ccf80ca2d9443b1",
+  "version": 334,
+  "updatedAt": "2026-12-23T03:32:22+08:00",
+  "fingerprint": "fa8e5972852a07b61d2d7a0211d8e90a9bc46bbd8662fd3aa7ec78d2c051385a",
   "items": [
+    {
+      "id": "c0188ccc34e6",
+      "title": "Get paid to turn messy PDFs into clean spreadsheets (with 2 free tools)",
+      "url": "https://dev.to/ianwieds/get-paid-to-turn-messy-pdfs-into-clean-spreadsheets-with-2-free-tools-fnm",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797966000,
+      "fetched_at": 1797967876,
+      "summary": "A supplier sends a shop its new price list. It's a 7-page PDF, and the shop needs it in Excel. So somebody types in 210 products by hand. Yo",
+      "summary_zh": "供应商向商店发送新的价目表。这是一个 7 页的 PDF，商店需要 Excel 格式。因此有人手动输入 210 个产品。哟",
+      "title_zh": "将杂乱的 PDF 转换为干净的电子表格即可获得报酬（使用 2 个免费工具）"
+    },
     {
       "id": "a00f6b444995",
       "title": "ridgeboltpliers/voxshift：AI voice changer for Windows with real-time voice conversion at ~30 ms latency, local voice clo",
@@ -742,20 +756,6 @@
       "fetched_at": 1797850607,
       "summary": "横着拍的视频，竖着拿手机看，上下空了好大两块。放大吧，左右两边又被裁掉了。能不能把视频原样留着，拿它自己的画面填一下空白？ 这就是我给 **Doula** 做的「全屏沉浸」。中间的视频不拉伸、不裁边，上下铺一层跟着视频动的模糊背景。这个是 Pro 功能。如果你只是嫌右边那排按钮挡",
       "summary_zh": "横着拍的视频，竖着拿手机看，上下空了好大两块。放大吧，左右两边又被裁掉了。能不能把视频原样留着，拿它自己的画面填一下空白？ 这就是我给 **Doula** 做的「全屏沉浸」。中间的视频不拉伸、不裁边，上下铺一层跟着视频动的模糊背景。这个是 Pro 功能。如果你只是嫌右边那排按钮挡"
-    },
-    {
-      "id": "1ea47b109e57",
-      "title": "7 Best MCP Gateways in 2026: Pricing, Auth & Free Tiers",
-      "url": "https://dev.to/kevin_menesesgonzlez/7-best-mcp-gateways-in-2026-pricing-auth-free-tiers-3bpf",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797847200,
-      "fetched_at": 1797847344,
-      "summary": "Your team connected Claude Code to GitHub. Then Slack. Then Linear, Sentry and the internal docs server. Now there are 5 MCP servers, 10 dev",
-      "summary_zh": "您的团队将 Claude Code 连接到 GitHub。然后是松弛。然后是 Linear、Sentry 和内部文档服务器。现在有 5 台 MCP 服务器，10 台开发人员",
-      "title_zh": "2026 年 7 个最佳 MCP 网关：定价、授权和免费套餐"
     },
     {
       "id": "c4d8a659146a",
