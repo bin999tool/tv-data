@@ -1,8 +1,22 @@
 {
-  "version": 318,
-  "updatedAt": "2026-12-22T11:34:32+08:00",
-  "fingerprint": "35947c94c0c9ff52359a101aea1c5206422c65d37079b287a6dd1c17f157d832",
+  "version": 319,
+  "updatedAt": "2026-12-22T12:29:30+08:00",
+  "fingerprint": "12c9b3b56143f0e0265dfde47d9a4be6078915d1685c1e7e267226a4725909de",
   "items": [
+    {
+      "id": "58f56d20aadb",
+      "title": "Facial detection software: free tools, open-source libraries and face detection APIs compared",
+      "url": "https://dev.to/sightradar/facial-detection-software-free-tools-open-source-libraries-and-face-detection-apis-compared-5798",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797913004,
+      "fetched_at": 1797913701,
+      "summary": "First published on the SightRadar blog . We build SightRadar, a face recognition API, and it is used in the examples below. TL;DR Facial det",
+      "summary_zh": "首次发布于 SightRadar 博客。我们构建了 SightRadar，一个人脸识别 API，并在下面的示例中使用它。 TL;DR 面部检测",
+      "title_zh": "面部检测软件：免费工具、开源库和面部检测 API 比较"
+    },
     {
       "id": "5e01a33cfe8b",
       "title": "Claude 节日活动完整整理：用量 ×2 + 一次免费重置（北京时间 12/25 15:59 前用掉），附各套餐对照",
@@ -794,20 +808,6 @@
       "summary": "There are many AI writing tools, but students do not need to use all of them. The right choice depends on the task. If grammar is your main",
       "summary_zh": "AI写作工具有很多，但学生并不需要全部使用。正确的选择取决于任务。如果语法是你的主要内容",
       "title_zh": "选择免费人工智能写作工具的简单清单"
-    },
-    {
-      "id": "23574c9a401e",
-      "title": "TrendTorList: An All-in-One Open-Source Torrent App with List Search & Free Built-in VPN",
-      "url": "https://dev.to/rampoldijr/trendtorlist-an-all-in-one-open-source-torrent-app-with-list-search-free-built-in-vpn-21cm",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797802427,
-      "fetched_at": 1797804927,
-      "summary": "TrendTorList — An all-in-one torrent app so you can stop jumping between sketchy torrent websites, multiple apps, and risky downloads. Searc",
-      "summary_zh": "TrendTorList — 一款一体化的 torrent 应用程序，让您不再在粗略的 torrent 网站、多个应用程序和有风险的下载之间跳转。搜索",
-      "title_zh": "TrendTorList：一款具有列表搜索和免费内置 VPN 功能的一体化开源 Torrent 应用程序"
     },
     {
       "id": "6bcc954d2da5",
