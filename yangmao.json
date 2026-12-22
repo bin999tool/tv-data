@@ -1,8 +1,22 @@
 {
-  "version": 325,
-  "updatedAt": "2026-12-22T19:05:59+08:00",
-  "fingerprint": "12e87c7c4579353fba4e3ef9bc217f189b9c060ade189ba7dee5b979be9fd8e8",
+  "version": 326,
+  "updatedAt": "2026-12-22T19:48:54+08:00",
+  "fingerprint": "7c986c406aaf791c9b193597dc4eafd3f5cd3266253e2879d212830cb93ebbb3",
   "items": [
+    {
+      "id": "53c3e0edc882",
+      "title": "Best Free AI Coding Tools (Dec 2026): Skip Cody, Watch Cline",
+      "url": "https://dev.to/ramdai_bista/best-free-ai-coding-tools-dec-2026-skip-cody-watch-cline-3gh0",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797938779,
+      "fetched_at": 1797940081,
+      "summary": "\"Best free AI coding tool\" lists go stale fast in this category, and two things broke in the last six weeks that make most of them wrong rig",
+      "summary_zh": "“最佳免费人工智能编码工具”列出了这一类别中很快就会过时的内容，并且在过去六周内发生了两件事，导致大多数人都错误地使用了",
+      "title_zh": "最佳免费人工智能编码工具（2026 年 12 月）：Skip Cody、Watch Cline"
+    },
     {
       "id": "93ead2517cc8",
       "title": "做了 3 个免注册的免费音频小工具：AI 去鼓、AI 去人声、音频自动生成鼓谱（可导 PDF/MIDI）",
@@ -769,20 +783,6 @@
       "fetched_at": 1797835493,
       "summary": "大家好，我是 Trustshift 的开发者。 之前试了几款排班 App，不是广告多，就是导出 PDF、桌面小组件或者工时统计都要开订阅。干脆自己用原生写了 iOS 和 Android 双端。因为是纯客户端功能，就没必要做订阅和广告了。 官网：https://shift.trus",
       "summary_zh": "大家好，我是 Trustshift 的开发者。 之前试了几款排班 App，不是广告多，就是导出 PDF、桌面小组件或者工时统计都要开订阅。干脆自己用原生写了 iOS 和 Android 双端。因为是纯客户端功能，就没必要做订阅和广告了。 官网："
-    },
-    {
-      "id": "ead55b5e86a0",
-      "title": "The benchmark said 17 notes were missing. The engine showed 14.",
-      "url": "https://dev.to/ongyeollab/the-benchmark-said-17-notes-were-missing-the-engine-showed-14-2d0h",
-      "source": "Dev.to",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797831253,
-      "fetched_at": 1797831847,
-      "summary": "Disclosure: I build the tool on this domain (PetLabel, a free Korean pet-food label checker) and this article was prepared with AI assistanc",
-      "summary_zh": "披露：我在此域上构建了该工具（PetLabel，一个免费的韩国宠物食品标签检查器），本文是在人工智能协助下编写的",
-      "title_zh": "该基准称有 17 张纸币缺失。发动机显示14。"
     },
     {
       "id": "c7ac20c792fb",
