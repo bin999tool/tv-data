@@ -1,7 +1,7 @@
 {
-  "version": 337,
-  "updatedAt": "2026-12-23T05:56:28+08:00",
-  "fingerprint": "35ad32c32089a464ea0e8080255d07f9455c6ecea413f3485b93708d5650d85e",
+  "version": 338,
+  "updatedAt": "2026-12-23T06:33:09+08:00",
+  "fingerprint": "2132d3d63261129732a50c908ed2497a179c9fd2d502e49243cb82163d369abf",
   "items": [
     {
       "id": "46519cf1c25b",
@@ -838,6 +838,20 @@
       "summary_zh": "orca 用了一段时间后，感觉 bot 太多根本没法管理，而且交互实在让人太难受了，手机端也是各种问题，索性自己做了个一个 ADE（ ），支持局域网自动发现，自己用免费的 cloudfare 就能做手机中继，天然就"
     },
     {
+      "id": "2483560a9825",
+      "title": "Motionsites-AI/walk-in-skill：Walk-In Skill: make your AI agent build websites people walk into. A free skill for Claude ",
+      "url": "https://github.com/Motionsites-AI/walk-in-skill",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797828002,
+      "fetched_at": 1797978712,
+      "summary": "Walk-In Skill: make your AI agent build websites people walk into. A free skill for Claude Code, Codex and Cursor, plus six open-source walk",
+      "title_zh": "Motionsites-AI/walk-in-skill：步入式技能：让你的人工智能代理构建人们走进的网站。 Claude Code、Codex 和 Cursor 的免费技能，外加 6 个开源步行",
+      "summary_zh": "步入式技能：让你的人工智能代理构建人们走进的网站。 Claude Code、Codex 和 Cursor 的免费技能，外加 6 个开源步行"
+    },
+    {
       "id": "cd0183f2aa57",
       "title": "Heedeo",
       "url": "https://www.producthunt.com/products/heedeo",
@@ -1095,20 +1109,6 @@
       "summary": "Hello everyone, I am from Vietnam and I am currently working on a personal Vietnamese localization project for an older mobile MMORPG called",
       "title_zh": "为个人游戏本地化项目寻找免费赞助的 Linux VPS",
       "summary_zh": "大家好，我来自越南，目前正在为一款名为 MMORPG 的旧手机进行个人越南本地化项目"
-    },
-    {
-      "id": "fc60da608b78",
-      "title": "TkgJamuKeliling/gretong：Local OpenAI-compatible gateway for free-tier models",
-      "url": "https://github.com/TkgJamuKeliling/gretong",
-      "source": "GitHub",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797645912,
-      "fetched_at": 1797976511,
-      "summary": "Local OpenAI-compatible gateway for free-tier models",
-      "title_zh": "TkgJamuKeliling/gretong：适用于免费套餐模型的本地 OpenAI 兼容网关",
-      "summary_zh": "适用于免费套餐模型的本地 OpenAI 兼容网关"
     },
     {
       "id": "6cdc6cae259b",
