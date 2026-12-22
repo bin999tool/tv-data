@@ -1,8 +1,35 @@
 {
-  "version": 323,
-  "updatedAt": "2026-12-22T17:21:47+08:00",
-  "fingerprint": "21f5b9526f884e297134fc84130ffeafa8593fdf3f3cca07b5478ad09639766b",
+  "version": 324,
+  "updatedAt": "2026-12-22T18:18:05+08:00",
+  "fingerprint": "9fa36d2d174864c0bdd630c76fc8ddecfd0662f249e3cbbd801cf8b83ad49579",
   "items": [
+    {
+      "id": "a901ef0e99b3",
+      "title": "【快领】grok免费一个月",
+      "url": "https://www.nodeseek.com/post-1148063-1",
+      "source": "NodeSeek",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797934335,
+      "fetched_at": 1797934613,
+      "summary": "本周武汉区的GrokBot的二维码扫码可参与GrokBot首月免费活动识别二维码之后，输入一个小小红书的链接即可。例如：xhslink.com/o/39C6Wv9cUym",
+      "summary_zh": "本周武汉区的GrokBot的二维码扫码可参与GrokBot首月免费活动识别二维码之后，输入一个小小红书的链接即可。例如：xhslink.com/o/39C6Wv9cUym"
+    },
+    {
+      "id": "cf04ddea1022",
+      "title": "免费服务清单更新：enough with the form hosts",
+      "url": "https://github.com/ripienaar/free-for-dev/commit/a8a18b8270d4e321854dc3aeeb57914ac733d751",
+      "source": "free-for-dev",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797931597,
+      "fetched_at": 1797934613,
+      "summary": "enough with the form hosts Signed-off-by: R.I.Pienaar <rip@devco.net>",
+      "summary_zh": "主机表单就足够了 签署人：R.I.Pienaar",
+      "title_zh": "免费服务清单更新：主机表单就足够了 签署人：R.I.Pienaar"
+    },
     {
       "id": "2b227faecb4e",
       "title": "Cómo usar Claude Opus 5.6 y Sonnet 5.6 gratis para agentes de programación (y alternativas seguras)",
@@ -164,6 +191,20 @@
       "ts": 1797909992,
       "fetched_at": 1797910429,
       "summary": ""
+    },
+    {
+      "id": "17e59ebff4de",
+      "title": "rmcf1/costco-adjust：A free, local-first, self-hosted Costco 30-day price adjustment tracker.",
+      "url": "https://github.com/rmcf1/costco-adjust",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797909113,
+      "fetched_at": 1797934613,
+      "summary": "A free, local-first, self-hosted Costco 30-day price adjustment tracker.",
+      "title_zh": "rmcf1/costco-adjust：免费、本地优先、自托管的 Costco 30 天价格调整跟踪器。",
+      "summary_zh": "免费、本地优先、自托管的 Costco 30 天价格调整跟踪器。"
     },
     {
       "id": "b9b865c047be",
@@ -347,19 +388,6 @@
       "summary": "Hi LET, Over the past 12 monthls I have built BoostSSH for the times when a server needs attention and the only thing I have with me is my p",
       "title_zh": "Android 版 BoostSSH – 通过手机使用 SSH 和 Kubernetes，LET 50 个免费副本",
       "summary_zh": "大家好，请让，在过去的 12 个月里，我构建了 BoostSSH，以应对服务器需要关注的情况，而我随身携带的唯一东西就是我的 p"
-    },
-    {
-      "id": "026912b89751",
-      "title": "喜讯：凌晨4:00准时发布Opus5.6，2 倍用量及一次免费重置",
-      "url": "https://www.nodeseek.com/post-1146647-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797884202,
-      "fetched_at": 1797886020,
-      "summary": "数据显示，Opus5.6Max已经超过昂贵的Fable5.2Max窃喜：我就知道A/还算半个人",
-      "summary_zh": "数据显示，Opus5.6Max已经超过昂贵的Fable5.2Max窃喜：我就知道A/还算半个人"
     },
     {
       "id": "0029f43c1600",
@@ -581,6 +609,20 @@
       "summary_zh": "免费代理收集器、健康检查器和 API 服务器。抓取 500 多个公共资源，通过真实的 HTTP 检查来验证代理，提供实时结果"
     },
     {
+      "id": "95c2eb13aedc",
+      "title": "Armindus/SUD-optimizer：Free, open-source, reversible Windows 10/11 optimizer, NVIDIA GPU tuner, network/bufferbloat diag",
+      "url": "https://github.com/Armindus/SUD-optimizer",
+      "source": "GitHub",
+      "category": "GPU算力",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797849446,
+      "fetched_at": 1797934613,
+      "summary": "Free, open-source, reversible Windows 10/11 optimizer, NVIDIA GPU tuner, network/bufferbloat diagnostics, health score & maintenance suite b",
+      "title_zh": "Armindus/SUD-optimizer：免费、开源、可逆的 Windows 10/11 优化器、NVIDIA GPU 调谐器、网络/缓冲区膨胀诊断、运行状况评分和维护套件",
+      "summary_zh": "免费、开源、可逆的 Windows 10/11 优化器、NVIDIA GPU 调谐器、网络/缓冲区膨胀诊断、运行状况评分和维护套件"
+    },
+    {
       "id": "568b2dced39c",
       "title": "[送 20 个年码] 给抖音做了个 LSPosed 模块 Doula：横屏视频全屏沉浸，直播礼物特效本地免费预览",
       "url": "https://www.v2ex.com/t/1266406",
@@ -674,20 +716,6 @@
       "fetched_at": 1797843912,
       "summary": "老规矩，先放一本刚生成的成品截图给大家看看： ![The Corner Oven 封面与目录](https://oss.bookletai.org/booklet/v2ex/748030615035.png) ![The Corner Oven 第 3-4 页](https://",
       "summary_zh": "老规矩，先放一本刚生成的成品截图给大家看看： ![The Corner Oven 第 3-4 页](https://"
-    },
-    {
-      "id": "5bdde562d47e",
-      "title": "免费服务清单更新：Add NetAPI",
-      "url": "https://github.com/ripienaar/free-for-dev/commit/6c800c06659bf4d9fbfc555c962541d66c2ad746",
-      "source": "free-for-dev",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797840131,
-      "fetched_at": 1797847344,
-      "summary": "Add NetAPI",
-      "title_zh": "免费服务清单更新：添加网络API",
-      "summary_zh": "添加网络API"
     },
     {
       "id": "a46dc748657a",
@@ -1084,20 +1112,6 @@
       "summary_zh": "OpenTape — 用于现货价格、订单簿、资金费率和链上数据的免费交易 API。在浏览器中探索 42 个公共端点或"
     },
     {
-      "id": "6fcba5905f88",
-      "title": "stefaniaeth2/uncensored-ai-photo-video-generator：Best AI For Generating Images And Videos For Free. Realistic results, f",
-      "url": "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator",
-      "source": "GitHub",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797610320,
-      "fetched_at": 1797614440,
-      "summary": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aic",
-      "title_zh": "stefaniaeth2/uncensored-ai-photo-video-generator：免费生成图像和视频的最佳人工智能。现实的结果，快速的生成，数百万人每天都在使用它：https://aic",
-      "summary_zh": "免费生成图像和视频的最佳人工智能。现实的结果，快速的生成，数百万人每天都在使用它：https://aic"
-    },
-    {
       "id": "6cdc6cae259b",
       "title": "PiCockpit is ending their free tier Jan first",
       "url": "https://picockpit.com/raspberry-pi/picockpit-pricing/",
@@ -1177,20 +1191,6 @@
       "summary": "Perk Radar — An open-source AI benefits tracker for free AI models, API credits, student offers, subscription discounts and expiration alert",
       "title_zh": "k48561276-a11y/Perk-Radar：Perk Radar — 开源 AI 福利跟踪器，提供免费 AI 模型、API 积分、学生优惠、订阅折扣和过期警报",
       "summary_zh": "Perk Radar — 开源 AI 福利跟踪器，提供免费 AI 模型、API 积分、学生优惠、订阅折扣和过期警报"
-    },
-    {
-      "id": "4b99d7849b14",
-      "title": "corysimmons/pbr：667 free PBR materials. Preview and edit in 3D, export for Unreal Engine or Blender, query the JSON API,",
-      "url": "https://github.com/corysimmons/pbr",
-      "source": "GitHub",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797569497,
-      "fetched_at": 1797614440,
-      "summary": "667 free PBR materials. Preview and edit in 3D, export for Unreal Engine or Blender, query the JSON API, or self-host the library.",
-      "title_zh": "corysimmons/pbr：667 种免费 PBR 材料。以 3D 形式预览和编辑、导出为 Unreal Engine 或 Blender、查询 JSON API 或自托管库。",
-      "summary_zh": "667 种免费 PBR 材料。以 3D 形式预览和编辑、导出为 Unreal Engine 或 Blender、查询 JSON API 或自托管库。"
     },
     {
       "id": "19cabb02484b",
