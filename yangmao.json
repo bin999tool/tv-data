@@ -1,8 +1,62 @@
 {
-  "version": 319,
-  "updatedAt": "2026-12-22T12:29:30+08:00",
-  "fingerprint": "12c9b3b56143f0e0265dfde47d9a4be6078915d1685c1e7e267226a4725909de",
+  "version": 320,
+  "updatedAt": "2026-12-22T13:24:09+08:00",
+  "fingerprint": "c3b9029bfdfac6d676ade44c4eb2f15bdd661268c588b6f4e220a3cfd6b26639",
   "items": [
+    {
+      "id": "b3b300c534be",
+      "title": "claude已经人人喊打了",
+      "url": "https://www.nodeseek.com/post-1147358-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797916560,
+      "fetched_at": 1797916999,
+      "summary": "最近a/的一些事情,我大概说一下,其中很多是x上搜集的.可能会有遗漏1.Anthropic弄了一个新语言Rattle,然后有人给Anthropic新语言Rattle提PR把1327万行代码全删了，800多个人点了通过🤣🤣2.MITNC（MIT+NOCLAUDE）这个协议允许你免费",
+      "summary_zh": "最近a/的一些事情,我大概说一下,其中很多是x上搜集的.可能会有遗漏1.Anthropic弄了一个新语言Rattle,然后有人给Anthropic新语言Rattle提PR把1327万行代码全删了，800多个人点了通过🤣🤣2.MITNC（MIT+NOCLAUDE）这个协议允许你免费"
+    },
+    {
+      "id": "dd1894b451d9",
+      "title": "Mac 上装机必备的 5 个效率工具，用了就回不去",
+      "url": "https://www.v2ex.com/t/1266608",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797916100,
+      "fetched_at": 1797916999,
+      "summary": "最近换了 Mac Studio，把用了很久的几个效率工具整理一下，都是免费或开源的，分享给同样用 Mac 的朋友。 **IINA** — macOS 上最好的视频播放器，没有之一。基于 mpv，支持几乎所有格式，界面干净，倍速、字幕、画中画都顺手。装了它就可以告别 VLC 和自带",
+      "summary_zh": "最近换了 Mac Studio，把用了很久的几个效率工具整理一下，都是免费或开源的，分享给同样用 Mac 的朋友。 **IINA** — macOS 上最好的视频播放器，没有之一。基于 mpv，支持几乎所有格式，界面干净，倍速、字幕、画中画都顺手。装了它就可以告别 VLC 和自带"
+    },
+    {
+      "id": "1dbc2576da2d",
+      "title": "Docker Desktop's free tier ends at 250 employees. What's your exit plan?",
+      "url": "https://dev.to/necoz/docker-desktops-free-tier-ends-at-250-employees-whats-your-exit-plan-44fn",
+      "source": "Dev.to",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797914870,
+      "fetched_at": 1797916999,
+      "summary": "Your company hires its 250th person. Nothing changes on your laptop, but the licence you're using Docker Desktop under may no longer apply.",
+      "summary_zh": "贵公司雇用了第 250 名员工。您的笔记本电脑上没有任何变化，但您使用 Docker Desktop 所依据的许可证可能不再适用。",
+      "title_zh": "Docker Desktop 的免费套餐仅限 250 名员工。你的退出计划是什么？"
+    },
+    {
+      "id": "8ed41a0975b0",
+      "title": "Help Shape 329 Free Browser Tools: PaneTool Opens a \"1st Co-Creator Spot\" on Every Tool",
+      "url": "https://dev.to/skillhey/help-shape-329-free-browser-tools-panetool-opens-a-1st-co-creator-spot-on-every-tool-1ab3",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797914639,
+      "fetched_at": 1797916999,
+      "summary": "Most online file tools make you fit their workflow. PaneTool is trying the other direction. PaneTool is a free, MIT open-source collection o",
+      "summary_zh": "大多数在线文件工具都可以让您适应他们的工作流程。 PaneTool 正在尝试另一个方向。 PaneTool 是一个免费的 MIT 开源集合",
+      "title_zh": "帮助 Shape 329 免费浏览器工具：PaneTool 在每个工具上打开“第一个共同创建者位置”"
+    },
     {
       "id": "58f56d20aadb",
       "title": "Facial detection software: free tools, open-source libraries and face detection APIs compared",
@@ -14,8 +68,8 @@
       "ts": 1797913004,
       "fetched_at": 1797913701,
       "summary": "First published on the SightRadar blog . We build SightRadar, a face recognition API, and it is used in the examples below. TL;DR Facial det",
-      "summary_zh": "首次发布于 SightRadar 博客。我们构建了 SightRadar，一个人脸识别 API，并在下面的示例中使用它。 TL;DR 面部检测",
-      "title_zh": "面部检测软件：免费工具、开源库和面部检测 API 比较"
+      "title_zh": "面部检测软件：免费工具、开源库和面部检测 API 比较",
+      "summary_zh": "首次发布于 SightRadar 博客。我们构建了 SightRadar，一个人脸识别 API，并在下面的示例中使用它。 TL;DR 面部检测"
     },
     {
       "id": "5e01a33cfe8b",
@@ -251,19 +305,6 @@
       "summary": "docs: simplify Google AI Studio entry per maintainer review",
       "title_zh": "免费服务清单更新：文档：简化每个维护者审查的 Google AI Studio 条目",
       "summary_zh": "文档：简化每个维护者审查的 Google AI Studio 条目"
-    },
-    {
-      "id": "e672efc02a73",
-      "title": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6",
-      "url": "https://www.nodeseek.com/post-1146638-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797883204,
-      "fetched_at": 1797883606,
-      "summary": "Anthropic发布ClaudeOpus5.6和ClaudeSonnet5.6，主打更强的编码、分析与视觉空间能力，定价与前代持平，Sonnet5.6成为claude.ai免费计划新默认模型。官方公告给出两代新模型的基准对比、定价与安全防护细节，读者可据此评估升级或换用哪款模型",
-      "summary_zh": "Anthropic发布ClaudeOpus5.6和ClaudeSonnet5.6，主打更强的编码、分析与视觉空间能力，定价与前代持平，Sonnet5.6成为claude.ai免费计划新默认模型。官方公告给出两代新模型的基准对比、定价与安全防护细节，读者可据此评估升级或换用哪款模型"
     },
     {
       "id": "464f228da55b",
@@ -741,19 +782,6 @@
       "summary_zh": "要拉镜像，代理兜不住（流量不够用），一个镜像 4、5 个 G"
     },
     {
-      "id": "84b743b5a49e",
-      "title": "分享自己写的一个全能的相册整理工具：Pixlean，送 10 个终身会员码",
-      "url": "https://www.v2ex.com/t/1266221",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797821507,
-      "fetched_at": 1797824886,
-      "summary": "大家好，我是 Pixlean 的开发者。平时手机相册越积越满，市面上的清理工具大多只解决“左右滑动删照片”这一件事，用久了还是觉得不太够用。所以做了 **Pixlean**，想往更完整的本地相册管理方向做，后面也会持续加新功能。 ![Imgur](https://i.imgur.",
-      "summary_zh": "大家好，我是 Pixlean 的开发者。平时手机相册越积越满，市面上的清理工具大多只解决“左右滑动删照片”这一件事，用久了还是觉得不太够用。所以做了 **Pixlean**，想往更完整的本地相册管理方向做，后面也会持续加新功能。 ![Imgur]("
-    },
-    {
       "id": "aced953a934c",
       "title": "My free tier didn't mean what I wrote: what \"100 calls a month\" actually counts",
       "url": "https://dev.to/springofwindslabs/my-free-tier-didnt-mean-what-i-wrote-what-100-calls-a-month-actually-counts-4f8f",
@@ -780,34 +808,6 @@
       "summary": "Free software helped make modern AI possible. Communities have shared code, documentation, and knowledge for years. Model developers use tha",
       "summary_zh": "自由软件使现代人工智能成为可能。社区多年来一直共享代码、文档和知识。模型开发人员使用",
       "title_zh": "模型互惠许可 (MRL)：具有 AI 模型互惠的 MIT 风格权限"
-    },
-    {
-      "id": "1d2856a08aa9",
-      "title": "Oracle Free Tier Limits 2026: The A1 Halving",
-      "url": "https://dev.to/tinyvpslab/oracle-free-tier-limits-2026-the-a1-halving-15ki",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797809163,
-      "fetched_at": 1797810041,
-      "summary": "Oracle halved its free Ampere A1 allowance in June 2026. An Always Free account now gets 2 OCPUs and 12 GB of memory for the month, where it",
-      "title_zh": "Oracle 免费套餐限制 2026 年：A1 减半",
-      "summary_zh": "Oracle 在 2026 年 6 月将其免费 Ampere A1 配额减半。Always Free 帐户现在当月可获得 2 个 OCPU 和 12 GB 内存，其中"
-    },
-    {
-      "id": "6baab76a4168",
-      "title": "A Simple Checklist for Choosing a Free AI Writing Tool",
-      "url": "https://dev.to/aitoolmind/a-simple-checklist-for-choosing-a-free-ai-writing-tool-21fm",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797804267,
-      "fetched_at": 1797804927,
-      "summary": "There are many AI writing tools, but students do not need to use all of them. The right choice depends on the task. If grammar is your main",
-      "summary_zh": "AI写作工具有很多，但学生并不需要全部使用。正确的选择取决于任务。如果语法是你的主要内容",
-      "title_zh": "选择免费人工智能写作工具的简单清单"
     },
     {
       "id": "6bcc954d2da5",
