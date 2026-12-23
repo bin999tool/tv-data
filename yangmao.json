@@ -1,8 +1,34 @@
 {
-  "version": 346,
-  "updatedAt": "2026-12-23T16:18:45+08:00",
-  "fingerprint": "f6d57c8d167c6155a23c58f4c1f4453cf1505a46219a1a26d600367ab0a3f7b5",
+  "version": 347,
+  "updatedAt": "2026-12-23T17:11:29+08:00",
+  "fingerprint": "29d17569a844d0be9ec1bc0b6074712dabe24f864a4de684b5b7de6551838338",
   "items": [
+    {
+      "id": "1fade2586237",
+      "title": "[电表倒转] 德区shopback 120%返现 cyberghost订阅费",
+      "url": "https://www.nodeseek.com/post-1150496-1",
+      "source": "NodeSeek",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798016888,
+      "fetched_at": 1798017032,
+      "summary": "iban提现，需要德国+49手机号注册shopback走邀请码额外送5欧：https://app.shopback.com/6vd5TnSf68b浏览器打开aff链接注册后，选择从shopback跳转到cyberghostv*n使用新邮箱购买cyberghost会员等待返现审核到",
+      "summary_zh": "iban提现，需要德国+49手机号注册shopback走邀请码额外送5欧："
+    },
+    {
+      "id": "71cd82511564",
+      "title": "易籍©开源免费古籍排版程序",
+      "url": "https://www.v2ex.com/t/1267028",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798016132,
+      "fetched_at": 1798017032,
+      "summary": "## 应用简介 易籍是一开源免费古籍电子书排版工具，可将普通文本快速转为传统古籍竖排右起版式，还原线装书界栏、鱼尾、版心等古典样式，可视化调整版式参数，支持插图印章、夹注批注编辑，一键生成古籍风格 PDF 电子书，适合古籍整理、古文文本电子化制作。 [![替代文本](https:",
+      "summary_zh": "## 应用简介 易籍是一开源免费古籍电子书排版工具，可将普通文本快速转为传统古籍竖排右起版式，还原线装书界栏、鱼尾、版心等古典样式，可视化调整版式参数，支持插图印章、夹注批注编辑，一键生成古籍风格 PDF 电子书，适合古籍整理、古文文本电子化制作。 [![替代文本](https:"
+    },
     {
       "id": "ff541c62dfd3",
       "title": "免费送DMIT HKG.AS3.TI.WEE账单",
@@ -522,19 +548,6 @@
       "summary_zh": "最近把我自己做的手指鼓 App（FingerDrum）背后的音频分离和扒谱能力单独拆了出来，做成了 3 个网页免费工具，打开浏览器就能用： 主要解决平时练鼓、扒谱或做伴奏时最常见的三个需求： 1. **AI"
     },
     {
-      "id": "a901ef0e99b3",
-      "title": "【快领】grok免费一个月",
-      "url": "https://www.nodeseek.com/post-1148063-1",
-      "source": "NodeSeek",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797934335,
-      "fetched_at": 1797934613,
-      "summary": "本周武汉区的GrokBot的二维码扫码可参与GrokBot首月免费活动识别二维码之后，输入一个小小红书的链接即可。例如：xhslink.com/o/39C6Wv9cUym",
-      "summary_zh": "本周武汉区的GrokBot的二维码扫码可参与GrokBot首月免费活动识别二维码之后，输入一个小小红书的链接即可。例如：xhslink.com/o/39C6Wv9cUym"
-    },
-    {
       "id": "cf04ddea1022",
       "title": "免费服务清单更新：enough with the form hosts",
       "url": "https://github.com/ripienaar/free-for-dev/commit/a8a18b8270d4e321854dc3aeeb57914ac733d751",
@@ -643,19 +656,6 @@
       "summary": "A free, local-first, self-hosted Costco 30-day price adjustment tracker.",
       "title_zh": "rmcf1/costco-adjust：免费、本地优先、自托管的 Costco 30 天价格调整跟踪器。",
       "summary_zh": "免费、本地优先、自托管的 Costco 30 天价格调整跟踪器。"
-    },
-    {
-      "id": "e777844cecd3",
-      "title": "iFloat 免费啦，对，就是那个 macOS 画中画应用",
-      "url": "https://www.v2ex.com/t/1266523",
-      "source": "V2EX",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797904745,
-      "fetched_at": 1797907607,
-      "summary": "前情提要： 发布帖：iFloat：把 Mac 上的任意画面变成画中画，可能是你的下一个日常工具[送码] https://v2ex.com/t/1261138 iFloat 官网： https://ifloat.app iFloat 核心技术无感源窗口渲染已然泄漏，遂全功能免费开放",
-      "summary_zh": "前情提要： 发布帖：iFloat：把 Mac 上的任意画面变成画中画，可能是你的下一个日常工具[送码] iFloat 官网： iFloat 核心技术无感源窗口渲染已然泄漏，遂全功能免费开放"
     },
     {
       "id": "79769eb414ab",
