@@ -1,8 +1,21 @@
 {
-  "version": 356,
-  "updatedAt": "2026-12-24T01:39:45+08:00",
-  "fingerprint": "b2f6581bec7c3ceb660822edb295a837e47ddce4d5b54844664835c3cad780bc",
+  "version": 357,
+  "updatedAt": "2026-12-24T03:25:04+08:00",
+  "fingerprint": "52bea743b3a13a2e4fe5f50657939b4ef4e83cbd9a71768a2a87c8f2ca603ed4",
   "items": [
+    {
+      "id": "7c8eb0e84c64",
+      "title": "【慢讯】DMIT圣诞节礼物 免费重置20%2次",
+      "url": "https://www.nodeseek.com/post-1151607-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798052851,
+      "fetched_at": 1798053863,
+      "summary": "大妈果然还是很顶！",
+      "summary_zh": "大妈果然还是很顶！"
+    },
     {
       "id": "925eeeed598b",
       "title": "Free-plan limits are the real price of AI tools",
@@ -522,19 +535,6 @@
       "summary": "Matrix-free geometric multigrid for diffusion and elasticity on voxel grids, CPU and GPU",
       "title_zh": "SciML/VoxelMultigrid.jl：用于体素网格、CPU 和 GPU 上的扩散和弹性的无矩阵几何多重网格",
       "summary_zh": "用于体素网格、CPU 和 GPU 上的扩散和弹性的无矩阵几何多重网格"
-    },
-    {
-      "id": "77500ff78e53",
-      "title": "OpenAI Skydive 的 7 个免费开源替代品 留档",
-      "url": "https://www.nodeseek.com/post-1149339-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797990420,
-      "fetched_at": 1797990486,
-      "summary": "Skydive是让AI看着屏幕、听你指令替你操作电脑的功能，以下是它的开源替代品。Freefall：动口就能操作电脑，模型可自由更换，以Mac为主，Windows、Linux为预览版。OpenSky：支持三大桌面系统的语音或打字助手，Mac和Windows下载本地模型后可离线使用",
-      "summary_zh": "Skydive是让AI看着屏幕、听你指令替你操作电脑的功能，以下是它的开源替代品。Freefall：动口就能操作电脑，模型可自由更换，以Mac为主，Windows、Linux为预览版。OpenSky：支持三大桌面系统的语音或打字助手，Mac和Windows下载本地模型后可离线使用"
     },
     {
       "id": "2e9f7e7c90de",
