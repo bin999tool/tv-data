@@ -1,8 +1,22 @@
 {
-  "version": 344,
-  "updatedAt": "2026-12-23T13:19:56+08:00",
-  "fingerprint": "04df066cab81fced3c9800704fc01143f70157d7e5526fb6bb5a817700d2d298",
+  "version": 345,
+  "updatedAt": "2026-12-23T15:10:12+08:00",
+  "fingerprint": "f3705ee2f1cf21f615dfd3b17a804b4109576ce10c5eae29cd8c8ca2be0893d7",
   "items": [
+    {
+      "id": "2d01bfc001c0",
+      "title": "Free, signed PHP 7.4 security updates for CentOS 7 (rebuild of Remi's latest PHP 7.4)",
+      "url": "https://lowendtalk.com/discussion/225424/free-signed-php-7-4-security-updates-for-centos-7-rebuild-of-remi-039-s-latest-php-7-4",
+      "source": "LowEndTalk",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798004550,
+      "fetched_at": 1798009736,
+      "summary": "If you still have CentOS 7 servers running sites on Remi's PHP 7.4, you have probably noticed that Remi's CentOS 7 repository stopped at 7.4",
+      "summary_zh": "如果您仍然有 CentOS 7 服务器在 Remi 的 PHP 7.4 上运行站点，您可能已经注意到 Remi 的 CentOS 7 存储库停止在 7.4 上",
+      "title_zh": "适用于 CentOS 7 的免费签名 PHP 7.4 安全更新（Remi 最新 PHP 7.4 的重建）"
+    },
     {
       "id": "824fa885aff4",
       "title": "muse比gemini好在哪？",
@@ -40,8 +54,8 @@
       "ts": 1798000367,
       "fetched_at": 1798003155,
       "summary": "If you build small apps on Supabase, you hit the project limit sooner than you expect. The free plan allows two active free projects, and on",
-      "summary_zh": "如果您在 Supabase 上构建小型应用程序，您会比预期更快达到项目限制。免费计划允许两个活跃的免费项目，并且",
-      "title_zh": "运行两个以上的 Supabase 项目，无需按项目付费"
+      "title_zh": "运行两个以上的 Supabase 项目，无需按项目付费",
+      "summary_zh": "如果您在 Supabase 上构建小型应用程序，您会比预期更快达到项目限制。免费计划允许两个活跃的免费项目，并且"
     },
     {
       "id": "7376e1560b15",
@@ -1221,20 +1235,5 @@
       "summary_zh": "朋友及其代理人的免费群聊"
     }
   ],
-  "held": [
-    {
-      "id": "d3fd83f3802f",
-      "title": "Monid: Free Social API",
-      "url": "https://www.producthunt.com/products/monid",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797403177,
-      "fetched_at": 1797240702,
-      "summary": "Scrape TikTok, YouTube, Reddit for free.",
-      "title_zh": "Monid: Free Social API：免费抓取 TikTok、YouTube、Reddit。",
-      "summary_zh": "免费抓取 TikTok、YouTube、Reddit。"
-    }
-  ]
+  "held": []
 }
