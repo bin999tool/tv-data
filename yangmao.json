@@ -1,8 +1,34 @@
 {
-  "version": 348,
-  "updatedAt": "2026-12-23T18:08:26+08:00",
-  "fingerprint": "c13a3d8ac239d97d52976099060de3951c473c095c03cc31d42962a13269db87",
+  "version": 349,
+  "updatedAt": "2026-12-23T19:36:52+08:00",
+  "fingerprint": "153187b1b0810d1e4a12ddd23bac5d0063763f578d162c8309f02dc215b84ba5",
   "items": [
+    {
+      "id": "263e8af4eba3",
+      "title": "240出bero 9.9O 剩余110天",
+      "url": "https://www.nodeseek.com/post-1150819-1",
+      "source": "NodeSeek",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798025456,
+      "fetched_at": 1798025750,
+      "summary": "NQ:https://www.nodeseek.com/post-1150781-1-1口令，NS邮箱push，开了自动8折续费号里还有1o余额今天还有20%充值赠送，充65.2o，就可以自动续费一年",
+      "summary_zh": "（图片内容，点原帖查看）"
+    },
+    {
+      "id": "d6a5b5e8f983",
+      "title": "10r出个shlii的朝鲜免费鸡",
+      "url": "https://www.nodeseek.com/post-1150817-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798025430,
+      "fetched_at": 1798025750,
+      "summary": "push出，包1rpush费口令给我shlii账号名，我push给你",
+      "summary_zh": "push出，包1rpush费口令给我shlii账号名，我push给你"
+    },
     {
       "id": "788d82a7e432",
       "title": "Building Loki Verse: A $0 Open-Source ServiceNow Hands-On Studio with React, AST Diagnostics & Cloudflare KV",
@@ -483,19 +509,6 @@
       "summary_zh": "去年抢了四台29/年的HK,一次没用过，上个月准备登上去看看结果发现要求更新密码需要邮箱验证码，谷歌账号又登不上，就开始申诉邮箱账号。昨天第二次申诉解开了，刚刚登上发现前几天四个小鸡全到期了虽然感觉有点亏，但想想也无所谓了，这一年我都用的免费代理过来的，有鸡也没搭"
     },
     {
-      "id": "60e7f13381d7",
-      "title": "白嫖大半年KFC T1",
-      "url": "https://www.nodeseek.com/post-1148739-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797952834,
-      "fetched_at": 1797953128,
-      "summary": "运气爆棚",
-      "summary_zh": "运气爆棚"
-    },
-    {
       "id": "e61920a718fa",
       "title": "分享下我的 24 小时健身私教，微信搜记运动，功能比训记，练练健身更强，坚持训练可以兑换健身用品",
       "url": "https://www.v2ex.com/t/1266773",
@@ -507,19 +520,6 @@
       "fetched_at": 1797946836,
       "summary": "首页加群，进群送订阅，反馈也送订阅。免费体验 https://i.imgur.com/JDIwiAD.png https://i.imgur.com/628Z00h.png https://i.imgur.com/SjerGW2.png https://i.imgur.com/0",
       "summary_zh": "首页加群，进群送订阅，反馈也送订阅。免费体验"
-    },
-    {
-      "id": "437f10a271f3",
-      "title": "还是腾讯大气直接随便用阿里模型",
-      "url": "https://www.nodeseek.com/post-1148496-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797946525,
-      "fetched_at": 1797946836,
-      "summary": "腾讯上新qwen4-max，虽然模型垃圾。没事啊但是我们阿里很大方，直接把qoder免费用户签到都砍完了腾讯直接偷家上新随便用，不像阿里还有隐藏风控排队",
-      "summary_zh": "腾讯上新qwen4-max，虽然模型垃圾。没事啊但是我们阿里很大方，直接把qoder免费用户签到都砍完了腾讯直接偷家上新随便用，不像阿里还有隐藏风控排队"
     },
     {
       "id": "73d3220f9660",
