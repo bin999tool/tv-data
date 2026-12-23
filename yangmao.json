@@ -1,8 +1,48 @@
 {
-  "version": 341,
-  "updatedAt": "2026-12-23T10:34:56+08:00",
-  "fingerprint": "cd50ba361dcaec7aa60235e54991c87834be8538cda7d25481583678ae98ca1e",
+  "version": 342,
+  "updatedAt": "2026-12-23T11:25:28+08:00",
+  "fingerprint": "8f3e221232b2001a6ad1615ad834edd2e5f88793460b20300d3889af2d78620c",
   "items": [
+    {
+      "id": "cf6e5cbca093",
+      "title": "做了一个免费免注册的 1v1 匿名纯文字聊天站 Two Strangers，配对后给一个共同开场问题破冰",
+      "url": "https://www.v2ex.com/t/1266874",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797994396,
+      "fetched_at": 1797996283,
+      "summary": "平时用匿名文字聊天站，最容易卡在互相发完一句 hi 就冷场。最近做了一个轻量级网页工具 [Two Strangers](https://twostrangers.io/)（ https://twostrangers.io/ ），免费、免注册、仅限 18+，只传纯文字，不涉及摄像头",
+      "summary_zh": "平时用匿名文字聊天站，最容易卡在互相发完一句 hi 就冷场。最近做了一个轻量级网页工具 [Two Strangers]( ），免费、免注册、仅限 18+，只传纯文字，不涉及摄像头"
+    },
+    {
+      "id": "8f7c6e854397",
+      "title": "ToolIndex Update: 217 Tools, 121 Contributors and CI That Checks Every Listing",
+      "url": "https://dev.to/ker102/toolindex-update-217-tools-121-contributors-and-ci-that-checks-every-listing-30gg",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797994122,
+      "fetched_at": 1797996283,
+      "summary": "I'm Kristofer Jussmann, and I build ToolIndex , a free directory of tools that AI agents and developers can use: CLIs, skills, MCP servers,",
+      "summary_zh": "我是 Kristofer Jussmann，我构建了 ToolIndex，这是一个 AI 代理和开发人员可以使用的免费工具目录：CLI、技能、MCP 服务器、",
+      "title_zh": "ToolIndex 更新：217 个工具、121 个贡献者和 CI 检查每个列表"
+    },
+    {
+      "id": "e32ddb8c11ec",
+      "title": "做了个浏览器端 2D/1D 木工板材与线材排料工具 CutListKit，支持英制分数与免费图纸",
+      "url": "https://www.v2ex.com/t/1266865",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797993388,
+      "fetched_at": 1797996283,
+      "summary": "最近做了一个纯浏览器端运行的 2D 板材 + 1D 线材切割排料工具 CutListKit，主要面向木工和 DIY 玩家。 做这个工具的原因挺简单：很多木工在买胶合板或 2x4 木料前，需要算清楚怎么下料最省板、算上锯缝（kerf）损耗和木纹方向。市面上的老工具要么界面还停留在十",
+      "summary_zh": "最近做了一个纯浏览器端运行的 2D 板材 + 1D 线材切割排料工具 CutListKit，主要面向木工和 DIY 玩家。 做这个工具的原因挺简单：很多木工在买胶合板或 2x4 木料前，需要算清楚怎么下料最省板、算上锯缝（kerf）损耗和木纹方向。市面上的老工具要么界面还停留在十"
+    },
     {
       "id": "1bde21c8fa6d",
       "title": "免费muse号",
@@ -526,19 +566,6 @@
       "summary_zh": "前情提要： 发布帖：iFloat：把 Mac 上的任意画面变成画中画，可能是你的下一个日常工具[送码] iFloat 官网： iFloat 核心技术无感源窗口渲染已然泄漏，遂全功能免费开放"
     },
     {
-      "id": "5a45e60f8dbc",
-      "title": "2026 中文电报群与频道实时搜索指南：320 万+ 索引、免费防骗验真与群主拉群领 VIP（DianSou）",
-      "url": "https://dev.to/diansou/2026-zhong-wen-dian-bao-qun-yu-pin-dao-shi-shi-sou-suo-zhi-nan-320-mo-suo-yin-mian-fei-fang-pian-yan-zhen-yu-qun-zhu-la-qun-ling-vipdiansou-aoa",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797896612,
-      "fetched_at": 1797897565,
-      "summary": "中文 Telegram 用户越来越多地通过群组和频道获取资讯、技术资源、学习资料、跨境电商和同城信息。但 Telegram 自带搜索结果很少，也看不出一个频道是真活跃，还是靠刷量、买粉（僵尸粉）堆起来的。 电搜 DianSou 是一个免费的 Telegram 搜索引擎和频道真假粉",
-      "summary_zh": "中文 Telegram 用户越来越多地通过群组和频道获取资讯、技术资源、学习资料、跨境电商和同城信息。但 Telegram 自带搜索结果很少，也看不出一个频道是真活跃，还是靠刷量、买粉（僵尸粉）堆起来的。 电搜 DianSou 是一个免费的 Telegram 搜索引擎和频道真假粉"
-    },
-    {
       "id": "5ef33d75706e",
       "title": "Anthropic推出Opus 5.6和Sonnet 5.6 ，并将额度翻倍至 1 月 3 日，同时赠送一张Full reset重置卡",
       "url": "https://www.nodeseek.com/post-1146699-1",
@@ -825,19 +852,6 @@
       "summary_zh": "免费且无限制的通用视频、音频 (MP3)、照片和个人资料图片下载器 REST API（1,400 多个网站，无需 API 密钥） — 包括"
     },
     {
-      "id": "43457cb1554c",
-      "title": "花了 2 个月做 AI 菜谱书排版工具，先看成品效果，留邮箱送 600 积分",
-      "url": "https://www.v2ex.com/t/1266355",
-      "source": "V2EX",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797840973,
-      "fetched_at": 1797843912,
-      "summary": "老规矩，先放一本刚生成的成品截图给大家看看： ![The Corner Oven 封面与目录](https://oss.bookletai.org/booklet/v2ex/748030615035.png) ![The Corner Oven 第 3-4 页](https://",
-      "summary_zh": "老规矩，先放一本刚生成的成品截图给大家看看： ![The Corner Oven 第 3-4 页](https://"
-    },
-    {
       "id": "2483560a9825",
       "title": "Motionsites-AI/walk-in-skill：Walk-In Skill: make your AI agent build websites people walk into. A free skill for Claude ",
       "url": "https://github.com/Motionsites-AI/walk-in-skill",
@@ -864,19 +878,6 @@
       "summary": "Stop free trial abuse without asking users for a card",
       "title_zh": "Heedeo：停止免费试用而不向用户索要卡的滥用",
       "summary_zh": "停止免费试用而不向用户索要卡的滥用"
-    },
-    {
-      "id": "f778ccd2f294",
-      "title": "零推理成本，零幻觉，完全免费，不限次数",
-      "url": "https://www.v2ex.com/t/1266249",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797823467,
-      "fetched_at": 1797824886,
-      "summary": "经过反复思考，还是决定开源自己的大模型项目 零推理成本，零幻觉，完全免费，不限次数 单方面宣布，人类通往 AGI 的路，多了一条 https://deepsleep.gagalang.cn",
-      "summary_zh": "经过反复思考，还是决定开源自己的大模型项目 零推理成本，零幻觉，完全免费，不限次数 单方面宣布，人类通往 AGI 的路，多了一条"
     },
     {
       "id": "6bcc954d2da5",
