@@ -1,8 +1,34 @@
 {
-  "version": 350,
-  "updatedAt": "2026-12-23T20:21:14+08:00",
-  "fingerprint": "b208c5befcdab53de6b980adcac1d9bcf3cad6265db5573c4f80c236831f7561",
+  "version": 351,
+  "updatedAt": "2026-12-23T21:29:16+08:00",
+  "fingerprint": "91dccd3948dd7677311579c58182e69e711d093de98523bad06134e68c59f622",
   "items": [
+    {
+      "id": "45105c37728b",
+      "title": "千万别去白嫖免费IP",
+      "url": "https://www.nodeseek.com/post-1151052-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798032083,
+      "fetched_at": 1798032482,
+      "summary": "任何能白嫖的免费IP都会把你的号拉入万劫不复之地，那些宣传免费IP白嫖的，他自己都不用",
+      "summary_zh": "任何能白嫖的免费IP都会把你的号拉入万劫不复之地，那些宣传免费IP白嫖的，他自己都不用"
+    },
+    {
+      "id": "c60a104a6548",
+      "title": "做了一个原生嵌在 X 侧边栏的本地优先 Chrome 插件 XPilot：免蓝 V 实时算每小时曝光流速 + 替代 Twemex + 3 个免费 X 网页小工具",
+      "url": "https://www.v2ex.com/t/1267083",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798030490,
+      "fetched_at": 1798032482,
+      "summary": "![XPilot 每小时曝光流速对比](https://xpilot.one/assets/media/xpilot-cover.png) > 🎬 **24 秒实机演示视频**：[点此播放 24s MP4 演示](https://xpilot.one/assets/media/x",
+      "summary_zh": "> 🎬 **24 秒实机演示视频**：[点此播放 24s MP4 演示]("
+    },
     {
       "id": "ee62e0745bc7",
       "title": "白嫖 X Premium",
@@ -496,19 +522,6 @@
       "summary_zh": "昨天发帖问佬现在都用什么pt站有个佬非常慷慨的赠送了我个pt邀请码我120g的磁盘现在还剩6g瞬间填满了剧"
     },
     {
-      "id": "b8a663cb8b36",
-      "title": "Hey Momo，免费用 Claude Opus 5.5 🎁",
-      "url": "https://www.nodeseek.com/post-1148928-1",
-      "source": "NodeSeek",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797958577,
-      "fetched_at": 1797959379,
-      "summary": "https://hey-momo.com/waitlist?invite=a67v2wgts3HeyMomo目前是内测阶段，登录就送5000万Token，背后的模型是ClaudeOpus5.5邀请活动与Muse一模一样每邀请1人，双方各得5000万Token每周可获得10.5亿T",
-      "summary_zh": "（图片内容，点原帖查看）"
-    },
-    {
       "id": "e61920a718fa",
       "title": "分享下我的 24 小时健身私教，微信搜记运动，功能比训记，练练健身更强，坚持训练可以兑换健身用品",
       "url": "https://www.v2ex.com/t/1266773",
@@ -601,19 +614,6 @@
       "summary": "Respuesta rápida: Puedes usar Claude Sonnet 5.6 a $0 en el plan gratuito de claude.ai , y puedes ejecutar tanto Claude Opus 5.6 ( claude-opu",
       "summary_zh": "快速回答：您可以在 claude.ai 的免费计划中以 0 美元的价格使用 Claude Sonnet 5.6，并且您可以运行 Claude Opus 5.6 ( claude-opu",
       "title_zh": "如何免费使用 Claude Opus 5.6 和 Sonnet 5.6 作为调度代理（以及安全的替代方案）"
-    },
-    {
-      "id": "a01ea8750a0d",
-      "title": "Muqun 现在也有个免费的桌面版 app 了",
-      "url": "https://www.v2ex.com/t/1266691",
-      "source": "V2EX",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797928241,
-      "fetched_at": 1797931259,
-      "summary": "我平时会同时开几个编程 agent，Claude Code、Codex、OpenCode 都有，还分散在不同的电脑上。终端标签一多，就分不清哪个跑完了，哪个停在那里等我批准。 所以做了 Muqun（牧群）。之前只有手机 App，上一篇 https://v2ex.com/t/124",
-      "summary_zh": "我平时会同时开几个编程 agent，Claude Code、Codex、OpenCode 都有，还分散在不同的电脑上。终端标签一多，就分不清哪个跑完了，哪个停在那里等我批准。 所以做了 Muqun（牧群）。之前只有手机 App，上一篇"
     },
     {
       "id": "c5fcac251884",
