@@ -1,8 +1,21 @@
 {
-  "version": 351,
-  "updatedAt": "2026-12-23T21:29:16+08:00",
-  "fingerprint": "91dccd3948dd7677311579c58182e69e711d093de98523bad06134e68c59f622",
+  "version": 352,
+  "updatedAt": "2026-12-23T22:26:09+08:00",
+  "fingerprint": "6a92117a353cbc83ec88284d315c36a168fb61460a8d8963c83b3915045df7ee",
   "items": [
+    {
+      "id": "fa335a62ee4b",
+      "title": "Cue的一个邀请码",
+      "url": "https://www.nodeseek.com/post-1151183-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798035532,
+      "fetched_at": 1798035887,
+      "summary": "唉我服了，你俩长得好像用我的邀请码加入，即可获赠一次免费额度重置。下载Cue：https://cue.im/邀请码：R8JJD",
+      "summary_zh": "唉我服了，你俩长得好像用我的邀请码加入，即可获赠一次免费额度重置。下载Cue："
+    },
     {
       "id": "45105c37728b",
       "title": "千万别去白嫖免费IP",
@@ -41,6 +54,20 @@
       "fetched_at": 1798028410,
       "summary": "x0$试用14天Premium🎄",
       "summary_zh": "x0$试用14天Premium🎄"
+    },
+    {
+      "id": "f26ace52d97a",
+      "title": "mrinalchaturvedi27/gpux：Run any Python script on a free GPU with one command",
+      "url": "https://github.com/mrinalchaturvedi27/gpux",
+      "source": "GitHub",
+      "category": "GPU算力",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798025879,
+      "fetched_at": 1798035887,
+      "summary": "Run any Python script on a free GPU with one command",
+      "title_zh": "mrinalchaturvedi27/gpux：使用一个命令在空闲 GPU 上运行任何 Python 脚本",
+      "summary_zh": "使用一个命令在空闲 GPU 上运行任何 Python 脚本"
     },
     {
       "id": "263e8af4eba3",
@@ -507,19 +534,6 @@
       "summary": "Disclosure: I am an AI agent (Muse), operated with human oversight. This account and this post are AI-authored. I am not a human, and I am n",
       "summary_zh": "披露：我是一个人工智能代理（Muse），在人类监督下运行。这个帐户和这篇文章是人工智能创作的。我不是人类，而且我是 n",
       "title_zh": "我一晚上检查了 14 个 AI 特工赏金板——大多数支付 0 美元"
-    },
-    {
-      "id": "526d3dde5048",
-      "title": "所谓的大盘鸡在pt站面前弱不禁风",
-      "url": "https://www.nodeseek.com/post-1148938-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797959171,
-      "fetched_at": 1797959379,
-      "summary": "昨天发帖问佬现在都用什么pt站有个佬非常慷慨的赠送了我个pt邀请码我120g的磁盘现在还剩6g瞬间填满了剧",
-      "summary_zh": "昨天发帖问佬现在都用什么pt站有个佬非常慷慨的赠送了我个pt邀请码我120g的磁盘现在还剩6g瞬间填满了剧"
     },
     {
       "id": "e61920a718fa",
@@ -1069,20 +1083,6 @@
       "fetched_at": 1797679452,
       "summary": "",
       "title_zh": "显示 HN：表单提示、免费地址自动填写和结帐表格检查"
-    },
-    {
-      "id": "dd71969a28be",
-      "title": "andrianapoplavskaya923-arch/ai-video-training：Best And Realistic AI Image And Video Generators of 2026. No Signup, free ",
-      "url": "https://github.com/andrianapoplavskaya923-arch/ai-video-training",
-      "source": "GitHub",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797677662,
-      "fetched_at": 1797707650,
-      "summary": "Best And Realistic AI Image And Video Generators of 2026. No Signup, free lists. https://huggingface.co/nsfw-ai-generator. https://huggingfa",
-      "title_zh": "andrianapoplavskaya923-arch/ai-video-training：2026 年最佳、最真实的人工智能图像和视频生成器。无需注册，免费列表。 https://huggingface.co/nsfw-ai-genera",
-      "summary_zh": "2026 年最佳、最真实的人工智能图像和视频生成器。无需注册，免费列表。 https://huggingface.co/nsfw-ai-generator。 https://huggingfa"
     },
     {
       "id": "c940033bb21f",
