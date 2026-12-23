@@ -1,8 +1,62 @@
 {
-  "version": 342,
-  "updatedAt": "2026-12-23T11:25:28+08:00",
-  "fingerprint": "8f3e221232b2001a6ad1615ad834edd2e5f88793460b20300d3889af2d78620c",
+  "version": 343,
+  "updatedAt": "2026-12-23T12:21:56+08:00",
+  "fingerprint": "7420ef6ec439f4d3fc3a464d6388b7bb51482f01eeb00e2872c887692b483897",
   "items": [
+    {
+      "id": "7376e1560b15",
+      "title": "Free CRM Software for Small Businesses: What \"Free\" Really Means",
+      "url": "https://dev.to/sreethulkrishna/free-crm-software-for-small-businesses-what-free-really-means-585h",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797997511,
+      "fetched_at": 1797999663,
+      "summary": "\"Free CRM\" is one of the most searched phrases in business software, and it hides three different offers. Before a small business picks one,",
+      "summary_zh": "“免费 CRM”是商业软件中搜索次数最多的短语之一，它隐藏了三种不同的优惠。在小企业选择之前，",
+      "title_zh": "适用于小型企业的免费 CRM 软件：“免费”的真正含义是什么"
+    },
+    {
+      "id": "9df58911f53a",
+      "title": "AgyProxy 使用一周技术复盘：整理了 Win/Mac/ Linux 端 Antigravity 局部代理最常见的 5 个坑",
+      "url": "https://www.v2ex.com/t/1266900",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797996934,
+      "fetched_at": 1797999663,
+      "summary": "上周把给 Antigravity（桌面端 + `agy` CLI）做局部代理的免费小工具 AgyProxy v2.0.0 发出来后，这一周在 macOS、Windows 11（含 WSL2）和 Linux 环境下持续实测，发现大部分「代理配不通」其实不是节点本身挂了，而是卡在 E",
+      "summary_zh": "上周把给 Antigravity（桌面端 + `agy` CLI）做局部代理的免费小工具 AgyProxy v2.0.0 发出来后，这一周在 macOS、Windows 11（含 WSL2）和 Linux 环境下持续实测，发现大部分「代理配不通」其实不是节点本身挂了，而是卡在 E"
+    },
+    {
+      "id": "bdc2c38d7519",
+      "title": "Free LLM API update (Dec 23, 2026): Kimi K3.2 Flash lands in-app, GLM 5.3 & INTELLECT-4 free on OpenRouter",
+      "url": "https://dev.to/xdguo19/free-llm-api-update-dec-23-2026-kimi-k32-flash-lands-in-app-glm-53-intellect-4-free-on-56aj",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797996454,
+      "fetched_at": 1797999663,
+      "summary": "A short daily note from freellm.top, a free-LLM-API directory I build and maintain myself. Figures below were checked against official provi",
+      "summary_zh": "来自 freellm.top 的简短每日笔记，这是我自己构建和维护的免费 LLM-API 目录。以下数据均根据官方规定核对",
+      "title_zh": "免费 LLM API 更新（2026 年 12 月 23 日）：Kimi K3.2 Flash 登陆应用程序，GLM 5.3 和 INTELLECT-4 在 OpenRouter 上免费"
+    },
+    {
+      "id": "19924460b133",
+      "title": "[iOS] 有迹 CuePhoto：AI 给照片打关键词，写进系统相册离线可搜，1 月 1 日前兑换码送 3 个月 Pro",
+      "url": "https://www.v2ex.com/t/1266896",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "2027-01-01",
+      "ts": 1797996247,
+      "fetched_at": 1797999663,
+      "summary": "有迹（CuePhoto）是一个给照片自动打标的 iOS App：AI 看过照片后，把关键词和一句说明直接写进系统「照片」的元数据（IPTC/XMP）。之后在系统相册里就能按这些词搜到，导出时也跟着照片走。 **AI 打标** - 选一批照片或视频，或让自动打标跑完整个图库 - 每",
+      "summary_zh": "有迹（CuePhoto）是一个给照片自动打标的 iOS App：AI 看过照片后，把关键词和一句说明直接写进系统「照片」的元数据（IPTC/XMP）。之后在系统相册里就能按这些词搜到，导出时也跟着照片走。 **AI 打标** - 选一批照片或视频，或让自动打标跑完整个图库 - 每"
+    },
     {
       "id": "cf6e5cbca093",
       "title": "做了一个免费免注册的 1v1 匿名纯文字聊天站 Two Strangers，配对后给一个共同开场问题破冰",
@@ -511,34 +565,6 @@
       "title_zh": "Docker Desktop 的免费套餐仅限 250 名员工。你的退出计划是什么？"
     },
     {
-      "id": "8ed41a0975b0",
-      "title": "Help Shape 329 Free Browser Tools: PaneTool Opens a \"1st Co-Creator Spot\" on Every Tool",
-      "url": "https://dev.to/skillhey/help-shape-329-free-browser-tools-panetool-opens-a-1st-co-creator-spot-on-every-tool-1ab3",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797914639,
-      "fetched_at": 1797916999,
-      "summary": "Most online file tools make you fit their workflow. PaneTool is trying the other direction. PaneTool is a free, MIT open-source collection o",
-      "summary_zh": "大多数在线文件工具都可以让您适应他们的工作流程。 PaneTool 正在尝试另一个方向。 PaneTool 是一个免费的 MIT 开源集合",
-      "title_zh": "帮助 Shape 329 免费浏览器工具：PaneTool 在每个工具上打开“第一个共同创建者位置”"
-    },
-    {
-      "id": "58f56d20aadb",
-      "title": "Facial detection software: free tools, open-source libraries and face detection APIs compared",
-      "url": "https://dev.to/sightradar/facial-detection-software-free-tools-open-source-libraries-and-face-detection-apis-compared-5798",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797913004,
-      "fetched_at": 1797913701,
-      "summary": "First published on the SightRadar blog . We build SightRadar, a face recognition API, and it is used in the examples below. TL;DR Facial det",
-      "title_zh": "面部检测软件：免费工具、开源库和面部检测 API 比较",
-      "summary_zh": "首次发布于 SightRadar 博客。我们构建了 SightRadar，一个人脸识别 API，并在下面的示例中使用它。 TL;DR 面部检测"
-    },
-    {
       "id": "17e59ebff4de",
       "title": "rmcf1/costco-adjust：A free, local-first, self-hosted Costco 30-day price adjustment tracker.",
       "url": "https://github.com/rmcf1/costco-adjust",
@@ -784,19 +810,6 @@
       "summary_zh": "免费、开源、可逆的 Windows 10/11 优化器、NVIDIA GPU 调谐器、网络/缓冲区膨胀诊断、运行状况评分和维护套件"
     },
     {
-      "id": "568b2dced39c",
-      "title": "[送 20 个年码] 给抖音做了个 LSPosed 模块 Doula：横屏视频全屏沉浸，直播礼物特效本地免费预览",
-      "url": "https://www.v2ex.com/t/1266406",
-      "source": "V2EX",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797847422,
-      "fetched_at": 1797850607,
-      "summary": "横着拍的视频，竖着拿手机看，上下空了好大两块。放大吧，左右两边又被裁掉了。能不能把视频原样留着，拿它自己的画面填一下空白？ 这就是我给 **Doula** 做的「全屏沉浸」。中间的视频不拉伸、不裁边，上下铺一层跟着视频动的模糊背景。这个是 Pro 功能。如果你只是嫌右边那排按钮挡",
-      "summary_zh": "横着拍的视频，竖着拿手机看，上下空了好大两块。放大吧，左右两边又被裁掉了。能不能把视频原样留着，拿它自己的画面填一下空白？ 这就是我给 **Doula** 做的「全屏沉浸」。中间的视频不拉伸、不裁边，上下铺一层跟着视频动的模糊背景。这个是 Pro 功能。如果你只是嫌右边那排按钮挡"
-    },
-    {
       "id": "c4d8a659146a",
       "title": "Request for Free VPS Sponsorship – NIKO Mining Network",
       "url": "https://lowendtalk.com/discussion/225290/request-for-free-vps-sponsorship-niko-mining-network",
@@ -809,19 +822,6 @@
       "summary": "Subject: Request for Free VPS Sponsorship – NIKO Mining Network Hello LowEndTalk Community, My name is Aleksandar, and I am the creator of N",
       "title_zh": "请求免费 VPS 赞助 – NIKO 挖矿网络",
       "summary_zh": "主题：请求免费 VPS 赞助 – NIKO 挖矿网络 你好 LowEndTalk 社区，我的名字是 Aleksandar，我是 N 的创建者"
-    },
-    {
-      "id": "5aa62d494369",
-      "title": "一款免费在线数字逻辑推理网页游戏",
-      "url": "https://www.v2ex.com/t/1266400",
-      "source": "V2EX",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797846349,
-      "fetched_at": 1797847344,
-      "summary": "guess.zorezoro.com（Password Cracker）网站介绍 该网站是一款免费在线数字逻辑推理网页游戏，改编自经典纸笔游戏「公牛与母牛（Bulls and Cows）」，中文页面地址为：https://guess.zorezoro.com/zh 。它不是真实密",
-      "summary_zh": "guess.zorezoro.com（Password Cracker）网站介绍 该网站是一款免费在线数字逻辑推理网页游戏，改编自经典纸笔游戏「公牛与母牛（Bulls and Cows）」，中文页面地址为： 。它不是真实密"
     },
     {
       "id": "33574f69e792",
