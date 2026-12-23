@@ -1,8 +1,49 @@
 {
-  "version": 352,
-  "updatedAt": "2026-12-23T22:26:09+08:00",
-  "fingerprint": "6a92117a353cbc83ec88284d315c36a168fb61460a8d8963c83b3915045df7ee",
+  "version": 353,
+  "updatedAt": "2026-12-23T23:18:16+08:00",
+  "fingerprint": "8237f19ccc9c2073e5e1f4b513e3fee39ec38f3e0fcd442d11a6086b01256402",
   "items": [
+    {
+      "id": "402795a0b2e1",
+      "title": "I checked 781 robots.txt files to see who blocks AI bots",
+      "url": "https://dev.to/anurag_jinv_9da67de9a9aea/i-checked-781-robotstxt-files-to-see-who-blocks-ai-bots-49d3",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798038615,
+      "fetched_at": 1798039023,
+      "summary": "Hi everyone! I'm the founder of Botiq , a set of free browser tools for developers and site owners. I recently checked 781 robots.txt files",
+      "summary_zh": "大家好！我是 Botiq 的创始人，Botiq 是一套为开发人员和网站所有者提供的免费浏览器工具。我最近检查了 781 个 robots.txt 文件",
+      "title_zh": "我检查了 781 个 robots.txt 文件，看看谁阻止了 AI 机器人"
+    },
+    {
+      "id": "bc1b4be4af18",
+      "title": "Live Authorize.Net Sandbox Diff: Fixing Visa CEDP Level 3 (AnetApiSchema.xsd Key Order, 30-Line Cap & $0 Resale Tax)",
+      "url": "https://dev.to/vinzify/live-authorizenet-sandbox-diff-fixing-visa-cedp-level-3-anetapischemaxsd-key-order-30-line-cap-4783",
+      "source": "Dev.to",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798038581,
+      "fetched_at": 1798039023,
+      "summary": "Since Visa retired legacy Level 2 on April 17, 2026 and rolled out its Commercial Enhanced Data Program (CEDP), a surprising number of B2B m",
+      "summary_zh": "自 Visa 于 2026 年 4 月 17 日停用旧的 2 级并推出其商业增强数据计划 (CEDP) 以来，数量惊人的 B2B",
+      "title_zh": "实时 Authorize.Net 沙盒差异：修复 Visa CEDP 3 级（AnetApiSchema.xsd 密钥订单、30 行上限和 0 美元转售税）"
+    },
+    {
+      "id": "809ff9c327ec",
+      "title": "Show HN: Call the touchdown – 27 LEFT · Free 747 landing game",
+      "url": "https://wudwerd.github.io/27-left/touchdown/",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798036331,
+      "fetched_at": 1798039023,
+      "summary": "",
+      "title_zh": "Show HN：触地得分 – 27 LEFT · 免费 747 着陆游戏"
+    },
     {
       "id": "fa335a62ee4b",
       "title": "Cue的一个邀请码",
@@ -630,34 +671,6 @@
       "title_zh": "如何免费使用 Claude Opus 5.6 和 Sonnet 5.6 作为调度代理（以及安全的替代方案）"
     },
     {
-      "id": "c5fcac251884",
-      "title": "Claude Opus 5.6 and Sonnet 5.6: Prices, Free Plan, Limits",
-      "url": "https://dev.to/abdullah_almania_be4b69d4/claude-opus-56-and-sonnet-56-prices-free-plan-limits-ib3",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797925190,
-      "fetched_at": 1797928199,
-      "summary": "Originally published on ClueTrove . Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6 on Dec. 21, 2026. Opus 5.6 is a substantial ste",
-      "summary_zh": "最初发表在 ClueTrove 上。 Anthropic 于 2026 年 12 月 21 日发布了 Claude Opus 5.6 和 Claude Sonnet 5.6。Opus 5.6 是一个实质性的版本",
-      "title_zh": "Claude Opus 5.6 和 Sonnet 5.6：价格、免费计划、限制"
-    },
-    {
-      "id": "a0d8ba2c911a",
-      "title": "Free YouTube Transcript Generator With No Sign-Up",
-      "url": "https://dev.to/wang_fei/free-youtube-transcript-generator-with-no-sign-up-m23",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797924838,
-      "fetched_at": 1797928199,
-      "summary": "Getting the words out of a YouTube video is often harder than finding the video. Lectures, conference talks and podcasts are full of useful",
-      "summary_zh": "从 YouTube 视频中提取文字通常比找到视频更难。讲座、会议演讲和播客充满了有用的内容",
-      "title_zh": "免费 YouTube 脚本生成器，无需注册"
-    },
-    {
       "id": "17e59ebff4de",
       "title": "rmcf1/costco-adjust：A free, local-first, self-hosted Costco 30-day price adjustment tracker.",
       "url": "https://github.com/rmcf1/costco-adjust",
@@ -1150,19 +1163,6 @@
       "fetched_at": 1797607279,
       "summary": "",
       "title_zh": "Show HN：自托管反欺诈可阻止机器人农场滥用免费试用"
-    },
-    {
-      "id": "f5051b22bc39",
-      "title": "Show HN: Colorize.photos – Free AI tool to colorize black and white photos",
-      "url": "https://colorize.photos/",
-      "source": "Hacker News",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797597388,
-      "fetched_at": 1797598577,
-      "summary": "",
-      "title_zh": "Show HN：Colorize.photos – 免费 AI 工具，用于为黑白照片着色"
     },
     {
       "id": "753143f3ff60",
