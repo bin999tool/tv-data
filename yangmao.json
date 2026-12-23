@@ -1,8 +1,62 @@
 {
-  "version": 353,
-  "updatedAt": "2026-12-23T23:18:16+08:00",
-  "fingerprint": "8237f19ccc9c2073e5e1f4b513e3fee39ec38f3e0fcd442d11a6086b01256402",
+  "version": 354,
+  "updatedAt": "2026-12-24T00:08:56+08:00",
+  "fingerprint": "a05465ec34cc468c4a92a434ed45c0072cf4508dc81157bcf27c1810e45518df",
   "items": [
+    {
+      "id": "2ea211b857b8",
+      "title": "I keep a list of AI APIs that are actually free (no card, no trial countdown)",
+      "url": "https://dev.to/cloudtabapp/i-keep-a-list-of-ai-apis-that-are-actually-free-no-card-no-trial-countdown-47g0",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798042053,
+      "fetched_at": 1798042029,
+      "summary": "Every few months I go hunting for a free LLM API for some side project, and every time I end up re-checking the same ten sites because I nev",
+      "summary_zh": "每隔几个月，我都会为某个副项目寻找免费的 LLM API，每次我最终都会重新检查相同的十个网站，因为我从来没有",
+      "title_zh": "我保留了一份实际上免费的 AI API 列表（无卡，无试用倒计时）"
+    },
+    {
+      "id": "e4f6d662b8e2",
+      "title": "阿里云那个免费3个月的vps你们都领了么",
+      "url": "https://www.nodeseek.com/post-1151420-1",
+      "source": "NodeSeek",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798041953,
+      "fetched_at": 1798042029,
+      "summary": "2c4g50g的人人可领",
+      "summary_zh": "2c4g50g的人人可领"
+    },
+    {
+      "id": "9ac728e09ece",
+      "title": "自用分流规则集分享，涵盖内容应该是最全的（之一）",
+      "url": "https://www.nodeseek.com/post-1151412-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798041741,
+      "fetched_at": 1798042029,
+      "summary": "刚才在别的贴贴了一个规则被人点赞了，这里完整分享一下自用的最开始用的blackmatrix7，可惜作者已经封库了，作者的新站是https://magicrule.pages.dev/新站由于脚本多，CF每日免费额度常被耗尽导致打不开网页，现在好像进去也看不见其他规则了，看后续吧继",
+      "summary_zh": "刚才在别的贴贴了一个规则被人点赞了，这里完整分享一下自用的最开始用的blackmatrix7，可惜作者已经封库了，作者的新站是"
+    },
+    {
+      "id": "a8e6bf848f30",
+      "title": "Show HN: Free API service that let's you identify AI and scrapers",
+      "url": "https://news.ycombinator.com/item?id=51024341",
+      "source": "Hacker News",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798039574,
+      "fetched_at": 1798042029,
+      "summary": "With AI bots and scrapers becoming more common than ever, I thought I'd share a service I've been running for about a year now. It provides",
+      "summary_zh": "随着人工智能机器人和抓取工具变得比以往任何时候都更加普遍，我想我应该分享一项我已经运行了大约一年的服务。它提供",
+      "title_zh": "Show HN：免费 API 服务，让您识别 AI 和爬虫"
+    },
     {
       "id": "402795a0b2e1",
       "title": "I checked 781 robots.txt files to see who blocks AI bots",
@@ -403,6 +457,20 @@
       "summary_zh": "送50个muse账号，前面手机号后面接码链接14437643822----"
     },
     {
+      "id": "8f027d901dfe",
+      "title": "SciML/VoxelMultigrid.jl：Matrix-free geometric multigrid for diffusion and elasticity on voxel grids, CPU and GPU",
+      "url": "https://github.com/SciML/VoxelMultigrid.jl",
+      "source": "GitHub",
+      "category": "GPU算力",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797990623,
+      "fetched_at": 1798042029,
+      "summary": "Matrix-free geometric multigrid for diffusion and elasticity on voxel grids, CPU and GPU",
+      "title_zh": "SciML/VoxelMultigrid.jl：用于体素网格、CPU 和 GPU 上的扩散和弹性的无矩阵几何多重网格",
+      "summary_zh": "用于体素网格、CPU 和 GPU 上的扩散和弹性的无矩阵几何多重网格"
+    },
+    {
       "id": "77500ff78e53",
       "title": "OpenAI Skydive 的 7 个免费开源替代品 留档",
       "url": "https://www.nodeseek.com/post-1149339-1",
@@ -455,18 +523,6 @@
       "summary_zh": "0元一年pro真香免费不杀,付费得杀?谷歌好奇怪"
     },
     {
-      "id": "195eaefd3576",
-      "title": "HubSpot 白嫖12个月，还是白嫖一个月。",
-      "url": "https://www.nodeseek.com/post-1149207-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797985991,
-      "fetched_at": 1797986558,
-      "summary": ""
-    },
-    {
       "id": "93d9ae4f4368",
       "title": "A reproducible benchmark for PDF, HTML, JSON and Markdown tools: 12 wins, 4 losses, 17 ties",
       "url": "https://dev.to/tidybytetools/a-reproducible-benchmark-for-pdf-html-json-and-markdown-tools-12-wins-4-losses-17-ties-53d8",
@@ -493,19 +549,6 @@
       "summary": "Finding good Telegram channels and groups in 2026 is harder than it looks. Search inside Telegram is limited, random invite links get shared",
       "summary_zh": "2026 年寻找好的 Telegram 频道和群组比看起来更难。 Telegram 内部搜索有限，随机邀请链接被共享",
       "title_zh": "2026 年最佳 Telegram 频道和群组（60 个精选类别：加密货币、人工智能、电影、工作）+ 免费 Fake-Sub Checker"
-    },
-    {
-      "id": "9ca538b41e76",
-      "title": "【投票】 HubSpot 0元12个月 gpt team 退款情况",
-      "url": "https://www.nodeseek.com/post-1149105-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797974005,
-      "fetched_at": 1797976511,
-      "summary": "HubSpot已承认活动过期、是他们的失误、全额退款、不再发码、相关工单全部关闭。不确定后续OpenAI官方会不会收回这一批已激活的Team（目前0元48个月的Team还未收回）nsapp://vote?id=3783",
-      "summary_zh": "HubSpot已承认活动过期、是他们的失误、全额退款、不再发码、相关工单全部关闭。不确定后续OpenAI官方会不会收回这一批已激活的Team（目前0元48个月的Team还未收回）nsapp://vote?id=3783"
     },
     {
       "id": "a45b7c17520e",
@@ -655,20 +698,6 @@
       "summary": "enough with the form hosts Signed-off-by: R.I.Pienaar <rip@devco.net>",
       "title_zh": "免费服务清单更新：主机表单就足够了 签署人：R.I.Pienaar",
       "summary_zh": "主机表单就足够了 签署人：R.I.Pienaar"
-    },
-    {
-      "id": "2b227faecb4e",
-      "title": "Cómo usar Claude Opus 5.6 y Sonnet 5.6 gratis para agentes de programación (y alternativas seguras)",
-      "url": "https://dev.to/roobia/como-usar-claude-opus-56-y-sonnet-56-gratis-para-agentes-de-programacion-y-alternativas-seguras-2ofa",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797930717,
-      "fetched_at": 1797931259,
-      "summary": "Respuesta rápida: Puedes usar Claude Sonnet 5.6 a $0 en el plan gratuito de claude.ai , y puedes ejecutar tanto Claude Opus 5.6 ( claude-opu",
-      "summary_zh": "快速回答：您可以在 claude.ai 的免费计划中以 0 美元的价格使用 Claude Sonnet 5.6，并且您可以运行 Claude Opus 5.6 ( claude-opu",
-      "title_zh": "如何免费使用 Claude Opus 5.6 和 Sonnet 5.6 作为调度代理（以及安全的替代方案）"
     },
     {
       "id": "17e59ebff4de",
@@ -1071,20 +1100,6 @@
       "title_zh": "Agentcheck：AI 代理可读网站的免费检查器"
     },
     {
-      "id": "f6ab6983b57a",
-      "title": "xpowner99090/Free-Fire-Jwt-Api-：Free Fire Jwt Api source Code Ob56",
-      "url": "https://github.com/xpowner99090/Free-Fire-Jwt-Api-",
-      "source": "GitHub",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797684549,
-      "fetched_at": 1797686599,
-      "summary": "Free Fire Jwt Api source Code Ob56",
-      "title_zh": "xpowner99090/Free-Fire-Jwt-Api-：免费 Fire Jwt Api 源代码 Ob56",
-      "summary_zh": "免费 Fire Jwt Api 源代码 Ob56"
-    },
-    {
       "id": "b3ff97b0a9da",
       "title": "Show HN: Formhint, free address autocomplete and checks for checkout forms",
       "url": "https://github.com/formhint",
@@ -1150,19 +1165,6 @@
       "fetched_at": 1797609898,
       "summary": "",
       "title_zh": "PiCockpit 将于一月一号结束免费套餐"
-    },
-    {
-      "id": "139677b874c4",
-      "title": "Show HN: Self-hosted antifraud that stops bot farms from abusing free trials",
-      "url": "https://github.com/SignalGate/signalgate",
-      "source": "Hacker News",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797606867,
-      "fetched_at": 1797607279,
-      "summary": "",
-      "title_zh": "Show HN：自托管反欺诈可阻止机器人农场滥用免费试用"
     },
     {
       "id": "753143f3ff60",
