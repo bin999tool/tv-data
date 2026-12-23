@@ -1,8 +1,21 @@
 {
-  "version": 359,
-  "updatedAt": "2026-12-24T06:09:03+08:00",
-  "fingerprint": "636800aafd991dead1396f7808df79a99c5d9ba30b11bfcad31519d2ca6b0d84",
+  "version": 360,
+  "updatedAt": "2026-12-24T06:47:27+08:00",
+  "fingerprint": "85904571b18ba8b856c046d30d6535228dd8c2dde7f32fe1bfd6c2cd60da9e72",
   "items": [
+    {
+      "id": "ae8f8825dc43",
+      "title": "Devin 免费领 $200 额度，可用 opus 5.6 和 6.3a",
+      "url": "https://www.nodeseek.com/post-1151658-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798065500,
+      "fetched_at": 1798066002,
+      "summary": "Devin最近上了FreewithChatGPT活动，免绑卡送$200Cloudcredit（30天有效），可用GPT-6.3Astra（6.3a）和ClaudeOpus5.6。准备工作一个邮箱（注册Devin）一个GitHub账号一个已订阅付费计划的ChatGPT账号（买的日抛",
+      "summary_zh": "Devin最近上了FreewithChatGPT活动，免绑卡送$200Cloudcredit（30天有效），可用GPT-6.3Astra（6.3a）和ClaudeOpus5.6。准备工作一个邮箱（注册Devin）一个GitHub账号一个已订阅付费计划的ChatGPT账号（买的日抛"
+    },
     {
       "id": "f92693ff15e3",
       "title": "免费GPT-6.3 Astra 中转站",
@@ -27,8 +40,8 @@
       "ts": 1798061978,
       "fetched_at": 1798063675,
       "summary": "Hello, It's a really feature-rich iPhone and Android screen recorder and streaming. Free app, with pretty generous free tier https://demosco",
-      "summary_zh": "您好，这是一款功能非常丰富的 iPhone 和 Android 屏幕录像机和流媒体软件。免费应用程序，具有相当慷慨的免费套餐",
-      "title_zh": "Show HN：我为 iOS 制作了自己的 OBS"
+      "title_zh": "Show HN：我为 iOS 制作了自己的 OBS",
+      "summary_zh": "您好，这是一款功能非常丰富的 iPhone 和 Android 屏幕录像机和流媒体软件。免费应用程序，具有相当慷慨的免费套餐"
     },
     {
       "id": "a03df9097028",
@@ -442,19 +455,6 @@
       "summary": "If you still have CentOS 7 servers running sites on Remi's PHP 7.4, you have probably noticed that Remi's CentOS 7 repository stopped at 7.4",
       "title_zh": "适用于 CentOS 7 的免费签名 PHP 7.4 安全更新（Remi 最新 PHP 7.4 的重建）",
       "summary_zh": "如果您仍然有 CentOS 7 服务器在 Remi 的 PHP 7.4 上运行站点，您可能已经注意到 Remi 的 CentOS 7 存储库停止在 7.4 上"
-    },
-    {
-      "id": "824fa885aff4",
-      "title": "muse比gemini好在哪？",
-      "url": "https://www.nodeseek.com/post-1149857-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798002950,
-      "fetched_at": 1798003155,
-      "summary": "rt都是免费号，muse比gemini好在哪？",
-      "summary_zh": "rt都是免费号，muse比gemini好在哪？"
     },
     {
       "id": "5290d689282d",
