@@ -1,8 +1,48 @@
 {
-  "version": 343,
-  "updatedAt": "2026-12-23T12:21:56+08:00",
-  "fingerprint": "7420ef6ec439f4d3fc3a464d6388b7bb51482f01eeb00e2872c887692b483897",
+  "version": 344,
+  "updatedAt": "2026-12-23T13:19:56+08:00",
+  "fingerprint": "04df066cab81fced3c9800704fc01143f70157d7e5526fb6bb5a817700d2d298",
   "items": [
+    {
+      "id": "824fa885aff4",
+      "title": "muse比gemini好在哪？",
+      "url": "https://www.nodeseek.com/post-1149857-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798002950,
+      "fetched_at": 1798003155,
+      "summary": "rt都是免费号，muse比gemini好在哪？",
+      "summary_zh": "rt都是免费号，muse比gemini好在哪？"
+    },
+    {
+      "id": "5290d689282d",
+      "title": "我做了一款 macOS 上的快速预览工具 Peeka，直接按空格预览大多数的文件类型（送 20 份 Pro）",
+      "url": "https://www.v2ex.com/t/1266921",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798000410,
+      "fetched_at": 1798003155,
+      "summary": "大家好，我做了一款 macOS 上的快速预览工具，叫做 Peeka，想分享给大家来使用，马上就元旦了，送大家 20 个 Pro 激活码，欢迎来体验 ## 为什么开发 Peeka 在有开源 quicklook、其他快速预览软件的情况下为什么重复开发 1. 电脑上安装的好多开源 ql",
+      "summary_zh": "大家好，我做了一款 macOS 上的快速预览工具，叫做 Peeka，想分享给大家来使用，马上就元旦了，送大家 20 个 Pro 激活码，欢迎来体验 ## 为什么开发 Peeka 在有开源 quicklook、其他快速预览软件的情况下为什么重复开发 1. 电脑上安装的好多开源 ql"
+    },
+    {
+      "id": "a8d923ae2db4",
+      "title": "Running More Than Two Supabase Projects Without Paying Per Project",
+      "url": "https://dev.to/mahafuz_sheikhrimon_b8f1/running-more-than-two-supabase-projects-without-paying-per-project-16cp",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798000367,
+      "fetched_at": 1798003155,
+      "summary": "If you build small apps on Supabase, you hit the project limit sooner than you expect. The free plan allows two active free projects, and on",
+      "summary_zh": "如果您在 Supabase 上构建小型应用程序，您会比预期更快达到项目限制。免费计划允许两个活跃的免费项目，并且",
+      "title_zh": "运行两个以上的 Supabase 项目，无需按项目付费"
+    },
     {
       "id": "7376e1560b15",
       "title": "Free CRM Software for Small Businesses: What \"Free\" Really Means",
@@ -551,20 +591,6 @@
       "summary_zh": "最近换了 Mac Studio，把用了很久的几个效率工具整理一下，都是免费或开源的，分享给同样用 Mac 的朋友。 **IINA** — macOS 上最好的视频播放器，没有之一。基于 mpv，支持几乎所有格式，界面干净，倍速、字幕、画中画都顺手。装了它就可以告别 VLC 和自带"
     },
     {
-      "id": "1dbc2576da2d",
-      "title": "Docker Desktop's free tier ends at 250 employees. What's your exit plan?",
-      "url": "https://dev.to/necoz/docker-desktops-free-tier-ends-at-250-employees-whats-your-exit-plan-44fn",
-      "source": "Dev.to",
-      "category": "服务器与容器",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797914870,
-      "fetched_at": 1797916999,
-      "summary": "Your company hires its 250th person. Nothing changes on your laptop, but the licence you're using Docker Desktop under may no longer apply.",
-      "summary_zh": "贵公司雇用了第 250 名员工。您的笔记本电脑上没有任何变化，但您使用 Docker Desktop 所依据的许可证可能不再适用。",
-      "title_zh": "Docker Desktop 的免费套餐仅限 250 名员工。你的退出计划是什么？"
-    },
-    {
       "id": "17e59ebff4de",
       "title": "rmcf1/costco-adjust：A free, local-first, self-hosted Costco 30-day price adjustment tracker.",
       "url": "https://github.com/rmcf1/costco-adjust",
@@ -590,19 +616,6 @@
       "fetched_at": 1797907607,
       "summary": "前情提要： 发布帖：iFloat：把 Mac 上的任意画面变成画中画，可能是你的下一个日常工具[送码] https://v2ex.com/t/1261138 iFloat 官网： https://ifloat.app iFloat 核心技术无感源窗口渲染已然泄漏，遂全功能免费开放",
       "summary_zh": "前情提要： 发布帖：iFloat：把 Mac 上的任意画面变成画中画，可能是你的下一个日常工具[送码] iFloat 官网： iFloat 核心技术无感源窗口渲染已然泄漏，遂全功能免费开放"
-    },
-    {
-      "id": "5ef33d75706e",
-      "title": "Anthropic推出Opus 5.6和Sonnet 5.6 ，并将额度翻倍至 1 月 3 日，同时赠送一张Full reset重置卡",
-      "url": "https://www.nodeseek.com/post-1146699-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "2027-01-03",
-      "ts": 1797896524,
-      "fetched_at": 1797897565,
-      "summary": "如果你使用的是符合条件的Pro、Max、Ultra或Team订阅用户，且你的账户在太平洋时间12月21日上午10点前创建，就会自动获得这项福利。本周已使用的额度不会自动重置，剩余的额度进度条的填充速度会减半。如果你的本周额度已用完，可以使用重置卡以两倍额度继续使用。",
-      "summary_zh": "如果你使用的是符合条件的Pro、Max、Ultra或Team订阅用户，且你的账户在太平洋时间12月21日上午10点前创建，就会自动获得这项福利。本周已使用的额度不会自动重置，剩余的额度进度条的填充速度会减半。如果你的本周额度已用完，可以使用重置卡以两倍额度继续使用。"
     },
     {
       "id": "79769eb414ab",
@@ -767,19 +780,6 @@
       "fetched_at": 1797860473,
       "summary": "最近业余时间做了个网页小游戏 **Rate Country**：在世界地图上给 207 个国家和地区打 1 到 10 分，免费，不用注册。 玩法很直接。点地图上的国家，或者按名字搜，点 1 到 10 就会保存分数并跳到下一个。没去过的地方也可以打分，也可以跳过。 全球排名、Wor",
       "summary_zh": "最近业余时间做了个网页小游戏 **Rate Country**：在世界地图上给 207 个国家和地区打 1 到 10 分，免费，不用注册。 玩法很直接。点地图上的国家，或者按名字搜，点 1 到 10 就会保存分数并跳到下一个。没去过的地方也可以打分，也可以跳过。 全球排名、Wor"
-    },
-    {
-      "id": "6a4241a4d1dd",
-      "title": "做了 6 款 100% 离线、无订阅、零云端上传的 VS Code / Cursor / JetBrains 效率插件（附免费浏览器版）",
-      "url": "https://www.v2ex.com/t/1266428",
-      "source": "V2EX",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797856516,
-      "fetched_at": 1797860473,
-      "summary": "平时写代码、看内网业务数据、排查 AI Eval 日志、脱敏生产 `.har` 抓包或检查 `.pem/.crt/.jks` TLS 证书和 Java KeyStore 时，经常被现有工具的几个老毛病劝退： 1. 看 `.xlsx` / `.csv` 的热门插件动不动弹商业水印横",
-      "summary_zh": "平时写代码、看内网业务数据、排查 AI Eval 日志、脱敏生产 `.har` 抓包或检查 `.pem/.crt/.jks` TLS 证书和 Java KeyStore 时，经常被现有工具的几个老毛病劝退： 1. 看 `.xlsx` / `.csv` 的热门插件动不动弹商业水印横"
     },
     {
       "id": "7d3cc6247787",
