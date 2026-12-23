@@ -1,8 +1,48 @@
 {
-  "version": 347,
-  "updatedAt": "2026-12-23T17:11:29+08:00",
-  "fingerprint": "29d17569a844d0be9ec1bc0b6074712dabe24f864a4de684b5b7de6551838338",
+  "version": 348,
+  "updatedAt": "2026-12-23T18:08:26+08:00",
+  "fingerprint": "c13a3d8ac239d97d52976099060de3951c473c095c03cc31d42962a13269db87",
   "items": [
+    {
+      "id": "788d82a7e432",
+      "title": "Building Loki Verse: A $0 Open-Source ServiceNow Hands-On Studio with React, AST Diagnostics & Cloudflare KV",
+      "url": "https://dev.to/lokesh_thota/building-loki-verse-a-0-open-source-servicenow-hands-on-studio-with-react-ast-diagnostics--4914",
+      "source": "Dev.to",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798019756,
+      "fetched_at": 1798020433,
+      "summary": "Most online ServiceNow tutorials teach a syntax snippet in isolation — and leave learners stuck when Production breaks at 3 AM. Loki Verse (",
+      "summary_zh": "大多数在线 ServiceNow 教程都是孤立地教授语法片段，当凌晨 3 点生产中断时，学习者就会陷入困境。洛基诗篇（",
+      "title_zh": "构建 Loki Verse：使用 React、AST 诊断和 Cloudflare KV 的 0 美元开源 ServiceNow 动手工作室"
+    },
+    {
+      "id": "9acd711125f8",
+      "title": "哥大无限别名 @tc.columbia.edu",
+      "url": "https://www.nodeseek.com/post-1150640-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798019742,
+      "fetched_at": 1798020433,
+      "summary": "3600出，一号三大别名，非诚勿扰，我要吃饭，万事AI，海鲜便宜，自撸免费哥伦比亚校友caa.columbia.edu无限别名秒生效官网设置别名哥大二级主域@tc.columbia.edu无限别名秒生效谷歌群组别名附带一个以上的镜像主域别名@tc.edu无限别名秒生效",
+      "summary_zh": "3600出，一号三大别名，非诚勿扰，我要吃饭，万事AI，海鲜便宜，自撸免费哥伦比亚校友caa.columbia.edu无限别名秒生效官网设置别名哥大二级主域@tc.columbia.edu无限别名秒生效谷歌群组别名附带一个以上的镜像主域别名@tc.edu无限别名秒生效"
+    },
+    {
+      "id": "9dd9a3fa53ff",
+      "title": "V2Pal 上架 Google Play 了 - 封闭测试中，求测试人员",
+      "url": "https://www.v2ex.com/t/1267040",
+      "source": "V2EX",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798017610,
+      "fetched_at": 1798020433,
+      "summary": "### 前情提要 https://www.v2ex.com/t/1263510 蹬了一个 V2EX 开源免费的客户端，上架了 apple store，google play 被身份认证拦下来了，今天终于搞定了，求 V 友参与测试，感谢各位。 ### 测试方法 ****第一步***",
+      "summary_zh": "### 前情提要 蹬了一个 V2EX 开源免费的客户端，上架了 apple store，google play 被身份认证拦下来了，今天终于搞定了，求 V 友参与测试，感谢各位。 ### 测试方法 ****第一步***"
+    },
     {
       "id": "1fade2586237",
       "title": "[电表倒转] 德区shopback 120%返现 cyberghost订阅费",
@@ -482,19 +522,6 @@
       "summary_zh": "腾讯上新qwen4-max，虽然模型垃圾。没事啊但是我们阿里很大方，直接把qoder免费用户签到都砍完了腾讯直接偷家上新随便用，不像阿里还有隐藏风控排队"
     },
     {
-      "id": "4a85869a3964",
-      "title": "刚注册了亚马逊云默认选了悉尼",
-      "url": "https://www.nodeseek.com/post-1148491-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797946462,
-      "fetched_at": 1797946836,
-      "summary": "一直在找区域的选项，就是没看到。然后注册完跑到了悉尼，没法切换地区，然后我把项目都删了，现在只能找客服恢复。是不是要升级账号才能换地区，换了地区是不是也一样先消耗赠送的100刀，我看赠送的金额只有半年可用。",
-      "summary_zh": "一直在找区域的选项，就是没看到。然后注册完跑到了悉尼，没法切换地区，然后我把项目都删了，现在只能找客服恢复。是不是要升级账号才能换地区，换了地区是不是也一样先消耗赠送的100刀，我看赠送的金额只有半年可用。"
-    },
-    {
       "id": "73d3220f9660",
       "title": "关于我白嫖半个月 gpt pro 这件事",
       "url": "https://www.v2ex.com/t/1266755",
@@ -615,33 +642,6 @@
       "summary": "Getting the words out of a YouTube video is often harder than finding the video. Lectures, conference talks and podcasts are full of useful",
       "summary_zh": "从 YouTube 视频中提取文字通常比找到视频更难。讲座、会议演讲和播客充满了有用的内容",
       "title_zh": "免费 YouTube 脚本生成器，无需注册"
-    },
-    {
-      "id": "e312b939e9ba",
-      "title": "Gemini API Free Tier: The Real Limits (and the Data Catch)",
-      "url": "https://dev.to/yangkai/gemini-api-free-tier-the-real-limits-and-the-data-catch-ji1",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797918127,
-      "fetched_at": 1797920140,
-      "summary": "Originally published at meetblogging.tech TL;DR Google's Gemini API has a free tier, and you can use it without a credit card: you generate",
-      "summary_zh": "最初发布于 meetblogging.tech TL;DR Google 的 Gemini API 有一个免费层，您无需信用卡即可使用它：您生成",
-      "title_zh": "Gemini API 免费套餐：真正的限制（和数据捕获）"
-    },
-    {
-      "id": "dd1894b451d9",
-      "title": "Mac 上装机必备的 5 个效率工具，用了就回不去",
-      "url": "https://www.v2ex.com/t/1266608",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797916100,
-      "fetched_at": 1797916999,
-      "summary": "最近换了 Mac Studio，把用了很久的几个效率工具整理一下，都是免费或开源的，分享给同样用 Mac 的朋友。 **IINA** — macOS 上最好的视频播放器，没有之一。基于 mpv，支持几乎所有格式，界面干净，倍速、字幕、画中画都顺手。装了它就可以告别 VLC 和自带",
-      "summary_zh": "最近换了 Mac Studio，把用了很久的几个效率工具整理一下，都是免费或开源的，分享给同样用 Mac 的朋友。 **IINA** — macOS 上最好的视频播放器，没有之一。基于 mpv，支持几乎所有格式，界面干净，倍速、字幕、画中画都顺手。装了它就可以告别 VLC 和自带"
     },
     {
       "id": "17e59ebff4de",
