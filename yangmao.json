@@ -1,8 +1,21 @@
 {
-  "version": 340,
-  "updatedAt": "2026-12-23T09:49:03+08:00",
-  "fingerprint": "471dccf0e60a03efbf347b5475b5fde80e3808cb6e77c21530186e7055fb35dd",
+  "version": 341,
+  "updatedAt": "2026-12-23T10:34:56+08:00",
+  "fingerprint": "cd50ba361dcaec7aa60235e54991c87834be8538cda7d25481583678ae98ca1e",
   "items": [
+    {
+      "id": "1bde21c8fa6d",
+      "title": "免费muse号",
+      "url": "https://www.nodeseek.com/post-1149469-1",
+      "source": "NodeSeek",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797992906,
+      "fetched_at": 1797993245,
+      "summary": "送50个muse账号，前面手机号后面接码链接14437643822----https://msg688.com/sms/bfc102f0712ed167895aa4a712767680779----https://msg688.com/sms/2f75e1a33720fe0a8f",
+      "summary_zh": "送50个muse账号，前面手机号后面接码链接14437643822----"
+    },
     {
       "id": "77500ff78e53",
       "title": "OpenAI Skydive 的 7 个免费开源替代品 留档",
@@ -550,19 +563,6 @@
       "fetched_at": 1797897565,
       "summary": "",
       "title_zh": "Show HN：反资本主义圣诞节——一棵正在生长的树下的 0 美元神秘礼物"
-    },
-    {
-      "id": "998ff9c03086",
-      "title": "Claude 开启双倍额度，截止 2027 年 1 月 4 日 08:00",
-      "url": "https://www.nodeseek.com/post-1146685-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "2027-01-04",
-      "ts": 1797894150,
-      "fetched_at": 1797895234,
-      "summary": "Anthropic配合ClaudeOpus5.6/Sonnet5.6发布推出的2026年节日限时活动，用量计费减半，附赠一次性免费重置。节日快乐！我们将在1月3日太平洋时间下午4点前，为你提供最高2倍的使用额度❄️如果你使用的是符合条件的Pro、Max、Ultra或Team套餐，",
-      "summary_zh": "Anthropic配合ClaudeOpus5.6/Sonnet5.6发布推出的2026年节日限时活动，用量计费减半，附赠一次性免费重置。节日快乐！我们将在1月3日太平洋时间下午4点前，为你提供最高2倍的使用额度❄️如果你使用的是符合条件的Pro、Max、Ultra或Team套餐，"
     },
     {
       "id": "334eb0464eef",
