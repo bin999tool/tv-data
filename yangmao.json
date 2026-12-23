@@ -1,8 +1,47 @@
 {
-  "version": 338,
-  "updatedAt": "2026-12-23T06:33:09+08:00",
-  "fingerprint": "2132d3d63261129732a50c908ed2497a179c9fd2d502e49243cb82163d369abf",
+  "version": 339,
+  "updatedAt": "2026-12-23T08:43:12+08:00",
+  "fingerprint": "db09f410d73ed46b8290cf2167e4c273dc1114ae070101b78fe6c4ea12d63b8a",
   "items": [
+    {
+      "id": "b73ec411a526",
+      "title": "Gemini 学生验证得一年 pro 还是稳稳得",
+      "url": "https://www.nodeseek.com/post-1149209-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797986062,
+      "fetched_at": 1797986558,
+      "summary": "0元一年pro真香免费不杀,付费得杀?谷歌好奇怪",
+      "summary_zh": "0元一年pro真香免费不杀,付费得杀?谷歌好奇怪"
+    },
+    {
+      "id": "195eaefd3576",
+      "title": "HubSpot 白嫖12个月，还是白嫖一个月。",
+      "url": "https://www.nodeseek.com/post-1149207-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797985991,
+      "fetched_at": 1797986558,
+      "summary": ""
+    },
+    {
+      "id": "93d9ae4f4368",
+      "title": "A reproducible benchmark for PDF, HTML, JSON and Markdown tools: 12 wins, 4 losses, 17 ties",
+      "url": "https://dev.to/tidybytetools/a-reproducible-benchmark-for-pdf-html-json-and-markdown-tools-12-wins-4-losses-17-ties-53d8",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797985713,
+      "fetched_at": 1797986558,
+      "summary": "Most tool comparisons show only the numbers where one tool wins. We run our free tools and popular free tools on the same messy files, and w",
+      "summary_zh": "大多数工具比较仅显示一种工具获胜的数字。我们在相同的混乱文件上运行我们的免费工具和流行的免费工具，并且 w",
+      "title_zh": "PDF、HTML、JSON 和 Markdown 工具的可重复基准：12 胜、4 负、17 平"
+    },
     {
       "id": "46519cf1c25b",
       "title": "Best Telegram Channels & Groups in 2026 (60 Curated Categories: Crypto, AI, Movies, Jobs) + Free Fake-Sub Checker",
@@ -447,19 +486,6 @@
       "summary_zh": "免费、本地优先、自托管的 Costco 30 天价格调整跟踪器。"
     },
     {
-      "id": "b9b865c047be",
-      "title": "180收个成品0刀team，昨晚的狂欢没赶上",
-      "url": "https://www.nodeseek.com/post-1147026-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797907407,
-      "fetched_at": 1797907607,
-      "summary": "RT",
-      "summary_zh": "（图片内容，点原帖查看）"
-    },
-    {
       "id": "e777844cecd3",
       "title": "iFloat 免费啦，对，就是那个 macOS 画中画应用",
       "url": "https://www.v2ex.com/t/1266523",
@@ -471,19 +497,6 @@
       "fetched_at": 1797907607,
       "summary": "前情提要： 发布帖：iFloat：把 Mac 上的任意画面变成画中画，可能是你的下一个日常工具[送码] https://v2ex.com/t/1261138 iFloat 官网： https://ifloat.app iFloat 核心技术无感源窗口渲染已然泄漏，遂全功能免费开放",
       "summary_zh": "前情提要： 发布帖：iFloat：把 Mac 上的任意画面变成画中画，可能是你的下一个日常工具[送码] iFloat 官网： iFloat 核心技术无感源窗口渲染已然泄漏，遂全功能免费开放"
-    },
-    {
-      "id": "b1988e0bc4ac",
-      "title": "昨天150收的甲骨文免费号，原价出",
-      "url": "https://www.nodeseek.com/post-1146892-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797904545,
-      "fetched_at": 1797904576,
-      "summary": "昨天看都在说甲骨文一时心血来潮收了个甲骨文免费号，区域东京，热情劲过去了感觉好麻烦，还得抢机器……原价出，有人收不？带着原邮，但是原邮登录需要手机号码验证了%&$@……可以小刀。",
-      "summary_zh": "昨天看都在说甲骨文一时心血来潮收了个甲骨文免费号，区域东京，热情劲过去了感觉好麻烦，还得抢机器……原价出，有人收不？带着原邮，但是原邮登录需要手机号码验证了%&$@……可以小刀。"
     },
     {
       "id": "5a45e60f8dbc",
@@ -619,20 +632,6 @@
       "summary": "Free open-source gallery & daily leaderboard of GitHub profile READMEs. AI judges every profile on new categories each day: verdicts, README",
       "title_zh": "OpenSourceAds/developer-spotlight：免费的开源库和 GitHub 个人资料自述文件的每日排行榜。人工智能每天都会对新类别的每个个人资料进行评判：判决、自述文件",
       "summary_zh": "免费的开源库和 GitHub 个人资料自述文件的每日排行榜。人工智能每天都会对新类别的每个个人资料进行评判：判决、自述文件"
-    },
-    {
-      "id": "69f89d99539f",
-      "title": "5 Best Free 3D Printing Resources to Save Time, Filament, and Money",
-      "url": "https://dev.to/julianneagu/5-best-free-3d-printing-resources-to-save-time-filament-and-money-15na",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797869512,
-      "fetched_at": 1797869773,
-      "summary": "TL;DR: Five free tools take you from idea to finished print: UltiMaker Cura, PrusaSlicer, OrcaSlicer, Bambu Studio and Tinkercad. All five a",
-      "summary_zh": "TL;DR：五种免费工具可带您从创意到完成打印：UltiMaker Cura、PrusaSlicer、OrcaSlicer、Bambu Studio 和 Tinkercad。五个都一个",
-      "title_zh": "5 个最佳免费 3D 打印资源，可节省时间、耗材和金钱"
     },
     {
       "id": "0c5ca97d8b81",
