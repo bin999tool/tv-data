@@ -1,8 +1,47 @@
 {
-  "version": 345,
-  "updatedAt": "2026-12-23T15:10:12+08:00",
-  "fingerprint": "f3705ee2f1cf21f615dfd3b17a804b4109576ce10c5eae29cd8c8ca2be0893d7",
+  "version": 346,
+  "updatedAt": "2026-12-23T16:18:45+08:00",
+  "fingerprint": "f6d57c8d167c6155a23c58f4c1f4453cf1505a46219a1a26d600367ab0a3f7b5",
   "items": [
+    {
+      "id": "ff541c62dfd3",
+      "title": "免费送DMIT HKG.AS3.TI.WEE账单",
+      "url": "https://www.nodeseek.com/post-1150346-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798013799,
+      "fetched_at": 1798013898,
+      "summary": "这个不知道有没有人需要，随便抢到的36.9/year",
+      "summary_zh": "这个不知道有没有人需要，随便抢到的36.9/year"
+    },
+    {
+      "id": "a600324a68e7",
+      "title": "Ducklog：Trakt 的国内平替版，不限设备，历史记录可以直接导入",
+      "url": "https://www.v2ex.com/t/1266983",
+      "source": "V2EX",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798011054,
+      "fetched_at": 1798013898,
+      "summary": "知道 Trakt 的应该不少。我做的播放器 CapyPlayer 之前同步观影记录也是靠它，但它的免费版能连的应用数有限，今年它增加了些限制，7 月一度只给连 1 个，后来放宽到 2 个。如果只为了同步个观影记录，是有一些不方便的。 为了方便大家使用，并且完善国内的观影相关生态，",
+      "summary_zh": "知道 Trakt 的应该不少。我做的播放器 CapyPlayer 之前同步观影记录也是靠它，但它的免费版能连的应用数有限，今年它增加了些限制，7 月一度只给连 1 个，后来放宽到 2 个。如果只为了同步个观影记录，是有一些不方便的。 为了方便大家使用，并且完善国内的观影相关生态，"
+    },
+    {
+      "id": "93c66a07db9e",
+      "title": "做了个 Mac 改键小软件，鼠标、键盘、小米遥控器都能改，免费全功能 +（送 10 个激活码）",
+      "url": "https://www.v2ex.com/t/1266980",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798010658,
+      "fetched_at": 1798013898,
+      "summary": "我桌上有一只罗技 M720、一把 EK75 键盘和一个小米蓝牙遥控器。之前鼠标用 LinearMouse，遥控器用无线麦 SayAll，设置分在两个软件里，就自己做了 Remapper，三样放在一个窗口里改。 官网和下载：https://remapper.app/zh ![遥控器",
+      "summary_zh": "我桌上有一只罗技 M720、一把 EK75 键盘和一个小米蓝牙遥控器。之前鼠标用 LinearMouse，遥控器用无线麦 SayAll，设置分在两个软件里，就自己做了 Remapper，三样放在一个窗口里改。 官网和下载："
+    },
     {
       "id": "2d01bfc001c0",
       "title": "Free, signed PHP 7.4 security updates for CentOS 7 (rebuild of Remi's latest PHP 7.4)",
@@ -14,8 +53,8 @@
       "ts": 1798004550,
       "fetched_at": 1798009736,
       "summary": "If you still have CentOS 7 servers running sites on Remi's PHP 7.4, you have probably noticed that Remi's CentOS 7 repository stopped at 7.4",
-      "summary_zh": "如果您仍然有 CentOS 7 服务器在 Remi 的 PHP 7.4 上运行站点，您可能已经注意到 Remi 的 CentOS 7 存储库停止在 7.4 上",
-      "title_zh": "适用于 CentOS 7 的免费签名 PHP 7.4 安全更新（Remi 最新 PHP 7.4 的重建）"
+      "title_zh": "适用于 CentOS 7 的免费签名 PHP 7.4 安全更新（Remi 最新 PHP 7.4 的重建）",
+      "summary_zh": "如果您仍然有 CentOS 7 服务器在 Remi 的 PHP 7.4 上运行站点，您可能已经注意到 Remi 的 CentOS 7 存储库停止在 7.4 上"
     },
     {
       "id": "824fa885aff4",
@@ -579,19 +618,6 @@
       "title_zh": "Gemini API 免费套餐：真正的限制（和数据捕获）"
     },
     {
-      "id": "b3b300c534be",
-      "title": "claude已经人人喊打了",
-      "url": "https://www.nodeseek.com/post-1147358-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797916560,
-      "fetched_at": 1797916999,
-      "summary": "最近a/的一些事情,我大概说一下,其中很多是x上搜集的.可能会有遗漏1.Anthropic弄了一个新语言Rattle,然后有人给Anthropic新语言Rattle提PR把1327万行代码全删了，800多个人点了通过🤣🤣2.MITNC（MIT+NOCLAUDE）这个协议允许你免费",
-      "summary_zh": "最近a/的一些事情,我大概说一下,其中很多是x上搜集的.可能会有遗漏1.Anthropic弄了一个新语言Rattle,然后有人给Anthropic新语言Rattle提PR把1327万行代码全删了，800多个人点了通过🤣🤣2.MITNC（MIT+NOCLAUDE）这个协议允许你免费"
-    },
-    {
       "id": "dd1894b451d9",
       "title": "Mac 上装机必备的 5 个效率工具，用了就回不去",
       "url": "https://www.v2ex.com/t/1266608",
@@ -701,19 +727,6 @@
       "summary_zh": "我正在建立investi.ge，这是一个用格鲁吉亚语教授个人理财和投资的免费网站。一切都是免费的，无需注册：-"
     },
     {
-      "id": "af4b7330124e",
-      "title": "做了个能抄平底锅砸人和垫底掀桌的 3D 网页立直麻将「雀拳」（Three.js + WebSocket 好友房）",
-      "url": "https://www.v2ex.com/t/1266467",
-      "source": "V2EX",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797869910,
-      "fetched_at": 1797872696,
-      "summary": "平时打立直麻将，遇到被碰牌断一发、连续摸切、或者点大炮被飞的时候，经常真想隔着网线给对面一平底锅。于是做了个能真正抄家伙打人和掀桌的 3D 网页日麻，叫《雀拳》（Jong Fu）。 在线试玩（免费、免登录，电脑和手机横屏都能直接打）： https://majo.day/?from",
-      "summary_zh": "平时打立直麻将，遇到被碰牌断一发、连续摸切、或者点大炮被飞的时候，经常真想隔着网线给对面一平底锅。于是做了个能真正抄家伙打人和掀桌的 3D 网页日麻，叫《雀拳》（Jong Fu）。 在线试玩（免费、免登录，电脑和手机横屏都能直接打）："
-    },
-    {
       "id": "8421f42d5c4a",
       "title": "OpenSourceAds/developer-spotlight：Free open-source gallery & daily leaderboard of GitHub profile READMEs. AI judges ever",
       "url": "https://github.com/OpenSourceAds/developer-spotlight",
@@ -781,19 +794,6 @@
       "fetched_at": 1797860473,
       "summary": "",
       "title_zh": "Show HN：39k 活跃 RSS 源的搜索引擎（开放数据，0 美元托管）"
-    },
-    {
-      "id": "765947de77c1",
-      "title": "做了个在世界地图上给国家打 1 到 10 分的小游戏 Rate Country",
-      "url": "https://www.v2ex.com/t/1266430",
-      "source": "V2EX",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797856898,
-      "fetched_at": 1797860473,
-      "summary": "最近业余时间做了个网页小游戏 **Rate Country**：在世界地图上给 207 个国家和地区打 1 到 10 分，免费，不用注册。 玩法很直接。点地图上的国家，或者按名字搜，点 1 到 10 就会保存分数并跳到下一个。没去过的地方也可以打分，也可以跳过。 全球排名、Wor",
-      "summary_zh": "最近业余时间做了个网页小游戏 **Rate Country**：在世界地图上给 207 个国家和地区打 1 到 10 分，免费，不用注册。 玩法很直接。点地图上的国家，或者按名字搜，点 1 到 10 就会保存分数并跳到下一个。没去过的地方也可以打分，也可以跳过。 全球排名、Wor"
     },
     {
       "id": "7d3cc6247787",
@@ -1219,20 +1219,6 @@
       "summary": "Free AI autocomplete for every app on your Mac",
       "title_zh": "Tabbit：适用于 Mac 上每个应用程序的免费 AI 自动完成功能",
       "summary_zh": "适用于 Mac 上每个应用程序的免费 AI 自动完成功能"
-    },
-    {
-      "id": "54c49d9e7c69",
-      "title": "Filament",
-      "url": "https://www.producthunt.com/products/filament-chat",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797405471,
-      "fetched_at": 1797357614,
-      "summary": "The free group chat for friends and their agents",
-      "title_zh": "Filament：朋友及其代理人的免费群聊",
-      "summary_zh": "朋友及其代理人的免费群聊"
     }
   ],
   "held": []
