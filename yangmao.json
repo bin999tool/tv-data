@@ -1,8 +1,47 @@
 {
-  "version": 339,
-  "updatedAt": "2026-12-23T08:43:12+08:00",
-  "fingerprint": "db09f410d73ed46b8290cf2167e4c273dc1114ae070101b78fe6c4ea12d63b8a",
+  "version": 340,
+  "updatedAt": "2026-12-23T09:49:03+08:00",
+  "fingerprint": "471dccf0e60a03efbf347b5475b5fde80e3808cb6e77c21530186e7055fb35dd",
   "items": [
+    {
+      "id": "77500ff78e53",
+      "title": "OpenAI Skydive 的 7 个免费开源替代品 留档",
+      "url": "https://www.nodeseek.com/post-1149339-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797990420,
+      "fetched_at": 1797990486,
+      "summary": "Skydive是让AI看着屏幕、听你指令替你操作电脑的功能，以下是它的开源替代品。Freefall：动口就能操作电脑，模型可自由更换，以Mac为主，Windows、Linux为预览版。OpenSky：支持三大桌面系统的语音或打字助手，Mac和Windows下载本地模型后可离线使用",
+      "summary_zh": "Skydive是让AI看着屏幕、听你指令替你操作电脑的功能，以下是它的开源替代品。Freefall：动口就能操作电脑，模型可自由更换，以Mac为主，Windows、Linux为预览版。OpenSky：支持三大桌面系统的语音或打字助手，Mac和Windows下载本地模型后可离线使用"
+    },
+    {
+      "id": "84ffd5daf9e7",
+      "title": "抽一下 在喵那中的美国小鸡 MeowBox-US",
+      "url": "https://www.nodeseek.com/post-1149335-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797990364,
+      "fetched_at": 1797990486,
+      "summary": "在喵那抽中的在手里闲置传递一下应该还有9个月给root和VF面板邮箱（ns邮箱转移）面板登不上去了重置密码那个面板好像403了下午三点开奖可以随缘点赞或者免费的鸡腿开奖链接中奖帖NQ如下:💻基本信息+++++++++++++++++++++++++++++++++++++++++",
+      "summary_zh": "在喵那抽中的在手里闲置传递一下应该还有9个月给root和VF面板邮箱（ns邮箱转移）面板登不上去了重置密码那个面板好像403了下午三点开奖可以随缘点赞或者免费的鸡腿开奖链接中奖帖NQ如下:💻基本信息+++++++++++++++++++++++++++++++++++++++++"
+    },
+    {
+      "id": "2e9f7e7c90de",
+      "title": "可能是最好用的连 Mac 高性能桌面共享的全平台软件了 uTerminal 0.2.2,依旧免费码",
+      "url": "https://www.v2ex.com/t/1266829",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797989486,
+      "fetched_at": 1797990486,
+      "summary": "前面已经把 ssh,vnc,rdp，串口做的差不多了，这次主要做的是 Mac 的高性能屏幕共享. Mac 系统自带的屏幕共享,比 VNC 清楚也流畅很多,但是苹果只让 Mac 连 Mac， 用 Windows 或者手机去连就只能走 VNC，太卡了.所以我把这套协议糊了一遍， 现在",
+      "summary_zh": "前面已经把 ssh,vnc,rdp，串口做的差不多了，这次主要做的是 Mac 的高性能屏幕共享. Mac 系统自带的屏幕共享,比 VNC 清楚也流畅很多,但是苹果只让 Mac 连 Mac， 用 Windows 或者手机去连就只能走 VNC，太卡了.所以我把这套协议糊了一遍， 现在"
+    },
     {
       "id": "b73ec411a526",
       "title": "Gemini 学生验证得一年 pro 还是稳稳得",
@@ -447,31 +486,6 @@
       "summary_zh": "首次发布于 SightRadar 博客。我们构建了 SightRadar，一个人脸识别 API，并在下面的示例中使用它。 TL;DR 面部检测"
     },
     {
-      "id": "5e01a33cfe8b",
-      "title": "Claude 节日活动完整整理：用量 ×2 + 一次免费重置（北京时间 12/25 15:59 前用掉），附各套餐对照",
-      "url": "https://www.nodeseek.com/post-1147138-1",
-      "source": "NodeSeek",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797910266,
-      "fetched_at": 1797910429,
-      "summary": "潜水了挺久，第一次在NodeSeek发分享帖，各位佬友多多指教🙏我是萌社区的EliHe，平时在社区里折腾网盘、域名这些小项目，自己也是Claude重度用户。看到站里已经有好几个帖子在聊Claude送双倍和重置卡，但都比较零散，我对着官方说明整理了一份完整版，方便大家对号入座：📌一",
-      "summary_zh": "潜水了挺久，第一次在NodeSeek发分享帖，各位佬友多多指教🙏我是萌社区的EliHe，平时在社区里折腾网盘、域名这些小项目，自己也是Claude重度用户。看到站里已经有好几个帖子在聊Claude送双倍和重置卡，但都比较零散，我对着官方说明整理了一份完整版，方便大家对号入座：📌一"
-    },
-    {
-      "id": "86ded50958eb",
-      "title": "115免费会员是不是用不了云下载？",
-      "url": "https://www.nodeseek.com/post-1147130-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797909992,
-      "fetched_at": 1797910429,
-      "summary": ""
-    },
-    {
       "id": "17e59ebff4de",
       "title": "rmcf1/costco-adjust：A free, local-first, self-hosted Costco 30-day price adjustment tracker.",
       "url": "https://github.com/rmcf1/costco-adjust",
@@ -822,19 +836,6 @@
       "fetched_at": 1797843912,
       "summary": "老规矩，先放一本刚生成的成品截图给大家看看： ![The Corner Oven 封面与目录](https://oss.bookletai.org/booklet/v2ex/748030615035.png) ![The Corner Oven 第 3-4 页](https://",
       "summary_zh": "老规矩，先放一本刚生成的成品截图给大家看看： ![The Corner Oven 第 3-4 页](https://"
-    },
-    {
-      "id": "a46dc748657a",
-      "title": "orca 设计的太重了，有没有比较轻量一点的 ADE 做 agent 编排的",
-      "url": "https://www.v2ex.com/t/1266301",
-      "source": "V2EX",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797834608,
-      "fetched_at": 1797835493,
-      "summary": "orca 用了一段时间后，感觉 bot 太多根本没法管理，而且交互实在让人太难受了，手机端也是各种问题，索性自己做了个一个 ADE（https://github.com/amesh-dev/A.ME ），支持局域网自动发现，自己用免费的 cloudfare 就能做手机中继，天然就",
-      "summary_zh": "orca 用了一段时间后，感觉 bot 太多根本没法管理，而且交互实在让人太难受了，手机端也是各种问题，索性自己做了个一个 ADE（ ），支持局域网自动发现，自己用免费的 cloudfare 就能做手机中继，天然就"
     },
     {
       "id": "2483560a9825",
