@@ -1,8 +1,34 @@
 {
-  "version": 354,
-  "updatedAt": "2026-12-24T00:08:56+08:00",
-  "fingerprint": "a05465ec34cc468c4a92a434ed45c0072cf4508dc81157bcf27c1810e45518df",
+  "version": 355,
+  "updatedAt": "2026-12-24T00:56:04+08:00",
+  "fingerprint": "ca27603cbd9839dce7e88c7d34a68685e9a874438e15a2d2cc1235fd894535f2",
   "items": [
+    {
+      "id": "2e2691f878b4",
+      "title": "DMIT 的圣诞礼物",
+      "url": "https://www.nodeseek.com/post-1151508-1",
+      "source": "NodeSeek",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798044849,
+      "fetched_at": 1798044911,
+      "summary": "送2次重置20%流量，有效期至2027.04.30。细则参考配图。原文地址：https://t.me/vpsxtj/184",
+      "summary_zh": "送2次重置20%流量，有效期至2027.04.30。细则参考配图。原文地址："
+    },
+    {
+      "id": "e662ed3de7c1",
+      "title": "实测 338 万 TG 频道：中文仅占 9.4% 却包揽 52.1%（60,380 个）诈骗号——2 小时修完排序并开源 50 词盲测，欢迎挑刺捉虫送 90 天 VIP",
+      "url": "https://dev.to/diansou/shi-ce-338-mo-tg-pin-dao-zhong-wen-jin-zhan-94-que-bao-lan-52160380-ge-zha-pian-hao-2-xiao-shi-xiu-wan-pai-xu-bing-kai-yuan-50-ci-mang-ce-huan-ying-tiao-ci-zhuo-chong-song-90-tian-vip-3094",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798043981,
+      "fetched_at": 1798044911,
+      "summary": "电搜（DianSou）在 2026 年第 52 周发布了《Telegram 高危仿冒与刷粉避坑周报》。报告基于全库 3,382,561 个活跃公开社区 的实时监测，其中有一组数据特别值得中文用户注意： 中文频道仅占全网的 9.4%，却包揽了全球 52.1%（60,380 个）的高",
+      "summary_zh": "电搜（DianSou）在 2026 年第 52 周发布了《Telegram 高危仿冒与刷粉避坑周报》。报告基于全库 3,382,561 个活跃公开社区 的实时监测，其中有一组数据特别值得中文用户注意： 中文频道仅占全网的 9.4%，却包揽了全球 52.1%（60,380 个）的高"
+    },
     {
       "id": "2ea211b857b8",
       "title": "I keep a list of AI APIs that are actually free (no card, no trial countdown)",
@@ -54,8 +80,8 @@
       "ts": 1798039574,
       "fetched_at": 1798042029,
       "summary": "With AI bots and scrapers becoming more common than ever, I thought I'd share a service I've been running for about a year now. It provides",
-      "summary_zh": "随着人工智能机器人和抓取工具变得比以往任何时候都更加普遍，我想我应该分享一项我已经运行了大约一年的服务。它提供",
-      "title_zh": "Show HN：免费 API 服务，让您识别 AI 和爬虫"
+      "title_zh": "Show HN：免费 API 服务，让您识别 AI 和爬虫",
+      "summary_zh": "随着人工智能机器人和抓取工具变得比以往任何时候都更加普遍，我想我应该分享一项我已经运行了大约一年的服务。它提供"
     },
     {
       "id": "402795a0b2e1",
@@ -510,19 +536,6 @@
       "summary_zh": "前面已经把 ssh,vnc,rdp，串口做的差不多了，这次主要做的是 Mac 的高性能屏幕共享. Mac 系统自带的屏幕共享,比 VNC 清楚也流畅很多,但是苹果只让 Mac 连 Mac， 用 Windows 或者手机去连就只能走 VNC，太卡了.所以我把这套协议糊了一遍， 现在"
     },
     {
-      "id": "b73ec411a526",
-      "title": "Gemini 学生验证得一年 pro 还是稳稳得",
-      "url": "https://www.nodeseek.com/post-1149209-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797986062,
-      "fetched_at": 1797986558,
-      "summary": "0元一年pro真香免费不杀,付费得杀?谷歌好奇怪",
-      "summary_zh": "0元一年pro真香免费不杀,付费得杀?谷歌好奇怪"
-    },
-    {
       "id": "93d9ae4f4368",
       "title": "A reproducible benchmark for PDF, HTML, JSON and Markdown tools: 12 wins, 4 losses, 17 ties",
       "url": "https://dev.to/tidybytetools/a-reproducible-benchmark-for-pdf-html-json-and-markdown-tools-12-wins-4-losses-17-ties-53d8",
@@ -657,20 +670,6 @@
       "fetched_at": 1797942626,
       "summary": "大家好，我是 XClaude 的开发者。最近根据用户反馈，我们推出了三种账号保障方案。 ## 一、三种保障方案 - **免费申诉**：订阅期间免费协助申诉，结果由官方决定，不含退款或换号。 - **30 天普通质保**：交付后 30 天内封号，官方退款到账后，扣除已使用的账号及",
       "summary_zh": "大家好，我是 XClaude 的开发者。最近根据用户反馈，我们推出了三种账号保障方案。 ## 一、三种保障方案 - **免费申诉**：订阅期间免费协助申诉，结果由官方决定，不含退款或换号。 - **30 天普通质保**：交付后 30 天内封号，官方退款到账后，扣除已使用的账号及"
-    },
-    {
-      "id": "53c3e0edc882",
-      "title": "Best Free AI Coding Tools (Dec 2026): Skip Cody, Watch Cline",
-      "url": "https://dev.to/ramdai_bista/best-free-ai-coding-tools-dec-2026-skip-cody-watch-cline-3gh0",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797938779,
-      "fetched_at": 1797940081,
-      "summary": "\"Best free AI coding tool\" lists go stale fast in this category, and two things broke in the last six weeks that make most of them wrong rig",
-      "summary_zh": "“最佳免费人工智能编码工具”列出了这一类别中很快就会过时的内容，并且在过去六周内发生了两件事，导致大多数人都错误地使用了",
-      "title_zh": "最佳免费人工智能编码工具（2026 年 12 月）：Skip Cody、Watch Cline"
     },
     {
       "id": "93ead2517cc8",
