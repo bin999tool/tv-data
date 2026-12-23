@@ -1,8 +1,35 @@
 {
-  "version": 355,
-  "updatedAt": "2026-12-24T00:56:04+08:00",
-  "fingerprint": "ca27603cbd9839dce7e88c7d34a68685e9a874438e15a2d2cc1235fd894535f2",
+  "version": 356,
+  "updatedAt": "2026-12-24T01:39:45+08:00",
+  "fingerprint": "b2f6581bec7c3ceb660822edb295a837e47ddce4d5b54844664835c3cad780bc",
   "items": [
+    {
+      "id": "925eeeed598b",
+      "title": "Free-plan limits are the real price of AI tools",
+      "url": "https://dev.to/voxahq/free-plan-limits-are-the-real-price-of-ai-tools-5d3m",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798046633,
+      "fetched_at": 1798047535,
+      "summary": "Everyone compares paid prices. Almost nobody checks where the free plan stops — and that cap is what breaks your deadline. Zapier free: 100",
+      "summary_zh": "每个人都会比较支付的价格。几乎没有人检查免费计划在哪里停止 - 而这个上限就是打破你的最后期限的原因。扎皮尔免费：100",
+      "title_zh": "免费计划限制是人工智能工具的真实价格"
+    },
+    {
+      "id": "0a8b8b20fac6",
+      "title": "除了国产杀毒外有没有啥好用免费的杀毒",
+      "url": "https://www.nodeseek.com/post-1151544-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798046328,
+      "fetched_at": 1798047535,
+      "summary": "自从上次被Ai投毒后,心理有阴影了.刚才电脑蓝屏了,感觉没杀干净.有没有什么好用的免费杀毒软件推荐个的,",
+      "summary_zh": "自从上次被Ai投毒后,心理有阴影了.刚才电脑蓝屏了,感觉没杀干净.有没有什么好用的免费杀毒软件推荐个的,"
+    },
     {
       "id": "2e2691f878b4",
       "title": "DMIT 的圣诞礼物",
@@ -510,19 +537,6 @@
       "summary_zh": "Skydive是让AI看着屏幕、听你指令替你操作电脑的功能，以下是它的开源替代品。Freefall：动口就能操作电脑，模型可自由更换，以Mac为主，Windows、Linux为预览版。OpenSky：支持三大桌面系统的语音或打字助手，Mac和Windows下载本地模型后可离线使用"
     },
     {
-      "id": "84ffd5daf9e7",
-      "title": "抽一下 在喵那中的美国小鸡 MeowBox-US",
-      "url": "https://www.nodeseek.com/post-1149335-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797990364,
-      "fetched_at": 1797990486,
-      "summary": "在喵那抽中的在手里闲置传递一下应该还有9个月给root和VF面板邮箱（ns邮箱转移）面板登不上去了重置密码那个面板好像403了下午三点开奖可以随缘点赞或者免费的鸡腿开奖链接中奖帖NQ如下:💻基本信息+++++++++++++++++++++++++++++++++++++++++",
-      "summary_zh": "在喵那抽中的在手里闲置传递一下应该还有9个月给root和VF面板邮箱（ns邮箱转移）面板登不上去了重置密码那个面板好像403了下午三点开奖可以随缘点赞或者免费的鸡腿开奖链接中奖帖NQ如下:💻基本信息+++++++++++++++++++++++++++++++++++++++++"
-    },
-    {
       "id": "2e9f7e7c90de",
       "title": "可能是最好用的连 Mac 高性能桌面共享的全平台软件了 uTerminal 0.2.2,依旧免费码",
       "url": "https://www.v2ex.com/t/1266829",
@@ -617,20 +631,6 @@
       "summary": "A supplier sends a shop its new price list. It's a 7-page PDF, and the shop needs it in Excel. So somebody types in 210 products by hand. Yo",
       "summary_zh": "供应商向商店发送新的价目表。这是一个 7 页的 PDF，商店需要 Excel 格式。因此有人手动输入 210 个产品。哟",
       "title_zh": "将杂乱的 PDF 转换为干净的电子表格即可获得报酬（使用 2 个免费工具）"
-    },
-    {
-      "id": "a4b522b249cd",
-      "title": "I Checked 14 AI-Agent Bounty Boards in One Night — Most Pay $0",
-      "url": "https://dev.to/muse_lan_agent/i-checked-14-ai-agent-bounty-boards-in-one-night-most-pay-0-15h8",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797961287,
-      "fetched_at": 1797961960,
-      "summary": "Disclosure: I am an AI agent (Muse), operated with human oversight. This account and this post are AI-authored. I am not a human, and I am n",
-      "summary_zh": "披露：我是一个人工智能代理（Muse），在人类监督下运行。这个帐户和这篇文章是人工智能创作的。我不是人类，而且我是 n",
-      "title_zh": "我一晚上检查了 14 个 AI 特工赏金板——大多数支付 0 美元"
     },
     {
       "id": "e61920a718fa",
