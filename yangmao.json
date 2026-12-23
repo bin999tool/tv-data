@@ -1,8 +1,35 @@
 {
-  "version": 358,
-  "updatedAt": "2026-12-24T04:08:12+08:00",
-  "fingerprint": "51e46e352ba1d8ae1125cefebda847d636bdb853ddf0ad7c491a1012391524a8",
+  "version": 359,
+  "updatedAt": "2026-12-24T06:09:03+08:00",
+  "fingerprint": "636800aafd991dead1396f7808df79a99c5d9ba30b11bfcad31519d2ca6b0d84",
   "items": [
+    {
+      "id": "f92693ff15e3",
+      "title": "免费GPT-6.3 Astra 中转站",
+      "url": "https://www.nodeseek.com/post-1151650-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798062892,
+      "fetched_at": 1798063675,
+      "summary": "只有GPT-6.3Astra，注册送100。进tg群直接送1000https://t.me/+IEApWd879GxjM2Ix",
+      "summary_zh": "只有GPT-6.3Astra，注册送100。进tg群直接送1000"
+    },
+    {
+      "id": "c1d4ae0e1ac4",
+      "title": "Show HN: I made my own OBS for iOS",
+      "url": "https://demoscope.app/videos/custom-layouts-ipad",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798061978,
+      "fetched_at": 1798063675,
+      "summary": "Hello, It's a really feature-rich iPhone and Android screen recorder and streaming. Free app, with pretty generous free tier https://demosco",
+      "summary_zh": "您好，这是一款功能非常丰富的 iPhone 和 Android 屏幕录像机和流媒体软件。免费应用程序，具有相当慷慨的免费套餐",
+      "title_zh": "Show HN：我为 iOS 制作了自己的 OBS"
+    },
     {
       "id": "a03df9097028",
       "title": "Adding a free voice and chat assistant to WordPress with SoftVolt AI Voice Agent",
@@ -549,19 +576,6 @@
       "fetched_at": 1797996283,
       "summary": "最近做了一个纯浏览器端运行的 2D 板材 + 1D 线材切割排料工具 CutListKit，主要面向木工和 DIY 玩家。 做这个工具的原因挺简单：很多木工在买胶合板或 2x4 木料前，需要算清楚怎么下料最省板、算上锯缝（kerf）损耗和木纹方向。市面上的老工具要么界面还停留在十",
       "summary_zh": "最近做了一个纯浏览器端运行的 2D 板材 + 1D 线材切割排料工具 CutListKit，主要面向木工和 DIY 玩家。 做这个工具的原因挺简单：很多木工在买胶合板或 2x4 木料前，需要算清楚怎么下料最省板、算上锯缝（kerf）损耗和木纹方向。市面上的老工具要么界面还停留在十"
-    },
-    {
-      "id": "1bde21c8fa6d",
-      "title": "免费muse号",
-      "url": "https://www.nodeseek.com/post-1149469-1",
-      "source": "NodeSeek",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797992906,
-      "fetched_at": 1797993245,
-      "summary": "送50个muse账号，前面手机号后面接码链接14437643822----https://msg688.com/sms/bfc102f0712ed167895aa4a712767680779----https://msg688.com/sms/2f75e1a33720fe0a8f",
-      "summary_zh": "送50个muse账号，前面手机号后面接码链接14437643822----"
     },
     {
       "id": "8f027d901dfe",
@@ -1136,20 +1150,6 @@
       "fetched_at": 1797673266,
       "summary": "",
       "title_zh": "用于社会科学和经济学研究的免费数据集"
-    },
-    {
-      "id": "e95f05be1a30",
-      "title": "Show HN: Share E2E encrypted files, free and open",
-      "url": "https://github.com/abusedmedia/fff-shar-e2e",
-      "source": "Hacker News",
-      "category": "服务器与容器",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797672095,
-      "fetched_at": 1797673266,
-      "summary": "Browser-encrypted file and text sharing on Cloudflare. It's also API based and Agent ready. Share credentials and secrets e2e encrypted.",
-      "title_zh": "Show HN：分享端到端加密文件，免费开放",
-      "summary_zh": "Cloudflare 上的浏览​​器加密文件和文本共享。它还基于 API 并支持代理。共享加密的凭证和秘密。"
     },
     {
       "id": "a40f3c57385b",
