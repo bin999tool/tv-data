@@ -1,8 +1,49 @@
 {
-  "version": 357,
-  "updatedAt": "2026-12-24T03:25:04+08:00",
-  "fingerprint": "52bea743b3a13a2e4fe5f50657939b4ef4e83cbd9a71768a2a87c8f2ca603ed4",
+  "version": 358,
+  "updatedAt": "2026-12-24T04:08:12+08:00",
+  "fingerprint": "51e46e352ba1d8ae1125cefebda847d636bdb853ddf0ad7c491a1012391524a8",
   "items": [
+    {
+      "id": "a03df9097028",
+      "title": "Adding a free voice and chat assistant to WordPress with SoftVolt AI Voice Agent",
+      "url": "https://dev.to/md_alamgir_hossen/adding-a-free-voice-and-chat-assistant-to-wordpress-with-softvolt-ai-voice-agent-38eh",
+      "source": "Dev.to",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798054618,
+      "fetched_at": 1798056423,
+      "summary": "Disclosure: I am the maker of SoftVolt AI Voice Agent. Many WordPress sites answer the same visitor questions again and again: opening hours",
+      "summary_zh": "披露：我是 SoftVolt AI 语音代理的开发者。许多 WordPress 网站一次又一次地回答相同的访问者问题：开放时间",
+      "title_zh": "使用 SoftVolt AI Voice Agent 向 WordPress 添加免费语音和聊天助手"
+    },
+    {
+      "id": "533d2adfd0e1",
+      "title": "Show HN: Free-website skill, a skill to setup a website that costs $0 to run",
+      "url": "https://github.com/bensterne/free-website-skill",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798054159,
+      "fetched_at": 1798056423,
+      "summary": "",
+      "title_zh": "Show HN：免费网站技能，建立一个运行成本为 0 美元的网站的技能"
+    },
+    {
+      "id": "0d55385facc3",
+      "title": "ftpip: Free, Open-Source IP Geolocation & ASN API (No Key Required)",
+      "url": "https://dev.to/sarner/ftpip-free-open-source-ip-geolocation-asn-api-no-key-required-4ob7",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798053880,
+      "fetched_at": 1798056423,
+      "summary": "Built ftpip — a simple, open-source IP geolocation and ASN lookup API inspired by ipwho.is . No API keys, no signup, just JSON. Try it: curl",
+      "summary_zh": "构建 ftpip — 一个简单的开源 IP 地理定位和 ASN 查找 API，灵感来自 ipwho.is 。没有 API 密钥，没有注册，只有 JSON。尝试一下：卷曲",
+      "title_zh": "ftpip：免费、开源 IP 地理定位和 ASN API（无需密钥）"
+    },
     {
       "id": "7c8eb0e84c64",
       "title": "【慢讯】DMIT圣诞节礼物 免费重置20%2次",
@@ -592,20 +633,6 @@
       "title_zh": "上传之前在您自己的计算机上检查 Instagram Reel"
     },
     {
-      "id": "4fb2f48d0a51",
-      "title": "Building Practical AI Automation Workflows and 15 Free Browser-Based SEO Tools at SAIL Labs",
-      "url": "https://dev.to/saillabs/building-practical-ai-automation-workflows-and-15-free-browser-based-seo-tools-at-sail-labs-5a89",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797970323,
-      "fetched_at": 1797970945,
-      "summary": "At SAIL Labs (Safal AI Labs), based in Ahmedabad, India, our team focuses on building practical AI automation workflows, digital products, a",
-      "summary_zh": "在位于印度艾哈迈达巴德的 SAIL Labs（Safal AI Labs），我们的团队专注于构建实用的人工智能自动化工作流程、数字产品、",
-      "title_zh": "在 SAIL 实验室构建实用的 AI 自动化工作流程和 15 个基于浏览器的免费 SEO 工具"
-    },
-    {
       "id": "fc8a4a752b40",
       "title": "Show HN: Free in-browser tools for AI devs–token counter, JSON Schema,robots.txt",
       "url": "https://geteverydaytools.com/ai/token-counter",
@@ -617,20 +644,6 @@
       "fetched_at": 1797970945,
       "summary": "",
       "title_zh": "Show HN：为 AI 开发人员提供的免费浏览器内工具 - 令牌计数器、JSON 架构、robots.txt"
-    },
-    {
-      "id": "c0188ccc34e6",
-      "title": "Get paid to turn messy PDFs into clean spreadsheets (with 2 free tools)",
-      "url": "https://dev.to/ianwieds/get-paid-to-turn-messy-pdfs-into-clean-spreadsheets-with-2-free-tools-fnm",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797966000,
-      "fetched_at": 1797967876,
-      "summary": "A supplier sends a shop its new price list. It's a 7-page PDF, and the shop needs it in Excel. So somebody types in 210 products by hand. Yo",
-      "summary_zh": "供应商向商店发送新的价目表。这是一个 7 页的 PDF，商店需要 Excel 格式。因此有人手动输入 210 个产品。哟",
-      "title_zh": "将杂乱的 PDF 转换为干净的电子表格即可获得报酬（使用 2 个免费工具）"
     },
     {
       "id": "e61920a718fa",
@@ -1151,19 +1164,6 @@
       "summary": "Hello everyone, I am from Vietnam and I am currently working on a personal Vietnamese localization project for an older mobile MMORPG called",
       "title_zh": "为个人游戏本地化项目寻找免费赞助的 Linux VPS",
       "summary_zh": "大家好，我来自越南，目前正在为一款名为 MMORPG 的旧手机进行个人越南本地化项目"
-    },
-    {
-      "id": "6cdc6cae259b",
-      "title": "PiCockpit is ending their free tier Jan first",
-      "url": "https://picockpit.com/raspberry-pi/picockpit-pricing/",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797609374,
-      "fetched_at": 1797609898,
-      "summary": "",
-      "title_zh": "PiCockpit 将于一月一号结束免费套餐"
     },
     {
       "id": "753143f3ff60",
