@@ -1,8 +1,21 @@
 {
-  "version": 380,
-  "updatedAt": "2026-12-25T06:48:48+08:00",
-  "fingerprint": "912d4f860489be9391bc316f2b2058f80a58c26ea1c5ed3371b35367cb68185d",
+  "version": 381,
+  "updatedAt": "2026-12-25T07:26:28+08:00",
+  "fingerprint": "2b0ce3283ac0202fb87b8f2a09450433aba0e0bc3af4e936fa989e576a935a1e",
   "items": [
+    {
+      "id": "200fa2c412d9",
+      "title": "Show HN: Free API and MCP server for crypto exchange listings and delistings",
+      "url": "https://cryptomarkets.cc/developers",
+      "source": "Hacker News",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798153433,
+      "fetched_at": 1798154735,
+      "summary": "",
+      "title_zh": "Show HN：用于加密货币交易所上架和下架的免费 API 和 MCP 服务器"
+    },
     {
       "id": "efb6d655776d",
       "title": "【分享/推广】Meta Muse 邀请码 1 个（走我的 aff）",
@@ -1164,19 +1177,6 @@
       "fetched_at": 1797722597,
       "summary": "",
       "title_zh": "Show HN：一个免费工具，用简单的英语解释医疗费用"
-    },
-    {
-      "id": "843d4ec18712",
-      "title": "Show HN: MyEnhancer – AI photo enhancer with daily free credits",
-      "url": "https://myenhancer.com",
-      "source": "Hacker News",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797696356,
-      "fetched_at": 1797696654,
-      "summary": "",
-      "title_zh": "Show HN：MyEnhancer – 具有每日免费积分的 AI 照片增强器"
     },
     {
       "id": "a40f3c57385b",
