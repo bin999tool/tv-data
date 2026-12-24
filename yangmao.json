@@ -1,8 +1,21 @@
 {
-  "version": 371,
-  "updatedAt": "2026-12-24T18:31:53+08:00",
-  "fingerprint": "a88ecabcdb4d9701cb0eb6136a5a98e2f87bdacbfb134866ed51f5db1e7253e7",
+  "version": 372,
+  "updatedAt": "2026-12-24T21:04:09+08:00",
+  "fingerprint": "0d5e2d163e5f21f64f492368b97d3d6593a492dea4c51aecf407aff7429dbfd9",
   "items": [
+    {
+      "id": "197e83d616cc",
+      "title": "给 Vale Free Drive 做了个网页版上手指南，先解决上车后按 W 没反应的问题",
+      "url": "https://www.v2ex.com/t/1267373",
+      "source": "V2EX",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798114491,
+      "fetched_at": 1798117333,
+      "summary": "Vale Free Drive 是 Morax_hub 做的一款林间自由驾驶游戏。我做了个[独立攻略页](https://valefreedrive.ink/?utm_source=v2ex.com&utm_medium=community&utm_campaign=v2ex_c",
+      "summary_zh": "Vale Free Drive 是 Morax_hub 做的一款林间自由驾驶游戏。我做了个[独立攻略页]("
+    },
     {
       "id": "b7c7997506ab",
       "title": "阿里云 CDT 你们选的香港还是日本？",
@@ -777,19 +790,6 @@
       "fetched_at": 1797970945,
       "summary": "",
       "title_zh": "Show HN：为 AI 开发人员提供的免费浏览器内工具 - 令牌计数器、JSON 架构、robots.txt"
-    },
-    {
-      "id": "e61920a718fa",
-      "title": "分享下我的 24 小时健身私教，微信搜记运动，功能比训记，练练健身更强，坚持训练可以兑换健身用品",
-      "url": "https://www.v2ex.com/t/1266773",
-      "source": "V2EX",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797946543,
-      "fetched_at": 1797946836,
-      "summary": "首页加群，进群送订阅，反馈也送订阅。免费体验 https://i.imgur.com/JDIwiAD.png https://i.imgur.com/628Z00h.png https://i.imgur.com/SjerGW2.png https://i.imgur.com/0",
-      "summary_zh": "首页加群，进群送订阅，反馈也送订阅。免费体验"
     },
     {
       "id": "cf04ddea1022",
