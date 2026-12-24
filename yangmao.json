@@ -1,8 +1,21 @@
 {
-  "version": 365,
-  "updatedAt": "2026-12-24T12:38:21+08:00",
-  "fingerprint": "051c766dd8344050a67292d32963d289a4092fed4998061fc269748560c172f7",
+  "version": 366,
+  "updatedAt": "2026-12-24T13:30:30+08:00",
+  "fingerprint": "6ab7ea3428ead538fd72f53f076c2d9508c259e50c46e4fd2e7871af17ddf76c",
   "items": [
+    {
+      "id": "186c9e0ba1cf",
+      "title": "【慢讯】中国移动灵犀口令活动每周二、周四送 0.5-9 元话费",
+      "url": "https://www.nodeseek.com/post-1152472-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "2027-08-25",
+      "ts": 1798090151,
+      "fetched_at": 1798090169,
+      "summary": "还有人不知道？活动时间2026年8月25日-2027年3月31日每周二、周四10:00开始已经延续过好几次了，现在暂时是这个时间，可以设置个循环日历提醒活动内容中国移动APP，点击下方圆的『AI灵犀』非周二、周四：发送「猜口令」然后对话下方会出现猜测的选项，猜中可以在9:50提前",
+      "summary_zh": "还有人不知道？活动时间2026年8月25日-2027年3月31日每周二、周四10:00开始已经延续过好几次了，现在暂时是这个时间，可以设置个循环日历提醒活动内容中国移动APP，点击下方圆的『AI灵犀』非周二、周四：发送「猜口令」然后对话下方会出现猜测的选项，猜中可以在9:50提前"
+    },
     {
       "id": "345e825de4e5",
       "title": "Shipping a $0/mo Streamable HTTP MCP Server to the Official MCP Registry on Cloudflare Workers",
@@ -403,19 +416,6 @@
       "summary_zh": "> 🎬 **24 秒实机演示视频**：[点此播放 24s MP4 演示]("
     },
     {
-      "id": "ee62e0745bc7",
-      "title": "白嫖 X Premium",
-      "url": "https://www.nodeseek.com/post-1150915-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798028342,
-      "fetched_at": 1798028410,
-      "summary": "x0$试用14天Premium🎄",
-      "summary_zh": "x0$试用14天Premium🎄"
-    },
-    {
       "id": "f26ace52d97a",
       "title": "mrinalchaturvedi27/gpux：Run any Python script on a free GPU with one command",
       "url": "https://github.com/mrinalchaturvedi27/gpux",
@@ -455,6 +455,20 @@
       "fetched_at": 1798020433,
       "summary": "### 前情提要 https://www.v2ex.com/t/1263510 蹬了一个 V2EX 开源免费的客户端，上架了 apple store，google play 被身份认证拦下来了，今天终于搞定了，求 V 友参与测试，感谢各位。 ### 测试方法 ****第一步***",
       "summary_zh": "### 前情提要 蹬了一个 V2EX 开源免费的客户端，上架了 apple store，google play 被身份认证拦下来了，今天终于搞定了，求 V 友参与测试，感谢各位。 ### 测试方法 ****第一步***"
+    },
+    {
+      "id": "cba899dd5ecb",
+      "title": "krishbuilds01/skyglide：A free, hands-free alternative to OpenAI Skydive for Mac and Windows — talk, and it clicks, types",
+      "url": "https://github.com/krishbuilds01/skyglide",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798016468,
+      "fetched_at": 1798090169,
+      "summary": "A free, hands-free alternative to OpenAI Skydive for Mac and Windows — talk, and it clicks, types and opens apps. Gemini Live, free tier.",
+      "title_zh": "krishbuilds01/skyglide：适用于 Mac 和 Windows 的 OpenAI Skydive 的免费免提替代方案 — 通话，点击、键入和打开应用程序。 Gemini Live，免费套餐。",
+      "summary_zh": "适用于 Mac 和 Windows 的 OpenAI Skydive 的免费免提替代方案 — 通话，点击、键入和打开应用程序。 Gemini Live，免费套餐。"
     },
     {
       "id": "71cd82511564",
@@ -1082,20 +1096,6 @@
       "summary": "Free, open-source Bloomberg Terminal alternative written in Anthropic's Rattle. 30 commands, 46 free data sources, 190+ countries, one 200 K",
       "title_zh": "RitOnchain/terminal-zero：用 Anthropic 的 Rattle 编写的免费、开源的 Bloomberg Terminal 替代方案。 30 个命令、46 个免费数据源、190 多个国家/地区、1 个 200 K",
       "summary_zh": "用 Anthropic 的 Rattle 编写的免费、开源的 Bloomberg Terminal 替代方案。 30 个命令、46 个免费数据源、190 多个国家/地区、1 个 200 K"
-    },
-    {
-      "id": "b40b52bf4c97",
-      "title": "makusi66725/muse-windows-github-actions-skill：Muse skill: run a Windows workload on a free GitHub Actions windows-latest",
-      "url": "https://github.com/makusi66725/muse-windows-github-actions-skill",
-      "source": "GitHub",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797739771,
-      "fetched_at": 1797840447,
-      "summary": "Muse skill: run a Windows workload on a free GitHub Actions windows-latest runner via CLI/API",
-      "title_zh": "makusi66725/muse-windows-github-actions-skill：Muse 技能：通过 CLI/API 在免费的 GitHub Actions windows-latest 运行器上运行 Windows 工作负载",
-      "summary_zh": "Muse 技能：通过 CLI/API 在免费的 GitHub Actions windows-latest 运行器上运行 Windows 工作负载"
     },
     {
       "id": "0b6d07336d16",
