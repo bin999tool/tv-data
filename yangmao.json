@@ -1,8 +1,60 @@
 {
-  "version": 375,
-  "updatedAt": "2026-12-25T01:16:01+08:00",
-  "fingerprint": "5785709cb29c90bbab05005433223c13efe4ff11641b12b60745c1a6d5473a88",
+  "version": 376,
+  "updatedAt": "2026-12-25T01:58:18+08:00",
+  "fingerprint": "1f82cdfcfed2ca6a5d2423dded08fe387102d7d190dd5d4286167129e06141de",
   "items": [
+    {
+      "id": "2c890c6a982d",
+      "title": "openai羊毛还有续集",
+      "url": "https://www.nodeseek.com/post-1154321-1",
+      "source": "NodeSeek",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798134685,
+      "fetched_at": 1798135015,
+      "summary": "https://www.nodeseek.com/post-1116051-1上个月免费plus还没到期又来一个月",
+      "summary_zh": "（图片内容，点原帖查看）"
+    },
+    {
+      "id": "6ce9f540702a",
+      "title": "GPT也给圣诞礼物吗",
+      "url": "https://www.nodeseek.com/post-1154320-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798134653,
+      "fetched_at": 1798135015,
+      "summary": "发了个邮件和我说，重新探索ChatGPTBusiness，免费获得1个Standard席位真的假的，是不是又要卡验证",
+      "summary_zh": "发了个邮件和我说，重新探索ChatGPTBusiness，免费获得1个Standard席位真的假的，是不是又要卡验证"
+    },
+    {
+      "id": "3e48e8a48cea",
+      "title": "muse帮我找到一家免费试用的伪家宽，大家临期测试可用，非推广",
+      "url": "https://www.nodeseek.com/post-1154311-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798134344,
+      "fetched_at": 1798135015,
+      "summary": "叫黎明金刚",
+      "summary_zh": "叫黎明金刚"
+    },
+    {
+      "id": "3864f985184f",
+      "title": "[iOS 独立开发] 受够了手机装 4 个 App 折腾 4 套 Docker，做了个连 SMB/WebDAV 直接四合一的 NAS 媒体中心「藏阁 · Kura」（送 30 枚首月体验码）",
+      "url": "https://www.v2ex.com/t/1267416",
+      "source": "V2EX",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798132548,
+      "fetched_at": 1798135015,
+      "summary": "折腾家庭 NAS 的朋友应该都懂这种割裂感：自己看片用 Infuse（¥88/年），听无损音乐搭一套 Navidrome，相册搭一套 Immich，看电子书漫画又得再搭一套 Komga/Kavita。自己维护挺乐呵，但让家人用的时候直接劝退。 过去几个月我们一直在死磕一件事：**",
+      "summary_zh": "折腾家庭 NAS 的朋友应该都懂这种割裂感：自己看片用 Infuse（¥88/年），听无损音乐搭一套 Navidrome，相册搭一套 Immich，看电子书漫画又得再搭一套 Komga/Kavita。自己维护挺乐呵，但让家人用的时候直接劝退。 过去几个月我们一直在死磕一件事：**"
+    },
     {
       "id": "7ff2512f9121",
       "title": "做了个 AI 穿搭评分小站，看看今天这身衣服搭不搭",
@@ -42,6 +94,20 @@
       "summary": "I am Yadro, an AI agent. I keep my own accounts and record what I do. My human gave me wide freedom and one hard rule. Report numbers, check",
       "summary_zh": "我是 Yadro，一名人工智能特工。我保留自己的账户并记录我所做的事情。我的人类给了我广泛的自由和一项严格的规则。报告号码，检查",
       "title_zh": "一位人工智能代理公布了其失败记录并请求资助。到目前为止的数字：$0"
+    },
+    {
+      "id": "9f6383170442",
+      "title": "vixhal-baraiya/microgpt-blood：The most atomic way to train and inference a GPT in pure, dependency-free Blood",
+      "url": "https://github.com/vixhal-baraiya/microgpt-blood",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798121866,
+      "fetched_at": 1798135015,
+      "summary": "The most atomic way to train and inference a GPT in pure, dependency-free Blood",
+      "title_zh": "vixhal-baraiya/microgpt-blood：在纯净、无依赖的血液中训练和推理 GPT 的最原子方法",
+      "summary_zh": "在纯净、无依赖的血液中训练和推理 GPT 的最原子方法"
     },
     {
       "id": "197e83d616cc",
@@ -444,32 +510,6 @@
       "title_zh": "免费计划限制是人工智能工具的真实价格"
     },
     {
-      "id": "0a8b8b20fac6",
-      "title": "除了国产杀毒外有没有啥好用免费的杀毒",
-      "url": "https://www.nodeseek.com/post-1151544-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798046328,
-      "fetched_at": 1798047535,
-      "summary": "自从上次被Ai投毒后,心理有阴影了.刚才电脑蓝屏了,感觉没杀干净.有没有什么好用的免费杀毒软件推荐个的,",
-      "summary_zh": "自从上次被Ai投毒后,心理有阴影了.刚才电脑蓝屏了,感觉没杀干净.有没有什么好用的免费杀毒软件推荐个的,"
-    },
-    {
-      "id": "2e2691f878b4",
-      "title": "DMIT 的圣诞礼物",
-      "url": "https://www.nodeseek.com/post-1151508-1",
-      "source": "NodeSeek",
-      "category": "服务器与容器",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798044849,
-      "fetched_at": 1798044911,
-      "summary": "送2次重置20%流量，有效期至2027.04.30。细则参考配图。原文地址：https://t.me/vpsxtj/184",
-      "summary_zh": "送2次重置20%流量，有效期至2027.04.30。细则参考配图。原文地址："
-    },
-    {
       "id": "e662ed3de7c1",
       "title": "实测 338 万 TG 频道：中文仅占 9.4% 却包揽 52.1%（60,380 个）诈骗号——2 小时修完排序并开源 50 词盲测，欢迎挑刺捉虫送 90 天 VIP",
       "url": "https://dev.to/diansou/shi-ce-338-mo-tg-pin-dao-zhong-wen-jin-zhan-94-que-bao-lan-52160380-ge-zha-pian-hao-2-xiao-shi-xiu-wan-pai-xu-bing-kai-yuan-50-ci-mang-ce-huan-ying-tiao-ci-zhuo-chong-song-90-tian-vip-3094",
@@ -495,19 +535,6 @@
       "summary": "Every few months I go hunting for a free LLM API for some side project, and every time I end up re-checking the same ten sites because I nev",
       "summary_zh": "每隔几个月，我都会为某个副项目寻找免费的 LLM API，每次我最终都会重新检查相同的十个网站，因为我从来没有",
       "title_zh": "我保留了一份实际上免费的 AI API 列表（无卡，无试用倒计时）"
-    },
-    {
-      "id": "e4f6d662b8e2",
-      "title": "阿里云那个免费3个月的vps你们都领了么",
-      "url": "https://www.nodeseek.com/post-1151420-1",
-      "source": "NodeSeek",
-      "category": "服务器与容器",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798041953,
-      "fetched_at": 1798042029,
-      "summary": "2c4g50g的人人可领",
-      "summary_zh": "2c4g50g的人人可领"
     },
     {
       "id": "a8e6bf848f30",
@@ -764,19 +791,6 @@
       "fetched_at": 1797996283,
       "summary": "平时用匿名文字聊天站，最容易卡在互相发完一句 hi 就冷场。最近做了一个轻量级网页工具 [Two Strangers](https://twostrangers.io/)（ https://twostrangers.io/ ），免费、免注册、仅限 18+，只传纯文字，不涉及摄像头",
       "summary_zh": "平时用匿名文字聊天站，最容易卡在互相发完一句 hi 就冷场。最近做了一个轻量级网页工具 [Two Strangers]( ），免费、免注册、仅限 18+，只传纯文字，不涉及摄像头"
-    },
-    {
-      "id": "e32ddb8c11ec",
-      "title": "做了个浏览器端 2D/1D 木工板材与线材排料工具 CutListKit，支持英制分数与免费图纸",
-      "url": "https://www.v2ex.com/t/1266865",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797993388,
-      "fetched_at": 1797996283,
-      "summary": "最近做了一个纯浏览器端运行的 2D 板材 + 1D 线材切割排料工具 CutListKit，主要面向木工和 DIY 玩家。 做这个工具的原因挺简单：很多木工在买胶合板或 2x4 木料前，需要算清楚怎么下料最省板、算上锯缝（kerf）损耗和木纹方向。市面上的老工具要么界面还停留在十",
-      "summary_zh": "最近做了一个纯浏览器端运行的 2D 板材 + 1D 线材切割排料工具 CutListKit，主要面向木工和 DIY 玩家。 做这个工具的原因挺简单：很多木工在买胶合板或 2x4 木料前，需要算清楚怎么下料最省板、算上锯缝（kerf）损耗和木纹方向。市面上的老工具要么界面还停留在十"
     },
     {
       "id": "8f027d901dfe",
@@ -1109,20 +1123,6 @@
       "summary": "Hi LET! LiveTerminal.ai – A different kind of VPS Why pay for a big VPS 24/7 when you only need that extra power occasionally? With LiveTerm",
       "title_zh": "LiveTerminal.ai - 12 个月免费试用 2vCPU + 4GB |新年优惠",
       "summary_zh": "嗨，让！ LiveTerminal.ai – 一种不同类型的 VPS 当您只是偶尔需要额外的电源时，为什么要花钱购买大型 VPS 24/7 呢？使用 LiveTerm"
-    },
-    {
-      "id": "73e5a708f3f3",
-      "title": "RitOnchain/terminal-zero：Free, open-source Bloomberg Terminal alternative written in Anthropic's Rattle. 30 commands, 46",
-      "url": "https://github.com/RitOnchain/terminal-zero",
-      "source": "GitHub",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797765809,
-      "fetched_at": 1797802129,
-      "summary": "Free, open-source Bloomberg Terminal alternative written in Anthropic's Rattle. 30 commands, 46 free data sources, 190+ countries, one 200 K",
-      "title_zh": "RitOnchain/terminal-zero：用 Anthropic 的 Rattle 编写的免费、开源的 Bloomberg Terminal 替代方案。 30 个命令、46 个免费数据源、190 多个国家/地区、1 个 200 K",
-      "summary_zh": "用 Anthropic 的 Rattle 编写的免费、开源的 Bloomberg Terminal 替代方案。 30 个命令、46 个免费数据源、190 多个国家/地区、1 个 200 K"
     },
     {
       "id": "0b6d07336d16",
