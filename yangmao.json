@@ -1,7 +1,7 @@
 {
-  "version": 374,
-  "updatedAt": "2026-12-25T00:28:13+08:00",
-  "fingerprint": "eb435ae613bff342227c181a4d9ada827b62ef3c093da895b7228c8df98ecd90",
+  "version": 375,
+  "updatedAt": "2026-12-25T01:16:01+08:00",
+  "fingerprint": "5785709cb29c90bbab05005433223c13efe4ff11641b12b60745c1a6d5473a88",
   "items": [
     {
       "id": "7ff2512f9121",
@@ -634,15 +634,15 @@
     },
     {
       "id": "cba899dd5ecb",
-      "title": "krishbuilds01/skyglide：A free, hands-free alternative to OpenAI Skydive for Mac and Windows — talk, and it clicks, types",
+      "title": "krishbuilds01/skyglide：Free, open-source voice control for your computer. Talk and Skyglide clicks, types and opens apps",
       "url": "https://github.com/krishbuilds01/skyglide",
       "source": "GitHub",
-      "category": "AI额度与工具",
+      "category": "其他免费",
       "price": "免费",
       "expiry": "",
       "ts": 1798016468,
       "fetched_at": 1798090169,
-      "summary": "A free, hands-free alternative to OpenAI Skydive for Mac and Windows — talk, and it clicks, types and opens apps. Gemini Live, free tier.",
+      "summary": "Free, open-source voice control for your computer. Talk and Skyglide clicks, types and opens apps on Mac, Windows and Linux. Powered by Gemi",
       "title_zh": "krishbuilds01/skyglide：适用于 Mac 和 Windows 的 OpenAI Skydive 的免费免提替代方案 — 通话，点击、键入和打开应用程序。 Gemini Live，免费套餐。",
       "summary_zh": "适用于 Mac 和 Windows 的 OpenAI Skydive 的免费免提替代方案 — 通话，点击、键入和打开应用程序。 Gemini Live，免费套餐。"
     },
