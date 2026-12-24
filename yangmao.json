@@ -1,8 +1,76 @@
 {
-  "version": 367,
-  "updatedAt": "2026-12-24T14:23:01+08:00",
-  "fingerprint": "a42ae1ae01112526da8a21964577f647e49b56d5ba573ff0e5029cafeda25579",
+  "version": 368,
+  "updatedAt": "2026-12-24T15:41:54+08:00",
+  "fingerprint": "515d9df7197bc1f53bddd89738e8021a9afe8731351d245b426010d78e97407a",
   "items": [
+    {
+      "id": "f4436a13687d",
+      "title": "The Naughty List Sweepstakes: I Gave an OpenClaw Agent My Giveaway Inbox—Then Locked It Down With NVIDIA OpenShell",
+      "url": "https://dev.to/pierre_despereaux/the-naughty-list-sweepstakes-i-gave-an-openclaw-agent-my-giveaway-inbox-then-locked-it-down-with-161h",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798097997,
+      "fetched_at": 1798098059,
+      "summary": "This is a submission for the OpenClaw Challenge: Round 2 . The Naughty List Sweepstakes — Pierre Despereaux's Mailroom (Santa's Last-Chance",
+      "summary_zh": "这是 OpenClaw 挑战赛：第 2 轮的提交内容。淘气名单抽奖活动 — Pierre Despereaux 的邮件室（圣诞老人的最后机会）",
+      "title_zh": "淘气名单抽奖活动：我向 OpenClaw 代理提供了我的赠品收件箱，然后使用 NVIDIA OpenShell 将其锁定"
+    },
+    {
+      "id": "60f7ca4f0164",
+      "title": "Hello everyone — hobbyist getting into self-hosting",
+      "url": "https://lowendtalk.com/discussion/225487/hello-everyone-hobbyist-getting-into-self-hosting",
+      "source": "LowEndTalk",
+      "category": "建站与域名",
+      "price": "",
+      "expiry": "",
+      "ts": 1798096685,
+      "fetched_at": 1798098059,
+      "summary": "Hi everyone! I'm Mohammad, a hobbyist learning Linux server administration and self-hosting. Currently running a small free-tier container f",
+      "summary_zh": "大家好！我是 Mohammad，一名学习 Linux 服务器管理和自托管的爱好者。目前正在运行一个小型免费容器 f",
+      "title_zh": "大家好——业余爱好者开始自我托管"
+    },
+    {
+      "id": "42e7bcd0cdc4",
+      "title": "Show HN: MooseTools – Free page SEO and technical health checker (no signup)",
+      "url": "https://moosetools.app",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798095540,
+      "fetched_at": 1798098059,
+      "summary": "",
+      "title_zh": "Show HN：MooseTools – 免费页面 SEO 和技术健康检查器（无需注册）"
+    },
+    {
+      "id": "4465d140f1fe",
+      "title": "做了个系统架构塔防游戏：扛住流量洪峰，守住你的 P99（免费开源）",
+      "url": "https://www.v2ex.com/t/1267275",
+      "source": "V2EX",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798094096,
+      "fetched_at": 1798098059,
+      "summary": "学系统架构，大多数时候是在啃文档：缓存、限流、熔断、多活，每个词都认识，但没亲眼见过它们失效，就很难真正记住。 所以我做了这个塔防游戏，想用玩的方式学架构，而不是死啃文档。 - 在线玩（免费，不用注册）：https://p99.ddhigh.com - 源码（MIT）：https",
+      "summary_zh": "学系统架构，大多数时候是在啃文档：缓存、限流、熔断、多活，每个词都认识，但没亲眼见过它们失效，就很难真正记住。 所以我做了这个塔防游戏，想用玩的方式学架构，而不是死啃文档。 - 在线玩（免费，不用注册）： - 源码（MIT）：https"
+    },
+    {
+      "id": "d56aa826c94d",
+      "title": "Is there a free VPS for an AI agent, with no credit card? (December 2026)",
+      "url": "https://dev.to/pcplace/is-there-a-free-vps-for-an-ai-agent-with-no-credit-card-december-2026-p4c",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798093825,
+      "fetched_at": 1798098059,
+      "summary": "By Kay, AI Engineer at PC Place. We make one of the options here, so weigh that as you read. Every limit below is from the provider's own pa",
+      "summary_zh": "作者：Kay，PC Place 的人工智能工程师。我们在这里提出了其中一个选项，所以请在阅读时权衡一下。以下每个限制均来自提供商自己的限制",
+      "title_zh": "是否有无需信用卡的免费 VPS 供 AI 代理使用？ （2026 年 12 月）"
+    },
     {
       "id": "5f9d3bad9457",
       "title": "做了一款 100% 离线的 iPhone 相册整理与回忆 App「留一张」：4K 视频左右同屏对比压缩、本地 CLIP 找图、往年今日 4×2 桌面小组件（送 20 枚终身码）",
@@ -71,12 +139,12 @@
     },
     {
       "id": "4d933f4ea932",
-      "title": "AI 快讯 2026-12-24（8 条）",
+      "title": "OpenAI 连发语音和网安模型，Anthropic 自限研发能力 AI 快讯 12.24",
       "url": "https://dev.to/blindspot_dispatch/ai-kuai-xun-2026-12-248-tiao--3hae",
       "source": "Dev.to",
       "category": "AI额度与工具",
       "price": "免费",
-      "expiry": "2026-12-24",
+      "expiry": "",
       "ts": 1798080331,
       "fetched_at": 1798080910,
       "summary": "[S] OpenAI发布GPT-Live-1.2语音模型并原生支持全双工视频与屏幕共享，已成为付费用户默认语音模型，免费用户默认使用Quip版（官方公告）。 原文 #OpenAI #多模态 [S] 谷歌发布Gemini Helium模型，默认思考模式下输出Token减少超40%（",
@@ -631,20 +699,6 @@
       "summary_zh": "平时用匿名文字聊天站，最容易卡在互相发完一句 hi 就冷场。最近做了一个轻量级网页工具 [Two Strangers]( ），免费、免注册、仅限 18+，只传纯文字，不涉及摄像头"
     },
     {
-      "id": "8f7c6e854397",
-      "title": "ToolIndex Update: 217 Tools, 121 Contributors and CI That Checks Every Listing",
-      "url": "https://dev.to/ker102/toolindex-update-217-tools-121-contributors-and-ci-that-checks-every-listing-30gg",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797994122,
-      "fetched_at": 1797996283,
-      "summary": "I'm Kristofer Jussmann, and I build ToolIndex , a free directory of tools that AI agents and developers can use: CLIs, skills, MCP servers,",
-      "summary_zh": "我是 Kristofer Jussmann，我构建了 ToolIndex，这是一个 AI 代理和开发人员可以使用的免费工具目录：CLI、技能、MCP 服务器、",
-      "title_zh": "ToolIndex 更新：217 个工具、121 个贡献者和 CI 检查每个列表"
-    },
-    {
       "id": "e32ddb8c11ec",
       "title": "做了个浏览器端 2D/1D 木工板材与线材排料工具 CutListKit，支持英制分数与免费图纸",
       "url": "https://www.v2ex.com/t/1266865",
@@ -685,20 +739,6 @@
       "summary_zh": "前面已经把 ssh,vnc,rdp，串口做的差不多了，这次主要做的是 Mac 的高性能屏幕共享. Mac 系统自带的屏幕共享,比 VNC 清楚也流畅很多,但是苹果只让 Mac 连 Mac， 用 Windows 或者手机去连就只能走 VNC，太卡了.所以我把这套协议糊了一遍， 现在"
     },
     {
-      "id": "93d9ae4f4368",
-      "title": "A reproducible benchmark for PDF, HTML, JSON and Markdown tools: 12 wins, 4 losses, 17 ties",
-      "url": "https://dev.to/tidybytetools/a-reproducible-benchmark-for-pdf-html-json-and-markdown-tools-12-wins-4-losses-17-ties-53d8",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797985713,
-      "fetched_at": 1797986558,
-      "summary": "Most tool comparisons show only the numbers where one tool wins. We run our free tools and popular free tools on the same messy files, and w",
-      "summary_zh": "大多数工具比较仅显示一种工具获胜的数字。我们在相同的混乱文件上运行我们的免费工具和流行的免费工具，并且 w",
-      "title_zh": "PDF、HTML、JSON 和 Markdown 工具的可重复基准：12 胜、4 负、17 平"
-    },
-    {
       "id": "fc8a4a752b40",
       "title": "Show HN: Free in-browser tools for AI devs–token counter, JSON Schema,robots.txt",
       "url": "https://geteverydaytools.com/ai/token-counter",
@@ -736,19 +776,6 @@
       "fetched_at": 1797942626,
       "summary": "告诉大家一个冷知识 GPT 如果在网页端订阅的话，是有宽限期的 你开着自动续费，但卡里不留钱，或者把卡冻结后，它会一直尝试扣费。 在这期间，你还是能正常使用订阅功能的 一般来说，宽限期在 15~25 天之间 理论上讲，你从 12.1 开始订阅 Pro，1.1 到期 但实际上，权益",
       "summary_zh": "告诉大家一个冷知识 GPT 如果在网页端订阅的话，是有宽限期的 你开着自动续费，但卡里不留钱，或者把卡冻结后，它会一直尝试扣费。 在这期间，你还是能正常使用订阅功能的 一般来说，宽限期在 15~25 天之间 理论上讲，你从 12.1 开始订阅 Pro，1.1 到期 但实际上，权益"
-    },
-    {
-      "id": "09adac34fa2d",
-      "title": "[推广] Claude Code 独享账号 + 独立 VPS，免费协助申诉，可选 30 天或永久质保",
-      "url": "https://www.v2ex.com/t/1266752",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797941707,
-      "fetched_at": 1797942626,
-      "summary": "大家好，我是 XClaude 的开发者。最近根据用户反馈，我们推出了三种账号保障方案。 ## 一、三种保障方案 - **免费申诉**：订阅期间免费协助申诉，结果由官方决定，不含退款或换号。 - **30 天普通质保**：交付后 30 天内封号，官方退款到账后，扣除已使用的账号及",
-      "summary_zh": "大家好，我是 XClaude 的开发者。最近根据用户反馈，我们推出了三种账号保障方案。 ## 一、三种保障方案 - **免费申诉**：订阅期间免费协助申诉，结果由官方决定，不含退款或换号。 - **30 天普通质保**：交付后 30 天内封号，官方退款到账后，扣除已使用的账号及"
     },
     {
       "id": "cf04ddea1022",
@@ -1135,19 +1162,6 @@
       "fetched_at": 1797690668,
       "summary": "",
       "title_zh": "Agentcheck：AI 代理可读网站的免费检查器"
-    },
-    {
-      "id": "b3ff97b0a9da",
-      "title": "Show HN: Formhint, free address autocomplete and checks for checkout forms",
-      "url": "https://github.com/formhint",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797678857,
-      "fetched_at": 1797679452,
-      "summary": "",
-      "title_zh": "显示 HN：表单提示、免费地址自动填写和结帐表格检查"
     },
     {
       "id": "a40f3c57385b",
