@@ -1,8 +1,21 @@
 {
-  "version": 373,
-  "updatedAt": "2026-12-24T23:40:58+08:00",
-  "fingerprint": "dbdaf5138668c2dfe61eddd727e6319c1c63f527ac1e2d12d82008347ef0d07a",
+  "version": 374,
+  "updatedAt": "2026-12-25T00:28:13+08:00",
+  "fingerprint": "eb435ae613bff342227c181a4d9ada827b62ef3c093da895b7228c8df98ecd90",
   "items": [
+    {
+      "id": "7ff2512f9121",
+      "title": "做了个 AI 穿搭评分小站，看看今天这身衣服搭不搭",
+      "url": "https://www.v2ex.com/t/1267404",
+      "source": "V2EX",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798126964,
+      "fetched_at": 1798129642,
+      "summary": "最近做了个 AI 穿搭小站，上传一张穿搭照片，AI 会给出评分和搭配建议。也可以上传两张照片，比如看看一双鞋和身上的衣服搭不搭。 不用注册，每天可以免费分析 5 次。 https://doesoutfitmatch.com/ 目前是英文版，感兴趣的朋友可以试试，欢迎反馈。",
+      "summary_zh": "最近做了个 AI 穿搭小站，上传一张穿搭照片，AI 会给出评分和搭配建议。也可以上传两张照片，比如看看一双鞋和身上的衣服搭不搭。 不用注册，每天可以免费分析 5 次。 目前是英文版，感兴趣的朋友可以试试，欢迎反馈。"
+    },
     {
       "id": "499aebb68407",
       "title": "有人遇到过gpt team无法移除成员的bug吗",
@@ -94,8 +107,8 @@
       "ts": 1798100087,
       "fetched_at": 1798126792,
       "summary": "Add ZexaHosting to hosting platforms list Added ZexaHosting to the list of hosting platforms with details about its free tier.",
-      "summary_zh": "将 ZexaHosting 添加到托管平台列表 将 ZexaHosting 添加到托管平台列表，并提供有关其免费套餐的详细信息。",
-      "title_zh": "免费服务清单更新：将 ZexaHosting 添加到托管平台列表 将 ZexaHosting 添加"
+      "title_zh": "免费服务清单更新：将 ZexaHosting 添加到托管平台列表 将 ZexaHosting 添加",
+      "summary_zh": "将 ZexaHosting 添加到托管平台列表 将 ZexaHosting 添加到托管平台列表，并提供有关其免费套餐的详细信息。"
     },
     {
       "id": "9c3098ca46a9",
@@ -778,19 +791,6 @@
       "summary": "Matrix-free geometric multigrid for diffusion and elasticity on voxel grids, CPU and GPU",
       "title_zh": "SciML/VoxelMultigrid.jl：用于体素网格、CPU 和 GPU 上的扩散和弹性的无矩阵几何多重网格",
       "summary_zh": "用于体素网格、CPU 和 GPU 上的扩散和弹性的无矩阵几何多重网格"
-    },
-    {
-      "id": "2e9f7e7c90de",
-      "title": "可能是最好用的连 Mac 高性能桌面共享的全平台软件了 uTerminal 0.2.2,依旧免费码",
-      "url": "https://www.v2ex.com/t/1266829",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797989486,
-      "fetched_at": 1797990486,
-      "summary": "前面已经把 ssh,vnc,rdp，串口做的差不多了，这次主要做的是 Mac 的高性能屏幕共享. Mac 系统自带的屏幕共享,比 VNC 清楚也流畅很多,但是苹果只让 Mac 连 Mac， 用 Windows 或者手机去连就只能走 VNC，太卡了.所以我把这套协议糊了一遍， 现在",
-      "summary_zh": "前面已经把 ssh,vnc,rdp，串口做的差不多了，这次主要做的是 Mac 的高性能屏幕共享. Mac 系统自带的屏幕共享,比 VNC 清楚也流畅很多,但是苹果只让 Mac 连 Mac， 用 Windows 或者手机去连就只能走 VNC，太卡了.所以我把这套协议糊了一遍， 现在"
     },
     {
       "id": "fc8a4a752b40",
