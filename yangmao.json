@@ -1,8 +1,21 @@
 {
-  "version": 368,
-  "updatedAt": "2026-12-24T15:41:54+08:00",
-  "fingerprint": "515d9df7197bc1f53bddd89738e8021a9afe8731351d245b426010d78e97407a",
+  "version": 369,
+  "updatedAt": "2026-12-24T16:40:50+08:00",
+  "fingerprint": "d31d8d77ce3df7128b5d45d9992ff360f72b0812bf6404deeee84f606f2f1fe9",
   "items": [
+    {
+      "id": "9c3098ca46a9",
+      "title": "自己写了一个不到 2MB 的 Mac 截图工具，支持滚动长截图、原地标注，免费开源",
+      "url": "https://www.v2ex.com/t/1267306",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798099060,
+      "fetched_at": 1798101619,
+      "summary": "之前在 Mac 上截图一直用飞书，后来发现，有时候打开飞书只是为了截个图。 也陆续试过 Snipaste、Shottr、PixPin 等截图工具，各有各的优点。 但我的需求其实很简单： - 像飞书一样，框选后直接编辑，双击复制。 - 支持滚动长截图，截完也能直接标注。 - 轻量、",
+      "summary_zh": "之前在 Mac 上截图一直用飞书，后来发现，有时候打开飞书只是为了截个图。 也陆续试过 Snipaste、Shottr、PixPin 等截图工具，各有各的优点。 但我的需求其实很简单： - 像飞书一样，框选后直接编辑，双击复制。 - 支持滚动长截图，截完也能直接标注。 - 轻量、"
+    },
     {
       "id": "f4436a13687d",
       "title": "The Naughty List Sweepstakes: I Gave an OpenClaw Agent My Giveaway Inbox—Then Locked It Down With NVIDIA OpenShell",
@@ -28,8 +41,8 @@
       "ts": 1798096685,
       "fetched_at": 1798098059,
       "summary": "Hi everyone! I'm Mohammad, a hobbyist learning Linux server administration and self-hosting. Currently running a small free-tier container f",
-      "summary_zh": "大家好！我是 Mohammad，一名学习 Linux 服务器管理和自托管的爱好者。目前正在运行一个小型免费容器 f",
-      "title_zh": "大家好——业余爱好者开始自我托管"
+      "title_zh": "大家好——业余爱好者开始自我托管",
+      "summary_zh": "大家好！我是 Mohammad，一名学习 Linux 服务器管理和自托管的爱好者。目前正在运行一个小型免费容器 f"
     },
     {
       "id": "42e7bcd0cdc4",
@@ -68,8 +81,8 @@
       "ts": 1798093825,
       "fetched_at": 1798098059,
       "summary": "By Kay, AI Engineer at PC Place. We make one of the options here, so weigh that as you read. Every limit below is from the provider's own pa",
-      "summary_zh": "作者：Kay，PC Place 的人工智能工程师。我们在这里提出了其中一个选项，所以请在阅读时权衡一下。以下每个限制均来自提供商自己的限制",
-      "title_zh": "是否有无需信用卡的免费 VPS 供 AI 代理使用？ （2026 年 12 月）"
+      "title_zh": "是否有无需信用卡的免费 VPS 供 AI 代理使用？ （2026 年 12 月）",
+      "summary_zh": "作者：Kay，PC Place 的人工智能工程师。我们在这里提出了其中一个选项，所以请在阅读时权衡一下。以下每个限制均来自提供商自己的限制"
     },
     {
       "id": "5f9d3bad9457",
@@ -763,19 +776,6 @@
       "fetched_at": 1797946836,
       "summary": "首页加群，进群送订阅，反馈也送订阅。免费体验 https://i.imgur.com/JDIwiAD.png https://i.imgur.com/628Z00h.png https://i.imgur.com/SjerGW2.png https://i.imgur.com/0",
       "summary_zh": "首页加群，进群送订阅，反馈也送订阅。免费体验"
-    },
-    {
-      "id": "73d3220f9660",
-      "title": "关于我白嫖半个月 gpt pro 这件事",
-      "url": "https://www.v2ex.com/t/1266755",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797942314,
-      "fetched_at": 1797942626,
-      "summary": "告诉大家一个冷知识 GPT 如果在网页端订阅的话，是有宽限期的 你开着自动续费，但卡里不留钱，或者把卡冻结后，它会一直尝试扣费。 在这期间，你还是能正常使用订阅功能的 一般来说，宽限期在 15~25 天之间 理论上讲，你从 12.1 开始订阅 Pro，1.1 到期 但实际上，权益",
-      "summary_zh": "告诉大家一个冷知识 GPT 如果在网页端订阅的话，是有宽限期的 你开着自动续费，但卡里不留钱，或者把卡冻结后，它会一直尝试扣费。 在这期间，你还是能正常使用订阅功能的 一般来说，宽限期在 15~25 天之间 理论上讲，你从 12.1 开始订阅 Pro，1.1 到期 但实际上，权益"
     },
     {
       "id": "cf04ddea1022",
