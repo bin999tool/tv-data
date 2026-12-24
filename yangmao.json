@@ -1,8 +1,21 @@
 {
-  "version": 360,
-  "updatedAt": "2026-12-24T06:47:27+08:00",
-  "fingerprint": "85904571b18ba8b856c046d30d6535228dd8c2dde7f32fe1bfd6c2cd60da9e72",
+  "version": 361,
+  "updatedAt": "2026-12-24T08:07:25+08:00",
+  "fingerprint": "668ad8eea856b67fada5a48b756946b2cd09d8a0e8a9e318a376f102f4f20a2c",
   "items": [
+    {
+      "id": "f75b213b36fe",
+      "title": "Show HN: Free remote MCP server for 7,100 company SWOTs and city profiles",
+      "url": "https://github.com/robbyyy21/platformexecutive-mcp",
+      "source": "Hacker News",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798069238,
+      "fetched_at": 1798070423,
+      "summary": "",
+      "title_zh": "Show HN：免费远程 MCP 服务器，可提供 7,100 家公司的 SWOT 和城市概况"
+    },
     {
       "id": "ae8f8825dc43",
       "title": "Devin 免费领 $200 额度，可用 opus 5.6 和 6.3a",
@@ -1137,19 +1150,6 @@
       "fetched_at": 1797679452,
       "summary": "",
       "title_zh": "显示 HN：表单提示、免费地址自动填写和结帐表格检查"
-    },
-    {
-      "id": "c940033bb21f",
-      "title": "Free Datasets for Social Science and Economics Research",
-      "url": "https://github.com/toddrjones/datasets",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797672510,
-      "fetched_at": 1797673266,
-      "summary": "",
-      "title_zh": "用于社会科学和经济学研究的免费数据集"
     },
     {
       "id": "a40f3c57385b",
