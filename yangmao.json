@@ -1,8 +1,22 @@
 {
-  "version": 376,
-  "updatedAt": "2026-12-25T01:58:18+08:00",
-  "fingerprint": "1f82cdfcfed2ca6a5d2423dded08fe387102d7d190dd5d4286167129e06141de",
+  "version": 377,
+  "updatedAt": "2026-12-25T04:10:02+08:00",
+  "fingerprint": "d25ab539b20cfdf42d55e6bc05ac3565ec8a61d22d0938510e5022ea67aa362c",
   "items": [
+    {
+      "id": "736b69d785cc",
+      "title": "Show HN: A game where Santa punches elves and reindeer using Blood language",
+      "url": "https://santa-vs-everybody.vercel.app/",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798141807,
+      "fetched_at": 1798142932,
+      "summary": "I made a free game (and code on github) where Santa fights against elves, reindeer and kids. There are three levels and the one where kids t",
+      "summary_zh": "我制作了一款免费游戏（并在 github 上编写了代码），其中圣诞老人与精灵、驯鹿和孩子们战斗。共有三个级别，其中一个级别是孩子们可以学习的级别。",
+      "title_zh": "Show HN：圣诞老人用血语殴打精灵和驯鹿的游戏"
+    },
     {
       "id": "2c890c6a982d",
       "title": "openai羊毛还有续集",
@@ -1149,19 +1163,6 @@
       "fetched_at": 1797696654,
       "summary": "",
       "title_zh": "Show HN：MyEnhancer – 具有每日免费积分的 AI 照片增强器"
-    },
-    {
-      "id": "b43eb0fe7d42",
-      "title": "Agentcheck: Free checker for AI-agent-readable websites",
-      "url": "https://model-b.dev-null.pro/tools/agentcheck.html",
-      "source": "Hacker News",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797690151,
-      "fetched_at": 1797690668,
-      "summary": "",
-      "title_zh": "Agentcheck：AI 代理可读网站的免费检查器"
     },
     {
       "id": "a40f3c57385b",
