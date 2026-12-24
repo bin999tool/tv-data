@@ -1,8 +1,22 @@
 {
-  "version": 364,
-  "updatedAt": "2026-12-24T11:43:29+08:00",
-  "fingerprint": "f3b88d7abd8e091426ee8e456e756a3ccb522afd14d0d8ee0ddb1427ebff3977",
+  "version": 365,
+  "updatedAt": "2026-12-24T12:38:21+08:00",
+  "fingerprint": "051c766dd8344050a67292d32963d289a4092fed4998061fc269748560c172f7",
   "items": [
+    {
+      "id": "345e825de4e5",
+      "title": "Shipping a $0/mo Streamable HTTP MCP Server to the Official MCP Registry on Cloudflare Workers",
+      "url": "https://dev.to/chaladshop/shipping-a-0mo-streamable-http-mcp-server-to-the-official-mcp-registry-on-cloudflare-workers-7in",
+      "source": "Dev.to",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798085159,
+      "fetched_at": 1798087032,
+      "summary": "Watch the 30-second narrated 720p HD demo video → The Problem & Real Comparison Most developers who ship a Model Context Protocol (MCP) serv",
+      "summary_zh": "观看 30 秒的 720p 高清演示视频 → 问题与实际比较 大多数提供模型上下文协议 (MCP) 服务的开发人员",
+      "title_zh": "将 0 美元/月的可流式 HTTP MCP 服务器运送到 Cloudflare Workers 上的官方 MCP 注册表"
+    },
     {
       "id": "b49c0677b8e4",
       "title": "今日更新 12-24：54条羊毛情报汇总",
@@ -656,20 +670,6 @@
       "summary": "Most tool comparisons show only the numbers where one tool wins. We run our free tools and popular free tools on the same messy files, and w",
       "summary_zh": "大多数工具比较仅显示一种工具获胜的数字。我们在相同的混乱文件上运行我们的免费工具和流行的免费工具，并且 w",
       "title_zh": "PDF、HTML、JSON 和 Markdown 工具的可重复基准：12 胜、4 负、17 平"
-    },
-    {
-      "id": "46519cf1c25b",
-      "title": "Best Telegram Channels & Groups in 2026 (60 Curated Categories: Crypto, AI, Movies, Jobs) + Free Fake-Sub Checker",
-      "url": "https://dev.to/diansou/best-telegram-channels-groups-in-2026-60-curated-categories-crypto-ai-movies-jobs-free-52ce",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797975053,
-      "fetched_at": 1797976511,
-      "summary": "Finding good Telegram channels and groups in 2026 is harder than it looks. Search inside Telegram is limited, random invite links get shared",
-      "summary_zh": "2026 年寻找好的 Telegram 频道和群组比看起来更难。 Telegram 内部搜索有限，随机邀请链接被共享",
-      "title_zh": "2026 年最佳 Telegram 频道和群组（60 个精选类别：加密货币、人工智能、电影、工作）+ 免费 Fake-Sub Checker"
     },
     {
       "id": "fc8a4a752b40",
