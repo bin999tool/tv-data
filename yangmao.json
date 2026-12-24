@@ -1,8 +1,22 @@
 {
-  "version": 369,
-  "updatedAt": "2026-12-24T16:40:50+08:00",
-  "fingerprint": "d31d8d77ce3df7128b5d45d9992ff360f72b0812bf6404deeee84f606f2f1fe9",
+  "version": 370,
+  "updatedAt": "2026-12-24T17:36:16+08:00",
+  "fingerprint": "fb85979f7e728d7ca670ad4d302938d155c31a27dc250e0f70e18e260569364e",
   "items": [
+    {
+      "id": "32c27d0ae7bb",
+      "title": "2026 Audit: 41 Truly $0.00 Free AI APIs (No Credit Card) + Verifying Responses with Ed25519 Receipts",
+      "url": "https://dev.to/arshia/2026-audit-41-truly-000-free-ai-apis-no-credit-card-verifying-responses-with-ed25519-receipts-2ncf",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798104179,
+      "fetched_at": 1798104891,
+      "summary": "Most \"free AI API\" roundups in 2026 lump together three very different things: Finite starter-credit traps ($5 trial credits that expire or",
+      "summary_zh": "2026 年的大多数“免费 AI API”综述将三个截然不同的事情结合在一起：有限的启动信用陷阱（5 美元的试用信用会过期或",
+      "title_zh": "2026 年审计：41 个真正的 0.00 美元免费 AI API（无信用卡）+ 使用 Ed25519 收据验证响应"
+    },
     {
       "id": "9c3098ca46a9",
       "title": "自己写了一个不到 2MB 的 Mac 截图工具，支持滚动长截图、原地标注，免费开源",
@@ -43,6 +57,20 @@
       "summary": "Hi everyone! I'm Mohammad, a hobbyist learning Linux server administration and self-hosting. Currently running a small free-tier container f",
       "title_zh": "大家好——业余爱好者开始自我托管",
       "summary_zh": "大家好！我是 Mohammad，一名学习 Linux 服务器管理和自托管的爱好者。目前正在运行一个小型免费容器 f"
+    },
+    {
+      "id": "beb29e391db4",
+      "title": "免费服务清单更新：Update IPWho.org listing",
+      "url": "https://github.com/ripienaar/free-for-dev/commit/c2e4ca1db422794cf5e6490aa673cebe5f0287a3",
+      "source": "free-for-dev",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798096256,
+      "fetched_at": 1798104891,
+      "summary": "Update IPWho.org listing",
+      "summary_zh": "更新 IPWho.org 列表",
+      "title_zh": "免费服务清单更新：更新 IPWho.org 列表"
     },
     {
       "id": "42e7bcd0cdc4",
@@ -672,20 +700,6 @@
       "summary_zh": "上周把给 Antigravity（桌面端 + `agy` CLI）做局部代理的免费小工具 AgyProxy v2.0.0 发出来后，这一周在 macOS、Windows 11（含 WSL2）和 Linux 环境下持续实测，发现大部分「代理配不通」其实不是节点本身挂了，而是卡在 E"
     },
     {
-      "id": "bdc2c38d7519",
-      "title": "Free LLM API update (Dec 23, 2026): Kimi K3.2 Flash lands in-app, GLM 5.3 & INTELLECT-4 free on OpenRouter",
-      "url": "https://dev.to/xdguo19/free-llm-api-update-dec-23-2026-kimi-k32-flash-lands-in-app-glm-53-intellect-4-free-on-56aj",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797996454,
-      "fetched_at": 1797999663,
-      "summary": "A short daily note from freellm.top, a free-LLM-API directory I build and maintain myself. Figures below were checked against official provi",
-      "summary_zh": "来自 freellm.top 的简短每日笔记，这是我自己构建和维护的免费 LLM-API 目录。以下数据均根据官方规定核对",
-      "title_zh": "免费 LLM API 更新（2026 年 12 月 23 日）：Kimi K3.2 Flash 登陆应用程序，GLM 5.3 和 INTELLECT-4 在 OpenRouter 上免费"
-    },
-    {
       "id": "19924460b133",
       "title": "[iOS] 有迹 CuePhoto：AI 给照片打关键词，写进系统相册离线可搜，1 月 1 日前兑换码送 3 个月 Pro",
       "url": "https://www.v2ex.com/t/1266896",
@@ -915,20 +929,6 @@
       "summary": "Hi All, VM6 Networks, a UK registered company (no. 16553775). Most of you will know us from our VPS offers. Our shared hosting has now been",
       "title_zh": "英国 Ryzen 9 9950X 虚拟主机每年 6 英镑起 | NVMe |每日备份 |免费迁移| WordPress 管理器！",
       "summary_zh": "大家好，VM6 Networks，一家英国注册公司（编号 16553775）。大多数人都会通过我们的 VPS 优惠了解我们。我们的共享主机现在已经"
-    },
-    {
-      "id": "c38dd92f55e6",
-      "title": "免费服务清单更新：Add WolfSMS",
-      "url": "https://github.com/ripienaar/free-for-dev/commit/088db45c382abd3f927325ef1d100d3b18323c11",
-      "source": "free-for-dev",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797863362,
-      "fetched_at": 1797866742,
-      "summary": "Add WolfSMS",
-      "title_zh": "免费服务清单更新：添加狼短信",
-      "summary_zh": "添加狼短信"
     },
     {
       "id": "b8eaae62c056",
