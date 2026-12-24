@@ -1,8 +1,46 @@
 {
-  "version": 361,
-  "updatedAt": "2026-12-24T08:07:25+08:00",
-  "fingerprint": "668ad8eea856b67fada5a48b756946b2cd09d8a0e8a9e318a376f102f4f20a2c",
+  "version": 362,
+  "updatedAt": "2026-12-24T10:07:16+08:00",
+  "fingerprint": "ebb2c0730201f3fb243eb56abbc877ba99e7484b58a613da0b0c6057999823f7",
   "items": [
+    {
+      "id": "e9fb74b36c6c",
+      "title": "bero 充值活动 24号最后一天了。老板也很大气 活动期间总共白嫖了6欧",
+      "url": "https://www.nodeseek.com/post-1151955-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798077968,
+      "fetched_at": 1798077980,
+      "summary": ""
+    },
+    {
+      "id": "1ff0e6e947a8",
+      "title": "Muse助力",
+      "url": "https://www.nodeseek.com/post-1151951-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798077910,
+      "fetched_at": 1798077980,
+      "summary": "新号邀请助力：NY7E67你我各得10亿tokens。现在降智又降token。有点拉了，期待新的免费模型",
+      "summary_zh": "新号邀请助力：NY7E67你我各得10亿tokens。现在降智又降token。有点拉了，期待新的免费模型"
+    },
+    {
+      "id": "31bb23bb2b0c",
+      "title": "bero老板确实大气啊",
+      "url": "https://www.nodeseek.com/post-1151936-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798077657,
+      "fetched_at": 1798077980,
+      "summary": "又是充值送20%，又是自动续费减20%，又是送余额的，搞得我89o的机器只花了54.5o就续了一年我将誓从berooneman老板（骗你的，10周年超售成🐶了都，CPU跑分一路从2000+跌到1400）",
+      "summary_zh": "又是充值送20%，又是自动续费减20%，又是送余额的，搞得我89o的机器只花了54.5o就续了一年我将誓从berooneman老板（骗你的，10周年超售成🐶了都，CPU跑分一路从2000+跌到1400）"
+    },
     {
       "id": "f75b213b36fe",
       "title": "Show HN: Free remote MCP server for 7,100 company SWOTs and city profiles",
@@ -272,6 +310,20 @@
       "summary_zh": "唉我服了，你俩长得好像用我的邀请码加入，即可获赠一次免费额度重置。下载Cue："
     },
     {
+      "id": "a66b94905493",
+      "title": "yowanda/residential-flow：Get a residential exit IP on URnetwork's free plan: enumerate providers, hunt tier-3 small citi",
+      "url": "https://github.com/yowanda/residential-flow",
+      "source": "GitHub",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798032646,
+      "fetched_at": 1798077980,
+      "summary": "Get a residential exit IP on URnetwork's free plan: enumerate providers, hunt tier-3 small cities, verify hosting=false, export a Clash conf",
+      "title_zh": "yowanda/residential-flow：通过 URnetwork 的免费计划获取住宅出口 IP：枚举提供商、搜寻三级小城市、验证托管 = false、导出 Clash 配置",
+      "summary_zh": "通过 URnetwork 的免费计划获取住宅出口 IP：枚举提供商、搜寻三级小城市、验证托管 = false、导出 Clash 配置"
+    },
+    {
       "id": "45105c37728b",
       "title": "千万别去白嫖免费IP",
       "url": "https://www.nodeseek.com/post-1151052-1",
@@ -365,19 +417,6 @@
       "title_zh": "构建 Loki Verse：使用 React、AST 诊断和 Cloudflare KV 的 0 美元开源 ServiceNow 动手工作室"
     },
     {
-      "id": "9acd711125f8",
-      "title": "哥大无限别名 @tc.columbia.edu",
-      "url": "https://www.nodeseek.com/post-1150640-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798019742,
-      "fetched_at": 1798020433,
-      "summary": "3600出，一号三大别名，非诚勿扰，我要吃饭，万事AI，海鲜便宜，自撸免费哥伦比亚校友caa.columbia.edu无限别名秒生效官网设置别名哥大二级主域@tc.columbia.edu无限别名秒生效谷歌群组别名附带一个以上的镜像主域别名@tc.edu无限别名秒生效",
-      "summary_zh": "3600出，一号三大别名，非诚勿扰，我要吃饭，万事AI，海鲜便宜，自撸免费哥伦比亚校友caa.columbia.edu无限别名秒生效官网设置别名哥大二级主域@tc.columbia.edu无限别名秒生效谷歌群组别名附带一个以上的镜像主域别名@tc.edu无限别名秒生效"
-    },
-    {
       "id": "9dd9a3fa53ff",
       "title": "V2Pal 上架 Google Play 了 - 封闭测试中，求测试人员",
       "url": "https://www.v2ex.com/t/1267040",
@@ -391,19 +430,6 @@
       "summary_zh": "### 前情提要 蹬了一个 V2EX 开源免费的客户端，上架了 apple store，google play 被身份认证拦下来了，今天终于搞定了，求 V 友参与测试，感谢各位。 ### 测试方法 ****第一步***"
     },
     {
-      "id": "1fade2586237",
-      "title": "[电表倒转] 德区shopback 120%返现 cyberghost订阅费",
-      "url": "https://www.nodeseek.com/post-1150496-1",
-      "source": "NodeSeek",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798016888,
-      "fetched_at": 1798017032,
-      "summary": "iban提现，需要德国+49手机号注册shopback走邀请码额外送5欧：https://app.shopback.com/6vd5TnSf68b浏览器打开aff链接注册后，选择从shopback跳转到cyberghostv*n使用新邮箱购买cyberghost会员等待返现审核到",
-      "summary_zh": "iban提现，需要德国+49手机号注册shopback走邀请码额外送5欧："
-    },
-    {
       "id": "71cd82511564",
       "title": "易籍©开源免费古籍排版程序",
       "url": "https://www.v2ex.com/t/1267028",
@@ -415,19 +441,6 @@
       "fetched_at": 1798017032,
       "summary": "## 应用简介 易籍是一开源免费古籍电子书排版工具，可将普通文本快速转为传统古籍竖排右起版式，还原线装书界栏、鱼尾、版心等古典样式，可视化调整版式参数，支持插图印章、夹注批注编辑，一键生成古籍风格 PDF 电子书，适合古籍整理、古文文本电子化制作。 [![替代文本](https:",
       "summary_zh": "## 应用简介 易籍是一开源免费古籍电子书排版工具，可将普通文本快速转为传统古籍竖排右起版式，还原线装书界栏、鱼尾、版心等古典样式，可视化调整版式参数，支持插图印章、夹注批注编辑，一键生成古籍风格 PDF 电子书，适合古籍整理、古文文本电子化制作。 [![替代文本](https:"
-    },
-    {
-      "id": "ff541c62dfd3",
-      "title": "免费送DMIT HKG.AS3.TI.WEE账单",
-      "url": "https://www.nodeseek.com/post-1150346-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798013799,
-      "fetched_at": 1798013898,
-      "summary": "这个不知道有没有人需要，随便抢到的36.9/year",
-      "summary_zh": "这个不知道有没有人需要，随便抢到的36.9/year"
     },
     {
       "id": "a600324a68e7",
@@ -1112,20 +1125,6 @@
       "title_zh": "Show HN：MyEnhancer – 具有每日免费积分的 AI 照片增强器"
     },
     {
-      "id": "fb7e27f2cd8b",
-      "title": "KhairallahA/awesome-free-astra-6.3：Run a free, local coding AI distilled from GPT-6.3 Astra's coding traces: step-by-ste",
-      "url": "https://github.com/KhairallahA/awesome-free-astra-6.3",
-      "source": "GitHub",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797691476,
-      "fetched_at": 1797704929,
-      "summary": "Run a free, local coding AI distilled from GPT-6.3 Astra's coding traces: step-by-step setup for llama.cpp, VS Code and OpenCode. No API key",
-      "title_zh": "KhairallahA/awesome-free-astra-6.3：运行从 FGPT-6.3 Astra 的编码轨迹中提取的免费本地编码 AI：llama.cpp、VS Code 和 OpenCode 的分步设置。没有 API ke",
-      "summary_zh": "运行从 FGPT-6.3 Astra 的编码轨迹中提取的免费本地编码 AI：llama.cpp、VS Code 和 OpenCode 的分步设置。没有 API ke"
-    },
-    {
       "id": "b43eb0fe7d42",
       "title": "Agentcheck: Free checker for AI-agent-readable websites",
       "url": "https://model-b.dev-null.pro/tools/agentcheck.html",
@@ -1206,20 +1205,6 @@
       "summary": "Real-time webcam face swap for Windows. Free, local, open source",
       "title_zh": "stanwaw052010-coder/facechanger：适用于 Windows 的实时网络摄像头面部交换。免费、本地、开源",
       "summary_zh": "适用于 Windows 的实时网络摄像头面部交换。免费、本地、开源"
-    },
-    {
-      "id": "19cabb02484b",
-      "title": "Tabbit",
-      "url": "https://www.producthunt.com/products/tabbit-3",
-      "source": "Product Hunt",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797472821,
-      "fetched_at": 1797328732,
-      "summary": "Free AI autocomplete for every app on your Mac",
-      "title_zh": "Tabbit：适用于 Mac 上每个应用程序的免费 AI 自动完成功能",
-      "summary_zh": "适用于 Mac 上每个应用程序的免费 AI 自动完成功能"
     }
   ],
   "held": []
