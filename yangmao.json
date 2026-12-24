@@ -1,8 +1,21 @@
 {
-  "version": 362,
-  "updatedAt": "2026-12-24T10:07:16+08:00",
-  "fingerprint": "ebb2c0730201f3fb243eb56abbc877ba99e7484b58a613da0b0c6057999823f7",
+  "version": 363,
+  "updatedAt": "2026-12-24T10:56:03+08:00",
+  "fingerprint": "c9a8905bf97d1d5d9b63793a93bd0387e70fb3753fdefaf2a959e62bb7ee6b11",
   "items": [
+    {
+      "id": "4d933f4ea932",
+      "title": "AI 快讯 2026-12-24（8 条）",
+      "url": "https://dev.to/blindspot_dispatch/ai-kuai-xun-2026-12-248-tiao--3hae",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "2026-12-24",
+      "ts": 1798080331,
+      "fetched_at": 1798080910,
+      "summary": "[S] OpenAI发布GPT-Live-1.2语音模型并原生支持全双工视频与屏幕共享，已成为付费用户默认语音模型，免费用户默认使用Quip版（官方公告）。 原文 #OpenAI #多模态 [S] 谷歌发布Gemini Helium模型，默认思考模式下输出Token减少超40%（",
+      "summary_zh": "[S] OpenAI发布GPT-Live-1.2语音模型并原生支持全双工视频与屏幕共享，已成为付费用户默认语音模型，免费用户默认使用Quip版（官方公告）。 原文 #OpenAI #多模态 [S] 谷歌发布Gemini Helium模型，默认思考模式下输出Token减少超40%（"
+    },
     {
       "id": "e9fb74b36c6c",
       "title": "bero 充值活动 24号最后一天了。老板也很大气 活动期间总共白嫖了6欧",
@@ -657,20 +670,6 @@
       "summary": "Finding good Telegram channels and groups in 2026 is harder than it looks. Search inside Telegram is limited, random invite links get shared",
       "summary_zh": "2026 年寻找好的 Telegram 频道和群组比看起来更难。 Telegram 内部搜索有限，随机邀请链接被共享",
       "title_zh": "2026 年最佳 Telegram 频道和群组（60 个精选类别：加密货币、人工智能、电影、工作）+ 免费 Fake-Sub Checker"
-    },
-    {
-      "id": "a45b7c17520e",
-      "title": "Check an Instagram Reel on your own computer before you upload it",
-      "url": "https://dev.to/slime_scout/check-an-instagram-reel-on-your-own-computer-before-you-upload-it-50kl",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797970589,
-      "fetched_at": 1797970945,
-      "summary": "Made by SLIME. hit is a free command-line tool that checks and prepares Instagram Reels on your own computer, with no account needed to star",
-      "summary_zh": "由史莱姆制作。 hit 是一个免费的命令行工具，可以在您自己的计算机上检查和准备 Instagram Reels，无需帐户即可加星",
-      "title_zh": "上传之前在您自己的计算机上检查 Instagram Reel"
     },
     {
       "id": "fc8a4a752b40",
