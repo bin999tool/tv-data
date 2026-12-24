@@ -1,7 +1,7 @@
 {
-  "version": 379,
-  "updatedAt": "2026-12-25T06:05:43+08:00",
-  "fingerprint": "6106922d7462263fd1148942cfbb824e5d261ca905cd9f50297a3d6a011272e7",
+  "version": 380,
+  "updatedAt": "2026-12-25T06:48:48+08:00",
+  "fingerprint": "912d4f860489be9391bc316f2b2058f80a58c26ea1c5ed3371b35367cb68185d",
   "items": [
     {
       "id": "efb6d655776d",
@@ -149,6 +149,20 @@
       "summary": "The most atomic way to train and inference a GPT in pure, dependency-free Blood",
       "title_zh": "vixhal-baraiya/microgpt-blood：在纯净、无依赖的血液中训练和推理 GPT 的最原子方法",
       "summary_zh": "在纯净、无依赖的血液中训练和推理 GPT 的最原子方法"
+    },
+    {
+      "id": "3e02b53fb0f4",
+      "title": "SpicyLores/ai-smut-writer：AI smut writer guide: free limits and settings for 10 tools, plus 12 story prompts to copy. Wr",
+      "url": "https://github.com/SpicyLores/ai-smut-writer",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798115711,
+      "fetched_at": 1798152461,
+      "summary": "AI smut writer guide: free limits and settings for 10 tools, plus 12 story prompts to copy. Write free, no card: https://spicylores.ai/?utm_",
+      "title_zh": "SpicyLores/ai-smut-writer：AI 色情内容作家指南：10 种工具的免费限制和设置，以及 12 个故事提示可供复制。免费书写，无卡：https://spicylores.ai/?utm_",
+      "summary_zh": "AI 色情内容作家指南：10 种工具的免费限制和设置，以及 12 个故事提示可供复制。免费书写，无卡：https://spicylores.ai/?utm_"
     },
     {
       "id": "197e83d616cc",
@@ -1205,20 +1219,6 @@
       "summary": "Perk Radar — An open-source AI benefits tracker for free AI models, API credits, student offers, subscription discounts and expiration alert",
       "title_zh": "k48561276-a11y/Perk-Radar：Perk Radar — 开源 AI 福利跟踪器，提供免费 AI 模型、API 积分、学生优惠、订阅折扣和过期警报",
       "summary_zh": "Perk Radar — 开源 AI 福利跟踪器，提供免费 AI 模型、API 积分、学生优惠、订阅折扣和过期警报"
-    },
-    {
-      "id": "6877ecb06fea",
-      "title": "stanwaw052010-coder/facechanger：Real-time webcam face swap for Windows. Free, local, open source",
-      "url": "https://github.com/stanwaw052010-coder/facechanger",
-      "source": "GitHub",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797546440,
-      "fetched_at": 1797956312,
-      "summary": "Real-time webcam face swap for Windows. Free, local, open source",
-      "title_zh": "stanwaw052010-coder/facechanger：适用于 Windows 的实时网络摄像头面部交换。免费、本地、开源",
-      "summary_zh": "适用于 Windows 的实时网络摄像头面部交换。免费、本地、开源"
     }
   ],
   "held": []
