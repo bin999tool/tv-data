@@ -1,8 +1,22 @@
 {
-  "version": 377,
-  "updatedAt": "2026-12-25T04:10:02+08:00",
-  "fingerprint": "d25ab539b20cfdf42d55e6bc05ac3565ec8a61d22d0938510e5022ea67aa362c",
+  "version": 378,
+  "updatedAt": "2026-12-25T05:23:07+08:00",
+  "fingerprint": "c8009208b5542fe301bcb424274f13e59faf35f084d9f4c93d5304cfb249f650",
   "items": [
+    {
+      "id": "1c2c9fde2396",
+      "title": "VeriCrate v0.3.3: vericrate.dev, Ed25519 Catalog Signing, PEP 578 Sandbox & Lean 4.35+ Export Kernel Replay",
+      "url": "https://dev.to/kpcpark/vericrate-v033-vericratedev-ed25519-catalog-signing-pep-578-sandbox-lean-435-export-553",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798146638,
+      "fetched_at": 1798147367,
+      "summary": "VeriCrate v0.3.3 is now live at vericrate.dev — 100% free and open-source (MIT) across PyPI ( vericrate==0.3.3 ), npm ( vericrate@0.3.3 , @v",
+      "summary_zh": "VeriCrate v0.3.3 现已在 vericrate.dev 上线 — 100% 免费且开源 (MIT)，跨 PyPI ( vericrate==0.3.3 )、npm ( vericrate@0.3.3 、 @v",
+      "title_zh": "VeriCrate v0.3.3：vericrate.dev、Ed25519 目录签名、PEP 578 沙箱和 Lean 4.35+ 导出内核重放"
+    },
     {
       "id": "736b69d785cc",
       "title": "Show HN: A game where Santa punches elves and reindeer using Blood language",
@@ -14,8 +28,8 @@
       "ts": 1798141807,
       "fetched_at": 1798142932,
       "summary": "I made a free game (and code on github) where Santa fights against elves, reindeer and kids. There are three levels and the one where kids t",
-      "summary_zh": "我制作了一款免费游戏（并在 github 上编写了代码），其中圣诞老人与精灵、驯鹿和孩子们战斗。共有三个级别，其中一个级别是孩子们可以学习的级别。",
-      "title_zh": "Show HN：圣诞老人用血语殴打精灵和驯鹿的游戏"
+      "title_zh": "Show HN：圣诞老人用血语殴打精灵和驯鹿的游戏",
+      "summary_zh": "我制作了一款免费游戏（并在 github 上编写了代码），其中圣诞老人与精灵、驯鹿和孩子们战斗。共有三个级别，其中一个级别是孩子们可以学习的级别。"
     },
     {
       "id": "2c890c6a982d",
@@ -752,20 +766,6 @@
       "fetched_at": 1798003155,
       "summary": "大家好，我做了一款 macOS 上的快速预览工具，叫做 Peeka，想分享给大家来使用，马上就元旦了，送大家 20 个 Pro 激活码，欢迎来体验 ## 为什么开发 Peeka 在有开源 quicklook、其他快速预览软件的情况下为什么重复开发 1. 电脑上安装的好多开源 ql",
       "summary_zh": "大家好，我做了一款 macOS 上的快速预览工具，叫做 Peeka，想分享给大家来使用，马上就元旦了，送大家 20 个 Pro 激活码，欢迎来体验 ## 为什么开发 Peeka 在有开源 quicklook、其他快速预览软件的情况下为什么重复开发 1. 电脑上安装的好多开源 ql"
-    },
-    {
-      "id": "a8d923ae2db4",
-      "title": "Running More Than Two Supabase Projects Without Paying Per Project",
-      "url": "https://dev.to/mahafuz_sheikhrimon_b8f1/running-more-than-two-supabase-projects-without-paying-per-project-16cp",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798000367,
-      "fetched_at": 1798003155,
-      "summary": "If you build small apps on Supabase, you hit the project limit sooner than you expect. The free plan allows two active free projects, and on",
-      "title_zh": "运行两个以上的 Supabase 项目，无需按项目付费",
-      "summary_zh": "如果您在 Supabase 上构建小型应用程序，您会比预期更快达到项目限制。免费计划允许两个活跃的免费项目，并且"
     },
     {
       "id": "9df58911f53a",
