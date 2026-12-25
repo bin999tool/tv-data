@@ -1,11 +1,50 @@
 {
-  "version": 390,
-  "updatedAt": "2026-12-25T17:27:19+08:00",
-  "fingerprint": "8c85042cd744ad91c0d3ac1cd682b1f18c4b6dbf086ee5bf5235e5ed1dca5d3f",
+  "version": 391,
+  "updatedAt": "2026-12-25T18:15:55+08:00",
+  "fingerprint": "58c0b0b46b23129ba31ee09b4675050f73a4a5331bfdc7930a9815310ed77f01",
   "items": [
     {
+      "id": "bcf1623add06",
+      "title": "剛才找到了一個可以刷MUSE 符元的BOT",
+      "url": "https://www.nodeseek.com/post-1156112-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798193557,
+      "fetched_at": 1798193709,
+      "summary": "如題，剛剛把自己刷滿了，再也不用求人了。🤝SONDEV推广与奖励中心━━━━━━━━━━━━━━━━━━━━━━━━━━邀请好友，每邀请一位即可获得免费MuseAITokens！🎁新成员福利：•通过专属链接受邀：加入频道后获得+3BTokens•普通直接注册：+1BTokens💎",
+      "summary_zh": "如題，剛剛把自己刷滿了，再也不用求人了。🤝SONDEV推广与奖励中心━━━━━━━━━━━━━━━━━━━━━━━━━━邀请好友，每邀请一位即可获得免费MuseAITokens！🎁新成员福利：•通过专属链接受邀：加入频道后获得+3BTokens•普通直接注册：+1BTokens💎"
+    },
+    {
+      "id": "ebeeb01ca7ee",
+      "title": "【贾克斯API 福利+抽奖】我开了个限时免费大肥鱼分组，随时拉闸，速用！抽10个1刀余额，晚上九点开奖",
+      "url": "https://www.nodeseek.com/post-1156106-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798193429,
+      "fetched_at": 1798193709,
+      "summary": "不需要充值，gmail登录就送余额了，足够用这个免费分组了小站地址：https://api.jaxai.top开奖链接",
+      "summary_zh": "不需要充值，gmail登录就送余额了，足够用这个免费分组了小站地址："
+    },
+    {
+      "id": "fb1dfb2fd206",
+      "title": "年度 AI 搭子：纯本地生成你的 2026 AI 年度回忆（开源免费 / 零上传）",
+      "url": "https://www.v2ex.com/t/1267660",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798192215,
+      "fetched_at": 1798193709,
+      "summary": "年底大家都在做年度总结，但好像还没有 AI 的年度总结。受到佬友的妙妙提示词启发，觉得很有趣，于是折腾了一个纯本地、开源免费的小工具 年度 AI 搭子，把它做成一场有温度的小剧场，过程还挺有趣的，欢迎各位品尝。 https://schemingboy.github.io/ai-d",
+      "summary_zh": "年底大家都在做年度总结，但好像还没有 AI 的年度总结。受到佬友的妙妙提示词启发，觉得很有趣，于是折腾了一个纯本地、开源免费的小工具 年度 AI 搭子，把它做成一场有温度的小剧场，过程还挺有趣的，欢迎各位品尝。"
+    },
+    {
       "id": "129b51602ae6",
-      "title": "开源自荐：MQDesk —— 轻量、顺手的桌面 MQTT 调试工具（Win / macOS / Linux ）",
+      "title": "开源自荐：MQDesk 轻量、顺手的桌面 MQTT 调试工具（Win / macOS / Linux ）",
       "url": "https://www.v2ex.com/t/1267652",
       "source": "V2EX",
       "category": "AI额度与工具",
@@ -442,32 +481,6 @@
       "summary_zh": "Vale Free Drive 是 Morax_hub 做的一款林间自由驾驶游戏。我做了个[独立攻略页]("
     },
     {
-      "id": "b7c7997506ab",
-      "title": "阿里云 CDT 你们选的香港还是日本？",
-      "url": "https://www.nodeseek.com/post-1153276-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798107867,
-      "fetched_at": 1798108229,
-      "summary": "nsapp://vote?id=3775RT，两地都各部署了一个实例。北方联通。香港延迟只有40ms左右，非常快，但是香港不能访问gemini之类的，只能做跳板。日本虽然延迟2-3倍，拉胯非常多，但直接就能访问不少服务。没有多账号的计划，单账号多机共享200G免费出站流量，不如只",
-      "summary_zh": "nsapp://vote?id=3775RT，两地都各部署了一个实例。北方联通。香港延迟只有40ms左右，非常快，但是香港不能访问gemini之类的，只能做跳板。日本虽然延迟2-3倍，拉胯非常多，但直接就能访问不少服务。没有多账号的计划，单账号多机共享200G免费出站流量，不如只"
-    },
-    {
-      "id": "1046af05c4bd",
-      "title": "[Impart CDN｜LinkerX 更新] 运营商抽风我换端口，单线拉胯我叠带宽：ECMP 直降 14ms + 单 TCP 双路聚合带宽 本贴抽十个免费 LinkerX面板年度授权 其实本来也不收费",
-      "url": "https://www.nodeseek.com/post-1153266-1",
-      "source": "NodeSeek",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798107581,
-      "fetched_at": 1798108229,
-      "summary": "先甩个首发老帖镇楼：https://www.nodeseek.com/post-667942-1最近坛子里大家折腾多路径、选端口、救老🐔折腾得不亦乐乎。我们这边LinkerX（GOST+内核级eBPF）也没闲着，直接把两个大杀器端上来了双层ECMP优选+单TCP带宽叠加（Bond",
-      "summary_zh": "先甩个首发老帖镇楼："
-    },
-    {
       "id": "32c27d0ae7bb",
       "title": "2026 Audit: 41 Truly $0.00 Free AI APIs (No Credit Card) + Verifying Responses with Ed25519 Receipts",
       "url": "https://dev.to/arshia/2026-audit-41-truly-000-free-ai-apis-no-credit-card-verifying-responses-with-ed25519-receipts-2ncf",
@@ -765,19 +778,6 @@
       "summary": "Get a residential exit IP on URnetwork's free plan: enumerate providers, hunt tier-3 small cities, verify hosting=false, export a Clash conf",
       "title_zh": "yowanda/residential-flow：通过 URnetwork 的免费计划获取住宅出口 IP：枚举提供商、搜寻三级小城市、验证托管 = false、导出 Clash 配置",
       "summary_zh": "通过 URnetwork 的免费计划获取住宅出口 IP：枚举提供商、搜寻三级小城市、验证托管 = false、导出 Clash 配置"
-    },
-    {
-      "id": "c60a104a6548",
-      "title": "做了一个原生嵌在 X 侧边栏的本地优先 Chrome 插件 XPilot：免蓝 V 实时算每小时曝光流速 + 替代 Twemex + 3 个免费 X 网页小工具",
-      "url": "https://www.v2ex.com/t/1267083",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798030490,
-      "fetched_at": 1798032482,
-      "summary": "![XPilot 每小时曝光流速对比](https://xpilot.one/assets/media/xpilot-cover.png) > 🎬 **24 秒实机演示视频**：[点此播放 24s MP4 演示](https://xpilot.one/assets/media/x",
-      "summary_zh": "> 🎬 **24 秒实机演示视频**：[点此播放 24s MP4 演示]("
     },
     {
       "id": "f26ace52d97a",
