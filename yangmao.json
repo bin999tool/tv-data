@@ -1,8 +1,63 @@
 {
-  "version": 397,
-  "updatedAt": "2026-12-26T01:44:51+08:00",
-  "fingerprint": "c59447139d058959d51a9c9d83bfc33dc38cac953c16c57e0338a47e1ac92379",
+  "version": 398,
+  "updatedAt": "2026-12-26T02:24:00+08:00",
+  "fingerprint": "39d925e269685462492ee15e1a74e4cfe6ac85ae34f12609505abeaf585f3a2f",
   "items": [
+    {
+      "id": "d4110b0bf161",
+      "title": "Looking for Free VPS Sponsorship for an Open-Source AI Research Project (8GB RAM / 200GB SSD)",
+      "url": "https://lowendtalk.com/discussion/225542/looking-for-free-vps-sponsorship-for-an-open-source-ai-research-project-8gb-ram-200gb-ssd",
+      "source": "LowEndTalk",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798222320,
+      "fetched_at": 1798222996,
+      "summary": "Hello LowEndTalk community, I'm looking for a hosting provider or community member willing to sponsor a free VPS for an independent open-sou",
+      "summary_zh": "您好，LowEndTalk 社区，我正在寻找愿意为独立开源项目赞助免费 VPS 的托管提供商或社区成员",
+      "title_zh": "为开源人工智能研究项目寻找免费 VPS 赞助（8GB RAM / 200GB SSD）"
+    },
+    {
+      "id": "50e433ea38f1",
+      "title": "Top Free Translation tools, APIs, and Open Source models",
+      "url": "https://dev.to/tahazemmouri/top-free-translation-tools-apis-and-open-source-models-nn1",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798222202,
+      "fetched_at": 1798222996,
+      "summary": "Originally published on the Eden AI blog . Key takeaways For users seeking a cost-effective engine, opting for an open-source model is the r",
+      "summary_zh": "最初发布于 Eden AI 博客。要点对于寻求经济高效的引擎的用户来说，选择开源模型是最好的选择",
+      "title_zh": "顶级免费翻译工具、API 和开源模型"
+    },
+    {
+      "id": "b63836d372f3",
+      "title": "Top Free Image Embeddings tools, APIs, and Open Source models",
+      "url": "https://dev.to/tahazemmouri/top-free-image-embeddings-tools-apis-and-open-source-models-1gc",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798222159,
+      "fetched_at": 1798222996,
+      "summary": "Originally published on the Eden AI blog . Key takeaways Data Anonymization is the process of protecting private or sensitive information by",
+      "summary_zh": "最初发布于 Eden AI 博客。关键要点 数据匿名化是通过以下方式保护私人或敏感信息的过程：",
+      "title_zh": "热门免费图像嵌入工具、API 和开源模型"
+    },
+    {
+      "id": "e20b274ccf32",
+      "title": "gpt免费一席位",
+      "url": "https://www.nodeseek.com/post-1157419-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798221877,
+      "fetched_at": 1798222996,
+      "summary": "原来昨天有免费一席位的优惠码可以多次被使用这是bug啊完全错过了啊论坛没看到有人提",
+      "summary_zh": "原来昨天有免费一席位的优惠码可以多次被使用这是bug啊完全错过了啊论坛没看到有人提"
+    },
     {
       "id": "094c068c324a",
       "title": "Amazon Music Unlimited — 免费 3 个月",
@@ -27,8 +82,8 @@
       "ts": 1798220487,
       "fetched_at": 1798220638,
       "summary": "Disclosure: this article contains an affiliate link to Apify, explained where it appears below. If you buy through it we may earn a commissi",
-      "summary_zh": "披露：本文包含 Apify 的附属链接，解释如下。如果您通过它购买，我们可能会赚取佣金",
-      "title_zh": "n8n Werk：用于代理线程和重复机器人的免费桌面工作区，但 Windows 处于实验阶段"
+      "title_zh": "n8n Werk：用于代理线程和重复机器人的免费桌面工作区，但 Windows 处于实验阶段",
+      "summary_zh": "披露：本文包含 Apify 的附属链接，解释如下。如果您通过它购买，我们可能会赚取佣金"
     },
     {
       "id": "10fdbb297947",
@@ -412,19 +467,6 @@
       "title_zh": "我交付了三款付费设计产品，没有设计师、没有网站、没有预算"
     },
     {
-      "id": "f831e9b5ce52",
-      "title": "GPT活动免费领Team：Business标准席位首月$0",
-      "url": "https://www.nodeseek.com/post-1154513-1",
-      "source": "NodeSeek",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798156621,
-      "fetched_at": 1798156800,
-      "summary": "隔壁刷到的ChatGPT官方优惠链接，我自己用bybit套GooglePlay支付成功了https://chatgpt.com/pricing/offers?promoCode=WTHH7YCT5WGTRD6H",
-      "summary_zh": "隔壁刷到的ChatGPT官方优惠链接，我自己用bybit套GooglePlay支付成功了"
-    },
-    {
       "id": "200fa2c412d9",
       "title": "Show HN: Free API and MCP server for crypto exchange listings and delistings",
       "url": "https://cryptomarkets.cc/developers",
@@ -725,20 +767,6 @@
       "summary_zh": "您好，这是一款功能非常丰富的 iPhone 和 Android 屏幕录像机和流媒体软件。免费应用程序，具有相当慷慨的免费套餐"
     },
     {
-      "id": "a03df9097028",
-      "title": "Adding a free voice and chat assistant to WordPress with SoftVolt AI Voice Agent",
-      "url": "https://dev.to/md_alamgir_hossen/adding-a-free-voice-and-chat-assistant-to-wordpress-with-softvolt-ai-voice-agent-38eh",
-      "source": "Dev.to",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798054618,
-      "fetched_at": 1798056423,
-      "summary": "Disclosure: I am the maker of SoftVolt AI Voice Agent. Many WordPress sites answer the same visitor questions again and again: opening hours",
-      "summary_zh": "披露：我是 SoftVolt AI 语音代理的开发者。许多 WordPress 网站一次又一次地回答相同的访问者问题：开放时间",
-      "title_zh": "使用 SoftVolt AI Voice Agent 向 WordPress 添加免费语音和聊天助手"
-    },
-    {
       "id": "533d2adfd0e1",
       "title": "Show HN: Free-website skill, a skill to setup a website that costs $0 to run",
       "url": "https://github.com/bensterne/free-website-skill",
@@ -750,20 +778,6 @@
       "fetched_at": 1798056423,
       "summary": "",
       "title_zh": "Show HN：免费网站技能，建立一个运行成本为 0 美元的网站的技能"
-    },
-    {
-      "id": "0d55385facc3",
-      "title": "ftpip: Free, Open-Source IP Geolocation & ASN API (No Key Required)",
-      "url": "https://dev.to/sarner/ftpip-free-open-source-ip-geolocation-asn-api-no-key-required-4ob7",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798053880,
-      "fetched_at": 1798056423,
-      "summary": "Built ftpip — a simple, open-source IP geolocation and ASN lookup API inspired by ipwho.is . No API keys, no signup, just JSON. Try it: curl",
-      "summary_zh": "构建 ftpip — 一个简单的开源 IP 地理定位和 ASN 查找 API，灵感来自 ipwho.is 。没有 API 密钥，没有注册，只有 JSON。尝试一下：卷曲",
-      "title_zh": "ftpip：免费、开源 IP 地理定位和 ASN API（无需密钥）"
     },
     {
       "id": "a8e6bf848f30",
