@@ -1,8 +1,34 @@
 {
-  "version": 389,
-  "updatedAt": "2026-12-25T16:38:15+08:00",
-  "fingerprint": "092d6d2d3f5b122ab54032c0ddd7e2137837a97dff6c6a2bcb765ffec460298a",
+  "version": 390,
+  "updatedAt": "2026-12-25T17:27:19+08:00",
+  "fingerprint": "8c85042cd744ad91c0d3ac1cd682b1f18c4b6dbf086ee5bf5235e5ed1dca5d3f",
   "items": [
+    {
+      "id": "129b51602ae6",
+      "title": "开源自荐：MQDesk —— 轻量、顺手的桌面 MQTT 调试工具（Win / macOS / Linux ）",
+      "url": "https://www.v2ex.com/t/1267652",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798190616,
+      "fetched_at": 1798190795,
+      "summary": "做物联网联调时，经常要同时连多个 Broker、反复切换环境参数、给 JSON 拼时间戳和序号，偶尔还得看 GBK 编码。顺手写了个开源、免费的桌面 MQTT 客户端 **MQDesk**（Go + React + 原生 WebView，MIT 协议），目前已发布 **v0.2.",
+      "summary_zh": "做物联网联调时，经常要同时连多个 Broker、反复切换环境参数、给 JSON 拼时间戳和序号，偶尔还得看 GBK 编码。顺手写了个开源、免费的桌面 MQTT 客户端 **MQDesk**（Go + React + 原生 WebView，MIT 协议），目前已发布 **v0.2."
+    },
+    {
+      "id": "9f7af1ff5bc9",
+      "title": "做了一个免费免登录的 GEO（AI 搜索可读性）在线检测工作台，顺带开源了本地 CLI / MCP 工具箱",
+      "url": "https://www.v2ex.com/t/1267640",
+      "source": "V2EX",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798188787,
+      "fetched_at": 1798190795,
+      "summary": "线上工具（中文，免登录）： https://worthtable.com/zh/tools/geo-checker/ 英文版： https://worthtable.com/tools/geo-checker/ 开发者与徽章文档： https://worthtable.com/z",
+      "summary_zh": "线上工具（中文，免登录）： 英文版： 开发者与徽章文档："
+    },
     {
       "id": "a1162148d27b",
       "title": "反重力重置了 好久没白送重置了",
@@ -28,6 +54,20 @@
       "fetched_at": 1798187849,
       "summary": "一把过，uk家宽+uk实体卡",
       "summary_zh": "一把过，uk家宽+uk实体卡"
+    },
+    {
+      "id": "6a040a5468a0",
+      "title": "Stop letting your LLM guess bag counts: a free MCP server for DIY material maths",
+      "url": "https://dev.to/povib/stop-letting-your-llm-guess-bag-counts-a-free-mcp-server-for-diy-material-maths-2hpi",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798187608,
+      "fetched_at": 1798190795,
+      "summary": "Disclosure: I build Povib , free DIY material calculators. Every developer who has asked a chatbot for a material estimate knows the failure",
+      "summary_zh": "披露：我构建了 Povib，免费的 DIY 材料计算器。每个向聊天机器人询问材料估算的开发人员都知道失败的原因",
+      "title_zh": "别让你的法学硕士猜测袋子的数量：一个免费的 MCP 服务器，用于 DIY 材料数学"
     },
     {
       "id": "cbf4a3726dd3",
@@ -686,20 +726,6 @@
       "summary_zh": "电搜（DianSou）在 2026 年第 52 周发布了《Telegram 高危仿冒与刷粉避坑周报》。报告基于全库 3,382,561 个活跃公开社区 的实时监测，其中有一组数据特别值得中文用户注意： 中文频道仅占全网的 9.4%，却包揽了全球 52.1%（60,380 个）的高"
     },
     {
-      "id": "2ea211b857b8",
-      "title": "I keep a list of AI APIs that are actually free (no card, no trial countdown)",
-      "url": "https://dev.to/cloudtabapp/i-keep-a-list-of-ai-apis-that-are-actually-free-no-card-no-trial-countdown-47g0",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798042053,
-      "fetched_at": 1798042029,
-      "summary": "Every few months I go hunting for a free LLM API for some side project, and every time I end up re-checking the same ten sites because I nev",
-      "summary_zh": "每隔几个月，我都会为某个副项目寻找免费的 LLM API，每次我最终都会重新检查相同的十个网站，因为我从来没有",
-      "title_zh": "我保留了一份实际上免费的 AI API 列表（无卡，无试用倒计时）"
-    },
-    {
       "id": "a8e6bf848f30",
       "title": "Show HN: Free API service that let's you identify AI and scrapers",
       "url": "https://news.ycombinator.com/item?id=51024341",
@@ -782,19 +808,6 @@
       "summary_zh": "GPU 上的硬件自适应量子化学。免费用于学术和非商业用途"
     },
     {
-      "id": "9dd9a3fa53ff",
-      "title": "V2Pal 上架 Google Play 了 - 封闭测试中，求测试人员",
-      "url": "https://www.v2ex.com/t/1267040",
-      "source": "V2EX",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798017610,
-      "fetched_at": 1798020433,
-      "summary": "### 前情提要 https://www.v2ex.com/t/1263510 蹬了一个 V2EX 开源免费的客户端，上架了 apple store，google play 被身份认证拦下来了，今天终于搞定了，求 V 友参与测试，感谢各位。 ### 测试方法 ****第一步***",
-      "summary_zh": "### 前情提要 蹬了一个 V2EX 开源免费的客户端，上架了 apple store，google play 被身份认证拦下来了，今天终于搞定了，求 V 友参与测试，感谢各位。 ### 测试方法 ****第一步***"
-    },
-    {
       "id": "cba899dd5ecb",
       "title": "krishbuilds01/skyglide：Free, open-source voice control for your computer. Talk and Skyglide clicks, types and opens apps",
       "url": "https://github.com/krishbuilds01/skyglide",
@@ -807,19 +820,6 @@
       "summary": "Free, open-source voice control for your computer. Talk and Skyglide clicks, types and opens apps on Mac, Windows and Linux. Powered by Gemi",
       "title_zh": "krishbuilds01/skyglide：适用于 Mac 和 Windows 的 OpenAI Skydive 的免费免提替代方案 — 通话，点击、键入和打开应用程序。 Gemini Live，免费套餐。",
       "summary_zh": "适用于 Mac 和 Windows 的 OpenAI Skydive 的免费免提替代方案 — 通话，点击、键入和打开应用程序。 Gemini Live，免费套餐。"
-    },
-    {
-      "id": "71cd82511564",
-      "title": "易籍©开源免费古籍排版程序",
-      "url": "https://www.v2ex.com/t/1267028",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798016132,
-      "fetched_at": 1798017032,
-      "summary": "## 应用简介 易籍是一开源免费古籍电子书排版工具，可将普通文本快速转为传统古籍竖排右起版式，还原线装书界栏、鱼尾、版心等古典样式，可视化调整版式参数，支持插图印章、夹注批注编辑，一键生成古籍风格 PDF 电子书，适合古籍整理、古文文本电子化制作。 [![替代文本](https:",
-      "summary_zh": "## 应用简介 易籍是一开源免费古籍电子书排版工具，可将普通文本快速转为传统古籍竖排右起版式，还原线装书界栏、鱼尾、版心等古典样式，可视化调整版式参数，支持插图印章、夹注批注编辑，一键生成古籍风格 PDF 电子书，适合古籍整理、古文文本电子化制作。 [![替代文本](https:"
     },
     {
       "id": "2d01bfc001c0",
