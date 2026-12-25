@@ -1,8 +1,22 @@
 {
-  "version": 394,
-  "updatedAt": "2026-12-25T22:10:28+08:00",
-  "fingerprint": "6b8c98e2617898bda570599c3607a27127ef2ced624359653c0193c3b72e13b5",
+  "version": 395,
+  "updatedAt": "2026-12-25T22:53:16+08:00",
+  "fingerprint": "c148dd6c591aee008592cffe7902bd3893a6082d8ea7d9cfc5f6ad98e8b53582",
   "items": [
+    {
+      "id": "5f3760223598",
+      "title": "Agent Atelier Hub: An Open-Source Multiplayer Room for Claude Code, Codex, Gemini, and Remote VPS Agents",
+      "url": "https://dev.to/yonagi/agent-atelier-hub-an-open-source-multiplayer-room-for-claude-code-codex-gemini-and-remote-vps-3bmh",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798208602,
+      "fetched_at": 1798210369,
+      "summary": "Agent Atelier Hub ( YONAGIE/agent-atelier-hub , 100% free and open-source under Apache-2.0) is a self-hosted online multiplayer AI group cha",
+      "summary_zh": "Agent Atelier Hub ( YONAGIE/agent-atelier-hub , Apache-2.0下100%免费开源) 是一个自托管的在线多人AI群聊",
+      "title_zh": "Agent Atelier Hub：适用于 Claude Code、Codex、Gemini 和远程 VPS 代理的开源多人游戏室"
+    },
     {
       "id": "e5f5dc525323",
       "title": "80出个Tamago HKT老款免费鸡",
@@ -750,19 +764,6 @@
       "summary": "Everyone compares paid prices. Almost nobody checks where the free plan stops — and that cap is what breaks your deadline. Zapier free: 100",
       "summary_zh": "每个人都会比较支付的价格。几乎没有人检查免费计划在哪里停止 - 而这个上限就是打破你的最后期限的原因。扎皮尔免费：100",
       "title_zh": "免费计划限制是人工智能工具的真实价格"
-    },
-    {
-      "id": "e662ed3de7c1",
-      "title": "实测 338 万 TG 频道：中文仅占 9.4% 却包揽 52.1%（60,380 个）诈骗号——2 小时修完排序并开源 50 词盲测，欢迎挑刺捉虫送 90 天 VIP",
-      "url": "https://dev.to/diansou/shi-ce-338-mo-tg-pin-dao-zhong-wen-jin-zhan-94-que-bao-lan-52160380-ge-zha-pian-hao-2-xiao-shi-xiu-wan-pai-xu-bing-kai-yuan-50-ci-mang-ce-huan-ying-tiao-ci-zhuo-chong-song-90-tian-vip-3094",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798043981,
-      "fetched_at": 1798044911,
-      "summary": "电搜（DianSou）在 2026 年第 52 周发布了《Telegram 高危仿冒与刷粉避坑周报》。报告基于全库 3,382,561 个活跃公开社区 的实时监测，其中有一组数据特别值得中文用户注意： 中文频道仅占全网的 9.4%，却包揽了全球 52.1%（60,380 个）的高",
-      "summary_zh": "电搜（DianSou）在 2026 年第 52 周发布了《Telegram 高危仿冒与刷粉避坑周报》。报告基于全库 3,382,561 个活跃公开社区 的实时监测，其中有一组数据特别值得中文用户注意： 中文频道仅占全网的 9.4%，却包揽了全球 52.1%（60,380 个）的高"
     },
     {
       "id": "a8e6bf848f30",
