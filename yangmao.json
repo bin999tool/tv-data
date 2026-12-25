@@ -1,8 +1,35 @@
 {
-  "version": 396,
-  "updatedAt": "2026-12-25T23:36:30+08:00",
-  "fingerprint": "1750a07e1b7d794a649b1ffd2ecc6632c03692f9124925677b52c33425a39832",
+  "version": 397,
+  "updatedAt": "2026-12-26T01:44:51+08:00",
+  "fingerprint": "c59447139d058959d51a9c9d83bfc33dc38cac953c16c57e0338a47e1ac92379",
   "items": [
+    {
+      "id": "094c068c324a",
+      "title": "Amazon Music Unlimited — 免费 3 个月",
+      "url": "https://www.nodeseek.com/post-1157399-1",
+      "source": "NodeSeek",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "2027-01-11",
+      "ts": 1798220574,
+      "fetched_at": 1798220638,
+      "summary": "仅限美国区新用户（此前未参加过免费试用）需要有效的银行卡或支付方式仅限通过浏览器订阅，不支持App内领取可随时取消自动续费活动截止：2027年1月11日🌟活动链接：https://www.amazon.com/music/unlimited/",
+      "summary_zh": "仅限美国区新用户（此前未参加过免费试用）需要有效的银行卡或支付方式仅限通过浏览器订阅，不支持App内领取可随时取消自动续费活动截止：2027年1月11日🌟活动链接："
+    },
+    {
+      "id": "0eb0464d10db",
+      "title": "n8n Werk: Free Desktop Workspace for Agent Threads and Recurring Bots, but Windows Is Experimental",
+      "url": "https://dev.to/paullovelace/n8n-werk-free-desktop-workspace-for-agent-threads-and-recurring-bots-but-windows-is-experimental-1p2g",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798220487,
+      "fetched_at": 1798220638,
+      "summary": "Disclosure: this article contains an affiliate link to Apify, explained where it appears below. If you buy through it we may earn a commissi",
+      "summary_zh": "披露：本文包含 Apify 的附属链接，解释如下。如果您通过它购买，我们可能会赚取佣金",
+      "title_zh": "n8n Werk：用于代理线程和重复机器人的免费桌面工作区，但 Windows 处于实验阶段"
+    },
     {
       "id": "10fdbb297947",
       "title": "chatgpt订阅选区",
@@ -411,19 +438,6 @@
       "title_zh": "Show HN：用于加密货币交易所上架和下架的免费 API 和 MCP 服务器"
     },
     {
-      "id": "efb6d655776d",
-      "title": "【分享/推广】Meta Muse 邀请码 1 个（走我的 aff）",
-      "url": "https://www.nodeseek.com/post-1154449-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798148198,
-      "fetched_at": 1798149886,
-      "summary": "​刚注册完Meta的Muse（[suspiciouslinkremoved]），手头有个邀请码（老实交代，是带邀请关系的aff码，不是纯白嫖福利，刚没写清楚被楼下老哥抓包了😂）：​OL5NER​有需要、不介意走我码的朋友自取，用了麻烦在楼下吱一声。​顺便提示下：注册时可能会触发真",
-      "summary_zh": "​刚注册完Meta的Muse（[suspiciouslinkremoved]），手头有个邀请码（老实交代，是带邀请关系的aff码，不是纯白嫖福利，刚没写清楚被楼下老哥抓包了😂）：​OL5NER​有需要、不介意走我码的朋友自取，用了麻烦在楼下吱一声。​顺便提示下：注册时可能会触发真"
-    },
-    {
       "id": "1c2c9fde2396",
       "title": "VeriCrate v0.3.3: vericrate.dev, Ed25519 Catalog Signing, PEP 578 Sandbox & Lean 4.35+ Export Kernel Replay",
       "url": "https://dev.to/kpcpark/vericrate-v033-vericratedev-ed25519-catalog-signing-pep-578-sandbox-lean-435-export-553",
@@ -750,20 +764,6 @@
       "summary": "Built ftpip — a simple, open-source IP geolocation and ASN lookup API inspired by ipwho.is . No API keys, no signup, just JSON. Try it: curl",
       "summary_zh": "构建 ftpip — 一个简单的开源 IP 地理定位和 ASN 查找 API，灵感来自 ipwho.is 。没有 API 密钥，没有注册，只有 JSON。尝试一下：卷曲",
       "title_zh": "ftpip：免费、开源 IP 地理定位和 ASN API（无需密钥）"
-    },
-    {
-      "id": "925eeeed598b",
-      "title": "Free-plan limits are the real price of AI tools",
-      "url": "https://dev.to/voxahq/free-plan-limits-are-the-real-price-of-ai-tools-5d3m",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798046633,
-      "fetched_at": 1798047535,
-      "summary": "Everyone compares paid prices. Almost nobody checks where the free plan stops — and that cap is what breaks your deadline. Zapier free: 100",
-      "summary_zh": "每个人都会比较支付的价格。几乎没有人检查免费计划在哪里停止 - 而这个上限就是打破你的最后期限的原因。扎皮尔免费：100",
-      "title_zh": "免费计划限制是人工智能工具的真实价格"
     },
     {
       "id": "a8e6bf848f30",
