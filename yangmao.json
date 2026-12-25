@@ -1,8 +1,36 @@
 {
-  "version": 398,
-  "updatedAt": "2026-12-26T02:24:00+08:00",
-  "fingerprint": "39d925e269685462492ee15e1a74e4cfe6ac85ae34f12609505abeaf585f3a2f",
+  "version": 399,
+  "updatedAt": "2026-12-26T03:16:31+08:00",
+  "fingerprint": "62366c64d7e0a8abfa5c40656cf45745c813d5fd26880eccfd714722cb71430c",
   "items": [
+    {
+      "id": "c3a3fe62f660",
+      "title": "Fixing 429 Rate Limits in OpenCode and Cline With a Free-Tier Failover Gateway",
+      "url": "https://dev.to/arshia/how-to-stop-hitting-429-rate-limits-in-opencode-and-cline-without-paying-byok-markups-2gnk",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798224418,
+      "fetched_at": 1798226119,
+      "summary": "Running OpenCode, Cline, or Claude Code on free API tiers usually breaks the same way: ten minutes into a refactor, Google AI Studio hits a",
+      "summary_zh": "在免费API层上运行OpenCode、Cline或Claude Code通常会出现同样的问题：在重构10分钟后，Google AI Studio会遇到",
+      "title_zh": "使用免费套餐故障转移网关解决OpenCode和Cline中的429请求速率限制问题"
+    },
+    {
+      "id": "abe336f79236",
+      "title": "aniflax/Instance-Sniper：Serverless capacity sniper for Oracle Cloud (OCI) Always Free ARM: cron-driven GitHub Actions + ",
+      "url": "https://github.com/aniflax/Instance-Sniper",
+      "source": "GitHub",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798223253,
+      "fetched_at": 1798226119,
+      "summary": "Serverless capacity sniper for Oracle Cloud (OCI) Always Free ARM: cron-driven GitHub Actions + Python SDK poll the Compute API for VM.Stand",
+      "title_zh": "aniflax/Instance-Sniper：适用于Oracle Cloud (OCI) Always Free ARM的无服务器容量狙击手：由cron驱动的GitHub Actions + Python SDK轮询Compute API",
+      "summary_zh": "适用于Oracle Cloud (OCI) Always Free ARM的无服务器容量狙击手：由cron驱动的GitHub Actions + Python SDK轮询Compute API以获取VM.Stand"
+    },
     {
       "id": "d4110b0bf161",
       "title": "Looking for Free VPS Sponsorship for an Open-Source AI Research Project (8GB RAM / 200GB SSD)",
@@ -14,8 +42,8 @@
       "ts": 1798222320,
       "fetched_at": 1798222996,
       "summary": "Hello LowEndTalk community, I'm looking for a hosting provider or community member willing to sponsor a free VPS for an independent open-sou",
-      "summary_zh": "您好，LowEndTalk 社区，我正在寻找愿意为独立开源项目赞助免费 VPS 的托管提供商或社区成员",
-      "title_zh": "为开源人工智能研究项目寻找免费 VPS 赞助（8GB RAM / 200GB SSD）"
+      "title_zh": "为开源人工智能研究项目寻找免费 VPS 赞助（8GB RAM / 200GB SSD）",
+      "summary_zh": "您好，LowEndTalk 社区，我正在寻找愿意为独立开源项目赞助免费 VPS 的托管提供商或社区成员"
     },
     {
       "id": "50e433ea38f1",
@@ -28,8 +56,8 @@
       "ts": 1798222202,
       "fetched_at": 1798222996,
       "summary": "Originally published on the Eden AI blog . Key takeaways For users seeking a cost-effective engine, opting for an open-source model is the r",
-      "summary_zh": "最初发布于 Eden AI 博客。要点对于寻求经济高效的引擎的用户来说，选择开源模型是最好的选择",
-      "title_zh": "顶级免费翻译工具、API 和开源模型"
+      "title_zh": "顶级免费翻译工具、API 和开源模型",
+      "summary_zh": "最初发布于 Eden AI 博客。要点对于寻求经济高效的引擎的用户来说，选择开源模型是最好的选择"
     },
     {
       "id": "b63836d372f3",
@@ -42,8 +70,8 @@
       "ts": 1798222159,
       "fetched_at": 1798222996,
       "summary": "Originally published on the Eden AI blog . Key takeaways Data Anonymization is the process of protecting private or sensitive information by",
-      "summary_zh": "最初发布于 Eden AI 博客。关键要点 数据匿名化是通过以下方式保护私人或敏感信息的过程：",
-      "title_zh": "热门免费图像嵌入工具、API 和开源模型"
+      "title_zh": "热门免费图像嵌入工具、API 和开源模型",
+      "summary_zh": "最初发布于 Eden AI 博客。关键要点 数据匿名化是通过以下方式保护私人或敏感信息的过程："
     },
     {
       "id": "e20b274ccf32",
@@ -727,19 +755,6 @@
       "title_zh": "将 0 美元/月的可流式 HTTP MCP 服务器运送到 Cloudflare Workers 上的官方 MCP 注册表"
     },
     {
-      "id": "4d933f4ea932",
-      "title": "OpenAI 连发语音和网安模型，Anthropic 自限研发能力 AI 快讯 12.24",
-      "url": "https://dev.to/blindspot_dispatch/ai-kuai-xun-2026-12-248-tiao--3hae",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798080331,
-      "fetched_at": 1798080910,
-      "summary": "[S] OpenAI发布GPT-Live-1.2语音模型并原生支持全双工视频与屏幕共享，已成为付费用户默认语音模型，免费用户默认使用Quip版（官方公告）。 原文 #OpenAI #多模态 [S] 谷歌发布Gemini Helium模型，默认思考模式下输出Token减少超40%（",
-      "summary_zh": "[S] OpenAI发布GPT-Live-1.2语音模型并原生支持全双工视频与屏幕共享，已成为付费用户默认语音模型，免费用户默认使用Quip版（官方公告）。 原文 #OpenAI #多模态 [S] 谷歌发布Gemini Helium模型，默认思考模式下输出Token减少超40%（"
-    },
-    {
       "id": "f75b213b36fe",
       "title": "Show HN: Free remote MCP server for 7,100 company SWOTs and city profiles",
       "url": "https://github.com/robbyyy21/platformexecutive-mcp",
@@ -1110,20 +1125,6 @@
       "summary": "This is a project I started building in mid 2025 and I believe could be of interest for people building stock related apps or do backtesting",
       "title_zh": "显示 HN：得益于欧盟法规，免费的欧盟股票价格 API。金融工具市场指令II",
       "summary_zh": "这是我在 2025 年中期开始构建的一个项目，我相信构建股票相关应用程序或进行回溯测试的人们可能会感兴趣"
-    },
-    {
-      "id": "afa153149de0",
-      "title": "devyasinx/free-video-downloader-api：Free & unlimited Universal Video, Audio (MP3), Photo & Profile Picture Downloader RE",
-      "url": "https://github.com/devyasinx/free-video-downloader-api",
-      "source": "GitHub",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797842039,
-      "fetched_at": 1797850607,
-      "summary": "Free & unlimited Universal Video, Audio (MP3), Photo & Profile Picture Downloader REST API (1,400+ websites, no API key required) — includes",
-      "title_zh": "devyasinx/free-video-downloader-api：免费且无限制的通用视频、音频 (MP3)、照片和个人资料图片下载器 REST API（1,400 多个网站，无需 API 密钥） — 包括",
-      "summary_zh": "免费且无限制的通用视频、音频 (MP3)、照片和个人资料图片下载器 REST API（1,400 多个网站，无需 API 密钥） — 包括"
     },
     {
       "id": "cd0183f2aa57",
