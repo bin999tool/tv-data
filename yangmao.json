@@ -1,8 +1,21 @@
 {
-  "version": 381,
-  "updatedAt": "2026-12-25T07:26:28+08:00",
-  "fingerprint": "2b0ce3283ac0202fb87b8f2a09450433aba0e0bc3af4e936fa989e576a935a1e",
+  "version": 382,
+  "updatedAt": "2026-12-25T08:05:07+08:00",
+  "fingerprint": "8a0eddab9a2e271462ea5a7dda96e2e1825cf3598b61880487d111b2e0dc14b1",
   "items": [
+    {
+      "id": "f831e9b5ce52",
+      "title": "GPT活动免费领Team：Business标准席位首月$0",
+      "url": "https://www.nodeseek.com/post-1154513-1",
+      "source": "NodeSeek",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798156621,
+      "fetched_at": 1798156800,
+      "summary": "隔壁刷到的ChatGPT官方优惠链接，我自己用bybit套GooglePlay支付成功了https://chatgpt.com/pricing/offers?promoCode=WTHH7YCT5WGTRD6H",
+      "summary_zh": "隔壁刷到的ChatGPT官方优惠链接，我自己用bybit套GooglePlay支付成功了"
+    },
     {
       "id": "200fa2c412d9",
       "title": "Show HN: Free API and MCP server for crypto exchange listings and delistings",
@@ -481,19 +494,6 @@
       "fetched_at": 1798066002,
       "summary": "Devin最近上了FreewithChatGPT活动，免绑卡送$200Cloudcredit（30天有效），可用GPT-6.3Astra（6.3a）和ClaudeOpus5.6。准备工作一个邮箱（注册Devin）一个GitHub账号一个已订阅付费计划的ChatGPT账号（买的日抛",
       "summary_zh": "Devin最近上了FreewithChatGPT活动，免绑卡送$200Cloudcredit（30天有效），可用GPT-6.3Astra（6.3a）和ClaudeOpus5.6。准备工作一个邮箱（注册Devin）一个GitHub账号一个已订阅付费计划的ChatGPT账号（买的日抛"
-    },
-    {
-      "id": "f92693ff15e3",
-      "title": "免费GPT-6.3 Astra 中转站",
-      "url": "https://www.nodeseek.com/post-1151650-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798062892,
-      "fetched_at": 1798063675,
-      "summary": "只有GPT-6.3Astra，注册送100。进tg群直接送1000https://t.me/+IEApWd879GxjM2Ix",
-      "summary_zh": "只有GPT-6.3Astra，注册送100。进tg群直接送1000"
     },
     {
       "id": "c1d4ae0e1ac4",
