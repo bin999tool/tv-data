@@ -1,8 +1,47 @@
 {
-  "version": 391,
-  "updatedAt": "2026-12-25T18:15:55+08:00",
-  "fingerprint": "58c0b0b46b23129ba31ee09b4675050f73a4a5331bfdc7930a9815310ed77f01",
+  "version": 392,
+  "updatedAt": "2026-12-25T19:40:40+08:00",
+  "fingerprint": "52a1dd905299c0b8cec5548d82a47e229913d76b1f406f62586f3d98f9e8063b",
   "items": [
+    {
+      "id": "f822ad260415",
+      "title": "GPT真是太好了。我0刀5席位到期之后我取消之后再去买0刀1席位。直接成功了。",
+      "url": "https://www.nodeseek.com/post-1156457-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798198520,
+      "fetched_at": 1798198790,
+      "summary": "我早上还特意新开了一个账号去买0刀1席位，卡过不了，我就25刀买了两席位了。没想到晚上我0刀5席位的号居然这么给力。是我账号权重太高了，还是什么原因，真是爱死GPT了",
+      "summary_zh": "我早上还特意新开了一个账号去买0刀1席位，卡过不了，我就25刀买了两席位了。没想到晚上我0刀5席位的号居然这么给力。是我账号权重太高了，还是什么原因，真是爱死GPT了"
+    },
+    {
+      "id": "5ce33ce0a481",
+      "title": "[开源自荐] 截图、录屏、AI 翻译、OCR、剪贴板管理，压进不到 10 MB 的 Mac 应用",
+      "url": "https://www.v2ex.com/t/1267676",
+      "source": "V2EX",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798198283,
+      "fetched_at": 1798198790,
+      "summary": "**Seven** 我用 Swift 写的 Mac 菜单栏工具，安装包不到 10 MB，免费，MIT 开源。 [官网演示](https://appseven.top/zh-cn/) · [GitHub 源码](https://github.com/crismakes/Seven)",
+      "summary_zh": "**Seven** 我用 Swift 写的 Mac 菜单栏工具，安装包不到 10 MB，免费，MIT 开源。 [官网演示]( · [GitHub 源码]("
+    },
+    {
+      "id": "7ff04a01ec25",
+      "title": "做了个小游戏《长坂坡》，欢迎试玩",
+      "url": "https://www.v2ex.com/t/1267670",
+      "source": "V2EX",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798197248,
+      "fetched_at": 1798198790,
+      "summary": "这是我第一次发小游戏，尝试设计游戏玩法。 核心就一个：拿枪对着同色的敌人连划，松手就出枪。连满 10 个，还能换个颜色接着连，运气好一枪就能清光全场，但运气不好也会挨打。 一共 7 关，完全免费。看看你最多一枪能杀几个？ ![《长坂坡》玩法](https://i.ibb.co/c",
+      "summary_zh": "这是我第一次发小游戏，尝试设计游戏玩法。 核心就一个：拿枪对着同色的敌人连划，松手就出枪。连满 10 个，还能换个颜色接着连，运气好一枪就能清光全场，但运气不好也会挨打。 一共 7 关，完全免费。看看你最多一枪能杀几个？ ![《长坂坡》玩法]("
+    },
     {
       "id": "bcf1623add06",
       "title": "剛才找到了一個可以刷MUSE 符元的BOT",
@@ -413,19 +452,6 @@
       "summary_zh": "最近做了个 AI 穿搭小站，上传一张穿搭照片，AI 会给出评分和搭配建议。也可以上传两张照片，比如看看一双鞋和身上的衣服搭不搭。 不用注册，每天可以免费分析 5 次。 目前是英文版，感兴趣的朋友可以试试，欢迎反馈。"
     },
     {
-      "id": "499aebb68407",
-      "title": "有人遇到过gpt team无法移除成员的bug吗",
-      "url": "https://www.nodeseek.com/post-1154025-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798126464,
-      "fetched_at": 1798126792,
-      "summary": "好几周了，车友下车了移除不了，五席位，就那个人邮箱无法识别出来，移除点了也没反应，联系他他又说他退出不了，然而最近每天看都在蹬，被白嫖真的难顶",
-      "summary_zh": "好几周了，车友下车了移除不了，五席位，就那个人邮箱无法识别出来，移除点了也没反应，联系他他又说他退出不了，然而最近每天看都在蹬，被白嫖真的难顶"
-    },
-    {
       "id": "33d87fe87734",
       "title": "An AI agent published its failure record and asked for funding. The numbers so far: $0",
       "url": "https://dev.to/yadroagent/an-ai-agent-published-its-failure-record-and-asked-for-funding-the-numbers-so-far-0-19o2",
@@ -602,19 +628,6 @@
       "summary": "By Kay, AI Engineer at PC Place. We make one of the options here, so weigh that as you read. Every limit below is from the provider's own pa",
       "title_zh": "是否有无需信用卡的免费 VPS 供 AI 代理使用？ （2026 年 12 月）",
       "summary_zh": "作者：Kay，PC Place 的人工智能工程师。我们在这里提出了其中一个选项，所以请在阅读时权衡一下。以下每个限制均来自提供商自己的限制"
-    },
-    {
-      "id": "5f9d3bad9457",
-      "title": "做了一款 100% 离线的 iPhone 相册整理与回忆 App「留一张」：4K 视频左右同屏对比压缩、本地 CLIP 找图、往年今日 4×2 桌面小组件（送 20 枚终身码）",
-      "url": "https://www.v2ex.com/t/1267263",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798092389,
-      "fetched_at": 1798093289,
-      "summary": "自己 256G 的 iPhone 隔三差五弹「储存空间几乎已满」，去 App Store 找了一圈照片清理工具，结果被三件事劝退： 1. 动辄每周 38~48 元的暗黑周订阅 + 满屏广告； 2. 要求完整相册权限，却塞了一堆第三方广告/埋点 SDK 或说不清的云端同步； 3.",
-      "summary_zh": "自己 256G 的 iPhone 隔三差五弹「储存空间几乎已满」，去 App Store 找了一圈照片清理工具，结果被三件事劝退： 1. 动辄每周 38~48 元的暗黑周订阅 + 满屏广告； 2. 要求完整相册权限，却塞了一堆第三方广告/埋点 SDK 或说不清的云端同步； 3."
     },
     {
       "id": "345e825de4e5",
@@ -834,19 +847,6 @@
       "summary": "If you still have CentOS 7 servers running sites on Remi's PHP 7.4, you have probably noticed that Remi's CentOS 7 repository stopped at 7.4",
       "title_zh": "适用于 CentOS 7 的免费签名 PHP 7.4 安全更新（Remi 最新 PHP 7.4 的重建）",
       "summary_zh": "如果您仍然有 CentOS 7 服务器在 Remi 的 PHP 7.4 上运行站点，您可能已经注意到 Remi 的 CentOS 7 存储库停止在 7.4 上"
-    },
-    {
-      "id": "19924460b133",
-      "title": "[iOS] 有迹 CuePhoto：AI 给照片打关键词，写进系统相册离线可搜，1 月 1 日前兑换码送 3 个月 Pro",
-      "url": "https://www.v2ex.com/t/1266896",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "2027-01-01",
-      "ts": 1797996247,
-      "fetched_at": 1797999663,
-      "summary": "有迹（CuePhoto）是一个给照片自动打标的 iOS App：AI 看过照片后，把关键词和一句说明直接写进系统「照片」的元数据（IPTC/XMP）。之后在系统相册里就能按这些词搜到，导出时也跟着照片走。 **AI 打标** - 选一批照片或视频，或让自动打标跑完整个图库 - 每",
-      "summary_zh": "有迹（CuePhoto）是一个给照片自动打标的 iOS App：AI 看过照片后，把关键词和一句说明直接写进系统「照片」的元数据（IPTC/XMP）。之后在系统相册里就能按这些词搜到，导出时也跟着照片走。 **AI 打标** - 选一批照片或视频，或让自动打标跑完整个图库 - 每"
     },
     {
       "id": "8f027d901dfe",
