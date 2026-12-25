@@ -1,8 +1,22 @@
 {
-  "version": 403,
-  "updatedAt": "2026-12-26T05:46:42+08:00",
-  "fingerprint": "1cd83e8b19c1d1430b56f1257ac1b3ed9a827fae79a60b295337646cfdabc505",
+  "version": 404,
+  "updatedAt": "2026-12-26T07:36:16+08:00",
+  "fingerprint": "6d02b45d98a39320886a316465f26000d73a2b101705b7eb1b868d8ab929f85b",
   "items": [
+    {
+      "id": "843bd1466320",
+      "title": "Kimi K3.2 Flash: Free to Try, 1M Context — How to Use It (December 2026)",
+      "url": "https://dev.to/usamaqadri/kimi-k32-flash-free-to-try-1m-context-how-to-use-it-december-2026-3f1",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798240781,
+      "fetched_at": 1798241692,
+      "summary": "Kimi K3.2 Flash is Moonshot AI's new fast model, launched on 22 December 2026, and you can try it free with basic credits on Kimi.ai and the",
+      "summary_zh": "Kimi K3.2 Flash 是 Moonshot AI 的全新快速型号，于 2026 年 12 月 22 日推出，您可以在 Kimi.ai 和",
+      "title_zh": "Kimi K3.2 Flash：免费试用，1M 上下文 — 如何使用它（2026 年 12 月）"
+    },
     {
       "id": "de4a3113da08",
       "title": "Can I delete this? A free tool that tells you what breaks first",
@@ -699,20 +713,6 @@
       "fetched_at": 1798117333,
       "summary": "Vale Free Drive 是 Morax_hub 做的一款林间自由驾驶游戏。我做了个[独立攻略页](https://valefreedrive.ink/?utm_source=v2ex.com&utm_medium=community&utm_campaign=v2ex_c",
       "summary_zh": "Vale Free Drive 是 Morax_hub 做的一款林间自由驾驶游戏。我做了个[独立攻略页]("
-    },
-    {
-      "id": "32c27d0ae7bb",
-      "title": "2026 Audit: 41 Truly $0.00 Free AI APIs (No Credit Card) + Verifying Responses with Ed25519 Receipts",
-      "url": "https://dev.to/arshia/2026-audit-41-truly-000-free-ai-apis-no-credit-card-verifying-responses-with-ed25519-receipts-2ncf",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798104179,
-      "fetched_at": 1798104891,
-      "summary": "Most \"free AI API\" roundups in 2026 lump together three very different things: Finite starter-credit traps ($5 trial credits that expire or",
-      "summary_zh": "2026 年的大多数“免费 AI API”综述将三个截然不同的事情结合在一起：有限的启动信用陷阱（5 美元的试用信用会过期或",
-      "title_zh": "2026 年审计：41 个真正的 0.00 美元免费 AI API（无信用卡）+ 使用 Ed25519 收据验证响应"
     },
     {
       "id": "8a67de3e327f",
