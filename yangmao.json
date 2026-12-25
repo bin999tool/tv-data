@@ -1,8 +1,47 @@
 {
-  "version": 388,
-  "updatedAt": "2026-12-25T15:44:21+08:00",
-  "fingerprint": "281fff0bf17e2135ba284593887f05a782d82860f2aad90e79300a5f721e4153",
+  "version": 389,
+  "updatedAt": "2026-12-25T16:38:15+08:00",
+  "fingerprint": "092d6d2d3f5b122ab54032c0ddd7e2137837a97dff6c6a2bcb765ffec460298a",
   "items": [
+    {
+      "id": "a1162148d27b",
+      "title": "反重力重置了 好久没白送重置了",
+      "url": "https://www.nodeseek.com/post-1155813-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798187705,
+      "fetched_at": 1798187849,
+      "summary": "赶快蹬",
+      "summary_zh": "赶快蹬"
+    },
+    {
+      "id": "2336d7e75251",
+      "title": "已用上免费一个月的GPT business",
+      "url": "https://www.nodeseek.com/post-1155809-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798187677,
+      "fetched_at": 1798187849,
+      "summary": "一把过，uk家宽+uk实体卡",
+      "summary_zh": "一把过，uk家宽+uk实体卡"
+    },
+    {
+      "id": "cbf4a3726dd3",
+      "title": "做了个 AI 涂色绘本生成站，能一次出 10~25 页角色一致的线稿并导出 A4 PDF",
+      "url": "https://www.v2ex.com/t/1267629",
+      "source": "V2EX",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798187464,
+      "fetched_at": 1798187849,
+      "summary": "做了个免费的涂色画站 https://coloringla.com/zh-CN ，主要是放线稿给小朋友在线涂或者直接打印。 最近加了 AI 生成，1 张图只花 1 积分。支持单张/批量出线稿、传照片转线稿，也可以直接生成一整本 10~25 页的涂色绘本，每页主角尽量保持长相一致，",
+      "summary_zh": "做了个免费的涂色画站 ，主要是放线稿给小朋友在线涂或者直接打印。 最近加了 AI 生成，1 张图只花 1 积分。支持单张/批量出线稿、传照片转线稿，也可以直接生成一整本 10~25 页的涂色绘本，每页主角尽量保持长相一致，"
+    },
     {
       "id": "dc92ccc6584f",
       "title": "分享一家卖数据的API提供商:免费用gpt 6.3 astra 但数据会用于训练及售卖",
@@ -525,19 +564,6 @@
       "summary_zh": "自己 256G 的 iPhone 隔三差五弹「储存空间几乎已满」，去 App Store 找了一圈照片清理工具，结果被三件事劝退： 1. 动辄每周 38~48 元的暗黑周订阅 + 满屏广告； 2. 要求完整相册权限，却塞了一堆第三方广告/埋点 SDK 或说不清的云端同步； 3."
     },
     {
-      "id": "186c9e0ba1cf",
-      "title": "【慢讯】中国移动灵犀口令活动每周二、周四送 0.5-9 元话费",
-      "url": "https://www.nodeseek.com/post-1152472-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "2027-08-25",
-      "ts": 1798090151,
-      "fetched_at": 1798090169,
-      "summary": "还有人不知道？活动时间2026年8月25日-2027年3月31日每周二、周四10:00开始已经延续过好几次了，现在暂时是这个时间，可以设置个循环日历提醒活动内容中国移动APP，点击下方圆的『AI灵犀』非周二、周四：发送「猜口令」然后对话下方会出现猜测的选项，猜中可以在9:50提前",
-      "summary_zh": "还有人不知道？活动时间2026年8月25日-2027年3月31日每周二、周四10:00开始已经延续过好几次了，现在暂时是这个时间，可以设置个循环日历提醒活动内容中国移动APP，点击下方圆的『AI灵犀』非周二、周四：发送「猜口令」然后对话下方会出现猜测的选项，猜中可以在9:50提前"
-    },
-    {
       "id": "345e825de4e5",
       "title": "Shipping a $0/mo Streamable HTTP MCP Server to the Official MCP Registry on Cloudflare Workers",
       "url": "https://dev.to/chaladshop/shipping-a-0mo-streamable-http-mcp-server-to-the-official-mcp-registry-on-cloudflare-workers-7in",
@@ -563,19 +589,6 @@
       "fetched_at": 1798080910,
       "summary": "[S] OpenAI发布GPT-Live-1.2语音模型并原生支持全双工视频与屏幕共享，已成为付费用户默认语音模型，免费用户默认使用Quip版（官方公告）。 原文 #OpenAI #多模态 [S] 谷歌发布Gemini Helium模型，默认思考模式下输出Token减少超40%（",
       "summary_zh": "[S] OpenAI发布GPT-Live-1.2语音模型并原生支持全双工视频与屏幕共享，已成为付费用户默认语音模型，免费用户默认使用Quip版（官方公告）。 原文 #OpenAI #多模态 [S] 谷歌发布Gemini Helium模型，默认思考模式下输出Token减少超40%（"
-    },
-    {
-      "id": "1ff0e6e947a8",
-      "title": "Muse助力",
-      "url": "https://www.nodeseek.com/post-1151951-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798077910,
-      "fetched_at": 1798077980,
-      "summary": "新号邀请助力：NY7E67你我各得10亿tokens。现在降智又降token。有点拉了，期待新的免费模型",
-      "summary_zh": "新号邀请助力：NY7E67你我各得10亿tokens。现在降智又降token。有点拉了，期待新的免费模型"
     },
     {
       "id": "f75b213b36fe",
@@ -807,19 +820,6 @@
       "fetched_at": 1798017032,
       "summary": "## 应用简介 易籍是一开源免费古籍电子书排版工具，可将普通文本快速转为传统古籍竖排右起版式，还原线装书界栏、鱼尾、版心等古典样式，可视化调整版式参数，支持插图印章、夹注批注编辑，一键生成古籍风格 PDF 电子书，适合古籍整理、古文文本电子化制作。 [![替代文本](https:",
       "summary_zh": "## 应用简介 易籍是一开源免费古籍电子书排版工具，可将普通文本快速转为传统古籍竖排右起版式，还原线装书界栏、鱼尾、版心等古典样式，可视化调整版式参数，支持插图印章、夹注批注编辑，一键生成古籍风格 PDF 电子书，适合古籍整理、古文文本电子化制作。 [![替代文本](https:"
-    },
-    {
-      "id": "a600324a68e7",
-      "title": "Ducklog：Trakt 的国内平替版，不限设备，历史记录可以直接导入",
-      "url": "https://www.v2ex.com/t/1266983",
-      "source": "V2EX",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798011054,
-      "fetched_at": 1798013898,
-      "summary": "知道 Trakt 的应该不少。我做的播放器 CapyPlayer 之前同步观影记录也是靠它，但它的免费版能连的应用数有限，今年它增加了些限制，7 月一度只给连 1 个，后来放宽到 2 个。如果只为了同步个观影记录，是有一些不方便的。 为了方便大家使用，并且完善国内的观影相关生态，",
-      "summary_zh": "知道 Trakt 的应该不少。我做的播放器 CapyPlayer 之前同步观影记录也是靠它，但它的免费版能连的应用数有限，今年它增加了些限制，7 月一度只给连 1 个，后来放宽到 2 个。如果只为了同步个观影记录，是有一些不方便的。 为了方便大家使用，并且完善国内的观影相关生态，"
     },
     {
       "id": "2d01bfc001c0",
