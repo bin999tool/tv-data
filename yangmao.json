@@ -1,8 +1,21 @@
 {
-  "version": 395,
-  "updatedAt": "2026-12-25T22:53:16+08:00",
-  "fingerprint": "c148dd6c591aee008592cffe7902bd3893a6082d8ea7d9cfc5f6ad98e8b53582",
+  "version": 396,
+  "updatedAt": "2026-12-25T23:36:30+08:00",
+  "fingerprint": "1750a07e1b7d794a649b1ffd2ecc6632c03692f9124925677b52c33425a39832",
   "items": [
+    {
+      "id": "10fdbb297947",
+      "title": "chatgpt订阅选区",
+      "url": "https://www.nodeseek.com/post-1157114-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798212740,
+      "fetched_at": 1798212962,
+      "summary": "只有国内万事达储蓄卡，也没有苹果设备从网页订阅应该是没戏（一个月plus免费应该也是没戏），只能走googleplay了目前的选项只有选择哪个国家的googleplay，看比较多的有日区和菲区，听说菲区还有额外税费所以目前选哪个国家总的算下来最便宜性价比最高？",
+      "summary_zh": "只有国内万事达储蓄卡，也没有苹果设备从网页订阅应该是没戏（一个月plus免费应该也是没戏），只能走googleplay了目前的选项只有选择哪个国家的googleplay，看比较多的有日区和菲区，听说菲区还有额外税费所以目前选哪个国家总的算下来最便宜性价比最高？"
+    },
     {
       "id": "5f3760223598",
       "title": "Agent Atelier Hub: An Open-Source Multiplayer Room for Claude Code, Codex, Gemini, and Remote VPS Agents",
@@ -437,19 +450,6 @@
       "summary": "I made a free game (and code on github) where Santa fights against elves, reindeer and kids. There are three levels and the one where kids t",
       "title_zh": "Show HN：圣诞老人用血语殴打精灵和驯鹿的游戏",
       "summary_zh": "我制作了一款免费游戏（并在 github 上编写了代码），其中圣诞老人与精灵、驯鹿和孩子们战斗。共有三个级别，其中一个级别是孩子们可以学习的级别。"
-    },
-    {
-      "id": "2c890c6a982d",
-      "title": "openai羊毛还有续集",
-      "url": "https://www.nodeseek.com/post-1154321-1",
-      "source": "NodeSeek",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798134685,
-      "fetched_at": 1798135015,
-      "summary": "https://www.nodeseek.com/post-1116051-1上个月免费plus还没到期又来一个月",
-      "summary_zh": "（图片内容，点原帖查看）"
     },
     {
       "id": "3864f985184f",
