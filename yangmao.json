@@ -1,8 +1,21 @@
 {
-  "version": 392,
-  "updatedAt": "2026-12-25T19:40:40+08:00",
-  "fingerprint": "52a1dd905299c0b8cec5548d82a47e229913d76b1f406f62586f3d98f9e8063b",
+  "version": 393,
+  "updatedAt": "2026-12-25T21:19:26+08:00",
+  "fingerprint": "20f13c6a33b8105741cdb7c9daafeccdb079e866b8f9df90af0001dc03606d30",
   "items": [
+    {
+      "id": "a0a29c3adaa9",
+      "title": "naranja 圣诞节限时抢购帖",
+      "url": "https://www.nodeseek.com/post-1156736-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798204594,
+      "fetched_at": 1798204717,
+      "summary": "4GB内存+75GBNVMeRAID10—每年仅需29欧元！规格详情CPU2个虚拟CPU—AMDEPYC7452内存4GB存储75GBNVMeRAID10网络1Gbps端口流量每月10TBIPv4包含1个专用IPv4地址IPv6可按需申请获取免费的/64IPv6子网（不自动分配）",
+      "summary_zh": "4GB内存+75GBNVMeRAID10—每年仅需29欧元！规格详情CPU2个虚拟CPU—AMDEPYC7452内存4GB存储75GBNVMeRAID10网络1Gbps端口流量每月10TBIPv4包含1个专用IPv4地址IPv6可按需申请获取免费的/64IPv6子网（不自动分配）"
+    },
     {
       "id": "f822ad260415",
       "title": "GPT真是太好了。我0刀5席位到期之后我取消之后再去买0刀1席位。直接成功了。",
@@ -411,19 +424,6 @@
       "fetched_at": 1798135015,
       "summary": "发了个邮件和我说，重新探索ChatGPTBusiness，免费获得1个Standard席位真的假的，是不是又要卡验证",
       "summary_zh": "发了个邮件和我说，重新探索ChatGPTBusiness，免费获得1个Standard席位真的假的，是不是又要卡验证"
-    },
-    {
-      "id": "3e48e8a48cea",
-      "title": "muse帮我找到一家免费试用的伪家宽，大家临期测试可用，非推广",
-      "url": "https://www.nodeseek.com/post-1154311-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798134344,
-      "fetched_at": 1798135015,
-      "summary": "叫黎明金刚",
-      "summary_zh": "叫黎明金刚"
     },
     {
       "id": "3864f985184f",
