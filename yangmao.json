@@ -1,8 +1,60 @@
 {
-  "version": 385,
-  "updatedAt": "2026-12-25T10:45:13+08:00",
-  "fingerprint": "6d34d5c6cfad95ca6f314b5896b6cc78047e3f61548b99f57e09d1f855035180",
+  "version": 386,
+  "updatedAt": "2026-12-25T11:34:30+08:00",
+  "fingerprint": "ba4ace757c0f1ef1cd0bf1c6a5a3b0690018d93326f8c4aab0a8468332e1b737",
   "items": [
+    {
+      "id": "86941f761aeb",
+      "title": "【留档测评】aethercloud-Manassas-Prime-2.2刀（双栈伪家宽+赠送v6出口）",
+      "url": "https://www.nodeseek.com/post-1155003-1",
+      "source": "NodeSeek",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798169450,
+      "fetched_at": 1798169633,
+      "summary": "💻基本信息++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[1m硬件质量体检报告：[36m23.147.*.*[0m[4mhttps://github.com/xykt",
+      "summary_zh": "💻基本信息++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[1m硬件质量体检报告：[36m23.147.*.*[0m[4m"
+    },
+    {
+      "id": "09e696ad6da1",
+      "title": "做了一个纯浏览器运行的科普动画视频生成器：3D 航线地球、动态条形图、火柴人与白板，免费 720p 无水印免登录",
+      "url": "https://www.v2ex.com/t/1267502",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798168644,
+      "fetched_at": 1798169633,
+      "summary": "做信息解说 / 短视频配图时一直有个痛点：用 AI 视频模型生成带文字、数字和图表的片段，经常文字乱码，改一个数字就得重新抽卡烧积分。 所以做了 **AnimCut**，换了确定性代码渲染的思路——完全在浏览器本地用 HTML5 Canvas 2D + `d3-geo` + We",
+      "summary_zh": "做信息解说 / 短视频配图时一直有个痛点：用 AI 视频模型生成带文字、数字和图表的片段，经常文字乱码，改一个数字就得重新抽卡烧积分。 所以做了 **AnimCut**，换了确定性代码渲染的思路——完全在浏览器本地用 HTML5 Canvas 2D + `d3-geo` + We"
+    },
+    {
+      "id": "0eb956a660c7",
+      "title": "第一次 在 App Store 上架了免费的套圈的游戏，求大家试玩",
+      "url": "https://www.v2ex.com/t/1267495",
+      "source": "V2EX",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798167099,
+      "fetched_at": 1798169633,
+      "summary": "第一次开发游戏新，花了 2 周时间做了个套圈的游戏，上架了海外 app store， 希望大家试玩，方便的话也可以给我应用评分一下，感谢 [游戏简介&官网 游戏下载地址如下：](https://paperspawn.com/zh-hans/) https://paperspawn",
+      "summary_zh": "第一次开发游戏新，花了 2 周时间做了个套圈的游戏，上架了海外 app store， 希望大家试玩，方便的话也可以给我应用评分一下，感谢 [游戏简介&官网 游戏下载地址如下：]("
+    },
+    {
+      "id": "9884a62938fa",
+      "title": "做了个只看「今天还能花多少钱」的记账 App：余度（无广告 / 纯本地），送 10 个终身码",
+      "url": "https://www.v2ex.com/t/1267493",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798167081,
+      "fetched_at": 1798169633,
+      "summary": "提前祝大家周末愉快 👋 以前用过好几款记账软件，记来记去总觉得不太对劲——它们大多只管记你「已经花了多少钱」，月底拉出一张总账，花都花了再看其实也没啥用，反而挺添堵的。再加上开屏广告、强制注册和各种理财推销，用一阵就弃了。 后来干脆换了个思路，自己做了「余度（SpareDay）」",
+      "summary_zh": "提前祝大家周末愉快 👋 以前用过好几款记账软件，记来记去总觉得不太对劲——它们大多只管记你「已经花了多少钱」，月底拉出一张总账，花都花了再看其实也没啥用，反而挺添堵的。再加上开屏广告、强制注册和各种理财推销，用一阵就弃了。 后来干脆换了个思路，自己做了「余度（SpareDay）」"
+    },
     {
       "id": "94c3dbf8042f",
       "title": "又有新的GPT羊毛了",
@@ -513,18 +565,6 @@
       "summary_zh": "[S] OpenAI发布GPT-Live-1.2语音模型并原生支持全双工视频与屏幕共享，已成为付费用户默认语音模型，免费用户默认使用Quip版（官方公告）。 原文 #OpenAI #多模态 [S] 谷歌发布Gemini Helium模型，默认思考模式下输出Token减少超40%（"
     },
     {
-      "id": "e9fb74b36c6c",
-      "title": "bero 充值活动 24号最后一天了。老板也很大气 活动期间总共白嫖了6欧",
-      "url": "https://www.nodeseek.com/post-1151955-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798077968,
-      "fetched_at": 1798077980,
-      "summary": ""
-    },
-    {
       "id": "1ff0e6e947a8",
       "title": "Muse助力",
       "url": "https://www.nodeseek.com/post-1151951-1",
@@ -768,19 +808,6 @@
       "summary_zh": "知道 Trakt 的应该不少。我做的播放器 CapyPlayer 之前同步观影记录也是靠它，但它的免费版能连的应用数有限，今年它增加了些限制，7 月一度只给连 1 个，后来放宽到 2 个。如果只为了同步个观影记录，是有一些不方便的。 为了方便大家使用，并且完善国内的观影相关生态，"
     },
     {
-      "id": "93c66a07db9e",
-      "title": "做了个 Mac 改键小软件，鼠标、键盘、小米遥控器都能改，免费全功能 +（送 10 个激活码）",
-      "url": "https://www.v2ex.com/t/1266980",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798010658,
-      "fetched_at": 1798013898,
-      "summary": "我桌上有一只罗技 M720、一把 EK75 键盘和一个小米蓝牙遥控器。之前鼠标用 LinearMouse，遥控器用无线麦 SayAll，设置分在两个软件里，就自己做了 Remapper，三样放在一个窗口里改。 官网和下载：https://remapper.app/zh ![遥控器",
-      "summary_zh": "我桌上有一只罗技 M720、一把 EK75 键盘和一个小米蓝牙遥控器。之前鼠标用 LinearMouse，遥控器用无线麦 SayAll，设置分在两个软件里，就自己做了 Remapper，三样放在一个窗口里改。 官网和下载："
-    },
-    {
       "id": "2d01bfc001c0",
       "title": "Free, signed PHP 7.4 security updates for CentOS 7 (rebuild of Remi's latest PHP 7.4)",
       "url": "https://lowendtalk.com/discussion/225424/free-signed-php-7-4-security-updates-for-centos-7-rebuild-of-remi-039-s-latest-php-7-4",
@@ -793,32 +820,6 @@
       "summary": "If you still have CentOS 7 servers running sites on Remi's PHP 7.4, you have probably noticed that Remi's CentOS 7 repository stopped at 7.4",
       "title_zh": "适用于 CentOS 7 的免费签名 PHP 7.4 安全更新（Remi 最新 PHP 7.4 的重建）",
       "summary_zh": "如果您仍然有 CentOS 7 服务器在 Remi 的 PHP 7.4 上运行站点，您可能已经注意到 Remi 的 CentOS 7 存储库停止在 7.4 上"
-    },
-    {
-      "id": "5290d689282d",
-      "title": "我做了一款 macOS 上的快速预览工具 Peeka，直接按空格预览大多数的文件类型（送 20 份 Pro）",
-      "url": "https://www.v2ex.com/t/1266921",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798000410,
-      "fetched_at": 1798003155,
-      "summary": "大家好，我做了一款 macOS 上的快速预览工具，叫做 Peeka，想分享给大家来使用，马上就元旦了，送大家 20 个 Pro 激活码，欢迎来体验 ## 为什么开发 Peeka 在有开源 quicklook、其他快速预览软件的情况下为什么重复开发 1. 电脑上安装的好多开源 ql",
-      "summary_zh": "大家好，我做了一款 macOS 上的快速预览工具，叫做 Peeka，想分享给大家来使用，马上就元旦了，送大家 20 个 Pro 激活码，欢迎来体验 ## 为什么开发 Peeka 在有开源 quicklook、其他快速预览软件的情况下为什么重复开发 1. 电脑上安装的好多开源 ql"
-    },
-    {
-      "id": "9df58911f53a",
-      "title": "AgyProxy 使用一周技术复盘：整理了 Win/Mac/ Linux 端 Antigravity 局部代理最常见的 5 个坑",
-      "url": "https://www.v2ex.com/t/1266900",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797996934,
-      "fetched_at": 1797999663,
-      "summary": "上周把给 Antigravity（桌面端 + `agy` CLI）做局部代理的免费小工具 AgyProxy v2.0.0 发出来后，这一周在 macOS、Windows 11（含 WSL2）和 Linux 环境下持续实测，发现大部分「代理配不通」其实不是节点本身挂了，而是卡在 E",
-      "summary_zh": "上周把给 Antigravity（桌面端 + `agy` CLI）做局部代理的免费小工具 AgyProxy v2.0.0 发出来后，这一周在 macOS、Windows 11（含 WSL2）和 Linux 环境下持续实测，发现大部分「代理配不通」其实不是节点本身挂了，而是卡在 E"
     },
     {
       "id": "19924460b133",
