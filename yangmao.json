@@ -1,8 +1,35 @@
 {
-  "version": 383,
-  "updatedAt": "2026-12-25T08:58:19+08:00",
-  "fingerprint": "0f348756535f95d46112e75d0e10b60a7f08c4ee61719e2b1098ea47807d15a2",
+  "version": 384,
+  "updatedAt": "2026-12-25T09:56:51+08:00",
+  "fingerprint": "b43b2a23554abf15a08f48ba77b28c8cc263861bad61f7e0e2fc083c98d3781e",
   "items": [
+    {
+      "id": "fd407210cc21",
+      "title": "圣诞抽奖 2个TG8年老号 2个TG会员*3个月 30份TG圣诞限定小熊",
+      "url": "https://www.nodeseek.com/post-1154694-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798163431,
+      "fetched_at": 1798163753,
+      "summary": "奖品如下2个TG8年老号——可选+1，+81，+852——可选DC1和DC52个TG会员x3个月——礼物赠送，不需要上号30份TG圣诞限定小熊——每份价值50星星另外，限定5个年费会员代开（清空一下银行卡的余额，只够开这么多了）26U或者175元礼物赠送tg@Kon9809抽奖规",
+      "summary_zh": "奖品如下2个TG8年老号——可选+1，+81，+852——可选DC1和DC52个TG会员x3个月——礼物赠送，不需要上号30份TG圣诞限定小熊——每份价值50星星另外，限定5个年费会员代开（清空一下银行卡的余额，只够开这么多了）26U或者175元礼物赠送tg@Kon9809抽奖规"
+    },
+    {
+      "id": "02537146fc9c",
+      "title": "I sent my window to the bottom, and it vanished from the desktop",
+      "url": "https://dev.to/dreamyman/i-sent-my-window-to-the-bottom-and-it-vanished-from-the-desktop-2d3d",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798161023,
+      "fetched_at": 1798163753,
+      "summary": "I'm building Deskforgeon , a free desktop tool for Windows. It gathers the icons scattered over your desktop into a few boxes, and puts card",
+      "summary_zh": "我正在构建 Deskforgeon ，一个适用于 Windows 的免费桌面工具。它将分散在桌面上的图标收集到几个盒子中，并将卡片放入",
+      "title_zh": "我将窗口移至底部，然后它从桌面上消失了"
+    },
     {
       "id": "fb57bdf8cdbe",
       "title": "一个新兴论坛社区，给独立开发者免费建产品页和专属讨论区，谷歌收录快",
@@ -510,19 +537,6 @@
       "title_zh": "Show HN：免费远程 MCP 服务器，可提供 7,100 家公司的 SWOT 和城市概况"
     },
     {
-      "id": "ae8f8825dc43",
-      "title": "Devin 免费领 $200 额度，可用 opus 5.6 和 6.3a",
-      "url": "https://www.nodeseek.com/post-1151658-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798065500,
-      "fetched_at": 1798066002,
-      "summary": "Devin最近上了FreewithChatGPT活动，免绑卡送$200Cloudcredit（30天有效），可用GPT-6.3Astra（6.3a）和ClaudeOpus5.6。准备工作一个邮箱（注册Devin）一个GitHub账号一个已订阅付费计划的ChatGPT账号（买的日抛",
-      "summary_zh": "Devin最近上了FreewithChatGPT活动，免绑卡送$200Cloudcredit（30天有效），可用GPT-6.3Astra（6.3a）和ClaudeOpus5.6。准备工作一个邮箱（注册Devin）一个GitHub账号一个已订阅付费计划的ChatGPT账号（买的日抛"
-    },
-    {
       "id": "c1d4ae0e1ac4",
       "title": "Show HN: I made my own OBS for iOS",
       "url": "https://demoscope.app/videos/custom-layouts-ipad",
@@ -645,20 +659,6 @@
       "summary": "Hi everyone! I'm the founder of Botiq , a set of free browser tools for developers and site owners. I recently checked 781 robots.txt files",
       "summary_zh": "大家好！我是 Botiq 的创始人，Botiq 是一套为开发人员和网站所有者提供的免费浏览器工具。我最近检查了 781 个 robots.txt 文件",
       "title_zh": "我检查了 781 个 robots.txt 文件，看看谁阻止了 AI 机器人"
-    },
-    {
-      "id": "bc1b4be4af18",
-      "title": "Live Authorize.Net Sandbox Diff: Fixing Visa CEDP Level 3 (AnetApiSchema.xsd Key Order, 30-Line Cap & $0 Resale Tax)",
-      "url": "https://dev.to/vinzify/live-authorizenet-sandbox-diff-fixing-visa-cedp-level-3-anetapischemaxsd-key-order-30-line-cap-4783",
-      "source": "Dev.to",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798038581,
-      "fetched_at": 1798039023,
-      "summary": "Since Visa retired legacy Level 2 on April 17, 2026 and rolled out its Commercial Enhanced Data Program (CEDP), a surprising number of B2B m",
-      "summary_zh": "自 Visa 于 2026 年 4 月 17 日停用旧的 2 级并推出其商业增强数据计划 (CEDP) 以来，数量惊人的 B2B",
-      "title_zh": "实时 Authorize.Net 沙盒差异：修复 Visa CEDP 3 级（AnetApiSchema.xsd 密钥订单、30 行上限和 0 美元转售税）"
     },
     {
       "id": "809ff9c327ec",
