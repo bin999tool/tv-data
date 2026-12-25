@@ -1,8 +1,34 @@
 {
-  "version": 386,
-  "updatedAt": "2026-12-25T11:34:30+08:00",
-  "fingerprint": "ba4ace757c0f1ef1cd0bf1c6a5a3b0690018d93326f8c4aab0a8468332e1b737",
+  "version": 387,
+  "updatedAt": "2026-12-25T12:33:40+08:00",
+  "fingerprint": "d12d8eed9b4773fcd9287404223dc6d24d6db1be4fba6c19b9d95123453d7f97",
   "items": [
+    {
+      "id": "dc92ccc6584f",
+      "title": "分享一家卖数据的API提供商:免费用gpt 6.3 astra 但数据会用于训练及售卖",
+      "url": "https://www.nodeseek.com/post-1155116-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798172596,
+      "fetched_at": 1798173162,
+      "summary": "如果项目中不含隐私信息，非公司代码，可以试试网站链接,含AFF:点此进入",
+      "summary_zh": "如果项目中不含隐私信息，非公司代码，可以试试网站链接,含AFF:点此进入"
+    },
+    {
+      "id": "1431b3be4116",
+      "title": "现在gpt plus日抛号都涨上天了。",
+      "url": "https://www.nodeseek.com/post-1155115-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798172561,
+      "fetched_at": 1798173162,
+      "summary": "恐怖如斯。一天一个价。有群里说白嫖时代要结束了。",
+      "summary_zh": "恐怖如斯。一天一个价。有群里说白嫖时代要结束了。"
+    },
     {
       "id": "86941f761aeb",
       "title": "【留档测评】aethercloud-Manassas-Prime-2.2刀（双栈伪家宽+赠送v6出口）",
@@ -526,32 +552,6 @@
       "title_zh": "将 0 美元/月的可流式 HTTP MCP 服务器运送到 Cloudflare Workers 上的官方 MCP 注册表"
     },
     {
-      "id": "b49c0677b8e4",
-      "title": "今日更新 12-24：54条羊毛情报汇总",
-      "url": "https://www.nodeseek.com/post-1152237-1",
-      "source": "NodeSeek",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798083770,
-      "fetched_at": 1798083780,
-      "summary": "今日汇总54条羊毛情报，包含免费VPS、免费域名、API额度、Epic免费游戏等。更多见https://nakayama.us.ci，欢迎提建议、分享羊毛。",
-      "summary_zh": "今日汇总54条羊毛情报，包含免费VPS、免费域名、API额度、Epic免费游戏等。更多见"
-    },
-    {
-      "id": "8f4d1a507f87",
-      "title": "刚买uhd，求推荐一个免费的windows播放器",
-      "url": "https://www.nodeseek.com/post-1152217-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798083395,
-      "fetched_at": 1798083780,
-      "summary": "RT",
-      "summary_zh": "（图片内容，点原帖查看）"
-    },
-    {
       "id": "4d933f4ea932",
       "title": "OpenAI 连发语音和网安模型，Anthropic 自限研发能力 AI 快讯 12.24",
       "url": "https://dev.to/blindspot_dispatch/ai-kuai-xun-2026-12-248-tiao--3hae",
@@ -753,6 +753,20 @@
       "summary": "Run any Python script on a free GPU with one command",
       "title_zh": "mrinalchaturvedi27/gpux：使用一个命令在空闲 GPU 上运行任何 Python 脚本",
       "summary_zh": "使用一个命令在空闲 GPU 上运行任何 Python 脚本"
+    },
+    {
+      "id": "6c82c0a18316",
+      "title": "guoqing-chem/adaqc：Hardware-adaptive quantum chemistry on GPUs. Free for academic and noncommercial use",
+      "url": "https://github.com/guoqing-chem/adaqc",
+      "source": "GitHub",
+      "category": "GPU算力",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798024900,
+      "fetched_at": 1798173162,
+      "summary": "Hardware-adaptive quantum chemistry on GPUs. Free for academic and noncommercial use",
+      "title_zh": "guoqing-chem/adaqc：GPU 上的硬件自适应量子化学。免费用于学术和非商业用途",
+      "summary_zh": "GPU 上的硬件自适应量子化学。免费用于学术和非商业用途"
     },
     {
       "id": "9dd9a3fa53ff",
@@ -1123,20 +1137,6 @@
       "summary": "Hello, community! It’s been a while since I last posted an offer, but the time has come to do so once again. To kick things off, HAZI.ro is",
       "title_zh": "VDS 德国 - 2 个 vCPU - 8GB DDR4 - 120GB NVMe - 免费备份 - 1Gbps @ 5.99 欧元 [数量有限]",
       "summary_zh": "你好，社区！自从我上次发布报价以来已经有一段时间了，但现在是时候再次发布报价了。首先，HAZI.ro 是"
-    },
-    {
-      "id": "e28310e09030",
-      "title": "OpenIteration/PerfLimiter：Free, open-source Apple Silicon menu-bar utility: monitor CPU/GPU, set an approximate CPU-time",
-      "url": "https://github.com/OpenIteration/PerfLimiter",
-      "source": "GitHub",
-      "category": "GPU算力",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797791031,
-      "fetched_at": 1797877304,
-      "summary": "Free, open-source Apple Silicon menu-bar utility: monitor CPU/GPU, set an approximate CPU-time budget and an experimental GPU power target.",
-      "title_zh": "OpenIteration/PerfLimiter：免费、开源的 Apple Silicon 菜单栏实用程序：监控 CPU/GPU、设置大致的 CPU 时间预算和实验性 GPU 功率目标。",
-      "summary_zh": "免费、开源的 Apple Silicon 菜单栏实用程序：监控 CPU/GPU、设置大致的 CPU 时间预算和实验性 GPU 功率目标。"
     },
     {
       "id": "b7d284a87181",
