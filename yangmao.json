@@ -1,8 +1,35 @@
 {
-  "version": 382,
-  "updatedAt": "2026-12-25T08:05:07+08:00",
-  "fingerprint": "8a0eddab9a2e271462ea5a7dda96e2e1825cf3598b61880487d111b2e0dc14b1",
+  "version": 383,
+  "updatedAt": "2026-12-25T08:58:19+08:00",
+  "fingerprint": "0f348756535f95d46112e75d0e10b60a7f08c4ee61719e2b1098ea47807d15a2",
   "items": [
+    {
+      "id": "fb57bdf8cdbe",
+      "title": "一个新兴论坛社区，给独立开发者免费建产品页和专属讨论区，谷歌收录快",
+      "url": "https://www.v2ex.com/t/1267440",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798159763,
+      "fetched_at": 1798160234,
+      "summary": "最近在做的一个偏开发者和工具向的中文社区 devs.you，冷启动跌跌撞撞跑了一周，目前慢慢有几位独立开发者和官方团队入驻进来了。 这站目前只干两件具体的事： 1. 按产品聚合中文更新日志和踩坑讨论：比如 Claude Code、Google Antigravity、Cursor",
+      "summary_zh": "最近在做的一个偏开发者和工具向的中文社区 devs.you，冷启动跌跌撞撞跑了一周，目前慢慢有几位独立开发者和官方团队入驻进来了。 这站目前只干两件具体的事： 1. 按产品聚合中文更新日志和踩坑讨论：比如 Claude Code、Google Antigravity、Cursor"
+    },
+    {
+      "id": "b63e9db9dc94",
+      "title": "I shipped three paid design products with no designer, no website and no budget",
+      "url": "https://dev.to/petroemad/i-shipped-three-paid-design-products-with-no-designer-no-website-and-no-budget-2fjo",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798159164,
+      "fetched_at": 1798160234,
+      "summary": "Every \"start an online business\" guide starts by asking for a card. I wanted to know what is actually possible with $0 and no audience, so I",
+      "summary_zh": "每个“开展在线业务”指南都是从索取一张卡片开始的。我想知道 0 美元且没有观众实际上可能发生什么，所以我",
+      "title_zh": "我交付了三款付费设计产品，没有设计师、没有网站、没有预算"
+    },
     {
       "id": "f831e9b5ce52",
       "title": "GPT活动免费领Team：Business标准席位首月$0",
@@ -688,20 +715,6 @@
       "summary_zh": "使用一个命令在空闲 GPU 上运行任何 Python 脚本"
     },
     {
-      "id": "788d82a7e432",
-      "title": "Building Loki Verse: A $0 Open-Source ServiceNow Hands-On Studio with React, AST Diagnostics & Cloudflare KV",
-      "url": "https://dev.to/lokesh_thota/building-loki-verse-a-0-open-source-servicenow-hands-on-studio-with-react-ast-diagnostics--4914",
-      "source": "Dev.to",
-      "category": "服务器与容器",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798019756,
-      "fetched_at": 1798020433,
-      "summary": "Most online ServiceNow tutorials teach a syntax snippet in isolation — and leave learners stuck when Production breaks at 3 AM. Loki Verse (",
-      "summary_zh": "大多数在线 ServiceNow 教程都是孤立地教授语法片段，当凌晨 3 点生产中断时，学习者就会陷入困境。洛基诗篇（",
-      "title_zh": "构建 Loki Verse：使用 React、AST 诊断和 Cloudflare KV 的 0 美元开源 ServiceNow 动手工作室"
-    },
-    {
       "id": "9dd9a3fa53ff",
       "title": "V2Pal 上架 Google Play 了 - 封闭测试中，求测试人员",
       "url": "https://www.v2ex.com/t/1267040",
@@ -819,19 +832,6 @@
       "fetched_at": 1797999663,
       "summary": "有迹（CuePhoto）是一个给照片自动打标的 iOS App：AI 看过照片后，把关键词和一句说明直接写进系统「照片」的元数据（IPTC/XMP）。之后在系统相册里就能按这些词搜到，导出时也跟着照片走。 **AI 打标** - 选一批照片或视频，或让自动打标跑完整个图库 - 每",
       "summary_zh": "有迹（CuePhoto）是一个给照片自动打标的 iOS App：AI 看过照片后，把关键词和一句说明直接写进系统「照片」的元数据（IPTC/XMP）。之后在系统相册里就能按这些词搜到，导出时也跟着照片走。 **AI 打标** - 选一批照片或视频，或让自动打标跑完整个图库 - 每"
-    },
-    {
-      "id": "cf6e5cbca093",
-      "title": "做了一个免费免注册的 1v1 匿名纯文字聊天站 Two Strangers，配对后给一个共同开场问题破冰",
-      "url": "https://www.v2ex.com/t/1266874",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797994396,
-      "fetched_at": 1797996283,
-      "summary": "平时用匿名文字聊天站，最容易卡在互相发完一句 hi 就冷场。最近做了一个轻量级网页工具 [Two Strangers](https://twostrangers.io/)（ https://twostrangers.io/ ），免费、免注册、仅限 18+，只传纯文字，不涉及摄像头",
-      "summary_zh": "平时用匿名文字聊天站，最容易卡在互相发完一句 hi 就冷场。最近做了一个轻量级网页工具 [Two Strangers]( ），免费、免注册、仅限 18+，只传纯文字，不涉及摄像头"
     },
     {
       "id": "8f027d901dfe",
