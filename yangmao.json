@@ -1,8 +1,35 @@
 {
-  "version": 402,
-  "updatedAt": "2026-12-26T05:10:18+08:00",
-  "fingerprint": "47b495c065ad7fc6dbbae0ad8ada2e8b2ae3b60283159e0020f2b6bdf2a73622",
+  "version": 403,
+  "updatedAt": "2026-12-26T05:46:42+08:00",
+  "fingerprint": "1cd83e8b19c1d1430b56f1257ac1b3ed9a827fae79a60b295337646cfdabc505",
   "items": [
+    {
+      "id": "de4a3113da08",
+      "title": "Can I delete this? A free tool that tells you what breaks first",
+      "url": "https://dev.to/fwmechboy/can-i-delete-this-a-free-tool-that-tells-you-what-breaks-first-ck",
+      "source": "Dev.to",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798234635,
+      "fetched_at": 1798235092,
+      "summary": "A 40 GB folder. A service with a strange name. A server that \"nobody uses, I think\". Deleting them is easy. Knowing what depends on them is",
+      "summary_zh": "40 GB 文件夹。具有奇怪名称的服务。 “我认为没有人使用”的服务器。删除它们很容易。知道什么取决于他们",
+      "title_zh": "我可以删除这个吗？一个免费工具，告诉您什么最先损坏"
+    },
+    {
+      "id": "de2f0ac35f24",
+      "title": "格鲁吉亚免费 eSIM正确打开方式，附带解决国内接不到TG码的问题",
+      "url": "https://www.nodeseek.com/post-1157530-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798233394,
+      "fetched_at": 1798235092,
+      "summary": "格鲁吉亚Cellfie免费eSIM注册WhatsApp+Telegram实测教程号码+995，0拉里选号，护照+人脸在线实名，保号每30天只要0.10拉里。适合养一个海外号收验证码。一、申请号码打开cellfie.ge，选eSIM，不要选实体卡，我选504的。联系方式改选邮箱，用",
+      "summary_zh": "格鲁吉亚Cellfie免费eSIM注册WhatsApp+Telegram实测教程号码+995，0拉里选号，护照+人脸在线实名，保号每30天只要0.10拉里。适合养一个海外号收验证码。一、申请号码打开cellfie.ge，选eSIM，不要选实体卡，我选504的。联系方式改选邮箱，用"
+    },
     {
       "id": "6c5bcd162951",
       "title": "鄙人不才做了个音乐解析网站",
@@ -26,9 +53,9 @@
       "expiry": "",
       "ts": 1798232058,
       "fetched_at": 1798232977,
-      "summary": "Fuel prices are one of those datasets that everyone assumes is already open — until you try to build with it. One country publishes a weekly",
-      "summary_zh": "燃油价格是每个人都认为已经开放的数据集之一——直到你尝试用它来构建。 One country publishes a weekly",
-      "title_zh": "利用官方开放数据构建免费的欧洲燃油价格 API"
+      "summary": "Fuel prices are one of those datasets that everyone assumes is already open, until you try to build with it. One country publishes a weekly",
+      "title_zh": "利用官方开放数据构建免费的欧洲燃油价格 API",
+      "summary_zh": "燃油价格是每个人都认为已经开放的数据集之一——直到你尝试用它来构建。 One country publishes a weekly"
     },
     {
       "id": "8173a57b8afd",
@@ -83,6 +110,20 @@
       "fetched_at": 1798228499,
       "summary": "免费领格鲁吉亚长期保号eSIM🧵Cellfie标准号码0拉里，开启保号后0.10拉里/月，一年1.2拉里，约3.11元。需要准备：护照、邮箱、Visa/Mastercard；国行手机需eSIM转换卡。我用的iPhone自带Esim功能。注册地址：https://cellfie.g",
       "summary_zh": "免费领格鲁吉亚长期保号eSIM🧵Cellfie标准号码0拉里，开启保号后0.10拉里/月，一年1.2拉里，约3.11元。需要准备：护照、邮箱、Visa/Mastercard；国行手机需eSIM转换卡。我用的iPhone自带Esim功能。注册地址："
+    },
+    {
+      "id": "8ea450e9bf27",
+      "title": "roman10899/gpu-router：Cross-platform multi-account Kaggle 2xT4 + Colab Free T4 + OpenRouter router for OpenCode (up to 8",
+      "url": "https://github.com/roman10899/gpu-router",
+      "source": "GitHub",
+      "category": "GPU算力",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798225985,
+      "fetched_at": 1798235092,
+      "summary": "Cross-platform multi-account Kaggle 2xT4 + Colab Free T4 + OpenRouter router for OpenCode (up to 81 tok/s free)",
+      "title_zh": "roman10899/gpu-router：跨平台多帐户 Kaggle 2xT4 + Colab 免费 T4 + OpenCode 的 OpenRouter 路由器（高达 81 tok/s 免费）",
+      "summary_zh": "跨平台多帐户 Kaggle 2xT4 + Colab 免费 T4 + OpenCode 的 OpenRouter 路由器（高达 81 tok/s 免费）"
     },
     {
       "id": "c3a3fe62f660",
@@ -430,19 +471,6 @@
       "summary_zh": "如果项目中不含隐私信息，非公司代码，可以试试网站链接,含AFF:点此进入"
     },
     {
-      "id": "1431b3be4116",
-      "title": "现在gpt plus日抛号都涨上天了。",
-      "url": "https://www.nodeseek.com/post-1155115-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798172561,
-      "fetched_at": 1798173162,
-      "summary": "恐怖如斯。一天一个价。有群里说白嫖时代要结束了。",
-      "summary_zh": "恐怖如斯。一天一个价。有群里说白嫖时代要结束了。"
-    },
-    {
       "id": "09e696ad6da1",
       "title": "做了一个纯浏览器运行的科普动画视频生成器：3D 航线地球、动态条形图、火柴人与白板，免费 720p 无水印免登录",
       "url": "https://www.v2ex.com/t/1267502",
@@ -712,20 +740,6 @@
       "fetched_at": 1798101619,
       "summary": "之前在 Mac 上截图一直用飞书，后来发现，有时候打开飞书只是为了截个图。 也陆续试过 Snipaste、Shottr、PixPin 等截图工具，各有各的优点。 但我的需求其实很简单： - 像飞书一样，框选后直接编辑，双击复制。 - 支持滚动长截图，截完也能直接标注。 - 轻量、",
       "summary_zh": "之前在 Mac 上截图一直用飞书，后来发现，有时候打开飞书只是为了截个图。 也陆续试过 Snipaste、Shottr、PixPin 等截图工具，各有各的优点。 但我的需求其实很简单： - 像飞书一样，框选后直接编辑，双击复制。 - 支持滚动长截图，截完也能直接标注。 - 轻量、"
-    },
-    {
-      "id": "f4436a13687d",
-      "title": "The Naughty List Sweepstakes: I Gave an OpenClaw Agent My Giveaway Inbox—Then Locked It Down With NVIDIA OpenShell",
-      "url": "https://dev.to/pierre_despereaux/the-naughty-list-sweepstakes-i-gave-an-openclaw-agent-my-giveaway-inbox-then-locked-it-down-with-161h",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798097997,
-      "fetched_at": 1798098059,
-      "summary": "This is a submission for the OpenClaw Challenge: Round 2 . The Naughty List Sweepstakes — Pierre Despereaux's Mailroom (Santa's Last-Chance",
-      "summary_zh": "这是 OpenClaw 挑战赛：第 2 轮的提交内容。淘气名单抽奖活动 — Pierre Despereaux 的邮件室（圣诞老人的最后机会）",
-      "title_zh": "淘气名单抽奖活动：我向 OpenClaw 代理提供了我的赠品收件箱，然后使用 NVIDIA OpenShell 将其锁定"
     },
     {
       "id": "60f7ca4f0164",
@@ -1097,20 +1111,6 @@
       "summary": "Free proxy collector, health-checker and API server. Scrapes 500+ public sources, verifies proxies with real HTTP checks, serves live result",
       "title_zh": "samiahraf/proxy-server：免费代理收集器、健康检查器和 API 服务器。抓取 500 多个公共资源，通过真实的 HTTP 检查来验证代理，提供实时结果",
       "summary_zh": "免费代理收集器、健康检查器和 API 服务器。抓取 500 多个公共资源，通过真实的 HTTP 检查来验证代理，提供实时结果"
-    },
-    {
-      "id": "95c2eb13aedc",
-      "title": "Armindus/SUD-optimizer：Free, open-source, reversible Windows 10/11 optimizer, NVIDIA GPU tuner, network/bufferbloat diag",
-      "url": "https://github.com/Armindus/SUD-optimizer",
-      "source": "GitHub",
-      "category": "GPU算力",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797849446,
-      "fetched_at": 1797934613,
-      "summary": "Free, open-source, reversible Windows 10/11 optimizer, NVIDIA GPU tuner, network/bufferbloat diagnostics, health score & maintenance suite b",
-      "title_zh": "Armindus/SUD-optimizer：免费、开源、可逆的 Windows 10/11 优化器、NVIDIA GPU 调谐器、网络/缓冲区膨胀诊断、运行状况评分和维护套件",
-      "summary_zh": "免费、开源、可逆的 Windows 10/11 优化器、NVIDIA GPU 调谐器、网络/缓冲区膨胀诊断、运行状况评分和维护套件"
     },
     {
       "id": "c4d8a659146a",
