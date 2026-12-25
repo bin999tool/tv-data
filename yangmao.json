@@ -1,8 +1,21 @@
 {
-  "version": 399,
-  "updatedAt": "2026-12-26T03:16:31+08:00",
-  "fingerprint": "62366c64d7e0a8abfa5c40656cf45745c813d5fd26880eccfd714722cb71430c",
+  "version": 400,
+  "updatedAt": "2026-12-26T03:55:50+08:00",
+  "fingerprint": "0728f495ab4dab8231270359846d81b82e2cc75f9885a062277b1db3f63f8767",
   "items": [
+    {
+      "id": "1fa6d10ced47",
+      "title": "【速薅】免费领 格鲁吉亚 长期保号eSIM，每年3块钱。",
+      "url": "https://www.nodeseek.com/post-1157484-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798227319,
+      "fetched_at": 1798228499,
+      "summary": "免费领格鲁吉亚长期保号eSIM🧵Cellfie标准号码0拉里，开启保号后0.10拉里/月，一年1.2拉里，约3.11元。需要准备：护照、邮箱、Visa/Mastercard；国行手机需eSIM转换卡。我用的iPhone自带Esim功能。注册地址：https://cellfie.g",
+      "summary_zh": "免费领格鲁吉亚长期保号eSIM🧵Cellfie标准号码0拉里，开启保号后0.10拉里/月，一年1.2拉里，约3.11元。需要准备：护照、邮箱、Visa/Mastercard；国行手机需eSIM转换卡。我用的iPhone自带Esim功能。注册地址："
+    },
     {
       "id": "c3a3fe62f660",
       "title": "Fixing 429 Rate Limits in OpenCode and Cline With a Free-Tier Failover Gateway",
@@ -439,19 +452,6 @@
       "summary": "\"Free model\" lists go stale in days. I run an automated scan of OpenRouter's public models API every morning and diff it against yesterday.",
       "summary_zh": "“免费模型”列表几天后就会过时。我每天早上都会对 OpenRouter 的公共模型 API 进行自动扫描，并将其与昨天进行比较。",
       "title_zh": "我每天都会扫描 OpenRouter 的免费模型。今天的清单：15 个条目，13 个真实模型，0 个我盲目信任的。"
-    },
-    {
-      "id": "fd407210cc21",
-      "title": "圣诞抽奖 2个TG8年老号 2个TG会员*3个月 30份TG圣诞限定小熊",
-      "url": "https://www.nodeseek.com/post-1154694-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798163431,
-      "fetched_at": 1798163753,
-      "summary": "奖品如下2个TG8年老号——可选+1，+81，+852——可选DC1和DC52个TG会员x3个月——礼物赠送，不需要上号30份TG圣诞限定小熊——每份价值50星星另外，限定5个年费会员代开（清空一下银行卡的余额，只够开这么多了）26U或者175元礼物赠送tg@Kon9809抽奖规",
-      "summary_zh": "奖品如下2个TG8年老号——可选+1，+81，+852——可选DC1和DC52个TG会员x3个月——礼物赠送，不需要上号30份TG圣诞限定小熊——每份价值50星星另外，限定5个年费会员代开（清空一下银行卡的余额，只够开这么多了）26U或者175元礼物赠送tg@Kon9809抽奖规"
     },
     {
       "id": "02537146fc9c",
