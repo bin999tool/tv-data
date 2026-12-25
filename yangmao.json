@@ -1,8 +1,36 @@
 {
-  "version": 400,
-  "updatedAt": "2026-12-26T03:55:50+08:00",
-  "fingerprint": "0728f495ab4dab8231270359846d81b82e2cc75f9885a062277b1db3f63f8767",
+  "version": 401,
+  "updatedAt": "2026-12-26T04:30:18+08:00",
+  "fingerprint": "a1cae4111e0c876aa7993b55006be7972c4f6e48ff38d5f0194fdb01de0d0f48",
   "items": [
+    {
+      "id": "ae93e85c0964",
+      "title": "ToolIndex Passed 100 GitHub Stars: Agent Discovery Without the Full Catalog",
+      "url": "https://dev.to/ker102/toolindex-passed-100-github-stars-agent-discovery-without-the-full-catalog-9il",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798230130,
+      "fetched_at": 1798230567,
+      "summary": "I'm Kristofer Jussmann, and I build ToolIndex , a free directory of tools that AI agents and developers can use: CLIs, skills, MCP servers,",
+      "summary_zh": "我是 Kristofer Jussmann，我构建了 ToolIndex，这是一个 AI 代理和开发人员可以使用的免费工具目录：CLI、技能、MCP 服务器、",
+      "title_zh": "ToolIndex 已突破 100 颗 GitHub 星：无需完整目录的代理发现"
+    },
+    {
+      "id": "637a3c110ccf",
+      "title": "Free Servers from AI",
+      "url": "https://lowendtalk.com/discussion/225550/free-servers-from-ai",
+      "source": "LowEndTalk",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798229952,
+      "fetched_at": 1798230567,
+      "summary": "So in case yall don’t know. AI makes free virtual machines. You can point to a public open source project and tell it to deploy it and then",
+      "summary_zh": "所以以防万一你们不知道。人工智能制造免费的虚拟机。您可以指向一个公共开源项目并告诉它部署它，然后",
+      "title_zh": "AI 提供的免费服务器"
+    },
     {
       "id": "1fa6d10ced47",
       "title": "【速薅】免费领 格鲁吉亚 长期保号eSIM，每年3块钱。",
@@ -739,20 +767,6 @@
       "summary": "By Kay, AI Engineer at PC Place. We make one of the options here, so weigh that as you read. Every limit below is from the provider's own pa",
       "title_zh": "是否有无需信用卡的免费 VPS 供 AI 代理使用？ （2026 年 12 月）",
       "summary_zh": "作者：Kay，PC Place 的人工智能工程师。我们在这里提出了其中一个选项，所以请在阅读时权衡一下。以下每个限制均来自提供商自己的限制"
-    },
-    {
-      "id": "345e825de4e5",
-      "title": "Shipping a $0/mo Streamable HTTP MCP Server to the Official MCP Registry on Cloudflare Workers",
-      "url": "https://dev.to/chaladshop/shipping-a-0mo-streamable-http-mcp-server-to-the-official-mcp-registry-on-cloudflare-workers-7in",
-      "source": "Dev.to",
-      "category": "服务器与容器",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798085159,
-      "fetched_at": 1798087032,
-      "summary": "Watch the 30-second narrated 720p HD demo video → The Problem & Real Comparison Most developers who ship a Model Context Protocol (MCP) serv",
-      "summary_zh": "观看 30 秒的 720p 高清演示视频 → 问题与实际比较 大多数提供模型上下文协议 (MCP) 服务的开发人员",
-      "title_zh": "将 0 美元/月的可流式 HTTP MCP 服务器运送到 Cloudflare Workers 上的官方 MCP 注册表"
     },
     {
       "id": "f75b213b36fe",
