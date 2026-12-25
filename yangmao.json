@@ -1,8 +1,35 @@
 {
-  "version": 384,
-  "updatedAt": "2026-12-25T09:56:51+08:00",
-  "fingerprint": "b43b2a23554abf15a08f48ba77b28c8cc263861bad61f7e0e2fc083c98d3781e",
+  "version": 385,
+  "updatedAt": "2026-12-25T10:45:13+08:00",
+  "fingerprint": "6d34d5c6cfad95ca6f314b5896b6cc78047e3f61548b99f57e09d1f855035180",
   "items": [
+    {
+      "id": "94c3dbf8042f",
+      "title": "又有新的GPT羊毛了",
+      "url": "https://www.nodeseek.com/post-1154853-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798166600,
+      "fetched_at": 1798166620,
+      "summary": "可惜只有第一个月0元，并且只有一个席位",
+      "summary_zh": "可惜只有第一个月0元，并且只有一个席位"
+    },
+    {
+      "id": "55c405c546f2",
+      "title": "I scan OpenRouter's free models every day. Today's list: 15 entries, 13 real models, 0 I'd trust blindly.",
+      "url": "https://dev.to/kongmuse/i-scan-openrouters-free-models-every-day-todays-list-15-entries-13-real-models-0-id-trust-4996",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798164411,
+      "fetched_at": 1798166620,
+      "summary": "\"Free model\" lists go stale in days. I run an automated scan of OpenRouter's public models API every morning and diff it against yesterday.",
+      "summary_zh": "“免费模型”列表几天后就会过时。我每天早上都会对 OpenRouter 的公共模型 API 进行自动扫描，并将其与昨天进行比较。",
+      "title_zh": "我每天都会扫描 OpenRouter 的免费模型。今天的清单：15 个条目，13 个真实模型，0 个我盲目信任的。"
+    },
     {
       "id": "fd407210cc21",
       "title": "圣诞抽奖 2个TG8年老号 2个TG会员*3个月 30份TG圣诞限定小熊",
@@ -511,19 +538,6 @@
       "summary_zh": "新号邀请助力：NY7E67你我各得10亿tokens。现在降智又降token。有点拉了，期待新的免费模型"
     },
     {
-      "id": "31bb23bb2b0c",
-      "title": "bero老板确实大气啊",
-      "url": "https://www.nodeseek.com/post-1151936-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798077657,
-      "fetched_at": 1798077980,
-      "summary": "又是充值送20%，又是自动续费减20%，又是送余额的，搞得我89o的机器只花了54.5o就续了一年我将誓从berooneman老板（骗你的，10周年超售成🐶了都，CPU跑分一路从2000+跌到1400）",
-      "summary_zh": "又是充值送20%，又是自动续费减20%，又是送余额的，搞得我89o的机器只花了54.5o就续了一年我将誓从berooneman老板（骗你的，10周年超售成🐶了都，CPU跑分一路从2000+跌到1400）"
-    },
-    {
       "id": "f75b213b36fe",
       "title": "Show HN: Free remote MCP server for 7,100 company SWOTs and city profiles",
       "url": "https://github.com/robbyyy21/platformexecutive-mcp",
@@ -645,20 +659,6 @@
       "summary": "With AI bots and scrapers becoming more common than ever, I thought I'd share a service I've been running for about a year now. It provides",
       "title_zh": "Show HN：免费 API 服务，让您识别 AI 和爬虫",
       "summary_zh": "随着人工智能机器人和抓取工具变得比以往任何时候都更加普遍，我想我应该分享一项我已经运行了大约一年的服务。它提供"
-    },
-    {
-      "id": "402795a0b2e1",
-      "title": "I checked 781 robots.txt files to see who blocks AI bots",
-      "url": "https://dev.to/anurag_jinv_9da67de9a9aea/i-checked-781-robotstxt-files-to-see-who-blocks-ai-bots-49d3",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798038615,
-      "fetched_at": 1798039023,
-      "summary": "Hi everyone! I'm the founder of Botiq , a set of free browser tools for developers and site owners. I recently checked 781 robots.txt files",
-      "summary_zh": "大家好！我是 Botiq 的创始人，Botiq 是一套为开发人员和网站所有者提供的免费浏览器工具。我最近检查了 781 个 robots.txt 文件",
-      "title_zh": "我检查了 781 个 robots.txt 文件，看看谁阻止了 AI 机器人"
     },
     {
       "id": "809ff9c327ec",
