@@ -1,8 +1,33 @@
 {
-  "version": 393,
-  "updatedAt": "2026-12-25T21:19:26+08:00",
-  "fingerprint": "20f13c6a33b8105741cdb7c9daafeccdb079e866b8f9df90af0001dc03606d30",
+  "version": 394,
+  "updatedAt": "2026-12-25T22:10:28+08:00",
+  "fingerprint": "6b8c98e2617898bda570599c3607a27127ef2ced624359653c0193c3b72e13b5",
   "items": [
+    {
+      "id": "e5f5dc525323",
+      "title": "80出个Tamago HKT老款免费鸡",
+      "url": "https://www.nodeseek.com/post-1156861-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798207434,
+      "fetched_at": 1798207759,
+      "summary": ""
+    },
+    {
+      "id": "b20a7e7a6ca4",
+      "title": "让 AI 写了一套 macOS 原生全家桶，先分享剪贴板管理器 ClipStack：零依赖、纯本地、开源免费（帖子也是 AI 写的）",
+      "url": "https://www.v2ex.com/t/1267695",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798205046,
+      "fetched_at": 1798207759,
+      "summary": "大家好，我是 alin，全栈开发，在印刷行业做信息化系统。最近让 AI 写了一套 macOS 原生全家桶，代码主要是 AI 写的，我负责提需求、定方案、测试把关；这篇帖子也是 AI 起草的，我看过没毛病就发了。 全家桶共四个，统一 Swift 原生、零第三方依赖、纯本地、一个 H",
+      "summary_zh": "大家好，我是 alin，全栈开发，在印刷行业做信息化系统。最近让 AI 写了一套 macOS 原生全家桶，代码主要是 AI 写的，我负责提需求、定方案、测试把关；这篇帖子也是 AI 起草的，我看过没毛病就发了。 全家桶共四个，统一 Swift 原生、零第三方依赖、纯本地、一个 H"
+    },
     {
       "id": "a0a29c3adaa9",
       "title": "naranja 圣诞节限时抢购帖",
@@ -413,19 +438,6 @@
       "summary_zh": "（图片内容，点原帖查看）"
     },
     {
-      "id": "6ce9f540702a",
-      "title": "GPT也给圣诞礼物吗",
-      "url": "https://www.nodeseek.com/post-1154320-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798134653,
-      "fetched_at": 1798135015,
-      "summary": "发了个邮件和我说，重新探索ChatGPTBusiness，免费获得1个Standard席位真的假的，是不是又要卡验证",
-      "summary_zh": "发了个邮件和我说，重新探索ChatGPTBusiness，免费获得1个Standard席位真的假的，是不是又要卡验证"
-    },
-    {
       "id": "3864f985184f",
       "title": "[iOS 独立开发] 受够了手机装 4 个 App 折腾 4 套 Docker，做了个连 SMB/WebDAV 直接四合一的 NAS 媒体中心「藏阁 · Kura」（送 30 枚首月体验码）",
       "url": "https://www.v2ex.com/t/1267416",
@@ -478,6 +490,20 @@
       "summary": "The most atomic way to train and inference a GPT in pure, dependency-free Blood",
       "title_zh": "vixhal-baraiya/microgpt-blood：在纯净、无依赖的血液中训练和推理 GPT 的最原子方法",
       "summary_zh": "在纯净、无依赖的血液中训练和推理 GPT 的最原子方法"
+    },
+    {
+      "id": "1f5ff221b878",
+      "title": "SpicyLores/spicy-ai-apps：Spicy AI chat and story apps compared: 10 apps, what free gets you, and 10 chat openers. Play f",
+      "url": "https://github.com/SpicyLores/spicy-ai-apps",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798117687,
+      "fetched_at": 1798207759,
+      "summary": "Spicy AI chat and story apps compared: 10 apps, what free gets you, and 10 chat openers. Play free, no card: https://spicylores.ai/?utm_sour",
+      "title_zh": "SpicyLores/spicy-ai-apps：Spicy AI 聊天和故事应用程序比较：10 个免费应用程序，以及 10 个聊天开场白。免费玩，无卡：https://spicylores.ai/?utm_sour",
+      "summary_zh": "Spicy AI 聊天和故事应用程序比较：10 个免费应用程序，以及 10 个聊天开场白。免费玩，无卡：https://spicylores.ai/?utm_sour"
     },
     {
       "id": "3e02b53fb0f4",
@@ -601,19 +627,6 @@
       "fetched_at": 1798098059,
       "summary": "",
       "title_zh": "Show HN：MooseTools – 免费页面 SEO 和技术健康检查器（无需注册）"
-    },
-    {
-      "id": "4465d140f1fe",
-      "title": "做了个系统架构塔防游戏：扛住流量洪峰，守住你的 P99（免费开源）",
-      "url": "https://www.v2ex.com/t/1267275",
-      "source": "V2EX",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798094096,
-      "fetched_at": 1798098059,
-      "summary": "学系统架构，大多数时候是在啃文档：缓存、限流、熔断、多活，每个词都认识，但没亲眼见过它们失效，就很难真正记住。 所以我做了这个塔防游戏，想用玩的方式学架构，而不是死啃文档。 - 在线玩（免费，不用注册）：https://p99.ddhigh.com - 源码（MIT）：https",
-      "summary_zh": "学系统架构，大多数时候是在啃文档：缓存、限流、熔断、多活，每个词都认识，但没亲眼见过它们失效，就很难真正记住。 所以我做了这个塔防游戏，想用玩的方式学架构，而不是死啃文档。 - 在线玩（免费，不用注册）： - 源码（MIT）：https"
     },
     {
       "id": "d56aa826c94d",
@@ -1096,20 +1109,6 @@
       "summary": "Free & unlimited Universal Video, Audio (MP3), Photo & Profile Picture Downloader REST API (1,400+ websites, no API key required) — includes",
       "title_zh": "devyasinx/free-video-downloader-api：免费且无限制的通用视频、音频 (MP3)、照片和个人资料图片下载器 REST API（1,400 多个网站，无需 API 密钥） — 包括",
       "summary_zh": "免费且无限制的通用视频、音频 (MP3)、照片和个人资料图片下载器 REST API（1,400 多个网站，无需 API 密钥） — 包括"
-    },
-    {
-      "id": "2483560a9825",
-      "title": "Motionsites-AI/walk-in-skill：Walk-In Skill: make your AI agent build websites people walk into. A free skill for Claude ",
-      "url": "https://github.com/Motionsites-AI/walk-in-skill",
-      "source": "GitHub",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797828002,
-      "fetched_at": 1797978712,
-      "summary": "Walk-In Skill: make your AI agent build websites people walk into. A free skill for Claude Code, Codex and Cursor, plus six open-source walk",
-      "title_zh": "Motionsites-AI/walk-in-skill：步入式技能：让你的人工智能代理构建人们走进的网站。 Claude Code、Codex 和 Cursor 的免费技能，外加 6 个开源步行",
-      "summary_zh": "步入式技能：让你的人工智能代理构建人们走进的网站。 Claude Code、Codex 和 Cursor 的免费技能，外加 6 个开源步行"
     },
     {
       "id": "cd0183f2aa57",
