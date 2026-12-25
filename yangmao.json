@@ -1,8 +1,48 @@
 {
-  "version": 401,
-  "updatedAt": "2026-12-26T04:30:18+08:00",
-  "fingerprint": "a1cae4111e0c876aa7993b55006be7972c4f6e48ff38d5f0194fdb01de0d0f48",
+  "version": 402,
+  "updatedAt": "2026-12-26T05:10:18+08:00",
+  "fingerprint": "47b495c065ad7fc6dbbae0ad8ada2e8b2ae3b60283159e0020f2b6bdf2a73622",
   "items": [
+    {
+      "id": "6c5bcd162951",
+      "title": "鄙人不才做了个音乐解析网站",
+      "url": "https://www.nodeseek.com/post-1157527-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798232517,
+      "fetched_at": 1798232977,
+      "summary": "网站整体上参照AppleMusic制作全部免费使用，可以在线听歌，下载等等支持平台:wyy，qq，kg，b站，qs架构node.js地址:music.jtwl.top欢迎大家解析使用，请不要反爬，浪费资源，有账号的可以贡献账号，谢谢大家",
+      "summary_zh": "网站整体上参照AppleMusic制作全部免费使用，可以在线听歌，下载等等支持平台:wyy，qq，kg，b站，qs架构node.js地址:music.jtwl.top欢迎大家解析使用，请不要反爬，浪费资源，有账号的可以贡献账号，谢谢大家"
+    },
+    {
+      "id": "d56bbdc1c62d",
+      "title": "Building a Free European Fuel Price API from Official Open Data",
+      "url": "https://dev.to/eurolitre-eu/building-a-free-european-fuel-price-api-from-official-open-data-165k",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798232058,
+      "fetched_at": 1798232977,
+      "summary": "Fuel prices are one of those datasets that everyone assumes is already open — until you try to build with it. One country publishes a weekly",
+      "summary_zh": "燃油价格是每个人都认为已经开放的数据集之一——直到你尝试用它来构建。 One country publishes a weekly",
+      "title_zh": "利用官方开放数据构建免费的欧洲燃油价格 API"
+    },
+    {
+      "id": "8173a57b8afd",
+      "title": "累了 放弃了 gpt team免费一席位",
+      "url": "https://www.nodeseek.com/post-1157519-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798230964,
+      "fetched_at": 1798232977,
+      "summary": "累了试了一堆卡过不去",
+      "summary_zh": "累了试了一堆卡过不去"
+    },
     {
       "id": "ae93e85c0964",
       "title": "ToolIndex Passed 100 GitHub Stars: Agent Discovery Without the Full Catalog",
@@ -14,8 +54,8 @@
       "ts": 1798230130,
       "fetched_at": 1798230567,
       "summary": "I'm Kristofer Jussmann, and I build ToolIndex , a free directory of tools that AI agents and developers can use: CLIs, skills, MCP servers,",
-      "summary_zh": "我是 Kristofer Jussmann，我构建了 ToolIndex，这是一个 AI 代理和开发人员可以使用的免费工具目录：CLI、技能、MCP 服务器、",
-      "title_zh": "ToolIndex 已突破 100 颗 GitHub 星：无需完整目录的代理发现"
+      "title_zh": "ToolIndex 已突破 100 颗 GitHub 星：无需完整目录的代理发现",
+      "summary_zh": "我是 Kristofer Jussmann，我构建了 ToolIndex，这是一个 AI 代理和开发人员可以使用的免费工具目录：CLI、技能、MCP 服务器、"
     },
     {
       "id": "637a3c110ccf",
@@ -28,8 +68,8 @@
       "ts": 1798229952,
       "fetched_at": 1798230567,
       "summary": "So in case yall don’t know. AI makes free virtual machines. You can point to a public open source project and tell it to deploy it and then",
-      "summary_zh": "所以以防万一你们不知道。人工智能制造免费的虚拟机。您可以指向一个公共开源项目并告诉它部署它，然后",
-      "title_zh": "AI 提供的免费服务器"
+      "title_zh": "AI 提供的免费服务器",
+      "summary_zh": "所以以防万一你们不知道。人工智能制造免费的虚拟机。您可以指向一个公共开源项目并告诉它部署它，然后"
     },
     {
       "id": "1fa6d10ced47",
@@ -403,19 +443,6 @@
       "summary_zh": "恐怖如斯。一天一个价。有群里说白嫖时代要结束了。"
     },
     {
-      "id": "86941f761aeb",
-      "title": "【留档测评】aethercloud-Manassas-Prime-2.2刀（双栈伪家宽+赠送v6出口）",
-      "url": "https://www.nodeseek.com/post-1155003-1",
-      "source": "NodeSeek",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798169450,
-      "fetched_at": 1798169633,
-      "summary": "💻基本信息++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[1m硬件质量体检报告：[36m23.147.*.*[0m[4mhttps://github.com/xykt",
-      "summary_zh": "💻基本信息++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[1m硬件质量体检报告：[36m23.147.*.*[0m[4m"
-    },
-    {
       "id": "09e696ad6da1",
       "title": "做了一个纯浏览器运行的科普动画视频生成器：3D 航线地球、动态条形图、火柴人与白板，免费 720p 无水印免登录",
       "url": "https://www.v2ex.com/t/1267502",
@@ -453,19 +480,6 @@
       "fetched_at": 1798169633,
       "summary": "提前祝大家周末愉快 👋 以前用过好几款记账软件，记来记去总觉得不太对劲——它们大多只管记你「已经花了多少钱」，月底拉出一张总账，花都花了再看其实也没啥用，反而挺添堵的。再加上开屏广告、强制注册和各种理财推销，用一阵就弃了。 后来干脆换了个思路，自己做了「余度（SpareDay）」",
       "summary_zh": "提前祝大家周末愉快 👋 以前用过好几款记账软件，记来记去总觉得不太对劲——它们大多只管记你「已经花了多少钱」，月底拉出一张总账，花都花了再看其实也没啥用，反而挺添堵的。再加上开屏广告、强制注册和各种理财推销，用一阵就弃了。 后来干脆换了个思路，自己做了「余度（SpareDay）」"
-    },
-    {
-      "id": "94c3dbf8042f",
-      "title": "又有新的GPT羊毛了",
-      "url": "https://www.nodeseek.com/post-1154853-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798166600,
-      "fetched_at": 1798166620,
-      "summary": "可惜只有第一个月0元，并且只有一个席位",
-      "summary_zh": "可惜只有第一个月0元，并且只有一个席位"
     },
     {
       "id": "55c405c546f2",
@@ -753,20 +767,6 @@
       "fetched_at": 1798098059,
       "summary": "",
       "title_zh": "Show HN：MooseTools – 免费页面 SEO 和技术健康检查器（无需注册）"
-    },
-    {
-      "id": "d56aa826c94d",
-      "title": "Is there a free VPS for an AI agent, with no credit card? (December 2026)",
-      "url": "https://dev.to/pcplace/is-there-a-free-vps-for-an-ai-agent-with-no-credit-card-december-2026-p4c",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798093825,
-      "fetched_at": 1798098059,
-      "summary": "By Kay, AI Engineer at PC Place. We make one of the options here, so weigh that as you read. Every limit below is from the provider's own pa",
-      "title_zh": "是否有无需信用卡的免费 VPS 供 AI 代理使用？ （2026 年 12 月）",
-      "summary_zh": "作者：Kay，PC Place 的人工智能工程师。我们在这里提出了其中一个选项，所以请在阅读时权衡一下。以下每个限制均来自提供商自己的限制"
     },
     {
       "id": "f75b213b36fe",
