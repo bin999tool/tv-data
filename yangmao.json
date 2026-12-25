@@ -1,7 +1,7 @@
 {
-  "version": 387,
-  "updatedAt": "2026-12-25T12:33:40+08:00",
-  "fingerprint": "d12d8eed9b4773fcd9287404223dc6d24d6db1be4fba6c19b9d95123453d7f97",
+  "version": 388,
+  "updatedAt": "2026-12-25T15:44:21+08:00",
+  "fingerprint": "281fff0bf17e2135ba284593887f05a782d82860f2aad90e79300a5f721e4153",
   "items": [
     {
       "id": "dc92ccc6584f",
@@ -890,6 +890,20 @@
       "summary_zh": "主机表单就足够了 签署人：R.I.Pienaar"
     },
     {
+      "id": "da7c936a3840",
+      "title": "inclusionAI/Uni-merge：Uni-merge: Open-source training-free model merging toolkit for LLMs & MLLMs, combining mainstream ",
+      "url": "https://github.com/inclusionAI/Uni-merge",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1797909694,
+      "fetched_at": 1798184623,
+      "summary": "Uni-merge: Open-source training-free model merging toolkit for LLMs & MLLMs, combining mainstream baselines with our continuously updated in",
+      "title_zh": "inclusionAI/Uni-merge：Uni-merge：适用于 LLM 和 MLLM 的开源免训练模型合并工具包，将主流基线与我们不断更新的",
+      "summary_zh": "Uni-merge：适用于 LLM 和 MLLM 的开源免训练模型合并工具包，将主流基线与我们不断更新的"
+    },
+    {
       "id": "17e59ebff4de",
       "title": "rmcf1/costco-adjust：A free, local-first, self-hosted Costco 30-day price adjustment tracker.",
       "url": "https://github.com/rmcf1/costco-adjust",
@@ -1192,34 +1206,6 @@
       "summary": "Hello everyone, I am from Vietnam and I am currently working on a personal Vietnamese localization project for an older mobile MMORPG called",
       "title_zh": "为个人游戏本地化项目寻找免费赞助的 Linux VPS",
       "summary_zh": "大家好，我来自越南，目前正在为一款名为 MMORPG 的旧手机进行个人越南本地化项目"
-    },
-    {
-      "id": "753143f3ff60",
-      "title": "OneStats",
-      "url": "https://www.producthunt.com/products/onestats",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797578684,
-      "fetched_at": 1797502945,
-      "summary": "37 million official statistics on a 3D globe, free API",
-      "title_zh": "OneStats：3700 万个 3D 地球官方统计数据，免费 API",
-      "summary_zh": "3700 万个 3D 地球官方统计数据，免费 API"
-    },
-    {
-      "id": "1b591c652e17",
-      "title": "k48561276-a11y/Perk-Radar：Perk Radar — An open-source AI benefits tracker for free AI models, API credits, student offer",
-      "url": "https://github.com/k48561276-a11y/Perk-Radar",
-      "source": "GitHub",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797577592,
-      "fetched_at": 1797660601,
-      "summary": "Perk Radar — An open-source AI benefits tracker for free AI models, API credits, student offers, subscription discounts and expiration alert",
-      "title_zh": "k48561276-a11y/Perk-Radar：Perk Radar — 开源 AI 福利跟踪器，提供免费 AI 模型、API 积分、学生优惠、订阅折扣和过期警报",
-      "summary_zh": "Perk Radar — 开源 AI 福利跟踪器，提供免费 AI 模型、API 积分、学生优惠、订阅折扣和过期警报"
     }
   ],
   "held": []
