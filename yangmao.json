@@ -1,8 +1,21 @@
 {
-  "version": 427,
-  "updatedAt": "2026-12-27T01:49:42+08:00",
-  "fingerprint": "0540c4bf92bc173183995ef59befe7a173d4b7e8b1a6172c6c91a6fe3cc5c62d",
+  "version": 428,
+  "updatedAt": "2026-12-27T02:18:01+08:00",
+  "fingerprint": "ca6a72f34a46531a5485fd0e934b43fce0e17b75c1b1e120aed9991cb1ba0e0d",
   "items": [
+    {
+      "id": "d462191706c3",
+      "title": "Pantheon of Mind $0 continual-learning sleep/memory for local LLMs",
+      "url": "https://github.com/luco-ship-it/pantheon-of-mind",
+      "source": "Hacker News",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798308811,
+      "fetched_at": 1798309012,
+      "summary": "",
+      "title_zh": "心灵万神殿 为当地法学硕士提供 0 美元持续学习睡眠/记忆"
+    },
     {
       "id": "3af2035b1e4d",
       "title": "想当 Oneman 了，抽10台NAT小机玩玩",
@@ -216,6 +229,20 @@
       "summary": "Hi all, I've been building hostQ, a free hosting panel for small servers. It's meant for a VPS with 1 vCPU and 1 GB RAM. It's still beta, an",
       "title_zh": "hostQ：适用于 1 GB VPS 的免费开源托管面板（AGPL，测试版），寻求反馈",
       "summary_zh": "大家好，我一直在构建 hostQ，一个用于小型服务器的免费托管面板。它适用于具有 1 个 vCPU 和 1 GB RAM 的 VPS。它仍然是测试版，"
+    },
+    {
+      "id": "16b530d4e4cc",
+      "title": "hostQ – free, open-source hosting panel for small servers (beta)",
+      "url": "https://lowendtalk.com/discussion/225571/hostq-free-open-source-hosting-panel-for-small-servers-beta",
+      "source": "LowEndTalk",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798282977,
+      "fetched_at": 1798309012,
+      "summary": "Hi all, I'm building hostQ, a free hosting panel (AGPL-3.0) for small VPSs. It is one Go program behind Nginx and runs on a server with 1 GB",
+      "summary_zh": "大家好，我正在构建 hostQ，一个用于小型 VPS 的免费托管面板 (AGPL-3.0)。它是 Nginx 后面的一个 Go 程序，运行在 1 GB 的服务器上",
+      "title_zh": "hostQ – 适用于小型服务器的免费开源托管面板（测试版）"
     },
     {
       "id": "6f9e15d974bb",
@@ -1209,19 +1236,6 @@
       "summary": "Stop free trial abuse without asking users for a card",
       "title_zh": "Heedeo：停止免费试用而不向用户索要卡的滥用",
       "summary_zh": "停止免费试用而不向用户索要卡的滥用"
-    },
-    {
-      "id": "6bcc954d2da5",
-      "title": "Receipt Lint – a free offline checker for LLM speed claims",
-      "url": "https://langfury.gumroad.com/l/ugoxgv",
-      "source": "Hacker News",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797801875,
-      "fetched_at": 1797802129,
-      "summary": "",
-      "title_zh": "Receipt Lint – LLM 速度声明的免费离线检查器"
     },
     {
       "id": "405deeae23ca",
