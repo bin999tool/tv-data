@@ -1,8 +1,22 @@
 {
-  "version": 430,
-  "updatedAt": "2026-12-27T04:53:40+08:00",
-  "fingerprint": "3a828b48ad5599c493b08bceea6406edac6afa647451ce170cfed850e8528a10",
+  "version": 431,
+  "updatedAt": "2026-12-27T06:00:21+08:00",
+  "fingerprint": "d4f02be38e531e84c7237fafa63e5444b5a39ad3cb8719a25cbb898d6a149282",
   "items": [
+    {
+      "id": "0f61145a0329",
+      "title": "Building a Clean App Review Dataset for Sentiment Analysis and LLM Pipelines",
+      "url": "https://dev.to/nom_code/building-a-clean-app-review-dataset-for-sentiment-analysis-and-llm-pipelines-50ac",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798322333,
+      "fetched_at": 1798322371,
+      "summary": "Public app reviews are a free text dataset with labels: a star rating, a date, an app version and a country, written by real users. The hard",
+      "summary_zh": "公共应用程序评论是一个带有标签的自由文本数据集：星级、日期、应用程序版本和国家/地区，由真实用户撰写。硬的",
+      "title_zh": "为情感分析和 LLM 管道构建干净的应用程序评论数据集"
+    },
     {
       "id": "2efed9b8aba8",
       "title": "无备案站点国内加速：CloudFront 免费层 + 华为云 DNS 优选 IP + 超量自动切 Cloudflare",
@@ -715,20 +729,6 @@
       "summary": "Originally published on the Eden AI blog . Key takeaways Data Anonymization is the process of protecting private or sensitive information by",
       "title_zh": "热门免费图像嵌入工具、API 和开源模型",
       "summary_zh": "最初发布于 Eden AI 博客。关键要点 数据匿名化是通过以下方式保护私人或敏感信息的过程："
-    },
-    {
-      "id": "0eb0464d10db",
-      "title": "n8n Werk: Free Desktop Workspace for Agent Threads and Recurring Bots, but Windows Is Experimental",
-      "url": "https://dev.to/paullovelace/n8n-werk-free-desktop-workspace-for-agent-threads-and-recurring-bots-but-windows-is-experimental-1p2g",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798220487,
-      "fetched_at": 1798220638,
-      "summary": "Disclosure: this article contains an affiliate link to Apify, explained where it appears below. If you buy through it we may earn a commissi",
-      "title_zh": "n8n Werk：用于代理线程和重复机器人的免费桌面工作区，但 Windows 处于实验阶段",
-      "summary_zh": "披露：本文包含 Apify 的附属链接，解释如下。如果您通过它购买，我们可能会赚取佣金"
     },
     {
       "id": "ab1278da2145",
