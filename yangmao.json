@@ -1,8 +1,34 @@
 {
-  "version": 418,
-  "updatedAt": "2026-12-26T20:13:59+08:00",
-  "fingerprint": "03f6a2d93ec3ad6845a4fdf779707bdf5b82526a20890075af8f68cfebecc059",
+  "version": 419,
+  "updatedAt": "2026-12-26T21:11:22+08:00",
+  "fingerprint": "8760a0821112e625428391377fa560d1a64ae970854d016006a9f8b8597467dc",
   "items": [
+    {
+      "id": "69fce898b547",
+      "title": "【快讯】PPFlight LIFT S3 未过白补偿",
+      "url": "https://www.nodeseek.com/post-1159168-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798290246,
+      "fetched_at": 1798290615,
+      "summary": "永远可以相信PPFlight【关于新节点LIFT三网精品产品的补偿公告】尊敬的PPFlight用户：经团队研究后，本次销售的基于新机器的LIFT系列在三网完成过白后，会享受以下补偿1、赠送1年有效期重置卡X2。2、按照过白时间进行1:1补偿。3、重置当前流量。目前我们已暂停未过白",
+      "summary_zh": "永远可以相信PPFlight【关于新节点LIFT三网精品产品的补偿公告】尊敬的PPFlight用户：经团队研究后，本次销售的基于新机器的LIFT系列在三网完成过白后，会享受以下补偿1、赠送1年有效期重置卡X2。2、按照过白时间进行1:1补偿。3、重置当前流量。目前我们已暂停未过白"
+    },
+    {
+      "id": "0d5eddc7728d",
+      "title": "Show HN: Free browser-local AI clipping tool (9:16 Shorts, zero watermark)",
+      "url": "https://aiclippingtool.org",
+      "source": "Hacker News",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798289047,
+      "fetched_at": 1798290615,
+      "summary": "",
+      "title_zh": "Show HN：免费的浏览器本地AI剪辑工具（9:16 Shorts，零水印）"
+    },
     {
       "id": "e66f1531ad7a",
       "title": "hostQ: free, open source hosting panel for 1 GB VPSes (AGPL, beta), looking for feedback",
@@ -14,8 +40,8 @@
       "ts": 1798286596,
       "fetched_at": 1798287190,
       "summary": "Hi all, I've been building hostQ, a free hosting panel for small servers. It's meant for a VPS with 1 vCPU and 1 GB RAM. It's still beta, an",
-      "summary_zh": "大家好，我一直在构建 hostQ，一个用于小型服务器的免费托管面板。它适用于具有 1 个 vCPU 和 1 GB RAM 的 VPS。它仍然是测试版，",
-      "title_zh": "hostQ：适用于 1 GB VPS 的免费开源托管面板（AGPL，测试版），寻求反馈"
+      "title_zh": "hostQ：适用于 1 GB VPS 的免费开源托管面板（AGPL，测试版），寻求反馈",
+      "summary_zh": "大家好，我一直在构建 hostQ，一个用于小型服务器的免费托管面板。它适用于具有 1 个 vCPU 和 1 GB RAM 的 VPS。它仍然是测试版，"
     },
     {
       "id": "cbd89707f856",
@@ -456,19 +482,6 @@
       "summary": "So in case yall don’t know. AI makes free virtual machines. You can point to a public open source project and tell it to deploy it and then",
       "title_zh": "AI 提供的免费服务器",
       "summary_zh": "所以以防万一你们不知道。人工智能制造免费的虚拟机。您可以指向一个公共开源项目并告诉它部署它，然后"
-    },
-    {
-      "id": "1fa6d10ced47",
-      "title": "【速薅】免费领 格鲁吉亚 长期保号eSIM，每年3块钱。",
-      "url": "https://www.nodeseek.com/post-1157484-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798227319,
-      "fetched_at": 1798228499,
-      "summary": "免费领格鲁吉亚长期保号eSIM🧵Cellfie标准号码0拉里，开启保号后0.10拉里/月，一年1.2拉里，约3.11元。需要准备：护照、邮箱、Visa/Mastercard；国行手机需eSIM转换卡。我用的iPhone自带Esim功能。注册地址：https://cellfie.g",
-      "summary_zh": "免费领格鲁吉亚长期保号eSIM🧵Cellfie标准号码0拉里，开启保号后0.10拉里/月，一年1.2拉里，约3.11元。需要准备：护照、邮箱、Visa/Mastercard；国行手机需eSIM转换卡。我用的iPhone自带Esim功能。注册地址："
     },
     {
       "id": "8ea450e9bf27",
@@ -1223,19 +1236,6 @@
       "summary": "Hi LET! LiveTerminal.ai – A different kind of VPS Why pay for a big VPS 24/7 when you only need that extra power occasionally? With LiveTerm",
       "title_zh": "LiveTerminal.ai - 12 个月免费试用 2vCPU + 4GB |新年优惠",
       "summary_zh": "嗨，让！ LiveTerminal.ai – 一种不同类型的 VPS 当您只是偶尔需要额外的电源时，为什么要花钱购买大型 VPS 24/7 呢？使用 LiveTerm"
-    },
-    {
-      "id": "0b6d07336d16",
-      "title": "Show HN: A free tool that explains medical bills in plain English",
-      "url": "https://patient-companion-nu.vercel.app/",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797720026,
-      "fetched_at": 1797722597,
-      "summary": "",
-      "title_zh": "Show HN：一个免费工具，用简单的英语解释医疗费用"
     }
   ],
   "held": []
