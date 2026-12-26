@@ -1,7 +1,7 @@
 {
-  "version": 423,
-  "updatedAt": "2026-12-26T23:34:33+08:00",
-  "fingerprint": "09ae14cbf189e9eacde9ade74f171e9dec64c8663b7f31b285c02b5b86d3e4bf",
+  "version": 424,
+  "updatedAt": "2026-12-27T00:10:46+08:00",
+  "fingerprint": "2c707ac5dc77c44ae02e3bb6adb4374a786fc7089b1b5bab8bbd3d467200c6f3",
   "items": [
     {
       "id": "93e2d9616f98",
@@ -27,8 +27,8 @@
       "ts": 1798298460,
       "fetched_at": 1798299219,
       "summary": "Originally published on furkangozukara.com . Filter 88+ local AI apps, installers & GPU VRAM guides in the SECourses Local AI GPU & App Find",
-      "summary_zh": "最初发布于furkangozukara.com。在 SEC 课程中筛选超过 88 个本地 AI 应用程序、安装程序和 GPU VRAM 指南 本地 AI GPU 和应用程序查找",
-      "title_zh": "Kaggle 上 ComfyUI 的免费 G​​PU（2026）：规则、设置、速度"
+      "title_zh": "Kaggle 上 ComfyUI 的免费 G​​PU（2026）：规则、设置、速度",
+      "summary_zh": "最初发布于furkangozukara.com。在 SEC 课程中筛选超过 88 个本地 AI 应用程序、安装程序和 GPU VRAM 指南 本地 AI GPU 和应用程序查找"
     },
     {
       "id": "1a1ea321d029",
@@ -41,8 +41,8 @@
       "ts": 1798298334,
       "fetched_at": 1798299219,
       "summary": "Heads-up for anyone planning to try Sybil while it is free until January 1: New accounts appear to have a 3-day cooldown. If you register no",
-      "summary_zh": "计划在 1 月 1 日之前免费试用 Sybil 的任何人请注意：新帐户似乎有 3 天的冷却时间。 If you register no",
-      "title_zh": "Sybil 免费至 1 月 1 日 — 新帐户面临 3 天的 API 冷却期"
+      "title_zh": "Sybil 免费至 1 月 1 日 — 新帐户面临 3 天的 API 冷却期",
+      "summary_zh": "计划在 1 月 1 日之前免费试用 Sybil 的任何人请注意：新帐户似乎有 3 天的冷却时间。 If you register no"
     },
     {
       "id": "eed7a6d6289d",
@@ -150,19 +150,6 @@
       "summary": "Hi all, I've been building hostQ, a free hosting panel for small servers. It's meant for a VPS with 1 vCPU and 1 GB RAM. It's still beta, an",
       "title_zh": "hostQ：适用于 1 GB VPS 的免费开源托管面板（AGPL，测试版），寻求反馈",
       "summary_zh": "大家好，我一直在构建 hostQ，一个用于小型服务器的免费托管面板。它适用于具有 1 个 vCPU 和 1 GB RAM 的 VPS。它仍然是测试版，"
-    },
-    {
-      "id": "cbd89707f856",
-      "title": "羊毛情报站更新：70条，Epic《死亡循环》今晚24点前免费领（12月26日）",
-      "url": "https://www.nodeseek.com/post-1158952-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "2026-12-26",
-      "ts": 1798284813,
-      "fetched_at": 1798285103,
-      "summary": "刚新上2条：TinkMail免费邮箱10GB支持IMAP、Pabbel免费10GB邮箱+网盘。Epic今天《死亡循环》今晚24:00前领了永久保留。共70条https://nakayama.us.ci欢迎分享羊毛、提建议，想多加AI中转站羊毛的也说说。",
-      "summary_zh": "刚新上2条：TinkMail免费邮箱10GB支持IMAP、Pabbel免费10GB邮箱+网盘。Epic今天《死亡循环》今晚24:00前领了永久保留。共70条"
     },
     {
       "id": "6f9e15d974bb",
