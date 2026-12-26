@@ -1,8 +1,35 @@
 {
-  "version": 415,
-  "updatedAt": "2026-12-26T17:55:50+08:00",
-  "fingerprint": "7310a2df688b881db25543d3ef097b05d83947b39be8c0b95c22c594fe5923aa",
+  "version": 416,
+  "updatedAt": "2026-12-26T19:05:25+08:00",
+  "fingerprint": "3579d28e653a37838e37880388d8cde4f97c64340d3370a69c372308e32c9cba",
   "items": [
+    {
+      "id": "6f9e15d974bb",
+      "title": "I let my AI agent claim a free server, build a hotspot monitor, and run my blog",
+      "url": "https://dev.to/moonlitdream/i-let-my-ai-agent-claim-a-free-server-build-a-hotspot-monitor-and-run-my-blog-1oee",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798282562,
+      "fetched_at": 1798282824,
+      "summary": "For the last two days, I have been letting an AI agent — Muse — do real work for me in a real browser, not just answer questions in a chat w",
+      "summary_zh": "在过去的两天里，我一直在让人工智能代理——Muse——在真实的浏览器中为我做真正的工作，而不仅仅是在聊天中回答问题。",
+      "title_zh": "我让我的人工智能代理申请一个免费服务器，构建一个热点监视器，并运行我的博客"
+    },
+    {
+      "id": "6b06a0870741",
+      "title": "用 AI 撸了一个免费听歌的音乐网站，支持无损音质",
+      "url": "https://www.v2ex.com/t/1267821",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798281976,
+      "fetched_at": 1798282824,
+      "summary": "用 AI 撸了一个免费听歌的音乐网站，支持无损音质。 访问链接：[云音乐 https://kian-ruan.github.io/cloud-music/ ](https://kian-ruan.github.io/cloud-music/) github：[cloud-musi",
+      "summary_zh": "用 AI 撸了一个免费听歌的音乐网站，支持无损音质。 访问链接：[云音乐 ]( github：[cloud-musi"
+    },
     {
       "id": "fa2ccf04f1cd",
       "title": "之前的免一席位的48team怎么改成0刀team（1席位）呢？",
@@ -661,19 +688,6 @@
       "title_zh": "别让你的法学硕士猜测袋子的数量：一个免费的 MCP 服务器，用于 DIY 材料数学"
     },
     {
-      "id": "cbf4a3726dd3",
-      "title": "做了个 AI 涂色绘本生成站，能一次出 10~25 页角色一致的线稿并导出 A4 PDF",
-      "url": "https://www.v2ex.com/t/1267629",
-      "source": "V2EX",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798187464,
-      "fetched_at": 1798187849,
-      "summary": "做了个免费的涂色画站 https://coloringla.com/zh-CN ，主要是放线稿给小朋友在线涂或者直接打印。 最近加了 AI 生成，1 张图只花 1 积分。支持单张/批量出线稿、传照片转线稿，也可以直接生成一整本 10~25 页的涂色绘本，每页主角尽量保持长相一致，",
-      "summary_zh": "做了个免费的涂色画站 ，主要是放线稿给小朋友在线涂或者直接打印。 最近加了 AI 生成，1 张图只花 1 积分。支持单张/批量出线稿、传照片转线稿，也可以直接生成一整本 10~25 页的涂色绘本，每页主角尽量保持长相一致，"
-    },
-    {
       "id": "55c405c546f2",
       "title": "I scan OpenRouter's free models every day. Today's list: 15 entries, 13 real models, 0 I'd trust blindly.",
       "url": "https://dev.to/kongmuse/i-scan-openrouters-free-models-every-day-todays-list-15-entries-13-real-models-0-id-trust-4996",
@@ -686,20 +700,6 @@
       "summary": "\"Free model\" lists go stale in days. I run an automated scan of OpenRouter's public models API every morning and diff it against yesterday.",
       "summary_zh": "“免费模型”列表几天后就会过时。我每天早上都会对 OpenRouter 的公共模型 API 进行自动扫描，并将其与昨天进行比较。",
       "title_zh": "我每天都会扫描 OpenRouter 的免费模型。今天的清单：15 个条目，13 个真实模型，0 个我盲目信任的。"
-    },
-    {
-      "id": "02537146fc9c",
-      "title": "I sent my window to the bottom, and it vanished from the desktop",
-      "url": "https://dev.to/dreamyman/i-sent-my-window-to-the-bottom-and-it-vanished-from-the-desktop-2d3d",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798161023,
-      "fetched_at": 1798163753,
-      "summary": "I'm building Deskforgeon , a free desktop tool for Windows. It gathers the icons scattered over your desktop into a few boxes, and puts card",
-      "summary_zh": "我正在构建 Deskforgeon ，一个适用于 Windows 的免费桌面工具。它将分散在桌面上的图标收集到几个盒子中，并将卡片放入",
-      "title_zh": "我将窗口移至底部，然后它从桌面上消失了"
     },
     {
       "id": "200fa2c412d9",
