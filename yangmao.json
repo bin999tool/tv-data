@@ -1,8 +1,22 @@
 {
-  "version": 431,
-  "updatedAt": "2026-12-27T06:00:21+08:00",
-  "fingerprint": "d4f02be38e531e84c7237fafa63e5444b5a39ad3cb8719a25cbb898d6a149282",
+  "version": 432,
+  "updatedAt": "2026-12-27T07:08:11+08:00",
+  "fingerprint": "a0379d35b81cea592d4750d5a4139e2c878291a55e9cd76de9d1ed6448932397",
   "items": [
+    {
+      "id": "c2a82122f38c",
+      "title": "Pre-listing audit for AI agent skills: what a scanner score doesn't tell you",
+      "url": "https://dev.to/pipiradartw/pre-listing-audit-for-ai-agent-skills-what-a-scanner-score-doesnt-tell-you-2ofc",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798324723,
+      "fetched_at": 1798326452,
+      "summary": "Disclosure: I run the paid audit service described below; the free pre-check tool is MIT-licensed and read-only. Publishing an AI agent skil",
+      "summary_zh": "披露：我运行如下所述的付费审计服务；免费的预检查工具已获得 MIT 许可，并且是只读的。发布 AI 代理技能",
+      "title_zh": "AI 代理技能的预上市审核：扫描仪分数无法告诉您什么"
+    },
     {
       "id": "0f61145a0329",
       "title": "Building a Clean App Review Dataset for Sentiment Analysis and LLM Pipelines",
@@ -14,8 +28,8 @@
       "ts": 1798322333,
       "fetched_at": 1798322371,
       "summary": "Public app reviews are a free text dataset with labels: a star rating, a date, an app version and a country, written by real users. The hard",
-      "summary_zh": "公共应用程序评论是一个带有标签的自由文本数据集：星级、日期、应用程序版本和国家/地区，由真实用户撰写。硬的",
-      "title_zh": "为情感分析和 LLM 管道构建干净的应用程序评论数据集"
+      "title_zh": "为情感分析和 LLM 管道构建干净的应用程序评论数据集",
+      "summary_zh": "公共应用程序评论是一个带有标签的自由文本数据集：星级、日期、应用程序版本和国家/地区，由真实用户撰写。硬的"
     },
     {
       "id": "2efed9b8aba8",
@@ -659,20 +673,6 @@
       "summary": "Cross-platform multi-account Kaggle 2xT4 + Colab Free T4 + OpenRouter router for OpenCode (up to 81 tok/s free)",
       "title_zh": "roman10899/gpu-router：跨平台多帐户 Kaggle 2xT4 + Colab 免费 T4 + OpenCode 的 OpenRouter 路由器（高达 81 tok/s 免费）",
       "summary_zh": "跨平台多帐户 Kaggle 2xT4 + Colab 免费 T4 + OpenCode 的 OpenRouter 路由器（高达 81 tok/s 免费）"
-    },
-    {
-      "id": "c3a3fe62f660",
-      "title": "Fixing 429 Rate Limits in OpenCode and Cline With a Free-Tier Failover Gateway",
-      "url": "https://dev.to/arshia/how-to-stop-hitting-429-rate-limits-in-opencode-and-cline-without-paying-byok-markups-2gnk",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798224418,
-      "fetched_at": 1798226119,
-      "summary": "Running OpenCode, Cline, or Claude Code on free API tiers usually breaks the same way: ten minutes into a refactor, Google AI Studio hits a",
-      "summary_zh": "在免费API层上运行OpenCode、Cline或Claude Code通常会出现同样的问题：在重构10分钟后，Google AI Studio会遇到",
-      "title_zh": "使用免费套餐故障转移网关解决OpenCode和Cline中的429请求速率限制问题"
     },
     {
       "id": "abe336f79236",
