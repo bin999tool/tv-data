@@ -1,8 +1,21 @@
 {
-  "version": 429,
-  "updatedAt": "2026-12-27T03:05:19+08:00",
-  "fingerprint": "dfafc5453cc6ea3ad8e14fb4e3b348f71b66b2cd73380ff21c10cad2ed7c5adf",
+  "version": 430,
+  "updatedAt": "2026-12-27T04:53:40+08:00",
+  "fingerprint": "3a828b48ad5599c493b08bceea6406edac6afa647451ce170cfed850e8528a10",
   "items": [
+    {
+      "id": "2efed9b8aba8",
+      "title": "无备案站点国内加速：CloudFront 免费层 + 华为云 DNS 优选 IP + 超量自动切 Cloudflare",
+      "url": "https://www.nodeseek.com/post-1159823-1",
+      "source": "NodeSeek",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798315870,
+      "fetched_at": 1798318382,
+      "summary": "SAY（S站）原创+实操全盘通过，转贴请注明出处。https://www.say.li/topic/143适用场景：域名没有ICP备案，无法使用国内CDN节点；站点有登录/发帖等动态内容，需要自定义缓存规则；希望尽量用免费额度，并在CloudFront额度接近用尽时自动降级到Cl",
+      "summary_zh": "SAY（S站）原创+实操全盘通过，转贴请注明出处。"
+    },
     {
       "id": "05461bbd6605",
       "title": "还是给 Emby 观影助手加了内置播放器，macOS GitHub 版依旧完全免费",
@@ -548,19 +561,6 @@
       "fetched_at": 1798250431,
       "summary": "不懂行情",
       "summary_zh": "不懂行情"
-    },
-    {
-      "id": "74c1a4fedf5a",
-      "title": "免费薅GPT 6.3 astra",
-      "url": "https://www.nodeseek.com/post-1157587-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798243706,
-      "fetched_at": 1798243716,
-      "summary": "无意间刷到几个能免费薅6.3astra的公益站，测了测居然是真模型，应该是国内卖数据给国内ai蒸馏用的，用的时候研究点不涉及隐私数据的小东西就行了，正经干活不建议用。Pirten开发者计划（明确对话数据会用于研究出售。使用限制比较多，模型真不怎么降智，需要按要求来，成功率上去之后",
-      "summary_zh": "无意间刷到几个能免费薅6.3astra的公益站，测了测居然是真模型，应该是国内卖数据给国内ai蒸馏用的，用的时候研究点不涉及隐私数据的小东西就行了，正经干活不建议用。Pirten开发者计划（明确对话数据会用于研究出售。使用限制比较多，模型真不怎么降智，需要按要求来，成功率上去之后"
     },
     {
       "id": "843bd1466320",
