@@ -1,8 +1,34 @@
 {
-  "version": 404,
-  "updatedAt": "2026-12-26T07:36:16+08:00",
-  "fingerprint": "6d02b45d98a39320886a316465f26000d73a2b101705b7eb1b868d8ab929f85b",
+  "version": 405,
+  "updatedAt": "2026-12-26T08:09:27+08:00",
+  "fingerprint": "1f9f6ab0adf722a38cf38ce0beae1f2d3eb0aa0946130cbcf4a19549146fcca9",
   "items": [
+    {
+      "id": "74c1a4fedf5a",
+      "title": "免费薅GPT 6.3 astra",
+      "url": "https://www.nodeseek.com/post-1157587-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798243706,
+      "fetched_at": 1798243716,
+      "summary": "无意间刷到几个能免费薅6.3astra的公益站，测了测居然是真模型，应该是国内卖数据给国内ai蒸馏用的，用的时候研究点不涉及隐私数据的小东西就行了，正经干活不建议用。Pirten开发者计划（明确对话数据会用于研究出售。使用限制比较多，模型真不怎么降智，需要按要求来，成功率上去之后",
+      "summary_zh": "无意间刷到几个能免费薅6.3astra的公益站，测了测居然是真模型，应该是国内卖数据给国内ai蒸馏用的，用的时候研究点不涉及隐私数据的小东西就行了，正经干活不建议用。Pirten开发者计划（明确对话数据会用于研究出售。使用限制比较多，模型真不怎么降智，需要按要求来，成功率上去之后"
+    },
+    {
+      "id": "f281a169dbfd",
+      "title": "[新品实测] PPFlight 新加坡 SG.JH01 Core S 创始人款：原生 SG IPv4 全绿解锁",
+      "url": "https://www.nodeseek.com/post-1157585-1",
+      "source": "NodeSeek",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798243218,
+      "fetched_at": 1798243716,
+      "summary": "开头先挂一下我自己维护的免费VPS库存监控站oh-my-vpsEye!。这次自费入手并实测的是PPFlight刚推出的SG.JH01CoreS创始人套餐，年付36美元。下面这张动态库存卡对应官网同配置的常规在售款SG.JH01CoreS，标价48.6美元一年，点图能看近7天库存变",
+      "summary_zh": "开头先挂一下我自己维护的免费VPS库存监控站oh-my-vpsEye!。这次自费入手并实测的是PPFlight刚推出的SG.JH01CoreS创始人套餐，年付36美元。下面这张动态库存卡对应官网同配置的常规在售款SG.JH01CoreS，标价48.6美元一年，点图能看近7天库存变"
+    },
     {
       "id": "843bd1466320",
       "title": "Kimi K3.2 Flash: Free to Try, 1M Context — How to Use It (December 2026)",
@@ -14,8 +40,8 @@
       "ts": 1798240781,
       "fetched_at": 1798241692,
       "summary": "Kimi K3.2 Flash is Moonshot AI's new fast model, launched on 22 December 2026, and you can try it free with basic credits on Kimi.ai and the",
-      "summary_zh": "Kimi K3.2 Flash 是 Moonshot AI 的全新快速型号，于 2026 年 12 月 22 日推出，您可以在 Kimi.ai 和",
-      "title_zh": "Kimi K3.2 Flash：免费试用，1M 上下文 — 如何使用它（2026 年 12 月）"
+      "title_zh": "Kimi K3.2 Flash：免费试用，1M 上下文 — 如何使用它（2026 年 12 月）",
+      "summary_zh": "Kimi K3.2 Flash 是 Moonshot AI 的全新快速型号，于 2026 年 12 月 22 日推出，您可以在 Kimi.ai 和"
     },
     {
       "id": "de4a3113da08",
@@ -432,19 +458,6 @@
       "summary_zh": "赶快蹬"
     },
     {
-      "id": "2336d7e75251",
-      "title": "已用上免费一个月的GPT business",
-      "url": "https://www.nodeseek.com/post-1155809-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798187677,
-      "fetched_at": 1798187849,
-      "summary": "一把过，uk家宽+uk实体卡",
-      "summary_zh": "一把过，uk家宽+uk实体卡"
-    },
-    {
       "id": "6a040a5468a0",
       "title": "Stop letting your LLM guess bag counts: a free MCP server for DIY material maths",
       "url": "https://dev.to/povib/stop-letting-your-llm-guess-bag-counts-a-free-mcp-server-for-diy-material-maths-2hpi",
@@ -470,19 +483,6 @@
       "fetched_at": 1798187849,
       "summary": "做了个免费的涂色画站 https://coloringla.com/zh-CN ，主要是放线稿给小朋友在线涂或者直接打印。 最近加了 AI 生成，1 张图只花 1 积分。支持单张/批量出线稿、传照片转线稿，也可以直接生成一整本 10~25 页的涂色绘本，每页主角尽量保持长相一致，",
       "summary_zh": "做了个免费的涂色画站 ，主要是放线稿给小朋友在线涂或者直接打印。 最近加了 AI 生成，1 张图只花 1 积分。支持单张/批量出线稿、传照片转线稿，也可以直接生成一整本 10~25 页的涂色绘本，每页主角尽量保持长相一致，"
-    },
-    {
-      "id": "dc92ccc6584f",
-      "title": "分享一家卖数据的API提供商:免费用gpt 6.3 astra 但数据会用于训练及售卖",
-      "url": "https://www.nodeseek.com/post-1155116-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798172596,
-      "fetched_at": 1798173162,
-      "summary": "如果项目中不含隐私信息，非公司代码，可以试试网站链接,含AFF:点此进入",
-      "summary_zh": "如果项目中不含隐私信息，非公司代码，可以试试网站链接,含AFF:点此进入"
     },
     {
       "id": "09e696ad6da1",
