@@ -1,8 +1,21 @@
 {
-  "version": 419,
-  "updatedAt": "2026-12-26T21:11:22+08:00",
-  "fingerprint": "8760a0821112e625428391377fa560d1a64ae970854d016006a9f8b8597467dc",
+  "version": 420,
+  "updatedAt": "2026-12-26T21:52:26+08:00",
+  "fingerprint": "83c030e27c1bd630de02872468dc5ee308ebb67b588c3e3782952b961d591b8b",
   "items": [
+    {
+      "id": "c01df5693c69",
+      "title": "这次gpt0刀business挺好过的",
+      "url": "https://www.nodeseek.com/post-1159291-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798292986,
+      "fetched_at": 1798293104,
+      "summary": "只要套一下Googlepay就可容易成功",
+      "summary_zh": "只要套一下Googlepay就可容易成功"
+    },
     {
       "id": "69fce898b547",
       "title": "【快讯】PPFlight LIFT S3 未过白补偿",
@@ -441,19 +454,6 @@
       "summary": "Fuel prices are one of those datasets that everyone assumes is already open, until you try to build with it. One country publishes a weekly",
       "title_zh": "利用官方开放数据构建免费的欧洲燃油价格 API",
       "summary_zh": "燃油价格是每个人都认为已经开放的数据集之一——直到你尝试用它来构建。 One country publishes a weekly"
-    },
-    {
-      "id": "8173a57b8afd",
-      "title": "累了 放弃了 gpt team免费一席位",
-      "url": "https://www.nodeseek.com/post-1157519-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798230964,
-      "fetched_at": 1798232977,
-      "summary": "累了试了一堆卡过不去",
-      "summary_zh": "累了试了一堆卡过不去"
     },
     {
       "id": "ae93e85c0964",
