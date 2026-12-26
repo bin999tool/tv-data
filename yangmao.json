@@ -1,8 +1,35 @@
 {
-  "version": 413,
-  "updatedAt": "2026-12-26T16:29:12+08:00",
-  "fingerprint": "b18bc2ddaab49ba76b36ee0fa90233e21ac0c0653f99c4770111cf26ef22e2e5",
+  "version": 414,
+  "updatedAt": "2026-12-26T17:12:43+08:00",
+  "fingerprint": "959bebefdbfab64221255d923bf9c74637304a8d4989c14808b8855303ffd99b",
   "items": [
+    {
+      "id": "7035370af93a",
+      "title": "做了个免费的表情与徽章缩放工具 EmoteCut，支持 Twitch / Discord / Kick / 7TV / BTTV，纯浏览器本地处理",
+      "url": "https://www.v2ex.com/t/1267807",
+      "source": "V2EX",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798275822,
+      "fetched_at": 1798276315,
+      "summary": "分享一个我这边做的 EmoteCut：https://emotecut.com/ 做它的起因很具体：准备 Twitch 表情时，经常要给同一个画面导出 112×112、56×56、28×28，还要同时照顾透明背景、文件体积限制和 28px 下是否还看得清。不同平台和第三方表情扩展",
+      "summary_zh": "分享一个我这边做的 EmoteCut： 做它的起因很具体：准备 Twitch 表情时，经常要给同一个画面导出 112×112、56×56、28×28，还要同时照顾透明背景、文件体积限制和 28px 下是否还看得清。不同平台和第三方表情扩展"
+    },
+    {
+      "id": "cbe488801e7b",
+      "title": "Post-Training a Trillion-Parameter Brain on Free Tiers While My GPU Cluster Was on Holiday.",
+      "url": "https://dev.to/startupcafe/post-training-a-trillion-parameter-brain-on-free-tiers-while-my-gpu-cluster-was-on-holiday-3p0l",
+      "source": "Dev.to",
+      "category": "GPU算力",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798274046,
+      "fetched_at": 1798276315,
+      "summary": "Right, so I have been completely MIA on here for a minute, mostly because I was busy doing that thing where you tell yourself \"five more min",
+      "summary_zh": "没错，我刚才在这里完全失踪了一会儿，主要是因为我忙着做那件事，就是你对自己说“再睡五分钟”的那件事。",
+      "title_zh": "当我的 GPU 集群放假时，在免费层上对万亿参数大脑进行后期训练。"
+    },
     {
       "id": "3c9b6096f425",
       "title": "好奇大家都用什么git服务，有推荐的么",
@@ -605,19 +632,6 @@
       "summary_zh": "做了个免费的涂色画站 ，主要是放线稿给小朋友在线涂或者直接打印。 最近加了 AI 生成，1 张图只花 1 积分。支持单张/批量出线稿、传照片转线稿，也可以直接生成一整本 10~25 页的涂色绘本，每页主角尽量保持长相一致，"
     },
     {
-      "id": "09e696ad6da1",
-      "title": "做了一个纯浏览器运行的科普动画视频生成器：3D 航线地球、动态条形图、火柴人与白板，免费 720p 无水印免登录",
-      "url": "https://www.v2ex.com/t/1267502",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798168644,
-      "fetched_at": 1798169633,
-      "summary": "做信息解说 / 短视频配图时一直有个痛点：用 AI 视频模型生成带文字、数字和图表的片段，经常文字乱码，改一个数字就得重新抽卡烧积分。 所以做了 **AnimCut**，换了确定性代码渲染的思路——完全在浏览器本地用 HTML5 Canvas 2D + `d3-geo` + We",
-      "summary_zh": "做信息解说 / 短视频配图时一直有个痛点：用 AI 视频模型生成带文字、数字和图表的片段，经常文字乱码，改一个数字就得重新抽卡烧积分。 所以做了 **AnimCut**，换了确定性代码渲染的思路——完全在浏览器本地用 HTML5 Canvas 2D + `d3-geo` + We"
-    },
-    {
       "id": "55c405c546f2",
       "title": "I scan OpenRouter's free models every day. Today's list: 15 entries, 13 real models, 0 I'd trust blindly.",
       "url": "https://dev.to/kongmuse/i-scan-openrouters-free-models-every-day-todays-list-15-entries-13-real-models-0-id-trust-4996",
@@ -646,20 +660,6 @@
       "title_zh": "我将窗口移至底部，然后它从桌面上消失了"
     },
     {
-      "id": "b63e9db9dc94",
-      "title": "I shipped three paid design products with no designer, no website and no budget",
-      "url": "https://dev.to/petroemad/i-shipped-three-paid-design-products-with-no-designer-no-website-and-no-budget-2fjo",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798159164,
-      "fetched_at": 1798160234,
-      "summary": "Every \"start an online business\" guide starts by asking for a card. I wanted to know what is actually possible with $0 and no audience, so I",
-      "summary_zh": "每个“开展在线业务”指南都是从索取一张卡片开始的。我想知道 0 美元且没有观众实际上可能发生什么，所以我",
-      "title_zh": "我交付了三款付费设计产品，没有设计师、没有网站、没有预算"
-    },
-    {
       "id": "200fa2c412d9",
       "title": "Show HN: Free API and MCP server for crypto exchange listings and delistings",
       "url": "https://cryptomarkets.cc/developers",
@@ -671,6 +671,20 @@
       "fetched_at": 1798154735,
       "summary": "",
       "title_zh": "Show HN：用于加密货币交易所上架和下架的免费 API 和 MCP 服务器"
+    },
+    {
+      "id": "02510d451b3a",
+      "title": "jsbang01357/threads-10k：Self-hosted Threads MCP server & growth analytics on Cloudflare Workers Free Tier ($0/mo). Works",
+      "url": "https://github.com/jsbang01357/threads-10k",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798148557,
+      "fetched_at": 1798276315,
+      "summary": "Self-hosted Threads MCP server & growth analytics on Cloudflare Workers Free Tier ($0/mo). Works with Claude, ChatGPT, Codex & Gemini.",
+      "title_zh": "jsbang01357/threads-10k：Cloudflare Workers 免费套餐（0 美元/月）上的自托管 Threads MCP 服务器和增长分析。与 Claude、ChatGPT、Codex 和 Gemini 一起使用。",
+      "summary_zh": "Cloudflare Workers 免费套餐（0 美元/月）上的自托管 Threads MCP 服务器和增长分析。与 Claude、ChatGPT、Codex 和 Gemini 一起使用。"
     },
     {
       "id": "736b69d785cc",
@@ -1098,20 +1112,6 @@
       "fetched_at": 1797860473,
       "summary": "",
       "title_zh": "Show HN：39k 活跃 RSS 源的搜索引擎（开放数据，0 美元托管）"
-    },
-    {
-      "id": "7d3cc6247787",
-      "title": "samiahraf/proxy-server：Free proxy collector, health-checker and API server. Scrapes 500+ public sources, verifies proxie",
-      "url": "https://github.com/samiahraf/proxy-server",
-      "source": "GitHub",
-      "category": "服务器与容器",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797854143,
-      "fetched_at": 1797860473,
-      "summary": "Free proxy collector, health-checker and API server. Scrapes 500+ public sources, verifies proxies with real HTTP checks, serves live result",
-      "title_zh": "samiahraf/proxy-server：免费代理收集器、健康检查器和 API 服务器。抓取 500 多个公共资源，通过真实的 HTTP 检查来验证代理，提供实时结果",
-      "summary_zh": "免费代理收集器、健康检查器和 API 服务器。抓取 500 多个公共资源，通过真实的 HTTP 检查来验证代理，提供实时结果"
     },
     {
       "id": "c4d8a659146a",
