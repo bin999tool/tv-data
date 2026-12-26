@@ -1,8 +1,21 @@
 {
-  "version": 409,
-  "updatedAt": "2026-12-26T12:25:45+08:00",
-  "fingerprint": "ed303473f312e39072d34e8875b4f140968bc585807c047e2c87abe3d6660941",
+  "version": 410,
+  "updatedAt": "2026-12-26T13:12:20+08:00",
+  "fingerprint": "8a532663d74c0a1f3ace4be48cff49753542fc415b3c04fde84357373df65c8d",
   "items": [
+    {
+      "id": "57294d20c3a6",
+      "title": "免费.com域名拿到手",
+      "url": "https://www.nodeseek.com/post-1158117-1",
+      "source": "NodeSeek",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798261813,
+      "fetched_at": 1798261896,
+      "summary": "美国纯净家宽,这个备好.美国手机号码接码,这个要备好.(这个一定要能长期接码的,不然来一次验证,你就嘎了)网站:Northwest",
+      "summary_zh": "美国纯净家宽,这个备好.美国手机号码接码,这个要备好.(这个一定要能长期接码的,不然来一次验证,你就嘎了)网站:Northwest"
+    },
     {
       "id": "73eca21d4722",
       "title": "100收个0刀26、27号临期team",
@@ -444,19 +457,6 @@
       "fetched_at": 1798204717,
       "summary": "4GB内存+75GBNVMeRAID10—每年仅需29欧元！规格详情CPU2个虚拟CPU—AMDEPYC7452内存4GB存储75GBNVMeRAID10网络1Gbps端口流量每月10TBIPv4包含1个专用IPv4地址IPv6可按需申请获取免费的/64IPv6子网（不自动分配）",
       "summary_zh": "4GB内存+75GBNVMeRAID10—每年仅需29欧元！规格详情CPU2个虚拟CPU—AMDEPYC7452内存4GB存储75GBNVMeRAID10网络1Gbps端口流量每月10TBIPv4包含1个专用IPv4地址IPv6可按需申请获取免费的/64IPv6子网（不自动分配）"
-    },
-    {
-      "id": "f822ad260415",
-      "title": "GPT真是太好了。我0刀5席位到期之后我取消之后再去买0刀1席位。直接成功了。",
-      "url": "https://www.nodeseek.com/post-1156457-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798198520,
-      "fetched_at": 1798198790,
-      "summary": "我早上还特意新开了一个账号去买0刀1席位，卡过不了，我就25刀买了两席位了。没想到晚上我0刀5席位的号居然这么给力。是我账号权重太高了，还是什么原因，真是爱死GPT了",
-      "summary_zh": "我早上还特意新开了一个账号去买0刀1席位，卡过不了，我就25刀买了两席位了。没想到晚上我0刀5席位的号居然这么给力。是我账号权重太高了，还是什么原因，真是爱死GPT了"
     },
     {
       "id": "5ce33ce0a481",
