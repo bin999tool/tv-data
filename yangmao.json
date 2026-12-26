@@ -1,8 +1,49 @@
 {
-  "version": 422,
-  "updatedAt": "2026-12-26T23:03:25+08:00",
-  "fingerprint": "90a2ccb03d03f2bdc921cfad7b5d1d3132c16999fd7780a9ee723ca1833e5590",
+  "version": 423,
+  "updatedAt": "2026-12-26T23:34:33+08:00",
+  "fingerprint": "09ae14cbf189e9eacde9ade74f171e9dec64c8663b7f31b285c02b5b86d3e4bf",
   "items": [
+    {
+      "id": "93e2d9616f98",
+      "title": "dl.new 免费每周 10M DeepSeek V4.1 Flash：免绑卡，GitHub 登录实测",
+      "url": "https://www.nodeseek.com/post-1159520-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798299200,
+      "fetched_at": 1798299219,
+      "summary": "分享一个免费羊毛，dl.new，编码agent的模型路由服务，免费档亲测能用。免费额度每周10Mtokens，模型DeepSeekV4.1Flash1214免绑卡，GitHub登录即可（会查GitHub账号年龄防滥用，新号可能受限）用完不扣费，暂停到周一重置领取：注册：https",
+      "summary_zh": "分享一个免费羊毛，dl.new，编码agent的模型路由服务，免费档亲测能用。免费额度每周10Mtokens，模型DeepSeekV4.1Flash1214免绑卡，GitHub登录即可（会查GitHub账号年龄防滥用，新号可能受限）用完不扣费，暂停到周一重置领取：注册：https"
+    },
+    {
+      "id": "778057765978",
+      "title": "Free GPU for ComfyUI on Kaggle (2026): Rules, Setup, Speeds",
+      "url": "https://dev.to/furkangozukara/free-gpu-for-comfyui-on-kaggle-2026-rules-setup-speeds-3jk4",
+      "source": "Dev.to",
+      "category": "GPU算力",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798298460,
+      "fetched_at": 1798299219,
+      "summary": "Originally published on furkangozukara.com . Filter 88+ local AI apps, installers & GPU VRAM guides in the SECourses Local AI GPU & App Find",
+      "summary_zh": "最初发布于furkangozukara.com。在 SEC 课程中筛选超过 88 个本地 AI 应用程序、安装程序和 GPU VRAM 指南 本地 AI GPU 和应用程序查找",
+      "title_zh": "Kaggle 上 ComfyUI 的免费 G​​PU（2026）：规则、设置、速度"
+    },
+    {
+      "id": "1a1ea321d029",
+      "title": "Sybil free until Jan 1 — new accounts face 3-day API cooldown",
+      "url": "https://lowendtalk.com/discussion/225577/sybil-free-until-jan-1-new-accounts-face-3-day-api-cooldown",
+      "source": "LowEndTalk",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798298334,
+      "fetched_at": 1798299219,
+      "summary": "Heads-up for anyone planning to try Sybil while it is free until January 1: New accounts appear to have a 3-day cooldown. If you register no",
+      "summary_zh": "计划在 1 月 1 日之前免费试用 Sybil 的任何人请注意：新帐户似乎有 3 天的冷却时间。 If you register no",
+      "title_zh": "Sybil 免费至 1 月 1 日 — 新帐户面临 3 天的 API 冷却期"
+    },
     {
       "id": "eed7a6d6289d",
       "title": "做了个 Vibe Coding 16 型人格测试，免费，不用登录, 2 分钟出结果",
@@ -27,8 +68,8 @@
       "ts": 1798297000,
       "fetched_at": 1798297203,
       "summary": "Scroll Reddit, X, or any developer Discord for five minutes and you'll see the exact same rant: \"On the free trial it felt endless. A month",
-      "summary_zh": "滚动 Reddit、X 或任何开发者 Discord 五分钟，你会看到完全相同的咆哮：“在免费试用中，感觉无穷无尽。一个月",
-      "title_zh": "开发者厌倦了：无声的 AI 订阅挤压（以及为什么 PAYG 获胜）"
+      "title_zh": "开发者厌倦了：无声的 AI 订阅挤压（以及为什么 PAYG 获胜）",
+      "summary_zh": "滚动 Reddit、X 或任何开发者 Discord 五分钟，你会看到完全相同的咆哮：“在免费试用中，感觉无穷无尽。一个月"
     },
     {
       "id": "1f7c3ce4e11a",
@@ -483,19 +524,6 @@
       "summary_zh": "格鲁吉亚Cellfie免费eSIM注册WhatsApp+Telegram实测教程号码+995，0拉里选号，护照+人脸在线实名，保号每30天只要0.10拉里。适合养一个海外号收验证码。一、申请号码打开cellfie.ge，选eSIM，不要选实体卡，我选504的。联系方式改选邮箱，用"
     },
     {
-      "id": "6c5bcd162951",
-      "title": "鄙人不才做了个音乐解析网站",
-      "url": "https://www.nodeseek.com/post-1157527-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798232517,
-      "fetched_at": 1798232977,
-      "summary": "网站整体上参照AppleMusic制作全部免费使用，可以在线听歌，下载等等支持平台:wyy，qq，kg，b站，qs架构node.js地址:music.jtwl.top欢迎大家解析使用，请不要反爬，浪费资源，有账号的可以贡献账号，谢谢大家",
-      "summary_zh": "网站整体上参照AppleMusic制作全部免费使用，可以在线听歌，下载等等支持平台:wyy，qq，kg，b站，qs架构node.js地址:music.jtwl.top欢迎大家解析使用，请不要反爬，浪费资源，有账号的可以贡献账号，谢谢大家"
-    },
-    {
       "id": "d56bbdc1c62d",
       "title": "Building a Free European Fuel Price API from Official Open Data",
       "url": "https://dev.to/eurolitre-eu/building-a-free-european-fuel-price-api-from-official-open-data-165k",
@@ -661,20 +689,6 @@
       "summary": "Free Claude Code skill that finds new YouTube channels with viral Shorts. Public data from the official YouTube Data API, with your own free",
       "title_zh": "celticmatheus/claude-new-shorts-channels：免费的 Claude Code 技能可通过病毒式 Shorts 找到新的 YouTube 频道。来自官方 YouTube 数据 API 的公共数据，以及您自己",
       "summary_zh": "免费的 Claude Code 技能可通过病毒式 Shorts 找到新的 YouTube 频道。来自官方 YouTube 数据 API 的公共数据，以及您自己的免费数据"
-    },
-    {
-      "id": "5f3760223598",
-      "title": "Agent Atelier Hub: An Open-Source Multiplayer Room for Claude Code, Codex, Gemini, and Remote VPS Agents",
-      "url": "https://dev.to/yonagi/agent-atelier-hub-an-open-source-multiplayer-room-for-claude-code-codex-gemini-and-remote-vps-3bmh",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798208602,
-      "fetched_at": 1798210369,
-      "summary": "Agent Atelier Hub ( YONAGIE/agent-atelier-hub , 100% free and open-source under Apache-2.0) is a self-hosted online multiplayer AI group cha",
-      "summary_zh": "Agent Atelier Hub ( YONAGIE/agent-atelier-hub , Apache-2.0下100%免费开源) 是一个自托管的在线多人AI群聊",
-      "title_zh": "Agent Atelier Hub：适用于 Claude Code、Codex、Gemini 和远程 VPS 代理的开源多人游戏室"
     },
     {
       "id": "56f423b9473e",
