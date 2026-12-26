@@ -1,8 +1,22 @@
 {
-  "version": 420,
-  "updatedAt": "2026-12-26T21:52:26+08:00",
-  "fingerprint": "83c030e27c1bd630de02872468dc5ee308ebb67b588c3e3782952b961d591b8b",
+  "version": 421,
+  "updatedAt": "2026-12-26T22:26:40+08:00",
+  "fingerprint": "c3f8ddea1cba4fe2d09ba1e6bf4fba911773300c3d7c13dbd1422fa9d81c1498",
   "items": [
+    {
+      "id": "9573cb4f7fde",
+      "title": "Sub-12ms Edge Bot & Crawler Filtering on Cloudflare Workers (ASN, TLS/JA3 & Click-ID Verification, $0/mo)",
+      "url": "https://dev.to/dankeller_dev/sub-12ms-edge-bot-crawler-filtering-on-cloudflare-workers-asn-tlsja3-click-id-verification-4d33",
+      "source": "Dev.to",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798293751,
+      "fetched_at": 1798295165,
+      "summary": "Paying $200–$400/mo for hosted traffic-filtering SaaS adds 80–150ms of origin round-trip latency and puts every campaign domain behind share",
+      "summary_zh": "每月支付 200-400 美元购买托管流量过滤 SaaS 会增加 80-150 毫秒的原始往返延迟，并将每个营销活动域置于共享之后",
+      "title_zh": "Cloudflare Workers 上的 12 毫秒以下边缘机器人和爬虫过滤（ASN、TLS/JA3 和 Click-ID 验证，0 美元/月）"
+    },
     {
       "id": "c01df5693c69",
       "title": "这次gpt0刀business挺好过的",
@@ -713,20 +727,6 @@
       "summary": "Disclosure: I build Povib , free DIY material calculators. Every developer who has asked a chatbot for a material estimate knows the failure",
       "summary_zh": "披露：我构建了 Povib，免费的 DIY 材料计算器。每个向聊天机器人询问材料估算的开发人员都知道失败的原因",
       "title_zh": "别让你的法学硕士猜测袋子的数量：一个免费的 MCP 服务器，用于 DIY 材料数学"
-    },
-    {
-      "id": "55c405c546f2",
-      "title": "I scan OpenRouter's free models every day. Today's list: 15 entries, 13 real models, 0 I'd trust blindly.",
-      "url": "https://dev.to/kongmuse/i-scan-openrouters-free-models-every-day-todays-list-15-entries-13-real-models-0-id-trust-4996",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798164411,
-      "fetched_at": 1798166620,
-      "summary": "\"Free model\" lists go stale in days. I run an automated scan of OpenRouter's public models API every morning and diff it against yesterday.",
-      "summary_zh": "“免费模型”列表几天后就会过时。我每天早上都会对 OpenRouter 的公共模型 API 进行自动扫描，并将其与昨天进行比较。",
-      "title_zh": "我每天都会扫描 OpenRouter 的免费模型。今天的清单：15 个条目，13 个真实模型，0 个我盲目信任的。"
     },
     {
       "id": "200fa2c412d9",
