@@ -1,8 +1,34 @@
 {
-  "version": 426,
-  "updatedAt": "2026-12-27T01:16:35+08:00",
-  "fingerprint": "a555bf969267fed09421d6a243515a86ac5d4a25718addadc57b43d31e4a4bc4",
+  "version": 427,
+  "updatedAt": "2026-12-27T01:49:42+08:00",
+  "fingerprint": "0540c4bf92bc173183995ef59befe7a173d4b7e8b1a6172c6c91a6fe3cc5c62d",
   "items": [
+    {
+      "id": "3af2035b1e4d",
+      "title": "想当 Oneman 了，抽10台NAT小机玩玩",
+      "url": "https://www.nodeseek.com/post-1159741-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798306972,
+      "fetched_at": 1798307318,
+      "summary": "突然想当Oneman了，正好GPT又要重置了，token根本用不完，拿手头的东西搓了个灵车送10台NAT小鸡，随时可能跑路，大家当玩具玩玩就行官网:404.gf送的小鸡配置如下：套餐蒙特利尔MontrealStarter虚拟化KVMvCPU1核心内存1GB月流量2TBIPv4NA",
+      "summary_zh": "突然想当Oneman了，正好GPT又要重置了，token根本用不完，拿手头的东西搓了个灵车送10台NAT小鸡，随时可能跑路，大家当玩具玩玩就行官网:404.gf送的小鸡配置如下：套餐蒙特利尔MontrealStarter虚拟化KVMvCPU1核心内存1GB月流量2TBIPv4NA"
+    },
+    {
+      "id": "a4d4522ad759",
+      "title": "【NQ】EUK 法国 NAT Light 0.5C0.5G10G 圣诞抽奖三等奖",
+      "url": "https://www.nodeseek.com/post-1159737-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798306700,
+      "fetched_at": 1798307318,
+      "summary": "圣诞抽奖三等奖领的，法国OVHNAT，0.5C/0.5G/10G，免费一个月。NQ如下：💻基本信息++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[1m硬件质量体检报告",
+      "summary_zh": "圣诞抽奖三等奖领的，法国OVHNAT，0.5C/0.5G/10G，免费一个月。NQ如下：💻基本信息++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[1m硬件质量体检报告"
+    },
     {
       "id": "07e1d328425d",
       "title": "【IP质量留档】圣路易斯神秘免费AT&T留档",
@@ -497,19 +523,6 @@
       "summary_zh": "无意间刷到几个能免费薅6.3astra的公益站，测了测居然是真模型，应该是国内卖数据给国内ai蒸馏用的，用的时候研究点不涉及隐私数据的小东西就行了，正经干活不建议用。Pirten开发者计划（明确对话数据会用于研究出售。使用限制比较多，模型真不怎么降智，需要按要求来，成功率上去之后"
     },
     {
-      "id": "f281a169dbfd",
-      "title": "[新品实测] PPFlight 新加坡 SG.JH01 Core S 创始人款：原生 SG IPv4 全绿解锁",
-      "url": "https://www.nodeseek.com/post-1157585-1",
-      "source": "NodeSeek",
-      "category": "服务器与容器",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798243218,
-      "fetched_at": 1798243716,
-      "summary": "开头先挂一下我自己维护的免费VPS库存监控站oh-my-vpsEye!。这次自费入手并实测的是PPFlight刚推出的SG.JH01CoreS创始人套餐，年付36美元。下面这张动态库存卡对应官网同配置的常规在售款SG.JH01CoreS，标价48.6美元一年，点图能看近7天库存变",
-      "summary_zh": "开头先挂一下我自己维护的免费VPS库存监控站oh-my-vpsEye!。这次自费入手并实测的是PPFlight刚推出的SG.JH01CoreS创始人套餐，年付36美元。下面这张动态库存卡对应官网同配置的常规在售款SG.JH01CoreS，标价48.6美元一年，点图能看近7天库存变"
-    },
-    {
       "id": "843bd1466320",
       "title": "Kimi K3.2 Flash: Free to Try, 1M Context — How to Use It (December 2026)",
       "url": "https://dev.to/usamaqadri/kimi-k32-flash-free-to-try-1m-context-how-to-use-it-december-2026-3f1",
@@ -662,19 +675,6 @@
       "summary": "Originally published on the Eden AI blog . Key takeaways Data Anonymization is the process of protecting private or sensitive information by",
       "title_zh": "热门免费图像嵌入工具、API 和开源模型",
       "summary_zh": "最初发布于 Eden AI 博客。关键要点 数据匿名化是通过以下方式保护私人或敏感信息的过程："
-    },
-    {
-      "id": "094c068c324a",
-      "title": "Amazon Music Unlimited — 免费 3 个月",
-      "url": "https://www.nodeseek.com/post-1157399-1",
-      "source": "NodeSeek",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "2027-01-11",
-      "ts": 1798220574,
-      "fetched_at": 1798220638,
-      "summary": "仅限美国区新用户（此前未参加过免费试用）需要有效的银行卡或支付方式仅限通过浏览器订阅，不支持App内领取可随时取消自动续费活动截止：2027年1月11日🌟活动链接：https://www.amazon.com/music/unlimited/",
-      "summary_zh": "仅限美国区新用户（此前未参加过免费试用）需要有效的银行卡或支付方式仅限通过浏览器订阅，不支持App内领取可随时取消自动续费活动截止：2027年1月11日🌟活动链接："
     },
     {
       "id": "0eb0464d10db",
