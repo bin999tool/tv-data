@@ -1,8 +1,35 @@
 {
-  "version": 414,
-  "updatedAt": "2026-12-26T17:12:43+08:00",
-  "fingerprint": "959bebefdbfab64221255d923bf9c74637304a8d4989c14808b8855303ffd99b",
+  "version": 415,
+  "updatedAt": "2026-12-26T17:55:50+08:00",
+  "fingerprint": "7310a2df688b881db25543d3ef097b05d83947b39be8c0b95c22c594fe5923aa",
   "items": [
+    {
+      "id": "fa2ccf04f1cd",
+      "title": "之前的免一席位的48team怎么改成0刀team（1席位）呢？",
+      "url": "https://www.nodeseek.com/post-1158746-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798278807,
+      "fetched_at": 1798278889,
+      "summary": "现在还能改吗？",
+      "summary_zh": "现在还能改吗？"
+    },
+    {
+      "id": "740b725b3545",
+      "title": "rico-ember/free-tier-watch：Verified, dated list of free AI API tiers from legit providers. Re-checked weekly; last_verif",
+      "url": "https://github.com/rico-ember/free-tier-watch",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798276140,
+      "fetched_at": 1798278889,
+      "summary": "Verified, dated list of free AI API tiers from legit providers. Re-checked weekly; last_verified per provider, graveyard for the dead ones.",
+      "title_zh": "rico-ember/free-tier-watch：来自合法提供商的经过验证且已注明日期的免费 AI API 层列表。每周重新检查一次；每个提供商的last_verified，死者的墓地。",
+      "summary_zh": "来自合法提供商的经过验证且已注明日期的免费 AI API 层列表。每周重新检查一次；每个提供商的last_verified，死者的墓地。"
+    },
     {
       "id": "7035370af93a",
       "title": "做了个免费的表情与徽章缩放工具 EmoteCut，支持 Twitch / Discord / Kick / 7TV / BTTV，纯浏览器本地处理",
@@ -187,6 +214,20 @@
       "fetched_at": 1798256236,
       "summary": "和孩子用 Muse 一起做了个小游戏： 单词大战（拼音）.com。 让孩子亲身体验到了 AI 不只是聊天答题，生成个图片，还能把脑子里的想法，一步步变成真正能玩的作品，收获颇多，也分享给大家，希望能给大家带来一点灵感 代码放在 cloudflare，免费套餐。",
       "summary_zh": "和孩子用 Muse 一起做了个小游戏： 单词大战（拼音）.com。 让孩子亲身体验到了 AI 不只是聊天答题，生成个图片，还能把脑子里的想法，一步步变成真正能玩的作品，收获颇多，也分享给大家，希望能给大家带来一点灵感 代码放在 cloudflare，免费套餐。"
+    },
+    {
+      "id": "d7040ddabace",
+      "title": "klxing042-pixel/awesome-free-ai-tools：Screened free AI tools and credits, verified before use",
+      "url": "https://github.com/klxing042-pixel/awesome-free-ai-tools",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798253782,
+      "fetched_at": 1798278889,
+      "summary": "Screened free AI tools and credits, verified before use",
+      "title_zh": "klxing042-pixel/awesome-free-ai-tools：筛选免费人工智能工具和积分，在使用前进行验证",
+      "summary_zh": "筛选免费人工智能工具和积分，在使用前进行验证"
     },
     {
       "id": "4b6223d67dc8",
@@ -500,19 +541,6 @@
       "summary_zh": "披露：本文包含 Apify 的附属链接，解释如下。如果您通过它购买，我们可能会赚取佣金"
     },
     {
-      "id": "10fdbb297947",
-      "title": "chatgpt订阅选区",
-      "url": "https://www.nodeseek.com/post-1157114-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798212740,
-      "fetched_at": 1798212962,
-      "summary": "只有国内万事达储蓄卡，也没有苹果设备从网页订阅应该是没戏（一个月plus免费应该也是没戏），只能走googleplay了目前的选项只有选择哪个国家的googleplay，看比较多的有日区和菲区，听说菲区还有额外税费所以目前选哪个国家总的算下来最便宜性价比最高？",
-      "summary_zh": "只有国内万事达储蓄卡，也没有苹果设备从网页订阅应该是没戏（一个月plus免费应该也是没戏），只能走googleplay了目前的选项只有选择哪个国家的googleplay，看比较多的有日区和菲区，听说菲区还有额外税费所以目前选哪个国家总的算下来最便宜性价比最高？"
-    },
-    {
       "id": "5f3760223598",
       "title": "Agent Atelier Hub: An Open-Source Multiplayer Room for Claude Code, Codex, Gemini, and Remote VPS Agents",
       "url": "https://dev.to/yonagi/agent-atelier-hub-an-open-source-multiplayer-room-for-claude-code-codex-gemini-and-remote-vps-3bmh",
@@ -525,6 +553,20 @@
       "summary": "Agent Atelier Hub ( YONAGIE/agent-atelier-hub , 100% free and open-source under Apache-2.0) is a self-hosted online multiplayer AI group cha",
       "summary_zh": "Agent Atelier Hub ( YONAGIE/agent-atelier-hub , Apache-2.0下100%免费开源) 是一个自托管的在线多人AI群聊",
       "title_zh": "Agent Atelier Hub：适用于 Claude Code、Codex、Gemini 和远程 VPS 代理的开源多人游戏室"
+    },
+    {
+      "id": "56f423b9473e",
+      "title": "viettranx/emree-app：Local AI for everyone: chat, translation, meeting minutes, reports and workflows that run on your ow",
+      "url": "https://github.com/viettranx/emree-app",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798207222,
+      "fetched_at": 1798278889,
+      "summary": "Local AI for everyone: chat, translation, meeting minutes, reports and workflows that run on your own computer. Free and open source.",
+      "title_zh": "viettranx/emree-app：适合所有人的本地人工智能：在您自己的计算机上运行的聊天、翻译、会议纪要、报告和工作流程。免费且开源。",
+      "summary_zh": "适合所有人的本地人工智能：在您自己的计算机上运行的聊天、翻译、会议纪要、报告和工作流程。免费且开源。"
     },
     {
       "id": "b20a7e7a6ca4",
@@ -990,20 +1032,6 @@
       "summary_zh": "Uni-merge：适用于 LLM 和 MLLM 的开源免训练模型合并工具包，将主流基线与我们不断更新的"
     },
     {
-      "id": "17e59ebff4de",
-      "title": "rmcf1/costco-adjust：A free, local-first, self-hosted Costco 30-day price adjustment tracker.",
-      "url": "https://github.com/rmcf1/costco-adjust",
-      "source": "GitHub",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797909113,
-      "fetched_at": 1797934613,
-      "summary": "A free, local-first, self-hosted Costco 30-day price adjustment tracker.",
-      "title_zh": "rmcf1/costco-adjust：免费、本地优先、自托管的 Costco 30 天价格调整跟踪器。",
-      "summary_zh": "免费、本地优先、自托管的 Costco 30 天价格调整跟踪器。"
-    },
-    {
       "id": "79769eb414ab",
       "title": "Show HN: Anticapitalism Christmas – $0 mystery gifts under a growing tree",
       "url": "https://anticapitalism.christmas/en",
@@ -1057,34 +1085,6 @@
       "summary": "I'm building investi.ge, a free website that teaches personal finance and investing in Georgian. Everything is free and needs no sign-up: -",
       "title_zh": "Show HN：Investi.ge – 格鲁吉亚语的免费个人理财和投资网站",
       "summary_zh": "我正在建立investi.ge，这是一个用格鲁吉亚语教授个人理财和投资的免费网站。一切都是免费的，无需注册：-"
-    },
-    {
-      "id": "8421f42d5c4a",
-      "title": "OpenSourceAds/developer-spotlight：Free open-source gallery & daily leaderboard of GitHub profile READMEs. AI judges ever",
-      "url": "https://github.com/OpenSourceAds/developer-spotlight",
-      "source": "GitHub",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797869621,
-      "fetched_at": 1797946836,
-      "summary": "Free open-source gallery & daily leaderboard of GitHub profile READMEs. AI judges every profile on new categories each day: verdicts, README",
-      "title_zh": "OpenSourceAds/developer-spotlight：免费的开源库和 GitHub 个人资料自述文件的每日排行榜。人工智能每天都会对新类别的每个个人资料进行评判：判决、自述文件",
-      "summary_zh": "免费的开源库和 GitHub 个人资料自述文件的每日排行榜。人工智能每天都会对新类别的每个个人资料进行评判：判决、自述文件"
-    },
-    {
-      "id": "0c5ca97d8b81",
-      "title": "RitOnchain/open-fable-alternatives：Every free way to replace Claude Fable 5.2 for coding and agent work, ranked. 38 rank",
-      "url": "https://github.com/RitOnchain/open-fable-alternatives",
-      "source": "GitHub",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797865402,
-      "fetched_at": 1797877304,
-      "summary": "Every free way to replace Claude Fable 5.2 for coding and agent work, ranked. 38 ranked + 24 more: chat apps, free APIs, local models, codin",
-      "title_zh": "RitOnchain/open-fable-alternatives：每种替代 Claude Fable 5.2 进行编码和代理工作的免费方法均已排名。排名 38 名 + 24 名其他：聊天应用程序、免费 API、本地模型、codin",
-      "summary_zh": "每种替代 Claude Fable 5.2 进行编码和代理工作的免费方法均已排名。排名 38 名 + 24 名其他：聊天应用程序、免费 API、本地模型、codin"
     },
     {
       "id": "b58f89a6df4b",
