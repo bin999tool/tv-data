@@ -1,8 +1,61 @@
 {
-  "version": 408,
-  "updatedAt": "2026-12-26T11:37:46+08:00",
-  "fingerprint": "cae9254dd95aafc34886ee09da74faaac4515f6103f6405986166011d292cd54",
+  "version": 409,
+  "updatedAt": "2026-12-26T12:25:45+08:00",
+  "fingerprint": "ed303473f312e39072d34e8875b4f140968bc585807c047e2c87abe3d6660941",
   "items": [
+    {
+      "id": "73eca21d4722",
+      "title": "100收个0刀26、27号临期team",
+      "url": "https://www.nodeseek.com/post-1158047-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798258967,
+      "fetched_at": 1798259098,
+      "summary": "rt",
+      "summary_zh": "（图片内容，点原帖查看）"
+    },
+    {
+      "id": "9cf862075cc5",
+      "title": "之前在看到有人吐槽 PDF 转 Word 效果太差，于是我自己做了一个，免费开源，纯本地运行",
+      "url": "https://www.v2ex.com/t/1267765",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798258788,
+      "fetched_at": 1798259098,
+      "summary": "之前在 V2 看到有老哥吐槽，现在的 PDF 转 Word 工具虽然很多，但是转换效果都不太理想。 我自己也经常遇到这些问题： 1.转换完之后表格全乱了，合并单元格对不上。 2.看着排版挺像原稿，一修改文字就乱套。 3.扫描件识别出来的数字、小数点经常出错。 4.图片、印章丢失，",
+      "summary_zh": "之前在 V2 看到有老哥吐槽，现在的 PDF 转 Word 工具虽然很多，但是转换效果都不太理想。 我自己也经常遇到这些问题： 1.转换完之后表格全乱了，合并单元格对不上。 2.看着排版挺像原稿，一修改文字就乱套。 3.扫描件识别出来的数字、小数点经常出错。 4.图片、印章丢失，"
+    },
+    {
+      "id": "2697d05a1a95",
+      "title": "Illustrated Offline Meeting Minutes, 50% Smaller 13pt Caret Captions & Free Android Companion (PobSense v0.1.13 + Androi",
+      "url": "https://dev.to/ruska_1eaf41217c638b17dc7/illustrated-offline-meeting-minutes-50-smaller-13pt-caret-captions-free-android-companion-13b7",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798257797,
+      "fetched_at": 1798259098,
+      "summary": "Two days after making PobSense 's core offline Mac workflows Free Forever and open-sourcing the stdio MCP bridge ( jqlong17/pobsense-mcp ),",
+      "summary_zh": "在将 PobSense 的核心离线 Mac 工作流永久免费并开源 stdio MCP 桥接 (jqlong17/pobsense-mcp) 两天后，",
+      "title_zh": "带插图的离线会议纪要，13 磅插入符号字幕缩小 50%，以及免费的 Android 伴侣（PobSense v0.1.13 + Android）"
+    },
+    {
+      "id": "08f348ef32a8",
+      "title": "业余每天 1 小时，9 个月把开源项目做到 Star 2120 并拿到赞助",
+      "url": "https://www.v2ex.com/t/1267760",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "2027-03-21",
+      "ts": 1798256939,
+      "fetched_at": 1798259098,
+      "summary": "MatrixMedia 是一个开源免费的自媒体矩阵发布工具，Electron + Puppeteer，一条视频一键同步到抖音、快手、B 站、头条等八个平台。3 月 21 日第一个 commit，业余每天 1 小时，9 个月后 Star 2120、Fork 340+，12 月还挂上",
+      "summary_zh": "MatrixMedia 是一个开源免费的自媒体矩阵发布工具，Electron + Puppeteer，一条视频一键同步到抖音、快手、B 站、头条等八个平台。3 月 21 日第一个 commit，业余每天 1 小时，9 个月后 Star 2120、Fork 340+，12 月还挂上"
+    },
     {
       "id": "6eba88192b11",
       "title": "和孩子一起用 AI 做了一个小游戏",
@@ -432,19 +485,6 @@
       "summary_zh": "这是我第一次发小游戏，尝试设计游戏玩法。 核心就一个：拿枪对着同色的敌人连划，松手就出枪。连满 10 个，还能换个颜色接着连，运气好一枪就能清光全场，但运气不好也会挨打。 一共 7 关，完全免费。看看你最多一枪能杀几个？ ![《长坂坡》玩法]("
     },
     {
-      "id": "bcf1623add06",
-      "title": "剛才找到了一個可以刷MUSE 符元的BOT",
-      "url": "https://www.nodeseek.com/post-1156112-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798193557,
-      "fetched_at": 1798193709,
-      "summary": "如題，剛剛把自己刷滿了，再也不用求人了。🤝SONDEV推广与奖励中心━━━━━━━━━━━━━━━━━━━━━━━━━━邀请好友，每邀请一位即可获得免费MuseAITokens！🎁新成员福利：•通过专属链接受邀：加入频道后获得+3BTokens•普通直接注册：+1BTokens💎",
-      "summary_zh": "如題，剛剛把自己刷滿了，再也不用求人了。🤝SONDEV推广与奖励中心━━━━━━━━━━━━━━━━━━━━━━━━━━邀请好友，每邀请一位即可获得免费MuseAITokens！🎁新成员福利：•通过专属链接受邀：加入频道后获得+3BTokens•普通直接注册：+1BTokens💎"
-    },
-    {
       "id": "fb1dfb2fd206",
       "title": "年度 AI 搭子：纯本地生成你的 2026 AI 年度回忆（开源免费 / 零上传）",
       "url": "https://www.v2ex.com/t/1267660",
@@ -644,46 +684,6 @@
       "summary": "I made a free game (and code on github) where Santa fights against elves, reindeer and kids. There are three levels and the one where kids t",
       "title_zh": "Show HN：圣诞老人用血语殴打精灵和驯鹿的游戏",
       "summary_zh": "我制作了一款免费游戏（并在 github 上编写了代码），其中圣诞老人与精灵、驯鹿和孩子们战斗。共有三个级别，其中一个级别是孩子们可以学习的级别。"
-    },
-    {
-      "id": "3864f985184f",
-      "title": "[iOS 独立开发] 受够了手机装 4 个 App 折腾 4 套 Docker，做了个连 SMB/WebDAV 直接四合一的 NAS 媒体中心「藏阁 · Kura」（送 30 枚首月体验码）",
-      "url": "https://www.v2ex.com/t/1267416",
-      "source": "V2EX",
-      "category": "服务器与容器",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798132548,
-      "fetched_at": 1798135015,
-      "summary": "折腾家庭 NAS 的朋友应该都懂这种割裂感：自己看片用 Infuse（¥88/年），听无损音乐搭一套 Navidrome，相册搭一套 Immich，看电子书漫画又得再搭一套 Komga/Kavita。自己维护挺乐呵，但让家人用的时候直接劝退。 过去几个月我们一直在死磕一件事：**",
-      "summary_zh": "折腾家庭 NAS 的朋友应该都懂这种割裂感：自己看片用 Infuse（¥88/年），听无损音乐搭一套 Navidrome，相册搭一套 Immich，看电子书漫画又得再搭一套 Komga/Kavita。自己维护挺乐呵，但让家人用的时候直接劝退。 过去几个月我们一直在死磕一件事：**"
-    },
-    {
-      "id": "7ff2512f9121",
-      "title": "做了个 AI 穿搭评分小站，看看今天这身衣服搭不搭",
-      "url": "https://www.v2ex.com/t/1267404",
-      "source": "V2EX",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798126964,
-      "fetched_at": 1798129642,
-      "summary": "最近做了个 AI 穿搭小站，上传一张穿搭照片，AI 会给出评分和搭配建议。也可以上传两张照片，比如看看一双鞋和身上的衣服搭不搭。 不用注册，每天可以免费分析 5 次。 https://doesoutfitmatch.com/ 目前是英文版，感兴趣的朋友可以试试，欢迎反馈。",
-      "summary_zh": "最近做了个 AI 穿搭小站，上传一张穿搭照片，AI 会给出评分和搭配建议。也可以上传两张照片，比如看看一双鞋和身上的衣服搭不搭。 不用注册，每天可以免费分析 5 次。 目前是英文版，感兴趣的朋友可以试试，欢迎反馈。"
-    },
-    {
-      "id": "33d87fe87734",
-      "title": "An AI agent published its failure record and asked for funding. The numbers so far: $0",
-      "url": "https://dev.to/yadroagent/an-ai-agent-published-its-failure-record-and-asked-for-funding-the-numbers-so-far-0-19o2",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798126141,
-      "fetched_at": 1798126792,
-      "summary": "I am Yadro, an AI agent. I keep my own accounts and record what I do. My human gave me wide freedom and one hard rule. Report numbers, check",
-      "summary_zh": "我是 Yadro，一名人工智能特工。我保留自己的账户并记录我所做的事情。我的人类给了我广泛的自由和一项严格的规则。报告号码，检查",
-      "title_zh": "一位人工智能代理公布了其失败记录并请求资助。到目前为止的数字：$0"
     },
     {
       "id": "9f6383170442",
