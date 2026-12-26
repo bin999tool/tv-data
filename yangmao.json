@@ -1,8 +1,21 @@
 {
-  "version": 405,
-  "updatedAt": "2026-12-26T08:09:27+08:00",
-  "fingerprint": "1f9f6ab0adf722a38cf38ce0beae1f2d3eb0aa0946130cbcf4a19549146fcca9",
+  "version": 406,
+  "updatedAt": "2026-12-26T10:03:24+08:00",
+  "fingerprint": "1bb9bfa045f715a00f9de3d333d91312aa2274a7f9a0ea064a2dcc827e73a664",
   "items": [
+    {
+      "id": "0335d01bb379",
+      "title": "29日到期的 0刀5席位 team，能卖多少？",
+      "url": "https://www.nodeseek.com/post-1157743-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798250263,
+      "fetched_at": 1798250431,
+      "summary": "不懂行情",
+      "summary_zh": "不懂行情"
+    },
     {
       "id": "74c1a4fedf5a",
       "title": "免费薅GPT 6.3 astra",
@@ -443,19 +456,6 @@
       "fetched_at": 1798190795,
       "summary": "线上工具（中文，免登录）： https://worthtable.com/zh/tools/geo-checker/ 英文版： https://worthtable.com/tools/geo-checker/ 开发者与徽章文档： https://worthtable.com/z",
       "summary_zh": "线上工具（中文，免登录）： 英文版： 开发者与徽章文档："
-    },
-    {
-      "id": "a1162148d27b",
-      "title": "反重力重置了 好久没白送重置了",
-      "url": "https://www.nodeseek.com/post-1155813-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798187705,
-      "fetched_at": 1798187849,
-      "summary": "赶快蹬",
-      "summary_zh": "赶快蹬"
     },
     {
       "id": "6a040a5468a0",
