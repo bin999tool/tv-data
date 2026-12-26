@@ -1,8 +1,35 @@
 {
-  "version": 416,
-  "updatedAt": "2026-12-26T19:05:25+08:00",
-  "fingerprint": "3579d28e653a37838e37880388d8cde4f97c64340d3370a69c372308e32c9cba",
+  "version": 417,
+  "updatedAt": "2026-12-26T19:39:21+08:00",
+  "fingerprint": "95fb705296ddabc6a052eb7a256008c050f1625df1e77f218a39d7a7a53177dd",
   "items": [
+    {
+      "id": "cbd89707f856",
+      "title": "羊毛情报站更新：70条，Epic《死亡循环》今晚24点前免费领（12月26日）",
+      "url": "https://www.nodeseek.com/post-1158952-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "2026-12-26",
+      "ts": 1798284813,
+      "fetched_at": 1798285103,
+      "summary": "刚新上2条：TinkMail免费邮箱10GB支持IMAP、Pabbel免费10GB邮箱+网盘。Epic今天《死亡循环》今晚24:00前领了永久保留。共70条https://nakayama.us.ci欢迎分享羊毛、提建议，想多加AI中转站羊毛的也说说。",
+      "summary_zh": "刚新上2条：TinkMail免费邮箱10GB支持IMAP、Pabbel免费10GB邮箱+网盘。Epic今天《死亡循环》今晚24:00前领了永久保留。共70条"
+    },
+    {
+      "id": "b003b9eae8fe",
+      "title": "hostQ: free, open source hosting panel for 1 GB VPSes (AGPL, beta), looking for feedback",
+      "url": "https://lowendtalk.com/discussion/225571/hostq-free-open-source-hosting-panel-for-1-gb-vpses-agpl-beta-looking-for-feedback",
+      "source": "LowEndTalk",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798282977,
+      "fetched_at": 1798285103,
+      "summary": "Hi all, I've been building hostQ, a free hosting panel for small servers. It's meant for a VPS with 1 vCPU and 1 GB RAM. It's still beta, an",
+      "summary_zh": "大家好，我一直在构建 hostQ，一个用于小型服务器的免费托管面板。它适用于具有 1 个 vCPU 和 1 GB RAM 的 VPS。它仍然是测试版，",
+      "title_zh": "hostQ：适用于 1 GB VPS 的免费开源托管面板（AGPL，测试版），寻求反馈"
+    },
     {
       "id": "6f9e15d974bb",
       "title": "I let my AI agent claim a free server, build a hotspot monitor, and run my blog",
@@ -526,19 +553,6 @@
       "summary": "Originally published on the Eden AI blog . Key takeaways Data Anonymization is the process of protecting private or sensitive information by",
       "title_zh": "热门免费图像嵌入工具、API 和开源模型",
       "summary_zh": "最初发布于 Eden AI 博客。关键要点 数据匿名化是通过以下方式保护私人或敏感信息的过程："
-    },
-    {
-      "id": "e20b274ccf32",
-      "title": "gpt免费一席位",
-      "url": "https://www.nodeseek.com/post-1157419-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798221877,
-      "fetched_at": 1798222996,
-      "summary": "原来昨天有免费一席位的优惠码可以多次被使用这是bug啊完全错过了啊论坛没看到有人提",
-      "summary_zh": "原来昨天有免费一席位的优惠码可以多次被使用这是bug啊完全错过了啊论坛没看到有人提"
     },
     {
       "id": "094c068c324a",
