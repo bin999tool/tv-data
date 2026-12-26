@@ -1,8 +1,21 @@
 {
-  "version": 407,
-  "updatedAt": "2026-12-26T10:51:35+08:00",
-  "fingerprint": "0b8bd7c5a44a146184cd8198b6d19c5875ea400a77838eb52170924c965bf296",
+  "version": 408,
+  "updatedAt": "2026-12-26T11:37:46+08:00",
+  "fingerprint": "cae9254dd95aafc34886ee09da74faaac4515f6103f6405986166011d292cd54",
   "items": [
+    {
+      "id": "6eba88192b11",
+      "title": "和孩子一起用 AI 做了一个小游戏",
+      "url": "https://www.v2ex.com/t/1267757",
+      "source": "V2EX",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798255912,
+      "fetched_at": 1798256236,
+      "summary": "和孩子用 Muse 一起做了个小游戏： 单词大战（拼音）.com。 让孩子亲身体验到了 AI 不只是聊天答题，生成个图片，还能把脑子里的想法，一步步变成真正能玩的作品，收获颇多，也分享给大家，希望能给大家带来一点灵感 代码放在 cloudflare，免费套餐。",
+      "summary_zh": "和孩子用 Muse 一起做了个小游戏： 单词大战（拼音）.com。 让孩子亲身体验到了 AI 不只是聊天答题，生成个图片，还能把脑子里的想法，一步步变成真正能玩的作品，收获颇多，也分享给大家，希望能给大家带来一点灵感 代码放在 cloudflare，免费套餐。"
+    },
     {
       "id": "4b6223d67dc8",
       "title": "抛弃 Electron，拥抱 Rust：我给 Windows 写了一款类 Infuse 的原生 4K HDR 播放器（送 15 枚终身 Pro 码）",
@@ -713,19 +726,6 @@
       "summary": "AI smut writer guide: free limits and settings for 10 tools, plus 12 story prompts to copy. Write free, no card: https://spicylores.ai/?utm_",
       "title_zh": "SpicyLores/ai-smut-writer：AI 色情内容作家指南：10 种工具的免费限制和设置，以及 12 个故事提示可供复制。免费书写，无卡：https://spicylores.ai/?utm_",
       "summary_zh": "AI 色情内容作家指南：10 种工具的免费限制和设置，以及 12 个故事提示可供复制。免费书写，无卡：https://spicylores.ai/?utm_"
-    },
-    {
-      "id": "197e83d616cc",
-      "title": "给 Vale Free Drive 做了个网页版上手指南，先解决上车后按 W 没反应的问题",
-      "url": "https://www.v2ex.com/t/1267373",
-      "source": "V2EX",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798114491,
-      "fetched_at": 1798117333,
-      "summary": "Vale Free Drive 是 Morax_hub 做的一款林间自由驾驶游戏。我做了个[独立攻略页](https://valefreedrive.ink/?utm_source=v2ex.com&utm_medium=community&utm_campaign=v2ex_c",
-      "summary_zh": "Vale Free Drive 是 Morax_hub 做的一款林间自由驾驶游戏。我做了个[独立攻略页]("
     },
     {
       "id": "8a67de3e327f",
