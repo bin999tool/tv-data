@@ -1,8 +1,47 @@
 {
-  "version": 411,
-  "updatedAt": "2026-12-26T14:46:57+08:00",
-  "fingerprint": "acced45a5d1e0f72526e797258b340dac54a532a96c70c2eec2d66ba64cdac01",
+  "version": 412,
+  "updatedAt": "2026-12-26T15:41:13+08:00",
+  "fingerprint": "771325145619378b28fd31b28366dcb10e5cf82f035afeb74899c06a038c229f",
   "items": [
+    {
+      "id": "658165d49fde",
+      "title": "做了一个给 AI 编程用的 React / Tailwind 动效资产库 Kine，解决 AI 写官网总像模板的问题（含 6 款免登录免费组件）",
+      "url": "https://www.v2ex.com/t/1267792",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798268575,
+      "fetched_at": 1798270824,
+      "summary": "做独立产品的时候，最近基本都在用 Cursor / Lovable / v0 搭落地页。跑通业务很快，但每次写完官网都会卡在同一个地方：布局工整，但一眼「AI 模板味」——缺有质感的微交互、物理阻尼和光影层次。想自己手写 Framer Motion 或调贝塞尔曲线，又太费时间；直",
+      "summary_zh": "做独立产品的时候，最近基本都在用 Cursor / Lovable / v0 搭落地页。跑通业务很快，但每次写完官网都会卡在同一个地方：布局工整，但一眼「AI 模板味」——缺有质感的微交互、物理阻尼和光影层次。想自己手写 Framer Motion 或调贝塞尔曲线，又太费时间；直"
+    },
+    {
+      "id": "21c308dbbc68",
+      "title": "做了个免费纯前端的邮票生成器，想看看大家会挑今年的哪张照片",
+      "url": "https://www.v2ex.com/t/1267791",
+      "source": "V2EX",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798268312,
+      "fetched_at": 1798270824,
+      "summary": "https://xsame.cn/app-008-PixelGo-privacy/stamp.html 如果今年只能留一张旅行照，你会选哪张？ 我给它做了个邮票框。地点那栏可以填「青岛」，也可以填「差点没赶上的末班车」。我更喜欢后面这个。 浏览器里用 Canvas 把照片压成四种",
+      "summary_zh": "如果今年只能留一张旅行照，你会选哪张？ 我给它做了个邮票框。地点那栏可以填「青岛」，也可以填「差点没赶上的末班车」。我更喜欢后面这个。 浏览器里用 Canvas 把照片压成四种"
+    },
+    {
+      "id": "7a0eab573982",
+      "title": "分享朋友做的影音客户端 Entryway，全平台永久免费，支持 Emby、Jellyfin、Plex、飞牛影视、极影视、IPTV 等",
+      "url": "https://www.v2ex.com/t/1267789",
+      "source": "V2EX",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798267737,
+      "fetched_at": 1798270824,
+      "summary": "跟大家分享一下朋友一直在打磨的家庭媒体库客户端 **Entryway**。 > 一扇门，通往你的全部影音。 先说几个重点： - **全平台永久免费**：无订阅、无内购、无功能付费墙，也没有广告和遥测。客户端目前闭源，不内置影视或音乐资源。Android 手机 / 平板、Andro",
+      "summary_zh": "跟大家分享一下朋友一直在打磨的家庭媒体库客户端 **Entryway**。 > 一扇门，通往你的全部影音。 先说几个重点： - **全平台永久免费**：无订阅、无内购、无功能付费墙，也没有广告和遥测。客户端目前闭源，不内置影视或音乐资源。Android 手机 / 平板、Andro"
+    },
     {
       "id": "bdc1ac2ac299",
       "title": "在申请美卡 c1，有邀请码的佬可以分享领 100啦",
@@ -578,32 +617,6 @@
       "summary_zh": "做信息解说 / 短视频配图时一直有个痛点：用 AI 视频模型生成带文字、数字和图表的片段，经常文字乱码，改一个数字就得重新抽卡烧积分。 所以做了 **AnimCut**，换了确定性代码渲染的思路——完全在浏览器本地用 HTML5 Canvas 2D + `d3-geo` + We"
     },
     {
-      "id": "0eb956a660c7",
-      "title": "第一次 在 App Store 上架了免费的套圈的游戏，求大家试玩",
-      "url": "https://www.v2ex.com/t/1267495",
-      "source": "V2EX",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798167099,
-      "fetched_at": 1798169633,
-      "summary": "第一次开发游戏新，花了 2 周时间做了个套圈的游戏，上架了海外 app store， 希望大家试玩，方便的话也可以给我应用评分一下，感谢 [游戏简介&官网 游戏下载地址如下：](https://paperspawn.com/zh-hans/) https://paperspawn",
-      "summary_zh": "第一次开发游戏新，花了 2 周时间做了个套圈的游戏，上架了海外 app store， 希望大家试玩，方便的话也可以给我应用评分一下，感谢 [游戏简介&官网 游戏下载地址如下：]("
-    },
-    {
-      "id": "9884a62938fa",
-      "title": "做了个只看「今天还能花多少钱」的记账 App：余度（无广告 / 纯本地），送 10 个终身码",
-      "url": "https://www.v2ex.com/t/1267493",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798167081,
-      "fetched_at": 1798169633,
-      "summary": "提前祝大家周末愉快 👋 以前用过好几款记账软件，记来记去总觉得不太对劲——它们大多只管记你「已经花了多少钱」，月底拉出一张总账，花都花了再看其实也没啥用，反而挺添堵的。再加上开屏广告、强制注册和各种理财推销，用一阵就弃了。 后来干脆换了个思路，自己做了「余度（SpareDay）」",
-      "summary_zh": "提前祝大家周末愉快 👋 以前用过好几款记账软件，记来记去总觉得不太对劲——它们大多只管记你「已经花了多少钱」，月底拉出一张总账，花都花了再看其实也没啥用，反而挺添堵的。再加上开屏广告、强制注册和各种理财推销，用一阵就弃了。 后来干脆换了个思路，自己做了「余度（SpareDay）」"
-    },
-    {
       "id": "55c405c546f2",
       "title": "I scan OpenRouter's free models every day. Today's list: 15 entries, 13 real models, 0 I'd trust blindly.",
       "url": "https://dev.to/kongmuse/i-scan-openrouters-free-models-every-day-todays-list-15-entries-13-real-models-0-id-trust-4996",
@@ -630,19 +643,6 @@
       "summary": "I'm building Deskforgeon , a free desktop tool for Windows. It gathers the icons scattered over your desktop into a few boxes, and puts card",
       "summary_zh": "我正在构建 Deskforgeon ，一个适用于 Windows 的免费桌面工具。它将分散在桌面上的图标收集到几个盒子中，并将卡片放入",
       "title_zh": "我将窗口移至底部，然后它从桌面上消失了"
-    },
-    {
-      "id": "fb57bdf8cdbe",
-      "title": "一个新兴论坛社区，给独立开发者免费建产品页和专属讨论区，谷歌收录快",
-      "url": "https://www.v2ex.com/t/1267440",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798159763,
-      "fetched_at": 1798160234,
-      "summary": "最近在做的一个偏开发者和工具向的中文社区 devs.you，冷启动跌跌撞撞跑了一周，目前慢慢有几位独立开发者和官方团队入驻进来了。 这站目前只干两件具体的事： 1. 按产品聚合中文更新日志和踩坑讨论：比如 Claude Code、Google Antigravity、Cursor",
-      "summary_zh": "最近在做的一个偏开发者和工具向的中文社区 devs.you，冷启动跌跌撞撞跑了一周，目前慢慢有几位独立开发者和官方团队入驻进来了。 这站目前只干两件具体的事： 1. 按产品聚合中文更新日志和踩坑讨论：比如 Claude Code、Google Antigravity、Cursor"
     },
     {
       "id": "b63e9db9dc94",
