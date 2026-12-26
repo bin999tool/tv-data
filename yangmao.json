@@ -1,8 +1,35 @@
 {
-  "version": 410,
-  "updatedAt": "2026-12-26T13:12:20+08:00",
-  "fingerprint": "8a532663d74c0a1f3ace4be48cff49753542fc415b3c04fde84357373df65c8d",
+  "version": 411,
+  "updatedAt": "2026-12-26T14:46:57+08:00",
+  "fingerprint": "acced45a5d1e0f72526e797258b340dac54a532a96c70c2eec2d66ba64cdac01",
   "items": [
+    {
+      "id": "bdc1ac2ac299",
+      "title": "在申请美卡 c1，有邀请码的佬可以分享领 100啦",
+      "url": "https://www.nodeseek.com/post-1158312-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798267275,
+      "fetched_at": 1798267574,
+      "summary": "itin刚申请下来，准备进军c1。有好些的住宅地址租赁平台吗（要纯净高些os：地址可以收邮件吗还是需要另买一个收件地址）。据说现在老用户拉新可以送100u，有已经有邀请码的佬可以在评论区分享互助啦（给我也来一个）",
+      "summary_zh": "itin刚申请下来，准备进军c1。有好些的住宅地址租赁平台吗（要纯净高些os：地址可以收邮件吗还是需要另买一个收件地址）。据说现在老用户拉新可以送100u，有已经有邀请码的佬可以在评论区分享互助啦（给我也来一个）"
+    },
+    {
+      "id": "6479bbb73227",
+      "title": "A free preflight checker for Rojo-based Roblox games",
+      "url": "https://dev.to/adigoat2005tech/a-free-preflight-checker-for-rojo-based-roblox-games-4e63",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798267064,
+      "fetched_at": 1798267574,
+      "summary": "Before opening Roblox Studio, a missing source path or conflicting init script can make a Rojo build fail. Roblox DevKit is a free, MIT-lice",
+      "summary_zh": "在打开 Roblox Studio 之前，缺少源路径或冲突的初始化脚本可能会导致 Rojo 构建失败。 Roblox DevKit 是一款免费的 MIT 许可证",
+      "title_zh": "基于 Rojo 的 Roblox 游戏的免费飞行前检查器"
+    },
     {
       "id": "57294d20c3a6",
       "title": "免费.com域名拿到手",
@@ -446,19 +473,6 @@
       "summary_zh": "大家好，我是 alin，全栈开发，在印刷行业做信息化系统。最近让 AI 写了一套 macOS 原生全家桶，代码主要是 AI 写的，我负责提需求、定方案、测试把关；这篇帖子也是 AI 起草的，我看过没毛病就发了。 全家桶共四个，统一 Swift 原生、零第三方依赖、纯本地、一个 H"
     },
     {
-      "id": "a0a29c3adaa9",
-      "title": "naranja 圣诞节限时抢购帖",
-      "url": "https://www.nodeseek.com/post-1156736-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798204594,
-      "fetched_at": 1798204717,
-      "summary": "4GB内存+75GBNVMeRAID10—每年仅需29欧元！规格详情CPU2个虚拟CPU—AMDEPYC7452内存4GB存储75GBNVMeRAID10网络1Gbps端口流量每月10TBIPv4包含1个专用IPv4地址IPv6可按需申请获取免费的/64IPv6子网（不自动分配）",
-      "summary_zh": "4GB内存+75GBNVMeRAID10—每年仅需29欧元！规格详情CPU2个虚拟CPU—AMDEPYC7452内存4GB存储75GBNVMeRAID10网络1Gbps端口流量每月10TBIPv4包含1个专用IPv4地址IPv6可按需申请获取免费的/64IPv6子网（不自动分配）"
-    },
-    {
       "id": "5ce33ce0a481",
       "title": "[开源自荐] 截图、录屏、AI 翻译、OCR、剪贴板管理，压进不到 10 MB 的 Mac 应用",
       "url": "https://www.v2ex.com/t/1267676",
@@ -656,20 +670,6 @@
       "fetched_at": 1798154735,
       "summary": "",
       "title_zh": "Show HN：用于加密货币交易所上架和下架的免费 API 和 MCP 服务器"
-    },
-    {
-      "id": "1c2c9fde2396",
-      "title": "VeriCrate v0.3.3: vericrate.dev, Ed25519 Catalog Signing, PEP 578 Sandbox & Lean 4.35+ Export Kernel Replay",
-      "url": "https://dev.to/kpcpark/vericrate-v033-vericratedev-ed25519-catalog-signing-pep-578-sandbox-lean-435-export-553",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798146638,
-      "fetched_at": 1798147367,
-      "summary": "VeriCrate v0.3.3 is now live at vericrate.dev — 100% free and open-source (MIT) across PyPI ( vericrate==0.3.3 ), npm ( vericrate@0.3.3 , @v",
-      "title_zh": "VeriCrate v0.3.3：vericrate.dev、Ed25519 目录签名、PEP 578 沙箱和 Lean 4.35+ 导出内核重放",
-      "summary_zh": "VeriCrate v0.3.3 现已在 vericrate.dev 上线 — 100% 免费且开源 (MIT)，跨 PyPI ( vericrate==0.3.3 )、npm ( vericrate@0.3.3 、 @v"
     },
     {
       "id": "736b69d785cc",
