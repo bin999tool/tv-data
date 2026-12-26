@@ -1,8 +1,21 @@
 {
-  "version": 412,
-  "updatedAt": "2026-12-26T15:41:13+08:00",
-  "fingerprint": "771325145619378b28fd31b28366dcb10e5cf82f035afeb74899c06a038c229f",
+  "version": 413,
+  "updatedAt": "2026-12-26T16:29:12+08:00",
+  "fingerprint": "b18bc2ddaab49ba76b36ee0fa90233e21ac0c0653f99c4770111cf26ef22e2e5",
   "items": [
+    {
+      "id": "3c9b6096f425",
+      "title": "好奇大家都用什么git服务，有推荐的么",
+      "url": "https://www.nodeseek.com/post-1158547-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798273098,
+      "fetched_at": 1798273711,
+      "summary": "RT，我现在不知道给自己的项目用什么git服务比较好了GITHUB免费稳定，但一是private仓库限制比较多，代码太多文件太大还有可能封号。最担心的是数据泄露。GITHUB至今好像还在扫private仓库喂AI。。有点阔怕自建的话自建过gitea，嘎嘎好用，但是。。。今年十月被",
+      "summary_zh": "RT，我现在不知道给自己的项目用什么git服务比较好了GITHUB免费稳定，但一是private仓库限制比较多，代码太多文件太大还有可能封号。最担心的是数据泄露。GITHUB至今好像还在扫private仓库喂AI。。有点阔怕自建的话自建过gitea，嘎嘎好用，但是。。。今年十月被"
+    },
     {
       "id": "658165d49fde",
       "title": "做了一个给 AI 编程用的 React / Tailwind 动效资产库 Kine，解决 AI 写官网总像模板的问题（含 6 款免登录免费组件）",
@@ -485,18 +498,6 @@
       "summary": "Agent Atelier Hub ( YONAGIE/agent-atelier-hub , 100% free and open-source under Apache-2.0) is a self-hosted online multiplayer AI group cha",
       "summary_zh": "Agent Atelier Hub ( YONAGIE/agent-atelier-hub , Apache-2.0下100%免费开源) 是一个自托管的在线多人AI群聊",
       "title_zh": "Agent Atelier Hub：适用于 Claude Code、Codex、Gemini 和远程 VPS 代理的开源多人游戏室"
-    },
-    {
-      "id": "e5f5dc525323",
-      "title": "80出个Tamago HKT老款免费鸡",
-      "url": "https://www.nodeseek.com/post-1156861-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798207434,
-      "fetched_at": 1798207759,
-      "summary": ""
     },
     {
       "id": "b20a7e7a6ca4",
@@ -1221,20 +1222,6 @@
       "fetched_at": 1797722597,
       "summary": "",
       "title_zh": "Show HN：一个免费工具，用简单的英语解释医疗费用"
-    },
-    {
-      "id": "a40f3c57385b",
-      "title": "Looking for a free sponsored Linux VPS for a personal game localization project",
-      "url": "https://lowendtalk.com/discussion/225218/looking-for-a-free-sponsored-linux-vps-for-a-personal-game-localization-project",
-      "source": "LowEndTalk",
-      "category": "服务器与容器",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797668042,
-      "fetched_at": 1797668635,
-      "summary": "Hello everyone, I am from Vietnam and I am currently working on a personal Vietnamese localization project for an older mobile MMORPG called",
-      "title_zh": "为个人游戏本地化项目寻找免费赞助的 Linux VPS",
-      "summary_zh": "大家好，我来自越南，目前正在为一款名为 MMORPG 的旧手机进行个人越南本地化项目"
     }
   ],
   "held": []
