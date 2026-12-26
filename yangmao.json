@@ -1,8 +1,48 @@
 {
-  "version": 421,
-  "updatedAt": "2026-12-26T22:26:40+08:00",
-  "fingerprint": "c3f8ddea1cba4fe2d09ba1e6bf4fba911773300c3d7c13dbd1422fa9d81c1498",
+  "version": 422,
+  "updatedAt": "2026-12-26T23:03:25+08:00",
+  "fingerprint": "90a2ccb03d03f2bdc921cfad7b5d1d3132c16999fd7780a9ee723ca1833e5590",
   "items": [
+    {
+      "id": "eed7a6d6289d",
+      "title": "做了个 Vibe Coding 16 型人格测试，免费，不用登录, 2 分钟出结果",
+      "url": "https://www.v2ex.com/t/1267869",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798297082,
+      "fetched_at": 1798297203,
+      "summary": "花了一周做了个小测试，发来分享创造，也顺便给自己留个记录。 https://vbti.memoryit.dev 免费的，打开就能测。一共 20 道题，大概 2 分钟，测完会生成一张可以保存的结果卡。 平时看大家和 AI 配合的习惯差得还挺大的，就按四个维度分了 16 种类型： -",
+      "summary_zh": "花了一周做了个小测试，发来分享创造，也顺便给自己留个记录。 免费的，打开就能测。一共 20 道题，大概 2 分钟，测完会生成一张可以保存的结果卡。 平时看大家和 AI 配合的习惯差得还挺大的，就按四个维度分了 16 种类型： -"
+    },
+    {
+      "id": "63f75c951c45",
+      "title": "Developers Are Fed Up: The Silent AI Subscription Squeeze (And Why PAYG Wins)",
+      "url": "https://dev.to/01gate-com/developers-are-fed-up-the-silent-ai-subscription-squeeze-and-why-payg-wins-hdc",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798297000,
+      "fetched_at": 1798297203,
+      "summary": "Scroll Reddit, X, or any developer Discord for five minutes and you'll see the exact same rant: \"On the free trial it felt endless. A month",
+      "summary_zh": "滚动 Reddit、X 或任何开发者 Discord 五分钟，你会看到完全相同的咆哮：“在免费试用中，感觉无穷无尽。一个月",
+      "title_zh": "开发者厌倦了：无声的 AI 订阅挤压（以及为什么 PAYG 获胜）"
+    },
+    {
+      "id": "1f7c3ce4e11a",
+      "title": "做了一个免费在线国际象棋局势分析工具 ChessSolver，顺手把 MCP Server 也开源上线了",
+      "url": "https://www.v2ex.com/t/1267868",
+      "source": "V2EX",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798296363,
+      "fetched_at": 1798297203,
+      "summary": "最近做了一个轻量的国际象棋局势分析小站，顺手给 AI 助手接了一套公开免费的 MCP Server，来 V 站分享一下，欢迎大家拍砖。 在线地址：chesssolver.org MCP 开源仓库：github.com/docdonald/chesssolver-mcp 做了什么",
+      "summary_zh": "最近做了一个轻量的国际象棋局势分析小站，顺手给 AI 助手接了一套公开免费的 MCP Server，来 V 站分享一下，欢迎大家拍砖。 在线地址：chesssolver.org MCP 开源仓库：github.com/docdonald/chesssolver-mcp 做了什么"
+    },
     {
       "id": "9573cb4f7fde",
       "title": "Sub-12ms Edge Bot & Crawler Filtering on Cloudflare Workers (ASN, TLS/JA3 & Click-ID Verification, $0/mo)",
@@ -14,8 +54,8 @@
       "ts": 1798293751,
       "fetched_at": 1798295165,
       "summary": "Paying $200–$400/mo for hosted traffic-filtering SaaS adds 80–150ms of origin round-trip latency and puts every campaign domain behind share",
-      "summary_zh": "每月支付 200-400 美元购买托管流量过滤 SaaS 会增加 80-150 毫秒的原始往返延迟，并将每个营销活动域置于共享之后",
-      "title_zh": "Cloudflare Workers 上的 12 毫秒以下边缘机器人和爬虫过滤（ASN、TLS/JA3 和 Click-ID 验证，0 美元/月）"
+      "title_zh": "Cloudflare Workers 上的 12 毫秒以下边缘机器人和爬虫过滤（ASN、TLS/JA3 和 Click-ID 验证，0 美元/月）",
+      "summary_zh": "每月支付 200-400 美元购买托管流量过滤 SaaS 会增加 80-150 毫秒的原始往返延迟，并将每个营销活动域置于共享之后"
     },
     {
       "id": "c01df5693c69",
@@ -609,6 +649,20 @@
       "summary_zh": "披露：本文包含 Apify 的附属链接，解释如下。如果您通过它购买，我们可能会赚取佣金"
     },
     {
+      "id": "ab1278da2145",
+      "title": "celticmatheus/claude-new-shorts-channels：Free Claude Code skill that finds new YouTube channels with viral Shorts. Publi",
+      "url": "https://github.com/celticmatheus/claude-new-shorts-channels",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798215470,
+      "fetched_at": 1798297203,
+      "summary": "Free Claude Code skill that finds new YouTube channels with viral Shorts. Public data from the official YouTube Data API, with your own free",
+      "title_zh": "celticmatheus/claude-new-shorts-channels：免费的 Claude Code 技能可通过病毒式 Shorts 找到新的 YouTube 频道。来自官方 YouTube 数据 API 的公共数据，以及您自己",
+      "summary_zh": "免费的 Claude Code 技能可通过病毒式 Shorts 找到新的 YouTube 频道。来自官方 YouTube 数据 API 的公共数据，以及您自己的免费数据"
+    },
+    {
       "id": "5f3760223598",
       "title": "Agent Atelier Hub: An Open-Source Multiplayer Room for Claude Code, Codex, Gemini, and Remote VPS Agents",
       "url": "https://dev.to/yonagi/agent-atelier-hub-an-open-source-multiplayer-room-for-claude-code-codex-gemini-and-remote-vps-3bmh",
@@ -687,46 +741,6 @@
       "fetched_at": 1798193709,
       "summary": "年底大家都在做年度总结，但好像还没有 AI 的年度总结。受到佬友的妙妙提示词启发，觉得很有趣，于是折腾了一个纯本地、开源免费的小工具 年度 AI 搭子，把它做成一场有温度的小剧场，过程还挺有趣的，欢迎各位品尝。 https://schemingboy.github.io/ai-d",
       "summary_zh": "年底大家都在做年度总结，但好像还没有 AI 的年度总结。受到佬友的妙妙提示词启发，觉得很有趣，于是折腾了一个纯本地、开源免费的小工具 年度 AI 搭子，把它做成一场有温度的小剧场，过程还挺有趣的，欢迎各位品尝。"
-    },
-    {
-      "id": "129b51602ae6",
-      "title": "开源自荐：MQDesk 轻量、顺手的桌面 MQTT 调试工具（Win / macOS / Linux ）",
-      "url": "https://www.v2ex.com/t/1267652",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798190616,
-      "fetched_at": 1798190795,
-      "summary": "做物联网联调时，经常要同时连多个 Broker、反复切换环境参数、给 JSON 拼时间戳和序号，偶尔还得看 GBK 编码。顺手写了个开源、免费的桌面 MQTT 客户端 **MQDesk**（Go + React + 原生 WebView，MIT 协议），目前已发布 **v0.2.",
-      "summary_zh": "做物联网联调时，经常要同时连多个 Broker、反复切换环境参数、给 JSON 拼时间戳和序号，偶尔还得看 GBK 编码。顺手写了个开源、免费的桌面 MQTT 客户端 **MQDesk**（Go + React + 原生 WebView，MIT 协议），目前已发布 **v0.2."
-    },
-    {
-      "id": "9f7af1ff5bc9",
-      "title": "做了一个免费免登录的 GEO（AI 搜索可读性）在线检测工作台，顺带开源了本地 CLI / MCP 工具箱",
-      "url": "https://www.v2ex.com/t/1267640",
-      "source": "V2EX",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798188787,
-      "fetched_at": 1798190795,
-      "summary": "线上工具（中文，免登录）： https://worthtable.com/zh/tools/geo-checker/ 英文版： https://worthtable.com/tools/geo-checker/ 开发者与徽章文档： https://worthtable.com/z",
-      "summary_zh": "线上工具（中文，免登录）： 英文版： 开发者与徽章文档："
-    },
-    {
-      "id": "6a040a5468a0",
-      "title": "Stop letting your LLM guess bag counts: a free MCP server for DIY material maths",
-      "url": "https://dev.to/povib/stop-letting-your-llm-guess-bag-counts-a-free-mcp-server-for-diy-material-maths-2hpi",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798187608,
-      "fetched_at": 1798190795,
-      "summary": "Disclosure: I build Povib , free DIY material calculators. Every developer who has asked a chatbot for a material estimate knows the failure",
-      "summary_zh": "披露：我构建了 Povib，免费的 DIY 材料计算器。每个向聊天机器人询问材料估算的开发人员都知道失败的原因",
-      "title_zh": "别让你的法学硕士猜测袋子的数量：一个免费的 MCP 服务器，用于 DIY 材料数学"
     },
     {
       "id": "200fa2c412d9",
@@ -1002,20 +1016,6 @@
       "summary": "If you still have CentOS 7 servers running sites on Remi's PHP 7.4, you have probably noticed that Remi's CentOS 7 repository stopped at 7.4",
       "title_zh": "适用于 CentOS 7 的免费签名 PHP 7.4 安全更新（Remi 最新 PHP 7.4 的重建）",
       "summary_zh": "如果您仍然有 CentOS 7 服务器在 Remi 的 PHP 7.4 上运行站点，您可能已经注意到 Remi 的 CentOS 7 存储库停止在 7.4 上"
-    },
-    {
-      "id": "8f027d901dfe",
-      "title": "SciML/VoxelMultigrid.jl：Matrix-free geometric multigrid for diffusion and elasticity on voxel grids, CPU and GPU",
-      "url": "https://github.com/SciML/VoxelMultigrid.jl",
-      "source": "GitHub",
-      "category": "GPU算力",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797990623,
-      "fetched_at": 1798042029,
-      "summary": "Matrix-free geometric multigrid for diffusion and elasticity on voxel grids, CPU and GPU",
-      "title_zh": "SciML/VoxelMultigrid.jl：用于体素网格、CPU 和 GPU 上的扩散和弹性的无矩阵几何多重网格",
-      "summary_zh": "用于体素网格、CPU 和 GPU 上的扩散和弹性的无矩阵几何多重网格"
     },
     {
       "id": "fc8a4a752b40",
