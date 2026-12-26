@@ -1,8 +1,34 @@
 {
-  "version": 406,
-  "updatedAt": "2026-12-26T10:03:24+08:00",
-  "fingerprint": "1bb9bfa045f715a00f9de3d333d91312aa2274a7f9a0ea064a2dcc827e73a664",
+  "version": 407,
+  "updatedAt": "2026-12-26T10:51:35+08:00",
+  "fingerprint": "0b8bd7c5a44a146184cd8198b6d19c5875ea400a77838eb52170924c965bf296",
   "items": [
+    {
+      "id": "4b6223d67dc8",
+      "title": "抛弃 Electron，拥抱 Rust：我给 Windows 写了一款类 Infuse 的原生 4K HDR 播放器（送 15 枚终身 Pro 码）",
+      "url": "https://www.v2ex.com/t/1267747",
+      "source": "V2EX",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798253357,
+      "fetched_at": 1798253458,
+      "summary": "大家好，自己平时用 NAS、Emby 和几个网盘囤片。在 Apple 生态有 Infuse / VidHub，但回到 Windows 主力机上一直找不到太合适的，最近 V 站这类播放器应用也多了起来，想了很久，做都做了，这款专为 Windows 10/11 (64 位) 打造的原",
+      "summary_zh": "大家好，自己平时用 NAS、Emby 和几个网盘囤片。在 Apple 生态有 Infuse / VidHub，但回到 Windows 主力机上一直找不到太合适的，最近 V 站这类播放器应用也多了起来，想了很久，做都做了，这款专为 Windows 10/11 (64 位) 打造的原"
+    },
+    {
+      "id": "ca27d425c05d",
+      "title": "【避坑记录】新手买 IPRoyal 美国静态 ISP 抽到加拿大机房 IP，找客服免费换货成功 + 验货清单",
+      "url": "https://www.nodeseek.com/post-1157842-1",
+      "source": "NodeSeek",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798252870,
+      "fetched_at": 1798253458,
+      "summary": "这两天折腾「美西中转VPS+美国独享静态ISP」链式出口，分享一下在IPRoyal下单和验货的真实踩坑过程，给准备入坑的新手省点学费。1.下单时的几个防多花钱细节选ISPProxies→专属代理（别点成按GB计费的动态住宅池，也别买共享代理）。欺诈评分等级：加了35%选高级版（S",
+      "summary_zh": "这两天折腾「美西中转VPS+美国独享静态ISP」链式出口，分享一下在IPRoyal下单和验货的真实踩坑过程，给准备入坑的新手省点学费。1.下单时的几个防多花钱细节选ISPProxies→专属代理（别点成按GB计费的动态住宅池，也别买共享代理）。欺诈评分等级：加了35%选高级版（S"
+    },
     {
       "id": "0335d01bb379",
       "title": "29日到期的 0刀5席位 team，能卖多少？",
@@ -406,19 +432,6 @@
       "summary_zh": "如題，剛剛把自己刷滿了，再也不用求人了。🤝SONDEV推广与奖励中心━━━━━━━━━━━━━━━━━━━━━━━━━━邀请好友，每邀请一位即可获得免费MuseAITokens！🎁新成员福利：•通过专属链接受邀：加入频道后获得+3BTokens•普通直接注册：+1BTokens💎"
     },
     {
-      "id": "ebeeb01ca7ee",
-      "title": "【贾克斯API 福利+抽奖】我开了个限时免费大肥鱼分组，随时拉闸，速用！抽10个1刀余额，晚上九点开奖",
-      "url": "https://www.nodeseek.com/post-1156106-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798193429,
-      "fetched_at": 1798193709,
-      "summary": "不需要充值，gmail登录就送余额了，足够用这个免费分组了小站地址：https://api.jaxai.top开奖链接",
-      "summary_zh": "不需要充值，gmail登录就送余额了，足够用这个免费分组了小站地址："
-    },
-    {
       "id": "fb1dfb2fd206",
       "title": "年度 AI 搭子：纯本地生成你的 2026 AI 年度回忆（开源免费 / 零上传）",
       "url": "https://www.v2ex.com/t/1267660",
@@ -727,19 +740,6 @@
       "summary": "Add ZexaHosting to hosting platforms list Added ZexaHosting to the list of hosting platforms with details about its free tier.",
       "title_zh": "免费服务清单更新：将 ZexaHosting 添加到托管平台列表 将 ZexaHosting 添加",
       "summary_zh": "将 ZexaHosting 添加到托管平台列表 将 ZexaHosting 添加到托管平台列表，并提供有关其免费套餐的详细信息。"
-    },
-    {
-      "id": "9c3098ca46a9",
-      "title": "自己写了一个不到 2MB 的 Mac 截图工具，支持滚动长截图、原地标注，免费开源",
-      "url": "https://www.v2ex.com/t/1267306",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798099060,
-      "fetched_at": 1798101619,
-      "summary": "之前在 Mac 上截图一直用飞书，后来发现，有时候打开飞书只是为了截个图。 也陆续试过 Snipaste、Shottr、PixPin 等截图工具，各有各的优点。 但我的需求其实很简单： - 像飞书一样，框选后直接编辑，双击复制。 - 支持滚动长截图，截完也能直接标注。 - 轻量、",
-      "summary_zh": "之前在 Mac 上截图一直用飞书，后来发现，有时候打开飞书只是为了截个图。 也陆续试过 Snipaste、Shottr、PixPin 等截图工具，各有各的优点。 但我的需求其实很简单： - 像飞书一样，框选后直接编辑，双击复制。 - 支持滚动长截图，截完也能直接标注。 - 轻量、"
     },
     {
       "id": "60f7ca4f0164",
