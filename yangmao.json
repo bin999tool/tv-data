@@ -1,8 +1,21 @@
 {
-  "version": 439,
-  "updatedAt": "2026-12-27T14:58:41+08:00",
-  "fingerprint": "84456b2417203212db5d97a7a6e7bab77563dbb4e2e64656e487f137a82793d3",
+  "version": 440,
+  "updatedAt": "2026-12-27T15:51:16+08:00",
+  "fingerprint": "cfb1dabfe4730a85afa56e1f696980680db071e6d86f99404623c8f835a30beb",
   "items": [
+    {
+      "id": "d0926f8d0685",
+      "title": "claude第二个号解封",
+      "url": "https://www.nodeseek.com/post-1160805-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798357764,
+      "fetched_at": 1798357828,
+      "summary": "之前用论坛的7天免费pro的链接用了之后要填卡就填了U卡果真触发了Kyc找了个20块钱的韩国kyc链接发了之后反馈说过了claude秒退登录重新登录发现被封了然后申诉2小时解封了但是还是free账号我就俩个号都解封了第一个号都用了好几个月的pro订阅了从没跳过kyc苹果礼品卡续费",
+      "summary_zh": "之前用论坛的7天免费pro的链接用了之后要填卡就填了U卡果真触发了Kyc找了个20块钱的韩国kyc链接发了之后反馈说过了claude秒退登录重新登录发现被封了然后申诉2小时解封了但是还是free账号我就俩个号都解封了第一个号都用了好几个月的pro订阅了从没跳过kyc苹果礼品卡续费"
+    },
     {
       "id": "82421457c11e",
       "title": "80收个 Tamago HKT 免费机",
@@ -443,19 +456,6 @@
       "summary": "Paying $200–$400/mo for hosted traffic-filtering SaaS adds 80–150ms of origin round-trip latency and puts every campaign domain behind share",
       "title_zh": "Cloudflare Workers 上的 12 毫秒以下边缘机器人和爬虫过滤（ASN、TLS/JA3 和 Click-ID 验证，0 美元/月）",
       "summary_zh": "每月支付 200-400 美元购买托管流量过滤 SaaS 会增加 80-150 毫秒的原始往返延迟，并将每个营销活动域置于共享之后"
-    },
-    {
-      "id": "c01df5693c69",
-      "title": "这次gpt0刀business挺好过的",
-      "url": "https://www.nodeseek.com/post-1159291-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798292986,
-      "fetched_at": 1798293104,
-      "summary": "只要套一下Googlepay就可容易成功",
-      "summary_zh": "只要套一下Googlepay就可容易成功"
     },
     {
       "id": "cf22521987e6",
