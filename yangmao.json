@@ -1,8 +1,46 @@
 {
-  "version": 440,
-  "updatedAt": "2026-12-27T15:51:16+08:00",
-  "fingerprint": "cfb1dabfe4730a85afa56e1f696980680db071e6d86f99404623c8f835a30beb",
+  "version": 441,
+  "updatedAt": "2026-12-27T17:17:33+08:00",
+  "fingerprint": "afa3d5be8ed5f37fa99c45d12a4bd92d82a8a0ace479ab6bdef24e6d691f931e",
   "items": [
+    {
+      "id": "be58fbd285cc",
+      "title": "EUK｜OVH法国格拉沃利讷GRA大硬盘nat中奖款首月免费短评",
+      "url": "https://www.nodeseek.com/post-1161012-1",
+      "source": "NodeSeek",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798362982,
+      "fetched_at": 1798362988,
+      "summary": "大硬盘版，先上yabs。再说一下网络，之前买过ovh的vps1，感觉可以平替了，因为我家里有9929，无限流量也可以上网用，tcping大概160ms-170ms之间，iperf3结果是9929的，没有9929的估计只能建站或者套cf了，顺便说下我领完奖以后直接又冲了5元月付非n",
+      "summary_zh": "大硬盘版，先上yabs。再说一下网络，之前买过ovh的vps1，感觉可以平替了，因为我家里有9929，无限流量也可以上网用，tcping大概160ms-170ms之间，iperf3结果是9929的，没有9929的估计只能建站或者套cf了，顺便说下我领完奖以后直接又冲了5元月付非n"
+    },
+    {
+      "id": "a8dad38daf8d",
+      "title": "MUSE 邀请免费送！！",
+      "url": "https://www.nodeseek.com/post-1161005-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798362831,
+      "fetched_at": 1798362988,
+      "summary": ""
+    },
+    {
+      "id": "735a03992ef3",
+      "title": "再抽10台自家的灵车NAT小鸡 404 Cloud",
+      "url": "https://www.nodeseek.com/post-1160997-1",
+      "source": "NodeSeek",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798362654,
+      "fetched_at": 1798362988,
+      "summary": "送10台月付NAT小鸡，随时可能跑路，大家当玩具玩玩就行官网:404.gf送的小鸡配置如下：套餐蒙特利尔MontrealStarter虚拟化KVMvCPU1核心内存1GB月流量2TBIPv4NAT20个端口（据反馈已被墙）IPv6/128宽带200MbpsNodeQuality测",
+      "summary_zh": "送10台月付NAT小鸡，随时可能跑路，大家当玩具玩玩就行官网:404.gf送的小鸡配置如下：套餐蒙特利尔MontrealStarter虚拟化KVMvCPU1核心内存1GB月流量2TBIPv4NAT20个端口（据反馈已被墙）IPv6/128宽带200MbpsNodeQuality测"
+    },
     {
       "id": "d0926f8d0685",
       "title": "claude第二个号解封",
@@ -323,32 +361,6 @@
       "summary_zh": "圣诞抽奖三等奖领的，法国OVHNAT，0.5C/0.5G/10G，免费一个月。NQ如下：💻基本信息++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[1m硬件质量体检报告"
     },
     {
-      "id": "07e1d328425d",
-      "title": "【IP质量留档】圣路易斯神秘免费AT&T留档",
-      "url": "https://www.nodeseek.com/post-1159689-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798304720,
-      "fetched_at": 1798305338,
-      "summary": "2C3G10GNvme",
-      "summary_zh": "（图片内容，点原帖查看）"
-    },
-    {
-      "id": "2e093034e37d",
-      "title": "200元出死邮绑跳二维码的Oracle凤凰城免费机永久 带ARM2U",
-      "url": "https://www.nodeseek.com/post-1159650-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798303329,
-      "fetched_at": 1798303532,
-      "summary": "有两个",
-      "summary_zh": "有两个"
-    },
-    {
       "id": "5cd476ff7d05",
       "title": "Free VPS give away",
       "url": "https://lowendtalk.com/discussion/225579/free-vps-give-away",
@@ -361,19 +373,6 @@
       "summary": "Hello I have the following two VPS, that I do not require anymore, so happy to transfer to anyone who is interested. You will need to pay an",
       "title_zh": "免费赠送VPS",
       "summary_zh": "您好，我有以下两个 VPS，我不再需要了，很高兴转让给任何有兴趣的人。您需要支付"
-    },
-    {
-      "id": "93e2d9616f98",
-      "title": "dl.new 免费每周 10M DeepSeek V4.1 Flash：免绑卡，GitHub 登录实测",
-      "url": "https://www.nodeseek.com/post-1159520-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798299200,
-      "fetched_at": 1798299219,
-      "summary": "分享一个免费羊毛，dl.new，编码agent的模型路由服务，免费档亲测能用。免费额度每周10Mtokens，模型DeepSeekV4.1Flash1214免绑卡，GitHub登录即可（会查GitHub账号年龄防滥用，新号可能受限）用完不扣费，暂停到周一重置领取：注册：https",
-      "summary_zh": "分享一个免费羊毛，dl.new，编码agent的模型路由服务，免费档亲测能用。免费额度每周10Mtokens，模型DeepSeekV4.1Flash1214免绑卡，GitHub登录即可（会查GitHub账号年龄防滥用，新号可能受限）用完不扣费，暂停到周一重置领取：注册：https"
     },
     {
       "id": "778057765978",
