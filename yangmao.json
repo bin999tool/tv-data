@@ -1,8 +1,47 @@
 {
-  "version": 438,
-  "updatedAt": "2026-12-27T14:07:44+08:00",
-  "fingerprint": "793b5b6cbe27401d48853a2e566ffc340bdfb05a81f753a914a63015b0e578e1",
+  "version": 439,
+  "updatedAt": "2026-12-27T14:58:41+08:00",
+  "fingerprint": "84456b2417203212db5d97a7a6e7bab77563dbb4e2e64656e487f137a82793d3",
   "items": [
+    {
+      "id": "82421457c11e",
+      "title": "80收个 Tamago HKT 免费机",
+      "url": "https://www.nodeseek.com/post-1160684-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798354350,
+      "fetched_at": 1798354671,
+      "summary": "1C512MB8G300G有玩腻了的mjj可以卖个给我嘛",
+      "summary_zh": "1C512MB8G300G有玩腻了的mjj可以卖个给我嘛"
+    },
+    {
+      "id": "84e8c05bfb3d",
+      "title": "[抽奖]抽一个Render账号",
+      "url": "https://www.nodeseek.com/post-1160680-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798354139,
+      "fetched_at": 1798354671,
+      "summary": "Render的免费老账号。需要的可玩玩。评论留言即可参加，喜欢请顺手点赞，随意。开奖时间：今天20:00。抽奖链接",
+      "summary_zh": "Render的免费老账号。需要的可玩玩。评论留言即可参加，喜欢请顺手点赞，随意。开奖时间：今天20:00。抽奖链接"
+    },
+    {
+      "id": "7e69ec4c8071",
+      "title": "做了个开源打字练习网站，可以根据平时打字和练习的表现自动出题",
+      "url": "https://www.v2ex.com/t/1267936",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798351580,
+      "fetched_at": 1798354671,
+      "summary": "之前在用 keybr 练习打字，挺喜欢它逐个解锁键位的方式。可惜不支持中文和双拼，于是基于它做了 KeyTrace。 官网链接：https://keytrace.me/ 开源免费，无广告，无需注册，打开网页就能练。 **我还做了一个可选的 Windows 桌面工具，让平时打字的表",
+      "summary_zh": "之前在用 keybr 练习打字，挺喜欢它逐个解锁键位的方式。可惜不支持中文和双拼，于是基于它做了 KeyTrace。 官网链接： 开源免费，无广告，无需注册，打开网页就能练。 **我还做了一个可选的 Windows 桌面工具，让平时打字的表"
+    },
     {
       "id": "b5c6046cbb10",
       "title": "做了个纯浏览器端的免费表情包文字生成器（100+ 模板 / 无水印 / 透明 PNG）",
@@ -433,19 +472,6 @@
       "summary_zh": "由人工智能驱动的自主代理，用于发现 Chromium 中的释放后使用漏洞。 5层管线：CVE分析、静态扫描、dyn"
     },
     {
-      "id": "69fce898b547",
-      "title": "【快讯】PPFlight LIFT S3 未过白补偿",
-      "url": "https://www.nodeseek.com/post-1159168-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798290246,
-      "fetched_at": 1798290615,
-      "summary": "永远可以相信PPFlight【关于新节点LIFT三网精品产品的补偿公告】尊敬的PPFlight用户：经团队研究后，本次销售的基于新机器的LIFT系列在三网完成过白后，会享受以下补偿1、赠送1年有效期重置卡X2。2、按照过白时间进行1:1补偿。3、重置当前流量。目前我们已暂停未过白",
-      "summary_zh": "永远可以相信PPFlight【关于新节点LIFT三网精品产品的补偿公告】尊敬的PPFlight用户：经团队研究后，本次销售的基于新机器的LIFT系列在三网完成过白后，会享受以下补偿1、赠送1年有效期重置卡X2。2、按照过白时间进行1:1补偿。3、重置当前流量。目前我们已暂停未过白"
-    },
-    {
       "id": "0d5eddc7728d",
       "title": "Show HN: Free browser-local AI clipping tool (9:16 Shorts, zero watermark)",
       "url": "https://aiclippingtool.org",
@@ -512,19 +538,6 @@
       "fetched_at": 1798282824,
       "summary": "用 AI 撸了一个免费听歌的音乐网站，支持无损音质。 访问链接：[云音乐 https://kian-ruan.github.io/cloud-music/ ](https://kian-ruan.github.io/cloud-music/) github：[cloud-musi",
       "summary_zh": "用 AI 撸了一个免费听歌的音乐网站，支持无损音质。 访问链接：[云音乐 ]( github：[cloud-musi"
-    },
-    {
-      "id": "fa2ccf04f1cd",
-      "title": "之前的免一席位的48team怎么改成0刀team（1席位）呢？",
-      "url": "https://www.nodeseek.com/post-1158746-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798278807,
-      "fetched_at": 1798278889,
-      "summary": "现在还能改吗？",
-      "summary_zh": "现在还能改吗？"
     },
     {
       "id": "740b725b3545",
@@ -825,19 +838,6 @@
       "summary": "Local AI for everyone: chat, translation, meeting minutes, reports and workflows that run on your own computer. Free and open source.",
       "title_zh": "viettranx/emree-app：适合所有人的本地人工智能：在您自己的计算机上运行的聊天、翻译、会议纪要、报告和工作流程。免费且开源。",
       "summary_zh": "适合所有人的本地人工智能：在您自己的计算机上运行的聊天、翻译、会议纪要、报告和工作流程。免费且开源。"
-    },
-    {
-      "id": "b20a7e7a6ca4",
-      "title": "让 AI 写了一套 macOS 原生全家桶，先分享剪贴板管理器 ClipStack：零依赖、纯本地、开源免费（帖子也是 AI 写的）",
-      "url": "https://www.v2ex.com/t/1267695",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798205046,
-      "fetched_at": 1798207759,
-      "summary": "大家好，我是 alin，全栈开发，在印刷行业做信息化系统。最近让 AI 写了一套 macOS 原生全家桶，代码主要是 AI 写的，我负责提需求、定方案、测试把关；这篇帖子也是 AI 起草的，我看过没毛病就发了。 全家桶共四个，统一 Swift 原生、零第三方依赖、纯本地、一个 H",
-      "summary_zh": "大家好，我是 alin，全栈开发，在印刷行业做信息化系统。最近让 AI 写了一套 macOS 原生全家桶，代码主要是 AI 写的，我负责提需求、定方案、测试把关；这篇帖子也是 AI 起草的，我看过没毛病就发了。 全家桶共四个，统一 Swift 原生、零第三方依赖、纯本地、一个 H"
     },
     {
       "id": "200fa2c412d9",
