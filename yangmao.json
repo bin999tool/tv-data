@@ -1,8 +1,21 @@
 {
-  "version": 452,
-  "updatedAt": "2026-12-28T02:41:11+08:00",
-  "fingerprint": "067621d0447548f5f4deeabf3bdafa1493d44ee5bab421285dac66743d6051a4",
+  "version": 453,
+  "updatedAt": "2026-12-28T03:26:07+08:00",
+  "fingerprint": "b6397fd2d57bc8d72f9c6c07d292e4f7c40e5119af08fe4b499d26fa0cddb12b",
   "items": [
+    {
+      "id": "f23ab340862f",
+      "title": "[NQ]solare 水牛城 白嫖自测留档",
+      "url": "https://www.nodeseek.com/post-1162059-1",
+      "source": "NodeSeek",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798398015,
+      "fetched_at": 1798399500,
+      "summary": "💻基本信息🎬IP质量🌐网络质量📍回程路由报告链接：https://nodequality.org/r/6f35603e3dd85fd0edcf098c85c3d821这家太灵了，不过白嫖的还要什么自行车，先放两天看看稳定性如何",
+      "summary_zh": "💻基本信息🎬IP质量🌐网络质量📍回程路由报告链接："
+    },
     {
       "id": "50823f90a92d",
       "title": "Google Antigravity Remote Agents Can Now Deploy Live Apps to Cloud Run: 10 No Cost Apps, but Docs Still Require AI Pro o",
@@ -336,6 +349,20 @@
       "summary_zh": "送10台月付NAT小鸡，随时可能跑路，大家当玩具玩玩就行官网:404.gf送的小鸡配置如下：套餐蒙特利尔MontrealStarter虚拟化KVMvCPU1核心内存1GB月流量2TBIPv4NAT20个端口（据反馈已被墙）IPv6/128宽带200MbpsNodeQuality测"
     },
     {
+      "id": "d66488d6526a",
+      "title": "免费服务清单更新：Add Peekgate to Testing",
+      "url": "https://github.com/ripienaar/free-for-dev/commit/43844f6a29fca26e607e509a31ba3887a844d719",
+      "source": "free-for-dev",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798358620,
+      "fetched_at": 1798399500,
+      "summary": "Add Peekgate to Testing",
+      "summary_zh": "将 Peekgate 添加到测试中",
+      "title_zh": "免费服务清单更新：将 Peekgate 添加到测试中"
+    },
+    {
       "id": "d0926f8d0685",
       "title": "claude第二个号解封",
       "url": "https://www.nodeseek.com/post-1160805-1",
@@ -360,19 +387,6 @@
       "fetched_at": 1798354671,
       "summary": "1C512MB8G300G有玩腻了的mjj可以卖个给我嘛",
       "summary_zh": "1C512MB8G300G有玩腻了的mjj可以卖个给我嘛"
-    },
-    {
-      "id": "84e8c05bfb3d",
-      "title": "[抽奖]抽一个Render账号",
-      "url": "https://www.nodeseek.com/post-1160680-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798354139,
-      "fetched_at": 1798354671,
-      "summary": "Render的免费老账号。需要的可玩玩。评论留言即可参加，喜欢请顺手点赞，随意。开奖时间：今天20:00。抽奖链接",
-      "summary_zh": "Render的免费老账号。需要的可玩玩。评论留言即可参加，喜欢请顺手点赞，随意。开奖时间：今天20:00。抽奖链接"
     },
     {
       "id": "7e69ec4c8071",
@@ -510,6 +524,34 @@
       "summary": "Public app reviews are a free text dataset with labels: a star rating, a date, an app version and a country, written by real users. The hard",
       "title_zh": "为情感分析和 LLM 管道构建干净的应用程序评论数据集",
       "summary_zh": "公共应用程序评论是一个带有标签的自由文本数据集：星级、日期、应用程序版本和国家/地区，由真实用户撰写。硬的"
+    },
+    {
+      "id": "27b9f18dc68e",
+      "title": "免费服务清单更新：Add Aceituno",
+      "url": "https://github.com/ripienaar/free-for-dev/commit/15f403e6beb86bffde88f960ec096434e0b3a6aa",
+      "source": "free-for-dev",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798319522,
+      "fetched_at": 1798399500,
+      "summary": "Add Aceituno",
+      "summary_zh": "添加阿塞图诺",
+      "title_zh": "免费服务清单更新：添加阿塞图诺"
+    },
+    {
+      "id": "130b75c8448b",
+      "title": "免费服务清单更新：Capitalize AI Shield",
+      "url": "https://github.com/ripienaar/free-for-dev/commit/265869d85fdf66cf2cde5a98b5e98ec6c8f694b7",
+      "source": "free-for-dev",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798318078,
+      "fetched_at": 1798399500,
+      "summary": "Capitalize AI Shield",
+      "summary_zh": "资本化AI护盾",
+      "title_zh": "免费服务清单更新：资本化AI护盾"
     },
     {
       "id": "05461bbd6605",
@@ -796,15 +838,15 @@
     },
     {
       "id": "9c15ac821b28",
-      "title": "ApexServantHaul/photoshop-2027-free-download-windows：Adobe Photoshop 2027 (28.x) for Windows: offline installer guide, s",
+      "title": "ApexServantHaul/photoshop-2027-free-download-windows：Adobe Photoshop 2027 28.1 for Windows 10/11 — free download, full v",
       "url": "https://github.com/ApexServantHaul/photoshop-2027-free-download-windows",
       "source": "GitHub",
-      "category": "AI额度与工具",
+      "category": "其他免费",
       "price": "免费",
       "expiry": "",
       "ts": 1798241069,
       "fetched_at": 1798384204,
-      "summary": "Adobe Photoshop 2027 (28.x) for Windows: offline installer guide, system requirements, AI retouching and compositing features, screenshots a",
+      "summary": "Adobe Photoshop 2027 28.1 for Windows 10/11 — free download, full version, offline installer (x64). Adobe Photoshop 2027 (28.x) for Windows:",
       "title_zh": "ApexServantHaul/photoshop-2027-free-download-windows：适用于 Windows 的 Adob​​e Photoshop 2027 (28.x)：离线安装程序指南、系统要求、AI 修饰和合成功",
       "summary_zh": "适用于 Windows 的 Adob​​e Photoshop 2027 (28.x)：离线安装程序指南、系统要求、AI 修饰和合成功能、屏幕截图"
     },
@@ -962,34 +1004,6 @@
       "summary_zh": "Spicy AI 聊天和故事应用程序比较：10 个免费应用程序，以及 10 个聊天开场白。免费玩，无卡：https://spicylores.ai/?utm_sour"
     },
     {
-      "id": "8a67de3e327f",
-      "title": "免费服务清单更新：Add ZexaHosting to hosting platforms list",
-      "url": "https://github.com/ripienaar/free-for-dev/commit/08db83fdd4f18647012a48b1ae6d458fc9194f66",
-      "source": "free-for-dev",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798100087,
-      "fetched_at": 1798126792,
-      "summary": "Add ZexaHosting to hosting platforms list Added ZexaHosting to the list of hosting platforms with details about its free tier.",
-      "title_zh": "免费服务清单更新：将 ZexaHosting 添加到托管平台列表 将 ZexaHosting 添加",
-      "summary_zh": "将 ZexaHosting 添加到托管平台列表 将 ZexaHosting 添加到托管平台列表，并提供有关其免费套餐的详细信息。"
-    },
-    {
-      "id": "beb29e391db4",
-      "title": "免费服务清单更新：Update IPWho.org listing",
-      "url": "https://github.com/ripienaar/free-for-dev/commit/c2e4ca1db422794cf5e6490aa673cebe5f0287a3",
-      "source": "free-for-dev",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798096256,
-      "fetched_at": 1798104891,
-      "summary": "Update IPWho.org listing",
-      "title_zh": "免费服务清单更新：更新 IPWho.org 列表",
-      "summary_zh": "更新 IPWho.org 列表"
-    },
-    {
       "id": "42e7bcd0cdc4",
       "title": "Show HN: MooseTools – Free page SEO and technical health checker (no signup)",
       "url": "https://moosetools.app",
@@ -1095,20 +1109,6 @@
       "fetched_at": 1797970945,
       "summary": "",
       "title_zh": "Show HN：为 AI 开发人员提供的免费浏览器内工具 - 令牌计数器、JSON 架构、robots.txt"
-    },
-    {
-      "id": "cf04ddea1022",
-      "title": "免费服务清单更新：enough with the form hosts",
-      "url": "https://github.com/ripienaar/free-for-dev/commit/a8a18b8270d4e321854dc3aeeb57914ac733d751",
-      "source": "free-for-dev",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797931597,
-      "fetched_at": 1797934613,
-      "summary": "enough with the form hosts Signed-off-by: R.I.Pienaar <rip@devco.net>",
-      "title_zh": "免费服务清单更新：主机表单就足够了 签署人：R.I.Pienaar",
-      "summary_zh": "主机表单就足够了 签署人：R.I.Pienaar"
     },
     {
       "id": "da7c936a3840",
