@@ -1,8 +1,22 @@
 {
-  "version": 444,
-  "updatedAt": "2026-12-27T19:06:16+08:00",
-  "fingerprint": "8d25baf1d951a9559f3f65cc168885cda7e42d33ca1cd73dc5cc3ec05fc6ce73",
+  "version": 445,
+  "updatedAt": "2026-12-27T19:44:57+08:00",
+  "fingerprint": "7d9e69c1a064eb76201e7e4ffadb1b1bc2f6f4654dc18ab864384c95862980f1",
   "items": [
+    {
+      "id": "1475bc6801ff",
+      "title": "Made a free pour-over app (iOS / web)",
+      "url": "https://news.ycombinator.com/item?id=51072731",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798370958,
+      "fetched_at": 1798371853,
+      "summary": "Wanted a timer right next to my recipe when I brew, and since I'm a developer anyway I figured I'd build one myself. I know there are alread",
+      "summary_zh": "当我酿造时，我想在我的食谱旁边放一个计时器，因为我是一名开发人员，所以我想我应该自己制作一个。我知道已经有",
+      "title_zh": "制作了一个免费的手冲应用程序（iOS / Web）"
+    },
     {
       "id": "350ef4ebf02e",
       "title": "网页游戏：像孙宇晨一样免费的体验一把太空旅行",
@@ -1206,20 +1220,6 @@
       "summary": "Subject: Request for Free VPS Sponsorship – NIKO Mining Network Hello LowEndTalk Community, My name is Aleksandar, and I am the creator of N",
       "title_zh": "请求免费 VPS 赞助 – NIKO 挖矿网络",
       "summary_zh": "主题：请求免费 VPS 赞助 – NIKO 挖矿网络 你好 LowEndTalk 社区，我的名字是 Aleksandar，我是 N 的创建者"
-    },
-    {
-      "id": "33574f69e792",
-      "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
-      "url": "https://sparcero.com/apis/eu-uk-exchanges/",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797843301,
-      "fetched_at": 1797843912,
-      "summary": "This is a project I started building in mid 2025 and I believe could be of interest for people building stock related apps or do backtesting",
-      "title_zh": "显示 HN：得益于欧盟法规，免费的欧盟股票价格 API。金融工具市场指令II",
-      "summary_zh": "这是我在 2025 年中期开始构建的一个项目，我相信构建股票相关应用程序或进行回溯测试的人们可能会感兴趣"
     },
     {
       "id": "cd0183f2aa57",
