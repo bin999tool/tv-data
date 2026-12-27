@@ -1,8 +1,89 @@
 {
-  "version": 441,
-  "updatedAt": "2026-12-27T17:17:33+08:00",
-  "fingerprint": "afa3d5be8ed5f37fa99c45d12a4bd92d82a8a0ace479ab6bdef24e6d691f931e",
+  "version": 442,
+  "updatedAt": "2026-12-27T17:58:16+08:00",
+  "fingerprint": "aa2d9afdb163b7e2aba98b8ba6d8f064bd7a8d8674383d470975139a4023212f",
   "items": [
+    {
+      "id": "4767a2a28fec",
+      "title": "佬哥们的AI Agent（Hermes）用的API是哪一个？",
+      "url": "https://www.nodeseek.com/post-1161072-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798364986,
+      "fetched_at": 1798365443,
+      "summary": "反代Gemini免费模型：目前用的比较多，但是容易封反代GPT免费模型：这个需要很多账号吧？DeepseekAPI：收费而且很傻？",
+      "summary_zh": "反代Gemini免费模型：目前用的比较多，但是容易封反代GPT免费模型：这个需要很多账号吧？DeepseekAPI：收费而且很傻？"
+    },
+    {
+      "id": "2da2254547de",
+      "title": "764 个 AI 工具 + 每天一份免费福利，我把找工具这件事做成了流水线",
+      "url": "https://dev.to/wangquanwei/764-ge-ai-gong-ju-mei-tian-fen-mian-fei-fu-li-wo-ba-zhao-gong-ju-zhe-jian-shi-zuo-cheng-liao-liu-shui-xian-1j76",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798364946,
+      "fetched_at": 1798365443,
+      "summary": "AI 工具出得比收藏夹还快。真正费时间的不是用工具，是每次都要重新找、重新比、重新确认免费额度还在不在。 这半年我把这件事固定成了两个动作，分享一下，也欢迎交流你自己的找法。 动作一：按场景查，不按名字记 工具名记不住没关系，场景记得住就行：写东西、画图、做视频、办公、写代码、学",
+      "summary_zh": "AI 工具出得比收藏夹还快。真正费时间的不是用工具，是每次都要重新找、重新比、重新确认免费额度还在不在。 这半年我把这件事固定成了两个动作，分享一下，也欢迎交流你自己的找法。 动作一：按场景查，不按名字记 工具名记不住没关系，场景记得住就行：写东西、画图、做视频、办公、写代码、学"
+    },
+    {
+      "id": "b1d5d1a3e581",
+      "title": "Giving AI Agents & Free Hugging Face Spaces 5 GB of Persistent Storage via MCP + S3 ($0 Egress)",
+      "url": "https://dev.to/freedomim/giving-ai-agents-free-hugging-face-spaces-5-gb-of-persistent-storage-via-mcp-s3-0-egress-fmo",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798364651,
+      "fetched_at": 1798365443,
+      "summary": "If you build autonomous coding agents, browser test runners, or free Hugging Face Spaces, you have probably hit the same two walls: Containe",
+      "summary_zh": "如果您构建自主编码代理、浏览器测试运行程序或免费的 Hugging Face Spaces，您可能会遇到相同的两堵墙：包含",
+      "title_zh": "通过 MCP + S3 为 AI 代理和免费拥抱面部空间提供 5 GB 持久存储（0 美元出口）"
+    },
+    {
+      "id": "e9c3a0a00fe8",
+      "title": "做了个英文定制歌曲礼物站 Name in Tune：免登录先改歌词，年底刚补了免费的 2026 年度回顾歌词工具",
+      "url": "https://www.v2ex.com/t/1267966",
+      "source": "V2EX",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798364019,
+      "fetched_at": 1798365443,
+      "summary": "最近一直在打磨一个面向海外送礼场景的独立项目：**Name in Tune**（ https://nameintune.com/ ）。 当时想解决一个很具体的痛点：很多人想在生日、结婚纪念日、跨年或情人节送一首带对方名字和共同回忆的英文歌，但传统真人定制动辄 $199+ 且要等一",
+      "summary_zh": "最近一直在打磨一个面向海外送礼场景的独立项目：**Name in Tune**（ ）。 当时想解决一个很具体的痛点：很多人想在生日、结婚纪念日、跨年或情人节送一首带对方名字和共同回忆的英文歌，但传统真人定制动辄 $199+ 且要等一"
+    },
+    {
+      "id": "8db9f604f708",
+      "title": "freellmapi: free LLM unified API, risks and install",
+      "url": "https://dev.to/spanobserver/freellmapi-free-llm-unified-api-risks-and-install-3h41",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798363824,
+      "fetched_at": 1798365443,
+      "summary": "freellmapi free LLM unified API: the tashfeenahmed/freellmapi repository is a self-hosted router that exposes a single OpenAI-compatible end",
+      "summary_zh": "freellmapi 免费 LLM 统一 API：tashfeenahmed/freellmapi 存储库是一个自托管路由器，公开单个 OpenAI 兼容端",
+      "title_zh": "freellmapi：免费的LLM统一API，风险和安装"
+    },
+    {
+      "id": "6b95a55f8a74",
+      "title": "Show DEV: RukoCheck India — a free Hindi scam checker that stops UPI/OTP fraud before you pay",
+      "url": "https://dev.to/itspsr/show-dev-rukocheck-india-a-free-hindi-scam-checker-that-stops-upiotp-fraud-before-you-pay-3imj",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798363297,
+      "fetched_at": 1798365443,
+      "summary": "India reported roughly ₹22,495 crore lost to cyber fraud in 2025 , according to reported figures. Behind that number are lakhs of ordinary m",
+      "summary_zh": "据报道的数据显示，2025 年印度因网络欺诈造成的损失约为 2249.5 亿卢比。这个数字的背后是成千上万的普通人",
+      "title_zh": "显示 DEV：RukoCheck India — 一款免费的印地语诈骗检查程序，可在您付款前阻止 UPI/OTP 欺诈"
+    },
     {
       "id": "be58fbd285cc",
       "title": "EUK｜OVH法国格拉沃利讷GRA大硬盘nat中奖款首月免费短评",
@@ -348,19 +429,6 @@
       "summary_zh": "突然想当Oneman了，正好GPT又要重置了，token根本用不完，拿手头的东西搓了个灵车送10台NAT小鸡，随时可能跑路，大家当玩具玩玩就行官网:404.gf送的小鸡配置如下：套餐蒙特利尔MontrealStarter虚拟化KVMvCPU1核心内存1GB月流量2TBIPv4NA"
     },
     {
-      "id": "a4d4522ad759",
-      "title": "【NQ】EUK 法国 NAT Light 0.5C0.5G10G 圣诞抽奖三等奖",
-      "url": "https://www.nodeseek.com/post-1159737-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798306700,
-      "fetched_at": 1798307318,
-      "summary": "圣诞抽奖三等奖领的，法国OVHNAT，0.5C/0.5G/10G，免费一个月。NQ如下：💻基本信息++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[1m硬件质量体检报告",
-      "summary_zh": "圣诞抽奖三等奖领的，法国OVHNAT，0.5C/0.5G/10G，免费一个月。NQ如下：💻基本信息++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[1m硬件质量体检报告"
-    },
-    {
       "id": "5cd476ff7d05",
       "title": "Free VPS give away",
       "url": "https://lowendtalk.com/discussion/225579/free-vps-give-away",
@@ -633,20 +701,6 @@
       "summary_zh": "跟大家分享一下朋友一直在打磨的家庭媒体库客户端 **Entryway**。 > 一扇门，通往你的全部影音。 先说几个重点： - **全平台永久免费**：无订阅、无内购、无功能付费墙，也没有广告和遥测。客户端目前闭源，不内置影视或音乐资源。Android 手机 / 平板、Andro"
     },
     {
-      "id": "6479bbb73227",
-      "title": "A free preflight checker for Rojo-based Roblox games",
-      "url": "https://dev.to/adigoat2005tech/a-free-preflight-checker-for-rojo-based-roblox-games-4e63",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798267064,
-      "fetched_at": 1798267574,
-      "summary": "Before opening Roblox Studio, a missing source path or conflicting init script can make a Rojo build fail. Roblox DevKit is a free, MIT-lice",
-      "summary_zh": "在打开 Roblox Studio 之前，缺少源路径或冲突的初始化脚本可能会导致 Rojo 构建失败。 Roblox DevKit 是一款免费的 MIT 许可证",
-      "title_zh": "基于 Rojo 的 Roblox 游戏的免费飞行前检查器"
-    },
-    {
       "id": "9cf862075cc5",
       "title": "之前在看到有人吐槽 PDF 转 Word 效果太差，于是我自己做了一个，免费开源，纯本地运行",
       "url": "https://www.v2ex.com/t/1267765",
@@ -658,20 +712,6 @@
       "fetched_at": 1798259098,
       "summary": "之前在 V2 看到有老哥吐槽，现在的 PDF 转 Word 工具虽然很多，但是转换效果都不太理想。 我自己也经常遇到这些问题： 1.转换完之后表格全乱了，合并单元格对不上。 2.看着排版挺像原稿，一修改文字就乱套。 3.扫描件识别出来的数字、小数点经常出错。 4.图片、印章丢失，",
       "summary_zh": "之前在 V2 看到有老哥吐槽，现在的 PDF 转 Word 工具虽然很多，但是转换效果都不太理想。 我自己也经常遇到这些问题： 1.转换完之后表格全乱了，合并单元格对不上。 2.看着排版挺像原稿，一修改文字就乱套。 3.扫描件识别出来的数字、小数点经常出错。 4.图片、印章丢失，"
-    },
-    {
-      "id": "2697d05a1a95",
-      "title": "Illustrated Offline Meeting Minutes, 50% Smaller 13pt Caret Captions & Free Android Companion (PobSense v0.1.13 + Androi",
-      "url": "https://dev.to/ruska_1eaf41217c638b17dc7/illustrated-offline-meeting-minutes-50-smaller-13pt-caret-captions-free-android-companion-13b7",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798257797,
-      "fetched_at": 1798259098,
-      "summary": "Two days after making PobSense 's core offline Mac workflows Free Forever and open-sourcing the stdio MCP bridge ( jqlong17/pobsense-mcp ),",
-      "summary_zh": "在将 PobSense 的核心离线 Mac 工作流永久免费并开源 stdio MCP 桥接 (jqlong17/pobsense-mcp) 两天后，",
-      "title_zh": "带插图的离线会议纪要，13 磅插入符号字幕缩小 50%，以及免费的 Android 伴侣（PobSense v0.1.13 + Android）"
     },
     {
       "id": "08f348ef32a8",
@@ -712,33 +752,6 @@
       "summary": "Screened free AI tools and credits, verified before use",
       "title_zh": "klxing042-pixel/awesome-free-ai-tools：筛选免费人工智能工具和积分，在使用前进行验证",
       "summary_zh": "筛选免费人工智能工具和积分，在使用前进行验证"
-    },
-    {
-      "id": "4b6223d67dc8",
-      "title": "抛弃 Electron，拥抱 Rust：我给 Windows 写了一款类 Infuse 的原生 4K HDR 播放器（送 15 枚终身 Pro 码）",
-      "url": "https://www.v2ex.com/t/1267747",
-      "source": "V2EX",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798253357,
-      "fetched_at": 1798253458,
-      "summary": "大家好，自己平时用 NAS、Emby 和几个网盘囤片。在 Apple 生态有 Infuse / VidHub，但回到 Windows 主力机上一直找不到太合适的，最近 V 站这类播放器应用也多了起来，想了很久，做都做了，这款专为 Windows 10/11 (64 位) 打造的原",
-      "summary_zh": "大家好，自己平时用 NAS、Emby 和几个网盘囤片。在 Apple 生态有 Infuse / VidHub，但回到 Windows 主力机上一直找不到太合适的，最近 V 站这类播放器应用也多了起来，想了很久，做都做了，这款专为 Windows 10/11 (64 位) 打造的原"
-    },
-    {
-      "id": "843bd1466320",
-      "title": "Kimi K3.2 Flash: Free to Try, 1M Context — How to Use It (December 2026)",
-      "url": "https://dev.to/usamaqadri/kimi-k32-flash-free-to-try-1m-context-how-to-use-it-december-2026-3f1",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798240781,
-      "fetched_at": 1798241692,
-      "summary": "Kimi K3.2 Flash is Moonshot AI's new fast model, launched on 22 December 2026, and you can try it free with basic credits on Kimi.ai and the",
-      "title_zh": "Kimi K3.2 Flash：免费试用，1M 上下文 — 如何使用它（2026 年 12 月）",
-      "summary_zh": "Kimi K3.2 Flash 是 Moonshot AI 的全新快速型号，于 2026 年 12 月 22 日推出，您可以在 Kimi.ai 和"
     },
     {
       "id": "637a3c110ccf",
@@ -795,20 +808,6 @@
       "summary": "Hello LowEndTalk community, I'm looking for a hosting provider or community member willing to sponsor a free VPS for an independent open-sou",
       "title_zh": "为开源人工智能研究项目寻找免费 VPS 赞助（8GB RAM / 200GB SSD）",
       "summary_zh": "您好，LowEndTalk 社区，我正在寻找愿意为独立开源项目赞助免费 VPS 的托管提供商或社区成员"
-    },
-    {
-      "id": "50e433ea38f1",
-      "title": "Top Free Translation tools, APIs, and Open Source models",
-      "url": "https://dev.to/tahazemmouri/top-free-translation-tools-apis-and-open-source-models-nn1",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798222202,
-      "fetched_at": 1798222996,
-      "summary": "Originally published on the Eden AI blog . Key takeaways For users seeking a cost-effective engine, opting for an open-source model is the r",
-      "title_zh": "顶级免费翻译工具、API 和开源模型",
-      "summary_zh": "最初发布于 Eden AI 博客。要点对于寻求经济高效的引擎的用户来说，选择开源模型是最好的选择"
     },
     {
       "id": "ab1278da2145",
