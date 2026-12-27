@@ -1,8 +1,21 @@
 {
-  "version": 453,
-  "updatedAt": "2026-12-28T03:26:07+08:00",
-  "fingerprint": "b6397fd2d57bc8d72f9c6c07d292e4f7c40e5119af08fe4b499d26fa0cddb12b",
+  "version": 454,
+  "updatedAt": "2026-12-28T03:59:58+08:00",
+  "fingerprint": "c3c279521ae4d45254e687c09f106b55079b10ab42d3f525e2791115600e2809",
   "items": [
+    {
+      "id": "935e6887d93a",
+      "title": "Show HN: Ledge: a free notch app for MacBooks (music, file shelf, controls)",
+      "url": "https://ledge-psi-five.vercel.app",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798399715,
+      "fetched_at": 1798401549,
+      "summary": "",
+      "title_zh": "Show HN：Ledge：适用于 MacBook 的免费刘海应用程序（音乐、文件架、控件）"
+    },
     {
       "id": "f23ab340862f",
       "title": "[NQ]solare 水牛城 白嫖自测留档",
@@ -359,8 +372,8 @@
       "ts": 1798358620,
       "fetched_at": 1798399500,
       "summary": "Add Peekgate to Testing",
-      "summary_zh": "将 Peekgate 添加到测试中",
-      "title_zh": "免费服务清单更新：将 Peekgate 添加到测试中"
+      "title_zh": "免费服务清单更新：将 Peekgate 添加到测试中",
+      "summary_zh": "将 Peekgate 添加到测试中"
     },
     {
       "id": "d0926f8d0685",
@@ -536,8 +549,8 @@
       "ts": 1798319522,
       "fetched_at": 1798399500,
       "summary": "Add Aceituno",
-      "summary_zh": "添加阿塞图诺",
-      "title_zh": "免费服务清单更新：添加阿塞图诺"
+      "title_zh": "免费服务清单更新：添加阿塞图诺",
+      "summary_zh": "添加阿塞图诺"
     },
     {
       "id": "130b75c8448b",
@@ -550,8 +563,8 @@
       "ts": 1798318078,
       "fetched_at": 1798399500,
       "summary": "Capitalize AI Shield",
-      "summary_zh": "资本化AI护盾",
-      "title_zh": "免费服务清单更新：资本化AI护盾"
+      "title_zh": "免费服务清单更新：资本化AI护盾",
+      "summary_zh": "资本化AI护盾"
     },
     {
       "id": "05461bbd6605",
@@ -1192,19 +1205,6 @@
       "summary": "Hi All, VM6 Networks, a UK registered company (no. 16553775). Most of you will know us from our VPS offers. Our shared hosting has now been",
       "title_zh": "英国 Ryzen 9 9950X 虚拟主机每年 6 英镑起 | NVMe |每日备份 |免费迁移| WordPress 管理器！",
       "summary_zh": "大家好，VM6 Networks，一家英国注册公司（编号 16553775）。大多数人都会通过我们的 VPS 优惠了解我们。我们的共享主机现在已经"
-    },
-    {
-      "id": "b8eaae62c056",
-      "title": "Show HN: Search engine for 39k active RSS feeds (open data, $0 hosting)",
-      "url": "https://feedrule.github.io/indexer/",
-      "source": "Hacker News",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797860060,
-      "fetched_at": 1797860473,
-      "summary": "",
-      "title_zh": "Show HN：39k 活跃 RSS 源的搜索引擎（开放数据，0 美元托管）"
     },
     {
       "id": "c4d8a659146a",
