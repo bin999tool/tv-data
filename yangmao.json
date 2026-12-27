@@ -1,8 +1,35 @@
 {
-  "version": 433,
-  "updatedAt": "2026-12-27T08:09:30+08:00",
-  "fingerprint": "aebec317cafc5785cb278e7a635a534769c80767ff39336f0a590b189f542ce1",
+  "version": 434,
+  "updatedAt": "2026-12-27T09:05:03+08:00",
+  "fingerprint": "af9096042ede6b82e9b8432c7ed053508f9f1add058888bf619c6846a616f968",
   "items": [
+    {
+      "id": "f363c49a1bbc",
+      "title": "有能过gpt0元试用的吗？可以付费",
+      "url": "https://www.nodeseek.com/post-1159924-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798333226,
+      "fetched_at": 1798333410,
+      "summary": "价格大概多少？有吗?",
+      "summary_zh": "价格大概多少？有吗?"
+    },
+    {
+      "id": "e8b069956694",
+      "title": "Introducing Free API Doctor: Which of your free AI APIs actually work right now?",
+      "url": "https://dev.to/jenam977dot/introducing-free-api-doctor-which-of-your-free-ai-apis-actually-work-right-now-bef",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798332199,
+      "fetched_at": 1798333410,
+      "summary": "Disclosure: I made this tool. Some AI assistance was used in creating this project and this post. If you collect free-tier keys for several",
+      "summary_zh": "披露：我制作了这个工具。创建这个项目和这篇文章时使用了一些人工智能辅助。如果您收集多个免费密钥",
+      "title_zh": "免费 API Doctor 简介：你们的哪些免费 AI API 现在确实可以使用？"
+    },
     {
       "id": "b45d065769e8",
       "title": "我总是在唱衰AI，Muse买完体验几天，感觉也一般般，效果比ChatgptDot好，但也就那样。",
@@ -606,19 +633,6 @@
       "summary_zh": "大家好，自己平时用 NAS、Emby 和几个网盘囤片。在 Apple 生态有 Infuse / VidHub，但回到 Windows 主力机上一直找不到太合适的，最近 V 站这类播放器应用也多了起来，想了很久，做都做了，这款专为 Windows 10/11 (64 位) 打造的原"
     },
     {
-      "id": "ca27d425c05d",
-      "title": "【避坑记录】新手买 IPRoyal 美国静态 ISP 抽到加拿大机房 IP，找客服免费换货成功 + 验货清单",
-      "url": "https://www.nodeseek.com/post-1157842-1",
-      "source": "NodeSeek",
-      "category": "服务器与容器",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798252870,
-      "fetched_at": 1798253458,
-      "summary": "这两天折腾「美西中转VPS+美国独享静态ISP」链式出口，分享一下在IPRoyal下单和验货的真实踩坑过程，给准备入坑的新手省点学费。1.下单时的几个防多花钱细节选ISPProxies→专属代理（别点成按GB计费的动态住宅池，也别买共享代理）。欺诈评分等级：加了35%选高级版（S",
-      "summary_zh": "这两天折腾「美西中转VPS+美国独享静态ISP」链式出口，分享一下在IPRoyal下单和验货的真实踩坑过程，给准备入坑的新手省点学费。1.下单时的几个防多花钱细节选ISPProxies→专属代理（别点成按GB计费的动态住宅池，也别买共享代理）。欺诈评分等级：加了35%选高级版（S"
-    },
-    {
       "id": "843bd1466320",
       "title": "Kimi K3.2 Flash: Free to Try, 1M Context — How to Use It (December 2026)",
       "url": "https://dev.to/usamaqadri/kimi-k32-flash-free-to-try-1m-context-how-to-use-it-december-2026-3f1",
@@ -631,20 +645,6 @@
       "summary": "Kimi K3.2 Flash is Moonshot AI's new fast model, launched on 22 December 2026, and you can try it free with basic credits on Kimi.ai and the",
       "title_zh": "Kimi K3.2 Flash：免费试用，1M 上下文 — 如何使用它（2026 年 12 月）",
       "summary_zh": "Kimi K3.2 Flash 是 Moonshot AI 的全新快速型号，于 2026 年 12 月 22 日推出，您可以在 Kimi.ai 和"
-    },
-    {
-      "id": "de4a3113da08",
-      "title": "Can I delete this? A free tool that tells you what breaks first",
-      "url": "https://dev.to/fwmechboy/can-i-delete-this-a-free-tool-that-tells-you-what-breaks-first-ck",
-      "source": "Dev.to",
-      "category": "服务器与容器",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798234635,
-      "fetched_at": 1798235092,
-      "summary": "A 40 GB folder. A service with a strange name. A server that \"nobody uses, I think\". Deleting them is easy. Knowing what depends on them is",
-      "summary_zh": "40 GB 文件夹。具有奇怪名称的服务。 “我认为没有人使用”的服务器。删除它们很容易。知道什么取决于他们",
-      "title_zh": "我可以删除这个吗？一个免费工具，告诉您什么最先损坏"
     },
     {
       "id": "637a3c110ccf",
