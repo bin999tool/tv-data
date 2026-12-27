@@ -1,7 +1,7 @@
 {
-  "version": 435,
-  "updatedAt": "2026-12-27T09:59:28+08:00",
-  "fingerprint": "4d937de9884c19913d1ef66e6a984a57bde04f5cd400199eaa36d6e2b0c5d045",
+  "version": 436,
+  "updatedAt": "2026-12-27T11:34:26+08:00",
+  "fingerprint": "0afd4332fbd47907379681fe3f1f560b8517b9f375e64c2d631594ab54144d95",
   "items": [
     {
       "id": "e61f25180d30",
@@ -485,6 +485,20 @@
       "fetched_at": 1798273711,
       "summary": "RT，我现在不知道给自己的项目用什么git服务比较好了GITHUB免费稳定，但一是private仓库限制比较多，代码太多文件太大还有可能封号。最担心的是数据泄露。GITHUB至今好像还在扫private仓库喂AI。。有点阔怕自建的话自建过gitea，嘎嘎好用，但是。。。今年十月被",
       "summary_zh": "RT，我现在不知道给自己的项目用什么git服务比较好了GITHUB免费稳定，但一是private仓库限制比较多，代码太多文件太大还有可能封号。最担心的是数据泄露。GITHUB至今好像还在扫private仓库喂AI。。有点阔怕自建的话自建过gitea，嘎嘎好用，但是。。。今年十月被"
+    },
+    {
+      "id": "dc8f89702873",
+      "title": "leonardozhe/awesome-free-seller-tools：Free tools for indie and cross-border sellers: free tiers, limits, real workflows ",
+      "url": "https://github.com/leonardozhe/awesome-free-seller-tools",
+      "source": "GitHub",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798271442,
+      "fetched_at": 1798342381,
+      "summary": "Free tools for indie and cross-border sellers: free tiers, limits, real workflows and pitfalls. Curated by IndieSellerStack.",
+      "title_zh": "leonardozhe/awesome-free-seller-tools：面向独立和跨境卖家的免费工具：免费套餐、限制、真实工作流程和陷阱。由 IndieSellerStack 策划。",
+      "summary_zh": "面向独立和跨境卖家的免费工具：免费套餐、限制、真实工作流程和陷阱。由 IndieSellerStack 策划。"
     },
     {
       "id": "658165d49fde",
@@ -1043,20 +1057,6 @@
       "summary": "Hardware-adaptive quantum chemistry on GPUs. Free for academic and noncommercial use",
       "title_zh": "guoqing-chem/adaqc：GPU 上的硬件自适应量子化学。免费用于学术和非商业用途",
       "summary_zh": "GPU 上的硬件自适应量子化学。免费用于学术和非商业用途"
-    },
-    {
-      "id": "cba899dd5ecb",
-      "title": "krishbuilds01/skyglide：Free, open-source voice control for your computer. Talk and Skyglide clicks, types and opens apps",
-      "url": "https://github.com/krishbuilds01/skyglide",
-      "source": "GitHub",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798016468,
-      "fetched_at": 1798090169,
-      "summary": "Free, open-source voice control for your computer. Talk and Skyglide clicks, types and opens apps on Mac, Windows and Linux. Powered by Gemi",
-      "title_zh": "krishbuilds01/skyglide：适用于 Mac 和 Windows 的 OpenAI Skydive 的免费免提替代方案 — 通话，点击、键入和打开应用程序。 Gemini Live，免费套餐。",
-      "summary_zh": "适用于 Mac 和 Windows 的 OpenAI Skydive 的免费免提替代方案 — 通话，点击、键入和打开应用程序。 Gemini Live，免费套餐。"
     },
     {
       "id": "2d01bfc001c0",
