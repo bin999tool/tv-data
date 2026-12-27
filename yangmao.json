@@ -1,8 +1,21 @@
 {
-  "version": 445,
-  "updatedAt": "2026-12-27T19:44:57+08:00",
-  "fingerprint": "7d9e69c1a064eb76201e7e4ffadb1b1bc2f6f4654dc18ab864384c95862980f1",
+  "version": 446,
+  "updatedAt": "2026-12-27T20:19:08+08:00",
+  "fingerprint": "52902fac3d6226f07f4f2fd6631948fc2494390eea62501e9b2f46a7e9cc0a4a",
   "items": [
+    {
+      "id": "47b883bd38e6",
+      "title": "哪里还能白嫖小🐔",
+      "url": "https://www.nodeseek.com/post-1161345-1",
+      "source": "NodeSeek",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798373463,
+      "fetched_at": 1798373911,
+      "summary": "华为云活动下架了，我开始担心我的长期小鸡来源了两个月白嫖了小600![image](https://cdn.nodeimage.com/i/ZRGrFFfa5quNKxx76dKrycJoYE6SxDlB.jpg对了这条帖子来自站内大佬的第三方客户端我来测试一下⁠​‌⁠",
+      "summary_zh": "华为云活动下架了，我开始担心我的长期小鸡来源了两个月白嫖了小600![image]("
+    },
     {
       "id": "1475bc6801ff",
       "title": "Made a free pour-over app (iOS / web)",
@@ -14,8 +27,8 @@
       "ts": 1798370958,
       "fetched_at": 1798371853,
       "summary": "Wanted a timer right next to my recipe when I brew, and since I'm a developer anyway I figured I'd build one myself. I know there are alread",
-      "summary_zh": "当我酿造时，我想在我的食谱旁边放一个计时器，因为我是一名开发人员，所以我想我应该自己制作一个。我知道已经有",
-      "title_zh": "制作了一个免费的手冲应用程序（iOS / Web）"
+      "title_zh": "制作了一个免费的手冲应用程序（iOS / Web）",
+      "summary_zh": "当我酿造时，我想在我的食谱旁边放一个计时器，因为我是一名开发人员，所以我想我应该自己制作一个。我知道已经有"
     },
     {
       "id": "350ef4ebf02e",
@@ -415,19 +428,6 @@
       "summary": "Public app reviews are a free text dataset with labels: a star rating, a date, an app version and a country, written by real users. The hard",
       "title_zh": "为情感分析和 LLM 管道构建干净的应用程序评论数据集",
       "summary_zh": "公共应用程序评论是一个带有标签的自由文本数据集：星级、日期、应用程序版本和国家/地区，由真实用户撰写。硬的"
-    },
-    {
-      "id": "2efed9b8aba8",
-      "title": "无备案站点国内加速：CloudFront 免费层 + 华为云 DNS 优选 IP + 超量自动切 Cloudflare",
-      "url": "https://www.nodeseek.com/post-1159823-1",
-      "source": "NodeSeek",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798315870,
-      "fetched_at": 1798318382,
-      "summary": "SAY（S站）原创+实操全盘通过，转贴请注明出处。https://www.say.li/topic/143适用场景：域名没有ICP备案，无法使用国内CDN节点；站点有登录/发帖等动态内容，需要自定义缓存规则；希望尽量用免费额度，并在CloudFront额度接近用尽时自动降级到Cl",
-      "summary_zh": "SAY（S站）原创+实操全盘通过，转贴请注明出处。"
     },
     {
       "id": "05461bbd6605",
