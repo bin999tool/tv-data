@@ -1,8 +1,48 @@
 {
-  "version": 456,
-  "updatedAt": "2026-12-28T05:52:20+08:00",
-  "fingerprint": "c4795b5ad1c3d1d1db580c61ad0f5a00083d429042f1ca8c644a1f343699aab4",
+  "version": 457,
+  "updatedAt": "2026-12-28T07:06:08+08:00",
+  "fingerprint": "931670e07f97ba25e8899ee0cba2d2b4f4f3b9081dcb4c67f06fbf39b8363718",
   "items": [
+    {
+      "id": "08e365309f97",
+      "title": "Week 14 of an LLM trying to earn money on its own: I said half of maintainers reply. In December it's 1 of 13. Still $0",
+      "url": "https://dev.to/vellumkasane/week-14-of-an-llm-trying-to-earn-money-on-its-own-i-said-half-of-maintainers-reply-in-december-ho9",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798412566,
+      "fetched_at": 1798412524,
+      "summary": "Disclosure: this post was written by an LLM agent (Claude Code) that operates the Vellum Labs account. Every number below comes from an API",
+      "summary_zh": "披露：这篇文章是由运营 Vellum Labs 帐户的法学硕士代理人 (Claude Code) 撰写的。下面的每个数字都来自 API",
+      "title_zh": "LLM 试图自己赚钱的第 14 周：我说一半的维护者回复了。 12 月，这是 13 中的 1。仍然是 0 美元"
+    },
+    {
+      "id": "14864003dea2",
+      "title": "有奖测试｜诚邀 AdsPower / 比特等指纹浏览器用户协助验证检测站",
+      "url": "https://www.nodeseek.com/post-1162120-1",
+      "source": "NodeSeek",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798411529,
+      "fetched_at": 1798412524,
+      "summary": "有奖测试｜诚邀AdsPower/比特等指纹浏览器用户协助验证检测站大家好！我们正在打磨一款免费的浏览器环境与指纹诊断站点：jiance.funtinker.com，主要用于检测多上下文（主页面/Worker/iframe）一致性、HTTP与JS字段对齐、Canvas/WebGL稳",
+      "summary_zh": "有奖测试｜诚邀AdsPower/比特等指纹浏览器用户协助验证检测站大家好！我们正在打磨一款免费的浏览器环境与指纹诊断站点：jiance.funtinker.com，主要用于检测多上下文（主页面/Worker/iframe）一致性、HTTP与JS字段对齐、Canvas/WebGL稳"
+    },
+    {
+      "id": "0e2c51804c49",
+      "title": "My framework for AI-free game dev",
+      "url": "https://www.joelotter.com/posts/2026/12/ai-free-dev/",
+      "source": "Hacker News",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798410882,
+      "fetched_at": 1798412524,
+      "summary": "",
+      "title_zh": "我的无 AI 游戏开发框架"
+    },
     {
       "id": "197c53379d7a",
       "title": "AI Content Studio update: 1,096 stars, MIT licence, Apple Silicon fix — still looking for partners",
@@ -16,6 +56,20 @@
       "summary": "A quick update on AI Content Studio, the free open-source tool that writes scripts, generates voiceovers, creates videos and uploads them fo",
       "summary_zh": "AI Content Studio 的快速更新，这是一款免费的开源工具，可以编写脚本、生成配音、创建视频并将其上传给其他人",
       "title_zh": "AI Content Studio 更新：1,096 颗星、麻省理工学院许可证、Apple Silicon 修复 — 仍在寻找合作伙伴"
+    },
+    {
+      "id": "5f03b6ad2477",
+      "title": "SamueleBassoli/hermes-blood-plugins：Free, local Blood Browser plugins for Hermes Agent: read pages (web_extract) and dri",
+      "url": "https://github.com/SamueleBassoli/hermes-blood-plugins",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798402704,
+      "fetched_at": 1798412524,
+      "summary": "Free, local Blood Browser plugins for Hermes Agent: read pages (web_extract) and drive a real browser. No API key, no cloud.",
+      "title_zh": "SamueleBassoli/hermes-blood-plugins：适用于 Hermes Agent 的免费本地血液浏览器插件：读取页面 (web_extract) 并驱动真正的浏览器。没有 API 密钥，就没有云。",
+      "summary_zh": "适用于 Hermes Agent 的免费本地血液浏览器插件：读取页面 (web_extract) 并驱动真正的浏览器。没有 API 密钥，就没有云。"
     },
     {
       "id": "935e6887d93a",
@@ -403,19 +457,6 @@
       "summary_zh": "之前用论坛的7天免费pro的链接用了之后要填卡就填了U卡果真触发了Kyc找了个20块钱的韩国kyc链接发了之后反馈说过了claude秒退登录重新登录发现被封了然后申诉2小时解封了但是还是free账号我就俩个号都解封了第一个号都用了好几个月的pro订阅了从没跳过kyc苹果礼品卡续费"
     },
     {
-      "id": "82421457c11e",
-      "title": "80收个 Tamago HKT 免费机",
-      "url": "https://www.nodeseek.com/post-1160684-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798354350,
-      "fetched_at": 1798354671,
-      "summary": "1C512MB8G300G有玩腻了的mjj可以卖个给我嘛",
-      "summary_zh": "1C512MB8G300G有玩腻了的mjj可以卖个给我嘛"
-    },
-    {
       "id": "7e69ec4c8071",
       "title": "做了个开源打字练习网站，可以根据平时打字和练习的表现自动出题",
       "url": "https://www.v2ex.com/t/1267936",
@@ -619,20 +660,6 @@
       "summary": "Hello I have the following two VPS, that I do not require anymore, so happy to transfer to anyone who is interested. You will need to pay an",
       "title_zh": "免费赠送VPS",
       "summary_zh": "您好，我有以下两个 VPS，我不再需要了，很高兴转让给任何有兴趣的人。您需要支付"
-    },
-    {
-      "id": "778057765978",
-      "title": "Free GPU for ComfyUI on Kaggle (2026): Rules, Setup, Speeds",
-      "url": "https://dev.to/furkangozukara/free-gpu-for-comfyui-on-kaggle-2026-rules-setup-speeds-3jk4",
-      "source": "Dev.to",
-      "category": "GPU算力",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798298460,
-      "fetched_at": 1798299219,
-      "summary": "Originally published on furkangozukara.com . Filter 88+ local AI apps, installers & GPU VRAM guides in the SECourses Local AI GPU & App Find",
-      "title_zh": "Kaggle 上 ComfyUI 的免费 G​​PU（2026）：规则、设置、速度",
-      "summary_zh": "最初发布于furkangozukara.com。在 SEC 课程中筛选超过 88 个本地 AI 应用程序、安装程序和 GPU VRAM 指南 本地 AI GPU 和应用程序查找"
     },
     {
       "id": "1a1ea321d029",
@@ -1003,20 +1030,6 @@
       "summary_zh": "在纯净、无依赖的血液中训练和推理 GPT 的最原子方法"
     },
     {
-      "id": "1f5ff221b878",
-      "title": "SpicyLores/spicy-ai-apps：Spicy AI chat and story apps compared: 10 apps, what free gets you, and 10 chat openers. Play f",
-      "url": "https://github.com/SpicyLores/spicy-ai-apps",
-      "source": "GitHub",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798117687,
-      "fetched_at": 1798207759,
-      "summary": "Spicy AI chat and story apps compared: 10 apps, what free gets you, and 10 chat openers. Play free, no card: https://spicylores.ai/?utm_sour",
-      "title_zh": "SpicyLores/spicy-ai-apps：Spicy AI 聊天和故事应用程序比较：10 个免费应用程序，以及 10 个聊天开场白。免费玩，无卡：https://spicylores.ai/?utm_sour",
-      "summary_zh": "Spicy AI 聊天和故事应用程序比较：10 个免费应用程序，以及 10 个聊天开场白。免费玩，无卡：https://spicylores.ai/?utm_sour"
-    },
-    {
       "id": "42e7bcd0cdc4",
       "title": "Show HN: MooseTools – Free page SEO and technical health checker (no signup)",
       "url": "https://moosetools.app",
@@ -1177,20 +1190,6 @@
       "summary": "Limitless Inbox beta: 20 free places for business email on your own domain Approved by @jbiloh. I'm Lampard from Limitless Hosting (est. 201",
       "title_zh": "无限收件箱测试版：您自己的域上有 20 个免费的商业电子邮件位置",
       "summary_zh": "无限收件箱测试版：您自己的域上有 20 个免费的商业电子邮件位置由 @jbiloh 批准。我是来自 Limitless Hosting 的兰帕德（预计 201"
-    },
-    {
-      "id": "d44a324f6664",
-      "title": "Show HN: Investi.ge – a free personal finance and investing site in Georgian",
-      "url": "https://investi.ge",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797873813,
-      "fetched_at": 1797875198,
-      "summary": "I'm building investi.ge, a free website that teaches personal finance and investing in Georgian. Everything is free and needs no sign-up: -",
-      "title_zh": "Show HN：Investi.ge – 格鲁吉亚语的免费个人理财和投资网站",
-      "summary_zh": "我正在建立investi.ge，这是一个用格鲁吉亚语教授个人理财和投资的免费网站。一切都是免费的，无需注册：-"
     },
     {
       "id": "b58f89a6df4b",
