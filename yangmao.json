@@ -1,8 +1,48 @@
 {
-  "version": 448,
-  "updatedAt": "2026-12-27T23:11:19+08:00",
-  "fingerprint": "ba8dd28e789595dcf017d87235ec76dc54b75a33d0be06c099c2042c8aae9c91",
+  "version": 449,
+  "updatedAt": "2026-12-27T23:44:02+08:00",
+  "fingerprint": "d23d05ca16597548abf5480dece250ea3fcee7db0022ba02abbab03a1c411606",
   "items": [
+    {
+      "id": "5207172142f2",
+      "title": "（续）解决代理检测中“延迟差”的方法",
+      "url": "https://www.nodeseek.com/post-1161846-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798385984,
+      "fetched_at": 1798386195,
+      "summary": "📦GitHub开源项目：jidouqie/goldcage（GoldCage·金丝笼）简介：免费、源码公开的Claude隔离桌面（Docker+XFCE+Selkies），预装Claude桌面版/ClaudeCode/Chrome，sing-boxTUN全局代理断流保护、每台随机",
+      "summary_zh": "📦GitHub开源项目：jidouqie/goldcage（GoldCage·金丝笼）简介：免费、源码公开的Claude隔离桌面（Docker+XFCE+Selkies），预装Claude桌面版/ClaudeCode/Chrome，sing-boxTUN全局代理断流保护、每台随机"
+    },
+    {
+      "id": "a577b7a8fe94",
+      "title": "7 Free AI Tools Still Worth Using in 2027 — And Exactly Where Each Free Plan Stops",
+      "url": "https://dev.to/haroonch_rashid_72f1d7e31/7-free-ai-tools-still-worth-using-in-2027-and-exactly-where-each-free-plan-stops-3ca",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798385828,
+      "fetched_at": 1798386195,
+      "summary": "You do not need a paid AI subscription to do serious work in 2027 — but you do need to know where each free plan stops. As of 26 December 20",
+      "summary_zh": "在 2027 年，你不需要付费 AI 订阅来完成严肃的工作，但你确实需要知道每个免费计划的截止日期。截至20年12月26日",
+      "title_zh": "2027 年仍然值得使用的 7 个免费人工智能工具——以及每个免费计划的止点"
+    },
+    {
+      "id": "19a044d6b5c7",
+      "title": "GPT 又放开一波0元试用1月的活动了好像",
+      "url": "https://www.nodeseek.com/post-1161834-1",
+      "source": "NodeSeek",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798385656,
+      "fetched_at": 1798386195,
+      "summary": "team0元5席位试用：https://chatgpt.com/?promo_campaign=team-1-month-free&mweb_fallback=1#pricingplus0元试用：https://chatgpt.com/explore/plus?promo_cam",
+      "summary_zh": "team0元5席位试用："
+    },
     {
       "id": "e0a622d84646",
       "title": "XSS",
@@ -361,32 +401,6 @@
       "summary_zh": "gpt免费一个月大家用什么付款方式过的，我用bybit格鲁吉亚的不行"
     },
     {
-      "id": "5add30fb1252",
-      "title": "千问办公送一个月免费会员，个人基础版（28一个月）",
-      "url": "https://www.nodeseek.com/post-1160004-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798336421,
-      "fetched_at": 1798336741,
-      "summary": "小优惠可以领取一下，千问办公下载桌面端领取一个月标准会员，说是新用户但是我是老用户也领取到了。这个就简单了，直接进入网页下载最新版本，然后安装登录，走一下流程点几下等通知就行了。就不写流程了，自己去领取吧，国内的这个很简单。",
-      "summary_zh": "小优惠可以领取一下，千问办公下载桌面端领取一个月标准会员，说是新用户但是我是老用户也领取到了。这个就简单了，直接进入网页下载最新版本，然后安装登录，走一下流程点几下等通知就行了。就不写流程了，自己去领取吧，国内的这个很简单。"
-    },
-    {
-      "id": "f363c49a1bbc",
-      "title": "有能过gpt0元试用的吗？可以付费",
-      "url": "https://www.nodeseek.com/post-1159924-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798333226,
-      "fetched_at": 1798333410,
-      "summary": "价格大概多少？有吗?",
-      "summary_zh": "价格大概多少？有吗?"
-    },
-    {
       "id": "e8b069956694",
       "title": "Introducing Free API Doctor: Which of your free AI APIs actually work right now?",
       "url": "https://dev.to/jenam977dot/introducing-free-api-doctor-which-of-your-free-ai-apis-actually-work-right-now-bef",
@@ -686,20 +700,6 @@
       "fetched_at": 1798276315,
       "summary": "分享一个我这边做的 EmoteCut：https://emotecut.com/ 做它的起因很具体：准备 Twitch 表情时，经常要给同一个画面导出 112×112、56×56、28×28，还要同时照顾透明背景、文件体积限制和 28px 下是否还看得清。不同平台和第三方表情扩展",
       "summary_zh": "分享一个我这边做的 EmoteCut： 做它的起因很具体：准备 Twitch 表情时，经常要给同一个画面导出 112×112、56×56、28×28，还要同时照顾透明背景、文件体积限制和 28px 下是否还看得清。不同平台和第三方表情扩展"
-    },
-    {
-      "id": "cbe488801e7b",
-      "title": "Post-Training a Trillion-Parameter Brain on Free Tiers While My GPU Cluster Was on Holiday.",
-      "url": "https://dev.to/startupcafe/post-training-a-trillion-parameter-brain-on-free-tiers-while-my-gpu-cluster-was-on-holiday-3p0l",
-      "source": "Dev.to",
-      "category": "GPU算力",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798274046,
-      "fetched_at": 1798276315,
-      "summary": "Right, so I have been completely MIA on here for a minute, mostly because I was busy doing that thing where you tell yourself \"five more min",
-      "summary_zh": "没错，我刚才在这里完全失踪了一会儿，主要是因为我忙着做那件事，就是你对自己说“再睡五分钟”的那件事。",
-      "title_zh": "当我的 GPU 集群放假时，在免费层上对万亿参数大脑进行后期训练。"
     },
     {
       "id": "dc8f89702873",
