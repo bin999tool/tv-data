@@ -1,8 +1,49 @@
 {
-  "version": 432,
-  "updatedAt": "2026-12-27T07:08:11+08:00",
-  "fingerprint": "a0379d35b81cea592d4750d5a4139e2c878291a55e9cd76de9d1ed6448932397",
+  "version": 433,
+  "updatedAt": "2026-12-27T08:09:30+08:00",
+  "fingerprint": "aebec317cafc5785cb278e7a635a534769c80767ff39336f0a590b189f542ce1",
   "items": [
+    {
+      "id": "b45d065769e8",
+      "title": "我总是在唱衰AI，Muse买完体验几天，感觉也一般般，效果比ChatgptDot好，但也就那样。",
+      "url": "https://www.nodeseek.com/post-1159879-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798329355,
+      "fetched_at": 1798330030,
+      "summary": "生图试了一波，效果和6.3差得远，效果打打Gemini的免费版本也悬。抖音续火花总是需要重新登陆，一天都活不下来。监控邮件回复邮件体验是要比Dot好的，反应很快，说话利索，邮件也写的言简意赅漂亮，Dot办事我总觉得有些粘牙。然后该被风控的网站还是被风控，该开发出来的玩法大家都差不",
+      "summary_zh": "生图试了一波，效果和6.3差得远，效果打打Gemini的免费版本也悬。抖音续火花总是需要重新登陆，一天都活不下来。监控邮件回复邮件体验是要比Dot好的，反应很快，说话利索，邮件也写的言简意赅漂亮，Dot办事我总觉得有些粘牙。然后该被风控的网站还是被风控，该开发出来的玩法大家都差不"
+    },
+    {
+      "id": "4a855cd6a27e",
+      "title": "Free text to speech for commercial use: what 19 free plans allow",
+      "url": "https://dev.to/voiceen/free-text-to-speech-for-commercial-use-what-19-free-plans-allow-40c0",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798329130,
+      "fetched_at": 1798330030,
+      "summary": "Six of the 19 text-to-speech tools we checked let you use audio from the free plan in commercial work: Voiceen , TTSMaker, Luvvoice, SpeechG",
+      "summary_zh": "我们检查的 19 个文本转语音工具中，有 6 个允许您在商业作品中使用免费计划中的音频：Voiceen、TTSMaker、Luvvoice、SpeechG",
+      "title_zh": "用于商业用途的免费文本转语音：19 个免费计划允许哪些功能"
+    },
+    {
+      "id": "d6a9200e320d",
+      "title": "5 free PDF and image tools that never upload your files (and how to check that yourself)",
+      "url": "https://dev.to/andronaft/5-free-pdf-and-image-tools-that-never-upload-your-files-and-how-to-check-that-yourself-45ik",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798328473,
+      "fetched_at": 1798330030,
+      "summary": "Search for \"compress PDF\" and most results want you to upload the file first. For a meme that's fine. For a passport scan, a payslip or a si",
+      "summary_zh": "搜索“压缩 PDF”，大多数结果都要求您先上传文件。对于一个模因来说，这很好。用于护照扫描、工资单或身份证",
+      "title_zh": "5 个从不上传文件的免费 PDF 和图像工具（以及如何自行检查）"
+    },
     {
       "id": "c2a82122f38c",
       "title": "Pre-listing audit for AI agent skills: what a scanner score doesn't tell you",
@@ -578,19 +619,6 @@
       "summary_zh": "这两天折腾「美西中转VPS+美国独享静态ISP」链式出口，分享一下在IPRoyal下单和验货的真实踩坑过程，给准备入坑的新手省点学费。1.下单时的几个防多花钱细节选ISPProxies→专属代理（别点成按GB计费的动态住宅池，也别买共享代理）。欺诈评分等级：加了35%选高级版（S"
     },
     {
-      "id": "0335d01bb379",
-      "title": "29日到期的 0刀5席位 team，能卖多少？",
-      "url": "https://www.nodeseek.com/post-1157743-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798250263,
-      "fetched_at": 1798250431,
-      "summary": "不懂行情",
-      "summary_zh": "不懂行情"
-    },
-    {
       "id": "843bd1466320",
       "title": "Kimi K3.2 Flash: Free to Try, 1M Context — How to Use It (December 2026)",
       "url": "https://dev.to/usamaqadri/kimi-k32-flash-free-to-try-1m-context-how-to-use-it-december-2026-3f1",
@@ -617,34 +645,6 @@
       "summary": "A 40 GB folder. A service with a strange name. A server that \"nobody uses, I think\". Deleting them is easy. Knowing what depends on them is",
       "summary_zh": "40 GB 文件夹。具有奇怪名称的服务。 “我认为没有人使用”的服务器。删除它们很容易。知道什么取决于他们",
       "title_zh": "我可以删除这个吗？一个免费工具，告诉您什么最先损坏"
-    },
-    {
-      "id": "d56bbdc1c62d",
-      "title": "Building a Free European Fuel Price API from Official Open Data",
-      "url": "https://dev.to/eurolitre-eu/building-a-free-european-fuel-price-api-from-official-open-data-165k",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798232058,
-      "fetched_at": 1798232977,
-      "summary": "Fuel prices are one of those datasets that everyone assumes is already open, until you try to build with it. One country publishes a weekly",
-      "title_zh": "利用官方开放数据构建免费的欧洲燃油价格 API",
-      "summary_zh": "燃油价格是每个人都认为已经开放的数据集之一——直到你尝试用它来构建。 One country publishes a weekly"
-    },
-    {
-      "id": "ae93e85c0964",
-      "title": "ToolIndex Passed 100 GitHub Stars: Agent Discovery Without the Full Catalog",
-      "url": "https://dev.to/ker102/toolindex-passed-100-github-stars-agent-discovery-without-the-full-catalog-9il",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798230130,
-      "fetched_at": 1798230567,
-      "summary": "I'm Kristofer Jussmann, and I build ToolIndex , a free directory of tools that AI agents and developers can use: CLIs, skills, MCP servers,",
-      "title_zh": "ToolIndex 已突破 100 颗 GitHub 星：无需完整目录的代理发现",
-      "summary_zh": "我是 Kristofer Jussmann，我构建了 ToolIndex，这是一个 AI 代理和开发人员可以使用的免费工具目录：CLI、技能、MCP 服务器、"
     },
     {
       "id": "637a3c110ccf",
