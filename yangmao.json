@@ -1,8 +1,22 @@
 {
-  "version": 455,
-  "updatedAt": "2026-12-28T04:33:45+08:00",
-  "fingerprint": "feb18110627091f4d6bf16eb442d8cf55c655a2a50433540888db7f8eee185ed",
+  "version": 456,
+  "updatedAt": "2026-12-28T05:52:20+08:00",
+  "fingerprint": "c4795b5ad1c3d1d1db580c61ad0f5a00083d429042f1ca8c644a1f343699aab4",
   "items": [
+    {
+      "id": "197c53379d7a",
+      "title": "AI Content Studio update: 1,096 stars, MIT licence, Apple Silicon fix — still looking for partners",
+      "url": "https://dev.to/nullpk/ai-content-studio-update-1096-stars-mit-licence-apple-silicon-fix-still-looking-for-partners-326g",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798407767,
+      "fetched_at": 1798408295,
+      "summary": "A quick update on AI Content Studio, the free open-source tool that writes scripts, generates voiceovers, creates videos and uploads them fo",
+      "summary_zh": "AI Content Studio 的快速更新，这是一款免费的开源工具，可以编写脚本、生成配音、创建视频并将其上传给其他人",
+      "title_zh": "AI Content Studio 更新：1,096 颗星、麻省理工学院许可证、Apple Silicon 修复 — 仍在寻找合作伙伴"
+    },
     {
       "id": "935e6887d93a",
       "title": "Show HN: Ledge: a free notch app for MacBooks (music, file shelf, controls)",
@@ -646,20 +660,6 @@
       "fetched_at": 1798297203,
       "summary": "花了一周做了个小测试，发来分享创造，也顺便给自己留个记录。 https://vbti.memoryit.dev 免费的，打开就能测。一共 20 道题，大概 2 分钟，测完会生成一张可以保存的结果卡。 平时看大家和 AI 配合的习惯差得还挺大的，就按四个维度分了 16 种类型： -",
       "summary_zh": "花了一周做了个小测试，发来分享创造，也顺便给自己留个记录。 免费的，打开就能测。一共 20 道题，大概 2 分钟，测完会生成一张可以保存的结果卡。 平时看大家和 AI 配合的习惯差得还挺大的，就按四个维度分了 16 种类型： -"
-    },
-    {
-      "id": "63f75c951c45",
-      "title": "Developers Are Fed Up: The Silent AI Subscription Squeeze (And Why PAYG Wins)",
-      "url": "https://dev.to/01gate-com/developers-are-fed-up-the-silent-ai-subscription-squeeze-and-why-payg-wins-hdc",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798297000,
-      "fetched_at": 1798297203,
-      "summary": "Scroll Reddit, X, or any developer Discord for five minutes and you'll see the exact same rant: \"On the free trial it felt endless. A month",
-      "title_zh": "开发者厌倦了：无声的 AI 订阅挤压（以及为什么 PAYG 获胜）",
-      "summary_zh": "滚动 Reddit、X 或任何开发者 Discord 五分钟，你会看到完全相同的咆哮：“在免费试用中，感觉无穷无尽。一个月"
     },
     {
       "id": "1f7c3ce4e11a",
