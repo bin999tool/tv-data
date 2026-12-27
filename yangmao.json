@@ -1,8 +1,21 @@
 {
-  "version": 443,
-  "updatedAt": "2026-12-27T18:31:55+08:00",
-  "fingerprint": "72da8f6763fbd72fcfb1563068cbbdb0eada735a208f2a94b67685d698767969",
+  "version": 444,
+  "updatedAt": "2026-12-27T19:06:16+08:00",
+  "fingerprint": "8d25baf1d951a9559f3f65cc168885cda7e42d33ca1cd73dc5cc3ec05fc6ce73",
   "items": [
+    {
+      "id": "350ef4ebf02e",
+      "title": "网页游戏：像孙宇晨一样免费的体验一把太空旅行",
+      "url": "https://www.v2ex.com/t/1267975",
+      "source": "V2EX",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798367977,
+      "fetched_at": 1798369492,
+      "summary": "我们用 Codex + Three.js 用了 3 小时 15 分钟完成了一个第一人称太空模拟游戏 ORBITAL。 使用了大约 1.935 亿 token。 可以体验神舟飞船和 SpaceX 两种模式。 https://joyshuffle.com/en/games/orbit",
+      "summary_zh": "我们用 Codex + Three.js 用了 3 小时 15 分钟完成了一个第一人称太空模拟游戏 ORBITAL。 使用了大约 1.935 亿 token。 可以体验神舟飞船和 SpaceX 两种模式。"
+    },
     {
       "id": "b6a73abe4072",
       "title": "印区grok突然变成免费用户用不了grokbot",
@@ -725,19 +738,6 @@
       "fetched_at": 1798259098,
       "summary": "MatrixMedia 是一个开源免费的自媒体矩阵发布工具，Electron + Puppeteer，一条视频一键同步到抖音、快手、B 站、头条等八个平台。3 月 21 日第一个 commit，业余每天 1 小时，9 个月后 Star 2120、Fork 340+，12 月还挂上",
       "summary_zh": "MatrixMedia 是一个开源免费的自媒体矩阵发布工具，Electron + Puppeteer，一条视频一键同步到抖音、快手、B 站、头条等八个平台。3 月 21 日第一个 commit，业余每天 1 小时，9 个月后 Star 2120、Fork 340+，12 月还挂上"
-    },
-    {
-      "id": "6eba88192b11",
-      "title": "和孩子一起用 AI 做了一个小游戏",
-      "url": "https://www.v2ex.com/t/1267757",
-      "source": "V2EX",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798255912,
-      "fetched_at": 1798256236,
-      "summary": "和孩子用 Muse 一起做了个小游戏： 单词大战（拼音）.com。 让孩子亲身体验到了 AI 不只是聊天答题，生成个图片，还能把脑子里的想法，一步步变成真正能玩的作品，收获颇多，也分享给大家，希望能给大家带来一点灵感 代码放在 cloudflare，免费套餐。",
-      "summary_zh": "和孩子用 Muse 一起做了个小游戏： 单词大战（拼音）.com。 让孩子亲身体验到了 AI 不只是聊天答题，生成个图片，还能把脑子里的想法，一步步变成真正能玩的作品，收获颇多，也分享给大家，希望能给大家带来一点灵感 代码放在 cloudflare，免费套餐。"
     },
     {
       "id": "d7040ddabace",
