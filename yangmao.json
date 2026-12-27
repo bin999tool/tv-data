@@ -1,8 +1,49 @@
 {
-  "version": 449,
-  "updatedAt": "2026-12-27T23:44:02+08:00",
-  "fingerprint": "d23d05ca16597548abf5480dece250ea3fcee7db0022ba02abbab03a1c411606",
+  "version": 450,
+  "updatedAt": "2026-12-28T00:57:59+08:00",
+  "fingerprint": "1ddf802535373892650068c320acd5efe22575aa551f0b643ce7593a9a0f7953",
   "items": [
+    {
+      "id": "3ddfba25abdb",
+      "title": "【TQ+NQ】eukvps 中奖鸡 0.5C 0.5G 10GB",
+      "url": "https://www.nodeseek.com/post-1161950-1",
+      "source": "NodeSeek",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798390117,
+      "fetched_at": 1798390599,
+      "summary": "站内第一次中奖，虽然不是瓦工，但是也很高兴了机型：XeonE-2274G，面板0.5核/512MB/10GB/KVMIP：NATIPv4时长：抽奖机免费一个月，续费5元/月备注：BBR+fq已经开好了，不用再调感谢@eukvps对我将要升级到2级的支持，感谢NS站的MJJ，因为有",
+      "summary_zh": "站内第一次中奖，虽然不是瓦工，但是也很高兴了机型：XeonE-2274G，面板0.5核/512MB/10GB/KVMIP：NATIPv4时长：抽奖机免费一个月，续费5元/月备注：BBR+fq已经开好了，不用再调感谢@eukvps对我将要升级到2级的支持，感谢NS站的MJJ，因为有"
+    },
+    {
+      "id": "12c3590d84a9",
+      "title": "12 Verified GEO Content Optimization & Citation-Gap Tools in 2026 (From $0)",
+      "url": "https://dev.to/aicitekit/12-verified-geo-content-optimization-citation-gap-tools-in-2026-from-0-nmc",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798389731,
+      "fetched_at": 1798390599,
+      "summary": "Most teams start their Generative Engine Optimization (GEO) stack with a visibility tracker—and quickly discover a frustrating gap: knowing",
+      "summary_zh": "大多数团队从可见性跟踪器开始他们的生成引擎优化 (GEO) 堆栈，并很快发现一个令人沮丧的差距：知道",
+      "title_zh": "2026 年 12 个经过验证的 GEO 内容优化和引文差距工具（0 美元起）"
+    },
+    {
+      "id": "4e893a9ed345",
+      "title": "ShogunCenter/qoder-cn-api-proxy-free：Qoder CN API Proxy Free is a local, open-source proxy wrapper that exposes Qoder CN",
+      "url": "https://github.com/ShogunCenter/qoder-cn-api-proxy-free",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798388736,
+      "fetched_at": 1798390599,
+      "summary": "Qoder CN API Proxy Free is a local, open-source proxy wrapper that exposes Qoder CN CLI endpoints through an OpenAI-compatible API interface",
+      "title_zh": "ShogunCenter/qoder-cn-api-proxy-free：Qoder CN API Proxy Free 是一个本地开源代理包装器，可通过 OpenAI 兼容的 API 接口公开 Qoder CN CLI 端点",
+      "summary_zh": "Qoder CN API Proxy Free 是一个本地开源代理包装器，可通过 OpenAI 兼容的 API 接口公开 Qoder CN CLI 端点"
+    },
     {
       "id": "5207172142f2",
       "title": "（续）解决代理检测中“延迟差”的方法",
@@ -388,19 +429,6 @@
       "title_zh": "构建一个免费的 CLI 工具，用简单的英语解释 Git 和设置错误"
     },
     {
-      "id": "e61f25180d30",
-      "title": "gpt 免费一个月大家用什么付款方式过的",
-      "url": "https://www.nodeseek.com/post-1160010-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798336671,
-      "fetched_at": 1798336741,
-      "summary": "gpt免费一个月大家用什么付款方式过的，我用bybit格鲁吉亚的不行",
-      "summary_zh": "gpt免费一个月大家用什么付款方式过的，我用bybit格鲁吉亚的不行"
-    },
-    {
       "id": "e8b069956694",
       "title": "Introducing Free API Doctor: Which of your free AI APIs actually work right now?",
       "url": "https://dev.to/jenam977dot/introducing-free-api-doctor-which-of-your-free-ai-apis-actually-work-right-now-bef",
@@ -646,20 +674,6 @@
       "summary": "Hi all, I'm building hostQ, a free hosting panel (AGPL-3.0) for small VPSs. It is one Go program behind Nginx and runs on a server with 1 GB",
       "summary_zh": "大家好，我正在构建 hostQ，一个用于小型 VPS 的免费托管面板 (AGPL-3.0)。它是 Nginx 后面的一个 Go 程序，运行在 1 GB 的服务器上",
       "title_zh": "hostQ – 适用于小型服务器的免费开源托管面板（测试版）"
-    },
-    {
-      "id": "6f9e15d974bb",
-      "title": "I let my AI agent claim a free server, build a hotspot monitor, and run my blog",
-      "url": "https://dev.to/moonlitdream/i-let-my-ai-agent-claim-a-free-server-build-a-hotspot-monitor-and-run-my-blog-1oee",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798282562,
-      "fetched_at": 1798282824,
-      "summary": "For the last two days, I have been letting an AI agent — Muse — do real work for me in a real browser, not just answer questions in a chat w",
-      "summary_zh": "在过去的两天里，我一直在让人工智能代理——Muse——在真实的浏览器中为我做真正的工作，而不仅仅是在聊天中回答问题。",
-      "title_zh": "我让我的人工智能代理申请一个免费服务器，构建一个热点监视器，并运行我的博客"
     },
     {
       "id": "6b06a0870741",
@@ -947,20 +961,6 @@
       "summary": "Spicy AI chat and story apps compared: 10 apps, what free gets you, and 10 chat openers. Play free, no card: https://spicylores.ai/?utm_sour",
       "title_zh": "SpicyLores/spicy-ai-apps：Spicy AI 聊天和故事应用程序比较：10 个免费应用程序，以及 10 个聊天开场白。免费玩，无卡：https://spicylores.ai/?utm_sour",
       "summary_zh": "Spicy AI 聊天和故事应用程序比较：10 个免费应用程序，以及 10 个聊天开场白。免费玩，无卡：https://spicylores.ai/?utm_sour"
-    },
-    {
-      "id": "3e02b53fb0f4",
-      "title": "SpicyLores/ai-smut-writer：AI smut writer guide: free limits and settings for 10 tools, plus 12 story prompts to copy. Wr",
-      "url": "https://github.com/SpicyLores/ai-smut-writer",
-      "source": "GitHub",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798115711,
-      "fetched_at": 1798152461,
-      "summary": "AI smut writer guide: free limits and settings for 10 tools, plus 12 story prompts to copy. Write free, no card: https://spicylores.ai/?utm_",
-      "title_zh": "SpicyLores/ai-smut-writer：AI 色情内容作家指南：10 种工具的免费限制和设置，以及 12 个故事提示可供复制。免费书写，无卡：https://spicylores.ai/?utm_",
-      "summary_zh": "AI 色情内容作家指南：10 种工具的免费限制和设置，以及 12 个故事提示可供复制。免费书写，无卡：https://spicylores.ai/?utm_"
     },
     {
       "id": "8a67de3e327f",
@@ -1262,20 +1262,6 @@
       "summary": "(Sorry in advance, my English isn't great, so I asked Gemini to help translate this!) Hey everyone, I'm still pretty new here on LET, and th",
       "title_zh": "在 ServerHost 赠品中赢得了一些东西！",
       "summary_zh": "（提前抱歉，我的英语不太好，所以我请 Gemini 帮忙翻译一下！）大家好，我在 LET 上还是个新手，而且"
-    },
-    {
-      "id": "756229d40ba5",
-      "title": "LiveTerminal.ai - 12 months FREE-TRIAL 2vCPU + 4GB | NEW YEAR OFFER",
-      "url": "https://lowendtalk.com/discussion/225255/liveterminal-ai-12-months-free-trial-2vcpu-4gb-new-year-offer",
-      "source": "LowEndTalk",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797784370,
-      "fetched_at": 1797785202,
-      "summary": "Hi LET! LiveTerminal.ai – A different kind of VPS Why pay for a big VPS 24/7 when you only need that extra power occasionally? With LiveTerm",
-      "title_zh": "LiveTerminal.ai - 12 个月免费试用 2vCPU + 4GB |新年优惠",
-      "summary_zh": "嗨，让！ LiveTerminal.ai – 一种不同类型的 VPS 当您只是偶尔需要额外的电源时，为什么要花钱购买大型 VPS 24/7 呢？使用 LiveTerm"
     }
   ],
   "held": []
