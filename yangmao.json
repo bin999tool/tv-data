@@ -1,8 +1,35 @@
 {
-  "version": 451,
-  "updatedAt": "2026-12-28T02:00:03+08:00",
-  "fingerprint": "6ec6bc44cc79f3376461d338836d091d29b308f4effabad9255421b613a4ee55",
+  "version": 452,
+  "updatedAt": "2026-12-28T02:41:11+08:00",
+  "fingerprint": "067621d0447548f5f4deeabf3bdafa1493d44ee5bab421285dac66743d6051a4",
   "items": [
+    {
+      "id": "50823f90a92d",
+      "title": "Google Antigravity Remote Agents Can Now Deploy Live Apps to Cloud Run: 10 No Cost Apps, but Docs Still Require AI Pro o",
+      "url": "https://dev.to/paullovelace/google-antigravity-remote-agents-can-now-deploy-live-apps-to-cloud-run-10-no-cost-apps-but-docs-3e64",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798396681,
+      "fetched_at": 1798396824,
+      "summary": "Google has closed the last manual step in agent-built software, at least on paper. Varun Mohan, who leads Antigravity at Google DeepMind, po",
+      "summary_zh": "谷歌已经关闭了代理构建软件的最后一个手动步骤，至少在纸面上是这样。 Varun Mohan，谷歌 DeepMind 反重力项目负责人",
+      "title_zh": "谷歌反重力远程代理现在可以将实时应用程序部署到 Cloud Run：10 个免费应用程序，但文档仍然需要 AI Pro o"
+    },
+    {
+      "id": "71432106f446",
+      "title": "除了instabox/aitare还有哪里有免费的",
+      "url": "https://www.nodeseek.com/post-1162029-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798394903,
+      "fetched_at": 1798396824,
+      "summary": "除了instabox/aitare还有哪里有免费的",
+      "summary_zh": "除了instabox/aitare还有哪里有免费的"
+    },
     {
       "id": "8e66a4ea6d65",
       "title": "闲鱼上怎么这么多白嫖的?",
@@ -374,19 +401,6 @@
       "summary_zh": "最近把以前的一个小工具彻底重构了一下，做成了纯前端 Canvas 渲染的免费在线表情包文字生成器： 主要解决了自己平时做表情包和配图时的几个痛点： 1. 内置 100+ 常见热门表情包底图（本地 WebP 静态化"
     },
     {
-      "id": "f3eeb781e243",
-      "title": "送5刀额度 claude api 0.8x倍率微注入 claude max纯血号池.可测试.模型保真.不限并发",
-      "url": "https://www.nodeseek.com/post-1160564-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798351003,
-      "fetched_at": 1798351590,
-      "summary": "需要测试的注册完评论用户名送5刀额度站点:http://4.154.22.87:3000/",
-      "summary_zh": "需要测试的注册完评论用户名送5刀额度站点:"
-    },
-    {
       "id": "fec338e12b54",
       "title": "做了个免费的攒钱计划生成表，输入目标金额，生成一张对应计划图，可直接打印",
       "url": "https://www.v2ex.com/t/1267923",
@@ -604,20 +618,6 @@
       "fetched_at": 1798297203,
       "summary": "最近做了一个轻量的国际象棋局势分析小站，顺手给 AI 助手接了一套公开免费的 MCP Server，来 V 站分享一下，欢迎大家拍砖。 在线地址：chesssolver.org MCP 开源仓库：github.com/docdonald/chesssolver-mcp 做了什么",
       "summary_zh": "最近做了一个轻量的国际象棋局势分析小站，顺手给 AI 助手接了一套公开免费的 MCP Server，来 V 站分享一下，欢迎大家拍砖。 在线地址：chesssolver.org MCP 开源仓库：github.com/docdonald/chesssolver-mcp 做了什么"
-    },
-    {
-      "id": "9573cb4f7fde",
-      "title": "Sub-12ms Edge Bot & Crawler Filtering on Cloudflare Workers (ASN, TLS/JA3 & Click-ID Verification, $0/mo)",
-      "url": "https://dev.to/dankeller_dev/sub-12ms-edge-bot-crawler-filtering-on-cloudflare-workers-asn-tlsja3-click-id-verification-4d33",
-      "source": "Dev.to",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798293751,
-      "fetched_at": 1798295165,
-      "summary": "Paying $200–$400/mo for hosted traffic-filtering SaaS adds 80–150ms of origin round-trip latency and puts every campaign domain behind share",
-      "title_zh": "Cloudflare Workers 上的 12 毫秒以下边缘机器人和爬虫过滤（ASN、TLS/JA3 和 Click-ID 验证，0 美元/月）",
-      "summary_zh": "每月支付 200-400 美元购买托管流量过滤 SaaS 会增加 80-150 毫秒的原始往返延迟，并将每个营销活动域置于共享之后"
     },
     {
       "id": "cf22521987e6",
@@ -1247,20 +1247,6 @@
       "summary": "Hello, community! It’s been a while since I last posted an offer, but the time has come to do so once again. To kick things off, HAZI.ro is",
       "title_zh": "VDS 德国 - 2 个 vCPU - 8GB DDR4 - 120GB NVMe - 免费备份 - 1Gbps @ 5.99 欧元 [数量有限]",
       "summary_zh": "你好，社区！自从我上次发布报价以来已经有一段时间了，但现在是时候再次发布报价了。首先，HAZI.ro 是"
-    },
-    {
-      "id": "b7d284a87181",
-      "title": "Won something in the ServerHost giveaway!",
-      "url": "https://lowendtalk.com/discussion/225262/won-something-in-the-serverhost-giveaway",
-      "source": "LowEndTalk",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797789824,
-      "fetched_at": 1797790939,
-      "summary": "(Sorry in advance, my English isn't great, so I asked Gemini to help translate this!) Hey everyone, I'm still pretty new here on LET, and th",
-      "title_zh": "在 ServerHost 赠品中赢得了一些东西！",
-      "summary_zh": "（提前抱歉，我的英语不太好，所以我请 Gemini 帮忙翻译一下！）大家好，我在 LET 上还是个新手，而且"
     }
   ],
   "held": []
