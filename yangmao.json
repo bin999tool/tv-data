@@ -1,7 +1,7 @@
 {
-  "version": 454,
-  "updatedAt": "2026-12-28T03:59:58+08:00",
-  "fingerprint": "c3c279521ae4d45254e687c09f106b55079b10ab42d3f525e2791115600e2809",
+  "version": 455,
+  "updatedAt": "2026-12-28T04:33:45+08:00",
+  "fingerprint": "feb18110627091f4d6bf16eb442d8cf55c655a2a50433540888db7f8eee185ed",
   "items": [
     {
       "id": "935e6887d93a",
@@ -1233,20 +1233,6 @@
       "summary": "Stop free trial abuse without asking users for a card",
       "title_zh": "Heedeo：停止免费试用而不向用户索要卡的滥用",
       "summary_zh": "停止免费试用而不向用户索要卡的滥用"
-    },
-    {
-      "id": "405deeae23ca",
-      "title": "VDS Germany - 2 vCPUs - 8GB DDR4 - 120GB NVMe - Free Backup - 1Gbps @ 5.99EUR [Limited QTY]",
-      "url": "https://lowendtalk.com/discussion/225271/vds-germany-2-vcpus-8gb-ddr4-120gb-nvme-free-backup-1gbps-5-99eur-limited-qty",
-      "source": "LowEndTalk",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797797052,
-      "fetched_at": 1797799312,
-      "summary": "Hello, community! It’s been a while since I last posted an offer, but the time has come to do so once again. To kick things off, HAZI.ro is",
-      "title_zh": "VDS 德国 - 2 个 vCPU - 8GB DDR4 - 120GB NVMe - 免费备份 - 1Gbps @ 5.99 欧元 [数量有限]",
-      "summary_zh": "你好，社区！自从我上次发布报价以来已经有一段时间了，但现在是时候再次发布报价了。首先，HAZI.ro 是"
     }
   ],
   "held": []
