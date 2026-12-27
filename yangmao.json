@@ -1,8 +1,20 @@
 {
-  "version": 450,
-  "updatedAt": "2026-12-28T00:57:59+08:00",
-  "fingerprint": "1ddf802535373892650068c320acd5efe22575aa551f0b643ce7593a9a0f7953",
+  "version": 451,
+  "updatedAt": "2026-12-28T02:00:03+08:00",
+  "fingerprint": "6ec6bc44cc79f3376461d338836d091d29b308f4effabad9255421b613a4ee55",
   "items": [
+    {
+      "id": "8e66a4ea6d65",
+      "title": "闲鱼上怎么这么多白嫖的?",
+      "url": "https://www.nodeseek.com/post-1162012-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798394005,
+      "fetched_at": 1798394363,
+      "summary": ""
+    },
     {
       "id": "3ddfba25abdb",
       "title": "【TQ+NQ】eukvps 中奖鸡 0.5C 0.5G 10GB",
@@ -373,19 +385,6 @@
       "fetched_at": 1798351590,
       "summary": "需要测试的注册完评论用户名送5刀额度站点:http://4.154.22.87:3000/",
       "summary_zh": "需要测试的注册完评论用户名送5刀额度站点:"
-    },
-    {
-      "id": "a2ade22e0311",
-      "title": "我。。好像白嫖了。。。鸡。。大鸡。。",
-      "url": "https://www.nodeseek.com/post-1160560-1",
-      "source": "NodeSeek",
-      "category": "服务器与容器",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798350920,
-      "fetched_at": 1798351590,
-      "summary": "额。。。事情是这样的：我前几天续费Realtoxmedia德国鸡，手滑付错了发票，多开了一台一模一样的额。。。VPSXXL然后让muse开工单申请取消退款，客服倒是爽快，合同取消、钱全退(对，全退了)结果机器到现在还开着，ssh能连，面板里产品也在能活几天不一定了不知道怎么办了所",
-      "summary_zh": "额。。。事情是这样的：我前几天续费Realtoxmedia德国鸡，手滑付错了发票，多开了一台一模一样的额。。。VPSXXL然后让muse开工单申请取消退款，客服倒是爽快，合同取消、钱全退(对，全退了)结果机器到现在还开着，ssh能连，面板里产品也在能活几天不一定了不知道怎么办了所"
     },
     {
       "id": "fec338e12b54",
