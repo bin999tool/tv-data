@@ -1,1 +1,15 @@
-{"versionCode":47,"versionName":"1.0.46","apkUrl":"https://cdn.jsdelivr.net/gh/bin999tool/tv-data@main/releases/chatapp-1.0.46.apk","apkUrlFallback":"https://raw.githubusercontent.com/bin999tool/tv-data/main/releases/chatapp-1.0.46.apk","apkSize":1407735,"sha256":"f598a7bce0f4c3a082bee9d6b63295b92102899695b9a0cea47523e2ab0353f8"}
+{
+  "versionCode": 48,
+  "versionName": "1.0.47",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/bin999tool/tv-data@main/releases/chatapp-1.0.47.apk",
+  "apkMirrors": [
+    "https://gcore.jsdelivr.net/gh/bin999tool/tv-data@main/releases/chatapp-1.0.47.apk",
+    "https://testingcf.jsdelivr.net/gh/bin999tool/tv-data@main/releases/chatapp-1.0.47.apk",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/bin999tool/tv-data/main/releases/chatapp-1.0.47.apk",
+    "https://ghfast.top/https://raw.githubusercontent.com/bin999tool/tv-data/main/releases/chatapp-1.0.47.apk",
+    "https://raw.githubusercontent.com/bin999tool/tv-data/main/releases/chatapp-1.0.47.apk"
+  ],
+  "apkSize": 10571247,
+  "apkSha256": "9dc5443456c484b18964c2ab9781fe840710aea11be601671b018f007520fc03",
+  "notes": "修复已知问题。"
+}
