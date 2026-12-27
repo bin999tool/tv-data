@@ -1,8 +1,49 @@
 {
-  "version": 436,
-  "updatedAt": "2026-12-27T11:34:26+08:00",
-  "fingerprint": "0afd4332fbd47907379681fe3f1f560b8517b9f375e64c2d631594ab54144d95",
+  "version": 437,
+  "updatedAt": "2026-12-27T13:21:21+08:00",
+  "fingerprint": "2308534944fd9d6bb6077829ee91ce92d9e0e6a7e96e70746acb9931819693e7",
   "items": [
+    {
+      "id": "fec338e12b54",
+      "title": "做了个免费的攒钱计划生成表，输入目标金额，生成一张对应计划图，可直接打印",
+      "url": "https://www.v2ex.com/t/1267923",
+      "source": "V2EX",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798347491,
+      "fetched_at": 1798348822,
+      "summary": "做了个能请两周假的攒钱表，输入目标金额，生成一张图 每周存 200，一年有 52 周。要是目标刚好是 1 万，其实只用存 50 周。 多出来的两周，我给它做成了两张「请假卡」。春节发红包，或者突然要修车，那周划掉一张，不用下周存双份。 [点我开始体验，自己生成一张](https:",
+      "summary_zh": "做了个能请两周假的攒钱表，输入目标金额，生成一张图 每周存 200，一年有 52 周。要是目标刚好是 1 万，其实只用存 50 周。 多出来的两周，我给它做成了两张「请假卡」。春节发红包，或者突然要修车，那周划掉一张，不用下周存双份。 [点我开始体验，自己生成一张](https:"
+    },
+    {
+      "id": "e9b426c4af60",
+      "title": "Request for ideal Side projects vm",
+      "url": "https://lowendtalk.com/discussion/225593/request-for-ideal-side-projects-vm",
+      "source": "LowEndTalk",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798347475,
+      "fetched_at": 1798348822,
+      "summary": "Hello, I have a few web applications deployed on another free hosting provider. I want to deploy them on another node myself. If any provide",
+      "summary_zh": "您好，我在另一个免费托管提供商上部署了一些 Web 应用程序。我想自己将它们部署到另一个节点上。如果有的话提供",
+      "title_zh": "请求理想的副项目虚拟机"
+    },
+    {
+      "id": "646a0d326348",
+      "title": "Built a Free CLI Tool That Explains Git & Setup Errors in Plain English",
+      "url": "https://dev.to/ravi_baraiya/built-a-free-cli-tool-that-explains-git-setup-errors-in-plain-english-501c",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798347220,
+      "fetched_at": 1798348822,
+      "summary": "Cloning a new repository—especially during hackathons, open-source contributions, or college projects—usually leads to two frustrating quest",
+      "summary_zh": "克隆一个新的存储库——尤其是在黑客马拉松、开源贡献或大学项目期间——通常会导致两个令人沮丧的任务",
+      "title_zh": "构建一个免费的 CLI 工具，用简单的英语解释 Git 和设置错误"
+    },
     {
       "id": "e61f25180d30",
       "title": "gpt 免费一个月大家用什么付款方式过的",
@@ -731,20 +772,6 @@
       "summary_zh": "最初发布于 Eden AI 博客。要点对于寻求经济高效的引擎的用户来说，选择开源模型是最好的选择"
     },
     {
-      "id": "b63836d372f3",
-      "title": "Top Free Image Embeddings tools, APIs, and Open Source models",
-      "url": "https://dev.to/tahazemmouri/top-free-image-embeddings-tools-apis-and-open-source-models-1gc",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798222159,
-      "fetched_at": 1798222996,
-      "summary": "Originally published on the Eden AI blog . Key takeaways Data Anonymization is the process of protecting private or sensitive information by",
-      "title_zh": "热门免费图像嵌入工具、API 和开源模型",
-      "summary_zh": "最初发布于 Eden AI 博客。关键要点 数据匿名化是通过以下方式保护私人或敏感信息的过程："
-    },
-    {
       "id": "ab1278da2145",
       "title": "celticmatheus/claude-new-shorts-channels：Free Claude Code skill that finds new YouTube channels with viral Shorts. Publi",
       "url": "https://github.com/celticmatheus/claude-new-shorts-channels",
@@ -797,19 +824,6 @@
       "fetched_at": 1798198790,
       "summary": "**Seven** 我用 Swift 写的 Mac 菜单栏工具，安装包不到 10 MB，免费，MIT 开源。 [官网演示](https://appseven.top/zh-cn/) · [GitHub 源码](https://github.com/crismakes/Seven)",
       "summary_zh": "**Seven** 我用 Swift 写的 Mac 菜单栏工具，安装包不到 10 MB，免费，MIT 开源。 [官网演示]( · [GitHub 源码]("
-    },
-    {
-      "id": "7ff04a01ec25",
-      "title": "做了个小游戏《长坂坡》，欢迎试玩",
-      "url": "https://www.v2ex.com/t/1267670",
-      "source": "V2EX",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798197248,
-      "fetched_at": 1798198790,
-      "summary": "这是我第一次发小游戏，尝试设计游戏玩法。 核心就一个：拿枪对着同色的敌人连划，松手就出枪。连满 10 个，还能换个颜色接着连，运气好一枪就能清光全场，但运气不好也会挨打。 一共 7 关，完全免费。看看你最多一枪能杀几个？ ![《长坂坡》玩法](https://i.ibb.co/c",
-      "summary_zh": "这是我第一次发小游戏，尝试设计游戏玩法。 核心就一个：拿枪对着同色的敌人连划，松手就出枪。连满 10 个，还能换个颜色接着连，运气好一枪就能清光全场，但运气不好也会挨打。 一共 7 关，完全免费。看看你最多一枪能杀几个？ ![《长坂坡》玩法]("
     },
     {
       "id": "200fa2c412d9",
@@ -907,20 +921,6 @@
       "summary": "Add ZexaHosting to hosting platforms list Added ZexaHosting to the list of hosting platforms with details about its free tier.",
       "title_zh": "免费服务清单更新：将 ZexaHosting 添加到托管平台列表 将 ZexaHosting 添加",
       "summary_zh": "将 ZexaHosting 添加到托管平台列表 将 ZexaHosting 添加到托管平台列表，并提供有关其免费套餐的详细信息。"
-    },
-    {
-      "id": "60f7ca4f0164",
-      "title": "Hello everyone — hobbyist getting into self-hosting",
-      "url": "https://lowendtalk.com/discussion/225487/hello-everyone-hobbyist-getting-into-self-hosting",
-      "source": "LowEndTalk",
-      "category": "建站与域名",
-      "price": "",
-      "expiry": "",
-      "ts": 1798096685,
-      "fetched_at": 1798098059,
-      "summary": "Hi everyone! I'm Mohammad, a hobbyist learning Linux server administration and self-hosting. Currently running a small free-tier container f",
-      "title_zh": "大家好——业余爱好者开始自我托管",
-      "summary_zh": "大家好！我是 Mohammad，一名学习 Linux 服务器管理和自托管的爱好者。目前正在运行一个小型免费容器 f"
     },
     {
       "id": "beb29e391db4",
