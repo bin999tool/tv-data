@@ -1,8 +1,21 @@
 {
-  "version": 442,
-  "updatedAt": "2026-12-27T17:58:16+08:00",
-  "fingerprint": "aa2d9afdb163b7e2aba98b8ba6d8f064bd7a8d8674383d470975139a4023212f",
+  "version": 443,
+  "updatedAt": "2026-12-27T18:31:55+08:00",
+  "fingerprint": "72da8f6763fbd72fcfb1563068cbbdb0eada735a208f2a94b67685d698767969",
   "items": [
+    {
+      "id": "b6a73abe4072",
+      "title": "印区grok突然变成免费用户用不了grokbot",
+      "url": "https://www.nodeseek.com/post-1161145-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798367267,
+      "fetched_at": 1798367415,
+      "summary": "apple订阅里这个月付款了今天突然看起来像订阅掉了直接变成免费用户bot用不了这是啥情况就闲鱼买礼品卡充值不会是买到黑卡给我掉订阅了吧",
+      "summary_zh": "apple订阅里这个月付款了今天突然看起来像订阅掉了直接变成免费用户bot用不了这是啥情况就闲鱼买礼品卡充值不会是买到黑卡给我掉订阅了吧"
+    },
     {
       "id": "4767a2a28fec",
       "title": "佬哥们的AI Agent（Hermes）用的API是哪一个？",
@@ -67,8 +80,8 @@
       "ts": 1798363824,
       "fetched_at": 1798365443,
       "summary": "freellmapi free LLM unified API: the tashfeenahmed/freellmapi repository is a self-hosted router that exposes a single OpenAI-compatible end",
-      "summary_zh": "freellmapi 免费 LLM 统一 API：tashfeenahmed/freellmapi 存储库是一个自托管路由器，公开单个 OpenAI 兼容端",
-      "title_zh": "freellmapi：免费的LLM统一API，风险和安装"
+      "title_zh": "freellmapi：免费的LLM统一API，风险和安装",
+      "summary_zh": "freellmapi 免费 LLM 统一 API：tashfeenahmed/freellmapi 存储库是一个自托管路由器，公开单个 OpenAI 兼容端"
     },
     {
       "id": "6b95a55f8a74",
@@ -414,19 +427,6 @@
       "fetched_at": 1798309012,
       "summary": "",
       "title_zh": "心灵万神殿 为当地法学硕士提供 0 美元持续学习睡眠/记忆"
-    },
-    {
-      "id": "3af2035b1e4d",
-      "title": "想当 Oneman 了，抽10台NAT小机玩玩",
-      "url": "https://www.nodeseek.com/post-1159741-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798306972,
-      "fetched_at": 1798307318,
-      "summary": "突然想当Oneman了，正好GPT又要重置了，token根本用不完，拿手头的东西搓了个灵车送10台NAT小鸡，随时可能跑路，大家当玩具玩玩就行官网:404.gf送的小鸡配置如下：套餐蒙特利尔MontrealStarter虚拟化KVMvCPU1核心内存1GB月流量2TBIPv4NA",
-      "summary_zh": "突然想当Oneman了，正好GPT又要重置了，token根本用不完，拿手头的东西搓了个灵车送10台NAT小鸡，随时可能跑路，大家当玩具玩玩就行官网:404.gf送的小鸡配置如下：套餐蒙特利尔MontrealStarter虚拟化KVMvCPU1核心内存1GB月流量2TBIPv4NA"
     },
     {
       "id": "5cd476ff7d05",
