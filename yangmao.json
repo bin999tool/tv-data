@@ -1,8 +1,21 @@
 {
-  "version": 447,
-  "updatedAt": "2026-12-27T22:33:11+08:00",
-  "fingerprint": "e19fb15f651f30d3692f2c562e2bad283debf84fe37b112e67bfe0cd84e6d94f",
+  "version": 448,
+  "updatedAt": "2026-12-27T23:11:19+08:00",
+  "fingerprint": "ba8dd28e789595dcf017d87235ec76dc54b75a33d0be06c099c2042c8aae9c91",
   "items": [
+    {
+      "id": "e0a622d84646",
+      "title": "XSS",
+      "url": "https://www.nodeseek.com/post-1161760-1",
+      "source": "NodeSeek",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798383871,
+      "fetched_at": 1798384204,
+      "summary": "谁有XSS的域名呀,不白嫖",
+      "summary_zh": "谁有XSS的域名呀,不白嫖"
+    },
     {
       "id": "7e0d613e47c0",
       "title": "甲骨文免费额度两个口径对不上，我干脆做了个计算器",
@@ -15,6 +28,20 @@
       "fetched_at": 1798381941,
       "summary": "我那台甲骨文是 4 核 24G，PAYG 账号，常开。上个月账单出来，计算费一分没扣，只扣了对象存储两分钱新币。 前阵子查超额单价，翻到 Always Free 说明页，上面写的免费额度是每月 1500 OCPU 小时、9000 GB 小时。按这个口径算，我这台 4 核 24G",
       "summary_zh": "我那台甲骨文是 4 核 24G，PAYG 账号，常开。上个月账单出来，计算费一分没扣，只扣了对象存储两分钱新币。 前阵子查超额单价，翻到 Always Free 说明页，上面写的免费额度是每月 1500 OCPU 小时、9000 GB 小时。按这个口径算，我这台 4 核 24G"
+    },
+    {
+      "id": "01d4a06e747c",
+      "title": "AmpSoapmakerLiberate/openshorts-ai-clip-generator-free：OpenShorts AI Clip Generator Free is an open-source tool that use",
+      "url": "https://github.com/AmpSoapmakerLiberate/openshorts-ai-clip-generator-free",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798378149,
+      "fetched_at": 1798384204,
+      "summary": "OpenShorts AI Clip Generator Free is an open-source tool that uses AI transcription and smart reframing to convert long videos into short ve",
+      "title_zh": "AmpSoapmakerLiberate/openshorts-ai-clip-generator-free：OpenShorts AI Clip Generator Free 是一款开源工具，使用 AI 转录和智能重构将长视频转换为短视频",
+      "summary_zh": "OpenShorts AI Clip Generator Free 是一款开源工具，使用 AI 转录和智能重构将长视频转换为短视频"
     },
     {
       "id": "47b883bd38e6",
@@ -372,19 +399,6 @@
       "summary": "Disclosure: I made this tool. Some AI assistance was used in creating this project and this post. If you collect free-tier keys for several",
       "summary_zh": "披露：我制作了这个工具。创建这个项目和这篇文章时使用了一些人工智能辅助。如果您收集多个免费密钥",
       "title_zh": "免费 API Doctor 简介：你们的哪些免费 AI API 现在确实可以使用？"
-    },
-    {
-      "id": "b45d065769e8",
-      "title": "我总是在唱衰AI，Muse买完体验几天，感觉也一般般，效果比ChatgptDot好，但也就那样。",
-      "url": "https://www.nodeseek.com/post-1159879-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798329355,
-      "fetched_at": 1798330030,
-      "summary": "生图试了一波，效果和6.3差得远，效果打打Gemini的免费版本也悬。抖音续火花总是需要重新登陆，一天都活不下来。监控邮件回复邮件体验是要比Dot好的，反应很快，说话利索，邮件也写的言简意赅漂亮，Dot办事我总觉得有些粘牙。然后该被风控的网站还是被风控，该开发出来的玩法大家都差不",
-      "summary_zh": "生图试了一波，效果和6.3差得远，效果打打Gemini的免费版本也悬。抖音续火花总是需要重新登陆，一天都活不下来。监控邮件回复邮件体验是要比Dot好的，反应很快，说话利索，邮件也写的言简意赅漂亮，Dot办事我总觉得有些粘牙。然后该被风控的网站还是被风控，该开发出来的玩法大家都差不"
     },
     {
       "id": "4a855cd6a27e",
@@ -768,6 +782,20 @@
       "summary_zh": "筛选免费人工智能工具和积分，在使用前进行验证"
     },
     {
+      "id": "9c15ac821b28",
+      "title": "ApexServantHaul/photoshop-2027-free-download-windows：Adobe Photoshop 2027 (28.x) for Windows: offline installer guide, s",
+      "url": "https://github.com/ApexServantHaul/photoshop-2027-free-download-windows",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798241069,
+      "fetched_at": 1798384204,
+      "summary": "Adobe Photoshop 2027 (28.x) for Windows: offline installer guide, system requirements, AI retouching and compositing features, screenshots a",
+      "title_zh": "ApexServantHaul/photoshop-2027-free-download-windows：适用于 Windows 的 Adob​​e Photoshop 2027 (28.x)：离线安装程序指南、系统要求、AI 修饰和合成功",
+      "summary_zh": "适用于 Windows 的 Adob​​e Photoshop 2027 (28.x)：离线安装程序指南、系统要求、AI 修饰和合成功能、屏幕截图"
+    },
+    {
       "id": "637a3c110ccf",
       "title": "Free Servers from AI",
       "url": "https://lowendtalk.com/discussion/225550/free-servers-from-ai",
@@ -1041,34 +1069,6 @@
       "fetched_at": 1798039023,
       "summary": "",
       "title_zh": "Show HN：触地得分 – 27 LEFT · 免费 747 着陆游戏"
-    },
-    {
-      "id": "a66b94905493",
-      "title": "yowanda/residential-flow：Get a residential exit IP on URnetwork's free plan: enumerate providers, hunt tier-3 small citi",
-      "url": "https://github.com/yowanda/residential-flow",
-      "source": "GitHub",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798032646,
-      "fetched_at": 1798077980,
-      "summary": "Get a residential exit IP on URnetwork's free plan: enumerate providers, hunt tier-3 small cities, verify hosting=false, export a Clash conf",
-      "title_zh": "yowanda/residential-flow：通过 URnetwork 的免费计划获取住宅出口 IP：枚举提供商、搜寻三级小城市、验证托管 = false、导出 Clash 配置",
-      "summary_zh": "通过 URnetwork 的免费计划获取住宅出口 IP：枚举提供商、搜寻三级小城市、验证托管 = false、导出 Clash 配置"
-    },
-    {
-      "id": "f26ace52d97a",
-      "title": "mrinalchaturvedi27/gpux：Run any Python script on a free GPU with one command",
-      "url": "https://github.com/mrinalchaturvedi27/gpux",
-      "source": "GitHub",
-      "category": "GPU算力",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798025879,
-      "fetched_at": 1798035887,
-      "summary": "Run any Python script on a free GPU with one command",
-      "title_zh": "mrinalchaturvedi27/gpux：使用一个命令在空闲 GPU 上运行任何 Python 脚本",
-      "summary_zh": "使用一个命令在空闲 GPU 上运行任何 Python 脚本"
     },
     {
       "id": "2d01bfc001c0",
