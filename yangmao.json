@@ -1,7 +1,7 @@
 {
-  "version": 477,
-  "updatedAt": "2026-12-29T05:00:12+08:00",
-  "fingerprint": "cb1db610f23ef887504af8b1d4fa75470c19aa4492c3229df74c2e9f830cf609",
+  "version": 478,
+  "updatedAt": "2026-12-29T06:21:07+08:00",
+  "fingerprint": "6bc46053a1493aaedb27486e4e684165c42f61d0e2820a58e79400a1fa4613c7",
   "items": [
     {
       "id": "05f3f6dbcc4b",
@@ -1192,20 +1192,6 @@
       "summary": "Uni-merge: Open-source training-free model merging toolkit for LLMs & MLLMs, combining mainstream baselines with our continuously updated in",
       "title_zh": "inclusionAI/Uni-merge：Uni-merge：适用于 LLM 和 MLLM 的开源免训练模型合并工具包，将主流基线与我们不断更新的",
       "summary_zh": "Uni-merge：适用于 LLM 和 MLLM 的开源免训练模型合并工具包，将主流基线与我们不断更新的"
-    },
-    {
-      "id": "334eb0464eef",
-      "title": "BoostSSH for Android – SSH and Kubernetes from your phone, 50 free copies for LET",
-      "url": "https://lowendtalk.com/discussion/225327/boostssh-for-android-ssh-and-kubernetes-from-your-phone-50-free-copies-for-let",
-      "source": "LowEndTalk",
-      "category": "服务器与容器",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797889782,
-      "fetched_at": 1797890873,
-      "summary": "Hi LET, Over the past 12 monthls I have built BoostSSH for the times when a server needs attention and the only thing I have with me is my p",
-      "title_zh": "Android 版 BoostSSH – 通过手机使用 SSH 和 Kubernetes，LET 50 个免费副本",
-      "summary_zh": "大家好，请让，在过去的 12 个月里，我构建了 BoostSSH，以应对服务器需要关注的情况，而我随身携带的唯一东西就是我的 p"
     }
   ],
   "held": []
