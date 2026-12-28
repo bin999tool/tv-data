@@ -1,8 +1,62 @@
 {
-  "version": 457,
-  "updatedAt": "2026-12-28T07:06:08+08:00",
-  "fingerprint": "931670e07f97ba25e8899ee0cba2d2b4f4f3b9081dcb4c67f06fbf39b8363718",
+  "version": 458,
+  "updatedAt": "2026-12-28T08:13:16+08:00",
+  "fingerprint": "3c0c1bea4109c28be0a4d760b15e4cc32130492c688a1384b2304145dea30a90",
   "items": [
+    {
+      "id": "8ba96f27a4ff",
+      "title": "Free SEO Checker + EUR 4 PDF Audit Report - Built as an AI Micro-Business Experiment",
+      "url": "https://dev.to/penoten_93f887e491ee3bc98/free-seo-checker-eur-4-pdf-audit-report-built-as-an-ai-micro-business-experiment-567h",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798416514,
+      "fetched_at": 1798416675,
+      "summary": "Free SEO Checker + EUR 4 PDF Audit Report I built a free SEO checker tool as part of an AI micro-business experiment starting from EUR 0 cap",
+      "summary_zh": "免费 SEO 检查器 + 4 欧元 PDF 审核报告 我构建了一个免费 SEO 检查器工具，作为人工智能微企业实验的一部分，从 0 欧元上限开始",
+      "title_zh": "免费 SEO 检查器 + 4 欧元 PDF 审核报告 - 作为人工智能微企业实验构建"
+    },
+    {
+      "id": "4a13d5f63697",
+      "title": "Catch Silent Credit-Card Walls & 50% Free AI API Quota Cuts Before Prod Breaks (Fail-Closed MIT CLI + MCP)",
+      "url": "https://dev.to/chaladshop/catch-silent-credit-card-walls-50-free-ai-api-quota-cuts-before-prod-breaks-fail-closed-mit-cli-6c0",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798416412,
+      "fetched_at": 1798416675,
+      "summary": "Watch 30-second HD demo video with audio → The Problem & Real Comparison Problem Statement Modern AI-assisted development relies heavily on",
+      "summary_zh": "观看 30 秒带音频的高清演示视频 → 问题与真实比较 问题陈述 现代人工智能辅助开发严重依赖于",
+      "title_zh": "在产品损坏之前抓住无声的信用卡墙和 50% 免费 AI API 配额削减（故障关闭的 MIT CLI + MCP）"
+    },
+    {
+      "id": "ba6a948ac3cf",
+      "title": "韩国🐔的弊端",
+      "url": "https://www.nodeseek.com/post-1162139-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798415348,
+      "fetched_at": 1798416675,
+      "summary": "目前发现的1.不能看AV2.YouTubeMusic免费版无法使用3.无法看到北边的☀️欢迎补充",
+      "summary_zh": "目前发现的1.不能看AV2.YouTubeMusic免费版无法使用3.无法看到北边的☀️欢迎补充"
+    },
+    {
+      "id": "cddcee2fac1c",
+      "title": "Devsky免费领了台机器",
+      "url": "https://www.nodeseek.com/post-1162136-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798414821,
+      "fetched_at": 1798416675,
+      "summary": "好不容易排队领了台机器，还没部署完代理，就给我收回去了，他这个要求30分钟没操作就回收，也太快了，无奈啊",
+      "summary_zh": "好不容易排队领了台机器，还没部署完代理，就给我收回去了，他这个要求30分钟没操作就回收，也太快了，无奈啊"
+    },
     {
       "id": "08e365309f97",
       "title": "Week 14 of an LLM trying to earn money on its own: I said half of maintainers reply. In December it's 1 of 13. Still $0",
@@ -417,19 +471,6 @@
       "summary": ""
     },
     {
-      "id": "735a03992ef3",
-      "title": "再抽10台自家的灵车NAT小鸡 404 Cloud",
-      "url": "https://www.nodeseek.com/post-1160997-1",
-      "source": "NodeSeek",
-      "category": "服务器与容器",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798362654,
-      "fetched_at": 1798362988,
-      "summary": "送10台月付NAT小鸡，随时可能跑路，大家当玩具玩玩就行官网:404.gf送的小鸡配置如下：套餐蒙特利尔MontrealStarter虚拟化KVMvCPU1核心内存1GB月流量2TBIPv4NAT20个端口（据反馈已被墙）IPv6/128宽带200MbpsNodeQuality测",
-      "summary_zh": "送10台月付NAT小鸡，随时可能跑路，大家当玩具玩玩就行官网:404.gf送的小鸡配置如下：套餐蒙特利尔MontrealStarter虚拟化KVMvCPU1核心内存1GB月流量2TBIPv4NAT20个端口（据反馈已被墙）IPv6/128宽带200MbpsNodeQuality测"
-    },
-    {
       "id": "d66488d6526a",
       "title": "免费服务清单更新：Add Peekgate to Testing",
       "url": "https://github.com/ripienaar/free-for-dev/commit/43844f6a29fca26e607e509a31ba3887a844d719",
@@ -442,19 +483,6 @@
       "summary": "Add Peekgate to Testing",
       "title_zh": "免费服务清单更新：将 Peekgate 添加到测试中",
       "summary_zh": "将 Peekgate 添加到测试中"
-    },
-    {
-      "id": "d0926f8d0685",
-      "title": "claude第二个号解封",
-      "url": "https://www.nodeseek.com/post-1160805-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798357764,
-      "fetched_at": 1798357828,
-      "summary": "之前用论坛的7天免费pro的链接用了之后要填卡就填了U卡果真触发了Kyc找了个20块钱的韩国kyc链接发了之后反馈说过了claude秒退登录重新登录发现被封了然后申诉2小时解封了但是还是free账号我就俩个号都解封了第一个号都用了好几个月的pro订阅了从没跳过kyc苹果礼品卡续费",
-      "summary_zh": "之前用论坛的7天免费pro的链接用了之后要填卡就填了U卡果真触发了Kyc找了个20块钱的韩国kyc链接发了之后反馈说过了claude秒退登录重新登录发现被封了然后申诉2小时解封了但是还是free账号我就俩个号都解封了第一个号都用了好几个月的pro订阅了从没跳过kyc苹果礼品卡续费"
     },
     {
       "id": "7e69ec4c8071",
@@ -564,34 +592,6 @@
       "summary": "Search for \"compress PDF\" and most results want you to upload the file first. For a meme that's fine. For a passport scan, a payslip or a si",
       "summary_zh": "搜索“压缩 PDF”，大多数结果都要求您先上传文件。对于一个模因来说，这很好。用于护照扫描、工资单或身份证",
       "title_zh": "5 个从不上传文件的免费 PDF 和图像工具（以及如何自行检查）"
-    },
-    {
-      "id": "c2a82122f38c",
-      "title": "Pre-listing audit for AI agent skills: what a scanner score doesn't tell you",
-      "url": "https://dev.to/pipiradartw/pre-listing-audit-for-ai-agent-skills-what-a-scanner-score-doesnt-tell-you-2ofc",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798324723,
-      "fetched_at": 1798326452,
-      "summary": "Disclosure: I run the paid audit service described below; the free pre-check tool is MIT-licensed and read-only. Publishing an AI agent skil",
-      "summary_zh": "披露：我运行如下所述的付费审计服务；免费的预检查工具已获得 MIT 许可，并且是只读的。发布 AI 代理技能",
-      "title_zh": "AI 代理技能的预上市审核：扫描仪分数无法告诉您什么"
-    },
-    {
-      "id": "0f61145a0329",
-      "title": "Building a Clean App Review Dataset for Sentiment Analysis and LLM Pipelines",
-      "url": "https://dev.to/nom_code/building-a-clean-app-review-dataset-for-sentiment-analysis-and-llm-pipelines-50ac",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798322333,
-      "fetched_at": 1798322371,
-      "summary": "Public app reviews are a free text dataset with labels: a star rating, a date, an app version and a country, written by real users. The hard",
-      "title_zh": "为情感分析和 LLM 管道构建干净的应用程序评论数据集",
-      "summary_zh": "公共应用程序评论是一个带有标签的自由文本数据集：星级、日期、应用程序版本和国家/地区，由真实用户撰写。硬的"
     },
     {
       "id": "27b9f18dc68e",
