@@ -1,7 +1,7 @@
 {
-  "version": 470,
-  "updatedAt": "2026-12-28T22:37:47+08:00",
-  "fingerprint": "86920e292de592e24314a1cf24ab0ca2a91fff75796a21f9fd35fc4350bd46bc",
+  "version": 471,
+  "updatedAt": "2026-12-28T23:26:51+08:00",
+  "fingerprint": "3ae017787819ce008809fb559274d06c63cba4638b298f65a3ee27d582b110af",
   "items": [
     {
       "id": "84129a2b5958",
@@ -1206,20 +1206,6 @@
       "summary": "Limitless Inbox beta: 20 free places for business email on your own domain Approved by @jbiloh. I'm Lampard from Limitless Hosting (est. 201",
       "title_zh": "无限收件箱测试版：您自己的域上有 20 个免费的商业电子邮件位置",
       "summary_zh": "无限收件箱测试版：您自己的域上有 20 个免费的商业电子邮件位置由 @jbiloh 批准。我是来自 Limitless Hosting 的兰帕德（预计 201"
-    },
-    {
-      "id": "b58f89a6df4b",
-      "title": "UK Ryzen 9 9950X Web Hosting from £6/y | NVMe | Daily Backups | Free Migration | WordPress Manager!",
-      "url": "https://lowendtalk.com/discussion/225306/uk-ryzen-9-9950x-web-hosting-from-6-y-nvme-daily-backups-free-migration-wordpress-manager",
-      "source": "LowEndTalk",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797865289,
-      "fetched_at": 1797866742,
-      "summary": "Hi All, VM6 Networks, a UK registered company (no. 16553775). Most of you will know us from our VPS offers. Our shared hosting has now been",
-      "title_zh": "英国 Ryzen 9 9950X 虚拟主机每年 6 英镑起 | NVMe |每日备份 |免费迁移| WordPress 管理器！",
-      "summary_zh": "大家好，VM6 Networks，一家英国注册公司（编号 16553775）。大多数人都会通过我们的 VPS 优惠了解我们。我们的共享主机现在已经"
     }
   ],
   "held": []
