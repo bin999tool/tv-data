@@ -1,8 +1,21 @@
 {
-  "version": 469,
-  "updatedAt": "2026-12-28T21:46:22+08:00",
-  "fingerprint": "61574f943036f90dcae0b880345a21a37f0e01ac6ae9cfa2f1bf6ff8b2c47e4b",
+  "version": 470,
+  "updatedAt": "2026-12-28T22:37:47+08:00",
+  "fingerprint": "86920e292de592e24314a1cf24ab0ca2a91fff75796a21f9fd35fc4350bd46bc",
   "items": [
+    {
+      "id": "84129a2b5958",
+      "title": "浙江双宽带晚高峰实测：电信 CN2 到 DMIT 洛杉矶 139ms，免费联通 149ms",
+      "url": "https://www.nodeseek.com/post-1164224-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798468302,
+      "fetched_at": 1798468618,
+      "summary": "家里两条线：电信300M（桥接+路由器拨号）和一条免费联通300M，前两天晚上20点多分别直连pingDMIT洛杉矶节点（各50包）：电信：平均139ms，0丢包，测速367/46Mbps联通：平均149ms，0丢包，抖动约1ms，测速388/56Mbps结论：联通带宽和稳定性都",
+      "summary_zh": "家里两条线：电信300M（桥接+路由器拨号）和一条免费联通300M，前两天晚上20点多分别直连pingDMIT洛杉矶节点（各50包）：电信：平均139ms，0丢包，测速367/46Mbps联通：平均149ms，0丢包，抖动约1ms，测速388/56Mbps结论：联通带宽和稳定性都"
+    },
     {
       "id": "2c13bb66bab7",
       "title": "Free Credits You Can't Audit Aren't Cheap",
@@ -41,8 +54,8 @@
       "ts": 1798461415,
       "fetched_at": 1798465492,
       "summary": "Hi, I made this as part of my 2d workflow and it might prove useful to other 2d/pixel art devs. The free version supports PixiJS, Phaser, Go",
-      "summary_zh": "您好，我将此作为我的 2d 工作流程的一部分，它可能对其他 2d/像素艺术开发人员有用。免费版本支持 PixiJS、Phaser、Go",
-      "title_zh": "Show HN: SpriteBuddy – 在浏览器中切片、动画和导出精灵表"
+      "title_zh": "Show HN: SpriteBuddy – 在浏览器中切片、动画和导出精灵表",
+      "summary_zh": "您好，我将此作为我的 2d 工作流程的一部分，它可能对其他 2d/像素艺术开发人员有用。免费版本支持 PixiJS、Phaser、Go"
     },
     {
       "id": "4c43de61a040",
@@ -575,19 +588,6 @@
       "ts": 1798394005,
       "fetched_at": 1798394363,
       "summary": ""
-    },
-    {
-      "id": "3ddfba25abdb",
-      "title": "【TQ+NQ】eukvps 中奖鸡 0.5C 0.5G 10GB",
-      "url": "https://www.nodeseek.com/post-1161950-1",
-      "source": "NodeSeek",
-      "category": "服务器与容器",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798390117,
-      "fetched_at": 1798390599,
-      "summary": "站内第一次中奖，虽然不是瓦工，但是也很高兴了机型：XeonE-2274G，面板0.5核/512MB/10GB/KVMIP：NATIPv4时长：抽奖机免费一个月，续费5元/月备注：BBR+fq已经开好了，不用再调感谢@eukvps对我将要升级到2级的支持，感谢NS站的MJJ，因为有",
-      "summary_zh": "站内第一次中奖，虽然不是瓦工，但是也很高兴了机型：XeonE-2274G，面板0.5核/512MB/10GB/KVMIP：NATIPv4时长：抽奖机免费一个月，续费5元/月备注：BBR+fq已经开好了，不用再调感谢@eukvps对我将要升级到2级的支持，感谢NS站的MJJ，因为有"
     },
     {
       "id": "12c3590d84a9",
