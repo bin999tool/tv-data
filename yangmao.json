@@ -1,8 +1,35 @@
 {
-  "version": 461,
-  "updatedAt": "2026-12-28T13:40:23+08:00",
-  "fingerprint": "e4d689f3052b44507b648839fd7c2b370045ca677e1e0f6aa543cf70c05a1469",
+  "version": 462,
+  "updatedAt": "2026-12-28T14:37:45+08:00",
+  "fingerprint": "ec4eb2d2d2c2c23a6299d9ac89e086d7b6dc5cb598c132718d21ab253beaadcc",
   "items": [
+    {
+      "id": "3bb835e1b1ad",
+      "title": "$10.18 一年的洛杉矶双栈 VPS，折合每月不到 $0.85，下单后发个工单就能免费把月流量翻倍到 2000GB（2TB）并白领一个 IPv6",
+      "url": "https://www.nodeseek.com/post-1163081-1",
+      "source": "NodeSeek",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798439618,
+      "fetched_at": 1798439815,
+      "summary": "纯国际线不适合直连当主力，胜在给足了1Gbps带宽和双栈IP。拿来当海外备用节点、跑轻量脚本或挂监控，试错成本低到几乎没感觉。⚙️处理器：1核🧠内存：768MB💾硬盘：10GBSSD📡线路：国际线路·2TB月流量·1Gbps带宽（工单翻倍后）🛡️IP属性：1IPv4+1IPv6（",
+      "summary_zh": "纯国际线不适合直连当主力，胜在给足了1Gbps带宽和双栈IP。拿来当海外备用节点、跑轻量脚本或挂监控，试错成本低到几乎没感觉。⚙️处理器：1核🧠内存：768MB💾硬盘：10GBSSD📡线路：国际线路·2TB月流量·1Gbps带宽（工单翻倍后）🛡️IP属性：1IPv4+1IPv6（"
+    },
+    {
+      "id": "e35a89928672",
+      "title": "AI Search Readiness (GEO/AEO): Auditing 25 Top SaaS Websites for llms.txt, GPTBot Rules, and DMARC Gaps (Free Dataset + ",
+      "url": "https://dev.to/histurelinker/ai-search-readiness-geoaeo-auditing-25-top-saas-websites-for-llmstxt-gptbot-rules-and-dmarc-487g",
+      "source": "Dev.to",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798439461,
+      "fetched_at": 1798439815,
+      "summary": "To see how top B2B SaaS teams actually handle AI Search readiness (GEO/AEO) and email deliverability , we ran a live pure-HTTP + DNS + TLS a",
+      "summary_zh": "为了了解顶级 B2B SaaS 团队如何实际处理 AI 搜索准备情况 (GEO/AEO) 和电子邮件送达率，我们运行了实时纯 HTTP + DNS + TLS",
+      "title_zh": "AI 搜索准备情况 (GEO/AEO)：审核 25 个顶级 SaaS 网站的 llms.txt、GPTBot 规则和 DMARC 差距（免费数据集 +"
+    },
     {
       "id": "8163270f1c62",
       "title": "A news site that costs nothing to serve: static export, a 3-hour refresh, and no server work per visit",
@@ -202,8 +229,8 @@
       "ts": 1798403106,
       "fetched_at": 1798436377,
       "summary": "Add Prontaro to tunneling services list Adding prontaro toolkit",
-      "summary_zh": "将 Prontaro 添加到隧道服务列表 添加 prontaro 工具包",
-      "title_zh": "免费服务清单更新：将 Prontaro 添加到隧道服务列表 添加 prontaro 工具包"
+      "title_zh": "免费服务清单更新：将 Prontaro 添加到隧道服务列表 添加 prontaro 工具包",
+      "summary_zh": "将 Prontaro 添加到隧道服务列表 添加 prontaro 工具包"
     },
     {
       "id": "5f03b6ad2477",
@@ -553,18 +580,6 @@
       "summary_zh": "大硬盘版，先上yabs。再说一下网络，之前买过ovh的vps1，感觉可以平替了，因为我家里有9929，无限流量也可以上网用，tcping大概160ms-170ms之间，iperf3结果是9929的，没有9929的估计只能建站或者套cf了，顺便说下我领完奖以后直接又冲了5元月付非n"
     },
     {
-      "id": "a8dad38daf8d",
-      "title": "MUSE 邀请免费送！！",
-      "url": "https://www.nodeseek.com/post-1161005-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798362831,
-      "fetched_at": 1798362988,
-      "summary": ""
-    },
-    {
       "id": "d66488d6526a",
       "title": "免费服务清单更新：Add Peekgate to Testing",
       "url": "https://github.com/ripienaar/free-for-dev/commit/43844f6a29fca26e607e509a31ba3887a844d719",
@@ -658,20 +673,6 @@
       "summary": "Disclosure: I made this tool. Some AI assistance was used in creating this project and this post. If you collect free-tier keys for several",
       "summary_zh": "披露：我制作了这个工具。创建这个项目和这篇文章时使用了一些人工智能辅助。如果您收集多个免费密钥",
       "title_zh": "免费 API Doctor 简介：你们的哪些免费 AI API 现在确实可以使用？"
-    },
-    {
-      "id": "4a855cd6a27e",
-      "title": "Free text to speech for commercial use: what 19 free plans allow",
-      "url": "https://dev.to/voiceen/free-text-to-speech-for-commercial-use-what-19-free-plans-allow-40c0",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798329130,
-      "fetched_at": 1798330030,
-      "summary": "Six of the 19 text-to-speech tools we checked let you use audio from the free plan in commercial work: Voiceen , TTSMaker, Luvvoice, SpeechG",
-      "summary_zh": "我们检查的 19 个文本转语音工具中，有 6 个允许您在商业作品中使用免费计划中的音频：Voiceen、TTSMaker、Luvvoice、SpeechG",
-      "title_zh": "用于商业用途的免费文本转语音：19 个免费计划允许哪些功能"
     },
     {
       "id": "27b9f18dc68e",
