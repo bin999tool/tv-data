@@ -1,8 +1,49 @@
 {
-  "version": 468,
-  "updatedAt": "2026-12-28T20:34:15+08:00",
-  "fingerprint": "40a6797f29efe662370d09a9ed232e9778419ce0e229aa3693b4dc4376e6a757",
+  "version": 469,
+  "updatedAt": "2026-12-28T21:46:22+08:00",
+  "fingerprint": "61574f943036f90dcae0b880345a21a37f0e01ac6ae9cfa2f1bf6ff8b2c47e4b",
   "items": [
+    {
+      "id": "2c13bb66bab7",
+      "title": "Free Credits You Can't Audit Aren't Cheap",
+      "url": "https://dev.to/zhuanxyz/free-credits-you-cant-audit-arent-cheap-34gc",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798465277,
+      "fetched_at": 1798465492,
+      "summary": "A hundred dollars of free model credits sounds like a hundred dollars. Then you use them, and the balance drops in chunks you can't explain",
+      "summary_zh": "一百美元的免费模型积分听起来像是一百美元。然后你使用它们，余额就会以你无法解释的方式下降",
+      "title_zh": "您无法审核的免费积分并不便宜"
+    },
+    {
+      "id": "59d058c531b1",
+      "title": "拼读猫, 又一款给小学生用的英语学习工具!",
+      "url": "https://www.v2ex.com/t/1268299",
+      "source": "V2EX",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798464466,
+      "fetched_at": 1798465492,
+      "summary": "[拼读猫](https://pindumao.com/) 是我开发的一个英语学习网站，适合给小学生英语磨耳朵,练口语, 记单词, 课后听写. 还有几款免费好玩的游戏! 包含了剑桥 KET 级别的 1700+单词, 也包含国内多版本教材的单词. 有高品质的音频和配图. 欢迎使用!",
+      "summary_zh": "[拼读猫]( 是我开发的一个英语学习网站，适合给小学生英语磨耳朵,练口语, 记单词, 课后听写. 还有几款免费好玩的游戏! 包含了剑桥 KET 级别的 1700+单词, 也包含国内多版本教材的单词. 有高品质的音频和配图. 欢迎使用!"
+    },
+    {
+      "id": "21835c75f887",
+      "title": "Show HN: SpriteBuddy – slice, animate and export sprite sheets in the browser",
+      "url": "https://spritebuddy.itch.io/spritebuddyfree",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798461415,
+      "fetched_at": 1798465492,
+      "summary": "Hi, I made this as part of my 2d workflow and it might prove useful to other 2d/pixel art devs. The free version supports PixiJS, Phaser, Go",
+      "summary_zh": "您好，我将此作为我的 2d 工作流程的一部分，它可能对其他 2d/像素艺术开发人员有用。免费版本支持 PixiJS、Phaser、Go",
+      "title_zh": "Show HN: SpriteBuddy – 在浏览器中切片、动画和导出精灵表"
+    },
     {
       "id": "4c43de61a040",
       "title": "被 AI 订阅搞乱了消费观",
@@ -699,20 +740,6 @@
       "summary_zh": "freellmapi 免费 LLM 统一 API：tashfeenahmed/freellmapi 存储库是一个自托管路由器，公开单个 OpenAI 兼容端"
     },
     {
-      "id": "6b95a55f8a74",
-      "title": "Show DEV: RukoCheck India — a free Hindi scam checker that stops UPI/OTP fraud before you pay",
-      "url": "https://dev.to/itspsr/show-dev-rukocheck-india-a-free-hindi-scam-checker-that-stops-upiotp-fraud-before-you-pay-3imj",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798363297,
-      "fetched_at": 1798365443,
-      "summary": "India reported roughly ₹22,495 crore lost to cyber fraud in 2025 , according to reported figures. Behind that number are lakhs of ordinary m",
-      "summary_zh": "据报道的数据显示，2025 年印度因网络欺诈造成的损失约为 2249.5 亿卢比。这个数字的背后是成千上万的普通人",
-      "title_zh": "显示 DEV：RukoCheck India — 一款免费的印地语诈骗检查程序，可在您付款前阻止 UPI/OTP 欺诈"
-    },
-    {
       "id": "d66488d6526a",
       "title": "免费服务清单更新：Add Peekgate to Testing",
       "url": "https://github.com/ripienaar/free-for-dev/commit/43844f6a29fca26e607e509a31ba3887a844d719",
@@ -738,19 +765,6 @@
       "fetched_at": 1798354671,
       "summary": "之前在用 keybr 练习打字，挺喜欢它逐个解锁键位的方式。可惜不支持中文和双拼，于是基于它做了 KeyTrace。 官网链接：https://keytrace.me/ 开源免费，无广告，无需注册，打开网页就能练。 **我还做了一个可选的 Windows 桌面工具，让平时打字的表",
       "summary_zh": "之前在用 keybr 练习打字，挺喜欢它逐个解锁键位的方式。可惜不支持中文和双拼，于是基于它做了 KeyTrace。 官网链接： 开源免费，无广告，无需注册，打开网页就能练。 **我还做了一个可选的 Windows 桌面工具，让平时打字的表"
-    },
-    {
-      "id": "b5c6046cbb10",
-      "title": "做了个纯浏览器端的免费表情包文字生成器（100+ 模板 / 无水印 / 透明 PNG）",
-      "url": "https://www.v2ex.com/t/1267935",
-      "source": "V2EX",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798351051,
-      "fetched_at": 1798351590,
-      "summary": "最近把以前的一个小工具彻底重构了一下，做成了纯前端 Canvas 渲染的免费在线表情包文字生成器： https://www.memetextgenerator.com 主要解决了自己平时做表情包和配图时的几个痛点： 1. 内置 100+ 常见热门表情包底图（本地 WebP 静态化",
-      "summary_zh": "最近把以前的一个小工具彻底重构了一下，做成了纯前端 Canvas 渲染的免费在线表情包文字生成器： 主要解决了自己平时做表情包和配图时的几个痛点： 1. 内置 100+ 常见热门表情包底图（本地 WebP 静态化"
     },
     {
       "id": "e9b426c4af60",
@@ -1150,19 +1164,6 @@
       "summary": "If you still have CentOS 7 servers running sites on Remi's PHP 7.4, you have probably noticed that Remi's CentOS 7 repository stopped at 7.4",
       "title_zh": "适用于 CentOS 7 的免费签名 PHP 7.4 安全更新（Remi 最新 PHP 7.4 的重建）",
       "summary_zh": "如果您仍然有 CentOS 7 服务器在 Remi 的 PHP 7.4 上运行站点，您可能已经注意到 Remi 的 CentOS 7 存储库停止在 7.4 上"
-    },
-    {
-      "id": "fc8a4a752b40",
-      "title": "Show HN: Free in-browser tools for AI devs–token counter, JSON Schema,robots.txt",
-      "url": "https://geteverydaytools.com/ai/token-counter",
-      "source": "Hacker News",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797969893,
-      "fetched_at": 1797970945,
-      "summary": "",
-      "title_zh": "Show HN：为 AI 开发人员提供的免费浏览器内工具 - 令牌计数器、JSON 架构、robots.txt"
     },
     {
       "id": "da7c936a3840",
