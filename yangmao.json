@@ -1,8 +1,62 @@
 {
-  "version": 471,
-  "updatedAt": "2026-12-28T23:26:51+08:00",
-  "fingerprint": "3ae017787819ce008809fb559274d06c63cba4638b298f65a3ee27d582b110af",
+  "version": 472,
+  "updatedAt": "2026-12-29T00:19:16+08:00",
+  "fingerprint": "1ce68a03712b7b8cec0cdec721fc300605d01452dc249aa5823e9ef41769b23f",
   "items": [
+    {
+      "id": "0ae13f300ca0",
+      "title": "140出甲骨文法兰克福快满月号（非升级）",
+      "url": "https://www.nodeseek.com/post-1164428-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798474532,
+      "fetched_at": 1798474699,
+      "summary": "140不讲价，带原油，21年老Google，法兰克福，就开了一个免费的AMD需要的朋友可以站内信联系5级以上的可以先给机器，其他先款后机后者走中介，中介费自理",
+      "summary_zh": "140不讲价，带原油，21年老Google，法兰克福，就开了一个免费的AMD需要的朋友可以站内信联系5级以上的可以先给机器，其他先款后机后者走中介，中介费自理"
+    },
+    {
+      "id": "372ab43fdada",
+      "title": "[Freeware] OZPanel v11.0.0 — Lightweight Linux Control Panel (46 modules free, Ed25519 updates, MCP)",
+      "url": "https://lowendtalk.com/discussion/225658/freeware-ozpanel-v11-0-0-lightweight-linux-control-panel-46-modules-free-ed25519-updates-mcp",
+      "source": "LowEndTalk",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798474143,
+      "fetched_at": 1798474699,
+      "summary": "Hi LET, I've been working on OZPanel, a Linux server control panel built for VPS admins who want a lightweight panel with full features with",
+      "summary_zh": "大家好，让我来，我一直在开发 OZPanel，这是一个为 VPS 管理员构建的 Linux 服务器控制面板，他们想要一个具有完整功能的轻量级面板",
+      "title_zh": "[免费软件] OZPanel v11.0.0 — 轻量级 Linux 控制面板（46 个免费模块，Ed25519 更新，MCP）"
+    },
+    {
+      "id": "49c4e0051bc6",
+      "title": "我做了个 Mac 视频翻译 App，正在外测，欢迎大家体验",
+      "url": "https://www.v2ex.com/t/1268323",
+      "source": "V2EX",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798474091,
+      "fetched_at": 1798474699,
+      "summary": "大家好，我做了个 Mac 上的视频翻译和配音 App，叫妙小兽（MeloMonster）。目前还在外部测试阶段，欢迎大家通过 TestFlight 免费体验。 现在从导入、翻译配音，到逐句校对、剪辑和导出，都能在妙小兽里做完。 ![妙小兽剪辑界面，左边选口型同步对象，右边统一音色",
+      "summary_zh": "大家好，我做了个 Mac 上的视频翻译和配音 App，叫妙小兽（MeloMonster）。目前还在外部测试阶段，欢迎大家通过 TestFlight 免费体验。 现在从导入、翻译配音，到逐句校对、剪辑和导出，都能在妙小兽里做完。"
+    },
+    {
+      "id": "2bb7279eb93f",
+      "title": "Run 1 fixed both brains: per-model prompts, 3B 8/11, 1.5B back to 7/11",
+      "url": "https://dev.to/veknyreai/run-1-fixed-both-brains-per-model-prompts-3b-811-15b-back-to-711-2nhk",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798473870,
+      "fetched_at": 1798474699,
+      "summary": "We are building a home AI network from nothing — free tools, an old laptop, failures published. This is the log of fixing our offline brain.",
+      "summary_zh": "我们正在从无到有地构建一个家庭人工智能网络——免费工具、一台旧笔记本电脑、发布的故障。这是修复我们离线大脑的日志。",
+      "title_zh": "运行 1 修复了两个大脑：每个模型提示，3B 8/11，1.5B 回到 7/11"
+    },
     {
       "id": "84129a2b5958",
       "title": "浙江双宽带晚高峰实测：电信 CN2 到 DMIT 洛杉矶 139ms，免费联通 149ms",
@@ -578,18 +632,6 @@
       "summary_zh": "除了instabox/aitare还有哪里有免费的"
     },
     {
-      "id": "8e66a4ea6d65",
-      "title": "闲鱼上怎么这么多白嫖的?",
-      "url": "https://www.nodeseek.com/post-1162012-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798394005,
-      "fetched_at": 1798394363,
-      "summary": ""
-    },
-    {
       "id": "12c3590d84a9",
       "title": "12 Verified GEO Content Optimization & Citation-Gap Tools in 2026 (From $0)",
       "url": "https://dev.to/aicitekit/12-verified-geo-content-optimization-citation-gap-tools-in-2026-from-0-nmc",
@@ -726,20 +768,6 @@
       "summary_zh": "最近一直在打磨一个面向海外送礼场景的独立项目：**Name in Tune**（ ）。 当时想解决一个很具体的痛点：很多人想在生日、结婚纪念日、跨年或情人节送一首带对方名字和共同回忆的英文歌，但传统真人定制动辄 $199+ 且要等一"
     },
     {
-      "id": "8db9f604f708",
-      "title": "freellmapi: free LLM unified API, risks and install",
-      "url": "https://dev.to/spanobserver/freellmapi-free-llm-unified-api-risks-and-install-3h41",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798363824,
-      "fetched_at": 1798365443,
-      "summary": "freellmapi free LLM unified API: the tashfeenahmed/freellmapi repository is a self-hosted router that exposes a single OpenAI-compatible end",
-      "title_zh": "freellmapi：免费的LLM统一API，风险和安装",
-      "summary_zh": "freellmapi 免费 LLM 统一 API：tashfeenahmed/freellmapi 存储库是一个自托管路由器，公开单个 OpenAI 兼容端"
-    },
-    {
       "id": "d66488d6526a",
       "title": "免费服务清单更新：Add Peekgate to Testing",
       "url": "https://github.com/ripienaar/free-for-dev/commit/43844f6a29fca26e607e509a31ba3887a844d719",
@@ -752,19 +780,6 @@
       "summary": "Add Peekgate to Testing",
       "title_zh": "免费服务清单更新：将 Peekgate 添加到测试中",
       "summary_zh": "将 Peekgate 添加到测试中"
-    },
-    {
-      "id": "7e69ec4c8071",
-      "title": "做了个开源打字练习网站，可以根据平时打字和练习的表现自动出题",
-      "url": "https://www.v2ex.com/t/1267936",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798351580,
-      "fetched_at": 1798354671,
-      "summary": "之前在用 keybr 练习打字，挺喜欢它逐个解锁键位的方式。可惜不支持中文和双拼，于是基于它做了 KeyTrace。 官网链接：https://keytrace.me/ 开源免费，无广告，无需注册，打开网页就能练。 **我还做了一个可选的 Windows 桌面工具，让平时打字的表",
-      "summary_zh": "之前在用 keybr 练习打字，挺喜欢它逐个解锁键位的方式。可惜不支持中文和双拼，于是基于它做了 KeyTrace。 官网链接： 开源免费，无广告，无需注册，打开网页就能练。 **我还做了一个可选的 Windows 桌面工具，让平时打字的表"
     },
     {
       "id": "e9b426c4af60",
