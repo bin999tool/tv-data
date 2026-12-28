@@ -1,8 +1,22 @@
 {
-  "version": 460,
-  "updatedAt": "2026-12-28T11:23:02+08:00",
-  "fingerprint": "f0a98f276a4a97d6514d5c740c6ed34ab88779715ccf758ccb01a1a0a16ae337",
+  "version": 461,
+  "updatedAt": "2026-12-28T13:40:23+08:00",
+  "fingerprint": "e4d689f3052b44507b648839fd7c2b370045ca677e1e0f6aa543cf70c05a1469",
   "items": [
+    {
+      "id": "8163270f1c62",
+      "title": "A news site that costs nothing to serve: static export, a 3-hour refresh, and no server work per visit",
+      "url": "https://dev.to/rninej/a-news-site-that-costs-nothing-to-serve-static-export-a-3-hour-refresh-and-no-server-work-per-g4i",
+      "source": "Dev.to",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798435896,
+      "fetched_at": 1798436377,
+      "summary": "My news reader was costing server time on every page view. A few hundred visits a day, plus the feed and the story pages, and the free plan",
+      "summary_zh": "我的新闻阅读器每次页面浏览都会消耗服务器时间。每天几百次访问，加上提要和故事页面以及免费计划",
+      "title_zh": "一个免费提供服务的新闻网站：静态导出、3 小时刷新、每次访问无需服务器工作"
+    },
     {
       "id": "395401eb2fd6",
       "title": "我的第一个插件终于上架啦！（送 50 码）",
@@ -176,6 +190,20 @@
       "summary": "A quick update on AI Content Studio, the free open-source tool that writes scripts, generates voiceovers, creates videos and uploads them fo",
       "summary_zh": "AI Content Studio 的快速更新，这是一款免费的开源工具，可以编写脚本、生成配音、创建视频并将其上传给其他人",
       "title_zh": "AI Content Studio 更新：1,096 颗星、麻省理工学院许可证、Apple Silicon 修复 — 仍在寻找合作伙伴"
+    },
+    {
+      "id": "45ad34b5418b",
+      "title": "免费服务清单更新：Add Prontaro to tunneling services list",
+      "url": "https://github.com/ripienaar/free-for-dev/commit/3a09412bc3f6b81f789a4e8560153c0137873ca1",
+      "source": "free-for-dev",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798403106,
+      "fetched_at": 1798436377,
+      "summary": "Add Prontaro to tunneling services list Adding prontaro toolkit",
+      "summary_zh": "将 Prontaro 添加到隧道服务列表 添加 prontaro 工具包",
+      "title_zh": "免费服务清单更新：将 Prontaro 添加到隧道服务列表 添加 prontaro 工具包"
     },
     {
       "id": "5f03b6ad2477",
@@ -646,20 +674,6 @@
       "title_zh": "用于商业用途的免费文本转语音：19 个免费计划允许哪些功能"
     },
     {
-      "id": "d6a9200e320d",
-      "title": "5 free PDF and image tools that never upload your files (and how to check that yourself)",
-      "url": "https://dev.to/andronaft/5-free-pdf-and-image-tools-that-never-upload-your-files-and-how-to-check-that-yourself-45ik",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798328473,
-      "fetched_at": 1798330030,
-      "summary": "Search for \"compress PDF\" and most results want you to upload the file first. For a meme that's fine. For a passport scan, a payslip or a si",
-      "summary_zh": "搜索“压缩 PDF”，大多数结果都要求您先上传文件。对于一个模因来说，这很好。用于护照扫描、工资单或身份证",
-      "title_zh": "5 个从不上传文件的免费 PDF 和图像工具（以及如何自行检查）"
-    },
-    {
       "id": "27b9f18dc68e",
       "title": "免费服务清单更新：Add Aceituno",
       "url": "https://github.com/ripienaar/free-for-dev/commit/15f403e6beb86bffde88f960ec096434e0b3a6aa",
@@ -672,20 +686,6 @@
       "summary": "Add Aceituno",
       "title_zh": "免费服务清单更新：添加阿塞图诺",
       "summary_zh": "添加阿塞图诺"
-    },
-    {
-      "id": "130b75c8448b",
-      "title": "免费服务清单更新：Capitalize AI Shield",
-      "url": "https://github.com/ripienaar/free-for-dev/commit/265869d85fdf66cf2cde5a98b5e98ec6c8f694b7",
-      "source": "free-for-dev",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798318078,
-      "fetched_at": 1798399500,
-      "summary": "Capitalize AI Shield",
-      "title_zh": "免费服务清单更新：资本化AI护盾",
-      "summary_zh": "资本化AI护盾"
     },
     {
       "id": "05461bbd6605",
@@ -850,19 +850,6 @@
       "summary_zh": "来自合法提供商的经过验证且已注明日期的免费 AI API 层列表。每周重新检查一次；每个提供商的last_verified，死者的墓地。"
     },
     {
-      "id": "7035370af93a",
-      "title": "做了个免费的表情与徽章缩放工具 EmoteCut，支持 Twitch / Discord / Kick / 7TV / BTTV，纯浏览器本地处理",
-      "url": "https://www.v2ex.com/t/1267807",
-      "source": "V2EX",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798275822,
-      "fetched_at": 1798276315,
-      "summary": "分享一个我这边做的 EmoteCut：https://emotecut.com/ 做它的起因很具体：准备 Twitch 表情时，经常要给同一个画面导出 112×112、56×56、28×28，还要同时照顾透明背景、文件体积限制和 28px 下是否还看得清。不同平台和第三方表情扩展",
-      "summary_zh": "分享一个我这边做的 EmoteCut： 做它的起因很具体：准备 Twitch 表情时，经常要给同一个画面导出 112×112、56×56、28×28，还要同时照顾透明背景、文件体积限制和 28px 下是否还看得清。不同平台和第三方表情扩展"
-    },
-    {
       "id": "dc8f89702873",
       "title": "leonardozhe/awesome-free-seller-tools：Free tools for indie and cross-border sellers: free tiers, limits, real workflows ",
       "url": "https://github.com/leonardozhe/awesome-free-seller-tools",
@@ -875,6 +862,19 @@
       "summary": "Free tools for indie and cross-border sellers: free tiers, limits, real workflows and pitfalls. Curated by IndieSellerStack.",
       "title_zh": "leonardozhe/awesome-free-seller-tools：面向独立和跨境卖家的免费工具：免费套餐、限制、真实工作流程和陷阱。由 IndieSellerStack 策划。",
       "summary_zh": "面向独立和跨境卖家的免费工具：免费套餐、限制、真实工作流程和陷阱。由 IndieSellerStack 策划。"
+    },
+    {
+      "id": "08f348ef32a8",
+      "title": "业余每天 1 小时，9 个月把开源项目做到 Star 2120 并拿到赞助",
+      "url": "https://www.v2ex.com/t/1267760",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "2027-03-21",
+      "ts": 1798256939,
+      "fetched_at": 1798436377,
+      "summary": "MatrixMedia 是一个开源免费的自媒体矩阵发布工具，Electron + Puppeteer，一条视频一键同步到抖音、快手、B 站、头条等八个平台。3 月 21 日第一个 commit，业余每天 1 小时，9 个月后 Star 2120、Fork 340+，12 月还挂上",
+      "summary_zh": "MatrixMedia 是一个开源免费的自媒体矩阵发布工具，Electron + Puppeteer，一条视频一键同步到抖音、快手、B 站、头条等八个平台。3 月 21 日第一个 commit，业余每天 1 小时，9 个月后 Star 2120、Fork 340+，12 月还挂上"
     },
     {
       "id": "d7040ddabace",
@@ -1232,20 +1232,6 @@
       "summary": "Subject: Request for Free VPS Sponsorship – NIKO Mining Network Hello LowEndTalk Community, My name is Aleksandar, and I am the creator of N",
       "title_zh": "请求免费 VPS 赞助 – NIKO 挖矿网络",
       "summary_zh": "主题：请求免费 VPS 赞助 – NIKO 挖矿网络 你好 LowEndTalk 社区，我的名字是 Aleksandar，我是 N 的创建者"
-    },
-    {
-      "id": "cd0183f2aa57",
-      "title": "Heedeo",
-      "url": "https://www.producthunt.com/products/heedeo",
-      "source": "Product Hunt",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797827723,
-      "fetched_at": 1797582542,
-      "summary": "Stop free trial abuse without asking users for a card",
-      "title_zh": "Heedeo：停止免费试用而不向用户索要卡的滥用",
-      "summary_zh": "停止免费试用而不向用户索要卡的滥用"
     }
   ],
   "held": []
