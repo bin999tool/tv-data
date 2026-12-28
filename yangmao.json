@@ -1,8 +1,22 @@
 {
-  "version": 466,
-  "updatedAt": "2026-12-28T18:58:05+08:00",
-  "fingerprint": "2c7a5ff1d9f135bf5f4cc8c66e4d321143c385df24896f3a6eb513178f583bd7",
+  "version": 467,
+  "updatedAt": "2026-12-28T19:45:04+08:00",
+  "fingerprint": "4121ba80b1387b50298d20b296f0ee21bef3ecd83f1d4882d2e5e9b99aafcc84",
   "items": [
+    {
+      "id": "1970c3192499",
+      "title": "7 Best Free Local AI Tools You Can Run Privately on Your Laptop",
+      "url": "https://dev.to/altworklab/7-best-free-local-ai-tools-you-can-run-privately-on-your-laptop-32kk",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798456145,
+      "fetched_at": 1798458259,
+      "summary": "Run private AI chat, coding assistants, and speech-to-text offline with Ollama, LM Studio, Open WebUI, Jan, and Whisper—no subscription requ",
+      "summary_zh": "使用 Ollama、LM Studio、Open WebUI、Jan 和 Whisper 离线运行私人 AI 聊天、编码助手和语音转文本 — 无需订阅",
+      "title_zh": "7 个可以在笔记本电脑上私下运行的最佳免费本地人工智能工具"
+    },
     {
       "id": "fd44a44b0834",
       "title": "100出0刀team临期号",
@@ -751,20 +765,6 @@
       "summary": "Hello, I have a few web applications deployed on another free hosting provider. I want to deploy them on another node myself. If any provide",
       "title_zh": "请求理想的副项目虚拟机",
       "summary_zh": "您好，我在另一个免费托管提供商上部署了一些 Web 应用程序。我想自己将它们部署到另一个节点上。如果有的话提供"
-    },
-    {
-      "id": "646a0d326348",
-      "title": "Built a Free CLI Tool That Explains Git & Setup Errors in Plain English",
-      "url": "https://dev.to/ravi_baraiya/built-a-free-cli-tool-that-explains-git-setup-errors-in-plain-english-501c",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798347220,
-      "fetched_at": 1798348822,
-      "summary": "Cloning a new repository—especially during hackathons, open-source contributions, or college projects—usually leads to two frustrating quest",
-      "summary_zh": "克隆一个新的存储库——尤其是在黑客马拉松、开源贡献或大学项目期间——通常会导致两个令人沮丧的任务",
-      "title_zh": "构建一个免费的 CLI 工具，用简单的英语解释 Git 和设置错误"
     },
     {
       "id": "d462191706c3",
