@@ -1,8 +1,35 @@
 {
-  "version": 476,
-  "updatedAt": "2026-12-29T04:17:38+08:00",
-  "fingerprint": "f3f2bd328667e9b52dd81bd753558224e07d610f6d5b0d0ed169ea3627a37b18",
+  "version": 477,
+  "updatedAt": "2026-12-29T05:00:12+08:00",
+  "fingerprint": "cb1db610f23ef887504af8b1d4fa75470c19aa4492c3229df74c2e9f830cf609",
   "items": [
+    {
+      "id": "05f3f6dbcc4b",
+      "title": "ShellHunt-Pro Future Roadmap: v6 Integrity Monitor, 24/7 Watch & Multi-Channel Alerts",
+      "url": "https://dev.to/zohaibanwar77/shellhunt-pro-future-roadmap-v6-integrity-monitor-247-watch-multi-channel-alerts-cjd",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798490357,
+      "fetched_at": 1798491542,
+      "summary": "Hello community! 👋 I am sharing the future roadmap for ShellHunt-Pro , my free and open-source defensive web shell scanner. The current rele",
+      "summary_zh": "你好社区！ 👋 我正在分享 ShellHunt-Pro 的未来路线图，这是我的免费开源防御性 Web shell 扫描器。当前版本",
+      "title_zh": "ShellHunt-Pro 未来路线图：v6 完整性监控、24/7 监控和多渠道警报"
+    },
+    {
+      "id": "662be8f83df6",
+      "title": "甲骨文开瑞士还是开德国",
+      "url": "https://www.nodeseek.com/post-1164621-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798489062,
+      "fetched_at": 1798491542,
+      "summary": "rt听说瑞士比较容易开出资源来但是好像免费账号都开不出来",
+      "summary_zh": "rt听说瑞士比较容易开出资源来但是好像免费账号都开不出来"
+    },
     {
       "id": "07279b7e25b9",
       "title": "什么卡可以过grok的0刀试用？",
@@ -590,19 +617,6 @@
       "title_zh": "LLM 试图自己赚钱的第 14 周：我说一半的维护者回复了。 12 月，这是 13 中的 1。仍然是 0 美元"
     },
     {
-      "id": "14864003dea2",
-      "title": "有奖测试｜诚邀 AdsPower / 比特等指纹浏览器用户协助验证检测站",
-      "url": "https://www.nodeseek.com/post-1162120-1",
-      "source": "NodeSeek",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798411529,
-      "fetched_at": 1798412524,
-      "summary": "有奖测试｜诚邀AdsPower/比特等指纹浏览器用户协助验证检测站大家好！我们正在打磨一款免费的浏览器环境与指纹诊断站点：jiance.funtinker.com，主要用于检测多上下文（主页面/Worker/iframe）一致性、HTTP与JS字段对齐、Canvas/WebGL稳",
-      "summary_zh": "有奖测试｜诚邀AdsPower/比特等指纹浏览器用户协助验证检测站大家好！我们正在打磨一款免费的浏览器环境与指纹诊断站点：jiance.funtinker.com，主要用于检测多上下文（主页面/Worker/iframe）一致性、HTTP与JS字段对齐、Canvas/WebGL稳"
-    },
-    {
       "id": "0e2c51804c49",
       "title": "My framework for AI-free game dev",
       "url": "https://www.joelotter.com/posts/2026/12/ai-free-dev/",
@@ -779,19 +793,6 @@
       "fetched_at": 1798369492,
       "summary": "我们用 Codex + Three.js 用了 3 小时 15 分钟完成了一个第一人称太空模拟游戏 ORBITAL。 使用了大约 1.935 亿 token。 可以体验神舟飞船和 SpaceX 两种模式。 https://joyshuffle.com/en/games/orbit",
       "summary_zh": "我们用 Codex + Three.js 用了 3 小时 15 分钟完成了一个第一人称太空模拟游戏 ORBITAL。 使用了大约 1.935 亿 token。 可以体验神舟飞船和 SpaceX 两种模式。"
-    },
-    {
-      "id": "2da2254547de",
-      "title": "764 个 AI 工具 + 每天一份免费福利，我把找工具这件事做成了流水线",
-      "url": "https://dev.to/wangquanwei/764-ge-ai-gong-ju-mei-tian-fen-mian-fei-fu-li-wo-ba-zhao-gong-ju-zhe-jian-shi-zuo-cheng-liao-liu-shui-xian-1j76",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798364946,
-      "fetched_at": 1798365443,
-      "summary": "AI 工具出得比收藏夹还快。真正费时间的不是用工具，是每次都要重新找、重新比、重新确认免费额度还在不在。 这半年我把这件事固定成了两个动作，分享一下，也欢迎交流你自己的找法。 动作一：按场景查，不按名字记 工具名记不住没关系，场景记得住就行：写东西、画图、做视频、办公、写代码、学",
-      "summary_zh": "AI 工具出得比收藏夹还快。真正费时间的不是用工具，是每次都要重新找、重新比、重新确认免费额度还在不在。 这半年我把这件事固定成了两个动作，分享一下，也欢迎交流你自己的找法。 动作一：按场景查，不按名字记 工具名记不住没关系，场景记得住就行：写东西、画图、做视频、办公、写代码、学"
     },
     {
       "id": "e9c3a0a00fe8",
