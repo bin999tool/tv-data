@@ -1,7 +1,7 @@
 {
-  "version": 473,
-  "updatedAt": "2026-12-29T01:13:47+08:00",
-  "fingerprint": "27f8df6dd8fb39a1a3eda17c06906263cfcde87bf02075f26c687b48825acd9f",
+  "version": 474,
+  "updatedAt": "2026-12-29T01:59:39+08:00",
+  "fingerprint": "725e1868fd061bfcc64b1da9e8707391ca29c4f811c311fcc68e63a4feb6f718",
   "items": [
     {
       "id": "a8aa5f77cf9e",
@@ -14,8 +14,8 @@
       "ts": 1798477045,
       "fetched_at": 1798477968,
       "summary": "Oh my god 🤯 I built a 100% free and open-source tool to create my own AI from scratch with only 4 GB of VRAM , and it's amazing. My AI Size:",
-      "summary_zh": "天哪🤯我构建了一个 100% 免费的开源工具，只用 4 GB 的 VRAM 从头开始​​创建我自己的 AI，这太神奇了。我的人工智能尺寸：",
-      "title_zh": "WishAI 🧠 - 创建您自己的人工智能——简单、高效，甚至可以使用蹩脚的电脑。"
+      "title_zh": "WishAI 🧠 - 创建您自己的人工智能——简单、高效，甚至可以使用蹩脚的电脑。",
+      "summary_zh": "天哪🤯我构建了一个 100% 免费的开源工具，只用 4 GB 的 VRAM 从头开始​​创建我自己的 AI，这太神奇了。我的人工智能尺寸："
     },
     {
       "id": "6b473cf78b51",
@@ -1206,20 +1206,6 @@
       "summary": "Hi LET, Over the past 12 monthls I have built BoostSSH for the times when a server needs attention and the only thing I have with me is my p",
       "title_zh": "Android 版 BoostSSH – 通过手机使用 SSH 和 Kubernetes，LET 50 个免费副本",
       "summary_zh": "大家好，请让，在过去的 12 个月里，我构建了 BoostSSH，以应对服务器需要关注的情况，而我随身携带的唯一东西就是我的 p"
-    },
-    {
-      "id": "c0278dbb1460",
-      "title": "Limitless Inbox beta: 20 free places for business email on your own domain",
-      "url": "https://lowendtalk.com/discussion/225319/limitless-inbox-beta-20-free-places-for-business-email-on-your-own-domain",
-      "source": "LowEndTalk",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797874526,
-      "fetched_at": 1797875198,
-      "summary": "Limitless Inbox beta: 20 free places for business email on your own domain Approved by @jbiloh. I'm Lampard from Limitless Hosting (est. 201",
-      "title_zh": "无限收件箱测试版：您自己的域上有 20 个免费的商业电子邮件位置",
-      "summary_zh": "无限收件箱测试版：您自己的域上有 20 个免费的商业电子邮件位置由 @jbiloh 批准。我是来自 Limitless Hosting 的兰帕德（预计 201"
     }
   ],
   "held": []
