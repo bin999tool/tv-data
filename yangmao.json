@@ -1,8 +1,33 @@
 {
-  "version": 474,
-  "updatedAt": "2026-12-29T01:59:39+08:00",
-  "fingerprint": "725e1868fd061bfcc64b1da9e8707391ca29c4f811c311fcc68e63a4feb6f718",
+  "version": 475,
+  "updatedAt": "2026-12-29T03:34:00+08:00",
+  "fingerprint": "f5c2a7a8d9a78b270924505ada3624888cdf104685ccee6be452a57ff9688bbf",
   "items": [
+    {
+      "id": "07279b7e25b9",
+      "title": "什么卡可以过grok的0刀试用？",
+      "url": "https://www.nodeseek.com/post-1164605-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798485989,
+      "fetched_at": 1798486401,
+      "summary": ""
+    },
+    {
+      "id": "fc9da8b20ed6",
+      "title": "100收0刀5席位 三天内 临期team",
+      "url": "https://www.nodeseek.com/post-1164594-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798484835,
+      "fetched_at": 1798486401,
+      "summary": "100收0刀5席位三天内临期team原母不降智踢人少以你发送的时间为准，出的私我",
+      "summary_zh": "100收0刀5席位三天内临期team原母不降智踢人少以你发送的时间为准，出的私我"
+    },
     {
       "id": "a8aa5f77cf9e",
       "title": "WishAI 🧠 - Create your own AI—simply, efficiently, and even with a crappy PC.",
@@ -632,19 +657,6 @@
       "title_zh": "Show HN：Ledge：适用于 MacBook 的免费刘海应用程序（音乐、文件架、控件）"
     },
     {
-      "id": "f23ab340862f",
-      "title": "[NQ]solare 水牛城 白嫖自测留档",
-      "url": "https://www.nodeseek.com/post-1162059-1",
-      "source": "NodeSeek",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798398015,
-      "fetched_at": 1798399500,
-      "summary": "💻基本信息🎬IP质量🌐网络质量📍回程路由报告链接：https://nodequality.org/r/6f35603e3dd85fd0edcf098c85c3d821这家太灵了，不过白嫖的还要什么自行车，先放两天看看稳定性如何",
-      "summary_zh": "💻基本信息🎬IP质量🌐网络质量📍回程路由报告链接："
-    },
-    {
       "id": "50823f90a92d",
       "title": "Google Antigravity Remote Agents Can Now Deploy Live Apps to Cloud Run: 10 No Cost Apps, but Docs Still Require AI Pro o",
       "url": "https://dev.to/paullovelace/google-antigravity-remote-agents-can-now-deploy-live-apps-to-cloud-run-10-no-cost-apps-but-docs-3e64",
@@ -657,19 +669,6 @@
       "summary": "Google has closed the last manual step in agent-built software, at least on paper. Varun Mohan, who leads Antigravity at Google DeepMind, po",
       "summary_zh": "谷歌已经关闭了代理构建软件的最后一个手动步骤，至少在纸面上是这样。 Varun Mohan，谷歌 DeepMind 反重力项目负责人",
       "title_zh": "谷歌反重力远程代理现在可以将实时应用程序部署到 Cloud Run：10 个免费应用程序，但文档仍然需要 AI Pro o"
-    },
-    {
-      "id": "71432106f446",
-      "title": "除了instabox/aitare还有哪里有免费的",
-      "url": "https://www.nodeseek.com/post-1162029-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798394903,
-      "fetched_at": 1798396824,
-      "summary": "除了instabox/aitare还有哪里有免费的",
-      "summary_zh": "除了instabox/aitare还有哪里有免费的"
     },
     {
       "id": "12c3590d84a9",
