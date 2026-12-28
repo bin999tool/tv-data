@@ -1,8 +1,87 @@
 {
-  "version": 463,
-  "updatedAt": "2026-12-28T16:06:14+08:00",
-  "fingerprint": "677b698f331c52805b653a19bb95aedfe24ee8fba7e4422d86828a39b5821f48",
+  "version": 464,
+  "updatedAt": "2026-12-28T17:06:29+08:00",
+  "fingerprint": "fc28652172a2acfa5309b91cee9fc21596be210c9de39749f9a82f494f6b05c1",
   "items": [
+    {
+      "id": "002d1e4d72d9",
+      "title": "[分享] 懒人福音：免费一键切换 ChatGPT 订阅 / Codex 中转，会话语境还不丢",
+      "url": "https://www.v2ex.com/t/1268250",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798448595,
+      "fetched_at": 1798448714,
+      "summary": "## 痛点 作为一个代码小白 + 重度懒癌患者，每次要切换 Codex 用的接口，我都崩溃： > 打开终端 → 找教程 → `vim ~/.codex/config.toml` → 翻半天找到 `provider` / `base_url` 那几行 → 小心翼翼改地址和 Key",
+      "summary_zh": "## 痛点 作为一个代码小白 + 重度懒癌患者，每次要切换 Codex 用的接口，我都崩溃： > 打开终端 → 找教程 → `vim ~/.codex/config.toml` → 翻半天找到 `provider` / `base_url` 那几行 → 小心翼翼改地址和 Key"
+    },
+    {
+      "id": "b3bb03c763f6",
+      "title": "下午看到龟壳的帖子，试了试注册，直接就成功了",
+      "url": "https://www.nodeseek.com/post-1163489-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798448543,
+      "fetched_at": 1798448714,
+      "summary": "注册成功了不会用，各位老哥可以免费创建多少核心多少G的机器？",
+      "summary_zh": "注册成功了不会用，各位老哥可以免费创建多少核心多少G的机器？"
+    },
+    {
+      "id": "1649985c161a",
+      "title": "甲骨文免费机有人领到吗？注册直接被拒了",
+      "url": "https://www.nodeseek.com/post-1163488-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798448542,
+      "fetched_at": 1798448714,
+      "summary": "看大家都在领免费小鸡，想领甲骨文AlwaysFree的2核12G。用的Gmail+美国信用卡，账单地址填的卡上真实地址，主区域选的SanJose，提交后直接报错“抱歉，创建您的账户时出错”，就是截图这个页面。想问问最近领到的朋友：你们用的什么卡？国内卡还是海外卡？注册时网络怎么处",
+      "summary_zh": "看大家都在领免费小鸡，想领甲骨文AlwaysFree的2核12G。用的Gmail+美国信用卡，账单地址填的卡上真实地址，主区域选的SanJose，提交后直接报错“抱歉，创建您的账户时出错”，就是截图这个页面。想问问最近领到的朋友：你们用的什么卡？国内卡还是海外卡？注册时网络怎么处"
+    },
+    {
+      "id": "b0153b3938e9",
+      "title": "分享一个 API Key 圣诞免费加时活动",
+      "url": "https://www.v2ex.com/t/1268232",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798446174,
+      "fetched_at": 1798448714,
+      "summary": "最近看到 AllTick 有一个圣诞福利活动，奖励不是折扣券，而是直接延长 API Key 的使用时间。整理了一下规则，可能对正在做行情数据接入或量化项目的开发者有用。 **具体能获得什么？** | API Key 状态 | 活动奖励 | | ------------- | --",
+      "summary_zh": "最近看到 AllTick 有一个圣诞福利活动，奖励不是折扣券，而是直接延长 API Key 的使用时间。整理了一下规则，可能对正在做行情数据接入或量化项目的开发者有用。 **具体能获得什么？** | API Key 状态 | 活动奖励 | | ------------- | --"
+    },
+    {
+      "id": "90dabc96cd05",
+      "title": "免费服务清单更新：Clarify Amonit Free plan limits",
+      "url": "https://github.com/ripienaar/free-for-dev/commit/588cc7f88022aec1ea003321967b0892e36f8892",
+      "source": "free-for-dev",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798445336,
+      "fetched_at": 1798448714,
+      "summary": "Clarify Amonit Free plan limits",
+      "summary_zh": "澄清 Amonit Free 计划限制",
+      "title_zh": "免费服务清单更新：澄清 Amonit Free 计划限制"
+    },
+    {
+      "id": "3ce7399b67b1",
+      "title": "做了个在线掷胜杯的网站，遇事不决，赛博问老爷",
+      "url": "https://www.v2ex.com/t/1268222",
+      "source": "V2EX",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798445065,
+      "fetched_at": 1798448714,
+      "summary": "V 站有多少潮汕胶己人？ 最近做了个小玩具「一问一掷」，把潮汕传统的掷胜杯搬到了手机上。 问安、绕香、默念、掷杯，该有的仪式感都有。小事一掷，大事三掷，还能生成古风杯语卡片。 https://zhishengbei.com 免费，无需注册，纯属娱乐。 下次周五要不要发版，可以先问",
+      "summary_zh": "V 站有多少潮汕胶己人？ 最近做了个小玩具「一问一掷」，把潮汕传统的掷胜杯搬到了手机上。 问安、绕香、默念、掷杯，该有的仪式感都有。小事一掷，大事三掷，还能生成古风杯语卡片。 免费，无需注册，纯属娱乐。 下次周五要不要发版，可以先问"
+    },
     {
       "id": "8733096351c1",
       "title": "有哪些涩涩emby求推荐",
@@ -486,19 +565,6 @@
       "summary_zh": "OpenShorts AI Clip Generator Free 是一款开源工具，使用 AI 转录和智能重构将长视频转换为短视频"
     },
     {
-      "id": "47b883bd38e6",
-      "title": "哪里还能白嫖小🐔",
-      "url": "https://www.nodeseek.com/post-1161345-1",
-      "source": "NodeSeek",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798373463,
-      "fetched_at": 1798373911,
-      "summary": "华为云活动下架了，我开始担心我的长期小鸡来源了两个月白嫖了小600![image](https://cdn.nodeimage.com/i/ZRGrFFfa5quNKxx76dKrycJoYE6SxDlB.jpg对了这条帖子来自站内大佬的第三方客户端我来测试一下⁠​‌⁠",
-      "summary_zh": "华为云活动下架了，我开始担心我的长期小鸡来源了两个月白嫖了小600![image]("
-    },
-    {
       "id": "1475bc6801ff",
       "title": "Made a free pour-over app (iOS / web)",
       "url": "https://news.ycombinator.com/item?id=51072731",
@@ -524,19 +590,6 @@
       "fetched_at": 1798369492,
       "summary": "我们用 Codex + Three.js 用了 3 小时 15 分钟完成了一个第一人称太空模拟游戏 ORBITAL。 使用了大约 1.935 亿 token。 可以体验神舟飞船和 SpaceX 两种模式。 https://joyshuffle.com/en/games/orbit",
       "summary_zh": "我们用 Codex + Three.js 用了 3 小时 15 分钟完成了一个第一人称太空模拟游戏 ORBITAL。 使用了大约 1.935 亿 token。 可以体验神舟飞船和 SpaceX 两种模式。"
-    },
-    {
-      "id": "b6a73abe4072",
-      "title": "印区grok突然变成免费用户用不了grokbot",
-      "url": "https://www.nodeseek.com/post-1161145-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798367267,
-      "fetched_at": 1798367415,
-      "summary": "apple订阅里这个月付款了今天突然看起来像订阅掉了直接变成免费用户bot用不了这是啥情况就闲鱼买礼品卡充值不会是买到黑卡给我掉订阅了吧",
-      "summary_zh": "apple订阅里这个月付款了今天突然看起来像订阅掉了直接变成免费用户bot用不了这是啥情况就闲鱼买礼品卡充值不会是买到黑卡给我掉订阅了吧"
     },
     {
       "id": "4767a2a28fec",
@@ -701,20 +754,6 @@
       "title_zh": "构建一个免费的 CLI 工具，用简单的英语解释 Git 和设置错误"
     },
     {
-      "id": "27b9f18dc68e",
-      "title": "免费服务清单更新：Add Aceituno",
-      "url": "https://github.com/ripienaar/free-for-dev/commit/15f403e6beb86bffde88f960ec096434e0b3a6aa",
-      "source": "free-for-dev",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798319522,
-      "fetched_at": 1798399500,
-      "summary": "Add Aceituno",
-      "title_zh": "免费服务清单更新：添加阿塞图诺",
-      "summary_zh": "添加阿塞图诺"
-    },
-    {
       "id": "05461bbd6605",
       "title": "还是给 Emby 观影助手加了内置播放器，macOS GitHub 版依旧完全免费",
       "url": "https://www.v2ex.com/t/1267884",
@@ -767,32 +806,6 @@
       "summary": "Heads-up for anyone planning to try Sybil while it is free until January 1: New accounts appear to have a 3-day cooldown. If you register no",
       "title_zh": "Sybil 免费至 1 月 1 日 — 新帐户面临 3 天的 API 冷却期",
       "summary_zh": "计划在 1 月 1 日之前免费试用 Sybil 的任何人请注意：新帐户似乎有 3 天的冷却时间。 If you register no"
-    },
-    {
-      "id": "eed7a6d6289d",
-      "title": "做了个 Vibe Coding 16 型人格测试，免费，不用登录, 2 分钟出结果",
-      "url": "https://www.v2ex.com/t/1267869",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798297082,
-      "fetched_at": 1798297203,
-      "summary": "花了一周做了个小测试，发来分享创造，也顺便给自己留个记录。 https://vbti.memoryit.dev 免费的，打开就能测。一共 20 道题，大概 2 分钟，测完会生成一张可以保存的结果卡。 平时看大家和 AI 配合的习惯差得还挺大的，就按四个维度分了 16 种类型： -",
-      "summary_zh": "花了一周做了个小测试，发来分享创造，也顺便给自己留个记录。 免费的，打开就能测。一共 20 道题，大概 2 分钟，测完会生成一张可以保存的结果卡。 平时看大家和 AI 配合的习惯差得还挺大的，就按四个维度分了 16 种类型： -"
-    },
-    {
-      "id": "1f7c3ce4e11a",
-      "title": "做了一个免费在线国际象棋局势分析工具 ChessSolver，顺手把 MCP Server 也开源上线了",
-      "url": "https://www.v2ex.com/t/1267868",
-      "source": "V2EX",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798296363,
-      "fetched_at": 1798297203,
-      "summary": "最近做了一个轻量的国际象棋局势分析小站，顺手给 AI 助手接了一套公开免费的 MCP Server，来 V 站分享一下，欢迎大家拍砖。 在线地址：chesssolver.org MCP 开源仓库：github.com/docdonald/chesssolver-mcp 做了什么",
-      "summary_zh": "最近做了一个轻量的国际象棋局势分析小站，顺手给 AI 助手接了一套公开免费的 MCP Server，来 V 站分享一下，欢迎大家拍砖。 在线地址：chesssolver.org MCP 开源仓库：github.com/docdonald/chesssolver-mcp 做了什么"
     },
     {
       "id": "cf22521987e6",
@@ -876,19 +889,6 @@
       "summary": "Free tools for indie and cross-border sellers: free tiers, limits, real workflows and pitfalls. Curated by IndieSellerStack.",
       "title_zh": "leonardozhe/awesome-free-seller-tools：面向独立和跨境卖家的免费工具：免费套餐、限制、真实工作流程和陷阱。由 IndieSellerStack 策划。",
       "summary_zh": "面向独立和跨境卖家的免费工具：免费套餐、限制、真实工作流程和陷阱。由 IndieSellerStack 策划。"
-    },
-    {
-      "id": "08f348ef32a8",
-      "title": "业余每天 1 小时，9 个月把开源项目做到 Star 2120 并拿到赞助",
-      "url": "https://www.v2ex.com/t/1267760",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "2027-03-21",
-      "ts": 1798256939,
-      "fetched_at": 1798436377,
-      "summary": "MatrixMedia 是一个开源免费的自媒体矩阵发布工具，Electron + Puppeteer，一条视频一键同步到抖音、快手、B 站、头条等八个平台。3 月 21 日第一个 commit，业余每天 1 小时，9 个月后 Star 2120、Fork 340+，12 月还挂上",
-      "summary_zh": "MatrixMedia 是一个开源免费的自媒体矩阵发布工具，Electron + Puppeteer，一条视频一键同步到抖音、快手、B 站、头条等八个平台。3 月 21 日第一个 commit，业余每天 1 小时，9 个月后 Star 2120、Fork 340+，12 月还挂上"
     },
     {
       "id": "d7040ddabace",
