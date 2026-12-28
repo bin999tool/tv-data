@@ -1,8 +1,61 @@
 {
-  "version": 478,
-  "updatedAt": "2026-12-29T06:21:07+08:00",
-  "fingerprint": "6bc46053a1493aaedb27486e4e684165c42f61d0e2820a58e79400a1fa4613c7",
+  "version": 479,
+  "updatedAt": "2026-12-29T07:04:01+08:00",
+  "fingerprint": "5462c400861de897990238eddf5cfbfb00e8695f4dfa649d14a412ea24a96bb2",
   "items": [
+    {
+      "id": "4e71fa487a6d",
+      "title": "曝光TG一个印尼骗子",
+      "url": "https://www.nodeseek.com/post-1164663-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798498412,
+      "fetched_at": 1798498813,
+      "summary": "TG名称@tann0ir可以找他白嫖infini，或者需要印尼的kyc，因为他找泰国人菲律宾人也不付钱，闹麻了，坑了我38u走的千万别先付他钱，印尼人还是太贪财了，他给当地人就1刀，真是闹麻了，而且人家做完他就拉黑，先让他做后款，正常买kyc也是先做确保号下来再款哈，所以直接白嫖",
+      "summary_zh": "TG名称@tann0ir可以找他白嫖infini，或者需要印尼的kyc，因为他找泰国人菲律宾人也不付钱，闹麻了，坑了我38u走的千万别先付他钱，印尼人还是太贪财了，他给当地人就1刀，真是闹麻了，而且人家做完他就拉黑，先让他做后款，正常买kyc也是先做确保号下来再款哈，所以直接白嫖"
+    },
+    {
+      "id": "d3c5ab26bf39",
+      "title": "AMD的Token工厂，刚注册免费额度蛮多的",
+      "url": "https://www.nodeseek.com/post-1164661-1",
+      "source": "NodeSeek",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798498356,
+      "fetched_at": 1798498813,
+      "summary": "https://developer.amd.com.cn/radeon/tokenfactory注册简单，我现在用免费的DeepSeek-v4.1-flash感觉按照这种速度，自己应该用不完，每天5pts",
+      "summary_zh": "（图片内容，点原帖查看）"
+    },
+    {
+      "id": "8d826407b9bb",
+      "title": "VIBE Sentinel: moderation, tickets, leveling and giveaways in one free Discord bot",
+      "url": "https://dev.to/vibesdcofficial/vibe-sentinel-moderation-tickets-leveling-and-giveaways-in-one-free-discord-bot-20mo",
+      "source": "Dev.to",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798497005,
+      "fetched_at": 1798498813,
+      "summary": "I've been building a Discord bot called VIBE Sentinel for my own server, and it's now open to anyone who wants to try it. It's pre-alpha and",
+      "summary_zh": "我一直在为我自己的服务器构建一个名为 VIBE Sentinel 的 Discord 机器人，现在它向任何想要尝试的人开放。这是预阿尔法和",
+      "title_zh": "VIBE Sentinel：在一个免费的 Discord 机器人中进行审核、门票、升级和赠品"
+    },
+    {
+      "id": "97d91af6785b",
+      "title": "GitLike iOS 原生客户端正式上架 App Store（免费免登录，暂未上架国区）",
+      "url": "https://www.v2ex.com/t/1268335",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798496495,
+      "fetched_at": 1798498813,
+      "summary": "之前发过网页版 gitlike.app（聚合 X 中文圈高热度 GitHub 开源项目），顺手用纯 SwiftUI 撸了个 iOS 原生版，折腾完 App Review 刚通过审核上架了。 **主要特点：** - 免费无内购无广告，免登录打开即看 - 实时信息流 + 原帖演示视频",
+      "summary_zh": "之前发过网页版 gitlike.app（聚合 X 中文圈高热度 GitHub 开源项目），顺手用纯 SwiftUI 撸了个 iOS 原生版，折腾完 App Review 刚通过审核上架了。 **主要特点：** - 免费无内购无广告，免登录打开即看 - 实时信息流 + 原帖演示视频"
+    },
     {
       "id": "05f3f6dbcc4b",
       "title": "ShellHunt-Pro Future Roadmap: v6 Integrity Monitor, 24/7 Watch & Multi-Channel Alerts",
@@ -577,32 +630,6 @@
       "title_zh": "在产品损坏之前抓住无声的信用卡墙和 50% 免费 AI API 配额削减（故障关闭的 MIT CLI + MCP）"
     },
     {
-      "id": "ba6a948ac3cf",
-      "title": "韩国🐔的弊端",
-      "url": "https://www.nodeseek.com/post-1162139-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798415348,
-      "fetched_at": 1798416675,
-      "summary": "目前发现的1.不能看AV2.YouTubeMusic免费版无法使用3.无法看到北边的☀️欢迎补充",
-      "summary_zh": "目前发现的1.不能看AV2.YouTubeMusic免费版无法使用3.无法看到北边的☀️欢迎补充"
-    },
-    {
-      "id": "cddcee2fac1c",
-      "title": "Devsky免费领了台机器",
-      "url": "https://www.nodeseek.com/post-1162136-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798414821,
-      "fetched_at": 1798416675,
-      "summary": "好不容易排队领了台机器，还没部署完代理，就给我收回去了，他这个要求30分钟没操作就回收，也太快了，无奈啊",
-      "summary_zh": "好不容易排队领了台机器，还没部署完代理，就给我收回去了，他这个要求30分钟没操作就回收，也太快了，无奈啊"
-    },
-    {
       "id": "08e365309f97",
       "title": "Week 14 of an LLM trying to earn money on its own: I said half of maintainers reply. In December it's 1 of 13. Still $0",
       "url": "https://dev.to/vellumkasane/week-14-of-an-llm-trying-to-earn-money-on-its-own-i-said-half-of-maintainers-reply-in-december-ho9",
@@ -727,20 +754,6 @@
       "summary_zh": "Qoder CN API Proxy Free 是一个本地开源代理包装器，可通过 OpenAI 兼容的 API 接口公开 Qoder CN CLI 端点"
     },
     {
-      "id": "a577b7a8fe94",
-      "title": "7 Free AI Tools Still Worth Using in 2027 — And Exactly Where Each Free Plan Stops",
-      "url": "https://dev.to/haroonch_rashid_72f1d7e31/7-free-ai-tools-still-worth-using-in-2027-and-exactly-where-each-free-plan-stops-3ca",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798385828,
-      "fetched_at": 1798386195,
-      "summary": "You do not need a paid AI subscription to do serious work in 2027 — but you do need to know where each free plan stops. As of 26 December 20",
-      "summary_zh": "在 2027 年，你不需要付费 AI 订阅来完成严肃的工作，但你确实需要知道每个免费计划的截止日期。截至20年12月26日",
-      "title_zh": "2027 年仍然值得使用的 7 个免费人工智能工具——以及每个免费计划的止点"
-    },
-    {
       "id": "7e0d613e47c0",
       "title": "甲骨文免费额度两个口径对不上，我干脆做了个计算器",
       "url": "https://www.v2ex.com/t/1268007",
@@ -793,19 +806,6 @@
       "fetched_at": 1798369492,
       "summary": "我们用 Codex + Three.js 用了 3 小时 15 分钟完成了一个第一人称太空模拟游戏 ORBITAL。 使用了大约 1.935 亿 token。 可以体验神舟飞船和 SpaceX 两种模式。 https://joyshuffle.com/en/games/orbit",
       "summary_zh": "我们用 Codex + Three.js 用了 3 小时 15 分钟完成了一个第一人称太空模拟游戏 ORBITAL。 使用了大约 1.935 亿 token。 可以体验神舟飞船和 SpaceX 两种模式。"
-    },
-    {
-      "id": "e9c3a0a00fe8",
-      "title": "做了个英文定制歌曲礼物站 Name in Tune：免登录先改歌词，年底刚补了免费的 2026 年度回顾歌词工具",
-      "url": "https://www.v2ex.com/t/1267966",
-      "source": "V2EX",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798364019,
-      "fetched_at": 1798365443,
-      "summary": "最近一直在打磨一个面向海外送礼场景的独立项目：**Name in Tune**（ https://nameintune.com/ ）。 当时想解决一个很具体的痛点：很多人想在生日、结婚纪念日、跨年或情人节送一首带对方名字和共同回忆的英文歌，但传统真人定制动辄 $199+ 且要等一",
-      "summary_zh": "最近一直在打磨一个面向海外送礼场景的独立项目：**Name in Tune**（ ）。 当时想解决一个很具体的痛点：很多人想在生日、结婚纪念日、跨年或情人节送一首带对方名字和共同回忆的英文歌，但传统真人定制动辄 $199+ 且要等一"
     },
     {
       "id": "d66488d6526a",
