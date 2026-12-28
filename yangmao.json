@@ -1,8 +1,21 @@
 {
-  "version": 459,
-  "updatedAt": "2026-12-28T09:34:23+08:00",
-  "fingerprint": "226face495ee5e557af6b8ad573b4b12f43ad18e4dd79cdb5b9bff275b440136",
+  "version": 460,
+  "updatedAt": "2026-12-28T11:23:02+08:00",
+  "fingerprint": "f0a98f276a4a97d6514d5c740c6ed34ab88779715ccf758ccb01a1a0a16ae337",
   "items": [
+    {
+      "id": "395401eb2fd6",
+      "title": "我的第一个插件终于上架啦！（送 50 码）",
+      "url": "https://www.v2ex.com/t/1268113",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798426683,
+      "fetched_at": 1798428143,
+      "summary": "大家好，我的第一个 Chrome 插件 **Infold** 上架了，送 50 个一个月会员码。 平时刷 X 收藏了一堆长推和文章，想找的时候根本翻不到，想发给朋友截屏又截不全，用手机刷更没法存，就自 己做了这个工具，电脑插件、网页、手机都能用。 **1. 一键存长推、专栏和书签",
+      "summary_zh": "大家好，我的第一个 Chrome 插件 **Infold** 上架了，送 50 个一个月会员码。 平时刷 X 收藏了一堆长推和文章，想找的时候根本翻不到，想发给朋友截屏又截不全，用手机刷更没法存，就自 己做了这个工具，电脑插件、网页、手机都能用。 **1. 一键存长推、专栏和书签"
+    },
     {
       "id": "5bda4c969788",
       "title": "我做了个 game sdk，支持视觉小说，生成了一个诡秘之主的游戏，完全免费，不用登录",
@@ -53,8 +66,8 @@
       "ts": 1798417222,
       "fetched_at": 1798421615,
       "summary": "Hi LowEndTalk community! I’ve built Golden VPN Max, a free, open-source VPN management solution for small Ubuntu 24.04 LTS servers. My perso",
-      "summary_zh": "LowEndTalk 社区大家好！我构建了 Golden VPN Max，这是一个针对小型 Ubuntu 24.04 LTS 服务器的免费开源 VPN 管理解决方案。我个人",
-      "title_zh": "Golden VPN Max – 适用于小型 VPS 的免费开源 WireGuard 和 DNS 管理"
+      "title_zh": "Golden VPN Max – 适用于小型 VPS 的免费开源 WireGuard 和 DNS 管理",
+      "summary_zh": "LowEndTalk 社区大家好！我构建了 Golden VPN Max，这是一个针对小型 Ubuntu 24.04 LTS 服务器的免费开源 VPN 管理解决方案。我个人"
     },
     {
       "id": "8ba96f27a4ff",
@@ -862,19 +875,6 @@
       "summary": "Free tools for indie and cross-border sellers: free tiers, limits, real workflows and pitfalls. Curated by IndieSellerStack.",
       "title_zh": "leonardozhe/awesome-free-seller-tools：面向独立和跨境卖家的免费工具：免费套餐、限制、真实工作流程和陷阱。由 IndieSellerStack 策划。",
       "summary_zh": "面向独立和跨境卖家的免费工具：免费套餐、限制、真实工作流程和陷阱。由 IndieSellerStack 策划。"
-    },
-    {
-      "id": "08f348ef32a8",
-      "title": "业余每天 1 小时，9 个月把开源项目做到 Star 2120 并拿到赞助",
-      "url": "https://www.v2ex.com/t/1267760",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "2027-03-21",
-      "ts": 1798256939,
-      "fetched_at": 1798259098,
-      "summary": "MatrixMedia 是一个开源免费的自媒体矩阵发布工具，Electron + Puppeteer，一条视频一键同步到抖音、快手、B 站、头条等八个平台。3 月 21 日第一个 commit，业余每天 1 小时，9 个月后 Star 2120、Fork 340+，12 月还挂上",
-      "summary_zh": "MatrixMedia 是一个开源免费的自媒体矩阵发布工具，Electron + Puppeteer，一条视频一键同步到抖音、快手、B 站、头条等八个平台。3 月 21 日第一个 commit，业余每天 1 小时，9 个月后 Star 2120、Fork 340+，12 月还挂上"
     },
     {
       "id": "d7040ddabace",
