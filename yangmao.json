@@ -1,8 +1,61 @@
 {
-  "version": 462,
-  "updatedAt": "2026-12-28T14:37:45+08:00",
-  "fingerprint": "ec4eb2d2d2c2c23a6299d9ac89e086d7b6dc5cb598c132718d21ab253beaadcc",
+  "version": 463,
+  "updatedAt": "2026-12-28T16:06:14+08:00",
+  "fingerprint": "677b698f331c52805b653a19bb95aedfe24ee8fba7e4422d86828a39b5821f48",
   "items": [
+    {
+      "id": "8733096351c1",
+      "title": "有哪些涩涩emby求推荐",
+      "url": "https://www.nodeseek.com/post-1163303-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798444961,
+      "fetched_at": 1798445092,
+      "summary": "rt最好是免费的公益服或者收费低的",
+      "summary_zh": "rt最好是免费的公益服或者收费低的"
+    },
+    {
+      "id": "6f14f2d21849",
+      "title": "Show HN: ToTheCent – free daily price guessing game",
+      "url": "https://tothecent.io",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798444817,
+      "fetched_at": 1798445092,
+      "summary": "",
+      "title_zh": "Show HN：ToTheCent – 免费每日猜价游戏"
+    },
+    {
+      "id": "d690a4f7513f",
+      "title": "ConsoleShift: play your PS5 on a Mac, at home or online, with a native open-source app",
+      "url": "https://dev.to/watscho/consoleshift-play-your-ps5-on-a-mac-at-home-or-online-with-a-native-open-source-app-1fhh",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798444167,
+      "fetched_at": 1798445092,
+      "summary": "ConsoleShift is a small, free Mac app that shows your PS5 in a window and sends your controller, keyboard and mouse back to it. No capture c",
+      "summary_zh": "ConsoleShift 是一款小型免费 Mac 应用程序，它在窗口中显示您的 PS5，并将您的控制器、键盘和鼠标发送回它。无捕获c",
+      "title_zh": "ConsoleShift：使用本机开源应用程序在家或在线在 Mac 上玩 PS5"
+    },
+    {
+      "id": "026c39a432f2",
+      "title": "上次发帖被 V 友实测后连肝了 10 天：居住布局诊断工具升级成 2.5D 像素微缩屋，再送 20 个兑换码求拍砖",
+      "url": "https://www.v2ex.com/t/1268202",
+      "source": "V2EX",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798441678,
+      "fetched_at": 1798445092,
+      "summary": "十天前在分享创造发过一帖，聊我买了 140 平二手房踩坑后，自己用确定性几何引擎 + 25 部传统居住典籍撸了个居住布局诊断工具「栖格小屋」（原贴： https://www.v2ex.com/t/1265706 ）。 发完之后本来挺忐忑的，结果看后台数据，有 250 多位朋友点进",
+      "summary_zh": "十天前在分享创造发过一帖，聊我买了 140 平二手房踩坑后，自己用确定性几何引擎 + 25 部传统居住典籍撸了个居住布局诊断工具「栖格小屋」（原贴： ）。 发完之后本来挺忐忑的，结果看后台数据，有 250 多位朋友点进"
+    },
     {
       "id": "3bb835e1b1ad",
       "title": "$10.18 一年的洛杉矶双栈 VPS，折合每月不到 $0.85，下单后发个工单就能免费把月流量翻倍到 2000GB（2TB）并白领一个 IPv6",
@@ -567,19 +620,6 @@
       "title_zh": "显示 DEV：RukoCheck India — 一款免费的印地语诈骗检查程序，可在您付款前阻止 UPI/OTP 欺诈"
     },
     {
-      "id": "be58fbd285cc",
-      "title": "EUK｜OVH法国格拉沃利讷GRA大硬盘nat中奖款首月免费短评",
-      "url": "https://www.nodeseek.com/post-1161012-1",
-      "source": "NodeSeek",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798362982,
-      "fetched_at": 1798362988,
-      "summary": "大硬盘版，先上yabs。再说一下网络，之前买过ovh的vps1，感觉可以平替了，因为我家里有9929，无限流量也可以上网用，tcping大概160ms-170ms之间，iperf3结果是9929的，没有9929的估计只能建站或者套cf了，顺便说下我领完奖以后直接又冲了5元月付非n",
-      "summary_zh": "大硬盘版，先上yabs。再说一下网络，之前买过ovh的vps1，感觉可以平替了，因为我家里有9929，无限流量也可以上网用，tcping大概160ms-170ms之间，iperf3结果是9929的，没有9929的估计只能建站或者套cf了，顺便说下我领完奖以后直接又冲了5元月付非n"
-    },
-    {
       "id": "d66488d6526a",
       "title": "免费服务清单更新：Add Peekgate to Testing",
       "url": "https://github.com/ripienaar/free-for-dev/commit/43844f6a29fca26e607e509a31ba3887a844d719",
@@ -659,20 +699,6 @@
       "summary": "Cloning a new repository—especially during hackathons, open-source contributions, or college projects—usually leads to two frustrating quest",
       "summary_zh": "克隆一个新的存储库——尤其是在黑客马拉松、开源贡献或大学项目期间——通常会导致两个令人沮丧的任务",
       "title_zh": "构建一个免费的 CLI 工具，用简单的英语解释 Git 和设置错误"
-    },
-    {
-      "id": "e8b069956694",
-      "title": "Introducing Free API Doctor: Which of your free AI APIs actually work right now?",
-      "url": "https://dev.to/jenam977dot/introducing-free-api-doctor-which-of-your-free-ai-apis-actually-work-right-now-bef",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798332199,
-      "fetched_at": 1798333410,
-      "summary": "Disclosure: I made this tool. Some AI assistance was used in creating this project and this post. If you collect free-tier keys for several",
-      "summary_zh": "披露：我制作了这个工具。创建这个项目和这篇文章时使用了一些人工智能辅助。如果您收集多个免费密钥",
-      "title_zh": "免费 API Doctor 简介：你们的哪些免费 AI API 现在确实可以使用？"
     },
     {
       "id": "27b9f18dc68e",
@@ -822,19 +848,6 @@
       "summary": "Hi all, I'm building hostQ, a free hosting panel (AGPL-3.0) for small VPSs. It is one Go program behind Nginx and runs on a server with 1 GB",
       "summary_zh": "大家好，我正在构建 hostQ，一个用于小型 VPS 的免费托管面板 (AGPL-3.0)。它是 Nginx 后面的一个 Go 程序，运行在 1 GB 的服务器上",
       "title_zh": "hostQ – 适用于小型服务器的免费开源托管面板（测试版）"
-    },
-    {
-      "id": "6b06a0870741",
-      "title": "用 AI 撸了一个免费听歌的音乐网站，支持无损音质",
-      "url": "https://www.v2ex.com/t/1267821",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798281976,
-      "fetched_at": 1798282824,
-      "summary": "用 AI 撸了一个免费听歌的音乐网站，支持无损音质。 访问链接：[云音乐 https://kian-ruan.github.io/cloud-music/ ](https://kian-ruan.github.io/cloud-music/) github：[cloud-musi",
-      "summary_zh": "用 AI 撸了一个免费听歌的音乐网站，支持无损音质。 访问链接：[云音乐 ]( github：[cloud-musi"
     },
     {
       "id": "740b725b3545",
@@ -1164,19 +1177,6 @@
       "summary": "Uni-merge: Open-source training-free model merging toolkit for LLMs & MLLMs, combining mainstream baselines with our continuously updated in",
       "title_zh": "inclusionAI/Uni-merge：Uni-merge：适用于 LLM 和 MLLM 的开源免训练模型合并工具包，将主流基线与我们不断更新的",
       "summary_zh": "Uni-merge：适用于 LLM 和 MLLM 的开源免训练模型合并工具包，将主流基线与我们不断更新的"
-    },
-    {
-      "id": "79769eb414ab",
-      "title": "Show HN: Anticapitalism Christmas – $0 mystery gifts under a growing tree",
-      "url": "https://anticapitalism.christmas/en",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797895491,
-      "fetched_at": 1797897565,
-      "summary": "",
-      "title_zh": "Show HN：反资本主义圣诞节——一棵正在生长的树下的 0 美元神秘礼物"
     },
     {
       "id": "334eb0464eef",
