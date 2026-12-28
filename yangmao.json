@@ -1,8 +1,48 @@
 {
-  "version": 472,
-  "updatedAt": "2026-12-29T00:19:16+08:00",
-  "fingerprint": "1ce68a03712b7b8cec0cdec721fc300605d01452dc249aa5823e9ef41769b23f",
+  "version": 473,
+  "updatedAt": "2026-12-29T01:13:47+08:00",
+  "fingerprint": "27f8df6dd8fb39a1a3eda17c06906263cfcde87bf02075f26c687b48825acd9f",
   "items": [
+    {
+      "id": "a8aa5f77cf9e",
+      "title": "WishAI 🧠 - Create your own AI—simply, efficiently, and even with a crappy PC.",
+      "url": "https://dev.to/devliamdb/wishai-create-your-own-ai-simply-efficiently-and-even-with-a-crappy-pc-f5n",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798477045,
+      "fetched_at": 1798477968,
+      "summary": "Oh my god 🤯 I built a 100% free and open-source tool to create my own AI from scratch with only 4 GB of VRAM , and it's amazing. My AI Size:",
+      "summary_zh": "天哪🤯我构建了一个 100% 免费的开源工具，只用 4 GB 的 VRAM 从头开始​​创建我自己的 AI，这太神奇了。我的人工智能尺寸：",
+      "title_zh": "WishAI 🧠 - 创建您自己的人工智能——简单、高效，甚至可以使用蹩脚的电脑。"
+    },
+    {
+      "id": "6b473cf78b51",
+      "title": "I organized 5k free open-source GitHub tools by everyday task",
+      "url": "https://westparkpro.tech",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798477034,
+      "fetched_at": 1798477968,
+      "summary": "",
+      "title_zh": "我按照日常任务整理了 5k 个免费的开源 GitHub 工具"
+    },
+    {
+      "id": "f782053cf44c",
+      "title": "Show HN: Free zero-auth MCP server for SEC 13F, Form 4, and Congress trades",
+      "url": "https://fizland.com/docs/ai",
+      "source": "Hacker News",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798476018,
+      "fetched_at": 1798477968,
+      "summary": "",
+      "title_zh": "Show HN：用于 SEC 13F、Form 4 和国会交易的免费零身份验证 MCP 服务器"
+    },
     {
       "id": "0ae13f300ca0",
       "title": "140出甲骨文法兰克福快满月号（非升级）",
@@ -27,8 +67,8 @@
       "ts": 1798474143,
       "fetched_at": 1798474699,
       "summary": "Hi LET, I've been working on OZPanel, a Linux server control panel built for VPS admins who want a lightweight panel with full features with",
-      "summary_zh": "大家好，让我来，我一直在开发 OZPanel，这是一个为 VPS 管理员构建的 Linux 服务器控制面板，他们想要一个具有完整功能的轻量级面板",
-      "title_zh": "[免费软件] OZPanel v11.0.0 — 轻量级 Linux 控制面板（46 个免费模块，Ed25519 更新，MCP）"
+      "title_zh": "[免费软件] OZPanel v11.0.0 — 轻量级 Linux 控制面板（46 个免费模块，Ed25519 更新，MCP）",
+      "summary_zh": "大家好，让我来，我一直在开发 OZPanel，这是一个为 VPS 管理员构建的 Linux 服务器控制面板，他们想要一个具有完整功能的轻量级面板"
     },
     {
       "id": "49c4e0051bc6",
@@ -54,8 +94,8 @@
       "ts": 1798473870,
       "fetched_at": 1798474699,
       "summary": "We are building a home AI network from nothing — free tools, an old laptop, failures published. This is the log of fixing our offline brain.",
-      "summary_zh": "我们正在从无到有地构建一个家庭人工智能网络——免费工具、一台旧笔记本电脑、发布的故障。这是修复我们离线大脑的日志。",
-      "title_zh": "运行 1 修复了两个大脑：每个模型提示，3B 8/11，1.5B 回到 7/11"
+      "title_zh": "运行 1 修复了两个大脑：每个模型提示，3B 8/11，1.5B 回到 7/11",
+      "summary_zh": "我们正在从无到有地构建一个家庭人工智能网络——免费工具、一台旧笔记本电脑、发布的故障。这是修复我们离线大脑的日志。"
     },
     {
       "id": "84129a2b5958",
@@ -741,20 +781,6 @@
       "summary_zh": "AI 工具出得比收藏夹还快。真正费时间的不是用工具，是每次都要重新找、重新比、重新确认免费额度还在不在。 这半年我把这件事固定成了两个动作，分享一下，也欢迎交流你自己的找法。 动作一：按场景查，不按名字记 工具名记不住没关系，场景记得住就行：写东西、画图、做视频、办公、写代码、学"
     },
     {
-      "id": "b1d5d1a3e581",
-      "title": "Giving AI Agents & Free Hugging Face Spaces 5 GB of Persistent Storage via MCP + S3 ($0 Egress)",
-      "url": "https://dev.to/freedomim/giving-ai-agents-free-hugging-face-spaces-5-gb-of-persistent-storage-via-mcp-s3-0-egress-fmo",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798364651,
-      "fetched_at": 1798365443,
-      "summary": "If you build autonomous coding agents, browser test runners, or free Hugging Face Spaces, you have probably hit the same two walls: Containe",
-      "summary_zh": "如果您构建自主编码代理、浏览器测试运行程序或免费的 Hugging Face Spaces，您可能会遇到相同的两堵墙：包含",
-      "title_zh": "通过 MCP + S3 为 AI 代理和免费拥抱面部空间提供 5 GB 持久存储（0 美元出口）"
-    },
-    {
       "id": "e9c3a0a00fe8",
       "title": "做了个英文定制歌曲礼物站 Name in Tune：免登录先改歌词，年底刚补了免费的 2026 年度回顾歌词工具",
       "url": "https://www.v2ex.com/t/1267966",
@@ -1138,33 +1164,6 @@
       "fetched_at": 1798056423,
       "summary": "",
       "title_zh": "Show HN：免费网站技能，建立一个运行成本为 0 美元的网站的技能"
-    },
-    {
-      "id": "a8e6bf848f30",
-      "title": "Show HN: Free API service that let's you identify AI and scrapers",
-      "url": "https://news.ycombinator.com/item?id=51024341",
-      "source": "Hacker News",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798039574,
-      "fetched_at": 1798042029,
-      "summary": "With AI bots and scrapers becoming more common than ever, I thought I'd share a service I've been running for about a year now. It provides",
-      "title_zh": "Show HN：免费 API 服务，让您识别 AI 和爬虫",
-      "summary_zh": "随着人工智能机器人和抓取工具变得比以往任何时候都更加普遍，我想我应该分享一项我已经运行了大约一年的服务。它提供"
-    },
-    {
-      "id": "809ff9c327ec",
-      "title": "Show HN: Call the touchdown – 27 LEFT · Free 747 landing game",
-      "url": "https://wudwerd.github.io/27-left/touchdown/",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798036331,
-      "fetched_at": 1798039023,
-      "summary": "",
-      "title_zh": "Show HN：触地得分 – 27 LEFT · 免费 747 着陆游戏"
     },
     {
       "id": "2d01bfc001c0",
