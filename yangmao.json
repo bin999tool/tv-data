@@ -1,8 +1,21 @@
 {
-  "version": 465,
-  "updatedAt": "2026-12-28T18:04:34+08:00",
-  "fingerprint": "39603e4a66dd37fd087629b46bc8302fce3f92f5470268e14e4955503ef2ffab",
+  "version": 466,
+  "updatedAt": "2026-12-28T18:58:05+08:00",
+  "fingerprint": "2c7a5ff1d9f135bf5f4cc8c66e4d321143c385df24896f3a6eb513178f583bd7",
   "items": [
+    {
+      "id": "fd44a44b0834",
+      "title": "100出0刀team临期号",
+      "url": "https://www.nodeseek.com/post-1163723-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798455340,
+      "fetched_at": 1798455430,
+      "summary": "30号中午到期，原母，没改过所有者。",
+      "summary_zh": "30号中午到期，原母，没改过所有者。"
+    },
     {
       "id": "119b6619ff91",
       "title": "E5过期了，如何导出所有用户的邮件？",
@@ -562,19 +575,6 @@
       "summary": "You do not need a paid AI subscription to do serious work in 2027 — but you do need to know where each free plan stops. As of 26 December 20",
       "summary_zh": "在 2027 年，你不需要付费 AI 订阅来完成严肃的工作，但你确实需要知道每个免费计划的截止日期。截至20年12月26日",
       "title_zh": "2027 年仍然值得使用的 7 个免费人工智能工具——以及每个免费计划的止点"
-    },
-    {
-      "id": "19a044d6b5c7",
-      "title": "GPT 又放开一波0元试用1月的活动了好像",
-      "url": "https://www.nodeseek.com/post-1161834-1",
-      "source": "NodeSeek",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798385656,
-      "fetched_at": 1798386195,
-      "summary": "team0元5席位试用：https://chatgpt.com/?promo_campaign=team-1-month-free&mweb_fallback=1#pricingplus0元试用：https://chatgpt.com/explore/plus?promo_cam",
-      "summary_zh": "team0元5席位试用："
     },
     {
       "id": "7e0d613e47c0",
