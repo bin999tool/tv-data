@@ -1,8 +1,21 @@
 {
-  "version": 467,
-  "updatedAt": "2026-12-28T19:45:04+08:00",
-  "fingerprint": "4121ba80b1387b50298d20b296f0ee21bef3ecd83f1d4882d2e5e9b99aafcc84",
+  "version": 468,
+  "updatedAt": "2026-12-28T20:34:15+08:00",
+  "fingerprint": "40a6797f29efe662370d09a9ed232e9778419ce0e229aa3693b4dc4376e6a757",
   "items": [
+    {
+      "id": "4c43de61a040",
+      "title": "被 AI 订阅搞乱了消费观",
+      "url": "https://www.nodeseek.com/post-1163909-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798460845,
+      "fetched_at": 1798461198,
+      "summary": "古法编程+tab太早就不提了。。。从AI真的能干活，刚开始还折腾各种2api搞白嫖，干活就用中转站的cc/gpt。后来试着订阅opencode、commandcode搭配中转站的cc/gpt，当时还挺克制，硬是把月度预算压在¥200块左右。再后来上车了48team，当时还以为自己",
+      "summary_zh": "古法编程+tab太早就不提了。。。从AI真的能干活，刚开始还折腾各种2api搞白嫖，干活就用中转站的cc/gpt。后来试着订阅opencode、commandcode搭配中转站的cc/gpt，当时还挺克制，硬是把月度预算压在¥200块左右。再后来上车了48team，当时还以为自己"
+    },
     {
       "id": "1970c3192499",
       "title": "7 Best Free Local AI Tools You Can Run Privately on Your Laptop",
@@ -562,19 +575,6 @@
       "summary": "Qoder CN API Proxy Free is a local, open-source proxy wrapper that exposes Qoder CN CLI endpoints through an OpenAI-compatible API interface",
       "title_zh": "ShogunCenter/qoder-cn-api-proxy-free：Qoder CN API Proxy Free 是一个本地开源代理包装器，可通过 OpenAI 兼容的 API 接口公开 Qoder CN CLI 端点",
       "summary_zh": "Qoder CN API Proxy Free 是一个本地开源代理包装器，可通过 OpenAI 兼容的 API 接口公开 Qoder CN CLI 端点"
-    },
-    {
-      "id": "5207172142f2",
-      "title": "（续）解决代理检测中“延迟差”的方法",
-      "url": "https://www.nodeseek.com/post-1161846-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798385984,
-      "fetched_at": 1798386195,
-      "summary": "📦GitHub开源项目：jidouqie/goldcage（GoldCage·金丝笼）简介：免费、源码公开的Claude隔离桌面（Docker+XFCE+Selkies），预装Claude桌面版/ClaudeCode/Chrome，sing-boxTUN全局代理断流保护、每台随机",
-      "summary_zh": "📦GitHub开源项目：jidouqie/goldcage（GoldCage·金丝笼）简介：免费、源码公开的Claude隔离桌面（Docker+XFCE+Selkies），预装Claude桌面版/ClaudeCode/Chrome，sing-boxTUN全局代理断流保护、每台随机"
     },
     {
       "id": "a577b7a8fe94",
