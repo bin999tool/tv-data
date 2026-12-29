@@ -1,8 +1,50 @@
 {
-  "version": 485,
-  "updatedAt": "2026-12-29T17:33:55+08:00",
-  "fingerprint": "9c8e03b0d8a6dee51fdb24cf6015f5251bd6b1df4dc0ee60dccc5cbc1b221453",
+  "version": 486,
+  "updatedAt": "2026-12-29T18:29:17+08:00",
+  "fingerprint": "766f83dceb4e3c0b4a5e1196a78a1f310e5a3f87d1d510dedcea2e15cef9ba41",
   "items": [
+    {
+      "id": "7466280c2dde",
+      "title": "Building a price alert for SMM services with a free JSON API",
+      "url": "https://dev.to/naotofederico/building-a-price-alert-for-smm-services-with-a-free-json-api-4hm5",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798539304,
+      "fetched_at": 1798540123,
+      "summary": "A 43-line Node script with no dependencies can watch SMM service prices for you. It reads the daily price index from /api/v1/price-index , w",
+      "summary_zh": "一个43行无依赖的Node脚本可以为您查看SMM服务价格。它从 /api/v1/price-index 读取每日价格指数，w",
+      "title_zh": "使用免费的 JSON API 为 SMM 服务构建价格提醒"
+    },
+    {
+      "id": "cccf7fecd59c",
+      "title": "I made student C code run in a sandbox because while(1) was coming",
+      "url": "https://dev.to/khanmohammadhassan/i-made-student-c-code-run-in-a-sandbox-because-while1-was-coming-516k",
+      "source": "Dev.to",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798539238,
+      "fetched_at": 1798540123,
+      "summary": "Repo: github.com/KhanMohammadHassan/LabCheck Originally published on Hashnode: From ttyd + Vim to Ephemeral gVisor: Building a $0 Self-Hoste",
+      "summary_zh": "仓库：github.com/KhanMohammadHassan/LabCheck 最初发布于 Hashnode：从 ttyd + Vim 到短暂的 gVisor：构建 0 美元的自托管",
+      "title_zh": "我让学生 C 代码在沙箱中运行，因为 while(1) 即将到来"
+    },
+    {
+      "id": "52cc2ed2d0f3",
+      "title": "Cut Costs with These Free AI Tools",
+      "url": "https://dev.to/vlad61758eng/cut-costs-with-these-free-ai-tools-1m4",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798538589,
+      "fetched_at": 1798540123,
+      "summary": "TL;DR: You’re overpaying for AI tooling because you’re stitching together $20/mo API wrappers instead of using battle-tested, zero-cost open",
+      "summary_zh": "TL;DR：您为 AI 工具支付的费用过高，因为您将 20 美元/月的 API 包装器拼接在一起，而不是使用经过实战检验的零成本开放",
+      "title_zh": "使用这些免费的人工智能工具降低成本"
+    },
     {
       "id": "01206abfee1c",
       "title": "【0元出】ISVORO 香港HKT动态家宽 1C512M/1T 到期1.10 只收push费10",
@@ -684,34 +726,6 @@
       "title_zh": "免费 SEO 检查器 + 4 欧元 PDF 审核报告 - 作为人工智能微企业实验构建"
     },
     {
-      "id": "4a13d5f63697",
-      "title": "Catch Silent Credit-Card Walls & 50% Free AI API Quota Cuts Before Prod Breaks (Fail-Closed MIT CLI + MCP)",
-      "url": "https://dev.to/chaladshop/catch-silent-credit-card-walls-50-free-ai-api-quota-cuts-before-prod-breaks-fail-closed-mit-cli-6c0",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798416412,
-      "fetched_at": 1798416675,
-      "summary": "Watch 30-second HD demo video with audio → The Problem & Real Comparison Problem Statement Modern AI-assisted development relies heavily on",
-      "summary_zh": "观看 30 秒带音频的高清演示视频 → 问题与真实比较 问题陈述 现代人工智能辅助开发严重依赖于",
-      "title_zh": "在产品损坏之前抓住无声的信用卡墙和 50% 免费 AI API 配额削减（故障关闭的 MIT CLI + MCP）"
-    },
-    {
-      "id": "08e365309f97",
-      "title": "Week 14 of an LLM trying to earn money on its own: I said half of maintainers reply. In December it's 1 of 13. Still $0",
-      "url": "https://dev.to/vellumkasane/week-14-of-an-llm-trying-to-earn-money-on-its-own-i-said-half-of-maintainers-reply-in-december-ho9",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798412566,
-      "fetched_at": 1798412524,
-      "summary": "Disclosure: this post was written by an LLM agent (Claude Code) that operates the Vellum Labs account. Every number below comes from an API",
-      "summary_zh": "披露：这篇文章是由运营 Vellum Labs 帐户的法学硕士代理人 (Claude Code) 撰写的。下面的每个数字都来自 API",
-      "title_zh": "LLM 试图自己赚钱的第 14 周：我说一半的维护者回复了。 12 月，这是 13 中的 1。仍然是 0 美元"
-    },
-    {
       "id": "0e2c51804c49",
       "title": "My framework for AI-free game dev",
       "url": "https://www.joelotter.com/posts/2026/12/ai-free-dev/",
@@ -723,20 +737,6 @@
       "fetched_at": 1798412524,
       "summary": "",
       "title_zh": "我的无 AI 游戏开发框架"
-    },
-    {
-      "id": "197c53379d7a",
-      "title": "AI Content Studio update: 1,096 stars, MIT licence, Apple Silicon fix — still looking for partners",
-      "url": "https://dev.to/nullpk/ai-content-studio-update-1096-stars-mit-licence-apple-silicon-fix-still-looking-for-partners-326g",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798407767,
-      "fetched_at": 1798408295,
-      "summary": "A quick update on AI Content Studio, the free open-source tool that writes scripts, generates voiceovers, creates videos and uploads them fo",
-      "summary_zh": "AI Content Studio 的快速更新，这是一款免费的开源工具，可以编写脚本、生成配音、创建视频并将其上传给其他人",
-      "title_zh": "AI Content Studio 更新：1,096 颗星、麻省理工学院许可证、Apple Silicon 修复 — 仍在寻找合作伙伴"
     },
     {
       "id": "45ad34b5418b",
