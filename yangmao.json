@@ -1,8 +1,34 @@
 {
-  "version": 484,
-  "updatedAt": "2026-12-29T16:40:02+08:00",
-  "fingerprint": "48f06e3cab17a93d4db467720779dbbd9fa972e5d9584f33a2fbabedce3d1769",
+  "version": 485,
+  "updatedAt": "2026-12-29T17:33:55+08:00",
+  "fingerprint": "9c8e03b0d8a6dee51fdb24cf6015f5251bd6b1df4dc0ee60dccc5cbc1b221453",
   "items": [
+    {
+      "id": "01206abfee1c",
+      "title": "【0元出】ISVORO 香港HKT动态家宽 1C512M/1T 到期1.10 只收push费10",
+      "url": "https://www.nodeseek.com/post-1166068-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "2027-01-10",
+      "ts": 1798536757,
+      "fetched_at": 1798536793,
+      "summary": "ISVORO香港HKT动态家宽，放生价：0元出，买家承担push费10RMB，先到先得。配置（客户区口径）：1核/512M/6GB盘带宽300M流量1TB/月到期2027-01-10，到期不续，要不要续自己判断网络：入站NAT共享IP（103.138.72.79段）出口HKT动态",
+      "summary_zh": "ISVORO香港HKT动态家宽，放生价：0元出，买家承担push费10RMB，先到先得。配置（客户区口径）：1核/512M/6GB盘带宽300M流量1TB/月到期2027-01-10，到期不续，要不要续自己判断网络：入站NAT共享IP（103.138.72.79段）出口HKT动态"
+    },
+    {
+      "id": "31495080e2cb",
+      "title": "ScrollShot Mac 版：30,000 像素滚动长截图、离线 OCR 翻译、自动打码与录屏剪辑的免费原生工具",
+      "url": "https://www.v2ex.com/t/1268541",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798535171,
+      "fetched_at": 1798536793,
+      "summary": "各位 V2EX 朋友，大家好。 macOS 自带的 `Cmd+Shift+4` 只能截当前可见区域，浏览器插件又只能管网页。平时要截微信聊天记录、飞书文档、预览里的长 PDF，或者 IDE 里的一段代码，往往得在截图、标注、翻译、打码几个工具之间来回切。做 ScrollShot",
+      "summary_zh": "各位 V2EX 朋友，大家好。 macOS 自带的 `Cmd+Shift+4` 只能截当前可见区域，浏览器插件又只能管网页。平时要截微信聊天记录、飞书文档、预览里的长 PDF，或者 IDE 里的一段代码，往往得在截图、标注、翻译、打码几个工具之间来回切。做 ScrollShot"
+    },
     {
       "id": "8b9a3fa2d822",
       "title": "中国电信羊毛，免费话费。2个0.66起",
@@ -469,19 +495,6 @@
       "title_zh": "7 个可以在笔记本电脑上私下运行的最佳免费本地人工智能工具"
     },
     {
-      "id": "fd44a44b0834",
-      "title": "100出0刀team临期号",
-      "url": "https://www.nodeseek.com/post-1163723-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798455340,
-      "fetched_at": 1798455430,
-      "summary": "30号中午到期，原母，没改过所有者。",
-      "summary_zh": "30号中午到期，原母，没改过所有者。"
-    },
-    {
       "id": "daa181664254",
       "title": "Humni AI 启动器，在任何应用划词、截图直接让 AI 给你预期的结果。",
       "url": "https://www.v2ex.com/t/1268269",
@@ -627,19 +640,6 @@
       "summary": "My news reader was costing server time on every page view. A few hundred visits a day, plus the feed and the story pages, and the free plan",
       "summary_zh": "我的新闻阅读器每次页面浏览都会消耗服务器时间。每天几百次访问，加上提要和故事页面以及免费计划",
       "title_zh": "一个免费提供服务的新闻网站：静态导出、3 小时刷新、每次访问无需服务器工作"
-    },
-    {
-      "id": "395401eb2fd6",
-      "title": "我的第一个插件终于上架啦！（送 50 码）",
-      "url": "https://www.v2ex.com/t/1268113",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798426683,
-      "fetched_at": 1798428143,
-      "summary": "大家好，我的第一个 Chrome 插件 **Infold** 上架了，送 50 个一个月会员码。 平时刷 X 收藏了一堆长推和文章，想找的时候根本翻不到，想发给朋友截屏又截不全，用手机刷更没法存，就自 己做了这个工具，电脑插件、网页、手机都能用。 **1. 一键存长推、专栏和书签",
-      "summary_zh": "大家好，我的第一个 Chrome 插件 **Infold** 上架了，送 50 个一个月会员码。 平时刷 X 收藏了一堆长推和文章，想找的时候根本翻不到，想发给朋友截屏又截不全，用手机刷更没法存，就自 己做了这个工具，电脑插件、网页、手机都能用。 **1. 一键存长推、专栏和书签"
     },
     {
       "id": "1b8809c77545",
