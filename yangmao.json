@@ -1,8 +1,48 @@
 {
-  "version": 482,
-  "updatedAt": "2026-12-29T14:14:29+08:00",
-  "fingerprint": "31c6d1be69bca1638d56192233ba48fc5b953be499b8f23f1728a2d9f654ff49",
+  "version": 483,
+  "updatedAt": "2026-12-29T15:42:22+08:00",
+  "fingerprint": "d36e1692c9d34cbfb33ecdf56c638cd347de26c5f43591c0b2a322829c434d73",
   "items": [
+    {
+      "id": "fc53a8d75560",
+      "title": "谷歌学生认证一年免费pro求助",
+      "url": "https://www.nodeseek.com/post-1165751-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798529896,
+      "fetched_at": 1798530079,
+      "summary": "还有接的嘛，大佬们",
+      "summary_zh": "还有接的嘛，大佬们"
+    },
+    {
+      "id": "fe7e19ee0616",
+      "title": "用 AI 翻译了 220 本美国公版书，做了个中英对照阅读站",
+      "url": "https://www.v2ex.com/t/1268500",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798527596,
+      "fetched_at": 1798530079,
+      "summary": "我做了个[双页书房](https://doubleleaf-trial.gejun123456.workers.dev/)，收了《傲慢与偏见》《白鲸》等 220 本书。读到长句，可以就地看中文，也能切回纯英文。 免登录，免费读。每个公网 IP 每天可下载 1 本双语 EPUB。",
+      "summary_zh": "我做了个[双页书房]( 220 本书。读到长句，可以就地看中文，也能切回纯英文。 免登录，免费读。每个公网 IP 每天可下载 1 本双语 EPUB。"
+    },
+    {
+      "id": "ca6a421cc1b2",
+      "title": "Hermes Agent Cost: What My Small AI Assistant Costs to Run",
+      "url": "https://dev.to/entinco/hermes-agent-cost-what-my-small-ai-assistant-costs-to-run-5101",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798525914,
+      "fetched_at": 1798530079,
+      "summary": "In short Running Hermes Agent costs the model tokens plus the server it runs on; the agent itself is free and open source. Every step of a t",
+      "summary_zh": "简而言之，运行 Hermes Agent 需要花费模型代币以及运行它的服务器；该代理本身是免费且开源的。 t的每一步",
+      "title_zh": "Hermes 代理成本：我的小型 AI 助手的运行成本是多少"
+    },
     {
       "id": "b14299af341e",
       "title": "尼区spotify免费三个月莫名掉了",
@@ -428,19 +468,6 @@
       "summary_zh": "Humni AI 启动器，在任何地方，让 AI 快速的给你结果。 [humni.xyz]( 欢迎免费试用 **作为感谢早期用户的支持，推出的早鸟价 20% 限时优惠。** ![Humni – AI launcher for Mac]("
     },
     {
-      "id": "b5aba0194aae",
-      "title": "[TQ] 速维云 白嫖一个月的美国精品100M",
-      "url": "https://www.nodeseek.com/post-1163603-1",
-      "source": "NodeSeek",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798451183,
-      "fetched_at": 1798452224,
-      "summary": "IPv4回程IPv4大包回程UDP回程教育网回程国际互联单线程测速报告链接：https://tcpquality.org/r/7b647da98dee1042be01e36e850867bf",
-      "summary_zh": "IPv4回程IPv4大包回程UDP回程教育网回程国际互联单线程测速报告链接："
-    },
-    {
       "id": "310970bb6cd0",
       "title": "做了个免费的 AI 订阅 163 国官方比价 + 浏览器纯本地 API 测速 / ChatGPT Session 解析工具（含免鉴权 MCP）",
       "url": "https://www.v2ex.com/t/1268264",
@@ -615,19 +642,6 @@
       "summary_zh": "有 30 关，每关都有小游戏打 boss，欢迎大家提出意见和建议。游戏有专属论坛，可以发论坛，也可以发在这边打回复里。 另外，这两天 ChatGPT 连续重置，我还刚好升级到了 200 刀的订阅，结果绞尽脑汁也没把额度用"
     },
     {
-      "id": "6d89c48d7f1a",
-      "title": "做了个实时更新的羊毛福利线报库，支持 agent 接入",
-      "url": "https://www.v2ex.com/t/1268043",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798420522,
-      "fetched_at": 1798421615,
-      "summary": "初衷是大多数羊毛线报分散在各种渠道里，找线报/识别线报的时间成本比薅到的羊毛还高。为了保护注意力，只关注自己需要的，就搓了这个出来。 我对多个源做了聚合/去重/打标/分类，按时间顺序展示。 目前有下面这些类型的线报： - AI 羊毛：免费会员、API 额度、Token 奖励、订阅",
-      "summary_zh": "初衷是大多数羊毛线报分散在各种渠道里，找线报/识别线报的时间成本比薅到的羊毛还高。为了保护注意力，只关注自己需要的，就搓了这个出来。 我对多个源做了聚合/去重/打标/分类，按时间顺序展示。 目前有下面这些类型的线报： - AI 羊毛：免费会员、API 额度、Token 奖励、订阅"
-    },
-    {
       "id": "89b0b9948d63",
       "title": "Golden VPN Max – Free Open-Source WireGuard & DNS Management for Small VPSs",
       "url": "https://lowendtalk.com/discussion/225629/golden-vpn-max-free-open-source-wireguard-dns-management-for-small-vpss",
@@ -766,18 +780,18 @@
       "title_zh": "谷歌反重力远程代理现在可以将实时应用程序部署到 Cloud Run：10 个免费应用程序，但文档仍然需要 AI Pro o"
     },
     {
-      "id": "12c3590d84a9",
-      "title": "12 Verified GEO Content Optimization & Citation-Gap Tools in 2026 (From $0)",
-      "url": "https://dev.to/aicitekit/12-verified-geo-content-optimization-citation-gap-tools-in-2026-from-0-nmc",
-      "source": "Dev.to",
+      "id": "e5b15ce9df6f",
+      "title": "xwdeshenghuo/verified-free-apis：Verified free-tier API resources: daily liveness checks, no-phone / no-card signup field",
+      "url": "https://github.com/xwdeshenghuo/verified-free-apis",
+      "source": "GitHub",
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
-      "ts": 1798389731,
-      "fetched_at": 1798390599,
-      "summary": "Most teams start their Generative Engine Optimization (GEO) stack with a visibility tracker—and quickly discover a frustrating gap: knowing",
-      "summary_zh": "大多数团队从可见性跟踪器开始他们的生成引擎优化 (GEO) 堆栈，并很快发现一个令人沮丧的差距：知道",
-      "title_zh": "2026 年 12 个经过验证的 GEO 内容优化和引文差距工具（0 美元起）"
+      "ts": 1798392678,
+      "fetched_at": 1798524813,
+      "summary": "Verified free-tier API resources: daily liveness checks, no-phone / no-card signup fields with evidence | 免费API核验库",
+      "title_zh": "xwdeshenghuo/verified-free-apis：经过验证的免费 API 资源：每日活跃度检查、带证据的无电话/无卡注册字段 | 免费API核验库",
+      "summary_zh": "经过验证的免费 API 资源：每日活跃度检查、带证据的无电话/无卡注册字段 | 免费API核验库"
     },
     {
       "id": "4e893a9ed345",
@@ -1180,19 +1194,5 @@
       "summary_zh": "如果您仍然有 CentOS 7 服务器在 Remi 的 PHP 7.4 上运行站点，您可能已经注意到 Remi 的 CentOS 7 存储库停止在 7.4 上"
     }
   ],
-  "held": [
-    {
-      "id": "e5b15ce9df6f",
-      "title": "xwdeshenghuo/verified-free-apis：Verified free-tier API resources: daily liveness checks, no-phone / no-card signup field",
-      "url": "https://github.com/xwdeshenghuo/verified-free-apis",
-      "source": "GitHub",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798392678,
-      "fetched_at": 1798524813,
-      "summary": "Verified free-tier API resources: daily liveness checks, no-phone / no-card signup fields with evidence | 免费API核验库",
-      "zh_fail_at": 1798524813
-    }
-  ]
+  "held": []
 }
