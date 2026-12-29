@@ -1,8 +1,33 @@
 {
-  "version": 489,
-  "updatedAt": "2026-12-29T22:04:23+08:00",
-  "fingerprint": "19e86529d26bcb9f740a0a03e20755d6d36679955b7554088307cfeac62a841f",
+  "version": 490,
+  "updatedAt": "2026-12-29T22:55:20+08:00",
+  "fingerprint": "931edb78afeb5ada44aa22a4eaf5ee7119984ef0aa3cd1de55076cc45004e9bf",
   "items": [
+    {
+      "id": "5963107abcb8",
+      "title": "【公益邮箱】四号信箱 · Mailbox No. 4 免费开放注册",
+      "url": "https://www.nodeseek.com/post-1166810-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798555578,
+      "fetched_at": 1798556074,
+      "summary": ""
+    },
+    {
+      "id": "334e962f6db9",
+      "title": "给小朋友做了个 3D 石膏娃娃 App，我和朋友先玩上头了（送 5 个终身码，需求多再加 10 个）",
+      "url": "https://www.v2ex.com/t/1268601",
+      "source": "V2EX",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798553157,
+      "fetched_at": 1798556074,
+      "summary": "ios 版入口：https://apps.apple.com/cn/app/id6843831021 本来是给家里小朋友买的石膏娃娃：每次涂都要腾桌子、铺报纸、摆颜料，画错一笔擦不掉，试两次就泄气。干脆做了个数字版放 iPad 上，结果我和朋友两个成年人先玩上头了 —— 一人挑一",
+      "summary_zh": "ios 版入口： 本来是给家里小朋友买的石膏娃娃：每次涂都要腾桌子、铺报纸、摆颜料，画错一笔擦不掉，试两次就泄气。干脆做了个数字版放 iPad 上，结果我和朋友两个成年人先玩上头了 —— 一人挑一"
+    },
     {
       "id": "e4cc740fd0c4",
       "title": "【白嫖】GPT Plus&Pro用户送10刀额度活动",
@@ -388,19 +413,6 @@
       "summary_zh": "最近做了一个面向音乐制作、扒谱和 AI 音乐二次编曲的在线工具 VinylMIDI。 免费浏览器端钢琴卷帘编辑器（免登录直接用）： 音频转多轨 MIDI 入口："
     },
     {
-      "id": "4e71fa487a6d",
-      "title": "曝光TG一个印尼骗子",
-      "url": "https://www.nodeseek.com/post-1164663-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798498412,
-      "fetched_at": 1798498813,
-      "summary": "TG名称@tann0ir可以找他白嫖infini，或者需要印尼的kyc，因为他找泰国人菲律宾人也不付钱，闹麻了，坑了我38u走的千万别先付他钱，印尼人还是太贪财了，他给当地人就1刀，真是闹麻了，而且人家做完他就拉黑，先让他做后款，正常买kyc也是先做确保号下来再款哈，所以直接白嫖",
-      "summary_zh": "TG名称@tann0ir可以找他白嫖infini，或者需要印尼的kyc，因为他找泰国人菲律宾人也不付钱，闹麻了，坑了我38u走的千万别先付他钱，印尼人还是太贪财了，他给当地人就1刀，真是闹麻了，而且人家做完他就拉黑，先让他做后款，正常买kyc也是先做确保号下来再款哈，所以直接白嫖"
-    },
-    {
       "id": "8d826407b9bb",
       "title": "VIBE Sentinel: moderation, tickets, leveling and giveaways in one free Discord bot",
       "url": "https://dev.to/vibesdcofficial/vibe-sentinel-moderation-tickets-leveling-and-giveaways-in-one-free-discord-bot-20mo",
@@ -440,6 +452,20 @@
       "summary": "Hello community! 👋 I am sharing the future roadmap for ShellHunt-Pro , my free and open-source defensive web shell scanner. The current rele",
       "summary_zh": "你好社区！ 👋 我正在分享 ShellHunt-Pro 的未来路线图，这是我的免费开源防御性 Web shell 扫描器。当前版本",
       "title_zh": "ShellHunt-Pro 未来路线图：v6 完整性监控、24/7 监控和多渠道警报"
+    },
+    {
+      "id": "de21fd79f74c",
+      "title": "cafinated/listen-brother：Stop reading. Start listening. A free, open source Mac app that reads or teaches you anything, ",
+      "url": "https://github.com/cafinated/listen-brother",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798477250,
+      "fetched_at": 1798556074,
+      "summary": "Stop reading. Start listening. A free, open source Mac app that reads or teaches you anything, with the AI and voice you choose, even local",
+      "title_zh": "cafinated/listen-brother：别再读书了。开始听。一款免费、开源的 Mac 应用程序，可以使用您选择的 AI 和语音来阅读或教您任何内容，甚至是本地的",
+      "summary_zh": "别再读书了。开始听。一款免费、开源的 Mac 应用程序，可以使用您选择的 AI 和语音来阅读或教您任何内容，甚至是本地的"
     },
     {
       "id": "a8aa5f77cf9e",
@@ -629,19 +655,6 @@
       "fetched_at": 1798448714,
       "summary": "## 痛点 作为一个代码小白 + 重度懒癌患者，每次要切换 Codex 用的接口，我都崩溃： > 打开终端 → 找教程 → `vim ~/.codex/config.toml` → 翻半天找到 `provider` / `base_url` 那几行 → 小心翼翼改地址和 Key",
       "summary_zh": "## 痛点 作为一个代码小白 + 重度懒癌患者，每次要切换 Codex 用的接口，我都崩溃： > 打开终端 → 找教程 → `vim ~/.codex/config.toml` → 翻半天找到 `provider` / `base_url` 那几行 → 小心翼翼改地址和 Key"
-    },
-    {
-      "id": "b0153b3938e9",
-      "title": "分享一个 API Key 圣诞免费加时活动",
-      "url": "https://www.v2ex.com/t/1268232",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798446174,
-      "fetched_at": 1798448714,
-      "summary": "最近看到 AllTick 有一个圣诞福利活动，奖励不是折扣券，而是直接延长 API Key 的使用时间。整理了一下规则，可能对正在做行情数据接入或量化项目的开发者有用。 **具体能获得什么？** | API Key 状态 | 活动奖励 | | ------------- | --",
-      "summary_zh": "最近看到 AllTick 有一个圣诞福利活动，奖励不是折扣券，而是直接延长 API Key 的使用时间。整理了一下规则，可能对正在做行情数据接入或量化项目的开发者有用。 **具体能获得什么？** | API Key 状态 | 活动奖励 | | ------------- | --"
     },
     {
       "id": "90dabc96cd05",
@@ -1085,20 +1098,6 @@
       "summary": "Hello LowEndTalk community, I'm looking for a hosting provider or community member willing to sponsor a free VPS for an independent open-sou",
       "title_zh": "为开源人工智能研究项目寻找免费 VPS 赞助（8GB RAM / 200GB SSD）",
       "summary_zh": "您好，LowEndTalk 社区，我正在寻找愿意为独立开源项目赞助免费 VPS 的托管提供商或社区成员"
-    },
-    {
-      "id": "ab1278da2145",
-      "title": "celticmatheus/claude-new-shorts-channels：Free Claude Code skill that finds new YouTube channels with viral Shorts. Publi",
-      "url": "https://github.com/celticmatheus/claude-new-shorts-channels",
-      "source": "GitHub",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798215470,
-      "fetched_at": 1798297203,
-      "summary": "Free Claude Code skill that finds new YouTube channels with viral Shorts. Public data from the official YouTube Data API, with your own free",
-      "title_zh": "celticmatheus/claude-new-shorts-channels：免费的 Claude Code 技能可通过病毒式 Shorts 找到新的 YouTube 频道。来自官方 YouTube 数据 API 的公共数据，以及您自己",
-      "summary_zh": "免费的 Claude Code 技能可通过病毒式 Shorts 找到新的 YouTube 频道。来自官方 YouTube 数据 API 的公共数据，以及您自己的免费数据"
     },
     {
       "id": "200fa2c412d9",
