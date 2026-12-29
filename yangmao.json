@@ -1,8 +1,61 @@
 {
-  "version": 488,
-  "updatedAt": "2026-12-29T21:07:44+08:00",
-  "fingerprint": "9bd4c4776c0acde2f12222a0411c0fe0ff68d392f708184a5c94d83bcb2cf82f",
+  "version": 489,
+  "updatedAt": "2026-12-29T22:04:23+08:00",
+  "fingerprint": "19e86529d26bcb9f740a0a03e20755d6d36679955b7554088307cfeac62a841f",
   "items": [
+    {
+      "id": "e4cc740fd0c4",
+      "title": "【白嫖】GPT Plus&Pro用户送10刀额度活动",
+      "url": "https://www.nodeseek.com/post-1166721-1",
+      "source": "NodeSeek",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798552955,
+      "fetched_at": 1798553012,
+      "summary": "隔壁看到的刚刚领完，Adobe插件的活动，（建议用US节点在电脑领取！）1️⃣打开链接安装插件并登录或注册Adobe账户https://chatgpt.com/plugins/plugin_asdk_app_69312da8e4dc81919370cb86fd172b6c2️⃣在",
+      "summary_zh": "隔壁看到的刚刚领完，Adobe插件的活动，（建议用US节点在电脑领取！）1️⃣打开链接安装插件并登录或注册Adobe账户"
+    },
+    {
+      "id": "977983f0667c",
+      "title": "[NQ+TQ]Devsky 免费 VPS 实测：4核8G 巴黎机",
+      "url": "https://www.nodeseek.com/post-1166716-1",
+      "source": "NodeSeek",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798552832,
+      "fetched_at": 1798553012,
+      "summary": "NodeQuality💻基本信息++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[1m硬件质量体检报告：[36m46.193.*.*[0m[4mhttps://gith",
+      "summary_zh": "NodeQuality💻基本信息++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[1m硬件质量体检报告：[36m46.193.*.*[0m[4m"
+    },
+    {
+      "id": "6fbf2d2c73cf",
+      "title": "Someone audited my security checker and found about 40 problems",
+      "url": "https://dev.to/krshs90/someone-audited-my-security-checker-and-found-about-40-problems-2094",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798552800,
+      "fetched_at": 1798553012,
+      "summary": "I make rattle-guard, a free checker for Rattle, Anthropic's language where code comes with a proof. A proof only shows that code meets its c",
+      "summary_zh": "我制作了 Rattle-guard，这是 Rattle 的免费检查器，Rattle 是 Anthropic 的语言，其中代码带有证明。证明仅表明代码满足其 c",
+      "title_zh": "有人审核了我的安全检查程序，发现了大约 40 个问题"
+    },
+    {
+      "id": "de657f6b59ed",
+      "title": "之前论坛上有人卖的200rmb的一个月免费chatgpt pro100兑换码哪儿些人上车了",
+      "url": "https://www.nodeseek.com/post-1166702-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798552451,
+      "fetched_at": 1798553012,
+      "summary": "应该不只我一个人上车之前卖的那个人全是真的并不是骗子",
+      "summary_zh": "应该不只我一个人上车之前卖的那个人全是真的并不是骗子"
+    },
     {
       "id": "e71977518bcb",
       "title": "9刀持续收Claude七天Pro免费链接",
@@ -348,19 +401,6 @@
       "summary_zh": "TG名称@tann0ir可以找他白嫖infini，或者需要印尼的kyc，因为他找泰国人菲律宾人也不付钱，闹麻了，坑了我38u走的千万别先付他钱，印尼人还是太贪财了，他给当地人就1刀，真是闹麻了，而且人家做完他就拉黑，先让他做后款，正常买kyc也是先做确保号下来再款哈，所以直接白嫖"
     },
     {
-      "id": "d3c5ab26bf39",
-      "title": "AMD的Token工厂，刚注册免费额度蛮多的",
-      "url": "https://www.nodeseek.com/post-1164661-1",
-      "source": "NodeSeek",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798498356,
-      "fetched_at": 1798498813,
-      "summary": "https://developer.amd.com.cn/radeon/tokenfactory注册简单，我现在用免费的DeepSeek-v4.1-flash感觉按照这种速度，自己应该用不完，每天5pts",
-      "summary_zh": "（图片内容，点原帖查看）"
-    },
-    {
       "id": "8d826407b9bb",
       "title": "VIBE Sentinel: moderation, tickets, leveling and giveaways in one free Discord bot",
       "url": "https://dev.to/vibesdcofficial/vibe-sentinel-moderation-tickets-leveling-and-giveaways-in-one-free-discord-bot-20mo",
@@ -400,31 +440,6 @@
       "summary": "Hello community! 👋 I am sharing the future roadmap for ShellHunt-Pro , my free and open-source defensive web shell scanner. The current rele",
       "summary_zh": "你好社区！ 👋 我正在分享 ShellHunt-Pro 的未来路线图，这是我的免费开源防御性 Web shell 扫描器。当前版本",
       "title_zh": "ShellHunt-Pro 未来路线图：v6 完整性监控、24/7 监控和多渠道警报"
-    },
-    {
-      "id": "662be8f83df6",
-      "title": "甲骨文开瑞士还是开德国",
-      "url": "https://www.nodeseek.com/post-1164621-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798489062,
-      "fetched_at": 1798491542,
-      "summary": "rt听说瑞士比较容易开出资源来但是好像免费账号都开不出来",
-      "summary_zh": "rt听说瑞士比较容易开出资源来但是好像免费账号都开不出来"
-    },
-    {
-      "id": "07279b7e25b9",
-      "title": "什么卡可以过grok的0刀试用？",
-      "url": "https://www.nodeseek.com/post-1164605-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798485989,
-      "fetched_at": 1798486401,
-      "summary": ""
     },
     {
       "id": "a8aa5f77cf9e",
@@ -682,20 +697,6 @@
       "summary": "To see how top B2B SaaS teams actually handle AI Search readiness (GEO/AEO) and email deliverability , we ran a live pure-HTTP + DNS + TLS a",
       "summary_zh": "为了了解顶级 B2B SaaS 团队如何实际处理 AI 搜索准备情况 (GEO/AEO) 和电子邮件送达率，我们运行了实时纯 HTTP + DNS + TLS",
       "title_zh": "AI 搜索准备情况 (GEO/AEO)：审核 25 个顶级 SaaS 网站的 llms.txt、GPTBot 规则和 DMARC 差距（免费数据集 +"
-    },
-    {
-      "id": "8163270f1c62",
-      "title": "A news site that costs nothing to serve: static export, a 3-hour refresh, and no server work per visit",
-      "url": "https://dev.to/rninej/a-news-site-that-costs-nothing-to-serve-static-export-a-3-hour-refresh-and-no-server-work-per-g4i",
-      "source": "Dev.to",
-      "category": "服务器与容器",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798435896,
-      "fetched_at": 1798436377,
-      "summary": "My news reader was costing server time on every page view. A few hundred visits a day, plus the feed and the story pages, and the free plan",
-      "summary_zh": "我的新闻阅读器每次页面浏览都会消耗服务器时间。每天几百次访问，加上提要和故事页面以及免费计划",
-      "title_zh": "一个免费提供服务的新闻网站：静态导出、3 小时刷新、每次访问无需服务器工作"
     },
     {
       "id": "1b8809c77545",
