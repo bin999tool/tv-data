@@ -1,8 +1,34 @@
 {
-  "version": 486,
-  "updatedAt": "2026-12-29T18:29:17+08:00",
-  "fingerprint": "766f83dceb4e3c0b4a5e1196a78a1f310e5a3f87d1d510dedcea2e15cef9ba41",
+  "version": 487,
+  "updatedAt": "2026-12-29T19:22:32+08:00",
+  "fingerprint": "a855ebe29f9b2c8a105abaacd69c31479b23621aebf1c4804d259cefe9645944",
   "items": [
+    {
+      "id": "c2d8e6775339",
+      "title": "gpt活动免费送的business，还有一个席位 12.25 开通",
+      "url": "https://www.nodeseek.com/post-1166310-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798542945,
+      "fetched_at": 1798543313,
+      "summary": "65r帮朋友挂的",
+      "summary_zh": "65r帮朋友挂的"
+    },
+    {
+      "id": "73e918683e97",
+      "title": "怕突然失联家里人找不到冷钱包和券商账户，写了个 iOS 小工具「密语」（送 5 个一年免费码）",
+      "url": "https://www.v2ex.com/t/1268576",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798540489,
+      "fetched_at": 1798543313,
+      "summary": "年底整理冷钱包、港美股和几台服务器，想到一个挺现实的事：万一哪天突发意外联系不上自己，家里人完全不懂技术，这些东西怎么安全交给他们？ 直接把助记词或主密码给家人不现实，平时专门坐下来聊这个也很别扭；全写纸上放家里，又怕人好好的先被别人翻到。 所以写了个 iPhone 小工具「密语",
+      "summary_zh": "年底整理冷钱包、港美股和几台服务器，想到一个挺现实的事：万一哪天突发意外联系不上自己，家里人完全不懂技术，这些东西怎么安全交给他们？ 直接把助记词或主密码给家人不现实，平时专门坐下来聊这个也很别扭；全写纸上放家里，又怕人好好的先被别人翻到。 所以写了个 iPhone 小工具「密语"
+    },
     {
       "id": "7466280c2dde",
       "title": "Building a price alert for SMM services with a free JSON API",
@@ -496,19 +522,6 @@
       "summary_zh": "您好，我将此作为我的 2d 工作流程的一部分，它可能对其他 2d/像素艺术开发人员有用。免费版本支持 PixiJS、Phaser、Go"
     },
     {
-      "id": "4c43de61a040",
-      "title": "被 AI 订阅搞乱了消费观",
-      "url": "https://www.nodeseek.com/post-1163909-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798460845,
-      "fetched_at": 1798461198,
-      "summary": "古法编程+tab太早就不提了。。。从AI真的能干活，刚开始还折腾各种2api搞白嫖，干活就用中转站的cc/gpt。后来试着订阅opencode、commandcode搭配中转站的cc/gpt，当时还挺克制，硬是把月度预算压在¥200块左右。再后来上车了48team，当时还以为自己",
-      "summary_zh": "古法编程+tab太早就不提了。。。从AI真的能干活，刚开始还折腾各种2api搞白嫖，干活就用中转站的cc/gpt。后来试着订阅opencode、commandcode搭配中转站的cc/gpt，当时还挺克制，硬是把月度预算压在¥200块左右。再后来上车了48team，当时还以为自己"
-    },
-    {
       "id": "ee1398ce7be8",
       "title": "mohammedkmo/simrelay：Send SMS from your own systems through your own Android phone and SIM. Self-hosted, free and open s",
       "url": "https://github.com/mohammedkmo/simrelay",
@@ -641,19 +654,6 @@
       "summary": "ConsoleShift is a small, free Mac app that shows your PS5 in a window and sends your controller, keyboard and mouse back to it. No capture c",
       "summary_zh": "ConsoleShift 是一款小型免费 Mac 应用程序，它在窗口中显示您的 PS5，并将您的控制器、键盘和鼠标发送回它。无捕获c",
       "title_zh": "ConsoleShift：使用本机开源应用程序在家或在线在 Mac 上玩 PS5"
-    },
-    {
-      "id": "026c39a432f2",
-      "title": "上次发帖被 V 友实测后连肝了 10 天：居住布局诊断工具升级成 2.5D 像素微缩屋，再送 20 个兑换码求拍砖",
-      "url": "https://www.v2ex.com/t/1268202",
-      "source": "V2EX",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798441678,
-      "fetched_at": 1798445092,
-      "summary": "十天前在分享创造发过一帖，聊我买了 140 平二手房踩坑后，自己用确定性几何引擎 + 25 部传统居住典籍撸了个居住布局诊断工具「栖格小屋」（原贴： https://www.v2ex.com/t/1265706 ）。 发完之后本来挺忐忑的，结果看后台数据，有 250 多位朋友点进",
-      "summary_zh": "十天前在分享创造发过一帖，聊我买了 140 平二手房踩坑后，自己用确定性几何引擎 + 25 部传统居住典籍撸了个居住布局诊断工具「栖格小屋」（原贴： ）。 发完之后本来挺忐忑的，结果看后台数据，有 250 多位朋友点进"
     },
     {
       "id": "e35a89928672",
