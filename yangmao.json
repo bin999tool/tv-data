@@ -1,8 +1,22 @@
 {
-  "version": 491,
-  "updatedAt": "2026-12-29T23:42:27+08:00",
-  "fingerprint": "0a8c02af772cc04e61d44ef773aa29d3f6dd0e186fd07da7c26e8dc762fab9a0",
+  "version": 492,
+  "updatedAt": "2026-12-30T00:33:37+08:00",
+  "fingerprint": "2abb009a3779fa111a8d327e15c57f9c8f9f8d9c091d71714673c344f5742d1e",
   "items": [
+    {
+      "id": "b2210234033e",
+      "title": "My AI made 0 mistakes in 50 tests. Then I read its answers.",
+      "url": "https://dev.to/diya730/my-ai-made-0-mistakes-in-50-tests-then-i-read-its-answers-ha1",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798560610,
+      "fetched_at": 1798561959,
+      "summary": "I'm building Butterfly, an assistant that turns a customer's message into a skirt sewing pattern. A free local model (Qwen3.5 9B in Ollama)",
+      "summary_zh": "我正在构建 Butterfly，这是一个助手，可以将客户的信息转化为裙子缝纫图案。免费的本地模型（Ollama 的 Qwen3.5 9B）",
+      "title_zh": "我的 AI 在 50 次测试中犯了 0 个错误。然后我读了它的答案。"
+    },
     {
       "id": "6aeb8ef26b0f",
       "title": "CrestMechanic/free-fire-diamond-generator：Free Fire Diamond Generator — Generate valid Free Fire diamond tokens and veri",
@@ -146,20 +160,6 @@
       "fetched_at": 1798549622,
       "summary": "那个佬又消息",
       "summary_zh": "那个佬又消息"
-    },
-    {
-      "id": "2494f1f82e54",
-      "title": "Free LLM API update Dec 29, 2026: Qiniu 100M tokens/day and Tencent TokenHub 1M per model end Dec 31, Dots API still fre",
-      "url": "https://dev.to/xdguo19/free-llm-api-update-dec-29-2026-qiniu-100m-tokensday-and-tencent-tokenhub-1m-per-model-end-dec-3b2m",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "2026-12-29",
-      "ts": 1798546988,
-      "fetched_at": 1798549622,
-      "summary": "Verified against official pages on 2026-12-29. I maintain freellm.top, a free-model directory; this is a short changelog, not an ad for a pa",
-      "summary_zh": "已于 2026 年 12 月 29 日根据官方页面进行验证。我维护 freellm.top，一个自由模型目录；这是一个简短的变更日志，不是 pa 的广告",
-      "title_zh": "免费LLM API更新于2026年12月29日：七牛1亿个代币/天，腾讯TokenHub每个模型100万个，截至12月31日，Dots API仍然免费"
     },
     {
       "id": "78fb90d1be32",
