@@ -1,8 +1,60 @@
 {
-  "version": 480,
-  "updatedAt": "2026-12-29T10:40:57+08:00",
-  "fingerprint": "08ed5f32b1594aff20457fd00c4af4c4f89a50b9c5f801d36bd582360ca3e3a7",
+  "version": 481,
+  "updatedAt": "2026-12-29T12:50:58+08:00",
+  "fingerprint": "2a1737c7f2059cdd11229c3615950959b576d772041c0b8167bd1c50c09e9af2",
   "items": [
+    {
+      "id": "021f8142c5df",
+      "title": "[自荐] 做了个轻量云运维平台「青桔气球」：SSL 自动续签部署 + 多云 DNS + 开放 API",
+      "url": "https://www.nodeseek.com/post-1165338-1",
+      "source": "NodeSeek",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798519452,
+      "fetched_at": 1798519804,
+      "summary": "告别手工续签SSL与多云后台来回切：轻量云运维与开放API平台「青桔气球」独立开发者和中小团队日常维护线上服务，最容易消耗精力的往往不是业务代码，而是这些琐碎又不能出错的基建活：免费SSL证书90天一过期，忘了续签或忘了更新CDN，半夜站点直接报红；域名分散在阿里云、腾讯云、Cl",
+      "summary_zh": "告别手工续签SSL与多云后台来回切：轻量云运维与开放API平台「青桔气球」独立开发者和中小团队日常维护线上服务，最容易消耗精力的往往不是业务代码，而是这些琐碎又不能出错的基建活：免费SSL证书90天一过期，忘了续签或忘了更新CDN，半夜站点直接报红；域名分散在阿里云、腾讯云、Cl"
+    },
+    {
+      "id": "e2b88170bd1b",
+      "title": "家人们，现在还有哪些可以免费用API的大模型啊？",
+      "url": "https://www.nodeseek.com/post-1165336-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798519419,
+      "fetched_at": 1798519804,
+      "summary": "RT，GLM,Groq,gemini的API都薅了，还有哪些呢？",
+      "summary_zh": "RT，GLM,Groq,gemini的API都薅了，还有哪些呢？"
+    },
+    {
+      "id": "db2be20c3a8e",
+      "title": "花了半年做了个浏览器本地编辑 PDF 的工具，送 20 个终身 License",
+      "url": "https://www.v2ex.com/t/1268435",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798515926,
+      "fetched_at": 1798519804,
+      "summary": "之前试过市面上很多在线编辑 PDF 的工具，除了付费的比如 iLovePDF 体验好一点，其它免费的开源的各种我都试过不下十个，共同问题就是用起来更像 Demo 而不是正式产品，动不动就排版错乱、字体变形，导出的和修改后的不一样等等。 所以我花了半年时间自己打磨了 LumosPD",
+      "summary_zh": "之前试过市面上很多在线编辑 PDF 的工具，除了付费的比如 iLovePDF 体验好一点，其它免费的开源的各种我都试过不下十个，共同问题就是用起来更像 Demo 而不是正式产品，动不动就排版错乱、字体变形，导出的和修改后的不一样等等。 所以我花了半年时间自己打磨了 LumosPD"
+    },
+    {
+      "id": "a25d612cd9a6",
+      "title": "[多人在线对战] Vibe 了一个拼手速+网速的游戏，一起来玩",
+      "url": "https://www.v2ex.com/t/1268419",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798514239,
+      "fetched_at": 1798519804,
+      "summary": "用免费的 cloudflare 额度部署了一个多人在线的对战游戏，规则就是传统的按到指定时间的游戏，但是由于计算是在服务器上的，所以还要预判你网络的延迟。 还有一个 PvE 和 可以梭哈积分的大运模式，一起来玩！~ (昨天玩的人太多，白嫖额度用完了，今天又开了个二服) **游戏地",
+      "summary_zh": "用免费的 cloudflare 额度部署了一个多人在线的对战游戏，规则就是传统的按到指定时间的游戏，但是由于计算是在服务器上的，所以还要预判你网络的延迟。 还有一个 PvE 和 可以梭哈积分的大运模式，一起来玩！~ (昨天玩的人太多，白嫖额度用完了，今天又开了个二服) **游戏地"
+    },
     {
       "id": "80a7d631e9de",
       "title": "老忘取消免费试用被反薅，搓了个「续费管家」小工具（网页直开）",
@@ -415,19 +467,6 @@
       "summary_zh": "注册成功了不会用，各位老哥可以免费创建多少核心多少G的机器？"
     },
     {
-      "id": "1649985c161a",
-      "title": "甲骨文免费机有人领到吗？注册直接被拒了",
-      "url": "https://www.nodeseek.com/post-1163488-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798448542,
-      "fetched_at": 1798448714,
-      "summary": "看大家都在领免费小鸡，想领甲骨文AlwaysFree的2核12G。用的Gmail+美国信用卡，账单地址填的卡上真实地址，主区域选的SanJose，提交后直接报错“抱歉，创建您的账户时出错”，就是截图这个页面。想问问最近领到的朋友：你们用的什么卡？国内卡还是海外卡？注册时网络怎么处",
-      "summary_zh": "看大家都在领免费小鸡，想领甲骨文AlwaysFree的2核12G。用的Gmail+美国信用卡，账单地址填的卡上真实地址，主区域选的SanJose，提交后直接报错“抱歉，创建您的账户时出错”，就是截图这个页面。想问问最近领到的朋友：你们用的什么卡？国内卡还是海外卡？注册时网络怎么处"
-    },
-    {
       "id": "b0153b3938e9",
       "title": "分享一个 API Key 圣诞免费加时活动",
       "url": "https://www.v2ex.com/t/1268232",
@@ -466,19 +505,6 @@
       "fetched_at": 1798448714,
       "summary": "V 站有多少潮汕胶己人？ 最近做了个小玩具「一问一掷」，把潮汕传统的掷胜杯搬到了手机上。 问安、绕香、默念、掷杯，该有的仪式感都有。小事一掷，大事三掷，还能生成古风杯语卡片。 https://zhishengbei.com 免费，无需注册，纯属娱乐。 下次周五要不要发版，可以先问",
       "summary_zh": "V 站有多少潮汕胶己人？ 最近做了个小玩具「一问一掷」，把潮汕传统的掷胜杯搬到了手机上。 问安、绕香、默念、掷杯，该有的仪式感都有。小事一掷，大事三掷，还能生成古风杯语卡片。 免费，无需注册，纯属娱乐。 下次周五要不要发版，可以先问"
-    },
-    {
-      "id": "8733096351c1",
-      "title": "有哪些涩涩emby求推荐",
-      "url": "https://www.nodeseek.com/post-1163303-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798444961,
-      "fetched_at": 1798445092,
-      "summary": "rt最好是免费的公益服或者收费低的",
-      "summary_zh": "rt最好是免费的公益服或者收费低的"
     },
     {
       "id": "6f14f2d21849",
@@ -600,19 +626,6 @@
       "fetched_at": 1798421615,
       "summary": "初衷是大多数羊毛线报分散在各种渠道里，找线报/识别线报的时间成本比薅到的羊毛还高。为了保护注意力，只关注自己需要的，就搓了这个出来。 我对多个源做了聚合/去重/打标/分类，按时间顺序展示。 目前有下面这些类型的线报： - AI 羊毛：免费会员、API 额度、Token 奖励、订阅",
       "summary_zh": "初衷是大多数羊毛线报分散在各种渠道里，找线报/识别线报的时间成本比薅到的羊毛还高。为了保护注意力，只关注自己需要的，就搓了这个出来。 我对多个源做了聚合/去重/打标/分类，按时间顺序展示。 目前有下面这些类型的线报： - AI 羊毛：免费会员、API 额度、Token 奖励、订阅"
-    },
-    {
-      "id": "7cc22643df67",
-      "title": "企鹅截图，一个支持自定义分辨率和倍数的免费网页截图工具",
-      "url": "https://www.v2ex.com/t/1268032",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798417385,
-      "fetched_at": 1798421615,
-      "summary": "大家好，最近写了一个 Chrome 浏览器扩展，叫做企鹅截图（PenguinShot）。 由于平时经常需要截取一些网页素材。市面上的一些插件很多都要收费，而且不美观，操作不直观不便捷。于是干脆自己写了一个。 目前实现了以下功能： - 高清截图，支持自定义视口尺寸和渲染倍率。 -",
-      "summary_zh": "大家好，最近写了一个 Chrome 浏览器扩展，叫做企鹅截图（PenguinShot）。 由于平时经常需要截取一些网页素材。市面上的一些插件很多都要收费，而且不美观，操作不直观不便捷。于是干脆自己写了一个。 目前实现了以下功能： - 高清截图，支持自定义视口尺寸和渲染倍率。 -"
     },
     {
       "id": "89b0b9948d63",
@@ -779,19 +792,6 @@
       "summary": "Qoder CN API Proxy Free is a local, open-source proxy wrapper that exposes Qoder CN CLI endpoints through an OpenAI-compatible API interface",
       "title_zh": "ShogunCenter/qoder-cn-api-proxy-free：Qoder CN API Proxy Free 是一个本地开源代理包装器，可通过 OpenAI 兼容的 API 接口公开 Qoder CN CLI 端点",
       "summary_zh": "Qoder CN API Proxy Free 是一个本地开源代理包装器，可通过 OpenAI 兼容的 API 接口公开 Qoder CN CLI 端点"
-    },
-    {
-      "id": "7e0d613e47c0",
-      "title": "甲骨文免费额度两个口径对不上，我干脆做了个计算器",
-      "url": "https://www.v2ex.com/t/1268007",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798381659,
-      "fetched_at": 1798381941,
-      "summary": "我那台甲骨文是 4 核 24G，PAYG 账号，常开。上个月账单出来，计算费一分没扣，只扣了对象存储两分钱新币。 前阵子查超额单价，翻到 Always Free 说明页，上面写的免费额度是每月 1500 OCPU 小时、9000 GB 小时。按这个口径算，我这台 4 核 24G",
-      "summary_zh": "我那台甲骨文是 4 核 24G，PAYG 账号，常开。上个月账单出来，计算费一分没扣，只扣了对象存储两分钱新币。 前阵子查超额单价，翻到 Always Free 说明页，上面写的免费额度是每月 1500 OCPU 小时、9000 GB 小时。按这个口径算，我这台 4 核 24G"
     },
     {
       "id": "01d4a06e747c",
@@ -1099,6 +1099,20 @@
       "title_zh": "Show HN：用于加密货币交易所上架和下架的免费 API 和 MCP 服务器"
     },
     {
+      "id": "02510d451b3a",
+      "title": "jsbang01357/threads-10k：Self-hosted Threads MCP server & growth analytics on Cloudflare Workers Free Tier ($0/mo). Works",
+      "url": "https://github.com/jsbang01357/threads-10k",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798148557,
+      "fetched_at": 1798519804,
+      "summary": "Self-hosted Threads MCP server & growth analytics on Cloudflare Workers Free Tier ($0/mo). Works with Claude, ChatGPT, Codex & Gemini.",
+      "title_zh": "jsbang01357/threads-10k：Cloudflare Workers 免费套餐（0 美元/月）上的自托管 Threads MCP 服务器和增长分析。与 Claude、ChatGPT、Codex 和 Gemini 一起使用。",
+      "summary_zh": "Cloudflare Workers 免费套餐（0 美元/月）上的自托管 Threads MCP 服务器和增长分析。与 Claude、ChatGPT、Codex 和 Gemini 一起使用。"
+    },
+    {
       "id": "736b69d785cc",
       "title": "Show HN: A game where Santa punches elves and reindeer using Blood language",
       "url": "https://santa-vs-everybody.vercel.app/",
@@ -1178,20 +1192,6 @@
       "summary": "If you still have CentOS 7 servers running sites on Remi's PHP 7.4, you have probably noticed that Remi's CentOS 7 repository stopped at 7.4",
       "title_zh": "适用于 CentOS 7 的免费签名 PHP 7.4 安全更新（Remi 最新 PHP 7.4 的重建）",
       "summary_zh": "如果您仍然有 CentOS 7 服务器在 Remi 的 PHP 7.4 上运行站点，您可能已经注意到 Remi 的 CentOS 7 存储库停止在 7.4 上"
-    },
-    {
-      "id": "da7c936a3840",
-      "title": "inclusionAI/Uni-merge：Uni-merge: Open-source training-free model merging toolkit for LLMs & MLLMs, combining mainstream ",
-      "url": "https://github.com/inclusionAI/Uni-merge",
-      "source": "GitHub",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1797909694,
-      "fetched_at": 1798184623,
-      "summary": "Uni-merge: Open-source training-free model merging toolkit for LLMs & MLLMs, combining mainstream baselines with our continuously updated in",
-      "title_zh": "inclusionAI/Uni-merge：Uni-merge：适用于 LLM 和 MLLM 的开源免训练模型合并工具包，将主流基线与我们不断更新的",
-      "summary_zh": "Uni-merge：适用于 LLM 和 MLLM 的开源免训练模型合并工具包，将主流基线与我们不断更新的"
     }
   ],
   "held": []
