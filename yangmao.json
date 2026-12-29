@@ -1,8 +1,48 @@
 {
-  "version": 483,
-  "updatedAt": "2026-12-29T15:42:22+08:00",
-  "fingerprint": "d36e1692c9d34cbfb33ecdf56c638cd347de26c5f43591c0b2a322829c434d73",
+  "version": 484,
+  "updatedAt": "2026-12-29T16:40:02+08:00",
+  "fingerprint": "48f06e3cab17a93d4db467720779dbbd9fa972e5d9584f33a2fbabedce3d1769",
   "items": [
+    {
+      "id": "8b9a3fa2d822",
+      "title": "中国电信羊毛，免费话费。2个0.66起",
+      "url": "https://www.nodeseek.com/post-1165906-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798533421,
+      "fetched_at": 1798533557,
+      "summary": "电信app搜索口令兑换已经到账",
+      "summary_zh": "电信app搜索口令兑换已经到账"
+    },
+    {
+      "id": "97fdd3188024",
+      "title": "Free school fee receipt software in PHP + MySQL",
+      "url": "https://dev.to/noor_infortech/free-school-fee-receipt-software-in-php-mysql-1h1e",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798533198,
+      "fetched_at": 1798533557,
+      "summary": "Plenty of small schools and coaching classes in India still run fees from a paper receipt book and a notebook. The receipt gets written, the",
+      "summary_zh": "印度的许多小型学校和辅导班仍然通过纸质收据簿和笔记本收取费用。收据写好了，",
+      "title_zh": "PHP + MySQL 的免费学费收据软件"
+    },
+    {
+      "id": "8a380b8ad3fe",
+      "title": "做了个实时换脸工具出海，刚上线就看到同行 6 万用户被停了卡支付…",
+      "url": "https://www.v2ex.com/t/1268519",
+      "source": "V2EX",
+      "category": "GPU算力",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798531171,
+      "fetched_at": 1798533557,
+      "summary": "前阵子看某音上数字人直播挺火，搜了一圈发现海外已经有一堆做云端实时换脸的网站，我就参考着也做了一个免显卡的版本 LiveSwapAI ： https://liveswapai.com （目前还是英文，浏览器打开就能试，Win11 支持虚拟摄像头，送 60 秒免绑卡）。 结果刚上线",
+      "summary_zh": "前阵子看某音上数字人直播挺火，搜了一圈发现海外已经有一堆做云端实时换脸的网站，我就参考着也做了一个免显卡的版本 LiveSwapAI ： （目前还是英文，浏览器打开就能试，Win11 支持虚拟摄像头，送 60 秒免绑卡）。 结果刚上线"
+    },
     {
       "id": "fc53a8d75560",
       "title": "谷歌学生认证一年免费pro求助",
@@ -40,8 +80,8 @@
       "ts": 1798525914,
       "fetched_at": 1798530079,
       "summary": "In short Running Hermes Agent costs the model tokens plus the server it runs on; the agent itself is free and open source. Every step of a t",
-      "summary_zh": "简而言之，运行 Hermes Agent 需要花费模型代币以及运行它的服务器；该代理本身是免费且开源的。 t的每一步",
-      "title_zh": "Hermes 代理成本：我的小型 AI 助手的运行成本是多少"
+      "title_zh": "Hermes 代理成本：我的小型 AI 助手的运行成本是多少",
+      "summary_zh": "简而言之，运行 Hermes Agent 需要花费模型代币以及运行它的服务器；该代理本身是免费且开源的。 t的每一步"
     },
     {
       "id": "b14299af341e",
@@ -442,19 +482,6 @@
       "summary_zh": "30号中午到期，原母，没改过所有者。"
     },
     {
-      "id": "119b6619ff91",
-      "title": "E5过期了，如何导出所有用户的邮件？",
-      "url": "https://www.nodeseek.com/post-1163613-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798451530,
-      "fetched_at": 1798452224,
-      "summary": "RT，白嫖了好多年的E5，终于过期了，要如何导出邮件呀？求指点",
-      "summary_zh": "RT，白嫖了好多年的E5，终于过期了，要如何导出邮件呀？求指点"
-    },
-    {
       "id": "daa181664254",
       "title": "Humni AI 启动器，在任何应用划词、截图直接让 AI 给你预期的结果。",
       "url": "https://www.v2ex.com/t/1268269",
@@ -629,19 +656,6 @@
       "summary_zh": "Paramount+ Premium 是派拉蒙的顶级订阅计划，可提供高达 4K 超高清、HDR10、Dolb 的无广告点播流媒体服务"
     },
     {
-      "id": "5bda4c969788",
-      "title": "我做了个 game sdk，支持视觉小说，生成了一个诡秘之主的游戏，完全免费，不用登录",
-      "url": "https://www.v2ex.com/t/1268053",
-      "source": "V2EX",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798421051,
-      "fetched_at": 1798421615,
-      "summary": "https://gmzz.broyustudio.com/ 有 30 关，每关都有小游戏打 boss，欢迎大家提出意见和建议。游戏有专属论坛，可以发论坛，也可以发在这边打回复里。 另外，这两天 ChatGPT 连续重置，我还刚好升级到了 200 刀的订阅，结果绞尽脑汁也没把额度用",
-      "summary_zh": "有 30 关，每关都有小游戏打 boss，欢迎大家提出意见和建议。游戏有专属论坛，可以发论坛，也可以发在这边打回复里。 另外，这两天 ChatGPT 连续重置，我还刚好升级到了 200 刀的订阅，结果绞尽脑汁也没把额度用"
-    },
-    {
       "id": "89b0b9948d63",
       "title": "Golden VPN Max – Free Open-Source WireGuard & DNS Management for Small VPSs",
       "url": "https://lowendtalk.com/discussion/225629/golden-vpn-max-free-open-source-wireguard-dns-management-for-small-vpss",
@@ -764,20 +778,6 @@
       "fetched_at": 1798401549,
       "summary": "",
       "title_zh": "Show HN：Ledge：适用于 MacBook 的免费刘海应用程序（音乐、文件架、控件）"
-    },
-    {
-      "id": "50823f90a92d",
-      "title": "Google Antigravity Remote Agents Can Now Deploy Live Apps to Cloud Run: 10 No Cost Apps, but Docs Still Require AI Pro o",
-      "url": "https://dev.to/paullovelace/google-antigravity-remote-agents-can-now-deploy-live-apps-to-cloud-run-10-no-cost-apps-but-docs-3e64",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798396681,
-      "fetched_at": 1798396824,
-      "summary": "Google has closed the last manual step in agent-built software, at least on paper. Varun Mohan, who leads Antigravity at Google DeepMind, po",
-      "summary_zh": "谷歌已经关闭了代理构建软件的最后一个手动步骤，至少在纸面上是这样。 Varun Mohan，谷歌 DeepMind 反重力项目负责人",
-      "title_zh": "谷歌反重力远程代理现在可以将实时应用程序部署到 Cloud Run：10 个免费应用程序，但文档仍然需要 AI Pro o"
     },
     {
       "id": "e5b15ce9df6f",
