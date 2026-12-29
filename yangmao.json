@@ -1,8 +1,35 @@
 {
-  "version": 490,
-  "updatedAt": "2026-12-29T22:55:20+08:00",
-  "fingerprint": "931edb78afeb5ada44aa22a4eaf5ee7119984ef0aa3cd1de55076cc45004e9bf",
+  "version": 491,
+  "updatedAt": "2026-12-29T23:42:27+08:00",
+  "fingerprint": "0a8c02af772cc04e61d44ef773aa29d3f6dd0e186fd07da7c26e8dc762fab9a0",
   "items": [
+    {
+      "id": "6aeb8ef26b0f",
+      "title": "CrestMechanic/free-fire-diamond-generator：Free Fire Diamond Generator — Generate valid Free Fire diamond tokens and veri",
+      "url": "https://github.com/CrestMechanic/free-fire-diamond-generator",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798556403,
+      "fetched_at": 1798558903,
+      "summary": "Free Fire Diamond Generator — Generate valid Free Fire diamond tokens and verify accounts with a simple toolkit built on JWT and API checks.",
+      "title_zh": "CrestMechanic/free-fire-diamond-generator：Free Fire 钻石生成器 — 生成有效的 Free Fire 钻石代币，并使用基于 JWT 和 API 检查构建的简单工具包验证帐户。",
+      "summary_zh": "Free Fire 钻石生成器 — 生成有效的 Free Fire 钻石代币，并使用基于 JWT 和 API 检查构建的简单工具包验证帐户。"
+    },
+    {
+      "id": "98bb161d892b",
+      "title": "Seatingchartly：免费在线座位表，婚礼桌位和教室座位都能排",
+      "url": "https://www.v2ex.com/t/1268615",
+      "source": "V2EX",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798556197,
+      "fetched_at": 1798558903,
+      "summary": "我做了一个免费的在线座位表工具 Seatingchartly（[seatingchartly.com](https://seatingchartly.com/)），用来排婚礼、宴会、教室和公司活动的座位。不用注册，没有人数或桌数上限，导出也不加水印。 可以做的事： - 从 Exc",
+      "summary_zh": "我做了一个免费的在线座位表工具 Seatingchartly（[seatingchartly.com]( 可以做的事： - 从 Exc"
+    },
     {
       "id": "5963107abcb8",
       "title": "【公益邮箱】四号信箱 · Mailbox No. 4 免费开放注册",
@@ -644,19 +671,6 @@
       "summary_zh": "平时自己和朋友同时用 ChatGPT Plus、Claude Code、Cursor 和各家模型 API，每次续费或者换模型的时候都很头疼： 1. 不同国家 Apple App Store 官方定价差 10%–25%，每次都要现查汇率和含税口径； 2. 到底买 $20/月 套餐还"
     },
     {
-      "id": "002d1e4d72d9",
-      "title": "[分享] 懒人福音：免费一键切换 ChatGPT 订阅 / Codex 中转，会话语境还不丢",
-      "url": "https://www.v2ex.com/t/1268250",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798448595,
-      "fetched_at": 1798448714,
-      "summary": "## 痛点 作为一个代码小白 + 重度懒癌患者，每次要切换 Codex 用的接口，我都崩溃： > 打开终端 → 找教程 → `vim ~/.codex/config.toml` → 翻半天找到 `provider` / `base_url` 那几行 → 小心翼翼改地址和 Key",
-      "summary_zh": "## 痛点 作为一个代码小白 + 重度懒癌患者，每次要切换 Codex 用的接口，我都崩溃： > 打开终端 → 找教程 → `vim ~/.codex/config.toml` → 翻半天找到 `provider` / `base_url` 那几行 → 小心翼翼改地址和 Key"
-    },
-    {
       "id": "90dabc96cd05",
       "title": "免费服务清单更新：Clarify Amonit Free plan limits",
       "url": "https://github.com/ripienaar/free-for-dev/commit/588cc7f88022aec1ea003321967b0892e36f8892",
@@ -1070,20 +1084,6 @@
       "summary": "Cross-platform multi-account Kaggle 2xT4 + Colab Free T4 + OpenRouter router for OpenCode (up to 81 tok/s free)",
       "title_zh": "roman10899/gpu-router：跨平台多帐户 Kaggle 2xT4 + Colab 免费 T4 + OpenCode 的 OpenRouter 路由器（高达 81 tok/s 免费）",
       "summary_zh": "跨平台多帐户 Kaggle 2xT4 + Colab 免费 T4 + OpenCode 的 OpenRouter 路由器（高达 81 tok/s 免费）"
-    },
-    {
-      "id": "abe336f79236",
-      "title": "aniflax/Instance-Sniper：Serverless capacity sniper for Oracle Cloud (OCI) Always Free ARM: cron-driven GitHub Actions + ",
-      "url": "https://github.com/aniflax/Instance-Sniper",
-      "source": "GitHub",
-      "category": "服务器与容器",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798223253,
-      "fetched_at": 1798226119,
-      "summary": "Serverless capacity sniper for Oracle Cloud (OCI) Always Free ARM: cron-driven GitHub Actions + Python SDK poll the Compute API for VM.Stand",
-      "title_zh": "aniflax/Instance-Sniper：适用于Oracle Cloud (OCI) Always Free ARM的无服务器容量狙击手：由cron驱动的GitHub Actions + Python SDK轮询Compute API",
-      "summary_zh": "适用于Oracle Cloud (OCI) Always Free ARM的无服务器容量狙击手：由cron驱动的GitHub Actions + Python SDK轮询Compute API以获取VM.Stand"
     },
     {
       "id": "d4110b0bf161",
