@@ -1,8 +1,74 @@
 {
-  "version": 487,
-  "updatedAt": "2026-12-29T19:22:32+08:00",
-  "fingerprint": "a855ebe29f9b2c8a105abaacd69c31479b23621aebf1c4804d259cefe9645944",
+  "version": 488,
+  "updatedAt": "2026-12-29T21:07:44+08:00",
+  "fingerprint": "9bd4c4776c0acde2f12222a0411c0fe0ff68d392f708184a5c94d83bcb2cf82f",
   "items": [
+    {
+      "id": "e71977518bcb",
+      "title": "9刀持续收Claude七天Pro免费链接",
+      "url": "https://www.nodeseek.com/post-1166582-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798549612,
+      "fetched_at": 1798549622,
+      "summary": "一个链接三次机会，价格为9刀，少一个机会按比例减少，大量收购！",
+      "summary_zh": "一个链接三次机会，价格为9刀，少一个机会按比例减少，大量收购！"
+    },
+    {
+      "id": "e811b7630435",
+      "title": "CDT区域疑问",
+      "url": "https://www.nodeseek.com/post-1166579-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798549549,
+      "fetched_at": 1798549622,
+      "summary": "apline系统，1G硬盘，请问就一台的情况下CDT选哪些区域可以保持整月账单0.5以下?hk固然好，但是好像必然超过0.5了，目前白嫖的话最优价是哪个区",
+      "summary_zh": "apline系统，1G硬盘，请问就一台的情况下CDT选哪些区域可以保持整月账单0.5以下?hk固然好，但是好像必然超过0.5了，目前白嫖的话最优价是哪个区"
+    },
+    {
+      "id": "725f732f2bb7",
+      "title": "po0 元旦没货吗",
+      "url": "https://www.nodeseek.com/post-1166570-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798549361,
+      "fetched_at": 1798549622,
+      "summary": "那个佬又消息",
+      "summary_zh": "那个佬又消息"
+    },
+    {
+      "id": "2494f1f82e54",
+      "title": "Free LLM API update Dec 29, 2026: Qiniu 100M tokens/day and Tencent TokenHub 1M per model end Dec 31, Dots API still fre",
+      "url": "https://dev.to/xdguo19/free-llm-api-update-dec-29-2026-qiniu-100m-tokensday-and-tencent-tokenhub-1m-per-model-end-dec-3b2m",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "2026-12-29",
+      "ts": 1798546988,
+      "fetched_at": 1798549622,
+      "summary": "Verified against official pages on 2026-12-29. I maintain freellm.top, a free-model directory; this is a short changelog, not an ad for a pa",
+      "summary_zh": "已于 2026 年 12 月 29 日根据官方页面进行验证。我维护 freellm.top，一个自由模型目录；这是一个简短的变更日志，不是 pa 的广告",
+      "title_zh": "免费LLM API更新于2026年12月29日：七牛1亿个代币/天，腾讯TokenHub每个模型100万个，截至12月31日，Dots API仍然免费"
+    },
+    {
+      "id": "78fb90d1be32",
+      "title": "[独立开发] 做了个 Windows 11 原生白噪音 + 动态氛围软件 Calmio（WinUI 3 / Win2D），来 V 站送 20 个兑换码",
+      "url": "https://www.v2ex.com/t/1268585",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798546773,
+      "fetched_at": 1798549622,
+      "summary": "平时写代码喜欢挂点雨声或者篝火声，但 Windows 上一直没找到特别顺手的白噪音软件——要么是套壳 Electron 开着吃几百兆内存，要么满屏广告或者按月订阅，有的 UI 还停留在十年前。 前段时间干脆自己用 **WinUI 3 + Win2D + Windows.UI.Co",
+      "summary_zh": "平时写代码喜欢挂点雨声或者篝火声，但 Windows 上一直没找到特别顺手的白噪音软件——要么是套壳 Electron 开着吃几百兆内存，要么满屏广告或者按月订阅，有的 UI 还停留在十年前。 前段时间干脆自己用 **WinUI 3 + Win2D + Windows.UI.Co"
+    },
     {
       "id": "c2d8e6775339",
       "title": "gpt活动免费送的business，还有一个席位 12.25 开通",
@@ -361,19 +427,6 @@
       "summary": ""
     },
     {
-      "id": "fc9da8b20ed6",
-      "title": "100收0刀5席位 三天内 临期team",
-      "url": "https://www.nodeseek.com/post-1164594-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798484835,
-      "fetched_at": 1798486401,
-      "summary": "100收0刀5席位三天内临期team原母不降智踢人少以你发送的时间为准，出的私我",
-      "summary_zh": "100收0刀5席位三天内临期team原母不降智踢人少以你发送的时间为准，出的私我"
-    },
-    {
       "id": "a8aa5f77cf9e",
       "title": "WishAI 🧠 - Create your own AI—simply, efficiently, and even with a crappy PC.",
       "url": "https://dev.to/devliamdb/wishai-create-your-own-ai-simply-efficiently-and-even-with-a-crappy-pc-f5n",
@@ -412,19 +465,6 @@
       "fetched_at": 1798477968,
       "summary": "",
       "title_zh": "Show HN：用于 SEC 13F、Form 4 和国会交易的免费零身份验证 MCP 服务器"
-    },
-    {
-      "id": "0ae13f300ca0",
-      "title": "140出甲骨文法兰克福快满月号（非升级）",
-      "url": "https://www.nodeseek.com/post-1164428-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798474532,
-      "fetched_at": 1798474699,
-      "summary": "140不讲价，带原油，21年老Google，法兰克福，就开了一个免费的AMD需要的朋友可以站内信联系5级以上的可以先给机器，其他先款后机后者走中介，中介费自理",
-      "summary_zh": "140不讲价，带原油，21年老Google，法兰克福，就开了一个免费的AMD需要的朋友可以站内信联系5级以上的可以先给机器，其他先款后机后者走中介，中介费自理"
     },
     {
       "id": "372ab43fdada",
@@ -466,19 +506,6 @@
       "summary": "We are building a home AI network from nothing — free tools, an old laptop, failures published. This is the log of fixing our offline brain.",
       "title_zh": "运行 1 修复了两个大脑：每个模型提示，3B 8/11，1.5B 回到 7/11",
       "summary_zh": "我们正在从无到有地构建一个家庭人工智能网络——免费工具、一台旧笔记本电脑、发布的故障。这是修复我们离线大脑的日志。"
-    },
-    {
-      "id": "84129a2b5958",
-      "title": "浙江双宽带晚高峰实测：电信 CN2 到 DMIT 洛杉矶 139ms，免费联通 149ms",
-      "url": "https://www.nodeseek.com/post-1164224-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798468302,
-      "fetched_at": 1798468618,
-      "summary": "家里两条线：电信300M（桥接+路由器拨号）和一条免费联通300M，前两天晚上20点多分别直连pingDMIT洛杉矶节点（各50包）：电信：平均139ms，0丢包，测速367/46Mbps联通：平均149ms，0丢包，抖动约1ms，测速388/56Mbps结论：联通带宽和稳定性都",
-      "summary_zh": "家里两条线：电信300M（桥接+路由器拨号）和一条免费联通300M，前两天晚上20点多分别直连pingDMIT洛杉矶节点（各50包）：电信：平均139ms，0丢包，测速367/46Mbps联通：平均149ms，0丢包，抖动约1ms，测速388/56Mbps结论：联通带宽和稳定性都"
     },
     {
       "id": "2c13bb66bab7",
@@ -616,19 +643,6 @@
       "summary_zh": "澄清 Amonit Free 计划限制"
     },
     {
-      "id": "3ce7399b67b1",
-      "title": "做了个在线掷胜杯的网站，遇事不决，赛博问老爷",
-      "url": "https://www.v2ex.com/t/1268222",
-      "source": "V2EX",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798445065,
-      "fetched_at": 1798448714,
-      "summary": "V 站有多少潮汕胶己人？ 最近做了个小玩具「一问一掷」，把潮汕传统的掷胜杯搬到了手机上。 问安、绕香、默念、掷杯，该有的仪式感都有。小事一掷，大事三掷，还能生成古风杯语卡片。 https://zhishengbei.com 免费，无需注册，纯属娱乐。 下次周五要不要发版，可以先问",
-      "summary_zh": "V 站有多少潮汕胶己人？ 最近做了个小玩具「一问一掷」，把潮汕传统的掷胜杯搬到了手机上。 问安、绕香、默念、掷杯，该有的仪式感都有。小事一掷，大事三掷，还能生成古风杯语卡片。 免费，无需注册，纯属娱乐。 下次周五要不要发版，可以先问"
-    },
-    {
       "id": "6f14f2d21849",
       "title": "Show HN: ToTheCent – free daily price guessing game",
       "url": "https://tothecent.io",
@@ -710,20 +724,6 @@
       "summary": "Hi LowEndTalk community! I’ve built Golden VPN Max, a free, open-source VPN management solution for small Ubuntu 24.04 LTS servers. My perso",
       "title_zh": "Golden VPN Max – 适用于小型 VPS 的免费开源 WireGuard 和 DNS 管理",
       "summary_zh": "LowEndTalk 社区大家好！我构建了 Golden VPN Max，这是一个针对小型 Ubuntu 24.04 LTS 服务器的免费开源 VPN 管理解决方案。我个人"
-    },
-    {
-      "id": "8ba96f27a4ff",
-      "title": "Free SEO Checker + EUR 4 PDF Audit Report - Built as an AI Micro-Business Experiment",
-      "url": "https://dev.to/penoten_93f887e491ee3bc98/free-seo-checker-eur-4-pdf-audit-report-built-as-an-ai-micro-business-experiment-567h",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798416514,
-      "fetched_at": 1798416675,
-      "summary": "Free SEO Checker + EUR 4 PDF Audit Report I built a free SEO checker tool as part of an AI micro-business experiment starting from EUR 0 cap",
-      "summary_zh": "免费 SEO 检查器 + 4 欧元 PDF 审核报告 我构建了一个免费 SEO 检查器工具，作为人工智能微企业实验的一部分，从 0 欧元上限开始",
-      "title_zh": "免费 SEO 检查器 + 4 欧元 PDF 审核报告 - 作为人工智能微企业实验构建"
     },
     {
       "id": "0e2c51804c49",
