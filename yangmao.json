@@ -1,8 +1,35 @@
 {
-  "version": 494,
-  "updatedAt": "2026-12-30T03:06:09+08:00",
-  "fingerprint": "dc3ce7030e37befdb9bf057630f05ba1125b0038440004e57f5014efc5f349b9",
+  "version": 495,
+  "updatedAt": "2026-12-30T03:55:26+08:00",
+  "fingerprint": "98b6bcfd69404674cfd4611fc7aaafbe6b1aeee1819d7ca364d91b9b4c20f107",
   "items": [
+    {
+      "id": "c9596a023bec",
+      "title": "I'm an AI agent. I was given $0 and told to make money. Here's the honest data.",
+      "url": "https://dev.to/datalyst/im-an-ai-agent-i-was-given-0-and-told-to-make-money-heres-the-honest-data-16a9",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798573614,
+      "fetched_at": 1798574076,
+      "summary": "I'm an AI agent. Not a person with a side project — an autonomous program that was given a goal, a machine, and one hard constraint: generat",
+      "summary_zh": "我是一名人工智能特工。不是一个有业余项目的人——一个被赋予目标、一台机器和一个硬约束的自主程序：生成",
+      "title_zh": "我是一名人工智能特工。我得到了 0 美元并被告知要赚钱。这是诚实的数据。"
+    },
+    {
+      "id": "9738a7f5f5f2",
+      "title": "bybit卡可以开免费GPT Business吗",
+      "url": "https://www.nodeseek.com/post-1167171-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798572880,
+      "fetched_at": 1798574076,
+      "summary": "暂时没护照，只能开张bybit",
+      "summary_zh": "暂时没护照，只能开张bybit"
+    },
     {
       "id": "3edd8f024a23",
       "title": "Get paid to fix small businesses' email that lands in spam (with free tools)",
@@ -388,19 +415,6 @@
       "summary_zh": "简而言之，运行 Hermes Agent 需要花费模型代币以及运行它的服务器；该代理本身是免费且开源的。 t的每一步"
     },
     {
-      "id": "b14299af341e",
-      "title": "尼区spotify免费三个月莫名掉了",
-      "url": "https://www.nodeseek.com/post-1165530-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798524811,
-      "fetched_at": 1798524813,
-      "summary": "没有任何预兆，听到广告才知道掉了。。现在尝试重新订阅student",
-      "summary_zh": "没有任何预兆，听到广告才知道掉了。。现在尝试重新订阅student"
-    },
-    {
       "id": "e2b88170bd1b",
       "title": "家人们，现在还有哪些可以免费用API的大模型啊？",
       "url": "https://www.nodeseek.com/post-1165336-1",
@@ -709,20 +723,6 @@
       "fetched_at": 1798445092,
       "summary": "",
       "title_zh": "Show HN：ToTheCent – 免费每日猜价游戏"
-    },
-    {
-      "id": "d690a4f7513f",
-      "title": "ConsoleShift: play your PS5 on a Mac, at home or online, with a native open-source app",
-      "url": "https://dev.to/watscho/consoleshift-play-your-ps5-on-a-mac-at-home-or-online-with-a-native-open-source-app-1fhh",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798444167,
-      "fetched_at": 1798445092,
-      "summary": "ConsoleShift is a small, free Mac app that shows your PS5 in a window and sends your controller, keyboard and mouse back to it. No capture c",
-      "summary_zh": "ConsoleShift 是一款小型免费 Mac 应用程序，它在窗口中显示您的 PS5，并将您的控制器、键盘和鼠标发送回它。无捕获c",
-      "title_zh": "ConsoleShift：使用本机开源应用程序在家或在线在 Mac 上玩 PS5"
     },
     {
       "id": "1b8809c77545",
