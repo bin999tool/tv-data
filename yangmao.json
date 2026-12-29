@@ -1,7 +1,7 @@
 {
-  "version": 497,
-  "updatedAt": "2026-12-30T06:06:38+08:00",
-  "fingerprint": "bca31b1fbf57faa23a6ae1b32b13123ebb62cf48e277371b7d65db8703925180",
+  "version": 498,
+  "updatedAt": "2026-12-30T07:56:30+08:00",
+  "fingerprint": "6bc25d2744a4e671ab3427a0e2c773c3ddaf2d69d2153272264aa804e5f1bde1",
   "items": [
     {
       "id": "e3ffc0eea53b",
@@ -164,6 +164,20 @@
       "fetched_at": 1798558903,
       "summary": "我做了一个免费的在线座位表工具 Seatingchartly（[seatingchartly.com](https://seatingchartly.com/)），用来排婚礼、宴会、教室和公司活动的座位。不用注册，没有人数或桌数上限，导出也不加水印。 可以做的事： - 从 Exc",
       "summary_zh": "我做了一个免费的在线座位表工具 Seatingchartly（[seatingchartly.com]( 可以做的事： - 从 Exc"
+    },
+    {
+      "id": "a3e20f1941fe",
+      "title": "Inertiapiwrench/bitcoin-price-tracker：Bitcoin Price Tracker 2026 – Live Crypto Charts and Alerts for Windows — Free bitc",
+      "url": "https://github.com/Inertiapiwrench/bitcoin-price-tracker",
+      "source": "GitHub",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798556180,
+      "fetched_at": 1798588533,
+      "summary": "Bitcoin Price Tracker 2026 – Live Crypto Charts and Alerts for Windows — Free bitcoin price tracker for Windows 10/11: follow live BTC and c",
+      "title_zh": "Inertiapiwrench/bitcoin-price-tracker：Bitcoin Price Tracker 2026 – Live Crypto Charts and Alerts for Windows — 适用于 Windo",
+      "summary_zh": "Bitcoin Price Tracker 2026 – Live Crypto Charts and Alerts for Windows — 适用于 Windows 10/11 的免费比特币价格跟踪器：关注实时 BTC 和 c"
     },
     {
       "id": "5963107abcb8",
@@ -1069,20 +1083,6 @@
       "summary": "So in case yall don’t know. AI makes free virtual machines. You can point to a public open source project and tell it to deploy it and then",
       "title_zh": "AI 提供的免费服务器",
       "summary_zh": "所以以防万一你们不知道。人工智能制造免费的虚拟机。您可以指向一个公共开源项目并告诉它部署它，然后"
-    },
-    {
-      "id": "8ea450e9bf27",
-      "title": "roman10899/gpu-router：Cross-platform multi-account Kaggle 2xT4 + Colab Free T4 + OpenRouter router for OpenCode (up to 8",
-      "url": "https://github.com/roman10899/gpu-router",
-      "source": "GitHub",
-      "category": "GPU算力",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798225985,
-      "fetched_at": 1798235092,
-      "summary": "Cross-platform multi-account Kaggle 2xT4 + Colab Free T4 + OpenRouter router for OpenCode (up to 81 tok/s free)",
-      "title_zh": "roman10899/gpu-router：跨平台多帐户 Kaggle 2xT4 + Colab 免费 T4 + OpenCode 的 OpenRouter 路由器（高达 81 tok/s 免费）",
-      "summary_zh": "跨平台多帐户 Kaggle 2xT4 + Colab 免费 T4 + OpenCode 的 OpenRouter 路由器（高达 81 tok/s 免费）"
     },
     {
       "id": "d4110b0bf161",
