@@ -1,8 +1,21 @@
 {
-  "version": 481,
-  "updatedAt": "2026-12-29T12:50:58+08:00",
-  "fingerprint": "2a1737c7f2059cdd11229c3615950959b576d772041c0b8167bd1c50c09e9af2",
+  "version": 482,
+  "updatedAt": "2026-12-29T14:14:29+08:00",
+  "fingerprint": "31c6d1be69bca1638d56192233ba48fc5b953be499b8f23f1728a2d9f654ff49",
   "items": [
+    {
+      "id": "b14299af341e",
+      "title": "尼区spotify免费三个月莫名掉了",
+      "url": "https://www.nodeseek.com/post-1165530-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798524811,
+      "fetched_at": 1798524813,
+      "summary": "没有任何预兆，听到广告才知道掉了。。现在尝试重新订阅student",
+      "summary_zh": "没有任何预兆，听到广告才知道掉了。。现在尝试重新订阅student"
+    },
     {
       "id": "021f8142c5df",
       "title": "[自荐] 做了个轻量云运维平台「青桔气球」：SSL 自动续签部署 + 多云 DNS + 开放 API",
@@ -452,19 +465,6 @@
       "fetched_at": 1798448714,
       "summary": "## 痛点 作为一个代码小白 + 重度懒癌患者，每次要切换 Codex 用的接口，我都崩溃： > 打开终端 → 找教程 → `vim ~/.codex/config.toml` → 翻半天找到 `provider` / `base_url` 那几行 → 小心翼翼改地址和 Key",
       "summary_zh": "## 痛点 作为一个代码小白 + 重度懒癌患者，每次要切换 Codex 用的接口，我都崩溃： > 打开终端 → 找教程 → `vim ~/.codex/config.toml` → 翻半天找到 `provider` / `base_url` 那几行 → 小心翼翼改地址和 Key"
-    },
-    {
-      "id": "b3bb03c763f6",
-      "title": "下午看到龟壳的帖子，试了试注册，直接就成功了",
-      "url": "https://www.nodeseek.com/post-1163489-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798448543,
-      "fetched_at": 1798448714,
-      "summary": "注册成功了不会用，各位老哥可以免费创建多少核心多少G的机器？",
-      "summary_zh": "注册成功了不会用，各位老哥可以免费创建多少核心多少G的机器？"
     },
     {
       "id": "b0153b3938e9",
@@ -1099,20 +1099,6 @@
       "title_zh": "Show HN：用于加密货币交易所上架和下架的免费 API 和 MCP 服务器"
     },
     {
-      "id": "02510d451b3a",
-      "title": "jsbang01357/threads-10k：Self-hosted Threads MCP server & growth analytics on Cloudflare Workers Free Tier ($0/mo). Works",
-      "url": "https://github.com/jsbang01357/threads-10k",
-      "source": "GitHub",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798148557,
-      "fetched_at": 1798519804,
-      "summary": "Self-hosted Threads MCP server & growth analytics on Cloudflare Workers Free Tier ($0/mo). Works with Claude, ChatGPT, Codex & Gemini.",
-      "title_zh": "jsbang01357/threads-10k：Cloudflare Workers 免费套餐（0 美元/月）上的自托管 Threads MCP 服务器和增长分析。与 Claude、ChatGPT、Codex 和 Gemini 一起使用。",
-      "summary_zh": "Cloudflare Workers 免费套餐（0 美元/月）上的自托管 Threads MCP 服务器和增长分析。与 Claude、ChatGPT、Codex 和 Gemini 一起使用。"
-    },
-    {
       "id": "736b69d785cc",
       "title": "Show HN: A game where Santa punches elves and reindeer using Blood language",
       "url": "https://santa-vs-everybody.vercel.app/",
@@ -1194,5 +1180,19 @@
       "summary_zh": "如果您仍然有 CentOS 7 服务器在 Remi 的 PHP 7.4 上运行站点，您可能已经注意到 Remi 的 CentOS 7 存储库停止在 7.4 上"
     }
   ],
-  "held": []
+  "held": [
+    {
+      "id": "e5b15ce9df6f",
+      "title": "xwdeshenghuo/verified-free-apis：Verified free-tier API resources: daily liveness checks, no-phone / no-card signup field",
+      "url": "https://github.com/xwdeshenghuo/verified-free-apis",
+      "source": "GitHub",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798392678,
+      "fetched_at": 1798524813,
+      "summary": "Verified free-tier API resources: daily liveness checks, no-phone / no-card signup fields with evidence | 免费API核验库",
+      "zh_fail_at": 1798524813
+    }
+  ]
 }
