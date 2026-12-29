@@ -1,8 +1,35 @@
 {
-  "version": 493,
-  "updatedAt": "2026-12-30T02:10:24+08:00",
-  "fingerprint": "158a4833d3315d7f7846bbcfd84a35da827503afeefa50721b490b202e4145ca",
+  "version": 494,
+  "updatedAt": "2026-12-30T03:06:09+08:00",
+  "fingerprint": "dc3ce7030e37befdb9bf057630f05ba1125b0038440004e57f5014efc5f349b9",
   "items": [
+    {
+      "id": "3edd8f024a23",
+      "title": "Get paid to fix small businesses' email that lands in spam (with free tools)",
+      "url": "https://dev.to/ianwieds/get-paid-to-fix-small-businesses-email-that-lands-in-spam-with-free-tools-292o",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798570800,
+      "fetched_at": 1798570827,
+      "summary": "A shop sends an invoice. It lands in spam, the customer never sees it, and the shop waits for its money. One cause is easy to check from you",
+      "summary_zh": "商店发送发票。它落在垃圾邮件中，顾客永远看不到它，而商店则等待其付款。原因之一很容易从您那里查到",
+      "title_zh": "通过修复小型企业陷入垃圾邮件的电子邮件获得报酬（使用免费工具）"
+    },
+    {
+      "id": "9ae5935f5aaa",
+      "title": "韩国 Upstage 的 Solar 4 有人用过吗？要是免费不限量你们会用吗",
+      "url": "https://www.nodeseek.com/post-1167150-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798570010,
+      "fetched_at": 1798570827,
+      "summary": "最近刷到韩国Upstage出了Solar4，站里好像没怎么见人聊。有佬实际上手过吗？体感跟GPT/Claude/Qwen这些比怎么样？好奇问一句：要是能免费、不限量用，你们会拿它干活吗？中文和写代码这两块，一个韩国模型能打吗？随便聊聊，求真实体验～",
+      "summary_zh": "最近刷到韩国Upstage出了Solar4，站里好像没怎么见人聊。有佬实际上手过吗？体感跟GPT/Claude/Qwen这些比怎么样？好奇问一句：要是能免费、不限量用，你们会拿它干活吗？中文和写代码这两块，一个韩国模型能打吗？随便聊聊，求真实体验～"
+    },
     {
       "id": "c9c0d7203fdc",
       "title": "老马也是个大忽悠，grok免费14天用了1天就掉了",
@@ -374,19 +401,6 @@
       "summary_zh": "没有任何预兆，听到广告才知道掉了。。现在尝试重新订阅student"
     },
     {
-      "id": "021f8142c5df",
-      "title": "[自荐] 做了个轻量云运维平台「青桔气球」：SSL 自动续签部署 + 多云 DNS + 开放 API",
-      "url": "https://www.nodeseek.com/post-1165338-1",
-      "source": "NodeSeek",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798519452,
-      "fetched_at": 1798519804,
-      "summary": "告别手工续签SSL与多云后台来回切：轻量云运维与开放API平台「青桔气球」独立开发者和中小团队日常维护线上服务，最容易消耗精力的往往不是业务代码，而是这些琐碎又不能出错的基建活：免费SSL证书90天一过期，忘了续签或忘了更新CDN，半夜站点直接报红；域名分散在阿里云、腾讯云、Cl",
-      "summary_zh": "告别手工续签SSL与多云后台来回切：轻量云运维与开放API平台「青桔气球」独立开发者和中小团队日常维护线上服务，最容易消耗精力的往往不是业务代码，而是这些琐碎又不能出错的基建活：免费SSL证书90天一过期，忘了续签或忘了更新CDN，半夜站点直接报红；域名分散在阿里云、腾讯云、Cl"
-    },
-    {
       "id": "e2b88170bd1b",
       "title": "家人们，现在还有哪些可以免费用API的大模型啊？",
       "url": "https://www.nodeseek.com/post-1165336-1",
@@ -709,20 +723,6 @@
       "summary": "ConsoleShift is a small, free Mac app that shows your PS5 in a window and sends your controller, keyboard and mouse back to it. No capture c",
       "summary_zh": "ConsoleShift 是一款小型免费 Mac 应用程序，它在窗口中显示您的 PS5，并将您的控制器、键盘和鼠标发送回它。无捕获c",
       "title_zh": "ConsoleShift：使用本机开源应用程序在家或在线在 Mac 上玩 PS5"
-    },
-    {
-      "id": "e35a89928672",
-      "title": "AI Search Readiness (GEO/AEO): Auditing 25 Top SaaS Websites for llms.txt, GPTBot Rules, and DMARC Gaps (Free Dataset + ",
-      "url": "https://dev.to/histurelinker/ai-search-readiness-geoaeo-auditing-25-top-saas-websites-for-llmstxt-gptbot-rules-and-dmarc-487g",
-      "source": "Dev.to",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798439461,
-      "fetched_at": 1798439815,
-      "summary": "To see how top B2B SaaS teams actually handle AI Search readiness (GEO/AEO) and email deliverability , we ran a live pure-HTTP + DNS + TLS a",
-      "summary_zh": "为了了解顶级 B2B SaaS 团队如何实际处理 AI 搜索准备情况 (GEO/AEO) 和电子邮件送达率，我们运行了实时纯 HTTP + DNS + TLS",
-      "title_zh": "AI 搜索准备情况 (GEO/AEO)：审核 25 个顶级 SaaS 网站的 llms.txt、GPTBot 规则和 DMARC 差距（免费数据集 +"
     },
     {
       "id": "1b8809c77545",
