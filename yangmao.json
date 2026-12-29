@@ -1,8 +1,50 @@
 {
-  "version": 496,
-  "updatedAt": "2026-12-30T05:22:02+08:00",
-  "fingerprint": "3294ea00ed81e2f8f397d1bf29fda8c6c27e04dbb680efbaefe77d3571b9b4fc",
+  "version": 497,
+  "updatedAt": "2026-12-30T06:06:38+08:00",
+  "fingerprint": "bca31b1fbf57faa23a6ae1b32b13123ebb62cf48e277371b7d65db8703925180",
   "items": [
+    {
+      "id": "e3ffc0eea53b",
+      "title": "Check the licence before you build on a free API",
+      "url": "https://dev.to/freewebtoolshub/check-the-licence-before-you-build-on-a-free-api-40ih",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798581241,
+      "fetched_at": 1798581910,
+      "summary": "Free APIs are a great way to ship small browser tools, but \"free\" does not always mean \"free for a site with ads\". I learned to check four t",
+      "summary_zh": "免费 API 是提供小型浏览器工具的好方法，但“免费”并不总是意味着“对于带有广告的网站免费”。我学会了检查四个t",
+      "title_zh": "在构建免费 API 之前检查许可证"
+    },
+    {
+      "id": "5706f8d5aff1",
+      "title": "A 2022 Mercedes GLE 350 has 7 NHTSA recalls, split across \"GLE350\" and \"GLE 350\"",
+      "url": "https://dev.to/signaldata-lab/a-2022-mercedes-gle-350-has-7-nhtsa-recalls-split-across-gle350-and-gle-350-4f5d",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798580773,
+      "fetched_at": 1798581910,
+      "summary": "If you look up vehicle recalls with NHTSA's free API (no key needed), a \"nothing found\" answer can mean two different things: the model has",
+      "summary_zh": "如果您使用 NHTSA 的免费 API（无需密钥）查找车辆召回情况，“未找到”答案可能意味着两种不同的情况：该型号有",
+      "title_zh": "2022 款 Mercedes GLE 350 已被 NHTSA 召回 7 次，分别为“GLE350”和“GLE 350”"
+    },
+    {
+      "id": "2660faa67e40",
+      "title": "Free text-to-speech software: 13 options, and where each one stops you",
+      "url": "https://dev.to/voiceen/free-text-to-speech-software-13-options-and-where-each-one-stops-you-2idf",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798580198,
+      "fetched_at": 1798581910,
+      "summary": "Pick by what you need at the end. To listen to a page or a document, use Read Aloud in Microsoft Edge. For a voiceover file you can publish,",
+      "summary_zh": "最后根据需要选择。要收听页面或文档，请使用 Microsoft Edge 中的朗读。对于您可以发布的配音文件，",
+      "title_zh": "免费文本转语音软件：13 种选项，每一种都让您望而却步"
+    },
     {
       "id": "7a0033896d0a",
       "title": "微信开始测试聊天记录云备份",
@@ -522,20 +564,6 @@
       "summary_zh": "别再读书了。开始听。一款免费、开源的 Mac 应用程序，可以使用您选择的 AI 和语音来阅读或教您任何内容，甚至是本地的"
     },
     {
-      "id": "a8aa5f77cf9e",
-      "title": "WishAI 🧠 - Create your own AI—simply, efficiently, and even with a crappy PC.",
-      "url": "https://dev.to/devliamdb/wishai-create-your-own-ai-simply-efficiently-and-even-with-a-crappy-pc-f5n",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798477045,
-      "fetched_at": 1798477968,
-      "summary": "Oh my god 🤯 I built a 100% free and open-source tool to create my own AI from scratch with only 4 GB of VRAM , and it's amazing. My AI Size:",
-      "title_zh": "WishAI 🧠 - 创建您自己的人工智能——简单、高效，甚至可以使用蹩脚的电脑。",
-      "summary_zh": "天哪🤯我构建了一个 100% 免费的开源工具，只用 4 GB 的 VRAM 从头开始​​创建我自己的 AI，这太神奇了。我的人工智能尺寸："
-    },
-    {
       "id": "6b473cf78b51",
       "title": "I organized 5k free open-source GitHub tools by everyday task",
       "url": "https://westparkpro.tech",
@@ -587,20 +615,6 @@
       "fetched_at": 1798474699,
       "summary": "大家好，我做了个 Mac 上的视频翻译和配音 App，叫妙小兽（MeloMonster）。目前还在外部测试阶段，欢迎大家通过 TestFlight 免费体验。 现在从导入、翻译配音，到逐句校对、剪辑和导出，都能在妙小兽里做完。 ![妙小兽剪辑界面，左边选口型同步对象，右边统一音色",
       "summary_zh": "大家好，我做了个 Mac 上的视频翻译和配音 App，叫妙小兽（MeloMonster）。目前还在外部测试阶段，欢迎大家通过 TestFlight 免费体验。 现在从导入、翻译配音，到逐句校对、剪辑和导出，都能在妙小兽里做完。"
-    },
-    {
-      "id": "2bb7279eb93f",
-      "title": "Run 1 fixed both brains: per-model prompts, 3B 8/11, 1.5B back to 7/11",
-      "url": "https://dev.to/veknyreai/run-1-fixed-both-brains-per-model-prompts-3b-811-15b-back-to-711-2nhk",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798473870,
-      "fetched_at": 1798474699,
-      "summary": "We are building a home AI network from nothing — free tools, an old laptop, failures published. This is the log of fixing our offline brain.",
-      "title_zh": "运行 1 修复了两个大脑：每个模型提示，3B 8/11，1.5B 回到 7/11",
-      "summary_zh": "我们正在从无到有地构建一个家庭人工智能网络——免费工具、一台旧笔记本电脑、发布的故障。这是修复我们离线大脑的日志。"
     },
     {
       "id": "2c13bb66bab7",
@@ -656,20 +670,6 @@
       "summary": "Send SMS from your own systems through your own Android phone and SIM. Self-hosted, free and open source.",
       "title_zh": "mohammedkmo/simrelay：通过您自己的 Android 手机和 SIM 卡从您自己的系统发送短信。自托管、免费且开源。",
       "summary_zh": "通过您自己的 Android 手机和 SIM 卡从您自己的系统发送短信。自托管、免费且开源。"
-    },
-    {
-      "id": "1970c3192499",
-      "title": "7 Best Free Local AI Tools You Can Run Privately on Your Laptop",
-      "url": "https://dev.to/altworklab/7-best-free-local-ai-tools-you-can-run-privately-on-your-laptop-32kk",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798456145,
-      "fetched_at": 1798458259,
-      "summary": "Run private AI chat, coding assistants, and speech-to-text offline with Ollama, LM Studio, Open WebUI, Jan, and Whisper—no subscription requ",
-      "summary_zh": "使用 Ollama、LM Studio、Open WebUI、Jan 和 Whisper 离线运行私人 AI 聊天、编码助手和语音转文本 — 无需订阅",
-      "title_zh": "7 个可以在笔记本电脑上私下运行的最佳免费本地人工智能工具"
     },
     {
       "id": "daa181664254",
