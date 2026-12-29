@@ -1,8 +1,34 @@
 {
-  "version": 479,
-  "updatedAt": "2026-12-29T07:04:01+08:00",
-  "fingerprint": "5462c400861de897990238eddf5cfbfb00e8695f4dfa649d14a412ea24a96bb2",
+  "version": 480,
+  "updatedAt": "2026-12-29T10:40:57+08:00",
+  "fingerprint": "08ed5f32b1594aff20457fd00c4af4c4f89a50b9c5f801d36bd582360ca3e3a7",
   "items": [
+    {
+      "id": "80a7d631e9de",
+      "title": "老忘取消免费试用被反薅，搓了个「续费管家」小工具（网页直开）",
+      "url": "https://www.nodeseek.com/post-1165008-1",
+      "source": "NodeSeek",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798511600,
+      "fetched_at": 1798512003,
+      "summary": "自己天天盯各种会员、域名、免费试用和小鸡到期日，老怕忘取消被反薅，干脆在Pickle里搓了个小工具「续费管家」：•人民币/美元/欧元混记，自动折算月均和年支出•快到期提前几天提醒+自定义提醒日（比如提前关自动续费、蹲券再续、检查用量降档）•自带「留着用/观望/到期退」标签和用后感",
+      "summary_zh": "自己天天盯各种会员、域名、免费试用和小鸡到期日，老怕忘取消被反薅，干脆在Pickle里搓了个小工具「续费管家」：•人民币/美元/欧元混记，自动折算月均和年支出•快到期提前几天提醒+自定义提醒日（比如提前关自动续费、蹲券再续、检查用量降档）•自带「留着用/观望/到期退」标签和用后感"
+    },
+    {
+      "id": "6b5013d989d2",
+      "title": "做了个浏览器端音频转多轨 MIDI + 在线钢琴卷帘工具 VinylMIDI（先分轨再转写）",
+      "url": "https://www.v2ex.com/t/1268372",
+      "source": "V2EX",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798509422,
+      "fetched_at": 1798512003,
+      "summary": "最近做了一个面向音乐制作、扒谱和 AI 音乐二次编曲的在线工具 VinylMIDI。 免费浏览器端钢琴卷帘编辑器（免登录直接用）：https://vinylmidi.com/midi-editor-online 音频转多轨 MIDI 入口：https://vinylmidi.co",
+      "summary_zh": "最近做了一个面向音乐制作、扒谱和 AI 音乐二次编曲的在线工具 VinylMIDI。 免费浏览器端钢琴卷帘编辑器（免登录直接用）： 音频转多轨 MIDI 入口："
+    },
     {
       "id": "4e71fa487a6d",
       "title": "曝光TG一个印尼骗子",
@@ -495,19 +521,6 @@
       "summary_zh": "十天前在分享创造发过一帖，聊我买了 140 平二手房踩坑后，自己用确定性几何引擎 + 25 部传统居住典籍撸了个居住布局诊断工具「栖格小屋」（原贴： ）。 发完之后本来挺忐忑的，结果看后台数据，有 250 多位朋友点进"
     },
     {
-      "id": "3bb835e1b1ad",
-      "title": "$10.18 一年的洛杉矶双栈 VPS，折合每月不到 $0.85，下单后发个工单就能免费把月流量翻倍到 2000GB（2TB）并白领一个 IPv6",
-      "url": "https://www.nodeseek.com/post-1163081-1",
-      "source": "NodeSeek",
-      "category": "服务器与容器",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798439618,
-      "fetched_at": 1798439815,
-      "summary": "纯国际线不适合直连当主力，胜在给足了1Gbps带宽和双栈IP。拿来当海外备用节点、跑轻量脚本或挂监控，试错成本低到几乎没感觉。⚙️处理器：1核🧠内存：768MB💾硬盘：10GBSSD📡线路：国际线路·2TB月流量·1Gbps带宽（工单翻倍后）🛡️IP属性：1IPv4+1IPv6（",
-      "summary_zh": "纯国际线不适合直连当主力，胜在给足了1Gbps带宽和双栈IP。拿来当海外备用节点、跑轻量脚本或挂监控，试错成本低到几乎没感觉。⚙️处理器：1核🧠内存：768MB💾硬盘：10GBSSD📡线路：国际线路·2TB月流量·1Gbps带宽（工单翻倍后）🛡️IP属性：1IPv4+1IPv6（"
-    },
-    {
       "id": "e35a89928672",
       "title": "AI Search Readiness (GEO/AEO): Auditing 25 Top SaaS Websites for llms.txt, GPTBot Rules, and DMARC Gaps (Free Dataset + ",
       "url": "https://dev.to/histurelinker/ai-search-readiness-geoaeo-auditing-25-top-saas-websites-for-llmstxt-gptbot-rules-and-dmarc-487g",
@@ -547,6 +560,20 @@
       "fetched_at": 1798428143,
       "summary": "大家好，我的第一个 Chrome 插件 **Infold** 上架了，送 50 个一个月会员码。 平时刷 X 收藏了一堆长推和文章，想找的时候根本翻不到，想发给朋友截屏又截不全，用手机刷更没法存，就自 己做了这个工具，电脑插件、网页、手机都能用。 **1. 一键存长推、专栏和书签",
       "summary_zh": "大家好，我的第一个 Chrome 插件 **Infold** 上架了，送 50 个一个月会员码。 平时刷 X 收藏了一堆长推和文章，想找的时候根本翻不到，想发给朋友截屏又截不全，用手机刷更没法存，就自 己做了这个工具，电脑插件、网页、手机都能用。 **1. 一键存长推、专栏和书签"
+    },
+    {
+      "id": "1b8809c77545",
+      "title": "MoverShackle91/paramount-plus-premium：Paramount+ Premium is Paramount's top-tier subscription plan that provides ad-free",
+      "url": "https://github.com/MoverShackle91/paramount-plus-premium",
+      "source": "GitHub",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798421403,
+      "fetched_at": 1798512003,
+      "summary": "Paramount+ Premium is Paramount's top-tier subscription plan that provides ad-free on-demand streaming in up to 4K Ultra HD with HDR10, Dolb",
+      "title_zh": "MoverShackle91/paramount-plus-premium：Paramount+ Premium 是派拉蒙的顶级订阅计划，可提供高达 4K 超高清、HDR10、Dolb 的无广告点播流媒体服务",
+      "summary_zh": "Paramount+ Premium 是派拉蒙的顶级订阅计划，可提供高达 4K 超高清、HDR10、Dolb 的无广告点播流媒体服务"
     },
     {
       "id": "5bda4c969788",
@@ -793,19 +820,6 @@
       "summary": "Wanted a timer right next to my recipe when I brew, and since I'm a developer anyway I figured I'd build one myself. I know there are alread",
       "title_zh": "制作了一个免费的手冲应用程序（iOS / Web）",
       "summary_zh": "当我酿造时，我想在我的食谱旁边放一个计时器，因为我是一名开发人员，所以我想我应该自己制作一个。我知道已经有"
-    },
-    {
-      "id": "350ef4ebf02e",
-      "title": "网页游戏：像孙宇晨一样免费的体验一把太空旅行",
-      "url": "https://www.v2ex.com/t/1267975",
-      "source": "V2EX",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798367977,
-      "fetched_at": 1798369492,
-      "summary": "我们用 Codex + Three.js 用了 3 小时 15 分钟完成了一个第一人称太空模拟游戏 ORBITAL。 使用了大约 1.935 亿 token。 可以体验神舟飞船和 SpaceX 两种模式。 https://joyshuffle.com/en/games/orbit",
-      "summary_zh": "我们用 Codex + Three.js 用了 3 小时 15 分钟完成了一个第一人称太空模拟游戏 ORBITAL。 使用了大约 1.935 亿 token。 可以体验神舟飞船和 SpaceX 两种模式。"
     },
     {
       "id": "d66488d6526a",
@@ -1070,20 +1084,6 @@
       "summary": "Free Claude Code skill that finds new YouTube channels with viral Shorts. Public data from the official YouTube Data API, with your own free",
       "title_zh": "celticmatheus/claude-new-shorts-channels：免费的 Claude Code 技能可通过病毒式 Shorts 找到新的 YouTube 频道。来自官方 YouTube 数据 API 的公共数据，以及您自己",
       "summary_zh": "免费的 Claude Code 技能可通过病毒式 Shorts 找到新的 YouTube 频道。来自官方 YouTube 数据 API 的公共数据，以及您自己的免费数据"
-    },
-    {
-      "id": "56f423b9473e",
-      "title": "viettranx/emree-app：Local AI for everyone: chat, translation, meeting minutes, reports and workflows that run on your ow",
-      "url": "https://github.com/viettranx/emree-app",
-      "source": "GitHub",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798207222,
-      "fetched_at": 1798278889,
-      "summary": "Local AI for everyone: chat, translation, meeting minutes, reports and workflows that run on your own computer. Free and open source.",
-      "title_zh": "viettranx/emree-app：适合所有人的本地人工智能：在您自己的计算机上运行的聊天、翻译、会议纪要、报告和工作流程。免费且开源。",
-      "summary_zh": "适合所有人的本地人工智能：在您自己的计算机上运行的聊天、翻译、会议纪要、报告和工作流程。免费且开源。"
     },
     {
       "id": "200fa2c412d9",
