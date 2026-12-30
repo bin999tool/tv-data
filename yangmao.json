@@ -1,8 +1,22 @@
 {
-  "version": 510,
-  "updatedAt": "2026-12-30T19:03:48+08:00",
-  "fingerprint": "d60587de6abcf9b8f1f818908ab2f85ee1b4d996c48645fb984f283214c317d6",
+  "version": 511,
+  "updatedAt": "2026-12-30T19:46:24+08:00",
+  "fingerprint": "23317817d64f036fe232e1c317383539753b8760133b960689229e8d7cda61f2",
   "items": [
+    {
+      "id": "0409169b01c8",
+      "title": "No API Key, No Signup Popup: How AL Router Routes Free Models in the Browser",
+      "url": "https://dev.to/acceleratedlogicai/no-api-key-no-signup-popup-how-al-router-routes-free-models-in-the-browser-16j4",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798629302,
+      "fetched_at": 1798631143,
+      "summary": "The first minute with most AI tools is not spent chatting. It's spent creating an account, generating an API key, adding billing, or pulling",
+      "summary_zh": "大多数人工智能工具的第一分钟都不是用来聊天的。它用于创建帐户、生成 API 密钥、添加账单或拉取",
+      "title_zh": "没有 API 密钥，没有注册弹出窗口：AL Router 如何在浏览器中路由免费模型"
+    },
     {
       "id": "df0c683a78ad",
       "title": "RoxyBrowser v4.1.6 更新：新增云手机，可免费体验 30 分钟！",
@@ -40,8 +54,8 @@
       "ts": 1798626234,
       "fetched_at": 1798628442,
       "summary": "Hey HN! I'm a musician and developer. I built SongMap because my band kept forgetting the structure of both new and old songs during rehears",
-      "summary_zh": "嘿，HN！我是一名音乐家和开发人员。我创建了 SongMap，因为我的乐队在排练时总是忘记新歌和老歌的结构",
-      "title_zh": "Show HN：带有可视化歌曲地图和乐器混音器的免费练习工具"
+      "title_zh": "Show HN：带有可视化歌曲地图和乐器混音器的免费练习工具",
+      "summary_zh": "嘿，HN！我是一名音乐家和开发人员。我创建了 SongMap，因为我的乐队在排练时总是忘记新歌和老歌的结构"
     },
     {
       "id": "35f7d3b6937c",
@@ -647,20 +661,6 @@
       "fetched_at": 1798536793,
       "summary": "各位 V2EX 朋友，大家好。 macOS 自带的 `Cmd+Shift+4` 只能截当前可见区域，浏览器插件又只能管网页。平时要截微信聊天记录、飞书文档、预览里的长 PDF，或者 IDE 里的一段代码，往往得在截图、标注、翻译、打码几个工具之间来回切。做 ScrollShot",
       "summary_zh": "各位 V2EX 朋友，大家好。 macOS 自带的 `Cmd+Shift+4` 只能截当前可见区域，浏览器插件又只能管网页。平时要截微信聊天记录、飞书文档、预览里的长 PDF，或者 IDE 里的一段代码，往往得在截图、标注、翻译、打码几个工具之间来回切。做 ScrollShot"
-    },
-    {
-      "id": "97fdd3188024",
-      "title": "Free school fee receipt software in PHP + MySQL",
-      "url": "https://dev.to/noor_infortech/free-school-fee-receipt-software-in-php-mysql-1h1e",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798533198,
-      "fetched_at": 1798533557,
-      "summary": "Plenty of small schools and coaching classes in India still run fees from a paper receipt book and a notebook. The receipt gets written, the",
-      "summary_zh": "印度的许多小型学校和辅导班仍然通过纸质收据簿和笔记本收取费用。收据写好了，",
-      "title_zh": "PHP + MySQL 的免费学费收据软件"
     },
     {
       "id": "8a380b8ad3fe",
