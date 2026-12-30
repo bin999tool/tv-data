@@ -1,8 +1,73 @@
 {
-  "version": 515,
-  "updatedAt": "2026-12-30T23:21:15+08:00",
-  "fingerprint": "08e0a76f7f9abcf0a04a1b1299e78a183bff423638922e85e836b52b5f31e6c2",
+  "version": 516,
+  "updatedAt": "2026-12-31T00:11:38+08:00",
+  "fingerprint": "24e03e582fe51750a48a6cf4af595d9c35e70665750db044fba6fcf0af3a000a",
   "items": [
+    {
+      "id": "2876224c1db2",
+      "title": "[送 30 个 14 天 Pro 体验] 给之前做的「红研」插件开源了零 Cookie 本地 MCP，直接让 Claude Code / Cursor / 豆包分析小红书、抖音、B 站和 YouTube",
+      "url": "https://www.v2ex.com/t/1268898",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798646870,
+      "fetched_at": 1798647059,
+      "summary": "三周前在 /go/create 发过自己独立开发的浏览器侧栏插件「红研」，当时还只能看小红书和抖音，收到不少 V 友很实在的建议。这二十多天把呼声最高的两件事啃下来了，今天开源了配套的本地 MCP，顺便给 V 友送 30 个 14 天专业版体验名额求拍砖。 一、支持平台扩到了五端",
+      "summary_zh": "三周前在 /go/create 发过自己独立开发的浏览器侧栏插件「红研」，当时还只能看小红书和抖音，收到不少 V 友很实在的建议。这二十多天把呼声最高的两件事啃下来了，今天开源了配套的本地 MCP，顺便给 V 友送 30 个 14 天专业版体验名额求拍砖。 一、支持平台扩到了五端"
+    },
+    {
+      "id": "25406dd37853",
+      "title": "AWS赠金哪里买便宜",
+      "url": "https://www.nodeseek.com/post-1169443-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798646789,
+      "fetched_at": 1798647059,
+      "summary": "mjj，白嫖的光帆sg机器，送的抵扣金哪里可以便宜买",
+      "summary_zh": "mjj，白嫖的光帆sg机器，送的抵扣金哪里可以便宜买"
+    },
+    {
+      "id": "944ad0fb6ac4",
+      "title": "Claude 免费用几天再升订阅，会更稳吗？",
+      "url": "https://www.nodeseek.com/post-1169442-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798646784,
+      "fetched_at": 1798647059,
+      "summary": "新号直接升容易弹验证吗？先免费用几天再升是不是好一点，你们怎么升的？",
+      "summary_zh": "新号直接升容易弹验证吗？先免费用几天再升是不是好一点，你们怎么升的？"
+    },
+    {
+      "id": "2d1cb8796be8",
+      "title": "ether fi e卡 开户送100刀 大羊毛",
+      "url": "https://www.nodeseek.com/post-1169441-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798646760,
+      "fetched_at": 1798647059,
+      "summary": "好像是圣诞活动，走邀请开户消费100刀直接反现100刀，有想冲ai会员的可以试试看，我抽到3个100刀。必须在kyc之前填邀请码，要不然无效。这卡也是很不错的，免费用户都有3%反现开卡需要地址证明和干净的ip和护照需要的私信我吧，我可以指导一下，瞎搞可能就浪费了",
+      "summary_zh": "好像是圣诞活动，走邀请开户消费100刀直接反现100刀，有想冲ai会员的可以试试看，我抽到3个100刀。必须在kyc之前填邀请码，要不然无效。这卡也是很不错的，免费用户都有3%反现开卡需要地址证明和干净的ip和护照需要的私信我吧，我可以指导一下，瞎搞可能就浪费了"
+    },
+    {
+      "id": "c9e62e6eef40",
+      "title": "oxylabs登录送5刀，可以领150国家ip，新西兰onenz卡可直连登录",
+      "url": "https://www.nodeseek.com/post-1169435-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798646512,
+      "fetched_at": 1798647059,
+      "summary": "RToxylabs登录送5刀，可以领150国家ip，新西兰onenz卡可直连登录不过延迟2000+，登录足够了还有家宽，虽然NQ跑全绿但是美国家宽不让登网页版GPT",
+      "summary_zh": "RToxylabs登录送5刀，可以领150国家ip，新西兰onenz卡可直连登录不过延迟2000+，登录足够了还有家宽，虽然NQ跑全绿但是美国家宽不让登网页版GPT"
+    },
     {
       "id": "7c23da1f06f1",
       "title": "限时特惠（一周）：gpt验证号码长期2-3月需要的私5r一个（保证能接码），送5刀反代的6.3 astra的token（炸弹车的额度不保证质量）",
@@ -444,19 +509,6 @@
       "summary_zh": "Globe忘记保号已经寄了，小红卡倒是还在还免费升级了一下卡，现在这卡还会有概率跳kyc么，号码寄了有啥影响吗"
     },
     {
-      "id": "4c5e9c3c6a9c",
-      "title": "dot白嫖astra6.2ultra还能行吗",
-      "url": "https://www.nodeseek.com/post-1167961-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798607707,
-      "fetched_at": 1798608475,
-      "summary": "大家什么情况",
-      "summary_zh": "大家什么情况"
-    },
-    {
       "id": "10b142c67590",
       "title": "Claude Opus 5.6 重构 Mac 应用 按 app 转发流量 开放全套源码，支持无痕 送 10 个 减 100 % 优惠码",
       "url": "https://www.v2ex.com/t/1268737",
@@ -481,45 +533,6 @@
       "fetched_at": 1798604924,
       "summary": "之前做的插件才刚上架 Chrome 商店不久，基本上没人用，于是我跟我的 hark 交流怎么推广起来，它就给我推荐了 neeed 网站，登记免费，今天提醒我已经被 Neeed 收录为最佳插件之一，虽然还是没几个人用，但是对我来说是一种惊喜，遇事不决问 AI 总是有新的火花碰撞起来",
       "summary_zh": "之前做的插件才刚上架 Chrome 商店不久，基本上没人用，于是我跟我的 hark 交流怎么推广起来，它就给我推荐了 neeed 网站，登记免费，今天提醒我已经被 Neeed 收录为最佳插件之一，虽然还是没几个人用，但是对我来说是一种惊喜，遇事不决问 AI 总是有新的火花碰撞起来"
-    },
-    {
-      "id": "0ea10871219e",
-      "title": "【2026.12】 六一云盘免费WebDAV+抽奖活动",
-      "url": "https://www.nodeseek.com/post-1167862-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798604644,
-      "fetched_at": 1798604924,
-      "summary": "我们自2024年起在论坛内赠送免费WebDAV，至今已近3年，累计服务数千坛友。2026.121月1日20:00前注册即获得1年WebDAV权限1月1日20:00前回复本贴参与抽奖，中奖者可二选一升级为长期WebDAV或1年100G容量包，共30个名额云盘地址https://ww",
-      "summary_zh": "我们自2024年起在论坛内赠送免费WebDAV，至今已近3年，累计服务数千坛友。2026.121月1日20:00前注册即获得1年WebDAV权限1月1日20:00前回复本贴参与抽奖，中奖者可二选一升级为长期WebDAV或1年100G容量包，共30个名额云盘地址"
-    },
-    {
-      "id": "e919ca515663",
-      "title": "「欠债」突然发现自己欠了亚马逊好多钱",
-      "url": "https://www.nodeseek.com/post-1167861-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798604627,
-      "fetched_at": 1798604924,
-      "summary": "绷不住了，上回做任务只暂停了，没有删除，没想到它会自动启动。。。。已经提交工单了，希望我还能正常白嫖吧",
-      "summary_zh": "绷不住了，上回做任务只暂停了，没有删除，没想到它会自动启动。。。。已经提交工单了，希望我还能正常白嫖吧"
-    },
-    {
-      "id": "c0ab796f63c4",
-      "title": "muse可以不用，但是不能没有",
-      "url": "https://www.nodeseek.com/post-1167724-1",
-      "source": "NodeSeek",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798601318,
-      "fetched_at": 1798601360,
-      "summary": "经过一些抽象的测试，智能水平确实没那么高。基本和豆包坐一桌。亮点是家宽和免费额度、能办事。昨天给它绑定了邮箱，让它去薅免费7个月的手机号，又用这个美国手机又去薅了声称免续费的.com域名。手机号：app.beta.photon.codes域名：northwestregistere",
-      "summary_zh": "经过一些抽象的测试，智能水平确实没那么高。基本和豆包坐一桌。亮点是家宽和免费额度、能办事。昨天给它绑定了邮箱，让它去薅免费7个月的手机号，又用这个美国手机又去薅了声称免续费的.com域名。手机号：app.beta.photon.codes域名：northwestregistere"
     },
     {
       "id": "4cf4e3f3f5d4",
@@ -768,19 +781,6 @@
       "summary": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos wi",
       "title_zh": "andrew-babo/gflow4ai：GFlow for AI Agents — 一个免费的开源 Windows 工作室，可让 Claude、ChatGPT、Cursor 或任何 MCP/REST 代理通过以下方式创建图像和视频",
       "summary_zh": "GFlow for AI Agents — 一个免费的开源 Windows 工作室，可让 Claude、ChatGPT、Cursor 或任何 MCP/REST 代理通过以下方式创建图像和视频"
-    },
-    {
-      "id": "31495080e2cb",
-      "title": "ScrollShot Mac 版：30,000 像素滚动长截图、离线 OCR 翻译、自动打码与录屏剪辑的免费原生工具",
-      "url": "https://www.v2ex.com/t/1268541",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798535171,
-      "fetched_at": 1798536793,
-      "summary": "各位 V2EX 朋友，大家好。 macOS 自带的 `Cmd+Shift+4` 只能截当前可见区域，浏览器插件又只能管网页。平时要截微信聊天记录、飞书文档、预览里的长 PDF，或者 IDE 里的一段代码，往往得在截图、标注、翻译、打码几个工具之间来回切。做 ScrollShot",
-      "summary_zh": "各位 V2EX 朋友，大家好。 macOS 自带的 `Cmd+Shift+4` 只能截当前可见区域，浏览器插件又只能管网页。平时要截微信聊天记录、飞书文档、预览里的长 PDF，或者 IDE 里的一段代码，往往得在截图、标注、翻译、打码几个工具之间来回切。做 ScrollShot"
     },
     {
       "id": "8a380b8ad3fe",
