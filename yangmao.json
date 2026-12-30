@@ -1,8 +1,21 @@
 {
-  "version": 498,
-  "updatedAt": "2026-12-30T07:56:30+08:00",
-  "fingerprint": "6bc25d2744a4e671ab3427a0e2c773c3ddaf2d69d2153272264aa804e5f1bde1",
+  "version": 499,
+  "updatedAt": "2026-12-30T08:41:49+08:00",
+  "fingerprint": "99985c2ac93b9361c1430a3af12795f1b7a4b243e7048e12ce1c3ef79fe53821",
   "items": [
+    {
+      "id": "5075e90fe40e",
+      "title": "咨询一下，潘子云的新加坡 SG Standard Starlight年付9.9刀的，也会免费自动升级新加坡原生IPv4吗？",
+      "url": "https://www.nodeseek.com/post-1167278-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798590848,
+      "fetched_at": 1798591257,
+      "summary": "昨天看到公告：从月付0.99刀升级年付9.9刀的Starlight，也符合升级范围吗？大概什么时候更换完？",
+      "summary_zh": "昨天看到公告：从月付0.99刀升级年付9.9刀的Starlight，也符合升级范围吗？大概什么时候更换完？"
+    },
     {
       "id": "e3ffc0eea53b",
       "title": "Check the licence before you build on a free API",
@@ -402,19 +415,6 @@
       "fetched_at": 1798536793,
       "summary": "各位 V2EX 朋友，大家好。 macOS 自带的 `Cmd+Shift+4` 只能截当前可见区域，浏览器插件又只能管网页。平时要截微信聊天记录、飞书文档、预览里的长 PDF，或者 IDE 里的一段代码，往往得在截图、标注、翻译、打码几个工具之间来回切。做 ScrollShot",
       "summary_zh": "各位 V2EX 朋友，大家好。 macOS 自带的 `Cmd+Shift+4` 只能截当前可见区域，浏览器插件又只能管网页。平时要截微信聊天记录、飞书文档、预览里的长 PDF，或者 IDE 里的一段代码，往往得在截图、标注、翻译、打码几个工具之间来回切。做 ScrollShot"
-    },
-    {
-      "id": "8b9a3fa2d822",
-      "title": "中国电信羊毛，免费话费。2个0.66起",
-      "url": "https://www.nodeseek.com/post-1165906-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798533421,
-      "fetched_at": 1798533557,
-      "summary": "电信app搜索口令兑换已经到账",
-      "summary_zh": "电信app搜索口令兑换已经到账"
     },
     {
       "id": "97fdd3188024",
