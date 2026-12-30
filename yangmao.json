@@ -1,8 +1,35 @@
 {
-  "version": 513,
-  "updatedAt": "2026-12-30T21:32:21+08:00",
-  "fingerprint": "b52376bac2a274bffdc1994357ba9ab057f9b8e55a0845c127af05b227cbbd9c",
+  "version": 514,
+  "updatedAt": "2026-12-30T22:30:22+08:00",
+  "fingerprint": "7310aff4aeb4bfe5556a57e3f8bbde71ad7743e00920fcb16bc0fe27ca080ec4",
   "items": [
+    {
+      "id": "794faa140c9d",
+      "title": "免费服务清单更新：Put routeforge.eu entry on one line",
+      "url": "https://github.com/ripienaar/free-for-dev/commit/3e828bc3fdb28076a96b5fa6d9c37b51e2c58870",
+      "source": "free-for-dev",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798639807,
+      "fetched_at": 1798640946,
+      "summary": "Put routeforge.eu entry on one line",
+      "summary_zh": "将routeforge.eu条目放在一行上",
+      "title_zh": "免费服务清单更新：将routeforge.eu条目放在一行上"
+    },
+    {
+      "id": "c36c5c275158",
+      "title": "做了一个把「地图迷雾 + 3D 养宠」结合起来的 iOS App：100% 本地无账号、后台耗电 <2%，今天上了 PH，送 10 个永久 Pro 码",
+      "url": "https://www.v2ex.com/t/1268883",
+      "source": "V2EX",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798637599,
+      "fetched_at": 1798640946,
+      "summary": "大家好，一个人做了几个月的 iOS App —— **云宝奇遇（英文名 Pufflet Odyssey）**，主打**后台地图迷雾 + RealityKit 3D 养宠 + `<2%` 低功耗定位 + 纯本地隐私 / GPX 导出**。今天刚上了 Product Hunt，来 V",
+      "summary_zh": "大家好，一个人做了几个月的 iOS App —— **云宝奇遇（英文名 Pufflet Odyssey）**，主打**后台地图迷雾 + RealityKit 3D 养宠 + `<2%` 低功耗定位 + 纯本地隐私 / GPX 导出**。今天刚上了 Product Hunt，来 V"
+    },
     {
       "id": "806403058db1",
       "title": "Show HN: Which films enter the US public domain on Jan 1, 2027 (free dataset)",
@@ -150,6 +177,20 @@
       "summary": "Two new free options verified Dec 30, 2026, plus two deadlines tomorrow. MiniCPM-o 5.5 — open weights OpenBMB released MiniCPM-o 5.5 (35B-A3",
       "summary_zh": "两个新的免费选项已于 2026 年 12 月 30 日验证，另外两个截止日期为明天。 MiniCPM-o 5.5 — 开放权重 OpenBMB 发布 MiniCPM-o 5.5 (35B-A3",
       "title_zh": "免费 LLM API 更新于 2026 年 12 月 30 日：MiniCPM-o 5.5 权重和 MOBIUS-1 Flash 免费 API"
+    },
+    {
+      "id": "21a3e63339ac",
+      "title": "免费服务清单更新：Add routeforge.eu to geocoding API list",
+      "url": "https://github.com/ripienaar/free-for-dev/commit/af1dd34eb7e721aa59134b44516416bd965717ff",
+      "source": "free-for-dev",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798631307,
+      "fetched_at": 1798640946,
+      "summary": "Add routeforge.eu to geocoding API list Added routeforge.eu as a new routing API option with free monthly requests.",
+      "summary_zh": "将routeforge.eu 添加到地理编码API 列表 添加routeforge.eu 作为新的路由API 选项，每月提供免费请求。",
+      "title_zh": "免费服务清单更新：将routeforge.eu 添加到地理编码API 列表 添加routeforg"
     },
     {
       "id": "0409169b01c8",
@@ -594,6 +635,20 @@
       "title_zh": "通过修复小型企业陷入垃圾邮件的电子邮件获得报酬（使用免费工具）"
     },
     {
+      "id": "7fcfae5cebfa",
+      "title": "thetinyfoundry/gpu-taxi-cloud：A Google Colab GPU for Unsloth and any OpenAI-compatible app, at one local address. Free, ",
+      "url": "https://github.com/thetinyfoundry/gpu-taxi-cloud",
+      "source": "GitHub",
+      "category": "GPU算力",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798569602,
+      "fetched_at": 1798640946,
+      "summary": "A Google Colab GPU for Unsloth and any OpenAI-compatible app, at one local address. Free, beta",
+      "title_zh": "thetinyfoundry/gpu-taxi-cloud：一个用于 Unsloth 和任何 OpenAI 兼容应用程序的 Google Colab GPU，位于一个本地地址。免费，测试版",
+      "summary_zh": "一个用于 Unsloth 和任何 OpenAI 兼容应用程序的 Google Colab GPU，位于一个本地地址。免费，测试版"
+    },
+    {
       "id": "6aeb8ef26b0f",
       "title": "CrestMechanic/free-fire-diamond-generator：Free Fire Diamond Generator — Generate valid Free Fire diamond tokens and veri",
       "url": "https://github.com/CrestMechanic/free-fire-diamond-generator",
@@ -688,6 +743,20 @@
       "summary_zh": "年底整理冷钱包、港美股和几台服务器，想到一个挺现实的事：万一哪天突发意外联系不上自己，家里人完全不懂技术，这些东西怎么安全交给他们？ 直接把助记词或主密码给家人不现实，平时专门坐下来聊这个也很别扭；全写纸上放家里，又怕人好好的先被别人翻到。 所以写了个 iPhone 小工具「密语"
     },
     {
+      "id": "63ac58128f5d",
+      "title": "jacksonjp0311-gif/rayzero：Zero-neural-weight, vendor-free real-time GPU path tracer and Closed-Loop Symplectic Denoiser ",
+      "url": "https://github.com/jacksonjp0311-gif/rayzero",
+      "source": "GitHub",
+      "category": "GPU算力",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798539199,
+      "fetched_at": 1798640946,
+      "summary": "Zero-neural-weight, vendor-free real-time GPU path tracer and Closed-Loop Symplectic Denoiser (Rust wgpu DX12/Vulkan/Metal, Live WebGPU, WGS",
+      "title_zh": "jacksonjp0311-gif/rayzero：零神经权重、无供应商的实时 GPU 路径追踪器和闭环辛降噪器（Rust wgpu DX12/Vulkan/Metal、Live WebGPU、WGS",
+      "summary_zh": "零神经权重、无供应商的实时 GPU 路径追踪器和闭环辛降噪器（Rust wgpu DX12/Vulkan/Metal、Live WebGPU、WGS"
+    },
+    {
       "id": "ce10367e45a9",
       "title": "andrew-babo/gflow4ai：GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any M",
       "url": "https://github.com/andrew-babo/gflow4ai",
@@ -728,17 +797,18 @@
       "summary_zh": "前阵子看某音上数字人直播挺火，搜了一圈发现海外已经有一堆做云端实时换脸的网站，我就参考着也做了一个免显卡的版本 LiveSwapAI ： （目前还是英文，浏览器打开就能试，Win11 支持虚拟摄像头，送 60 秒免绑卡）。 结果刚上线"
     },
     {
-      "id": "fe7e19ee0616",
-      "title": "用 AI 翻译了 220 本美国公版书，做了个中英对照阅读站",
-      "url": "https://www.v2ex.com/t/1268500",
-      "source": "V2EX",
+      "id": "bc59ce905ed2",
+      "title": "Mostafa3wad/llm-prod-lab：Free hands-on course on taking LLM apps to production in Python notebooks: evals, RAG, agents, ",
+      "url": "https://github.com/Mostafa3wad/llm-prod-lab",
+      "source": "GitHub",
       "category": "AI额度与工具",
       "price": "免费",
       "expiry": "",
-      "ts": 1798527596,
-      "fetched_at": 1798530079,
-      "summary": "我做了个[双页书房](https://doubleleaf-trial.gejun123456.workers.dev/)，收了《傲慢与偏见》《白鲸》等 220 本书。读到长句，可以就地看中文，也能切回纯英文。 免登录，免费读。每个公网 IP 每天可下载 1 本双语 EPUB。",
-      "summary_zh": "我做了个[双页书房]( 220 本书。读到长句，可以就地看中文，也能切回纯英文。 免登录，免费读。每个公网 IP 每天可下载 1 本双语 EPUB。"
+      "ts": 1798506400,
+      "fetched_at": 1798640946,
+      "summary": "Free hands-on course on taking LLM apps to production in Python notebooks: evals, RAG, agents, MCP, tool calling, prompt injection, serving.",
+      "title_zh": "Mostafa3wad/llm-prod-lab：关于在 Python 笔记本中将 LLM 应用程序投入生产的免费实践课程：评估、RAG、代理、MCP、工具调用、提示注入、服务。",
+      "summary_zh": "关于在 Python 笔记本中将 LLM 应用程序投入生产的免费实践课程：评估、RAG、代理、MCP、工具调用、提示注入、服务。"
     },
     {
       "id": "0096a7f4c176",
@@ -753,6 +823,34 @@
       "summary": "Waste no ray. A fast, free render engine for Blender that reuses light the way games do. Pure Vulkan ray tracing with AI denoising.",
       "title_zh": "ZDisket/Tambora：不浪费任何光线。一个快速、免费的 Blender 渲染引擎，可以像游戏一样重复使用光线。具有 AI 去噪功能的纯 Vulkan 光线追踪。",
       "summary_zh": "不浪费任何光线。一个快速、免费的 Blender 渲染引擎，可以像游戏一样重复使用光线。具有 AI 去噪功能的纯 Vulkan 光线追踪。"
+    },
+    {
+      "id": "986240a84d0f",
+      "title": "AvichalKhanna/sparecore：Run big AI models on small laptops. A free, open source local LLM engine with 3x speedup compare",
+      "url": "https://github.com/AvichalKhanna/sparecore",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798488476,
+      "fetched_at": 1798640946,
+      "summary": "Run big AI models on small laptops. A free, open source local LLM engine with 3x speedup compared to llama.cppp",
+      "title_zh": "AvichalKhanna/sparecore：在小型笔记本电脑上运行大型人工智能模型。一个免费、开源的本地 LLM 引擎，与 llama.cppp 相比，速度提高了 3 倍",
+      "summary_zh": "在小型笔记本电脑上运行大型人工智能模型。一个免费、开源的本地 LLM 引擎，与 llama.cppp 相比，速度提高了 3 倍"
+    },
+    {
+      "id": "6d09ba845d3d",
+      "title": "gouthamganeshm/live-dub：Chrome extension that dubs English videos into everyday spoken Kannada, with open models on a fr",
+      "url": "https://github.com/gouthamganeshm/live-dub",
+      "source": "GitHub",
+      "category": "GPU算力",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798482265,
+      "fetched_at": 1798640946,
+      "summary": "Chrome extension that dubs English videos into everyday spoken Kannada, with open models on a free Colab GPU",
+      "title_zh": "gouthamganeshm/live-dub：Chrome 扩展程序，可将英语视频配音为日常卡纳达语口语，并在免费的 Colab GPU 上提供开放模型",
+      "summary_zh": "Chrome 扩展程序，可将英语视频配音为日常卡纳达语口语，并在免费的 Colab GPU 上提供开放模型"
     },
     {
       "id": "de21fd79f74c",
@@ -851,20 +949,6 @@
       "summary_zh": "通过您自己的 Android 手机和 SIM 卡从您自己的系统发送短信。自托管、免费且开源。"
     },
     {
-      "id": "90dabc96cd05",
-      "title": "免费服务清单更新：Clarify Amonit Free plan limits",
-      "url": "https://github.com/ripienaar/free-for-dev/commit/588cc7f88022aec1ea003321967b0892e36f8892",
-      "source": "free-for-dev",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798445336,
-      "fetched_at": 1798448714,
-      "summary": "Clarify Amonit Free plan limits",
-      "title_zh": "免费服务清单更新：澄清 Amonit Free 计划限制",
-      "summary_zh": "澄清 Amonit Free 计划限制"
-    },
-    {
       "id": "6f14f2d21849",
       "title": "Show HN: ToTheCent – free daily price guessing game",
       "url": "https://tothecent.io",
@@ -919,20 +1003,6 @@
       "title_zh": "我的无 AI 游戏开发框架"
     },
     {
-      "id": "45ad34b5418b",
-      "title": "免费服务清单更新：Add Prontaro to tunneling services list",
-      "url": "https://github.com/ripienaar/free-for-dev/commit/3a09412bc3f6b81f789a4e8560153c0137873ca1",
-      "source": "free-for-dev",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798403106,
-      "fetched_at": 1798436377,
-      "summary": "Add Prontaro to tunneling services list Adding prontaro toolkit",
-      "title_zh": "免费服务清单更新：将 Prontaro 添加到隧道服务列表 添加 prontaro 工具包",
-      "summary_zh": "将 Prontaro 添加到隧道服务列表 添加 prontaro 工具包"
-    },
-    {
       "id": "5f03b6ad2477",
       "title": "SamueleBassoli/hermes-blood-plugins：Free, local Blood Browser plugins for Hermes Agent: read pages (web_extract) and dri",
       "url": "https://github.com/SamueleBassoli/hermes-blood-plugins",
@@ -958,48 +1028,6 @@
       "fetched_at": 1798401549,
       "summary": "",
       "title_zh": "Show HN：Ledge：适用于 MacBook 的免费刘海应用程序（音乐、文件架、控件）"
-    },
-    {
-      "id": "e5b15ce9df6f",
-      "title": "xwdeshenghuo/verified-free-apis：Verified free-tier API resources: daily liveness checks, no-phone / no-card signup field",
-      "url": "https://github.com/xwdeshenghuo/verified-free-apis",
-      "source": "GitHub",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798392678,
-      "fetched_at": 1798524813,
-      "summary": "Verified free-tier API resources: daily liveness checks, no-phone / no-card signup fields with evidence | 免费API核验库",
-      "title_zh": "xwdeshenghuo/verified-free-apis：经过验证的免费 API 资源：每日活跃度检查、带证据的无电话/无卡注册字段 | 免费API核验库",
-      "summary_zh": "经过验证的免费 API 资源：每日活跃度检查、带证据的无电话/无卡注册字段 | 免费API核验库"
-    },
-    {
-      "id": "4e893a9ed345",
-      "title": "ShogunCenter/qoder-cn-api-proxy-free：Qoder CN API Proxy Free is a local, open-source proxy wrapper that exposes Qoder CN",
-      "url": "https://github.com/ShogunCenter/qoder-cn-api-proxy-free",
-      "source": "GitHub",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798388736,
-      "fetched_at": 1798390599,
-      "summary": "Qoder CN API Proxy Free is a local, open-source proxy wrapper that exposes Qoder CN CLI endpoints through an OpenAI-compatible API interface",
-      "title_zh": "ShogunCenter/qoder-cn-api-proxy-free：Qoder CN API Proxy Free 是一个本地开源代理包装器，可通过 OpenAI 兼容的 API 接口公开 Qoder CN CLI 端点",
-      "summary_zh": "Qoder CN API Proxy Free 是一个本地开源代理包装器，可通过 OpenAI 兼容的 API 接口公开 Qoder CN CLI 端点"
-    },
-    {
-      "id": "01d4a06e747c",
-      "title": "AmpSoapmakerLiberate/openshorts-ai-clip-generator-free：OpenShorts AI Clip Generator Free is an open-source tool that use",
-      "url": "https://github.com/AmpSoapmakerLiberate/openshorts-ai-clip-generator-free",
-      "source": "GitHub",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798378149,
-      "fetched_at": 1798384204,
-      "summary": "OpenShorts AI Clip Generator Free is an open-source tool that uses AI transcription and smart reframing to convert long videos into short ve",
-      "title_zh": "AmpSoapmakerLiberate/openshorts-ai-clip-generator-free：OpenShorts AI Clip Generator Free 是一款开源工具，使用 AI 转录和智能重构将长视频转换为短视频",
-      "summary_zh": "OpenShorts AI Clip Generator Free 是一款开源工具，使用 AI 转录和智能重构将长视频转换为短视频"
     },
     {
       "id": "1475bc6801ff",
@@ -1028,20 +1056,6 @@
       "summary": "Hello, I have a few web applications deployed on another free hosting provider. I want to deploy them on another node myself. If any provide",
       "title_zh": "请求理想的副项目虚拟机",
       "summary_zh": "您好，我在另一个免费托管提供商上部署了一些 Web 应用程序。我想自己将它们部署到另一个节点上。如果有的话提供"
-    },
-    {
-      "id": "126c76883144",
-      "title": "cziberpv/second-seat：Free, open source ASTER alternative for two seats: a second person at the same Windows 11 PC with t",
-      "url": "https://github.com/cziberpv/second-seat",
-      "source": "GitHub",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798324534,
-      "fetched_at": 1798488969,
-      "summary": "Free, open source ASTER alternative for two seats: a second person at the same Windows 11 PC with their own monitor, keyboard, mouse, sound",
-      "title_zh": "cziberpv/second-seat：适用于两个席位的免费开源 ASTER 替代方案：第二个人使用同一台 Windows 11 PC，拥有自己的显示器、键盘、鼠标、声音",
-      "summary_zh": "适用于两个席位的免费开源 ASTER 替代方案：第二个人使用同一台 Windows 11 PC，拥有自己的显示器、键盘、鼠标、声音"
     },
     {
       "id": "d462191706c3",
@@ -1083,20 +1097,6 @@
       "summary": "Heads-up for anyone planning to try Sybil while it is free until January 1: New accounts appear to have a 3-day cooldown. If you register no",
       "title_zh": "Sybil 免费至 1 月 1 日 — 新帐户面临 3 天的 API 冷却期",
       "summary_zh": "计划在 1 月 1 日之前免费试用 Sybil 的任何人请注意：新帐户似乎有 3 天的冷却时间。 If you register no"
-    },
-    {
-      "id": "cf22521987e6",
-      "title": "ahmtbrt07/chrome-uaf-hunter：AI-powered autonomous agent for discovering Use-After-Free vulnerabilities in Chromium. 5-la",
-      "url": "https://github.com/ahmtbrt07/chrome-uaf-hunter",
-      "source": "GitHub",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798292690,
-      "fetched_at": 1798351590,
-      "summary": "AI-powered autonomous agent for discovering Use-After-Free vulnerabilities in Chromium. 5-layer pipeline: CVE analysis, static scanning, dyn",
-      "title_zh": "ahmtbrt07/chrome-uaf-hunter：由人工智能驱动的自主代理，用于发现 Chromium 中的释放后使用漏洞。 5层管线：CVE分析、静态扫描、dyn",
-      "summary_zh": "由人工智能驱动的自主代理，用于发现 Chromium 中的释放后使用漏洞。 5层管线：CVE分析、静态扫描、dyn"
     },
     {
       "id": "0d5eddc7728d",
