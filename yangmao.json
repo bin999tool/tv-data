@@ -1,8 +1,48 @@
 {
-  "version": 509,
-  "updatedAt": "2026-12-30T18:16:17+08:00",
-  "fingerprint": "59dca295a3c30356368873e704501f42a5787e0532ec196cd961f1c48fb10d01",
+  "version": 510,
+  "updatedAt": "2026-12-30T19:03:48+08:00",
+  "fingerprint": "d60587de6abcf9b8f1f818908ab2f85ee1b4d996c48645fb984f283214c317d6",
   "items": [
+    {
+      "id": "df0c683a78ad",
+      "title": "RoxyBrowser v4.1.6 更新：新增云手机，可免费体验 30 分钟！",
+      "url": "https://www.v2ex.com/t/1268853",
+      "source": "V2EX",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798628161,
+      "fetched_at": 1798628442,
+      "summary": "V 站的朋友们，RoxyBrowser 指纹浏览器，这次新增了 Roxy 云手机，可以在电脑上创建和管理云端机，运行移动端 App。 下载链接：https://roxybrowser.cn/invite/v2ex **1. 领取云手机新人礼包** 目前云手机的新用户均可领取免费体",
+      "summary_zh": "V 站的朋友们，RoxyBrowser 指纹浏览器，这次新增了 Roxy 云手机，可以在电脑上创建和管理云端机，运行移动端 App。 下载链接： **1. 领取云手机新人礼包** 目前云手机的新用户均可领取免费体"
+    },
+    {
+      "id": "92c38e2369a3",
+      "title": "A free hosting limit took down two sites at once",
+      "url": "https://watchnext.leyu.studio/blog/free-plan-took-down-two-sites",
+      "source": "Hacker News",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798626557,
+      "fetched_at": 1798628442,
+      "summary": "",
+      "title_zh": "免费托管限制同时关闭了两个网站"
+    },
+    {
+      "id": "1c5e18a714da",
+      "title": "Show HN: Free practice tool with visual song maps and an instrument mixer",
+      "url": "https://song-map.com/",
+      "source": "Hacker News",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798626234,
+      "fetched_at": 1798628442,
+      "summary": "Hey HN! I'm a musician and developer. I built SongMap because my band kept forgetting the structure of both new and old songs during rehears",
+      "summary_zh": "嘿，HN！我是一名音乐家和开发人员。我创建了 SongMap，因为我的乐队在排练时总是忘记新歌和老歌的结构",
+      "title_zh": "Show HN：带有可视化歌曲地图和乐器混音器的免费练习工具"
+    },
     {
       "id": "35f7d3b6937c",
       "title": "国行 iPhone 18 Pro Max 用 GestaltX 加多张 eSIM 记录",
@@ -675,19 +715,6 @@
       "summary_zh": "用免费的 cloudflare 额度部署了一个多人在线的对战游戏，规则就是传统的按到指定时间的游戏，但是由于计算是在服务器上的，所以还要预判你网络的延迟。 还有一个 PvE 和 可以梭哈积分的大运模式，一起来玩！~ (昨天玩的人太多，白嫖额度用完了，今天又开了个二服) **游戏地"
     },
     {
-      "id": "6b5013d989d2",
-      "title": "做了个浏览器端音频转多轨 MIDI + 在线钢琴卷帘工具 VinylMIDI（先分轨再转写）",
-      "url": "https://www.v2ex.com/t/1268372",
-      "source": "V2EX",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798509422,
-      "fetched_at": 1798512003,
-      "summary": "最近做了一个面向音乐制作、扒谱和 AI 音乐二次编曲的在线工具 VinylMIDI。 免费浏览器端钢琴卷帘编辑器（免登录直接用）：https://vinylmidi.com/midi-editor-online 音频转多轨 MIDI 入口：https://vinylmidi.co",
-      "summary_zh": "最近做了一个面向音乐制作、扒谱和 AI 音乐二次编曲的在线工具 VinylMIDI。 免费浏览器端钢琴卷帘编辑器（免登录直接用）： 音频转多轨 MIDI 入口："
-    },
-    {
       "id": "0096a7f4c176",
       "title": "ZDisket/Tambora：Waste no ray. A fast, free render engine for Blender that reuses light the way games do. Pure Vulkan ray",
       "url": "https://github.com/ZDisket/Tambora",
@@ -1166,33 +1193,6 @@
       "fetched_at": 1798070423,
       "summary": "",
       "title_zh": "Show HN：免费远程 MCP 服务器，可提供 7,100 家公司的 SWOT 和城市概况"
-    },
-    {
-      "id": "c1d4ae0e1ac4",
-      "title": "Show HN: I made my own OBS for iOS",
-      "url": "https://demoscope.app/videos/custom-layouts-ipad",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798061978,
-      "fetched_at": 1798063675,
-      "summary": "Hello, It's a really feature-rich iPhone and Android screen recorder and streaming. Free app, with pretty generous free tier https://demosco",
-      "title_zh": "Show HN：我为 iOS 制作了自己的 OBS",
-      "summary_zh": "您好，这是一款功能非常丰富的 iPhone 和 Android 屏幕录像机和流媒体软件。免费应用程序，具有相当慷慨的免费套餐"
-    },
-    {
-      "id": "533d2adfd0e1",
-      "title": "Show HN: Free-website skill, a skill to setup a website that costs $0 to run",
-      "url": "https://github.com/bensterne/free-website-skill",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798054159,
-      "fetched_at": 1798056423,
-      "summary": "",
-      "title_zh": "Show HN：免费网站技能，建立一个运行成本为 0 美元的网站的技能"
     }
   ],
   "held": []
