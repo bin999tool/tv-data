@@ -1,8 +1,73 @@
 {
-  "version": 522,
-  "updatedAt": "2026-12-31T06:22:13+08:00",
-  "fingerprint": "691f0db0c088e8eb8f9c524ca24243f8b5cfc23e6affc55fb0e45985f5b0e942",
+  "version": 523,
+  "updatedAt": "2026-12-31T07:41:46+08:00",
+  "fingerprint": "68a78c1c3cbb07967d71952f8c3d2ba4f680315e925acd68dfc1611e486a997f",
   "items": [
+    {
+      "id": "da20cf6aa5e3",
+      "title": "免费送 1250 美元 API 额度！！年底终于来大羊毛了！",
+      "url": "https://www.nodeseek.com/post-1169732-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798673197,
+      "fetched_at": 1798674068,
+      "summary": "AdaptionLabs新年活动，注册最高送1250Credits，官方称价值1250美元，免绑卡，永不过期。我刚让Muse帮我领完了，1250Credits已到账，API也能正常调用。支持DeepSeekV4.1Flash、GLM5.3Flash、GLM5.2、Qwen4、Ge",
+      "summary_zh": "AdaptionLabs新年活动，注册最高送1250Credits，官方称价值1250美元，免绑卡，永不过期。我刚让Muse帮我领完了，1250Credits已到账，API也能正常调用。支持DeepSeekV4.1Flash、GLM5.3Flash、GLM5.2、Qwen4、Ge"
+    },
+    {
+      "id": "516f9f1c9096",
+      "title": "ChatGPT 0刀team继续续费了",
+      "url": "https://www.nodeseek.com/post-1169731-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798673147,
+      "fetched_at": 1798674068,
+      "summary": "0刀team真的爽哇！",
+      "summary_zh": "0刀team真的爽哇！"
+    },
+    {
+      "id": "56b519405268",
+      "title": "【高价】继续大量收ClaudePro七天免费试用链接",
+      "url": "https://www.nodeseek.com/post-1169726-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798672826,
+      "fetched_at": 1798674068,
+      "summary": "一个链接三次机会，价格为9刀，少一个机会按比例减少，大量收购！",
+      "summary_zh": "一个链接三次机会，价格为9刀，少一个机会按比例减少，大量收购！"
+    },
+    {
+      "id": "d5f46da635bc",
+      "title": "佬们，甲骨文的免费鸡是不是没有啦？",
+      "url": "https://www.nodeseek.com/post-1169717-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798670417,
+      "fetched_at": 1798674068,
+      "summary": "我扫了快一个月了，也没扫到是不是已经没有🐔了我这个号是不是废了？",
+      "summary_zh": "我扫了快一个月了，也没扫到是不是已经没有🐔了我这个号是不是废了？"
+    },
+    {
+      "id": "abcc5d1d2054",
+      "title": "Show HN: Free zero-auth MCP server for live US bank, mortgage and auto rates",
+      "url": "https://mcp.ratezip.com/",
+      "source": "Hacker News",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798669703,
+      "fetched_at": 1798674068,
+      "summary": "",
+      "title_zh": "Show HN：免费的零身份验证 MCP 服务器，用于实时美国银行、抵押贷款和汽车利率"
+    },
     {
       "id": "670450ddc635",
       "title": "BIM StressSim 3D v4.3.1 — Free Desktop App (No Ads, No Login)",
@@ -488,19 +553,6 @@
       "summary_zh": "国行机想加eSIM，GestaltX1.2.4免费签名走iLoader在电脑上装的，几个坑：**登录AppleID时gsa.apple.com直连不通，代理临时切美国节点才过，装完记得切回直连。原始MobileGestalt备份务必存好（我存手机文件App，没iCloudDriv"
     },
     {
-      "id": "45bb2aecbaa7",
-      "title": "「Neon降速」最近好慢啊！Pixel渠道的pro",
-      "url": "https://www.nodeseek.com/post-1168578-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798622242,
-      "fetched_at": 1798622760,
-      "summary": "我记得当时出来的是快的起飞的啊！我一直盯着屏幕，等回答结束，结果回答显示五分钟前？难道是因为我的号是Pixel渠道的免费pro？",
-      "summary_zh": "我记得当时出来的是快的起飞的啊！我一直盯着屏幕，等回答结束，结果回答显示五分钟前？难道是因为我的号是Pixel渠道的免费pro？"
-    },
-    {
       "id": "b6e00ac072a9",
       "title": "I got a free Singapore-based VPS from Solare—is this any good?",
       "url": "https://lowendtalk.com/discussion/225736/i-got-a-free-singapore-based-vps-from-solare-is-this-any-good",
@@ -554,19 +606,6 @@
       "summary_zh": "- 看清楚截止日期，就这几天的羊毛 - 用这个是不走你套餐内的 token 量的，每周一小时 - 客户端更新到最新版"
     },
     {
-      "id": "be0d5d1f9815",
-      "title": "现在是不是搞不了真实学生身份了",
-      "url": "https://www.nodeseek.com/post-1168322-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798616139,
-      "fetched_at": 1798616252,
-      "summary": "美国的那几所社区大学是不是停止招生了，之前看X上面教的免费搞学生身份，我提交大学申请快半个月都没回应，本来打算拿来认证Gemini学生优惠的，结果都快2027年了",
-      "summary_zh": "美国的那几所社区大学是不是停止招生了，之前看X上面教的免费搞学生身份，我提交大学申请快半个月都没回应，本来打算拿来认证Gemini学生优惠的，结果都快2027年了"
-    },
-    {
       "id": "2a8592684d43",
       "title": "做了个免费免登录的 2027 拼假 & 跨地区多人凑假计算器（含国内调休补班 + 11 个国家/地区）",
       "url": "https://www.v2ex.com/t/1268772",
@@ -592,32 +631,6 @@
       "summary": "When building JustBillOfSale —a browser-local US Letter PDF bill of sale generator where blank printable templates are $0 free with no accou",
       "summary_zh": "在构建JustBillOfSale时——这是一个基于浏览器的美国信纸尺寸PDF买卖契约生成器，提供免费的空白可打印模板，无需注册账户。",
       "title_zh": "开源美国 50 个州的销售单模板并以 JSON 格式对奇特的 DMV 规则进行建模"
-    },
-    {
-      "id": "e08ac2e8cd94",
-      "title": "【免费送】PanStar 积分抽奖流量抵扣券",
-      "url": "https://www.nodeseek.com/post-1167982-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "2027-02-24",
-      "ts": 1798608439,
-      "fetched_at": 1798608475,
-      "summary": "PanStar积分抽奖抽出来的，自己用不上，放着过期也是浪费，送给有需要的MJJ。地区产品单张流量数量最早到期时间🇭🇰香港HKPro64GiB12027/02/24🇭🇰香港HKPro20GiB12027/02/08🇭🇰香港HKStandard50GiB12027/01/24🇭🇰香",
-      "summary_zh": "PanStar积分抽奖抽出来的，自己用不上，放着过期也是浪费，送给有需要的MJJ。地区产品单张流量数量最早到期时间🇭🇰香港HKPro64GiB12027/02/24🇭🇰香港HKPro20GiB12027/02/08🇭🇰香港HKStandard50GiB12027/01/24🇭🇰香"
-    },
-    {
-      "id": "4c1ca9386c88",
-      "title": "天塌了，这岂不是要重开了！",
-      "url": "https://www.nodeseek.com/post-1167975-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798608251,
-      "fetched_at": 1798608475,
-      "summary": "阿里云国际开的抢占式HK在用上个月心血来潮开了阿里百炼大模型于是忘了关「免费档用完即停」一不小心超了20U本着低成本享受就完事儿的心理，这岂不是要重开账号了",
-      "summary_zh": "阿里云国际开的抢占式HK在用上个月心血来潮开了阿里百炼大模型于是忘了关「免费档用完即停」一不小心超了20U本着低成本享受就完事儿的心理，这岂不是要重开账号了"
     },
     {
       "id": "f3820d1c9168",
@@ -1191,20 +1204,6 @@
       "fetched_at": 1798154735,
       "summary": "",
       "title_zh": "Show HN：用于加密货币交易所上架和下架的免费 API 和 MCP 服务器"
-    },
-    {
-      "id": "736b69d785cc",
-      "title": "Show HN: A game where Santa punches elves and reindeer using Blood language",
-      "url": "https://santa-vs-everybody.vercel.app/",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798141807,
-      "fetched_at": 1798142932,
-      "summary": "I made a free game (and code on github) where Santa fights against elves, reindeer and kids. There are three levels and the one where kids t",
-      "title_zh": "Show HN：圣诞老人用血语殴打精灵和驯鹿的游戏",
-      "summary_zh": "我制作了一款免费游戏（并在 github 上编写了代码），其中圣诞老人与精灵、驯鹿和孩子们战斗。共有三个级别，其中一个级别是孩子们可以学习的级别。"
     }
   ],
   "held": []
