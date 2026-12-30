@@ -1,8 +1,36 @@
 {
-  "version": 521,
-  "updatedAt": "2026-12-31T05:39:45+08:00",
-  "fingerprint": "4b3713698132d7f940ffa5c8a69addfc116443adc7c8cd4c1019c808f6abdd9c",
+  "version": 522,
+  "updatedAt": "2026-12-31T06:22:13+08:00",
+  "fingerprint": "691f0db0c088e8eb8f9c524ca24243f8b5cfc23e6affc55fb0e45985f5b0e942",
   "items": [
+    {
+      "id": "670450ddc635",
+      "title": "BIM StressSim 3D v4.3.1 — Free Desktop App (No Ads, No Login)",
+      "url": "https://dev.to/knoxxr/bim-stresssim-3d-v431-free-desktop-app-no-ads-no-login-509",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798668455,
+      "fetched_at": 1798669280,
+      "summary": "BIM StressSim 3D is part of Minary Studio — a collection of free desktop utilities and zero-install 3D web simulators with zero ads, no sign",
+      "summary_zh": "BIM StressSim 3D 是 Minary Studio 的一部分 - 一系列免费桌面实用程序和零安装 3D Web 模拟器，零广告，无迹象",
+      "title_zh": "BIM StressSim 3D v4.3.1 — 免费桌面应用程序（无广告，无需登录）"
+    },
+    {
+      "id": "493f4018ec9a",
+      "title": "Voice Harness: Open-source, E2EE voice control for Claude Code, Antigravity & Blender from your phone ($0 BYOK)",
+      "url": "https://dev.to/voiceharness/voice-harness-open-source-e2ee-voice-control-for-claude-code-antigravity-blender-from-your-2o2",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798667771,
+      "fetched_at": 1798669280,
+      "summary": "We just launched Voice Harness (and Mic by Voice Harness , now live on the Apple App Store across 174 countries) — an open-source, zero-know",
+      "summary_zh": "我们刚刚推出了 Voice Harness（以及 Voice Harness 的 Mic，现已在 174 个国家/地区的 Apple App Store 上架）——一种开源、零知识的产品",
+      "title_zh": "Voice Harness：通过手机对 Claude Code、Antigravity 和 Blender 进行开源、E2EE 语音控制（BYOK 0 美元）"
+    },
     {
       "id": "47e210300467",
       "title": "Kreate v0.36.0 — Free Desktop App (No Ads, No Login)",
@@ -630,34 +658,6 @@
       "fetched_at": 1798604924,
       "summary": "之前做的插件才刚上架 Chrome 商店不久，基本上没人用，于是我跟我的 hark 交流怎么推广起来，它就给我推荐了 neeed 网站，登记免费，今天提醒我已经被 Neeed 收录为最佳插件之一，虽然还是没几个人用，但是对我来说是一种惊喜，遇事不决问 AI 总是有新的火花碰撞起来",
       "summary_zh": "之前做的插件才刚上架 Chrome 商店不久，基本上没人用，于是我跟我的 hark 交流怎么推广起来，它就给我推荐了 neeed 网站，登记免费，今天提醒我已经被 Neeed 收录为最佳插件之一，虽然还是没几个人用，但是对我来说是一种惊喜，遇事不决问 AI 总是有新的火花碰撞起来"
-    },
-    {
-      "id": "4cf4e3f3f5d4",
-      "title": "Seven OpenCode Alternatives in 2026: Shared Rooms, Native CLIs, and Local Agents",
-      "url": "https://dev.to/alook_ai/seven-opencode-alternatives-in-2026-shared-rooms-native-clis-and-local-agents-44l4",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798599387,
-      "fetched_at": 1798601360,
-      "summary": "Seven OpenCode alternatives in 2026 split cleanly across four workflows—$0/seat shared team rooms over local CLIs (Alook), flagship vendor C",
-      "summary_zh": "2026 年的 7 个 OpenCode 替代方案将清晰地划分为四个工作流程——通过本地 CLI（Alook）共享团队房间 0 美元/席位，旗舰供应商 C",
-      "title_zh": "2026 年的七种 OpenCode 替代方案：共享房间、本机 CLI 和本地代理"
-    },
-    {
-      "id": "65127c44d003",
-      "title": "Godot for Beginners: How to Start Making Your First Game",
-      "url": "https://dev.to/simulatedsphere/godot-for-beginners-how-to-start-making-your-first-game-3ko7",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798597800,
-      "fetched_at": 1798598087,
-      "summary": "Godot is one of the easiest game engines to try. It is free and open source, there is nothing to install, and its own language, GDScript, is",
-      "summary_zh": "Godot 是最容易尝试的游戏引​​擎之一。它是免费和开源的，无需安装任何东西，并且它自己的语言 GDScript 是",
-      "title_zh": "戈多初学者：如何开始制作你的第一个游戏"
     },
     {
       "id": "f884fb41eb9e",
