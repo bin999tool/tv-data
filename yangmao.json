@@ -1,8 +1,35 @@
 {
-  "version": 500,
-  "updatedAt": "2026-12-30T09:48:20+08:00",
-  "fingerprint": "2a920b3fe73956c86c72181583649f23ef7950722c0ce60902ae300e97a6c8c7",
+  "version": 501,
+  "updatedAt": "2026-12-30T10:35:36+08:00",
+  "fingerprint": "6bce44753b06e5864d244d0b692ec8ee5f26c0c4b60963dbd1b8693b15d16481",
   "items": [
+    {
+      "id": "65127c44d003",
+      "title": "Godot for Beginners: How to Start Making Your First Game",
+      "url": "https://dev.to/simulatedsphere/godot-for-beginners-how-to-start-making-your-first-game-3ko7",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798597800,
+      "fetched_at": 1798598087,
+      "summary": "Godot is one of the easiest game engines to try. It is free and open source, there is nothing to install, and its own language, GDScript, is",
+      "summary_zh": "Godot 是最容易尝试的游戏引​​擎之一。它是免费和开源的，无需安装任何东西，并且它自己的语言 GDScript 是",
+      "title_zh": "戈多初学者：如何开始制作你的第一个游戏"
+    },
+    {
+      "id": "9d00d0af5f23",
+      "title": "该来的还是来了",
+      "url": "https://www.nodeseek.com/post-1167544-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798597787,
+      "fetched_at": 1798598087,
+      "summary": "领取了第二年学生免费pro过了三天果然收到了，准备直接放挺，爱啥时候掉就掉吧",
+      "summary_zh": "领取了第二年学生免费pro过了三天果然收到了，准备直接放挺，爱啥时候掉就掉吧"
+    },
     {
       "id": "d7a4daf593b1",
       "title": "[娱乐测评][NQ?]DevSky免费机",
@@ -336,19 +363,6 @@
       "summary_zh": "平时写代码喜欢挂点雨声或者篝火声，但 Windows 上一直没找到特别顺手的白噪音软件——要么是套壳 Electron 开着吃几百兆内存，要么满屏广告或者按月订阅，有的 UI 还停留在十年前。 前段时间干脆自己用 **WinUI 3 + Win2D + Windows.UI.Co"
     },
     {
-      "id": "c2d8e6775339",
-      "title": "gpt活动免费送的business，还有一个席位 12.25 开通",
-      "url": "https://www.nodeseek.com/post-1166310-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798542945,
-      "fetched_at": 1798543313,
-      "summary": "65r帮朋友挂的",
-      "summary_zh": "65r帮朋友挂的"
-    },
-    {
       "id": "73e918683e97",
       "title": "怕突然失联家里人找不到冷钱包和券商账户，写了个 iOS 小工具「密语」（送 5 个一年免费码）",
       "url": "https://www.v2ex.com/t/1268576",
@@ -629,20 +643,6 @@
       "fetched_at": 1798474699,
       "summary": "大家好，我做了个 Mac 上的视频翻译和配音 App，叫妙小兽（MeloMonster）。目前还在外部测试阶段，欢迎大家通过 TestFlight 免费体验。 现在从导入、翻译配音，到逐句校对、剪辑和导出，都能在妙小兽里做完。 ![妙小兽剪辑界面，左边选口型同步对象，右边统一音色",
       "summary_zh": "大家好，我做了个 Mac 上的视频翻译和配音 App，叫妙小兽（MeloMonster）。目前还在外部测试阶段，欢迎大家通过 TestFlight 免费体验。 现在从导入、翻译配音，到逐句校对、剪辑和导出，都能在妙小兽里做完。"
-    },
-    {
-      "id": "2c13bb66bab7",
-      "title": "Free Credits You Can't Audit Aren't Cheap",
-      "url": "https://dev.to/zhuanxyz/free-credits-you-cant-audit-arent-cheap-34gc",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798465277,
-      "fetched_at": 1798465492,
-      "summary": "A hundred dollars of free model credits sounds like a hundred dollars. Then you use them, and the balance drops in chunks you can't explain",
-      "summary_zh": "一百美元的免费模型积分听起来像是一百美元。然后你使用它们，余额就会以你无法解释的方式下降",
-      "title_zh": "您无法审核的免费积分并不便宜"
     },
     {
       "id": "59d058c531b1",
