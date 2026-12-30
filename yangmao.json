@@ -1,8 +1,21 @@
 {
-  "version": 508,
-  "updatedAt": "2026-12-30T17:27:04+08:00",
-  "fingerprint": "1a69fdd86c5f491a9460e1f4ed05b97119371133d5276f9df2799ab693e584f6",
+  "version": 509,
+  "updatedAt": "2026-12-30T18:16:17+08:00",
+  "fingerprint": "59dca295a3c30356368873e704501f42a5787e0532ec196cd961f1c48fb10d01",
   "items": [
+    {
+      "id": "35f7d3b6937c",
+      "title": "国行 iPhone 18 Pro Max 用 GestaltX 加多张 eSIM 记录",
+      "url": "https://www.nodeseek.com/post-1168709-1",
+      "source": "NodeSeek",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798625500,
+      "fetched_at": 1798625700,
+      "summary": "国行机想加eSIM，GestaltX1.2.4免费签名走iLoader在电脑上装的，几个坑：**登录AppleID时gsa.apple.com直连不通，代理临时切美国节点才过，装完记得切回直连。原始MobileGestalt备份务必存好（我存手机文件App，没iCloudDriv",
+      "summary_zh": "国行机想加eSIM，GestaltX1.2.4免费签名走iLoader在电脑上装的，几个坑：**登录AppleID时gsa.apple.com直连不通，代理临时切美国节点才过，装完记得切回直连。原始MobileGestalt备份务必存好（我存手机文件App，没iCloudDriv"
+    },
     {
       "id": "45bb2aecbaa7",
       "title": "「Neon降速」最近好慢啊！Pixel渠道的pro",
@@ -27,8 +40,8 @@
       "ts": 1798621869,
       "fetched_at": 1798622760,
       "summary": "I got a free Singapore-based VPS from Solare—is this any good? Read the discussion on LowEndTalk",
-      "summary_zh": "我从 Solare 获得了一个位于新加坡的免费 VPS——这有什么好处吗？阅读 LowEndTalk 上的讨论",
-      "title_zh": "我从 Solare 获得了一个位于新加坡的免费 VPS——这有什么好处吗？"
+      "title_zh": "我从 Solare 获得了一个位于新加坡的免费 VPS——这有什么好处吗？",
+      "summary_zh": "我从 Solare 获得了一个位于新加坡的免费 VPS——这有什么好处吗？阅读 LowEndTalk 上的讨论"
     },
     {
       "id": "5442b332d828",
@@ -375,19 +388,6 @@
       "summary": "Pick by what you need at the end. To listen to a page or a document, use Read Aloud in Microsoft Edge. For a voiceover file you can publish,",
       "summary_zh": "最后根据需要选择。要收听页面或文档，请使用 Microsoft Edge 中的朗读。对于您可以发布的配音文件，",
       "title_zh": "免费文本转语音软件：13 种选项，每一种都让您望而却步"
-    },
-    {
-      "id": "7a0033896d0a",
-      "title": "微信开始测试聊天记录云备份",
-      "url": "https://www.nodeseek.com/post-1167194-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798577594,
-      "fetched_at": 1798579257,
-      "summary": "微信通过热更新，开始支持云备份聊天记录了要求微信版本号为8.0.79+，目前是免费",
-      "summary_zh": "微信通过热更新，开始支持云备份聊天记录了要求微信版本号为8.0.79+，目前是免费"
     },
     {
       "id": "c9596a023bec",
