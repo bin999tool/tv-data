@@ -1,8 +1,34 @@
 {
-  "version": 506,
-  "updatedAt": "2026-12-30T15:38:09+08:00",
-  "fingerprint": "24e154d51697bbc2a0cd37d25b5526aea6c6999659e09eaebdc2db4f941528b2",
+  "version": 507,
+  "updatedAt": "2026-12-30T16:34:03+08:00",
+  "fingerprint": "cc272fe1e9db922148c1e27c1ba2e95b44a9f47ee0441a7824042186d97b9c62",
   "items": [
+    {
+      "id": "22eecb5baaad",
+      "title": "白拿 130 元大模型额度！SophNet 注册送 100，用邀请链接再得 30，主流国产模型随便调",
+      "url": "https://www.nodeseek.com/post-1168470-1",
+      "source": "NodeSeek",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798619546,
+      "fetched_at": 1798619594,
+      "summary": "最近在用算能旗下的SophNet大模型平台，通过我的邀请链接注册，可以直接拿到130元额度：👉https://sophteam.sophnet.com/?invite=5IOHM1注册完后打开模型广场，选好模型就能创建APIKey：👉https://www.sophnet.com",
+      "summary_zh": "最近在用算能旗下的SophNet大模型平台，通过我的邀请链接注册，可以直接拿到130元额度：👉"
+    },
+    {
+      "id": "a68548801b9b",
+      "title": "gpt plus 与标准 team 免费试用 Skydive",
+      "url": "https://www.v2ex.com/t/1268818",
+      "source": "V2EX",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798619419,
+      "fetched_at": 1798619594,
+      "summary": "- 看清楚截止日期，就这几天的羊毛 - 用这个是不走你套餐内的 token 量的，每周一小时 - 客户端更新到最新版 https://i.imgur.com/cp8QLCR.png",
+      "summary_zh": "- 看清楚截止日期，就这几天的羊毛 - 用这个是不走你套餐内的 token 量的，每周一小时 - 客户端更新到最新版"
+    },
     {
       "id": "be0d5d1f9815",
       "title": "现在是不是搞不了真实学生身份了",
@@ -28,19 +54,6 @@
       "fetched_at": 1798616252,
       "summary": "每年底定第二年年假和约朋友出游，最头疼两件事： 1. 很多海外假期工具不支持国内的**调休补班**，算出来的天数全是错的； 2. 情侣或朋友在不同地区（比如上海 + 香港 / 伦敦 / 纽约）或者公司假期制度不一样，想找大家**都省年假、且不踩国内补班**的共同窗口，全靠手算。",
       "summary_zh": "每年底定第二年年假和约朋友出游，最头疼两件事： 1. 很多海外假期工具不支持国内的**调休补班**，算出来的天数全是错的； 2. 情侣或朋友在不同地区（比如上海 + 香港 / 伦敦 / 纽约）或者公司假期制度不一样，想找大家**都省年假、且不踩国内补班**的共同窗口，全靠手算。"
-    },
-    {
-      "id": "ec658e3da071",
-      "title": "中国的大模型被限制了芯片，但是 Gemini 给送了年货吗",
-      "url": "https://www.v2ex.com/t/1268762",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "",
-      "expiry": "2026-12-30",
-      "ts": 1798611133,
-      "fetched_at": 1798611582,
-      "summary": "Gemini 都被黑，可能 2027 年只是个开始 ![](https://picui.ogmua.cn/s1/2026/12/30/6b349f4a7fae4.webp)",
-      "summary_zh": "Gemini 都被黑，可能 2027 年只是个开始"
     },
     {
       "id": "7a4343a59215",
@@ -376,19 +389,6 @@
       "summary": "A shop sends an invoice. It lands in spam, the customer never sees it, and the shop waits for its money. One cause is easy to check from you",
       "summary_zh": "商店发送发票。它落在垃圾邮件中，顾客永远看不到它，而商店则等待其付款。原因之一很容易从您那里查到",
       "title_zh": "通过修复小型企业陷入垃圾邮件的电子邮件获得报酬（使用免费工具）"
-    },
-    {
-      "id": "9ae5935f5aaa",
-      "title": "韩国 Upstage 的 Solar 4 有人用过吗？要是免费不限量你们会用吗",
-      "url": "https://www.nodeseek.com/post-1167150-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798570010,
-      "fetched_at": 1798570827,
-      "summary": "最近刷到韩国Upstage出了Solar4，站里好像没怎么见人聊。有佬实际上手过吗？体感跟GPT/Claude/Qwen这些比怎么样？好奇问一句：要是能免费、不限量用，你们会拿它干活吗？中文和写代码这两块，一个韩国模型能打吗？随便聊聊，求真实体验～",
-      "summary_zh": "最近刷到韩国Upstage出了Solar4，站里好像没怎么见人聊。有佬实际上手过吗？体感跟GPT/Claude/Qwen这些比怎么样？好奇问一句：要是能免费、不限量用，你们会拿它干活吗？中文和写代码这两块，一个韩国模型能打吗？随便聊聊，求真实体验～"
     },
     {
       "id": "b2210234033e",
