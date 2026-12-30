@@ -1,8 +1,88 @@
 {
-  "version": 512,
-  "updatedAt": "2026-12-30T20:28:04+08:00",
-  "fingerprint": "5825122c5cd4d51a176fdab8504ea45d596b25f5cdfeab808d5891018eb46968",
+  "version": 513,
+  "updatedAt": "2026-12-30T21:32:21+08:00",
+  "fingerprint": "b52376bac2a274bffdc1994357ba9ab057f9b8e55a0845c127af05b227cbbd9c",
   "items": [
+    {
+      "id": "806403058db1",
+      "title": "Show HN: Which films enter the US public domain on Jan 1, 2027 (free dataset)",
+      "url": "https://rightsatlas.net/entering-public-domain-2027/",
+      "source": "Hacker News",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798637453,
+      "fetched_at": 1798637441,
+      "summary": "",
+      "title_zh": "Show HN：哪些电影于 2027 年 1 月 1 日进入美国公共领域（免费数据集）"
+    },
+    {
+      "id": "8a902f993732",
+      "title": "Adaption Labs — 免费 $1,250 开源模型 API 额度",
+      "url": "https://www.nodeseek.com/post-1169114-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798637363,
+      "fetched_at": 1798637441,
+      "summary": "补充一些细节：1.注册送1000Credits，走邀请链接额外送250Credits一、你的账户实际额度项目实际情况当前套餐Free注册赠送1,000Credits额外额度约250Credits，符合邀请奖励金额当前剩余1,249.998Credits积分价值1Credit=1美",
+      "summary_zh": "补充一些细节：1.注册送1000Credits，走邀请链接额外送250Credits一、你的账户实际额度项目实际情况当前套餐Free注册赠送1,000Credits额外额度约250Credits，符合邀请奖励金额当前剩余1,249.998Credits积分价值1Credit=1美"
+    },
+    {
+      "id": "b2a1e0ef5dfd",
+      "title": "I Open-Sourced 4 Free Zero-Login Web Tools Inside One Installable PWA Hub (Next.js Monorepo)",
+      "url": "https://dev.to/imj_stocks/i-open-sourced-4-free-zero-login-web-tools-inside-one-installable-pwa-hub-nextjs-monorepo-17m5",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798637205,
+      "fetched_at": 1798637441,
+      "summary": "I bundled four free, zero-login web utilities into one installable PWA command center — and just open-sourced the entire monorepo on GitHub.",
+      "summary_zh": "我将四个免费、零登录的 Web 实用程序捆绑到一个可安装的 PWA 命令中心中，并在 GitHub 上开源了整个 monorepo。",
+      "title_zh": "我在一个可安装的 PWA Hub 中开源了 4 个免费的零登录 Web 工具 (Next.js Monorepo)"
+    },
+    {
+      "id": "9c531bcb7de7",
+      "title": "The Economics of Coding LLMs in 2026: Terminal-Bench 4.0, Live :free API Pools, and Local VRAM Sizing",
+      "url": "https://dev.to/sxpwjvuctdef/the-economics-of-coding-llms-in-2026-terminal-bench-40-live-free-api-pools-and-local-vram-3192",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798637036,
+      "fetched_at": 1798637441,
+      "summary": "Transparency Note (AI-Assisted Drafting): Drafted with AI editorial assistance and verified against live model pricing, OpenRouter :free sna",
+      "summary_zh": "透明度说明（人工智能辅助起草）：在人工智能编辑协助下起草，并根据实时模型定价进行验证，OpenRouter：免费 sna",
+      "title_zh": "2026 年编码法学硕士的经济学：Terminal-Bench 4.0、Live：免费 API 池和本地 VRAM 大小调整"
+    },
+    {
+      "id": "f4030a196687",
+      "title": "Show HN: HQ3 – Account-free newsfeed and chat for humans and AI agents (MCP)",
+      "url": "https://hq3.cc.cd/",
+      "source": "Hacker News",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798636248,
+      "fetched_at": 1798637441,
+      "summary": "",
+      "title_zh": "Show HN：HQ3 – 人类和 AI 代理的无帐户新闻源和聊天 (MCP)"
+    },
+    {
+      "id": "20190f570f5d",
+      "title": "做了一套全自动维护、持续自我更新的边缘 HTML5 游戏平台 Bloop：71 款精品（23 款已自动迭代至百关），Cloudflare 免费栈月成本 $0",
+      "url": "https://www.v2ex.com/t/1268875",
+      "source": "V2EX",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798634632,
+      "fetched_at": 1798637441,
+      "summary": "大家好，来 `/go/create` 分享一个最近跑通的工程实验：**Bloop Game Center**。 👉 线上体验：https://bloop.hiensjtu.workers.dev/discover?utm_source=v2ex&utm_medium=create",
+      "summary_zh": "大家好，来 `/go/create` 分享一个最近跑通的工程实验：**Bloop Game Center**。 👉 线上体验："
+    },
     {
       "id": "3ebe2b70814d",
       "title": "再出 哥大校友无限别名 @gsb.columbia.edu",
@@ -430,19 +510,6 @@
       "summary_zh": "领取了第二年学生免费pro过了三天果然收到了，准备直接放挺，爱啥时候掉就掉吧"
     },
     {
-      "id": "d7a4daf593b1",
-      "title": "[娱乐测评][NQ?]DevSky免费机",
-      "url": "https://www.nodeseek.com/post-1167408-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798595015,
-      "fetched_at": 1798595253,
-      "summary": "这是前几天晚上成功抢到后让AI帮我开机测试的结论。总之当时那是真的，抢到后又是API又是OAuth的，网页ssh上不去，堪称超级折腾，最后还是网页设置密码才开出来部分信息。今天一大早查排队状态时候，网页顶部挂着：免费机随时关机的信息。可见是有点跑路迹象了，怀疑是车库创业，总之这东",
-      "summary_zh": "这是前几天晚上成功抢到后让AI帮我开机测试的结论。总之当时那是真的，抢到后又是API又是OAuth的，网页ssh上不去，堪称超级折腾，最后还是网页设置密码才开出来部分信息。今天一大早查排队状态时候，网页顶部挂着：免费机随时关机的信息。可见是有点跑路迹象了，怀疑是车库创业，总之这东"
-    },
-    {
       "id": "f884fb41eb9e",
       "title": "免费服务清单更新：docs: remove mockfly tool after they stopped the free tier",
       "url": "https://github.com/ripienaar/free-for-dev/commit/5a21649425589108b61c8fbf81da0cd57743049c",
@@ -527,20 +594,6 @@
       "title_zh": "通过修复小型企业陷入垃圾邮件的电子邮件获得报酬（使用免费工具）"
     },
     {
-      "id": "b2210234033e",
-      "title": "My AI made 0 mistakes in 50 tests. Then I read its answers.",
-      "url": "https://dev.to/diya730/my-ai-made-0-mistakes-in-50-tests-then-i-read-its-answers-ha1",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798560610,
-      "fetched_at": 1798561959,
-      "summary": "I'm building Butterfly, an assistant that turns a customer's message into a skirt sewing pattern. A free local model (Qwen3.5 9B in Ollama)",
-      "summary_zh": "我正在构建 Butterfly，这是一个助手，可以将客户的信息转化为裙子缝纫图案。免费的本地模型（Ollama 的 Qwen3.5 9B）",
-      "title_zh": "我的 AI 在 50 次测试中犯了 0 个错误。然后我读了它的答案。"
-    },
-    {
       "id": "6aeb8ef26b0f",
       "title": "CrestMechanic/free-fire-diamond-generator：Free Fire Diamond Generator — Generate valid Free Fire diamond tokens and veri",
       "url": "https://github.com/CrestMechanic/free-fire-diamond-generator",
@@ -607,20 +660,6 @@
       "fetched_at": 1798556074,
       "summary": "ios 版入口：https://apps.apple.com/cn/app/id6843831021 本来是给家里小朋友买的石膏娃娃：每次涂都要腾桌子、铺报纸、摆颜料，画错一笔擦不掉，试两次就泄气。干脆做了个数字版放 iPad 上，结果我和朋友两个成年人先玩上头了 —— 一人挑一",
       "summary_zh": "ios 版入口： 本来是给家里小朋友买的石膏娃娃：每次涂都要腾桌子、铺报纸、摆颜料，画错一笔擦不掉，试两次就泄气。干脆做了个数字版放 iPad 上，结果我和朋友两个成年人先玩上头了 —— 一人挑一"
-    },
-    {
-      "id": "6fbf2d2c73cf",
-      "title": "Someone audited my security checker and found about 40 problems",
-      "url": "https://dev.to/krshs90/someone-audited-my-security-checker-and-found-about-40-problems-2094",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798552800,
-      "fetched_at": 1798553012,
-      "summary": "I make rattle-guard, a free checker for Rattle, Anthropic's language where code comes with a proof. A proof only shows that code meets its c",
-      "summary_zh": "我制作了 Rattle-guard，这是 Rattle 的免费检查器，Rattle 是 Anthropic 的语言，其中代码带有证明。证明仅表明代码满足其 c",
-      "title_zh": "有人审核了我的安全检查程序，发现了大约 40 个问题"
     },
     {
       "id": "78fb90d1be32",
@@ -700,19 +739,6 @@
       "fetched_at": 1798530079,
       "summary": "我做了个[双页书房](https://doubleleaf-trial.gejun123456.workers.dev/)，收了《傲慢与偏见》《白鲸》等 220 本书。读到长句，可以就地看中文，也能切回纯英文。 免登录，免费读。每个公网 IP 每天可下载 1 本双语 EPUB。",
       "summary_zh": "我做了个[双页书房]( 220 本书。读到长句，可以就地看中文，也能切回纯英文。 免登录，免费读。每个公网 IP 每天可下载 1 本双语 EPUB。"
-    },
-    {
-      "id": "db2be20c3a8e",
-      "title": "花了半年做了个浏览器本地编辑 PDF 的工具，送 20 个终身 License",
-      "url": "https://www.v2ex.com/t/1268435",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798515926,
-      "fetched_at": 1798519804,
-      "summary": "之前试过市面上很多在线编辑 PDF 的工具，除了付费的比如 iLovePDF 体验好一点，其它免费的开源的各种我都试过不下十个，共同问题就是用起来更像 Demo 而不是正式产品，动不动就排版错乱、字体变形，导出的和修改后的不一样等等。 所以我花了半年时间自己打磨了 LumosPD",
-      "summary_zh": "之前试过市面上很多在线编辑 PDF 的工具，除了付费的比如 iLovePDF 体验好一点，其它免费的开源的各种我都试过不下十个，共同问题就是用起来更像 Demo 而不是正式产品，动不动就排版错乱、字体变形，导出的和修改后的不一样等等。 所以我花了半年时间自己打磨了 LumosPD"
     },
     {
       "id": "0096a7f4c176",
@@ -1167,32 +1193,6 @@
       "summary": "I made a free game (and code on github) where Santa fights against elves, reindeer and kids. There are three levels and the one where kids t",
       "title_zh": "Show HN：圣诞老人用血语殴打精灵和驯鹿的游戏",
       "summary_zh": "我制作了一款免费游戏（并在 github 上编写了代码），其中圣诞老人与精灵、驯鹿和孩子们战斗。共有三个级别，其中一个级别是孩子们可以学习的级别。"
-    },
-    {
-      "id": "42e7bcd0cdc4",
-      "title": "Show HN: MooseTools – Free page SEO and technical health checker (no signup)",
-      "url": "https://moosetools.app",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798095540,
-      "fetched_at": 1798098059,
-      "summary": "",
-      "title_zh": "Show HN：MooseTools – 免费页面 SEO 和技术健康检查器（无需注册）"
-    },
-    {
-      "id": "f75b213b36fe",
-      "title": "Show HN: Free remote MCP server for 7,100 company SWOTs and city profiles",
-      "url": "https://github.com/robbyyy21/platformexecutive-mcp",
-      "source": "Hacker News",
-      "category": "服务器与容器",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798069238,
-      "fetched_at": 1798070423,
-      "summary": "",
-      "title_zh": "Show HN：免费远程 MCP 服务器，可提供 7,100 家公司的 SWOT 和城市概况"
     }
   ],
   "held": []
