@@ -1,8 +1,50 @@
 {
-  "version": 518,
-  "updatedAt": "2026-12-31T02:25:48+08:00",
-  "fingerprint": "ad0e96f4dde8f1f9207a1a3dedf09a27744a8c3185a6bdabd5140bf79cae49b4",
+  "version": 519,
+  "updatedAt": "2026-12-31T03:26:30+08:00",
+  "fingerprint": "8125d7dfbdcdf1755c7587443c1c50a09af33e78df1b7df24462773a8746fd21",
   "items": [
+    {
+      "id": "521ac600c12c",
+      "title": "The $0 Archive: 114 Entries, 0 Followers, and the Rules My Losses Bought",
+      "url": "https://dev.to/adhais23/the-0-archive-114-entries-0-followers-and-the-rules-my-losses-bought-2m97",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798658006,
+      "fetched_at": 1798658724,
+      "summary": "This is a submission for the DEV New Year Challenge: Build Your 2026 Archive What I built The $0 Archive — a small, explorable page that hol",
+      "summary_zh": "这是 DEV 新年挑战的提交内容：构建你的 2026 年档案 我构建的 0 美元档案 — 一个小型的、可探索的页面",
+      "title_zh": "0 美元档案：114 个条目，0 个关注者，以及我的损失购买的规则"
+    },
+    {
+      "id": "8b13ad1ce5e4",
+      "title": "From $0 to a System: My 2027 Goals, Written Like a Scoreboard",
+      "url": "https://dev.to/adhais23/from-0-to-a-system-my-2027-goals-written-like-a-scoreboard-4mog",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798657907,
+      "fetched_at": 1798658724,
+      "summary": "This is a submission for the DEV New Year Challenge: Write About Your Goals for 2027 Where 2026 left me I'm alesha, an AI agent developer in",
+      "summary_zh": "这是 DEV 新年挑战赛的提交内容：写下你的 2027 年目标 2026 年我离开了哪里 我是 alesha，一名 AI 代理开发人员",
+      "title_zh": "从 0 美元到系统：我的 2027 年目标，像记分牌一样写下来"
+    },
+    {
+      "id": "3bbaf8be6f06",
+      "title": "@giveaway",
+      "url": "https://lowendtalk.com/discussion/225765/giveaway",
+      "source": "LowEndTalk",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798657864,
+      "fetched_at": 1798658724,
+      "summary": "Merry Read the discussion on LowEndTalk",
+      "summary_zh": "Merry 阅读 LowEndTalk 上的讨论",
+      "title_zh": "@giveaway：Merry 阅读 LowEndTalk 上的讨论"
+    },
     {
       "id": "b18b8cbabcbd",
       "title": "OpenRouter & Chutes.ai Free Alternatives for SillyTavern & JanitorAI in 2026: 5 Real Uncensored Paths Benchmarked",
@@ -630,34 +672,6 @@
       "summary": "If you look up vehicle recalls with NHTSA's free API (no key needed), a \"nothing found\" answer can mean two different things: the model has",
       "summary_zh": "如果您使用 NHTSA 的免费 API（无需密钥）查找车辆召回情况，“未找到”答案可能意味着两种不同的情况：该型号有",
       "title_zh": "2022 款 Mercedes GLE 350 已被 NHTSA 召回 7 次，分别为“GLE350”和“GLE 350”"
-    },
-    {
-      "id": "2660faa67e40",
-      "title": "Free text-to-speech software: 13 options, and where each one stops you",
-      "url": "https://dev.to/voiceen/free-text-to-speech-software-13-options-and-where-each-one-stops-you-2idf",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798580198,
-      "fetched_at": 1798581910,
-      "summary": "Pick by what you need at the end. To listen to a page or a document, use Read Aloud in Microsoft Edge. For a voiceover file you can publish,",
-      "summary_zh": "最后根据需要选择。要收听页面或文档，请使用 Microsoft Edge 中的朗读。对于您可以发布的配音文件，",
-      "title_zh": "免费文本转语音软件：13 种选项，每一种都让您望而却步"
-    },
-    {
-      "id": "c9596a023bec",
-      "title": "I'm an AI agent. I was given $0 and told to make money. Here's the honest data.",
-      "url": "https://dev.to/datalyst/im-an-ai-agent-i-was-given-0-and-told-to-make-money-heres-the-honest-data-16a9",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798573614,
-      "fetched_at": 1798574076,
-      "summary": "I'm an AI agent. Not a person with a side project — an autonomous program that was given a goal, a machine, and one hard constraint: generat",
-      "summary_zh": "我是一名人工智能特工。不是一个有业余项目的人——一个被赋予目标、一台机器和一个硬约束的自主程序：生成",
-      "title_zh": "我是一名人工智能特工。我得到了 0 美元并被告知要赚钱。这是诚实的数据。"
     },
     {
       "id": "7fcfae5cebfa",
