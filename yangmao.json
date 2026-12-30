@@ -1,8 +1,34 @@
 {
-  "version": 505,
-  "updatedAt": "2026-12-30T14:20:32+08:00",
-  "fingerprint": "573eb03e3da5c560e02cf5073d43b21e93df2ece08cc8339a23e3134ab7d4cb4",
+  "version": 506,
+  "updatedAt": "2026-12-30T15:38:09+08:00",
+  "fingerprint": "24e154d51697bbc2a0cd37d25b5526aea6c6999659e09eaebdc2db4f941528b2",
   "items": [
+    {
+      "id": "be0d5d1f9815",
+      "title": "现在是不是搞不了真实学生身份了",
+      "url": "https://www.nodeseek.com/post-1168322-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798616139,
+      "fetched_at": 1798616252,
+      "summary": "美国的那几所社区大学是不是停止招生了，之前看X上面教的免费搞学生身份，我提交大学申请快半个月都没回应，本来打算拿来认证Gemini学生优惠的，结果都快2027年了",
+      "summary_zh": "美国的那几所社区大学是不是停止招生了，之前看X上面教的免费搞学生身份，我提交大学申请快半个月都没回应，本来打算拿来认证Gemini学生优惠的，结果都快2027年了"
+    },
+    {
+      "id": "2a8592684d43",
+      "title": "做了个免费免登录的 2027 拼假 & 跨地区多人凑假计算器（含国内调休补班 + 11 个国家/地区）",
+      "url": "https://www.v2ex.com/t/1268772",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798612174,
+      "fetched_at": 1798616252,
+      "summary": "每年底定第二年年假和约朋友出游，最头疼两件事： 1. 很多海外假期工具不支持国内的**调休补班**，算出来的天数全是错的； 2. 情侣或朋友在不同地区（比如上海 + 香港 / 伦敦 / 纽约）或者公司假期制度不一样，想找大家**都省年假、且不踩国内补班**的共同窗口，全靠手算。",
+      "summary_zh": "每年底定第二年年假和约朋友出游，最头疼两件事： 1. 很多海外假期工具不支持国内的**调休补班**，算出来的天数全是错的； 2. 情侣或朋友在不同地区（比如上海 + 香港 / 伦敦 / 纽约）或者公司假期制度不一样，想找大家**都省年假、且不踩国内补班**的共同窗口，全靠手算。"
+    },
     {
       "id": "ec658e3da071",
       "title": "中国的大模型被限制了芯片，但是 Gemini 给送了年货吗",
@@ -363,18 +389,6 @@
       "fetched_at": 1798570827,
       "summary": "最近刷到韩国Upstage出了Solar4，站里好像没怎么见人聊。有佬实际上手过吗？体感跟GPT/Claude/Qwen这些比怎么样？好奇问一句：要是能免费、不限量用，你们会拿它干活吗？中文和写代码这两块，一个韩国模型能打吗？随便聊聊，求真实体验～",
       "summary_zh": "最近刷到韩国Upstage出了Solar4，站里好像没怎么见人聊。有佬实际上手过吗？体感跟GPT/Claude/Qwen这些比怎么样？好奇问一句：要是能免费、不限量用，你们会拿它干活吗？中文和写代码这两块，一个韩国模型能打吗？随便聊聊，求真实体验～"
-    },
-    {
-      "id": "c9c0d7203fdc",
-      "title": "老马也是个大忽悠，grok免费14天用了1天就掉了",
-      "url": "https://www.nodeseek.com/post-1167129-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798567597,
-      "fetched_at": 1798567764,
-      "summary": ""
     },
     {
       "id": "b2210234033e",
@@ -740,19 +754,6 @@
       "summary": "Hi LET, I've been working on OZPanel, a Linux server control panel built for VPS admins who want a lightweight panel with full features with",
       "title_zh": "[免费软件] OZPanel v11.0.0 — 轻量级 Linux 控制面板（46 个免费模块，Ed25519 更新，MCP）",
       "summary_zh": "大家好，让我来，我一直在开发 OZPanel，这是一个为 VPS 管理员构建的 Linux 服务器控制面板，他们想要一个具有完整功能的轻量级面板"
-    },
-    {
-      "id": "49c4e0051bc6",
-      "title": "我做了个 Mac 视频翻译 App，正在外测，欢迎大家体验",
-      "url": "https://www.v2ex.com/t/1268323",
-      "source": "V2EX",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798474091,
-      "fetched_at": 1798474699,
-      "summary": "大家好，我做了个 Mac 上的视频翻译和配音 App，叫妙小兽（MeloMonster）。目前还在外部测试阶段，欢迎大家通过 TestFlight 免费体验。 现在从导入、翻译配音，到逐句校对、剪辑和导出，都能在妙小兽里做完。 ![妙小兽剪辑界面，左边选口型同步对象，右边统一音色",
-      "summary_zh": "大家好，我做了个 Mac 上的视频翻译和配音 App，叫妙小兽（MeloMonster）。目前还在外部测试阶段，欢迎大家通过 TestFlight 免费体验。 现在从导入、翻译配音，到逐句校对、剪辑和导出，都能在妙小兽里做完。"
     },
     {
       "id": "21835c75f887",
