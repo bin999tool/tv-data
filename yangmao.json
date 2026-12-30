@@ -1,8 +1,48 @@
 {
-  "version": 501,
-  "updatedAt": "2026-12-30T10:35:36+08:00",
-  "fingerprint": "6bce44753b06e5864d244d0b692ec8ee5f26c0c4b60963dbd1b8693b15d16481",
+  "version": 502,
+  "updatedAt": "2026-12-30T11:30:11+08:00",
+  "fingerprint": "651c2203abec463fb55a179a36fb6c56cd13fe342cb25650f1966a4a3fbd0f3f",
   "items": [
+    {
+      "id": "c0ab796f63c4",
+      "title": "muse可以不用，但是不能没有",
+      "url": "https://www.nodeseek.com/post-1167724-1",
+      "source": "NodeSeek",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798601318,
+      "fetched_at": 1798601360,
+      "summary": "经过一些抽象的测试，智能水平确实没那么高。基本和豆包坐一桌。亮点是家宽和免费额度、能办事。昨天给它绑定了邮箱，让它去薅免费7个月的手机号，又用这个美国手机又去薅了声称免续费的.com域名。手机号：app.beta.photon.codes域名：northwestregistere",
+      "summary_zh": "经过一些抽象的测试，智能水平确实没那么高。基本和豆包坐一桌。亮点是家宽和免费额度、能办事。昨天给它绑定了邮箱，让它去薅免费7个月的手机号，又用这个美国手机又去薅了声称免续费的.com域名。手机号：app.beta.photon.codes域名：northwestregistere"
+    },
+    {
+      "id": "85b5eb2880aa",
+      "title": "腾讯云国际站 TokenHub 每个语言模型送 100 万 tokens，月底截止",
+      "url": "https://www.nodeseek.com/post-1167719-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798601278,
+      "fetched_at": 1798601360,
+      "summary": "有国际站账号的可以看看，每个语言模型都能单独领100万tokens，新用户限定。领取入口：TokenHub控制台→ModelGallery→NewUserFreeTrial。有个坑，别直接全选。混元每个模型预冻结30刀，其他语言模型每个冻结10刀。只想白嫖额度的记得别开后付费，用",
+      "summary_zh": "有国际站账号的可以看看，每个语言模型都能单独领100万tokens，新用户限定。领取入口：TokenHub控制台→ModelGallery→NewUserFreeTrial。有个坑，别直接全选。混元每个模型预冻结30刀，其他语言模型每个冻结10刀。只想白嫖额度的记得别开后付费，用"
+    },
+    {
+      "id": "4cf4e3f3f5d4",
+      "title": "Seven OpenCode Alternatives in 2026: Shared Rooms, Native CLIs, and Local Agents",
+      "url": "https://dev.to/alook_ai/seven-opencode-alternatives-in-2026-shared-rooms-native-clis-and-local-agents-44l4",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798599387,
+      "fetched_at": 1798601360,
+      "summary": "Seven OpenCode alternatives in 2026 split cleanly across four workflows—$0/seat shared team rooms over local CLIs (Alook), flagship vendor C",
+      "summary_zh": "2026 年的 7 个 OpenCode 替代方案将清晰地划分为四个工作流程——通过本地 CLI（Alook）共享团队房间 0 美元/席位，旗舰供应商 C",
+      "title_zh": "2026 年的七种 OpenCode 替代方案：共享房间、本机 CLI 和本地代理"
+    },
     {
       "id": "65127c44d003",
       "title": "Godot for Beginners: How to Start Making Your First Game",
@@ -324,32 +364,6 @@
       "summary_zh": "一个链接三次机会，价格为9刀，少一个机会按比例减少，大量收购！"
     },
     {
-      "id": "e811b7630435",
-      "title": "CDT区域疑问",
-      "url": "https://www.nodeseek.com/post-1166579-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798549549,
-      "fetched_at": 1798549622,
-      "summary": "apline系统，1G硬盘，请问就一台的情况下CDT选哪些区域可以保持整月账单0.5以下?hk固然好，但是好像必然超过0.5了，目前白嫖的话最优价是哪个区",
-      "summary_zh": "apline系统，1G硬盘，请问就一台的情况下CDT选哪些区域可以保持整月账单0.5以下?hk固然好，但是好像必然超过0.5了，目前白嫖的话最优价是哪个区"
-    },
-    {
-      "id": "725f732f2bb7",
-      "title": "po0 元旦没货吗",
-      "url": "https://www.nodeseek.com/post-1166570-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798549361,
-      "fetched_at": 1798549622,
-      "summary": "那个佬又消息",
-      "summary_zh": "那个佬又消息"
-    },
-    {
       "id": "78fb90d1be32",
       "title": "[独立开发] 做了个 Windows 11 原生白噪音 + 动态氛围软件 Calmio（WinUI 3 / Win2D），来 V 站送 20 个兑换码",
       "url": "https://www.v2ex.com/t/1268585",
@@ -562,20 +576,6 @@
       "fetched_at": 1798498813,
       "summary": "之前发过网页版 gitlike.app（聚合 X 中文圈高热度 GitHub 开源项目），顺手用纯 SwiftUI 撸了个 iOS 原生版，折腾完 App Review 刚通过审核上架了。 **主要特点：** - 免费无内购无广告，免登录打开即看 - 实时信息流 + 原帖演示视频",
       "summary_zh": "之前发过网页版 gitlike.app（聚合 X 中文圈高热度 GitHub 开源项目），顺手用纯 SwiftUI 撸了个 iOS 原生版，折腾完 App Review 刚通过审核上架了。 **主要特点：** - 免费无内购无广告，免登录打开即看 - 实时信息流 + 原帖演示视频"
-    },
-    {
-      "id": "05f3f6dbcc4b",
-      "title": "ShellHunt-Pro Future Roadmap: v6 Integrity Monitor, 24/7 Watch & Multi-Channel Alerts",
-      "url": "https://dev.to/zohaibanwar77/shellhunt-pro-future-roadmap-v6-integrity-monitor-247-watch-multi-channel-alerts-cjd",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798490357,
-      "fetched_at": 1798491542,
-      "summary": "Hello community! 👋 I am sharing the future roadmap for ShellHunt-Pro , my free and open-source defensive web shell scanner. The current rele",
-      "summary_zh": "你好社区！ 👋 我正在分享 ShellHunt-Pro 的未来路线图，这是我的免费开源防御性 Web shell 扫描器。当前版本",
-      "title_zh": "ShellHunt-Pro 未来路线图：v6 完整性监控、24/7 监控和多渠道警报"
     },
     {
       "id": "de21fd79f74c",
