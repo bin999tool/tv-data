@@ -1,8 +1,76 @@
 {
-  "version": 511,
-  "updatedAt": "2026-12-30T19:46:24+08:00",
-  "fingerprint": "23317817d64f036fe232e1c317383539753b8760133b960689229e8d7cda61f2",
+  "version": 512,
+  "updatedAt": "2026-12-30T20:28:04+08:00",
+  "fingerprint": "5825122c5cd4d51a176fdab8504ea45d596b25f5cdfeab808d5891018eb46968",
   "items": [
+    {
+      "id": "3ebe2b70814d",
+      "title": "再出 哥大校友无限别名 @gsb.columbia.edu",
+      "url": "https://www.nodeseek.com/post-1168964-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798633431,
+      "fetched_at": 1798633632,
+      "summary": "6000元出，非诚勿扰，我要吃饭，万事AI，海鲜便宜，自撸免费一号四大无限别名：uid@columbia.edu转发@gsb.columbia.edu_下划线规则的无限别名@caa.columbia.edu无限别名秒生效官网设置别名@london.edu无限主域别名秒生效@con",
+      "summary_zh": "6000元出，非诚勿扰，我要吃饭，万事AI，海鲜便宜，自撸免费一号四大无限别名：uid@columbia.edu转发@gsb.columbia.edu_下划线规则的无限别名@caa.columbia.edu无限别名秒生效官网设置别名@london.edu无限主域别名秒生效@con"
+    },
+    {
+      "id": "8bbde7e5c6e0",
+      "title": "Free AI Credits Are Five Different Animals. A December 2026 Field Guide for Game Makers",
+      "url": "https://dev.to/gogashare/free-ai-credits-are-five-different-animals-a-december-2026-field-guide-for-game-makers-2j57",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798632806,
+      "fetched_at": 1798633632,
+      "summary": "Free credits sound like one thing. They are at least five things, and mixing them up is how a balance you thought you saved quietly disappea",
+      "summary_zh": "免费积分听起来像是一回事。它们至少有五件事，把它们混在一起就是你以为自己保存下来的平衡会悄然消失的原因",
+      "title_zh": "免费人工智能积分是五种不同的动物。 2026 年 12 月游戏制作者实地指南"
+    },
+    {
+      "id": "c5090fe9393a",
+      "title": "Bookmark It! 10 Checks Your Open Source Repo Needs Before You Apply for Free Credits",
+      "url": "https://dev.to/flisk/bookmark-it-10-checks-your-open-source-repo-needs-before-you-apply-for-free-credits-1l8c",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798632439,
+      "fetched_at": 1798633632,
+      "summary": "Programs give credits to open source projects. A person, or a filter, looks at your repository for about a minute first. Make that minute co",
+      "summary_zh": "程序给予开源项目学分。一个人或一个过滤器首先会查看您的存储库大约一分钟。让那一分钟co",
+      "title_zh": "为它添加书签！ 10 在申请免费积分之前检查您的开源存储库需求"
+    },
+    {
+      "id": "41d8467df1a6",
+      "title": "[开源自荐] 自己使用 AI 开发一款独立桌面暗房软件「LUTFILMS · 潜影台」今天正式在 GitHub 开源发布了。",
+      "url": "https://www.v2ex.com/t/1268868",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798632233,
+      "fetched_at": 1798633632,
+      "summary": "打磨了一段时间的独立桌面暗房软件「LUTFILMS · 潜影台」今天正式在 GitHub 开源发布了（Apache-2.0 全功能免费开放，支持 Windows 与 macOS M 系/Intel 原生客户端）。 没有做简单的 RGB 滤镜叠加，而是从 380nm–780nm（8",
+      "summary_zh": "打磨了一段时间的独立桌面暗房软件「LUTFILMS · 潜影台」今天正式在 GitHub 开源发布了（Apache-2.0 全功能免费开放，支持 Windows 与 macOS M 系/Intel 原生客户端）。 没有做简单的 RGB 滤镜叠加，而是从 380nm–780nm（8"
+    },
+    {
+      "id": "fafa63f1b733",
+      "title": "Free LLM API update Dec 30, 2026: MiniCPM-o 5.5 weights and MOBIUS-1 Flash free API",
+      "url": "https://dev.to/xdguo19/free-llm-api-update-dec-30-2026-minicpm-o-55-weights-and-mobius-1-flash-free-api-51ia",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798632074,
+      "fetched_at": 1798633632,
+      "summary": "Two new free options verified Dec 30, 2026, plus two deadlines tomorrow. MiniCPM-o 5.5 — open weights OpenBMB released MiniCPM-o 5.5 (35B-A3",
+      "summary_zh": "两个新的免费选项已于 2026 年 12 月 30 日验证，另外两个截止日期为明天。 MiniCPM-o 5.5 — 开放权重 OpenBMB 发布 MiniCPM-o 5.5 (35B-A3",
+      "title_zh": "免费 LLM API 更新于 2026 年 12 月 30 日：MiniCPM-o 5.5 权重和 MOBIUS-1 Flash 免费 API"
+    },
     {
       "id": "0409169b01c8",
       "title": "No API Key, No Signup Popup: How AL Router Routes Free Models in the Browser",
@@ -389,19 +457,6 @@
       "summary_zh": "文档：在停止免费层后删除mockfly工具"
     },
     {
-      "id": "5075e90fe40e",
-      "title": "咨询一下，潘子云的新加坡 SG Standard Starlight年付9.9刀的，也会免费自动升级新加坡原生IPv4吗？",
-      "url": "https://www.nodeseek.com/post-1167278-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798590848,
-      "fetched_at": 1798591257,
-      "summary": "昨天看到公告：从月付0.99刀升级年付9.9刀的Starlight，也符合升级范围吗？大概什么时候更换完？",
-      "summary_zh": "昨天看到公告：从月付0.99刀升级年付9.9刀的Starlight，也符合升级范围吗？大概什么时候更换完？"
-    },
-    {
       "id": "e3ffc0eea53b",
       "title": "Check the licence before you build on a free API",
       "url": "https://dev.to/freewebtoolshub/check-the-licence-before-you-build-on-a-free-api-40ih",
@@ -594,48 +649,6 @@
       "summary_zh": "年底整理冷钱包、港美股和几台服务器，想到一个挺现实的事：万一哪天突发意外联系不上自己，家里人完全不懂技术，这些东西怎么安全交给他们？ 直接把助记词或主密码给家人不现实，平时专门坐下来聊这个也很别扭；全写纸上放家里，又怕人好好的先被别人翻到。 所以写了个 iPhone 小工具「密语"
     },
     {
-      "id": "7466280c2dde",
-      "title": "Building a price alert for SMM services with a free JSON API",
-      "url": "https://dev.to/naotofederico/building-a-price-alert-for-smm-services-with-a-free-json-api-4hm5",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798539304,
-      "fetched_at": 1798540123,
-      "summary": "A 43-line Node script with no dependencies can watch SMM service prices for you. It reads the daily price index from /api/v1/price-index , w",
-      "summary_zh": "一个43行无依赖的Node脚本可以为您查看SMM服务价格。它从 /api/v1/price-index 读取每日价格指数，w",
-      "title_zh": "使用免费的 JSON API 为 SMM 服务构建价格提醒"
-    },
-    {
-      "id": "cccf7fecd59c",
-      "title": "I made student C code run in a sandbox because while(1) was coming",
-      "url": "https://dev.to/khanmohammadhassan/i-made-student-c-code-run-in-a-sandbox-because-while1-was-coming-516k",
-      "source": "Dev.to",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798539238,
-      "fetched_at": 1798540123,
-      "summary": "Repo: github.com/KhanMohammadHassan/LabCheck Originally published on Hashnode: From ttyd + Vim to Ephemeral gVisor: Building a $0 Self-Hoste",
-      "summary_zh": "仓库：github.com/KhanMohammadHassan/LabCheck 最初发布于 Hashnode：从 ttyd + Vim 到短暂的 gVisor：构建 0 美元的自托管",
-      "title_zh": "我让学生 C 代码在沙箱中运行，因为 while(1) 即将到来"
-    },
-    {
-      "id": "52cc2ed2d0f3",
-      "title": "Cut Costs with These Free AI Tools",
-      "url": "https://dev.to/vlad61758eng/cut-costs-with-these-free-ai-tools-1m4",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798538589,
-      "fetched_at": 1798540123,
-      "summary": "TL;DR: You’re overpaying for AI tooling because you’re stitching together $20/mo API wrappers instead of using battle-tested, zero-cost open",
-      "summary_zh": "TL;DR：您为 AI 工具支付的费用过高，因为您将 20 美元/月的 API 包装器拼接在一起，而不是使用经过实战检验的零成本开放",
-      "title_zh": "使用这些免费的人工智能工具降低成本"
-    },
-    {
       "id": "ce10367e45a9",
       "title": "andrew-babo/gflow4ai：GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any M",
       "url": "https://github.com/andrew-babo/gflow4ai",
@@ -700,19 +713,6 @@
       "fetched_at": 1798519804,
       "summary": "之前试过市面上很多在线编辑 PDF 的工具，除了付费的比如 iLovePDF 体验好一点，其它免费的开源的各种我都试过不下十个，共同问题就是用起来更像 Demo 而不是正式产品，动不动就排版错乱、字体变形，导出的和修改后的不一样等等。 所以我花了半年时间自己打磨了 LumosPD",
       "summary_zh": "之前试过市面上很多在线编辑 PDF 的工具，除了付费的比如 iLovePDF 体验好一点，其它免费的开源的各种我都试过不下十个，共同问题就是用起来更像 Demo 而不是正式产品，动不动就排版错乱、字体变形，导出的和修改后的不一样等等。 所以我花了半年时间自己打磨了 LumosPD"
-    },
-    {
-      "id": "a25d612cd9a6",
-      "title": "[多人在线对战] Vibe 了一个拼手速+网速的游戏，一起来玩",
-      "url": "https://www.v2ex.com/t/1268419",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798514239,
-      "fetched_at": 1798519804,
-      "summary": "用免费的 cloudflare 额度部署了一个多人在线的对战游戏，规则就是传统的按到指定时间的游戏，但是由于计算是在服务器上的，所以还要预判你网络的延迟。 还有一个 PvE 和 可以梭哈积分的大运模式，一起来玩！~ (昨天玩的人太多，白嫖额度用完了，今天又开了个二服) **游戏地",
-      "summary_zh": "用免费的 cloudflare 额度部署了一个多人在线的对战游戏，规则就是传统的按到指定时间的游戏，但是由于计算是在服务器上的，所以还要预判你网络的延迟。 还有一个 PvE 和 可以梭哈积分的大运模式，一起来玩！~ (昨天玩的人太多，白嫖额度用完了，今天又开了个二服) **游戏地"
     },
     {
       "id": "0096a7f4c176",
