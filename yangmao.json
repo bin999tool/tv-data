@@ -1,8 +1,33 @@
 {
-  "version": 514,
-  "updatedAt": "2026-12-30T22:30:22+08:00",
-  "fingerprint": "7310aff4aeb4bfe5556a57e3f8bbde71ad7743e00920fcb16bc0fe27ca080ec4",
+  "version": 515,
+  "updatedAt": "2026-12-30T23:21:15+08:00",
+  "fingerprint": "08e0a76f7f9abcf0a04a1b1299e78a183bff423638922e85e836b52b5f31e6c2",
   "items": [
+    {
+      "id": "7c23da1f06f1",
+      "title": "限时特惠（一周）：gpt验证号码长期2-3月需要的私5r一个（保证能接码），送5刀反代的6.3 astra的token（炸弹车的额度不保证质量）",
+      "url": "https://www.nodeseek.com/post-1169349-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798643644,
+      "fetched_at": 1798643997,
+      "summary": "限时特惠（一周）：gpt验证号码长期2-3月需要的私5r一个（保证能接码），送5刀反代的6.3astra的token（炸弹车的额度不保证质量）接码地址：https://sms.oneonly.cloud/card赠送token地址：https://new.oneonly.clou",
+      "summary_zh": "限时特惠（一周）：gpt验证号码长期2-3月需要的私5r一个（保证能接码），送5刀反代的6.3astra的token（炸弹车的额度不保证质量）接码地址："
+    },
+    {
+      "id": "1562a677eb7d",
+      "title": "QQ什么时候加的文件传输限制，非超级会员每日累计仅可发送 2 GB 离线文件",
+      "url": "https://www.nodeseek.com/post-1169338-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798643384,
+      "fetched_at": 1798643997,
+      "summary": ""
+    },
     {
       "id": "794faa140c9d",
       "title": "免费服务清单更新：Put routeforge.eu entry on one line",
@@ -14,8 +39,8 @@
       "ts": 1798639807,
       "fetched_at": 1798640946,
       "summary": "Put routeforge.eu entry on one line",
-      "summary_zh": "将routeforge.eu条目放在一行上",
-      "title_zh": "免费服务清单更新：将routeforge.eu条目放在一行上"
+      "title_zh": "免费服务清单更新：将routeforge.eu条目放在一行上",
+      "summary_zh": "将routeforge.eu条目放在一行上"
     },
     {
       "id": "c36c5c275158",
@@ -189,8 +214,8 @@
       "ts": 1798631307,
       "fetched_at": 1798640946,
       "summary": "Add routeforge.eu to geocoding API list Added routeforge.eu as a new routing API option with free monthly requests.",
-      "summary_zh": "将routeforge.eu 添加到地理编码API 列表 添加routeforge.eu 作为新的路由API 选项，每月提供免费请求。",
-      "title_zh": "免费服务清单更新：将routeforge.eu 添加到地理编码API 列表 添加routeforg"
+      "title_zh": "免费服务清单更新：将routeforge.eu 添加到地理编码API 列表 添加routeforg",
+      "summary_zh": "将routeforge.eu 添加到地理编码API 列表 添加routeforge.eu 作为新的路由API 选项，每月提供免费请求。"
     },
     {
       "id": "0409169b01c8",
@@ -497,19 +522,6 @@
       "summary_zh": "经过一些抽象的测试，智能水平确实没那么高。基本和豆包坐一桌。亮点是家宽和免费额度、能办事。昨天给它绑定了邮箱，让它去薅免费7个月的手机号，又用这个美国手机又去薅了声称免续费的.com域名。手机号：app.beta.photon.codes域名：northwestregistere"
     },
     {
-      "id": "85b5eb2880aa",
-      "title": "腾讯云国际站 TokenHub 每个语言模型送 100 万 tokens，月底截止",
-      "url": "https://www.nodeseek.com/post-1167719-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798601278,
-      "fetched_at": 1798601360,
-      "summary": "有国际站账号的可以看看，每个语言模型都能单独领100万tokens，新用户限定。领取入口：TokenHub控制台→ModelGallery→NewUserFreeTrial。有个坑，别直接全选。混元每个模型预冻结30刀，其他语言模型每个冻结10刀。只想白嫖额度的记得别开后付费，用",
-      "summary_zh": "有国际站账号的可以看看，每个语言模型都能单独领100万tokens，新用户限定。领取入口：TokenHub控制台→ModelGallery→NewUserFreeTrial。有个坑，别直接全选。混元每个模型预冻结30刀，其他语言模型每个冻结10刀。只想白嫖额度的记得别开后付费，用"
-    },
-    {
       "id": "4cf4e3f3f5d4",
       "title": "Seven OpenCode Alternatives in 2026: Shared Rooms, Native CLIs, and Local Agents",
       "url": "https://dev.to/alook_ai/seven-opencode-alternatives-in-2026-shared-rooms-native-clis-and-local-agents-44l4",
@@ -536,19 +548,6 @@
       "summary": "Godot is one of the easiest game engines to try. It is free and open source, there is nothing to install, and its own language, GDScript, is",
       "summary_zh": "Godot 是最容易尝试的游戏引​​擎之一。它是免费和开源的，无需安装任何东西，并且它自己的语言 GDScript 是",
       "title_zh": "戈多初学者：如何开始制作你的第一个游戏"
-    },
-    {
-      "id": "9d00d0af5f23",
-      "title": "该来的还是来了",
-      "url": "https://www.nodeseek.com/post-1167544-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798597787,
-      "fetched_at": 1798598087,
-      "summary": "领取了第二年学生免费pro过了三天果然收到了，准备直接放挺，爱啥时候掉就掉吧",
-      "summary_zh": "领取了第二年学生免费pro过了三天果然收到了，准备直接放挺，爱啥时候掉就掉吧"
     },
     {
       "id": "f884fb41eb9e",
