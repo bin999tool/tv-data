@@ -1,8 +1,47 @@
 {
-  "version": 502,
-  "updatedAt": "2026-12-30T11:30:11+08:00",
-  "fingerprint": "651c2203abec463fb55a179a36fb6c56cd13fe342cb25650f1966a4a3fbd0f3f",
+  "version": 503,
+  "updatedAt": "2026-12-30T12:29:37+08:00",
+  "fingerprint": "66a59c05df0c295c18e1ed7a7d575fd348f96a20e4315a39a61627f3f0a6c060",
   "items": [
+    {
+      "id": "13dddf4d1654",
+      "title": "字幕插件被收录 Neeed 最佳插件之一，跟着 AI 学 SEO",
+      "url": "https://www.v2ex.com/t/1268735",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798604711,
+      "fetched_at": 1798604924,
+      "summary": "之前做的插件才刚上架 Chrome 商店不久，基本上没人用，于是我跟我的 hark 交流怎么推广起来，它就给我推荐了 neeed 网站，登记免费，今天提醒我已经被 Neeed 收录为最佳插件之一，虽然还是没几个人用，但是对我来说是一种惊喜，遇事不决问 AI 总是有新的火花碰撞起来",
+      "summary_zh": "之前做的插件才刚上架 Chrome 商店不久，基本上没人用，于是我跟我的 hark 交流怎么推广起来，它就给我推荐了 neeed 网站，登记免费，今天提醒我已经被 Neeed 收录为最佳插件之一，虽然还是没几个人用，但是对我来说是一种惊喜，遇事不决问 AI 总是有新的火花碰撞起来"
+    },
+    {
+      "id": "0ea10871219e",
+      "title": "【2026.12】 六一云盘免费WebDAV+抽奖活动",
+      "url": "https://www.nodeseek.com/post-1167862-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798604644,
+      "fetched_at": 1798604924,
+      "summary": "我们自2024年起在论坛内赠送免费WebDAV，至今已近3年，累计服务数千坛友。2026.121月1日20:00前注册即获得1年WebDAV权限1月1日20:00前回复本贴参与抽奖，中奖者可二选一升级为长期WebDAV或1年100G容量包，共30个名额云盘地址https://ww",
+      "summary_zh": "我们自2024年起在论坛内赠送免费WebDAV，至今已近3年，累计服务数千坛友。2026.121月1日20:00前注册即获得1年WebDAV权限1月1日20:00前回复本贴参与抽奖，中奖者可二选一升级为长期WebDAV或1年100G容量包，共30个名额云盘地址"
+    },
+    {
+      "id": "e919ca515663",
+      "title": "「欠债」突然发现自己欠了亚马逊好多钱",
+      "url": "https://www.nodeseek.com/post-1167861-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798604627,
+      "fetched_at": 1798604924,
+      "summary": "绷不住了，上回做任务只暂停了，没有删除，没想到它会自动启动。。。。已经提交工单了，希望我还能正常白嫖吧",
+      "summary_zh": "绷不住了，上回做任务只暂停了，没有删除，没想到它会自动启动。。。。已经提交工单了，希望我还能正常白嫖吧"
+    },
     {
       "id": "c0ab796f63c4",
       "title": "muse可以不用，但是不能没有",
@@ -338,32 +377,6 @@
       "title_zh": "有人审核了我的安全检查程序，发现了大约 40 个问题"
     },
     {
-      "id": "de657f6b59ed",
-      "title": "之前论坛上有人卖的200rmb的一个月免费chatgpt pro100兑换码哪儿些人上车了",
-      "url": "https://www.nodeseek.com/post-1166702-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798552451,
-      "fetched_at": 1798553012,
-      "summary": "应该不只我一个人上车之前卖的那个人全是真的并不是骗子",
-      "summary_zh": "应该不只我一个人上车之前卖的那个人全是真的并不是骗子"
-    },
-    {
-      "id": "e71977518bcb",
-      "title": "9刀持续收Claude七天Pro免费链接",
-      "url": "https://www.nodeseek.com/post-1166582-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798549612,
-      "fetched_at": 1798549622,
-      "summary": "一个链接三次机会，价格为9刀，少一个机会按比例减少，大量收购！",
-      "summary_zh": "一个链接三次机会，价格为9刀，少一个机会按比例减少，大量收购！"
-    },
-    {
       "id": "78fb90d1be32",
       "title": "[独立开发] 做了个 Windows 11 原生白噪音 + 动态氛围软件 Calmio（WinUI 3 / Win2D），来 V 站送 20 个兑换码",
       "url": "https://www.v2ex.com/t/1268585",
@@ -697,19 +710,6 @@
       "fetched_at": 1798452224,
       "summary": "Humni AI 启动器，在任何地方，让 AI 快速的给你结果。 [humni.xyz](https://www.humni.xyz/) 欢迎免费试用 **作为感谢早期用户的支持，推出的早鸟价 20% 限时优惠。** ![Humni – AI launcher for Mac](",
       "summary_zh": "Humni AI 启动器，在任何地方，让 AI 快速的给你结果。 [humni.xyz]( 欢迎免费试用 **作为感谢早期用户的支持，推出的早鸟价 20% 限时优惠。** ![Humni – AI launcher for Mac]("
-    },
-    {
-      "id": "310970bb6cd0",
-      "title": "做了个免费的 AI 订阅 163 国官方比价 + 浏览器纯本地 API 测速 / ChatGPT Session 解析工具（含免鉴权 MCP）",
-      "url": "https://www.v2ex.com/t/1268264",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798449961,
-      "fetched_at": 1798452224,
-      "summary": "平时自己和朋友同时用 ChatGPT Plus、Claude Code、Cursor 和各家模型 API，每次续费或者换模型的时候都很头疼： 1. 不同国家 Apple App Store 官方定价差 10%–25%，每次都要现查汇率和含税口径； 2. 到底买 $20/月 套餐还",
-      "summary_zh": "平时自己和朋友同时用 ChatGPT Plus、Claude Code、Cursor 和各家模型 API，每次续费或者换模型的时候都很头疼： 1. 不同国家 Apple App Store 官方定价差 10%–25%，每次都要现查汇率和含税口径； 2. 到底买 $20/月 套餐还"
     },
     {
       "id": "90dabc96cd05",
