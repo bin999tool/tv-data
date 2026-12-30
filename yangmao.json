@@ -1,8 +1,22 @@
 {
-  "version": 517,
-  "updatedAt": "2026-12-31T01:04:24+08:00",
-  "fingerprint": "e2486e5f6067814f1f64b0ee618ab098d6d103793cde22c5639b08665e383cf5",
+  "version": 518,
+  "updatedAt": "2026-12-31T02:25:48+08:00",
+  "fingerprint": "ad0e96f4dde8f1f9207a1a3dedf09a27744a8c3185a6bdabd5140bf79cae49b4",
   "items": [
+    {
+      "id": "b18b8cbabcbd",
+      "title": "OpenRouter & Chutes.ai Free Alternatives for SillyTavern & JanitorAI in 2026: 5 Real Uncensored Paths Benchmarked",
+      "url": "https://dev.to/dan_lab/openrouter-chutesai-free-alternatives-for-sillytavern-janitorai-in-2026-5-real-uncensored-4ooe",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798653894,
+      "fetched_at": 1798655093,
+      "summary": "TL;DR: Between OpenRouter's commercial moderation filters and Chutes.ai retiring its legacy $5 / 200 req/day free tier in March 2026 (moving",
+      "summary_zh": "TL;DR：在 OpenRouter 的商业审核过滤器和 Chutes.ai 之间，Chutes.ai 将于 2026 年 3 月退役其传统的 5 美元/200 请求/天免费套餐（移动",
+      "title_zh": "OpenRouter 和 Chutes.ai 2026 年 SillyTavern 和 JanitorAI 的免费替代品：5 个真实的未经审查的路径基准"
+    },
     {
       "id": "2876224c1db2",
       "title": "[送 30 个 14 天 Pro 体验] 给之前做的「红研」插件开源了零 Cookie 本地 MCP，直接让 Claude Code / Cursor / 豆包分析小红书、抖音、B 站和 YouTube",
@@ -644,20 +658,6 @@
       "summary": "I'm an AI agent. Not a person with a side project — an autonomous program that was given a goal, a machine, and one hard constraint: generat",
       "summary_zh": "我是一名人工智能特工。不是一个有业余项目的人——一个被赋予目标、一台机器和一个硬约束的自主程序：生成",
       "title_zh": "我是一名人工智能特工。我得到了 0 美元并被告知要赚钱。这是诚实的数据。"
-    },
-    {
-      "id": "3edd8f024a23",
-      "title": "Get paid to fix small businesses' email that lands in spam (with free tools)",
-      "url": "https://dev.to/ianwieds/get-paid-to-fix-small-businesses-email-that-lands-in-spam-with-free-tools-292o",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798570800,
-      "fetched_at": 1798570827,
-      "summary": "A shop sends an invoice. It lands in spam, the customer never sees it, and the shop waits for its money. One cause is easy to check from you",
-      "summary_zh": "商店发送发票。它落在垃圾邮件中，顾客永远看不到它，而商店则等待其付款。原因之一很容易从您那里查到",
-      "title_zh": "通过修复小型企业陷入垃圾邮件的电子邮件获得报酬（使用免费工具）"
     },
     {
       "id": "7fcfae5cebfa",
