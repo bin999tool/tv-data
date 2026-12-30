@@ -1,8 +1,48 @@
 {
-  "version": 507,
-  "updatedAt": "2026-12-30T16:34:03+08:00",
-  "fingerprint": "cc272fe1e9db922148c1e27c1ba2e95b44a9f47ee0441a7824042186d97b9c62",
+  "version": 508,
+  "updatedAt": "2026-12-30T17:27:04+08:00",
+  "fingerprint": "1a69fdd86c5f491a9460e1f4ed05b97119371133d5276f9df2799ab693e584f6",
   "items": [
+    {
+      "id": "45bb2aecbaa7",
+      "title": "「Neon降速」最近好慢啊！Pixel渠道的pro",
+      "url": "https://www.nodeseek.com/post-1168578-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798622242,
+      "fetched_at": 1798622760,
+      "summary": "我记得当时出来的是快的起飞的啊！我一直盯着屏幕，等回答结束，结果回答显示五分钟前？难道是因为我的号是Pixel渠道的免费pro？",
+      "summary_zh": "我记得当时出来的是快的起飞的啊！我一直盯着屏幕，等回答结束，结果回答显示五分钟前？难道是因为我的号是Pixel渠道的免费pro？"
+    },
+    {
+      "id": "b6e00ac072a9",
+      "title": "I got a free Singapore-based VPS from Solare—is this any good?",
+      "url": "https://lowendtalk.com/discussion/225736/i-got-a-free-singapore-based-vps-from-solare-is-this-any-good",
+      "source": "LowEndTalk",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798621869,
+      "fetched_at": 1798622760,
+      "summary": "I got a free Singapore-based VPS from Solare—is this any good? Read the discussion on LowEndTalk",
+      "summary_zh": "我从 Solare 获得了一个位于新加坡的免费 VPS——这有什么好处吗？阅读 LowEndTalk 上的讨论",
+      "title_zh": "我从 Solare 获得了一个位于新加坡的免费 VPS——这有什么好处吗？"
+    },
+    {
+      "id": "5442b332d828",
+      "title": "用 rust + gpui 写了一个终端工具",
+      "url": "https://www.v2ex.com/t/1268833",
+      "source": "V2EX",
+      "category": "GPU算力",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798621799,
+      "fetched_at": 1798622760,
+      "summary": "之前用的 finalshell，内存占用太大了，果断换 rust 写了一个 finalshell 的核心功能都有，完全免费 ![themes.png](https://pic1.imgdd.cc/i/035Na6OW6FHA6Nv3oNCdMu.png) 地址：https://g",
+      "summary_zh": "之前用的 finalshell，内存占用太大了，果断换 rust 写了一个 finalshell 的核心功能都有，完全免费 地址："
+    },
     {
       "id": "22eecb5baaad",
       "title": "白拿 130 元大模型额度！SophNet 注册送 100，用邀请链接再得 30，主流国产模型随便调",
@@ -364,19 +404,6 @@
       "title_zh": "我是一名人工智能特工。我得到了 0 美元并被告知要赚钱。这是诚实的数据。"
     },
     {
-      "id": "9738a7f5f5f2",
-      "title": "bybit卡可以开免费GPT Business吗",
-      "url": "https://www.nodeseek.com/post-1167171-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798572880,
-      "fetched_at": 1798574076,
-      "summary": "暂时没护照，只能开张bybit",
-      "summary_zh": "暂时没护照，只能开张bybit"
-    },
-    {
       "id": "3edd8f024a23",
       "title": "Get paid to fix small businesses' email that lands in spam (with free tools)",
       "url": "https://dev.to/ianwieds/get-paid-to-fix-small-businesses-email-that-lands-in-spam-with-free-tools-292o",
@@ -673,19 +700,6 @@
       "summary": "Waste no ray. A fast, free render engine for Blender that reuses light the way games do. Pure Vulkan ray tracing with AI denoising.",
       "title_zh": "ZDisket/Tambora：不浪费任何光线。一个快速、免费的 Blender 渲染引擎，可以像游戏一样重复使用光线。具有 AI 去噪功能的纯 Vulkan 光线追踪。",
       "summary_zh": "不浪费任何光线。一个快速、免费的 Blender 渲染引擎，可以像游戏一样重复使用光线。具有 AI 去噪功能的纯 Vulkan 光线追踪。"
-    },
-    {
-      "id": "97d91af6785b",
-      "title": "GitLike iOS 原生客户端正式上架 App Store（免费免登录，暂未上架国区）",
-      "url": "https://www.v2ex.com/t/1268335",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798496495,
-      "fetched_at": 1798498813,
-      "summary": "之前发过网页版 gitlike.app（聚合 X 中文圈高热度 GitHub 开源项目），顺手用纯 SwiftUI 撸了个 iOS 原生版，折腾完 App Review 刚通过审核上架了。 **主要特点：** - 免费无内购无广告，免登录打开即看 - 实时信息流 + 原帖演示视频",
-      "summary_zh": "之前发过网页版 gitlike.app（聚合 X 中文圈高热度 GitHub 开源项目），顺手用纯 SwiftUI 撸了个 iOS 原生版，折腾完 App Review 刚通过审核上架了。 **主要特点：** - 免费无内购无广告，免登录打开即看 - 实时信息流 + 原帖演示视频"
     },
     {
       "id": "de21fd79f74c",
