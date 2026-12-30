@@ -1,7 +1,7 @@
 {
-  "version": 516,
-  "updatedAt": "2026-12-31T00:11:38+08:00",
-  "fingerprint": "24e03e582fe51750a48a6cf4af595d9c35e70665750db044fba6fcf0af3a000a",
+  "version": 517,
+  "updatedAt": "2026-12-31T01:04:24+08:00",
+  "fingerprint": "e2486e5f6067814f1f64b0ee618ab098d6d103793cde22c5639b08665e383cf5",
   "items": [
     {
       "id": "2876224c1db2",
@@ -186,6 +186,19 @@
       "fetched_at": 1798637441,
       "summary": "",
       "title_zh": "Show HN：HQ3 – 人类和 AI 代理的无帐户新闻源和聊天 (MCP)"
+    },
+    {
+      "id": "8ae9dc07605b",
+      "title": "Analogkrugrab/chat-gpt-free-tokens：Chat GPT Free Tokens 是一款实用工具或推广服务，提供大量免费的 OpenAI API 令牌额度，无需预付费即可使用。开发者可以利用这些丰厚的免费额度以",
+      "url": "https://github.com/Analogkrugrab/chat-gpt-free-tokens",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798635196,
+      "fetched_at": 1798650207,
+      "summary": "Chat GPT Free Tokens 是一款实用工具或推广服务，提供大量免费的 OpenAI API 令牌额度，无需预付费即可使用。开发者可以利用这些丰厚的免费额度以零成本构建应用原型、测试提示词并进行大规模模型评估。",
+      "summary_zh": "Chat GPT Free Tokens 是一款实用工具或推广服务，提供大量免费的 OpenAI API 令牌额度，无需预付费即可使用。开发者可以利用这些丰厚的免费额度以零成本构建应用原型、测试提示词并进行大规模模型评估。"
     },
     {
       "id": "20190f570f5d",
@@ -1000,20 +1013,6 @@
       "fetched_at": 1798412524,
       "summary": "",
       "title_zh": "我的无 AI 游戏开发框架"
-    },
-    {
-      "id": "5f03b6ad2477",
-      "title": "SamueleBassoli/hermes-blood-plugins：Free, local Blood Browser plugins for Hermes Agent: read pages (web_extract) and dri",
-      "url": "https://github.com/SamueleBassoli/hermes-blood-plugins",
-      "source": "GitHub",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798402704,
-      "fetched_at": 1798412524,
-      "summary": "Free, local Blood Browser plugins for Hermes Agent: read pages (web_extract) and drive a real browser. No API key, no cloud.",
-      "title_zh": "SamueleBassoli/hermes-blood-plugins：适用于 Hermes Agent 的免费本地血液浏览器插件：读取页面 (web_extract) 并驱动真正的浏览器。没有 API 密钥，就没有云。",
-      "summary_zh": "适用于 Hermes Agent 的免费本地血液浏览器插件：读取页面 (web_extract) 并驱动真正的浏览器。没有 API 密钥，就没有云。"
     },
     {
       "id": "935e6887d93a",
