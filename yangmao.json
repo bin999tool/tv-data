@@ -1,8 +1,35 @@
 {
-  "version": 504,
-  "updatedAt": "2026-12-30T13:28:53+08:00",
-  "fingerprint": "c19696ad6089676703193e415fcc9735078b390bc284c18938daf0640d4b9db6",
+  "version": 505,
+  "updatedAt": "2026-12-30T14:20:32+08:00",
+  "fingerprint": "573eb03e3da5c560e02cf5073d43b21e93df2ece08cc8339a23e3134ab7d4cb4",
   "items": [
+    {
+      "id": "ec658e3da071",
+      "title": "中国的大模型被限制了芯片，但是 Gemini 给送了年货吗",
+      "url": "https://www.v2ex.com/t/1268762",
+      "source": "V2EX",
+      "category": "AI额度与工具",
+      "price": "",
+      "expiry": "2026-12-30",
+      "ts": 1798611133,
+      "fetched_at": 1798611582,
+      "summary": "Gemini 都被黑，可能 2027 年只是个开始 ![](https://picui.ogmua.cn/s1/2026/12/30/6b349f4a7fae4.webp)",
+      "summary_zh": "Gemini 都被黑，可能 2027 年只是个开始"
+    },
+    {
+      "id": "7a4343a59215",
+      "title": "Open-Sourcing a 50-State US Bill of Sale Template & Modeling Quirky DMV Rules in JSON",
+      "url": "https://dev.to/marvin_tang_452549f89dc7c/open-sourcing-a-50-state-us-bill-of-sale-template-modeling-quirky-dmv-rules-in-json-3d4",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798610517,
+      "fetched_at": 1798611582,
+      "summary": "When building JustBillOfSale —a browser-local US Letter PDF bill of sale generator where blank printable templates are $0 free with no accou",
+      "summary_zh": "在构建JustBillOfSale时——这是一个基于浏览器的美国信纸尺寸PDF买卖契约生成器，提供免费的空白可打印模板，无需注册账户。",
+      "title_zh": "开源美国 50 个州的销售单模板并以 JSON 格式对奇特的 DMV 规则进行建模"
+    },
     {
       "id": "e08ac2e8cd94",
       "title": "【免费送】PanStar 积分抽奖流量抵扣券",
@@ -212,8 +239,8 @@
       "ts": 1798592756,
       "fetched_at": 1798608475,
       "summary": "docs: remove mockfly tool after they stopped the free tier",
-      "summary_zh": "文档：在停止免费层后删除mockfly工具",
-      "title_zh": "免费服务清单更新：文档：在停止免费层后删除mockfly工具"
+      "title_zh": "免费服务清单更新：文档：在停止免费层后删除mockfly工具",
+      "summary_zh": "文档：在停止免费层后删除mockfly工具"
     },
     {
       "id": "5075e90fe40e",
@@ -581,20 +608,6 @@
       "summary_zh": "我做了个[双页书房]( 220 本书。读到长句，可以就地看中文，也能切回纯英文。 免登录，免费读。每个公网 IP 每天可下载 1 本双语 EPUB。"
     },
     {
-      "id": "ca6a421cc1b2",
-      "title": "Hermes Agent Cost: What My Small AI Assistant Costs to Run",
-      "url": "https://dev.to/entinco/hermes-agent-cost-what-my-small-ai-assistant-costs-to-run-5101",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798525914,
-      "fetched_at": 1798530079,
-      "summary": "In short Running Hermes Agent costs the model tokens plus the server it runs on; the agent itself is free and open source. Every step of a t",
-      "title_zh": "Hermes 代理成本：我的小型 AI 助手的运行成本是多少",
-      "summary_zh": "简而言之，运行 Hermes Agent 需要花费模型代币以及运行它的服务器；该代理本身是免费且开源的。 t的每一步"
-    },
-    {
       "id": "db2be20c3a8e",
       "title": "花了半年做了个浏览器本地编辑 PDF 的工具，送 20 个终身 License",
       "url": "https://www.v2ex.com/t/1268435",
@@ -740,19 +753,6 @@
       "fetched_at": 1798474699,
       "summary": "大家好，我做了个 Mac 上的视频翻译和配音 App，叫妙小兽（MeloMonster）。目前还在外部测试阶段，欢迎大家通过 TestFlight 免费体验。 现在从导入、翻译配音，到逐句校对、剪辑和导出，都能在妙小兽里做完。 ![妙小兽剪辑界面，左边选口型同步对象，右边统一音色",
       "summary_zh": "大家好，我做了个 Mac 上的视频翻译和配音 App，叫妙小兽（MeloMonster）。目前还在外部测试阶段，欢迎大家通过 TestFlight 免费体验。 现在从导入、翻译配音，到逐句校对、剪辑和导出，都能在妙小兽里做完。"
-    },
-    {
-      "id": "59d058c531b1",
-      "title": "拼读猫, 又一款给小学生用的英语学习工具!",
-      "url": "https://www.v2ex.com/t/1268299",
-      "source": "V2EX",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798464466,
-      "fetched_at": 1798465492,
-      "summary": "[拼读猫](https://pindumao.com/) 是我开发的一个英语学习网站，适合给小学生英语磨耳朵,练口语, 记单词, 课后听写. 还有几款免费好玩的游戏! 包含了剑桥 KET 级别的 1700+单词, 也包含国内多版本教材的单词. 有高品质的音频和配图. 欢迎使用!",
-      "summary_zh": "[拼读猫]( 是我开发的一个英语学习网站，适合给小学生英语磨耳朵,练口语, 记单词, 课后听写. 还有几款免费好玩的游戏! 包含了剑桥 KET 级别的 1700+单词, 也包含国内多版本教材的单词. 有高品质的音频和配图. 欢迎使用!"
     },
     {
       "id": "21835c75f887",
@@ -1178,20 +1178,6 @@
       "fetched_at": 1798056423,
       "summary": "",
       "title_zh": "Show HN：免费网站技能，建立一个运行成本为 0 美元的网站的技能"
-    },
-    {
-      "id": "2d01bfc001c0",
-      "title": "Free, signed PHP 7.4 security updates for CentOS 7 (rebuild of Remi's latest PHP 7.4)",
-      "url": "https://lowendtalk.com/discussion/225424/free-signed-php-7-4-security-updates-for-centos-7-rebuild-of-remi-039-s-latest-php-7-4",
-      "source": "LowEndTalk",
-      "category": "服务器与容器",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798004550,
-      "fetched_at": 1798009736,
-      "summary": "If you still have CentOS 7 servers running sites on Remi's PHP 7.4, you have probably noticed that Remi's CentOS 7 repository stopped at 7.4",
-      "title_zh": "适用于 CentOS 7 的免费签名 PHP 7.4 安全更新（Remi 最新 PHP 7.4 的重建）",
-      "summary_zh": "如果您仍然有 CentOS 7 服务器在 Remi 的 PHP 7.4 上运行站点，您可能已经注意到 Remi 的 CentOS 7 存储库停止在 7.4 上"
     }
   ],
   "held": []
