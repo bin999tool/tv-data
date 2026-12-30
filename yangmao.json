@@ -1,8 +1,22 @@
 {
-  "version": 519,
-  "updatedAt": "2026-12-31T03:26:30+08:00",
-  "fingerprint": "8125d7dfbdcdf1755c7587443c1c50a09af33e78df1b7df24462773a8746fd21",
+  "version": 520,
+  "updatedAt": "2026-12-31T05:00:02+08:00",
+  "fingerprint": "78209d09383d85f95f8397145906df02ed14c1c84a13fcc40d53a2d1c0651f29",
   "items": [
+    {
+      "id": "cd98660661de",
+      "title": "Build Your 2026 Archive: Seven Free Tools for Freelancers and Agencies",
+      "url": "https://dev.to/coledonmedia/build-your-2026-archive-five-free-tools-for-freelancers-and-agencies-11ip",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798662932,
+      "fetched_at": 1798664348,
+      "summary": "This is a submission for the DEV New Year Challenge: Build Your 2026 Archive What I Built I'm Cole Don. I run Cole Don Media, a web design,",
+      "summary_zh": "这是 DEV 新年挑战赛的提交内容：构建你的 2026 年档案 我构建了什么 我是 Cole Don。我经营 Cole Don Media，一家网页设计公司，",
+      "title_zh": "构建您的 2026 年档案：为自由职业者和机构提供的七种免费工具"
+    },
     {
       "id": "521ac600c12c",
       "title": "The $0 Archive: 114 Entries, 0 Followers, and the Rules My Losses Bought",
@@ -42,8 +56,8 @@
       "ts": 1798657864,
       "fetched_at": 1798658724,
       "summary": "Merry Read the discussion on LowEndTalk",
-      "summary_zh": "Merry 阅读 LowEndTalk 上的讨论",
-      "title_zh": "@giveaway：Merry 阅读 LowEndTalk 上的讨论"
+      "title_zh": "@giveaway：Merry 阅读 LowEndTalk 上的讨论",
+      "summary_zh": "Merry 阅读 LowEndTalk 上的讨论"
     },
     {
       "id": "b18b8cbabcbd",
@@ -660,18 +674,18 @@
       "title_zh": "在构建免费 API 之前检查许可证"
     },
     {
-      "id": "5706f8d5aff1",
-      "title": "A 2022 Mercedes GLE 350 has 7 NHTSA recalls, split across \"GLE350\" and \"GLE 350\"",
-      "url": "https://dev.to/signaldata-lab/a-2022-mercedes-gle-350-has-7-nhtsa-recalls-split-across-gle350-and-gle-350-4f5d",
-      "source": "Dev.to",
-      "category": "其他免费",
+      "id": "4fa2354892c8",
+      "title": "kantiai/kanti-android-voice：Kanti Voice: a free, open source English voice and article reader for Android. Works offline",
+      "url": "https://github.com/kantiai/kanti-android-voice",
+      "source": "GitHub",
+      "category": "AI额度与工具",
       "price": "免费",
       "expiry": "",
-      "ts": 1798580773,
-      "fetched_at": 1798581910,
-      "summary": "If you look up vehicle recalls with NHTSA's free API (no key needed), a \"nothing found\" answer can mean two different things: the model has",
-      "summary_zh": "如果您使用 NHTSA 的免费 API（无需密钥）查找车辆召回情况，“未找到”答案可能意味着两种不同的情况：该型号有",
-      "title_zh": "2022 款 Mercedes GLE 350 已被 NHTSA 召回 7 次，分别为“GLE350”和“GLE 350”"
+      "ts": 1798579905,
+      "fetched_at": 1798664348,
+      "summary": "Kanti Voice: a free, open source English voice and article reader for Android. Works offline.",
+      "title_zh": "kantiai/kanti-android-voice：Kanti Voice：适用于 Android 的免费开源英语语音和文章阅读器。离线工作。",
+      "summary_zh": "Kanti Voice：适用于 Android 的免费开源英语语音和文章阅读器。离线工作。"
     },
     {
       "id": "7fcfae5cebfa",
@@ -986,20 +1000,6 @@
       "fetched_at": 1798445092,
       "summary": "",
       "title_zh": "Show HN：ToTheCent – 免费每日猜价游戏"
-    },
-    {
-      "id": "1b8809c77545",
-      "title": "MoverShackle91/paramount-plus-premium：Paramount+ Premium is Paramount's top-tier subscription plan that provides ad-free",
-      "url": "https://github.com/MoverShackle91/paramount-plus-premium",
-      "source": "GitHub",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798421403,
-      "fetched_at": 1798512003,
-      "summary": "Paramount+ Premium is Paramount's top-tier subscription plan that provides ad-free on-demand streaming in up to 4K Ultra HD with HDR10, Dolb",
-      "title_zh": "MoverShackle91/paramount-plus-premium：Paramount+ Premium 是派拉蒙的顶级订阅计划，可提供高达 4K 超高清、HDR10、Dolb 的无广告点播流媒体服务",
-      "summary_zh": "Paramount+ Premium 是派拉蒙的顶级订阅计划，可提供高达 4K 超高清、HDR10、Dolb 的无广告点播流媒体服务"
     },
     {
       "id": "89b0b9948d63",
