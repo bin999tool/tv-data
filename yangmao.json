@@ -1,8 +1,35 @@
 {
-  "version": 520,
-  "updatedAt": "2026-12-31T05:00:02+08:00",
-  "fingerprint": "78209d09383d85f95f8397145906df02ed14c1c84a13fcc40d53a2d1c0651f29",
+  "version": 521,
+  "updatedAt": "2026-12-31T05:39:45+08:00",
+  "fingerprint": "4b3713698132d7f940ffa5c8a69addfc116443adc7c8cd4c1019c808f6abdd9c",
   "items": [
+    {
+      "id": "47e210300467",
+      "title": "Kreate v0.36.0 — Free Desktop App (No Ads, No Login)",
+      "url": "https://dev.to/knoxxr/kreate-v0360-free-desktop-app-no-ads-no-login-574n",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798665203,
+      "fetched_at": 1798666730,
+      "summary": "Kreate is part of Minary Studio — a collection of free desktop utilities and zero-install 3D web simulators with zero ads, no sign-up, and n",
+      "summary_zh": "Kreate 是 Minary Studio 的一部分，Minary Studio 是免费桌面实用程序和零安装 3D Web 模拟器的集合，具有零广告、无需注册和 n",
+      "title_zh": "Kreate v0.36.0 — 免费桌面应用程序（无广告，无需登录）"
+    },
+    {
+      "id": "783e781ef7ec",
+      "title": "URnetwork 被薅秃了 免费号只能用app",
+      "url": "https://www.nodeseek.com/post-1169699-1",
+      "source": "NodeSeek",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "2027-01-25",
+      "ts": 1798665130,
+      "fetched_at": 1798666730,
+      "summary": "URnetwork官方文档和12-28的官方推文都确认了这件事。从12-26起，托管代理只给URPro（$5/月），免费账号不能再新建代理。12-26之前就绑了邮箱或手机的免费账号可以保留1个HTTPS代理，只能用到2027-01-25。免费VPNapp每天30GiB不变。",
+      "summary_zh": "URnetwork官方文档和12-28的官方推文都确认了这件事。从12-26起，托管代理只给URPro（$5/月），免费账号不能再新建代理。12-26之前就绑了邮箱或手机的免费账号可以保留1个HTTPS代理，只能用到2027-01-25。免费VPNapp每天30GiB不变。"
+    },
     {
       "id": "cd98660661de",
       "title": "Build Your 2026 Archive: Seven Free Tools for Freelancers and Agencies",
@@ -579,19 +606,6 @@
       "title_zh": "无困惑计划测试：如何每天进行 3 次专业搜索而不浪费它们"
     },
     {
-      "id": "f2f449af80a5",
-      "title": "好久没用小红卡，发现手机号码已经寄了",
-      "url": "https://www.nodeseek.com/post-1167964-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798607804,
-      "fetched_at": 1798608475,
-      "summary": "Globe忘记保号已经寄了，小红卡倒是还在还免费升级了一下卡，现在这卡还会有概率跳kyc么，号码寄了有啥影响吗",
-      "summary_zh": "Globe忘记保号已经寄了，小红卡倒是还在还免费升级了一下卡，现在这卡还会有概率跳kyc么，号码寄了有啥影响吗"
-    },
-    {
       "id": "10b142c67590",
       "title": "Claude Opus 5.6 重构 Mac 应用 按 app 转发流量 开放全套源码，支持无痕 送 10 个 减 100 % 优惠码",
       "url": "https://www.v2ex.com/t/1268737",
@@ -658,20 +672,6 @@
       "summary": "docs: remove mockfly tool after they stopped the free tier",
       "title_zh": "免费服务清单更新：文档：在停止免费层后删除mockfly工具",
       "summary_zh": "文档：在停止免费层后删除mockfly工具"
-    },
-    {
-      "id": "e3ffc0eea53b",
-      "title": "Check the licence before you build on a free API",
-      "url": "https://dev.to/freewebtoolshub/check-the-licence-before-you-build-on-a-free-api-40ih",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798581241,
-      "fetched_at": 1798581910,
-      "summary": "Free APIs are a great way to ship small browser tools, but \"free\" does not always mean \"free for a site with ads\". I learned to check four t",
-      "summary_zh": "免费 API 是提供小型浏览器工具的好方法，但“免费”并不总是意味着“对于带有广告的网站免费”。我学会了检查四个t",
-      "title_zh": "在构建免费 API 之前检查许可证"
     },
     {
       "id": "4fa2354892c8",
