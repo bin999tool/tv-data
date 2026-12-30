@@ -1,8 +1,87 @@
 {
-  "version": 503,
-  "updatedAt": "2026-12-30T12:29:37+08:00",
-  "fingerprint": "66a59c05df0c295c18e1ed7a7d575fd348f96a20e4315a39a61627f3f0a6c060",
+  "version": 504,
+  "updatedAt": "2026-12-30T13:28:53+08:00",
+  "fingerprint": "c19696ad6089676703193e415fcc9735078b390bc284c18938daf0640d4b9db6",
   "items": [
+    {
+      "id": "e08ac2e8cd94",
+      "title": "【免费送】PanStar 积分抽奖流量抵扣券",
+      "url": "https://www.nodeseek.com/post-1167982-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "2027-02-24",
+      "ts": 1798608439,
+      "fetched_at": 1798608475,
+      "summary": "PanStar积分抽奖抽出来的，自己用不上，放着过期也是浪费，送给有需要的MJJ。地区产品单张流量数量最早到期时间🇭🇰香港HKPro64GiB12027/02/24🇭🇰香港HKPro20GiB12027/02/08🇭🇰香港HKStandard50GiB12027/01/24🇭🇰香",
+      "summary_zh": "PanStar积分抽奖抽出来的，自己用不上，放着过期也是浪费，送给有需要的MJJ。地区产品单张流量数量最早到期时间🇭🇰香港HKPro64GiB12027/02/24🇭🇰香港HKPro20GiB12027/02/08🇭🇰香港HKStandard50GiB12027/01/24🇭🇰香"
+    },
+    {
+      "id": "4c1ca9386c88",
+      "title": "天塌了，这岂不是要重开了！",
+      "url": "https://www.nodeseek.com/post-1167975-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798608251,
+      "fetched_at": 1798608475,
+      "summary": "阿里云国际开的抢占式HK在用上个月心血来潮开了阿里百炼大模型于是忘了关「免费档用完即停」一不小心超了20U本着低成本享受就完事儿的心理，这岂不是要重开账号了",
+      "summary_zh": "阿里云国际开的抢占式HK在用上个月心血来潮开了阿里百炼大模型于是忘了关「免费档用完即停」一不小心超了20U本着低成本享受就完事儿的心理，这岂不是要重开账号了"
+    },
+    {
+      "id": "f3820d1c9168",
+      "title": "Perplexity Free Plan Test: How to Spend 3 Pro Searches a Day Without Wasting Them",
+      "url": "https://dev.to/signaldeck/perplexity-free-plan-test-how-to-spend-3-pro-searches-a-day-without-wasting-them-1d8p",
+      "source": "Dev.to",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798608009,
+      "fetched_at": 1798608475,
+      "summary": "The biggest risk in AI research is a confident answer with sources that do not exist. Perplexity's free plan offers basic search with almost",
+      "summary_zh": "人工智能研究中最大的风险是对不存在的来源给出自信的答案。 Perplexity 的免费计划提供基本搜索，几乎",
+      "title_zh": "无困惑计划测试：如何每天进行 3 次专业搜索而不浪费它们"
+    },
+    {
+      "id": "f2f449af80a5",
+      "title": "好久没用小红卡，发现手机号码已经寄了",
+      "url": "https://www.nodeseek.com/post-1167964-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798607804,
+      "fetched_at": 1798608475,
+      "summary": "Globe忘记保号已经寄了，小红卡倒是还在还免费升级了一下卡，现在这卡还会有概率跳kyc么，号码寄了有啥影响吗",
+      "summary_zh": "Globe忘记保号已经寄了，小红卡倒是还在还免费升级了一下卡，现在这卡还会有概率跳kyc么，号码寄了有啥影响吗"
+    },
+    {
+      "id": "4c5e9c3c6a9c",
+      "title": "dot白嫖astra6.2ultra还能行吗",
+      "url": "https://www.nodeseek.com/post-1167961-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798607707,
+      "fetched_at": 1798608475,
+      "summary": "大家什么情况",
+      "summary_zh": "大家什么情况"
+    },
+    {
+      "id": "10b142c67590",
+      "title": "Claude Opus 5.6 重构 Mac 应用 按 app 转发流量 开放全套源码，支持无痕 送 10 个 减 100 % 优惠码",
+      "url": "https://www.v2ex.com/t/1268737",
+      "source": "V2EX",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798604969,
+      "fetched_at": 1798608475,
+      "summary": "自己做的 Mac 小工具 [appidge 类似 proxifier](https://appidge.com/) 原因是开发时候 1. 软件开发工具代理得挨个配置 太麻烦了，然后就找到了 proxifier 但略贵， 还黑盒。 2. 用 codex claude 的时候配置代理",
+      "summary_zh": "自己做的 Mac 小工具 [appidge 类似 proxifier]( 原因是开发时候 1. 软件开发工具代理得挨个配置 太麻烦了，然后就找到了 proxifier 但略贵， 还黑盒。 2. 用 codex claude 的时候配置代理"
+    },
     {
       "id": "13dddf4d1654",
       "title": "字幕插件被收录 Neeed 最佳插件之一，跟着 AI 学 SEO",
@@ -121,6 +200,20 @@
       "fetched_at": 1798595253,
       "summary": "这是前几天晚上成功抢到后让AI帮我开机测试的结论。总之当时那是真的，抢到后又是API又是OAuth的，网页ssh上不去，堪称超级折腾，最后还是网页设置密码才开出来部分信息。今天一大早查排队状态时候，网页顶部挂着：免费机随时关机的信息。可见是有点跑路迹象了，怀疑是车库创业，总之这东",
       "summary_zh": "这是前几天晚上成功抢到后让AI帮我开机测试的结论。总之当时那是真的，抢到后又是API又是OAuth的，网页ssh上不去，堪称超级折腾，最后还是网页设置密码才开出来部分信息。今天一大早查排队状态时候，网页顶部挂着：免费机随时关机的信息。可见是有点跑路迹象了，怀疑是车库创业，总之这东"
+    },
+    {
+      "id": "f884fb41eb9e",
+      "title": "免费服务清单更新：docs: remove mockfly tool after they stopped the free tier",
+      "url": "https://github.com/ripienaar/free-for-dev/commit/5a21649425589108b61c8fbf81da0cd57743049c",
+      "source": "free-for-dev",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798592756,
+      "fetched_at": 1798608475,
+      "summary": "docs: remove mockfly tool after they stopped the free tier",
+      "summary_zh": "文档：在停止免费层后删除mockfly工具",
+      "title_zh": "免费服务清单更新：文档：在停止免费层后删除mockfly工具"
     },
     {
       "id": "5075e90fe40e",
@@ -285,6 +378,20 @@
       "summary_zh": "Free Fire 钻石生成器 — 生成有效的 Free Fire 钻石代币，并使用基于 JWT 和 API 检查构建的简单工具包验证帐户。"
     },
     {
+      "id": "4294f6d7ef79",
+      "title": "upperlayershed38/osu-aim-assist-free：Osu Aim Assist Free — Precision Tracking Tool for Windows PC 2026 — Free osu aim as",
+      "url": "https://github.com/upperlayershed38/osu-aim-assist-free",
+      "source": "GitHub",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798556202,
+      "fetched_at": 1798608475,
+      "summary": "Osu Aim Assist Free — Precision Tracking Tool for Windows PC 2026 — Free osu aim assist tool for Windows 10/11 with adjustable assist streng",
+      "title_zh": "upperlayershed38/osu-aim-assist-free：Osu Aim Assist Free — 适用于 Windows PC 2026 的精确跟踪工具 — 适用于 Windows 10/11 的免费 osu 目标辅助工",
+      "summary_zh": "Osu Aim Assist Free — 适用于 Windows PC 2026 的精确跟踪工具 — 适用于 Windows 10/11 的免费 osu 目标辅助工具，具有可调节辅助强度"
+    },
+    {
       "id": "98bb161d892b",
       "title": "Seatingchartly：免费在线座位表，婚礼桌位和教室座位都能排",
       "url": "https://www.v2ex.com/t/1268615",
@@ -312,18 +419,6 @@
       "summary_zh": "Bitcoin Price Tracker 2026 – Live Crypto Charts and Alerts for Windows — 适用于 Windows 10/11 的免费比特币价格跟踪器：关注实时 BTC 和 c"
     },
     {
-      "id": "5963107abcb8",
-      "title": "【公益邮箱】四号信箱 · Mailbox No. 4 免费开放注册",
-      "url": "https://www.nodeseek.com/post-1166810-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798555578,
-      "fetched_at": 1798556074,
-      "summary": ""
-    },
-    {
       "id": "334e962f6db9",
       "title": "给小朋友做了个 3D 石膏娃娃 App，我和朋友先玩上头了（送 5 个终身码，需求多再加 10 个）",
       "url": "https://www.v2ex.com/t/1268601",
@@ -335,32 +430,6 @@
       "fetched_at": 1798556074,
       "summary": "ios 版入口：https://apps.apple.com/cn/app/id6843831021 本来是给家里小朋友买的石膏娃娃：每次涂都要腾桌子、铺报纸、摆颜料，画错一笔擦不掉，试两次就泄气。干脆做了个数字版放 iPad 上，结果我和朋友两个成年人先玩上头了 —— 一人挑一",
       "summary_zh": "ios 版入口： 本来是给家里小朋友买的石膏娃娃：每次涂都要腾桌子、铺报纸、摆颜料，画错一笔擦不掉，试两次就泄气。干脆做了个数字版放 iPad 上，结果我和朋友两个成年人先玩上头了 —— 一人挑一"
-    },
-    {
-      "id": "e4cc740fd0c4",
-      "title": "【白嫖】GPT Plus&Pro用户送10刀额度活动",
-      "url": "https://www.nodeseek.com/post-1166721-1",
-      "source": "NodeSeek",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798552955,
-      "fetched_at": 1798553012,
-      "summary": "隔壁看到的刚刚领完，Adobe插件的活动，（建议用US节点在电脑领取！）1️⃣打开链接安装插件并登录或注册Adobe账户https://chatgpt.com/plugins/plugin_asdk_app_69312da8e4dc81919370cb86fd172b6c2️⃣在",
-      "summary_zh": "隔壁看到的刚刚领完，Adobe插件的活动，（建议用US节点在电脑领取！）1️⃣打开链接安装插件并登录或注册Adobe账户"
-    },
-    {
-      "id": "977983f0667c",
-      "title": "[NQ+TQ]Devsky 免费 VPS 实测：4核8G 巴黎机",
-      "url": "https://www.nodeseek.com/post-1166716-1",
-      "source": "NodeSeek",
-      "category": "服务器与容器",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798552832,
-      "fetched_at": 1798553012,
-      "summary": "NodeQuality💻基本信息++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[1m硬件质量体检报告：[36m46.193.*.*[0m[4mhttps://gith",
-      "summary_zh": "NodeQuality💻基本信息++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++[1m硬件质量体检报告：[36m46.193.*.*[0m[4m"
     },
     {
       "id": "6fbf2d2c73cf",
@@ -445,17 +514,18 @@
       "title_zh": "使用这些免费的人工智能工具降低成本"
     },
     {
-      "id": "01206abfee1c",
-      "title": "【0元出】ISVORO 香港HKT动态家宽 1C512M/1T 到期1.10 只收push费10",
-      "url": "https://www.nodeseek.com/post-1166068-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
+      "id": "ce10367e45a9",
+      "title": "andrew-babo/gflow4ai：GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any M",
+      "url": "https://github.com/andrew-babo/gflow4ai",
+      "source": "GitHub",
+      "category": "AI额度与工具",
       "price": "免费",
-      "expiry": "2027-01-10",
-      "ts": 1798536757,
-      "fetched_at": 1798536793,
-      "summary": "ISVORO香港HKT动态家宽，放生价：0元出，买家承担push费10RMB，先到先得。配置（客户区口径）：1核/512M/6GB盘带宽300M流量1TB/月到期2027-01-10，到期不续，要不要续自己判断网络：入站NAT共享IP（103.138.72.79段）出口HKT动态",
-      "summary_zh": "ISVORO香港HKT动态家宽，放生价：0元出，买家承担push费10RMB，先到先得。配置（客户区口径）：1核/512M/6GB盘带宽300M流量1TB/月到期2027-01-10，到期不续，要不要续自己判断网络：入站NAT共享IP（103.138.72.79段）出口HKT动态"
+      "expiry": "",
+      "ts": 1798537649,
+      "fetched_at": 1798608475,
+      "summary": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos wi",
+      "title_zh": "andrew-babo/gflow4ai：GFlow for AI Agents — 一个免费的开源 Windows 工作室，可让 Claude、ChatGPT、Cursor 或任何 MCP/REST 代理通过以下方式创建图像和视频",
+      "summary_zh": "GFlow for AI Agents — 一个免费的开源 Windows 工作室，可让 Claude、ChatGPT、Cursor 或任何 MCP/REST 代理通过以下方式创建图像和视频"
     },
     {
       "id": "31495080e2cb",
@@ -564,18 +634,18 @@
       "summary_zh": "最近做了一个面向音乐制作、扒谱和 AI 音乐二次编曲的在线工具 VinylMIDI。 免费浏览器端钢琴卷帘编辑器（免登录直接用）： 音频转多轨 MIDI 入口："
     },
     {
-      "id": "8d826407b9bb",
-      "title": "VIBE Sentinel: moderation, tickets, leveling and giveaways in one free Discord bot",
-      "url": "https://dev.to/vibesdcofficial/vibe-sentinel-moderation-tickets-leveling-and-giveaways-in-one-free-discord-bot-20mo",
-      "source": "Dev.to",
-      "category": "服务器与容器",
+      "id": "0096a7f4c176",
+      "title": "ZDisket/Tambora：Waste no ray. A fast, free render engine for Blender that reuses light the way games do. Pure Vulkan ray",
+      "url": "https://github.com/ZDisket/Tambora",
+      "source": "GitHub",
+      "category": "AI额度与工具",
       "price": "免费",
       "expiry": "",
-      "ts": 1798497005,
-      "fetched_at": 1798498813,
-      "summary": "I've been building a Discord bot called VIBE Sentinel for my own server, and it's now open to anyone who wants to try it. It's pre-alpha and",
-      "summary_zh": "我一直在为我自己的服务器构建一个名为 VIBE Sentinel 的 Discord 机器人，现在它向任何想要尝试的人开放。这是预阿尔法和",
-      "title_zh": "VIBE Sentinel：在一个免费的 Discord 机器人中进行审核、门票、升级和赠品"
+      "ts": 1798497012,
+      "fetched_at": 1798608475,
+      "summary": "Waste no ray. A fast, free render engine for Blender that reuses light the way games do. Pure Vulkan ray tracing with AI denoising.",
+      "title_zh": "ZDisket/Tambora：不浪费任何光线。一个快速、免费的 Blender 渲染引擎，可以像游戏一样重复使用光线。具有 AI 去噪功能的纯 Vulkan 光线追踪。",
+      "summary_zh": "不浪费任何光线。一个快速、免费的 Blender 渲染引擎，可以像游戏一样重复使用光线。具有 AI 去噪功能的纯 Vulkan 光线追踪。"
     },
     {
       "id": "97d91af6785b",
@@ -616,6 +686,20 @@
       "fetched_at": 1798477968,
       "summary": "",
       "title_zh": "我按照日常任务整理了 5k 个免费的开源 GitHub 工具"
+    },
+    {
+      "id": "fc088687e346",
+      "title": "aisarva-labs/thekitiki：The Kitiki: free, open-source skills, prompts and Blender code for making 3D explainer films with",
+      "url": "https://github.com/aisarva-labs/thekitiki",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798476881,
+      "fetched_at": 1798608475,
+      "summary": "The Kitiki: free, open-source skills, prompts and Blender code for making 3D explainer films with AI agents",
+      "title_zh": "aisarva-labs/thekitiki：Kitiki：使用 AI 代理制作 3D 解说电影的免费开源技能、提示和 Blender 代码",
+      "summary_zh": "Kitiki：使用 AI 代理制作 3D 解说电影的免费开源技能、提示和 Blender 代码"
     },
     {
       "id": "f782053cf44c",
@@ -697,19 +781,6 @@
       "summary": "Send SMS from your own systems through your own Android phone and SIM. Self-hosted, free and open source.",
       "title_zh": "mohammedkmo/simrelay：通过您自己的 Android 手机和 SIM 卡从您自己的系统发送短信。自托管、免费且开源。",
       "summary_zh": "通过您自己的 Android 手机和 SIM 卡从您自己的系统发送短信。自托管、免费且开源。"
-    },
-    {
-      "id": "daa181664254",
-      "title": "Humni AI 启动器，在任何应用划词、截图直接让 AI 给你预期的结果。",
-      "url": "https://www.v2ex.com/t/1268269",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798451381,
-      "fetched_at": 1798452224,
-      "summary": "Humni AI 启动器，在任何地方，让 AI 快速的给你结果。 [humni.xyz](https://www.humni.xyz/) 欢迎免费试用 **作为感谢早期用户的支持，推出的早鸟价 20% 限时优惠。** ![Humni – AI launcher for Mac](",
-      "summary_zh": "Humni AI 启动器，在任何地方，让 AI 快速的给你结果。 [humni.xyz]( 欢迎免费试用 **作为感谢早期用户的支持，推出的早鸟价 20% 限时优惠。** ![Humni – AI launcher for Mac]("
     },
     {
       "id": "90dabc96cd05",
@@ -877,20 +948,6 @@
       "summary_zh": "当我酿造时，我想在我的食谱旁边放一个计时器，因为我是一名开发人员，所以我想我应该自己制作一个。我知道已经有"
     },
     {
-      "id": "d66488d6526a",
-      "title": "免费服务清单更新：Add Peekgate to Testing",
-      "url": "https://github.com/ripienaar/free-for-dev/commit/43844f6a29fca26e607e509a31ba3887a844d719",
-      "source": "free-for-dev",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798358620,
-      "fetched_at": 1798399500,
-      "summary": "Add Peekgate to Testing",
-      "title_zh": "免费服务清单更新：将 Peekgate 添加到测试中",
-      "summary_zh": "将 Peekgate 添加到测试中"
-    },
-    {
       "id": "e9b426c4af60",
       "title": "Request for ideal Side projects vm",
       "url": "https://lowendtalk.com/discussion/225593/request-for-ideal-side-projects-vm",
@@ -1013,62 +1070,6 @@
       "summary": "Hi all, I'm building hostQ, a free hosting panel (AGPL-3.0) for small VPSs. It is one Go program behind Nginx and runs on a server with 1 GB",
       "summary_zh": "大家好，我正在构建 hostQ，一个用于小型 VPS 的免费托管面板 (AGPL-3.0)。它是 Nginx 后面的一个 Go 程序，运行在 1 GB 的服务器上",
       "title_zh": "hostQ – 适用于小型服务器的免费开源托管面板（测试版）"
-    },
-    {
-      "id": "740b725b3545",
-      "title": "rico-ember/free-tier-watch：Verified, dated list of free AI API tiers from legit providers. Re-checked weekly; last_verif",
-      "url": "https://github.com/rico-ember/free-tier-watch",
-      "source": "GitHub",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798276140,
-      "fetched_at": 1798278889,
-      "summary": "Verified, dated list of free AI API tiers from legit providers. Re-checked weekly; last_verified per provider, graveyard for the dead ones.",
-      "title_zh": "rico-ember/free-tier-watch：来自合法提供商的经过验证且已注明日期的免费 AI API 层列表。每周重新检查一次；每个提供商的last_verified，死者的墓地。",
-      "summary_zh": "来自合法提供商的经过验证且已注明日期的免费 AI API 层列表。每周重新检查一次；每个提供商的last_verified，死者的墓地。"
-    },
-    {
-      "id": "dc8f89702873",
-      "title": "leonardozhe/awesome-free-seller-tools：Free tools for indie and cross-border sellers: free tiers, limits, real workflows ",
-      "url": "https://github.com/leonardozhe/awesome-free-seller-tools",
-      "source": "GitHub",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798271442,
-      "fetched_at": 1798342381,
-      "summary": "Free tools for indie and cross-border sellers: free tiers, limits, real workflows and pitfalls. Curated by IndieSellerStack.",
-      "title_zh": "leonardozhe/awesome-free-seller-tools：面向独立和跨境卖家的免费工具：免费套餐、限制、真实工作流程和陷阱。由 IndieSellerStack 策划。",
-      "summary_zh": "面向独立和跨境卖家的免费工具：免费套餐、限制、真实工作流程和陷阱。由 IndieSellerStack 策划。"
-    },
-    {
-      "id": "d7040ddabace",
-      "title": "klxing042-pixel/awesome-free-ai-tools：Screened free AI tools and credits, verified before use",
-      "url": "https://github.com/klxing042-pixel/awesome-free-ai-tools",
-      "source": "GitHub",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798253782,
-      "fetched_at": 1798278889,
-      "summary": "Screened free AI tools and credits, verified before use",
-      "title_zh": "klxing042-pixel/awesome-free-ai-tools：筛选免费人工智能工具和积分，在使用前进行验证",
-      "summary_zh": "筛选免费人工智能工具和积分，在使用前进行验证"
-    },
-    {
-      "id": "9c15ac821b28",
-      "title": "ApexServantHaul/photoshop-2027-free-download-windows：Adobe Photoshop 2027 28.1 for Windows 10/11 — free download, full v",
-      "url": "https://github.com/ApexServantHaul/photoshop-2027-free-download-windows",
-      "source": "GitHub",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798241069,
-      "fetched_at": 1798384204,
-      "summary": "Adobe Photoshop 2027 28.1 for Windows 10/11 — free download, full version, offline installer (x64). Adobe Photoshop 2027 (28.x) for Windows:",
-      "title_zh": "ApexServantHaul/photoshop-2027-free-download-windows：适用于 Windows 的 Adob​​e Photoshop 2027 (28.x)：离线安装程序指南、系统要求、AI 修饰和合成功",
-      "summary_zh": "适用于 Windows 的 Adob​​e Photoshop 2027 (28.x)：离线安装程序指南、系统要求、AI 修饰和合成功能、屏幕截图"
     },
     {
       "id": "637a3c110ccf",
