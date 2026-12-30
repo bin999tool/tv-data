@@ -1,8 +1,21 @@
 {
-  "version": 499,
-  "updatedAt": "2026-12-30T08:41:49+08:00",
-  "fingerprint": "99985c2ac93b9361c1430a3af12795f1b7a4b243e7048e12ce1c3ef79fe53821",
+  "version": 500,
+  "updatedAt": "2026-12-30T09:48:20+08:00",
+  "fingerprint": "2a920b3fe73956c86c72181583649f23ef7950722c0ce60902ae300e97a6c8c7",
   "items": [
+    {
+      "id": "d7a4daf593b1",
+      "title": "[娱乐测评][NQ?]DevSky免费机",
+      "url": "https://www.nodeseek.com/post-1167408-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798595015,
+      "fetched_at": 1798595253,
+      "summary": "这是前几天晚上成功抢到后让AI帮我开机测试的结论。总之当时那是真的，抢到后又是API又是OAuth的，网页ssh上不去，堪称超级折腾，最后还是网页设置密码才开出来部分信息。今天一大早查排队状态时候，网页顶部挂着：免费机随时关机的信息。可见是有点跑路迹象了，怀疑是车库创业，总之这东",
+      "summary_zh": "这是前几天晚上成功抢到后让AI帮我开机测试的结论。总之当时那是真的，抢到后又是API又是OAuth的，网页ssh上不去，堪称超级折腾，最后还是网页设置密码才开出来部分信息。今天一大早查排队状态时候，网页顶部挂着：免费机随时关机的信息。可见是有点跑路迹象了，怀疑是车库创业，总之这东"
+    },
     {
       "id": "5075e90fe40e",
       "title": "咨询一下，潘子云的新加坡 SG Standard Starlight年付9.9刀的，也会免费自动升级新加坡原生IPv4吗？",
@@ -469,19 +482,6 @@
       "summary": "In short Running Hermes Agent costs the model tokens plus the server it runs on; the agent itself is free and open source. Every step of a t",
       "title_zh": "Hermes 代理成本：我的小型 AI 助手的运行成本是多少",
       "summary_zh": "简而言之，运行 Hermes Agent 需要花费模型代币以及运行它的服务器；该代理本身是免费且开源的。 t的每一步"
-    },
-    {
-      "id": "e2b88170bd1b",
-      "title": "家人们，现在还有哪些可以免费用API的大模型啊？",
-      "url": "https://www.nodeseek.com/post-1165336-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798519419,
-      "fetched_at": 1798519804,
-      "summary": "RT，GLM,Groq,gemini的API都薅了，还有哪些呢？",
-      "summary_zh": "RT，GLM,Groq,gemini的API都薅了，还有哪些呢？"
     },
     {
       "id": "db2be20c3a8e",
