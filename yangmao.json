@@ -1,8 +1,21 @@
 {
-  "version": 525,
-  "updatedAt": "2026-12-31T09:33:07+08:00",
-  "fingerprint": "b91f2299eb1d0bcc96ba20074bde333cac9d36442323e406efab1fdb8b8bac2c",
+  "version": 526,
+  "updatedAt": "2026-12-31T11:23:28+08:00",
+  "fingerprint": "d48194c4a7167566032e8193f697557e813291755e82ad92a033346303e412ad",
   "items": [
+    {
+      "id": "9c852de665e9",
+      "title": "你就是斯诺登，我绝对在意你的安全，大家以后可以实现邮箱自由了 ——永久免费",
+      "url": "https://www.nodeseek.com/post-1170190-1",
+      "source": "NodeSeek",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798687269,
+      "fetched_at": 1798687286,
+      "summary": "我自己做了两个邮箱，现在都免费开。一个是企业邮箱，对外联系用。投简历、回客户、谈合作，地址后面是自己的域名。一个是学生邮箱，后缀.edu，有效期写到2083年。学校证明不用，成绩单不用，学费也不用。注册不用身份证，也不用手机号。邀请码是FREESnowden。我把它当长期收件箱用",
+      "summary_zh": "我自己做了两个邮箱，现在都免费开。一个是企业邮箱，对外联系用。投简历、回客户、谈合作，地址后面是自己的域名。一个是学生邮箱，后缀.edu，有效期写到2083年。学校证明不用，成绩单不用，学费也不用。注册不用身份证，也不用手机号。邀请码是FREESnowden。我把它当长期收件箱用"
+    },
     {
       "id": "9e621b6c8908",
       "title": "Zero-VPN iOS, CarPlay & WidgetKit OTA Installs on $0 Cloudflare Workers Static Assets (No 25 MiB Cap)",
@@ -593,19 +606,6 @@
       "summary": "Hey HN! I'm a musician and developer. I built SongMap because my band kept forgetting the structure of both new and old songs during rehears",
       "title_zh": "Show HN：带有可视化歌曲地图和乐器混音器的免费练习工具",
       "summary_zh": "嘿，HN！我是一名音乐家和开发人员。我创建了 SongMap，因为我的乐队在排练时总是忘记新歌和老歌的结构"
-    },
-    {
-      "id": "35f7d3b6937c",
-      "title": "国行 iPhone 18 Pro Max 用 GestaltX 加多张 eSIM 记录",
-      "url": "https://www.nodeseek.com/post-1168709-1",
-      "source": "NodeSeek",
-      "category": "服务器与容器",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798625500,
-      "fetched_at": 1798625700,
-      "summary": "国行机想加eSIM，GestaltX1.2.4免费签名走iLoader在电脑上装的，几个坑：**登录AppleID时gsa.apple.com直连不通，代理临时切美国节点才过，装完记得切回直连。原始MobileGestalt备份务必存好（我存手机文件App，没iCloudDriv",
-      "summary_zh": "国行机想加eSIM，GestaltX1.2.4免费签名走iLoader在电脑上装的，几个坑：**登录AppleID时gsa.apple.com直连不通，代理临时切美国节点才过，装完记得切回直连。原始MobileGestalt备份务必存好（我存手机文件App，没iCloudDriv"
     },
     {
       "id": "b6e00ac072a9",
