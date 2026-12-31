@@ -1,8 +1,35 @@
 {
-  "version": 524,
-  "updatedAt": "2026-12-31T08:21:48+08:00",
-  "fingerprint": "370fa2ea4853a9c7c4b537b17249afee3aa3f5ede6ada43443ff09007e05b7ef",
+  "version": 525,
+  "updatedAt": "2026-12-31T09:33:07+08:00",
+  "fingerprint": "b91f2299eb1d0bcc96ba20074bde333cac9d36442323e406efab1fdb8b8bac2c",
   "items": [
+    {
+      "id": "9e621b6c8908",
+      "title": "Zero-VPN iOS, CarPlay & WidgetKit OTA Installs on $0 Cloudflare Workers Static Assets (No 25 MiB Cap)",
+      "url": "https://dev.to/zacalex/zero-vpn-ios-carplay-widgetkit-ota-installs-on-0-cloudflare-workers-static-assets-no-25-mib-3lik",
+      "source": "Dev.to",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798679301,
+      "fetched_at": 1798680724,
+      "summary": "When using a coding agent to build and iterate on native iOS, CarPlay, and WidgetKit apps, everything up to xcodebuild archive runs unattend",
+      "summary_zh": "当使用编码代理在本机 iOS、CarPlay 和 WidgetKit 应用程序上构建和迭代时，xcodebuild 存档之前的所有内容都会在无人值守的情况下运行",
+      "title_zh": "零 VPN iOS、CarPlay 和 WidgetKit OTA 安装在 0 美元的 Cloudflare Workers 静态资产上（无 25 MiB 上限）"
+    },
+    {
+      "id": "89891a9d3753",
+      "title": "什么值得看（smzdk）更新了：150+外媒早晚报、跨天事件时间线，顺便开了免费 RSS/TG [送码]",
+      "url": "https://www.v2ex.com/t/1268921",
+      "source": "V2EX",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798676466,
+      "fetched_at": 1798680724,
+      "summary": "9 月发过一次（ https://www.v2ex.com/t/1239997 ），这几个月除了修掉当时那堆 bug 和加上自定义 RSS / OPML ，顺手多做了几个每天自动跑的新东西，现在不用登录也能直接看： - 每日早晚报（早 8 晚 6 汇总 150+ 海内外一手源）：",
+      "summary_zh": "9 月发过一次（ ），这几个月除了修掉当时那堆 bug 和加上自定义 RSS / OPML ，顺手多做了几个每天自动跑的新东西，现在不用登录也能直接看： - 每日早晚报（早 8 晚 6 汇总 150+ 海内外一手源）："
+    },
     {
       "id": "5b8935565bbb",
       "title": "I changed one character in 11 cross-border identifier checks: 8 returned the expected digit, 3 accepted the typo",
@@ -647,20 +674,6 @@
       "summary_zh": "每年底定第二年年假和约朋友出游，最头疼两件事： 1. 很多海外假期工具不支持国内的**调休补班**，算出来的天数全是错的； 2. 情侣或朋友在不同地区（比如上海 + 香港 / 伦敦 / 纽约）或者公司假期制度不一样，想找大家**都省年假、且不踩国内补班**的共同窗口，全靠手算。"
     },
     {
-      "id": "7a4343a59215",
-      "title": "Open-Sourcing a 50-State US Bill of Sale Template & Modeling Quirky DMV Rules in JSON",
-      "url": "https://dev.to/marvin_tang_452549f89dc7c/open-sourcing-a-50-state-us-bill-of-sale-template-modeling-quirky-dmv-rules-in-json-3d4",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798610517,
-      "fetched_at": 1798611582,
-      "summary": "When building JustBillOfSale —a browser-local US Letter PDF bill of sale generator where blank printable templates are $0 free with no accou",
-      "summary_zh": "在构建JustBillOfSale时——这是一个基于浏览器的美国信纸尺寸PDF买卖契约生成器，提供免费的空白可打印模板，无需注册账户。",
-      "title_zh": "开源美国 50 个州的销售单模板并以 JSON 格式对奇特的 DMV 规则进行建模"
-    },
-    {
       "id": "fd1b557cfd9f",
       "title": "Kamlesh-s-Organization/ai-engineering-dotnet：A free 12 week course to learn AI engineering in C#",
       "url": "https://github.com/Kamlesh-s-Organization/ai-engineering-dotnet",
@@ -822,19 +835,6 @@
       "fetched_at": 1798549622,
       "summary": "平时写代码喜欢挂点雨声或者篝火声，但 Windows 上一直没找到特别顺手的白噪音软件——要么是套壳 Electron 开着吃几百兆内存，要么满屏广告或者按月订阅，有的 UI 还停留在十年前。 前段时间干脆自己用 **WinUI 3 + Win2D + Windows.UI.Co",
       "summary_zh": "平时写代码喜欢挂点雨声或者篝火声，但 Windows 上一直没找到特别顺手的白噪音软件——要么是套壳 Electron 开着吃几百兆内存，要么满屏广告或者按月订阅，有的 UI 还停留在十年前。 前段时间干脆自己用 **WinUI 3 + Win2D + Windows.UI.Co"
-    },
-    {
-      "id": "73e918683e97",
-      "title": "怕突然失联家里人找不到冷钱包和券商账户，写了个 iOS 小工具「密语」（送 5 个一年免费码）",
-      "url": "https://www.v2ex.com/t/1268576",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798540489,
-      "fetched_at": 1798543313,
-      "summary": "年底整理冷钱包、港美股和几台服务器，想到一个挺现实的事：万一哪天突发意外联系不上自己，家里人完全不懂技术，这些东西怎么安全交给他们？ 直接把助记词或主密码给家人不现实，平时专门坐下来聊这个也很别扭；全写纸上放家里，又怕人好好的先被别人翻到。 所以写了个 iPhone 小工具「密语",
-      "summary_zh": "年底整理冷钱包、港美股和几台服务器，想到一个挺现实的事：万一哪天突发意外联系不上自己，家里人完全不懂技术，这些东西怎么安全交给他们？ 直接把助记词或主密码给家人不现实，平时专门坐下来聊这个也很别扭；全写纸上放家里，又怕人好好的先被别人翻到。 所以写了个 iPhone 小工具「密语"
     },
     {
       "id": "63ac58128f5d",
