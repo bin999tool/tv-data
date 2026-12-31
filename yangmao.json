@@ -1,7 +1,7 @@
 {
-  "version": 548,
-  "updatedAt": "2027-01-01T06:04:47+08:00",
-  "fingerprint": "463514c5d2466f9fc75b2b29f44e2818ea8cff8ea428f8c5d6553b5c41b68c42",
+  "version": 549,
+  "updatedAt": "2027-01-01T06:44:34+08:00",
+  "fingerprint": "918f507a6fb2f5225229c579fa77173e2ad730860e94bbe6a7f3b127cfae224c",
   "items": [
     {
       "id": "bfbf04f2f0a2",
@@ -548,7 +548,7 @@
       "expiry": "",
       "ts": 1798711086,
       "fetched_at": 1798712371,
-      "summary": "#免费云服务器 #云电脑 #AI智能体实测 #薅羊毛 #TeleAgent实测 #AI新鲜事 #其他-观感专项",
+      "summary": "#AI新鲜事 #其他-观感专项 #免费云服务器 #云电脑 #AI智能体实测 #薅羊毛 #TeleAgent实测",
       "summary_zh": "#其他-观感专项 #AI新鲜事 #免费云服务器 #云电脑 #AI智能体实测 #薅羊毛 #TeleAgent实测"
     },
     {
@@ -564,7 +564,7 @@
       "fetched_at": 1798698008,
       "summary": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning（开源项目，免费使用）",
       "title_zh": "OpenBMB/VoxCPM：VoxCPM2：用于多语言语音生成、创意语音设计和逼真 C 的无分词器 TTS",
-      "zh_fail_at": 1798754603
+      "zh_fail_at": 1798756974
     },
     {
       "id": "739694ac9d5c",
@@ -786,7 +786,7 @@
       "expiry": "",
       "ts": 1798691361,
       "fetched_at": 1798698008,
-      "summary": "#AI新鲜事 #其他-观感专项 #核心生产链路非自部署服务 #非P0兴趣规则调度 #通用内容生产v102 #数码 #核心生产链路规则调度1",
+      "summary": "#AI新鲜事 #其他-观感专项 #非P0兴趣规则调度 #核心生产链路非自部署服务 #核心生产链路规则调度1 #通用内容生产v102 #数码",
       "summary_zh": "#AI新鲜事 #其他-观感专项 #数码 #核心生产链路非自部署服务 #非P0兴趣规则调度 #通用内容生产v102 #核心生产链路规则调度1"
     },
     {
@@ -981,6 +981,21 @@
       "summary_zh": "TL;DR：在 OpenRouter 的商业审核过滤器和 Chutes.ai 之间，Chutes.ai 将于 2026 年 3 月退役其传统的 5 美元/200 请求/天免费套餐（移动",
       "title_zh": "OpenRouter 和 Chutes.ai 2026 年 SillyTavern 和 JanitorAI 的免费替代品：5 个真实的未经审查的路径基准",
       "type": "羊毛"
+    },
+    {
+      "id": "3d14ae661250",
+      "title": "mikefutia/clone-higgsfield：Free Claude Code skill: build your own Higgsfield-style AI image and video studio. Runs on yo",
+      "url": "https://github.com/mikefutia/clone-higgsfield",
+      "source": "GitHub",
+      "type": "羊毛",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798648091,
+      "fetched_at": 1798756974,
+      "summary": "Free Claude Code skill: build your own Higgsfield-style AI image and video studio. Runs on your computer with your own fal key. By Mike Futi",
+      "title_zh": "mikefutia/clone-higgsfield：免费克劳德代码技能：打造属于你自己的希格斯菲尔德式AI图像和视频工作室。使用您自己的 f 密钥在您的计算机上运行。迈克·富蒂",
+      "summary_zh": "免费克劳德代码技能：打造属于你自己的希格斯菲尔德式AI图像和视频工作室。使用您自己的 f 密钥在您的计算机上运行。迈克·富蒂"
     },
     {
       "id": "2876224c1db2",
@@ -1237,7 +1252,7 @@
       "expiry": "",
       "ts": 1798595122,
       "fetched_at": 1798698008,
-      "summary": "#AI新鲜事 #其他-观感专项 #策略2-同账号频繁投稿但智无标签 #AI替我打工 #AI工具 #最新AI免费资源 #全网AI福利汇总 #数码",
+      "summary": "#AI新鲜事 #AI替我打工 #AI工具 #最新AI免费资源 #全网AI福利汇总 #其他-观感专项 #策略2-同账号频繁投稿但智无标签 #数码",
       "summary_zh": "#AI新鲜事 #其他-观感专项 #数码 #策略2-同账号频繁投稿但智无标签 #AI替我打工 #AI工具 #最新AI免费资源 #全网AI福利汇总"
     },
     {
@@ -1402,21 +1417,6 @@
       "summary": "Waste no ray. A fast, free render engine for Blender that reuses light the way games do. Pure Vulkan ray tracing with AI denoising.",
       "title_zh": "ZDisket/Tambora：不浪费任何光线。一个快速、免费的 Blender 渲染引擎，可以像游戏一样重复使用光线。具有 AI 去噪功能的纯 Vulkan 光线追踪。",
       "summary_zh": "不浪费任何光线。一个快速、免费的 Blender 渲染引擎，可以像游戏一样重复使用光线。具有 AI 去噪功能的纯 Vulkan 光线追踪。"
-    },
-    {
-      "id": "986240a84d0f",
-      "title": "AvichalKhanna/sparecore：Run big AI models on small laptops. A free, open source local LLM engine with 3x speedup compare",
-      "url": "https://github.com/AvichalKhanna/sparecore",
-      "source": "GitHub",
-      "type": "羊毛",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798488476,
-      "fetched_at": 1798640946,
-      "summary": "Run big AI models on small laptops. A free, open source local LLM engine with 3x speedup compared to llama.cppp",
-      "title_zh": "AvichalKhanna/sparecore：在小型笔记本电脑上运行大型人工智能模型。一个免费、开源的本地 LLM 引擎，与 llama.cppp 相比，速度提高了 3 倍",
-      "summary_zh": "在小型笔记本电脑上运行大型人工智能模型。一个免费、开源的本地 LLM 引擎，与 llama.cppp 相比，速度提高了 3 倍"
     },
     {
       "id": "6b473cf78b51",
