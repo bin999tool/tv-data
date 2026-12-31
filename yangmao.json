@@ -1,7 +1,7 @@
 {
-  "version": 534,
-  "updatedAt": "2026-12-31T19:07:39+08:00",
-  "fingerprint": "0fb21ea34dac452ce4ea5c86d042d9a9345ff9dcf221e1b328fdc244092a4b64",
+  "version": 535,
+  "updatedAt": "2026-12-31T19:49:41+08:00",
+  "fingerprint": "a351715ae04db8999ea525ae83a92ab44491168cb7e136a21844b7886fab38c3",
   "items": [
     {
       "id": "52a262a4ee99",
@@ -61,19 +61,6 @@
       "title_zh": "Claude 定价解释：Free、Pro、Max、Ultra、Team 和 API"
     },
     {
-      "id": "0aeb296df568",
-      "title": "ChatGPT Plus 五小时额度不够？Dot 额外额度白嫖！6路AI全程语音开发实测",
-      "url": "https://www.youtube.com/watch?v=Qx-J-FUoPg8",
-      "source": "YouTube",
-      "type": "羊毛",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798711590,
-      "fetched_at": 1798715190,
-      "summary": ""
-    },
-    {
       "id": "f22d53455ee6",
       "title": "给自家孩子做了一个无广告、低饱和的网页益智小游戏站：慢木思维馆（50 款 / 免费免登录）",
       "url": "https://www.v2ex.com/t/1269138",
@@ -102,6 +89,19 @@
       "summary_zh": "#其他-观感专项 #AI新鲜事 #免费云服务器 #云电脑 #AI智能体实测 #薅羊毛 #TeleAgent实测"
     },
     {
+      "id": "0aeb296df568",
+      "title": "ChatGPT Plus 五小时额度不够？Dot 额外额度白嫖！6路AI全程语音开发实测",
+      "url": "https://www.youtube.com/watch?v=Qx-J-FUoPg8",
+      "source": "YouTube",
+      "type": "羊毛",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798710496,
+      "fetched_at": 1798715190,
+      "summary": ""
+    },
+    {
       "id": "eca015f8d0df",
       "title": "【2027最新】允许白嫖！WorkBuddy全套保姆级教程，零基础7天学会AI自动化办公！从安装到工作流搭建，一个视频搞懂全部实战技巧（附全套资料）",
       "url": "https://www.bilibili.com/video/BV1NB2sz7ERB",
@@ -128,7 +128,7 @@
       "fetched_at": 1798698008,
       "summary": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning（开源项目，免费使用）",
       "title_zh": "OpenBMB/VoxCPM：VoxCPM2：用于多语言语音生成、创意语音设计和逼真 C 的无分词器 TTS",
-      "zh_fail_at": 1798715190
+      "zh_fail_at": 1798717696
     },
     {
       "id": "739694ac9d5c",
@@ -377,8 +377,21 @@
       "expiry": "",
       "ts": 1798691361,
       "fetched_at": 1798698008,
-      "summary": "#核心生产链路非自部署服务 #非P0兴趣规则调度 #通用内容生产v102 #其他-观感专项 #AI新鲜事 #数码 #核心生产链路规则调度1",
+      "summary": "#非P0兴趣规则调度 #核心生产链路非自部署服务 #核心生产链路规则调度1 #通用内容生产v102 #其他-观感专项 #数码 #AI新鲜事",
       "summary_zh": "#AI新鲜事 #其他-观感专项 #数码 #核心生产链路非自部署服务 #非P0兴趣规则调度 #通用内容生产v102 #核心生产链路规则调度1"
+    },
+    {
+      "id": "d8155b7ee9b9",
+      "title": "别再花钱买住宅IP了！0元白嫖全球原生家宽，3段AI提示词全自动搭建（免VPS/零代码/纯净防封）",
+      "url": "https://www.youtube.com/watch?v=nUWrUJCdfQ4",
+      "source": "YouTube",
+      "type": "羊毛",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798688896,
+      "fetched_at": 1798698008,
+      "summary": ""
     },
     {
       "id": "4356e00b06ee",
@@ -391,7 +404,7 @@
       "expiry": "",
       "ts": 1798688570,
       "fetched_at": 1798712371,
-      "summary": "Free low-poly 3D city landmarks (near & far GLBs) + open-source MIT AI skill for Claude Code, Codex & Cursor. 42 rights-reviewed models acro",
+      "summary": "Free low-poly 3D city landmarks (near & far GLBs) + open-source MIT AI skill for Claude Code, Codex & Cursor. 49 rights-reviewed models acro",
       "title_zh": "AlbertAZ1992/every-landmark：免费的低多边形 3D 城市地标（近和远 GLB）+ Claude Code、Codex 和 Cursor 的开源 MIT AI 技能。 42 个经过版权审查的模特 acro",
       "summary_zh": "免费的低多边形 3D 城市地标（近和远 GLB）+ Claude Code、Codex 和 Cursor 的开源 MIT AI 技能。 42 个经过版权审查的模特 acro"
     },
@@ -408,19 +421,6 @@
       "summary": "我自己做了两个邮箱，现在都免费开。一个是企业邮箱，对外联系用。投简历、回客户、谈合作，地址后面是自己的域名。一个是学生邮箱，后缀.edu，有效期写到2083年。学校证明不用，成绩单不用，学费也不用。注册不用身份证，也不用手机号。邀请码是FREESnowden。我把它当长期收件箱用",
       "summary_zh": "我自己做了两个邮箱，现在都免费开。一个是企业邮箱，对外联系用。投简历、回客户、谈合作，地址后面是自己的域名。一个是学生邮箱，后缀.edu，有效期写到2083年。学校证明不用，成绩单不用，学费也不用。注册不用身份证，也不用手机号。邀请码是FREESnowden。我把它当长期收件箱用",
       "type": "羊毛"
-    },
-    {
-      "id": "d8155b7ee9b9",
-      "title": "别再花钱买住宅IP了！0元白嫖全球原生家宽，3段AI提示词全自动搭建（免VPS/零代码/纯净防封）",
-      "url": "https://www.youtube.com/watch?v=nUWrUJCdfQ4",
-      "source": "YouTube",
-      "type": "羊毛",
-      "category": "服务器与容器",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798686390,
-      "fetched_at": 1798698008,
-      "summary": ""
     },
     {
       "id": "9e621b6c8908",
@@ -971,6 +971,19 @@
       "summary_zh": "将routeforge.eu 添加到地理编码API 列表 添加routeforge.eu 作为新的路由API 选项，每月提供免费请求。"
     },
     {
+      "id": "076d2832a112",
+      "title": "普通人入局动漫变现的2个低成本玩法｜用AI重做100个传统小生意【第2期】｜GPT-6.3实操｜AI副业AI搞钱",
+      "url": "https://www.youtube.com/watch?v=dLxGhPEHYiE",
+      "source": "YouTube",
+      "type": "羊毛",
+      "category": "AI技巧与变现",
+      "price": "",
+      "expiry": "",
+      "ts": 1798631296,
+      "fetched_at": 1798698008,
+      "summary": ""
+    },
+    {
       "id": "0409169b01c8",
       "title": "No API Key, No Signup Popup: How AL Router Routes Free Models in the Browser",
       "url": "https://dev.to/acceleratedlogicai/no-api-key-no-signup-popup-how-al-router-routes-free-models-in-the-browser-16j4",
@@ -984,19 +997,6 @@
       "summary_zh": "大多数人工智能工具的第一分钟都不是用来聊天的。它用于创建帐户、生成 API 密钥、添加账单或拉取",
       "title_zh": "没有 API 密钥，没有注册弹出窗口：AL Router 如何在浏览器中路由免费模型",
       "type": "羊毛"
-    },
-    {
-      "id": "076d2832a112",
-      "title": "普通人入局动漫变现的2个低成本玩法｜用AI重做100个传统小生意【第2期】｜GPT-6.3实操｜AI副业AI搞钱",
-      "url": "https://www.youtube.com/watch?v=dLxGhPEHYiE",
-      "source": "YouTube",
-      "type": "羊毛",
-      "category": "AI技巧与变现",
-      "price": "",
-      "expiry": "",
-      "ts": 1798628790,
-      "fetched_at": 1798698008,
-      "summary": ""
     },
     {
       "id": "df0c683a78ad",
@@ -1110,7 +1110,7 @@
       "expiry": "",
       "ts": 1798595122,
       "fetched_at": 1798698008,
-      "summary": "#其他-观感专项 #AI新鲜事 #策略2-同账号频繁投稿但智无标签 #AI替我打工 #AI工具 #最新AI免费资源 #全网AI福利汇总 #数码",
+      "summary": "#其他-观感专项 #数码 #AI新鲜事 #策略2-同账号频繁投稿但智无标签 #AI替我打工 #AI工具 #最新AI免费资源 #全网AI福利汇总",
       "summary_zh": "#AI新鲜事 #其他-观感专项 #数码 #策略2-同账号频繁投稿但智无标签 #AI替我打工 #AI工具 #最新AI免费资源 #全网AI福利汇总"
     },
     {
@@ -1360,7 +1360,7 @@
       "category": "AI技巧与变现",
       "price": "",
       "expiry": "",
-      "ts": 1798455990,
+      "ts": 1798458496,
       "fetched_at": 1798698008,
       "summary": ""
     },
