@@ -1,7 +1,7 @@
 {
-  "version": 529,
-  "updatedAt": "2026-12-31T14:26:33+08:00",
-  "fingerprint": "e9dce761438dea0b76ddeddbe1f5a1b907cb5666bedcaf0f6e01ff5ca198b941",
+  "version": 530,
+  "updatedAt": "2026-12-31T15:41:39+08:00",
+  "fingerprint": "e20af4ad0c8d3e3e81443f438e852cd32d17a43e393a33797c1b2716a21f7c7c",
   "items": [
     {
       "id": "0d88eaa1830b",
@@ -12,10 +12,53 @@
       "category": "AI额度与工具",
       "price": "免费",
       "expiry": "",
-      "ts": 1798698008,
+      "ts": 1798702796,
       "fetched_at": 1798698008,
       "summary": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning（开源项目，免费使用）",
-      "title_zh": "OpenBMB/VoxCPM：VoxCPM2：用于多语言语音生成、创意语音设计和逼真 C 的无分词器 TTS"
+      "title_zh": "OpenBMB/VoxCPM：VoxCPM2：用于多语言语音生成、创意语音设计和逼真 C 的无分词器 TTS",
+      "zh_fail_at": 1798702796
+    },
+    {
+      "id": "182ffabf4e78",
+      "title": "我做了一个免费的音视频转文字工具，不用登录、不限次数，录音不用上传",
+      "url": "https://www.v2ex.com/t/1269090",
+      "source": "V2EX",
+      "type": "羊毛",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798702466,
+      "fetched_at": 1798702796,
+      "summary": "大家好，最近我做了个小工具，叫 [FreeTranscribeOnline](https://freetranscribeonline.com/)，打开网页就能把录音或视频转成文字。免费，不用注册登录，也没有每天只能转几分钟的限制。 做这个工具时，我最想解决的是两个问题：会议录音",
+      "summary_zh": "大家好，最近我做了个小工具，叫 [FreeTranscribeOnline]( 做这个工具时，我最想解决的是两个问题：会议录音"
+    },
+    {
+      "id": "74533c51ebea",
+      "title": "洗脑广告做成Skill，本地免费批量生成",
+      "url": "https://www.bilibili.com/video/BV1F92SzVEWQ",
+      "source": "B站",
+      "type": "羊毛",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798701410,
+      "fetched_at": 1798702796,
+      "summary": "明明是来追剧的，看到最后又是个广告！这种洗脑广告我做成Skill了， 东西放在评论区置顶",
+      "summary_zh": "明明是来追剧的，看到最后又是个广告！这种洗脑广告我做成Skill了， 东西放在评论区置顶"
+    },
+    {
+      "id": "d69060d1b7ad",
+      "title": "想入坑大模型一定别选错赛道！2027 上岸指南：学习路径、简历项目、面试考点、面试技巧、技术栈，一套视频全讲明白！",
+      "url": "https://www.bilibili.com/video/BV1Bo2SzgEFy",
+      "source": "B站",
+      "type": "羊毛",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798699638,
+      "fetched_at": 1798702796,
+      "summary": "目前比较迷茫，有失业找工作，跳槽，转行IT选方向，需要咨询1v1免费职业规划，简历修改和领取Java零基础到架构师学习路线移步评论置顶即可~",
+      "summary_zh": "目前比较迷茫，有失业找工作，跳槽，转行IT选方向，需要咨询1v1免费职业规划，简历修改和领取Java零基础到架构师学习路线移步评论置顶即可~"
     },
     {
       "id": "3116c3bb6ccc",
@@ -102,34 +145,6 @@
       "summary_zh": "平时上班想喊工位搭子喝杯咖啡，切微信总怕背后路过老板；市面上的桌宠又大多只能单机发呆或者广告满天飞。 所以自己从零画了 48×48 像素精灵，做了一个轻量跨屏联机办公桌宠 **噗叽搭子（Puji）**，Win / Mac 免费无广告。 **核心功能：** 1. **跨屏串门 +"
     },
     {
-      "id": "faa783db349a",
-      "title": "Deepseek的60亿额度的免费大白饭！！",
-      "url": "https://www.bilibili.com/video/BV1VD2DzPENN",
-      "source": "B站",
-      "type": "羊毛",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798691445,
-      "fetched_at": 1798698008,
-      "summary": "邀请链接在这（必须从这个链接注册才多 250）： https://adaptionlabs.ai/app/auth/referral?ref=3bc56b26a28463ebd7c195c2 DeepSeek 免费额度：新号 1250 美元额度 ≈ 60 亿 tokens（按 q",
-      "summary_zh": "邀请链接在这（必须从这个链接注册才多 250）： DeepSeek 免费额度：新号 1250 美元额度 ≈ 60 亿 tokens（按 q"
-    },
-    {
-      "id": "aa76c14cdead",
-      "title": "0门槛用AI做游戏，轻松变现｜AI创游平台SoonPlay体验分享",
-      "url": "https://www.bilibili.com/video/BV1hZ2Tz6ENk",
-      "source": "B站",
-      "type": "羊毛",
-      "category": "GPU算力",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798691400,
-      "fetched_at": 1798698008,
-      "summary": "SoonPlay 是小白也能上手的 AI 游戏开发神器：代码、数值、美术、音乐音效一站式搞定，上传视频、图片或一句描述就能生成可玩作品，边玩边改，一键发布。发布后可参与创作激励瓜分，现在注册还能领免费算力，零成本把第一个游戏做出来。简洁写这样可以吗",
-      "summary_zh": "SoonPlay 是小白也能上手的 AI 游戏开发神器：代码、数值、美术、音乐音效一站式搞定，上传视频、图片或一句描述就能生成可玩作品，边玩边改，一键发布。发布后可参与创作激励瓜分，现在注册还能领免费算力，零成本把第一个游戏做出来。简洁写这样可以吗"
-    },
-    {
       "id": "e8227d7e5e84",
       "title": "34年前的三国黄卡被民间AI免费重制，评论区全是80后的青春",
       "url": "https://post.smzdm.com/p/ad774zqd/",
@@ -140,8 +155,21 @@
       "expiry": "",
       "ts": 1798691361,
       "fetched_at": 1798698008,
-      "summary": "#AI新鲜事 #其他-观感专项 #数码 #核心生产链路非自部署服务 #非P0兴趣规则调度 #通用内容生产v102 #核心生产链路规则调度1",
+      "summary": "#AI新鲜事 #其他-观感专项 #核心生产链路非自部署服务 #非P0兴趣规则调度 #通用内容生产v102 #核心生产链路规则调度1 #数码",
       "summary_zh": "#AI新鲜事 #其他-观感专项 #数码 #核心生产链路非自部署服务 #非P0兴趣规则调度 #通用内容生产v102 #核心生产链路规则调度1"
+    },
+    {
+      "id": "d8155b7ee9b9",
+      "title": "别再花钱买住宅IP了！0元白嫖全球原生家宽，3段AI提示词全自动搭建（免VPS/零代码/纯净防封）",
+      "url": "https://www.youtube.com/watch?v=nUWrUJCdfQ4",
+      "source": "YouTube",
+      "type": "羊毛",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798688396,
+      "fetched_at": 1798698008,
+      "summary": ""
     },
     {
       "id": "9c852de665e9",
@@ -156,19 +184,6 @@
       "summary": "我自己做了两个邮箱，现在都免费开。一个是企业邮箱，对外联系用。投简历、回客户、谈合作，地址后面是自己的域名。一个是学生邮箱，后缀.edu，有效期写到2083年。学校证明不用，成绩单不用，学费也不用。注册不用身份证，也不用手机号。邀请码是FREESnowden。我把它当长期收件箱用",
       "summary_zh": "我自己做了两个邮箱，现在都免费开。一个是企业邮箱，对外联系用。投简历、回客户、谈合作，地址后面是自己的域名。一个是学生邮箱，后缀.edu，有效期写到2083年。学校证明不用，成绩单不用，学费也不用。注册不用身份证，也不用手机号。邀请码是FREESnowden。我把它当长期收件箱用",
       "type": "羊毛"
-    },
-    {
-      "id": "d8155b7ee9b9",
-      "title": "别再花钱买住宅IP了！0元白嫖全球原生家宽，3段AI提示词全自动搭建（免VPS/零代码/纯净防封）",
-      "url": "https://www.youtube.com/watch?v=nUWrUJCdfQ4",
-      "source": "YouTube",
-      "type": "羊毛",
-      "category": "服务器与容器",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798687208,
-      "fetched_at": 1798698008,
-      "summary": ""
     },
     {
       "id": "58f6a1a4701c",
@@ -323,7 +338,8 @@
       "expiry": "",
       "ts": 1798671920,
       "fetched_at": 1798698393,
-      "summary": "豆瓣热门剧集：美顺与长生、哈利·波特与魔法石、第二个信号、梦响年代、明日乐园、新聊斋、心诉、紫色大丽花、云初令、士兵荣耀、两京十五日、艾米丽在巴黎 第六季、我的有罪之人、小城良方、疾风劲草"
+      "summary": "豆瓣热门剧集：美顺与长生、哈利·波特与魔法石、第二个信号、梦响年代、明日乐园、新聊斋、心诉、紫色大丽花、云初令、士兵荣耀、两京十五日、艾米丽在巴黎 第六季、我的有罪之人、小城良方、疾风劲草",
+      "summary_zh": "豆瓣热门剧集：美顺与长生、哈利·波特与魔法石、第二个信号、梦响年代、明日乐园、新聊斋、心诉、紫色大丽花、云初令、士兵荣耀、两京十五日、艾米丽在巴黎 第六季、我的有罪之人、小城良方、疾风劲草"
     },
     {
       "id": "d5f46da635bc",
@@ -917,6 +933,19 @@
       "summary_zh": "- 看清楚截止日期，就这几天的羊毛 - 用这个是不走你套餐内的 token 量的，每周一小时 - 客户端更新到最新版"
     },
     {
+      "id": "076d2832a112",
+      "title": "普通人入局动漫变现的2个低成本玩法｜用AI重做100个传统小生意【第2期】｜GPT-6.3实操｜AI副业AI搞钱",
+      "url": "https://www.youtube.com/watch?v=dLxGhPEHYiE",
+      "source": "YouTube",
+      "type": "羊毛",
+      "category": "AI技巧与变现",
+      "price": "",
+      "expiry": "",
+      "ts": 1798616396,
+      "fetched_at": 1798698008,
+      "summary": ""
+    },
+    {
       "id": "2a8592684d43",
       "title": "做了个免费免登录的 2027 拼假 & 跨地区多人凑假计算器（含国内调休补班 + 11 个国家/地区）",
       "url": "https://www.v2ex.com/t/1268772",
@@ -929,19 +958,6 @@
       "summary": "每年底定第二年年假和约朋友出游，最头疼两件事： 1. 很多海外假期工具不支持国内的**调休补班**，算出来的天数全是错的； 2. 情侣或朋友在不同地区（比如上海 + 香港 / 伦敦 / 纽约）或者公司假期制度不一样，想找大家**都省年假、且不踩国内补班**的共同窗口，全靠手算。",
       "summary_zh": "每年底定第二年年假和约朋友出游，最头疼两件事： 1. 很多海外假期工具不支持国内的**调休补班**，算出来的天数全是错的； 2. 情侣或朋友在不同地区（比如上海 + 香港 / 伦敦 / 纽约）或者公司假期制度不一样，想找大家**都省年假、且不踩国内补班**的共同窗口，全靠手算。",
       "type": "羊毛"
-    },
-    {
-      "id": "076d2832a112",
-      "title": "普通人入局动漫变现的2个低成本玩法｜用AI重做100个传统小生意【第2期】｜GPT-6.3实操｜AI副业AI搞钱",
-      "url": "https://www.youtube.com/watch?v=dLxGhPEHYiE",
-      "source": "YouTube",
-      "type": "羊毛",
-      "category": "AI技巧与变现",
-      "price": "",
-      "expiry": "",
-      "ts": 1798611608,
-      "fetched_at": 1798698008,
-      "summary": ""
     },
     {
       "id": "fd1b557cfd9f",
@@ -997,7 +1013,7 @@
       "expiry": "",
       "ts": 1798595122,
       "fetched_at": 1798698008,
-      "summary": "#AI新鲜事 #其他-观感专项 #数码 #策略2-同账号频繁投稿但智无标签 #AI替我打工 #AI工具 #最新AI免费资源 #全网AI福利汇总",
+      "summary": "#AI新鲜事 #其他-观感专项 #策略2-同账号频繁投稿但智无标签 #AI替我打工 #AI工具 #最新AI免费资源 #全网AI福利汇总 #数码",
       "summary_zh": "#AI新鲜事 #其他-观感专项 #数码 #策略2-同账号频繁投稿但智无标签 #AI替我打工 #AI工具 #最新AI免费资源 #全网AI福利汇总"
     },
     {
@@ -1103,20 +1119,6 @@
       "summary": "Bitcoin Price Tracker 2026 – Live Crypto Charts and Alerts for Windows — Free bitcoin price tracker for Windows 10/11: follow live BTC and c",
       "title_zh": "Inertiapiwrench/bitcoin-price-tracker：Bitcoin Price Tracker 2026 – Live Crypto Charts and Alerts for Windows — 适用于 Windo",
       "summary_zh": "Bitcoin Price Tracker 2026 – Live Crypto Charts and Alerts for Windows — 适用于 Windows 10/11 的免费比特币价格跟踪器：关注实时 BTC 和 c"
-    },
-    {
-      "id": "334e962f6db9",
-      "title": "给小朋友做了个 3D 石膏娃娃 App，我和朋友先玩上头了（送 5 个终身码，需求多再加 10 个）",
-      "url": "https://www.v2ex.com/t/1268601",
-      "source": "V2EX",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798553157,
-      "fetched_at": 1798556074,
-      "summary": "ios 版入口：https://apps.apple.com/cn/app/id6843831021 本来是给家里小朋友买的石膏娃娃：每次涂都要腾桌子、铺报纸、摆颜料，画错一笔擦不掉，试两次就泄气。干脆做了个数字版放 iPad 上，结果我和朋友两个成年人先玩上头了 —— 一人挑一",
-      "summary_zh": "ios 版入口： 本来是给家里小朋友买的石膏娃娃：每次涂都要腾桌子、铺报纸、摆颜料，画错一笔擦不掉，试两次就泄气。干脆做了个数字版放 iPad 上，结果我和朋友两个成年人先玩上头了 —— 一人挑一",
-      "type": "羊毛"
     },
     {
       "id": "63ac58128f5d",
@@ -1304,7 +1306,7 @@
       "category": "AI技巧与变现",
       "price": "",
       "expiry": "",
-      "ts": 1798438808,
+      "ts": 1798443596,
       "fetched_at": 1798698008,
       "summary": ""
     },
@@ -1319,7 +1321,7 @@
       "expiry": "",
       "ts": 1798438251,
       "fetched_at": 1798698008,
-      "summary": "#非P0兴趣规则调度 #通用内容生产v106 #其他-观感专项 #玩转全网会员 #核心生产链路自部署服务器 #数码",
+      "summary": "#核心生产链路自部署服务器 #非P0兴趣规则调度 #通用内容生产v106 #其他-观感专项 #玩转全网会员 #数码",
       "summary_zh": "#非P0兴趣规则调度 #通用内容生产v106 #其他-观感专项 #玩转全网会员 #核心生产链路自部署服务器 #数码"
     },
     {
