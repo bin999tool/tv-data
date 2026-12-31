@@ -1,7 +1,7 @@
 {
-  "version": 530,
-  "updatedAt": "2026-12-31T15:41:39+08:00",
-  "fingerprint": "e20af4ad0c8d3e3e81443f438e852cd32d17a43e393a33797c1b2716a21f7c7c",
+  "version": 531,
+  "updatedAt": "2026-12-31T16:36:07+08:00",
+  "fingerprint": "4a61f55869f2232d665240335f021c051e04a2e084b490e98986c97d23614c95",
   "items": [
     {
       "id": "0d88eaa1830b",
@@ -12,11 +12,79 @@
       "category": "AI额度与工具",
       "price": "免费",
       "expiry": "",
-      "ts": 1798702796,
+      "ts": 1798706084,
       "fetched_at": 1798698008,
       "summary": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning（开源项目，免费使用）",
       "title_zh": "OpenBMB/VoxCPM：VoxCPM2：用于多语言语音生成、创意语音设计和逼真 C 的无分词器 TTS",
-      "zh_fail_at": 1798702796
+      "zh_fail_at": 1798706084
+    },
+    {
+      "id": "cd1a20ff98bf",
+      "title": "今日狗运 随机开出一张尾号8888u卡",
+      "url": "https://www.nodeseek.com/post-1170889-1",
+      "source": "NodeSeek",
+      "type": "羊毛",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798705651,
+      "fetched_at": 1798706084,
+      "summary": "pokepay没啥亮点图一乐之前开的今天能免费升级了",
+      "summary_zh": "pokepay没啥亮点图一乐之前开的今天能免费升级了"
+    },
+    {
+      "id": "4af550dd32d3",
+      "title": "靠AI免费生成AI音乐去打工，1个月收获2.6W！附工具教程！零基础也能轻松学会的Ai音乐教学！更多AI音乐提示词和进阶教程已备好，暴走开肝~",
+      "url": "https://www.bilibili.com/video/BV1ec2xzhEUG",
+      "source": "B站",
+      "type": "羊毛",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798705470,
+      "fetched_at": 1798706084,
+      "summary": ""
+    },
+    {
+      "id": "a03024d9c7b2",
+      "title": "【全178集】(让你白嫖)绝对是27年最全的AI漫剧零基础全套教程（包含入门篇+进阶篇+实战篇）一周逼自己学完，AI漫剧制作全教程/AI视频制作零基础入门",
+      "url": "https://www.bilibili.com/video/BV17Y2xzzEBU",
+      "source": "B站",
+      "type": "羊毛",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798704688,
+      "fetched_at": 1798706084,
+      "summary": ""
+    },
+    {
+      "id": "5217b11db7ee",
+      "title": "California Outlaws Free AI Tools That Won't Tag Your Pictures",
+      "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+      "source": "Hacker News",
+      "type": "羊毛",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798704001,
+      "fetched_at": 1798706084,
+      "summary": "",
+      "title_zh": "加州亡命徒免费人工智能工具不会标记你的照片"
+    },
+    {
+      "id": "92b8a9cf6cd4",
+      "title": "[送 100% 兑换码] 做了个赛博磁带播放器 Taape，给还惦记磁带声但没机器的人",
+      "url": "https://www.v2ex.com/t/1269099",
+      "source": "V2EX",
+      "type": "羊毛",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798703768,
+      "fetched_at": 1798706084,
+      "summary": "各位 V 友，2026 年了，我还在惦记磁带。 手边早没磁带机了，但按下播放键先出一截沙沙底噪、音乐再慢慢浮上来的感觉，一直没忘。所以自己做了 Taape，一个电脑上的赛博复古磁带播放器。定位很简单：给还记得磁带声、但已经没有机器的人用。 不是来替代真磁带的，真机那种手感替代不了",
+      "summary_zh": "各位 V 友，2026 年了，我还在惦记磁带。 手边早没磁带机了，但按下播放键先出一截沙沙底噪、音乐再慢慢浮上来的感觉，一直没忘。所以自己做了 Taape，一个电脑上的赛博复古磁带播放器。定位很简单：给还记得磁带声、但已经没有机器的人用。 不是来替代真磁带的，真机那种手感替代不了"
     },
     {
       "id": "182ffabf4e78",
@@ -155,7 +223,7 @@
       "expiry": "",
       "ts": 1798691361,
       "fetched_at": 1798698008,
-      "summary": "#AI新鲜事 #其他-观感专项 #核心生产链路非自部署服务 #非P0兴趣规则调度 #通用内容生产v102 #核心生产链路规则调度1 #数码",
+      "summary": "#AI新鲜事 #其他-观感专项 #数码 #非P0兴趣规则调度 #核心生产链路非自部署服务 #核心生产链路规则调度1 #通用内容生产v102",
       "summary_zh": "#AI新鲜事 #其他-观感专项 #数码 #核心生产链路非自部署服务 #非P0兴趣规则调度 #通用内容生产v102 #核心生产链路规则调度1"
     },
     {
@@ -167,7 +235,7 @@
       "category": "服务器与容器",
       "price": "免费",
       "expiry": "",
-      "ts": 1798688396,
+      "ts": 1798688084,
       "fetched_at": 1798698008,
       "summary": ""
     },
@@ -198,34 +266,6 @@
       "fetched_at": 1798698008,
       "summary": "这是B站非常全的豆包工作Agent免费教程。咱们把付费课程做成了免费课程，有喜欢的也可以一键三连。 零基础也能快速上手的agent实战，每一步都带实操。你不需要任何基础，跟着点就行，让AI给自己提效",
       "summary_zh": "这是B站非常全的豆包工作Agent免费教程。咱们把付费课程做成了免费课程，有喜欢的也可以一键三连。 零基础也能快速上手的agent实战，每一步都带实操。你不需要任何基础，跟着点就行，让AI给自己提效"
-    },
-    {
-      "id": "e3b8e1890f7c",
-      "title": "【2027最新】 无GPT‑6.3 Astra 额度限制！【Codex｜ChatGPT】免注册安装 + 免费订阅完整实操教程！",
-      "url": "https://www.bilibili.com/video/BV1iF2Uz8Ebt",
-      "source": "B站",
-      "type": "羊毛",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798682512,
-      "fetched_at": 1798698008,
-      "summary": "✅Coedx完美支持GPT-6.3 Astra ✅可操作电脑帮你工作、科研、处理复杂工作任务 已经稳定运营3年了，用过的都说好～ 😀更详细的操作技巧，我们下方继续聊，B站老规矩~",
-      "summary_zh": "✅Coedx完美支持GPT-6.3 Astra ✅可操作电脑帮你工作、科研、处理复杂工作任务 已经稳定运营3年了，用过的都说好～ 😀更详细的操作技巧，我们下方继续聊，B站老规矩~"
-    },
-    {
-      "id": "180d3ee95fd5",
-      "title": "SandBase送10美元额度，今天截止",
-      "url": "https://www.bilibili.com/video/BV1hK2UzxE9i",
-      "source": "B站",
-      "type": "羊毛",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "2026-12-31",
-      "ts": 1798681054,
-      "fetched_at": 1798698008,
-      "summary": "SandBase HappyWan活动：$10额度可用站内任意模型（含HappyWan），不用交视频。 领取：登录后活动页填X用户名，再关注@SandbaseAI并点赞转发活动帖；每人/账号/邮箱/工作区/浏览器限领一次，私密账号无法核验。 条件与坑：活动12月31日23:59世",
-      "summary_zh": "SandBase HappyWan活动：$10额度可用站内任意模型（含HappyWan），不用交视频。 领取：登录后活动页填X用户名，再关注@SandbaseAI并点赞转发活动帖；每人/账号/邮箱/工作区/浏览器限领一次，私密账号无法核验。 条件与坑：活动12月31日23:59世"
     },
     {
       "id": "9e621b6c8908",
@@ -510,7 +550,7 @@
       "category": "AI额度与工具",
       "price": "免费",
       "expiry": "",
-      "ts": 1798654808,
+      "ts": 1798655684,
       "fetched_at": 1798698008,
       "summary": ""
     },
@@ -597,20 +637,6 @@
       "fetched_at": 1798647059,
       "summary": "RToxylabs登录送5刀，可以领150国家ip，新西兰onenz卡可直连登录不过延迟2000+，登录足够了还有家宽，虽然NQ跑全绿但是美国家宽不让登网页版GPT",
       "summary_zh": "RToxylabs登录送5刀，可以领150国家ip，新西兰onenz卡可直连登录不过延迟2000+，登录足够了还有家宽，虽然NQ跑全绿但是美国家宽不让登网页版GPT",
-      "type": "羊毛"
-    },
-    {
-      "id": "7c23da1f06f1",
-      "title": "限时特惠（一周）：gpt验证号码长期2-3月需要的私5r一个（保证能接码），送5刀反代的6.3 astra的token（炸弹车的额度不保证质量）",
-      "url": "https://www.nodeseek.com/post-1169349-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798643644,
-      "fetched_at": 1798643997,
-      "summary": "限时特惠（一周）：gpt验证号码长期2-3月需要的私5r一个（保证能接码），送5刀反代的6.3astra的token（炸弹车的额度不保证质量）接码地址：https://sms.oneonly.cloud/card赠送token地址：https://new.oneonly.clou",
-      "summary_zh": "限时特惠（一周）：gpt验证号码长期2-3月需要的私5r一个（保证能接码），送5刀反代的6.3astra的token（炸弹车的额度不保证质量）接码地址：",
       "type": "羊毛"
     },
     {
@@ -919,6 +945,19 @@
       "type": "羊毛"
     },
     {
+      "id": "076d2832a112",
+      "title": "普通人入局动漫变现的2个低成本玩法｜用AI重做100个传统小生意【第2期】｜GPT-6.3实操｜AI副业AI搞钱",
+      "url": "https://www.youtube.com/watch?v=dLxGhPEHYiE",
+      "source": "YouTube",
+      "type": "羊毛",
+      "category": "AI技巧与变现",
+      "price": "",
+      "expiry": "",
+      "ts": 1798619684,
+      "fetched_at": 1798698008,
+      "summary": ""
+    },
+    {
       "id": "a68548801b9b",
       "title": "gpt plus 与标准 team 免费试用 Skydive",
       "url": "https://www.v2ex.com/t/1268818",
@@ -931,19 +970,6 @@
       "fetched_at": 1798619594,
       "summary": "- 看清楚截止日期，就这几天的羊毛 - 用这个是不走你套餐内的 token 量的，每周一小时 - 客户端更新到最新版 https://i.imgur.com/cp8QLCR.png",
       "summary_zh": "- 看清楚截止日期，就这几天的羊毛 - 用这个是不走你套餐内的 token 量的，每周一小时 - 客户端更新到最新版"
-    },
-    {
-      "id": "076d2832a112",
-      "title": "普通人入局动漫变现的2个低成本玩法｜用AI重做100个传统小生意【第2期】｜GPT-6.3实操｜AI副业AI搞钱",
-      "url": "https://www.youtube.com/watch?v=dLxGhPEHYiE",
-      "source": "YouTube",
-      "type": "羊毛",
-      "category": "AI技巧与变现",
-      "price": "",
-      "expiry": "",
-      "ts": 1798616396,
-      "fetched_at": 1798698008,
-      "summary": ""
     },
     {
       "id": "2a8592684d43",
@@ -1090,20 +1116,6 @@
       "summary": "Osu Aim Assist Free — Precision Tracking Tool for Windows PC 2026 — Free osu aim assist tool for Windows 10/11 with adjustable assist streng",
       "title_zh": "upperlayershed38/osu-aim-assist-free：Osu Aim Assist Free — 适用于 Windows PC 2026 的精确跟踪工具 — 适用于 Windows 10/11 的免费 osu 目标辅助工",
       "summary_zh": "Osu Aim Assist Free — 适用于 Windows PC 2026 的精确跟踪工具 — 适用于 Windows 10/11 的免费 osu 目标辅助工具，具有可调节辅助强度"
-    },
-    {
-      "id": "98bb161d892b",
-      "title": "Seatingchartly：免费在线座位表，婚礼桌位和教室座位都能排",
-      "url": "https://www.v2ex.com/t/1268615",
-      "source": "V2EX",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798556197,
-      "fetched_at": 1798558903,
-      "summary": "我做了一个免费的在线座位表工具 Seatingchartly（[seatingchartly.com](https://seatingchartly.com/)），用来排婚礼、宴会、教室和公司活动的座位。不用注册，没有人数或桌数上限，导出也不加水印。 可以做的事： - 从 Exc",
-      "summary_zh": "我做了一个免费的在线座位表工具 Seatingchartly（[seatingchartly.com]( 可以做的事： - 从 Exc",
-      "type": "羊毛"
     },
     {
       "id": "a3e20f1941fe",
@@ -1284,6 +1296,19 @@
       "summary_zh": "您好，我将此作为我的 2d 工作流程的一部分，它可能对其他 2d/像素艺术开发人员有用。免费版本支持 PixiJS、Phaser、Go"
     },
     {
+      "id": "9bc4191e3185",
+      "title": "9毛9卖12.1万份！3个靠“情绪变现”赚翻的小生意｜用AI重做100个传统小生意【第1期】｜GPT-6.3零成本测款实操｜AI副业 AI搞钱",
+      "url": "https://www.youtube.com/watch?v=zwW_HM25M-o",
+      "source": "YouTube",
+      "type": "羊毛",
+      "category": "AI技巧与变现",
+      "price": "",
+      "expiry": "",
+      "ts": 1798446884,
+      "fetched_at": 1798698008,
+      "summary": ""
+    },
+    {
       "id": "6f14f2d21849",
       "title": "Show HN: ToTheCent – free daily price guessing game",
       "url": "https://tothecent.io",
@@ -1298,19 +1323,6 @@
       "title_zh": "Show HN：ToTheCent – 免费每日猜价游戏"
     },
     {
-      "id": "9bc4191e3185",
-      "title": "9毛9卖12.1万份！3个靠“情绪变现”赚翻的小生意｜用AI重做100个传统小生意【第1期】｜GPT-6.3零成本测款实操｜AI副业 AI搞钱",
-      "url": "https://www.youtube.com/watch?v=zwW_HM25M-o",
-      "source": "YouTube",
-      "type": "羊毛",
-      "category": "AI技巧与变现",
-      "price": "",
-      "expiry": "",
-      "ts": 1798443596,
-      "fetched_at": 1798698008,
-      "summary": ""
-    },
-    {
       "id": "ce37cb8478c7",
       "title": "云飞都在充钱的“反重力”出手机版了：先烧免费额度，再说会员",
       "url": "https://post.smzdm.com/p/arzzgklq/",
@@ -1321,7 +1333,7 @@
       "expiry": "",
       "ts": 1798438251,
       "fetched_at": 1798698008,
-      "summary": "#核心生产链路自部署服务器 #非P0兴趣规则调度 #通用内容生产v106 #其他-观感专项 #玩转全网会员 #数码",
+      "summary": "#其他-观感专项 #玩转全网会员 #核心生产链路自部署服务器 #非P0兴趣规则调度 #通用内容生产v106 #数码",
       "summary_zh": "#非P0兴趣规则调度 #通用内容生产v106 #其他-观感专项 #玩转全网会员 #核心生产链路自部署服务器 #数码"
     },
     {
@@ -1528,20 +1540,6 @@
       "title_zh": "为开源人工智能研究项目寻找免费 VPS 赞助（8GB RAM / 200GB SSD）",
       "summary_zh": "您好，LowEndTalk 社区，我正在寻找愿意为独立开源项目赞助免费 VPS 的托管提供商或社区成员",
       "type": "羊毛"
-    },
-    {
-      "id": "200fa2c412d9",
-      "title": "Show HN: Free API and MCP server for crypto exchange listings and delistings",
-      "url": "https://cryptomarkets.cc/developers",
-      "source": "Hacker News",
-      "type": "羊毛",
-      "category": "服务器与容器",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798153433,
-      "fetched_at": 1798154735,
-      "summary": "",
-      "title_zh": "Show HN：用于加密货币交易所上架和下架的免费 API 和 MCP 服务器"
     }
   ],
   "held": []
