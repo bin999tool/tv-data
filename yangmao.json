@@ -1,8 +1,36 @@
 {
-  "version": 543,
-  "updatedAt": "2027-01-01T02:39:47+08:00",
-  "fingerprint": "bec3645a773d63cecc96b0347bf00213ab547bbf00e6e1bda2da93fcd45ca56f",
+  "version": 544,
+  "updatedAt": "2027-01-01T03:26:38+08:00",
+  "fingerprint": "e3d4cb0f8f60d772e86d74cbcb0b884902baaa22c5906a27bdb807801e5646fe",
   "items": [
+    {
+      "id": "f5db100471a8",
+      "title": "热搜电影：以他人之名、沙丘3、可能的爱、峡湾、一切如你所见、罗摩衍那：传奇崛起、故土、纸老虎",
+      "url": "https://m.douban.com/movie/",
+      "source": "豆瓣热搜",
+      "type": "热搜",
+      "category": "热搜",
+      "price": "",
+      "expiry": "",
+      "ts": 1798745129,
+      "fetched_at": 1798698008,
+      "summary": "豆瓣热门电影：以他人之名、沙丘3、可能的爱、峡湾、一切如你所见、罗摩衍那：传奇崛起、故土、纸老虎",
+      "summary_zh": "豆瓣热门电影：以他人之名、沙丘3、可能的爱、峡湾、一切如你所见、罗摩衍那：传奇崛起、故土、纸老虎"
+    },
+    {
+      "id": "78a4749337dc",
+      "title": "热搜剧集：美顺与长生、哈利·波特与魔法石、第二个信号、梦响年代、明日乐园、我们生活在南京、士兵荣耀、心诉",
+      "url": "https://m.douban.com/tv/",
+      "source": "豆瓣热搜",
+      "type": "热搜",
+      "category": "热搜",
+      "price": "",
+      "expiry": "",
+      "ts": 1798745129,
+      "fetched_at": 1798698393,
+      "summary": "豆瓣热门剧集：美顺与长生、哈利·波特与魔法石、第二个信号、梦响年代、明日乐园、我们生活在南京、士兵荣耀、心诉、新聊斋、紫色大丽花、云初令、两京十五日、小城良方、我的有罪之人、艾米丽在巴黎 第六季",
+      "summary_zh": "豆瓣热门剧集：美顺与长生、哈利·波特与魔法石、第二个信号、梦响年代、明日乐园、新聊斋、心诉、紫色大丽花、云初令、士兵荣耀、两京十五日、艾米丽在巴黎 第六季、我的有罪之人、小城良方、疾风劲草"
+    },
     {
       "id": "3655c7825d0f",
       "title": "Gemini 3.8 Flash API Prices Double on January 1: Batch Now Costs What Standard Cost Yesterday, but the Free Tier Survive",
@@ -522,7 +550,7 @@
       "fetched_at": 1798698008,
       "summary": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning（开源项目，免费使用）",
       "title_zh": "OpenBMB/VoxCPM：VoxCPM2：用于多语言语音生成、创意语音设计和逼真 C 的无分词器 TTS",
-      "zh_fail_at": 1798742251
+      "zh_fail_at": 1798745129
     },
     {
       "id": "739694ac9d5c",
@@ -730,7 +758,7 @@
       "expiry": "",
       "ts": 1798691361,
       "fetched_at": 1798698008,
-      "summary": "#核心生产链路非自部署服务 #非P0兴趣规则调度 #通用内容生产v102 #其他-观感专项 #AI新鲜事 #数码 #核心生产链路规则调度1",
+      "summary": "#其他-观感专项 #AI新鲜事 #非P0兴趣规则调度 #核心生产链路非自部署服务 #核心生产链路规则调度1 #通用内容生产v102 #数码",
       "summary_zh": "#AI新鲜事 #其他-观感专项 #数码 #核心生产链路非自部署服务 #非P0兴趣规则调度 #通用内容生产v102 #核心生产链路规则调度1"
     },
     {
@@ -805,34 +833,6 @@
       "summary_zh": "我为免费离线检查器中的 11 个标识符模块中的每一个采集了一个有效样本，确认其通过，更改了一个字符，",
       "title_zh": "我在 11 次跨境标识符检查中更改了 1 个字符：8 个返回了预期的数字，3 个接受了拼写错误",
       "type": "羊毛"
-    },
-    {
-      "id": "f5db100471a8",
-      "title": "热搜电影：以他人之名、沙丘3、可能的爱、峡湾、一切如你所见、罗摩衍那：传奇崛起、故土、纸老虎",
-      "url": "https://m.douban.com/movie/",
-      "source": "豆瓣热搜",
-      "type": "热搜",
-      "category": "热搜",
-      "price": "",
-      "expiry": "",
-      "ts": 1798671920,
-      "fetched_at": 1798698008,
-      "summary": "豆瓣热门电影：以他人之名、沙丘3、可能的爱、峡湾、一切如你所见、罗摩衍那：传奇崛起、故土、纸老虎",
-      "summary_zh": "豆瓣热门电影：以他人之名、沙丘3、可能的爱、峡湾、一切如你所见、罗摩衍那：传奇崛起、故土、纸老虎"
-    },
-    {
-      "id": "78a4749337dc",
-      "title": "热搜剧集：美顺与长生、哈利·波特与魔法石、第二个信号、梦响年代、明日乐园、新聊斋、心诉、紫色大丽花",
-      "url": "https://m.douban.com/tv/",
-      "source": "豆瓣热搜",
-      "type": "热搜",
-      "category": "热搜",
-      "price": "",
-      "expiry": "",
-      "ts": 1798671920,
-      "fetched_at": 1798698393,
-      "summary": "豆瓣热门剧集：美顺与长生、哈利·波特与魔法石、第二个信号、梦响年代、明日乐园、新聊斋、心诉、紫色大丽花、云初令、士兵荣耀、两京十五日、艾米丽在巴黎 第六季、我的有罪之人、小城良方、疾风劲草",
-      "summary_zh": "豆瓣热门剧集：美顺与长生、哈利·波特与魔法石、第二个信号、梦响年代、明日乐园、新聊斋、心诉、紫色大丽花、云初令、士兵荣耀、两京十五日、艾米丽在巴黎 第六季、我的有罪之人、小城良方、疾风劲草"
     },
     {
       "id": "abcc5d1d2054",
@@ -1223,7 +1223,7 @@
       "expiry": "",
       "ts": 1798595122,
       "fetched_at": 1798698008,
-      "summary": "#其他-观感专项 #AI新鲜事 #策略2-同账号频繁投稿但智无标签 #AI替我打工 #AI工具 #最新AI免费资源 #全网AI福利汇总 #数码",
+      "summary": "#其他-观感专项 #AI新鲜事 #AI替我打工 #AI工具 #最新AI免费资源 #全网AI福利汇总 #策略2-同账号频繁投稿但智无标签 #数码",
       "summary_zh": "#AI新鲜事 #其他-观感专项 #数码 #策略2-同账号频繁投稿但智无标签 #AI替我打工 #AI工具 #最新AI免费资源 #全网AI福利汇总"
     },
     {
@@ -1257,6 +1257,19 @@
       "summary_zh": "Kanti Voice：适用于 Android 的免费开源英语语音和文章阅读器。离线工作。"
     },
     {
+      "id": "076d2832a112",
+      "title": "普通人入局动漫变现的2个低成本玩法｜用AI重做100个传统小生意【第2期】｜GPT-6.3实操｜AI副业AI搞钱",
+      "url": "https://www.youtube.com/watch?v=dLxGhPEHYiE",
+      "source": "YouTube",
+      "type": "羊毛",
+      "category": "AI技巧与变现",
+      "price": "",
+      "expiry": "",
+      "ts": 1798572329,
+      "fetched_at": 1798698008,
+      "summary": ""
+    },
+    {
       "id": "7fcfae5cebfa",
       "title": "thetinyfoundry/gpu-taxi-cloud：A Google Colab GPU for Unsloth and any OpenAI-compatible app, at one local address. Free, ",
       "url": "https://github.com/thetinyfoundry/gpu-taxi-cloud",
@@ -1270,19 +1283,6 @@
       "title_zh": "thetinyfoundry/gpu-taxi-cloud：一个用于 Unsloth 和任何 OpenAI 兼容应用程序的 Google Colab GPU，位于一个本地地址。免费，测试版",
       "summary_zh": "一个用于 Unsloth 和任何 OpenAI 兼容应用程序的 Google Colab GPU，位于一个本地地址。免费，测试版",
       "type": "羊毛"
-    },
-    {
-      "id": "076d2832a112",
-      "title": "普通人入局动漫变现的2个低成本玩法｜用AI重做100个传统小生意【第2期】｜GPT-6.3实操｜AI副业AI搞钱",
-      "url": "https://www.youtube.com/watch?v=dLxGhPEHYiE",
-      "source": "YouTube",
-      "type": "羊毛",
-      "category": "AI技巧与变现",
-      "price": "",
-      "expiry": "",
-      "ts": 1798569451,
-      "fetched_at": 1798698008,
-      "summary": ""
     },
     {
       "id": "6aeb8ef26b0f",
@@ -1557,7 +1557,7 @@
       "category": "AI技巧与变现",
       "price": "",
       "expiry": "",
-      "ts": 1798396651,
+      "ts": 1798399529,
       "fetched_at": 1798698008,
       "summary": ""
     },
