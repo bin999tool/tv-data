@@ -1,7 +1,7 @@
 {
-  "version": 531,
-  "updatedAt": "2026-12-31T16:36:07+08:00",
-  "fingerprint": "4a61f55869f2232d665240335f021c051e04a2e084b490e98986c97d23614c95",
+  "version": 532,
+  "updatedAt": "2026-12-31T17:29:36+08:00",
+  "fingerprint": "5018ee32ae88f5b2f111c6bd9894f34b09b30e61373040e701153ce8c54f5c2d",
   "items": [
     {
       "id": "0d88eaa1830b",
@@ -12,11 +12,81 @@
       "category": "AI额度与工具",
       "price": "免费",
       "expiry": "",
-      "ts": 1798706084,
+      "ts": 1798709294,
       "fetched_at": 1798698008,
       "summary": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning（开源项目，免费使用）",
       "title_zh": "OpenBMB/VoxCPM：VoxCPM2：用于多语言语音生成、创意语音设计和逼真 C 的无分词器 TTS",
-      "zh_fail_at": 1798706084
+      "zh_fail_at": 1798709294
+    },
+    {
+      "id": "5a10c4d1324f",
+      "title": "免费请大家吃鸡腿，发放免费的ai额度，感兴趣的朋友可以试一下，不要白不要！",
+      "url": "https://www.bilibili.com/video/BV1u32xz9EJJ",
+      "source": "B站",
+      "type": "羊毛",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798708900,
+      "fetched_at": 1798709294,
+      "summary": "-",
+      "summary_zh": "（图片内容，点原帖查看）"
+    },
+    {
+      "id": "739694ac9d5c",
+      "title": "免费弄了个att的美国号30天",
+      "url": "https://www.nodeseek.com/post-1171025-1",
+      "source": "NodeSeek",
+      "type": "羊毛",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798708869,
+      "fetched_at": 1798709294,
+      "summary": "目前可以收验证码可以拿来干什么通过att30天免费试用弄得需要手机支持原生esim然后弄个虚拟定位去美国就可以了是实体号码",
+      "summary_zh": "目前可以收验证码可以拿来干什么通过att30天免费试用弄得需要手机支持原生esim然后弄个虚拟定位去美国就可以了是实体号码"
+    },
+    {
+      "id": "cef93f0a020b",
+      "title": "做了个免费开源的 Mac 本地实时字幕翻译工具，手机麦克风、实时同步剪切板",
+      "url": "https://www.v2ex.com/t/1269118",
+      "source": "V2EX",
+      "type": "羊毛",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798707117,
+      "fetched_at": 1798709294,
+      "summary": "1. 实时多语言字幕 直接采集 Mac 的系统声音，不依赖浏览器插件。 看 YouTube、直播、电影、听播客都可以用，只要电脑能播放声音就行。 字幕以悬浮窗的形式显示，上面是原文，下面是翻译，字体大小、窗口宽度这些都可以自己调整。 也支持麦克风输入，可以用来翻译身边的人说话。",
+      "summary_zh": "1. 实时多语言字幕 直接采集 Mac 的系统声音，不依赖浏览器插件。 看 YouTube、直播、电影、听播客都可以用，只要电脑能播放声音就行。 字幕以悬浮窗的形式显示，上面是原文，下面是翻译，字体大小、窗口宽度这些都可以自己调整。 也支持麦克风输入，可以用来翻译身边的人说话。"
+    },
+    {
+      "id": "5eade891ca45",
+      "title": "ChatGPT Plus 免费 1 个月优惠 支付验证过不了 求帮开",
+      "url": "https://www.v2ex.com/t/1269115",
+      "source": "V2EX",
+      "type": "羊毛",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798706567,
+      "fetched_at": 1798709294,
+      "summary": "# ChatGPT Plus 免费 1 个月优惠，支付验证过不了，求帮开 试了 Master 卡和 Apple Pay 皆无法通过验证，页面显示的是 Plus 的 **free offer**（限免 1 个月，之后 $20/月，可随时取消）。 ![ChatGPT 定价页面](ht",
+      "summary_zh": "# ChatGPT Plus 免费 1 个月优惠，支付验证过不了，求帮开 试了 Master 卡和 Apple Pay 皆无法通过验证，页面显示的是 Plus 的 **free offer**（限免 1 个月，之后 $20/月，可随时取消）。 ![ChatGPT 定价页面](ht"
+    },
+    {
+      "id": "565b88384bb4",
+      "title": "Show HN: Joy – Free Mac menu bar app that shows what fills your disk",
+      "url": "https://joyap.netlify.app/",
+      "source": "Hacker News",
+      "type": "羊毛",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798706231,
+      "fetched_at": 1798709294,
+      "summary": "",
+      "title_zh": "Show HN: Joy – 免费的 Mac 菜单栏应用程序，可显示磁盘上的内容"
     },
     {
       "id": "cd1a20ff98bf",
@@ -60,7 +130,7 @@
     },
     {
       "id": "5217b11db7ee",
-      "title": "California Outlaws Free AI Tools That Won't Tag Your Pictures",
+      "title": "California outlaws free AI tools that won't tag your pictures",
       "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
       "source": "Hacker News",
       "type": "羊毛",
@@ -99,20 +169,6 @@
       "fetched_at": 1798702796,
       "summary": "大家好，最近我做了个小工具，叫 [FreeTranscribeOnline](https://freetranscribeonline.com/)，打开网页就能把录音或视频转成文字。免费，不用注册登录，也没有每天只能转几分钟的限制。 做这个工具时，我最想解决的是两个问题：会议录音",
       "summary_zh": "大家好，最近我做了个小工具，叫 [FreeTranscribeOnline]( 做这个工具时，我最想解决的是两个问题：会议录音"
-    },
-    {
-      "id": "74533c51ebea",
-      "title": "洗脑广告做成Skill，本地免费批量生成",
-      "url": "https://www.bilibili.com/video/BV1F92SzVEWQ",
-      "source": "B站",
-      "type": "羊毛",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798701410,
-      "fetched_at": 1798702796,
-      "summary": "明明是来追剧的，看到最后又是个广告！这种洗脑广告我做成Skill了， 东西放在评论区置顶",
-      "summary_zh": "明明是来追剧的，看到最后又是个广告！这种洗脑广告我做成Skill了， 东西放在评论区置顶"
     },
     {
       "id": "d69060d1b7ad",
@@ -223,7 +279,7 @@
       "expiry": "",
       "ts": 1798691361,
       "fetched_at": 1798698008,
-      "summary": "#AI新鲜事 #其他-观感专项 #数码 #非P0兴趣规则调度 #核心生产链路非自部署服务 #核心生产链路规则调度1 #通用内容生产v102",
+      "summary": "#AI新鲜事 #数码 #其他-观感专项 #核心生产链路非自部署服务 #非P0兴趣规则调度 #通用内容生产v102 #核心生产链路规则调度1",
       "summary_zh": "#AI新鲜事 #其他-观感专项 #数码 #核心生产链路非自部署服务 #非P0兴趣规则调度 #通用内容生产v102 #核心生产链路规则调度1"
     },
     {
@@ -235,7 +291,7 @@
       "category": "服务器与容器",
       "price": "免费",
       "expiry": "",
-      "ts": 1798688084,
+      "ts": 1798687694,
       "fetched_at": 1798698008,
       "summary": ""
     },
@@ -626,20 +682,6 @@
       "type": "羊毛"
     },
     {
-      "id": "c9e62e6eef40",
-      "title": "oxylabs登录送5刀，可以领150国家ip，新西兰onenz卡可直连登录",
-      "url": "https://www.nodeseek.com/post-1169435-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798646512,
-      "fetched_at": 1798647059,
-      "summary": "RToxylabs登录送5刀，可以领150国家ip，新西兰onenz卡可直连登录不过延迟2000+，登录足够了还有家宽，虽然NQ跑全绿但是美国家宽不让登网页版GPT",
-      "summary_zh": "RToxylabs登录送5刀，可以领150国家ip，新西兰onenz卡可直连登录不过延迟2000+，登录足够了还有家宽，虽然NQ跑全绿但是美国家宽不让登网页版GPT",
-      "type": "羊毛"
-    },
-    {
       "id": "b649a9ba0ade",
       "title": "RitOnchain/ai-trader-2027：Become AI Trader: a free 1004 pages ebook and 12,800+ trading resources for Claude, sorted by ",
       "url": "https://github.com/RitOnchain/ai-trader-2027",
@@ -916,6 +958,19 @@
       "type": "羊毛"
     },
     {
+      "id": "076d2832a112",
+      "title": "普通人入局动漫变现的2个低成本玩法｜用AI重做100个传统小生意【第2期】｜GPT-6.3实操｜AI副业AI搞钱",
+      "url": "https://www.youtube.com/watch?v=dLxGhPEHYiE",
+      "source": "YouTube",
+      "type": "羊毛",
+      "category": "AI技巧与变现",
+      "price": "",
+      "expiry": "",
+      "ts": 1798622894,
+      "fetched_at": 1798698008,
+      "summary": ""
+    },
+    {
       "id": "b6e00ac072a9",
       "title": "I got a free Singapore-based VPS from Solare—is this any good?",
       "url": "https://lowendtalk.com/discussion/225736/i-got-a-free-singapore-based-vps-from-solare-is-this-any-good",
@@ -943,19 +998,6 @@
       "summary": "之前用的 finalshell，内存占用太大了，果断换 rust 写了一个 finalshell 的核心功能都有，完全免费 ![themes.png](https://pic1.imgdd.cc/i/035Na6OW6FHA6Nv3oNCdMu.png) 地址：https://g",
       "summary_zh": "之前用的 finalshell，内存占用太大了，果断换 rust 写了一个 finalshell 的核心功能都有，完全免费 地址：",
       "type": "羊毛"
-    },
-    {
-      "id": "076d2832a112",
-      "title": "普通人入局动漫变现的2个低成本玩法｜用AI重做100个传统小生意【第2期】｜GPT-6.3实操｜AI副业AI搞钱",
-      "url": "https://www.youtube.com/watch?v=dLxGhPEHYiE",
-      "source": "YouTube",
-      "type": "羊毛",
-      "category": "AI技巧与变现",
-      "price": "",
-      "expiry": "",
-      "ts": 1798619684,
-      "fetched_at": 1798698008,
-      "summary": ""
     },
     {
       "id": "a68548801b9b",
@@ -1001,34 +1043,6 @@
       "summary_zh": "为期 12 周的免费课程，用于学习 C# 人工智能工程"
     },
     {
-      "id": "10b142c67590",
-      "title": "Claude Opus 5.6 重构 Mac 应用 按 app 转发流量 开放全套源码，支持无痕 送 10 个 减 100 % 优惠码",
-      "url": "https://www.v2ex.com/t/1268737",
-      "source": "V2EX",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798604969,
-      "fetched_at": 1798608475,
-      "summary": "自己做的 Mac 小工具 [appidge 类似 proxifier](https://appidge.com/) 原因是开发时候 1. 软件开发工具代理得挨个配置 太麻烦了，然后就找到了 proxifier 但略贵， 还黑盒。 2. 用 codex claude 的时候配置代理",
-      "summary_zh": "自己做的 Mac 小工具 [appidge 类似 proxifier]( 原因是开发时候 1. 软件开发工具代理得挨个配置 太麻烦了，然后就找到了 proxifier 但略贵， 还黑盒。 2. 用 codex claude 的时候配置代理",
-      "type": "羊毛"
-    },
-    {
-      "id": "13dddf4d1654",
-      "title": "字幕插件被收录 Neeed 最佳插件之一，跟着 AI 学 SEO",
-      "url": "https://www.v2ex.com/t/1268735",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798604711,
-      "fetched_at": 1798604924,
-      "summary": "之前做的插件才刚上架 Chrome 商店不久，基本上没人用，于是我跟我的 hark 交流怎么推广起来，它就给我推荐了 neeed 网站，登记免费，今天提醒我已经被 Neeed 收录为最佳插件之一，虽然还是没几个人用，但是对我来说是一种惊喜，遇事不决问 AI 总是有新的火花碰撞起来",
-      "summary_zh": "之前做的插件才刚上架 Chrome 商店不久，基本上没人用，于是我跟我的 hark 交流怎么推广起来，它就给我推荐了 neeed 网站，登记免费，今天提醒我已经被 Neeed 收录为最佳插件之一，虽然还是没几个人用，但是对我来说是一种惊喜，遇事不决问 AI 总是有新的火花碰撞起来",
-      "type": "羊毛"
-    },
-    {
       "id": "060e839b04c4",
       "title": "全网 AI 产品免费权益清单（截至 2026.12.30）",
       "url": "https://post.smzdm.com/p/ak8805qr/",
@@ -1039,7 +1053,7 @@
       "expiry": "",
       "ts": 1798595122,
       "fetched_at": 1798698008,
-      "summary": "#AI新鲜事 #其他-观感专项 #策略2-同账号频繁投稿但智无标签 #AI替我打工 #AI工具 #最新AI免费资源 #全网AI福利汇总 #数码",
+      "summary": "#AI新鲜事 #AI替我打工 #AI工具 #最新AI免费资源 #全网AI福利汇总 #数码 #其他-观感专项 #策略2-同账号频繁投稿但智无标签",
       "summary_zh": "#AI新鲜事 #其他-观感专项 #数码 #策略2-同账号频繁投稿但智无标签 #AI替我打工 #AI工具 #最新AI免费资源 #全网AI福利汇总"
     },
     {
@@ -1304,7 +1318,7 @@
       "category": "AI技巧与变现",
       "price": "",
       "expiry": "",
-      "ts": 1798446884,
+      "ts": 1798450094,
       "fetched_at": 1798698008,
       "summary": ""
     },
@@ -1333,7 +1347,7 @@
       "expiry": "",
       "ts": 1798438251,
       "fetched_at": 1798698008,
-      "summary": "#其他-观感专项 #玩转全网会员 #核心生产链路自部署服务器 #非P0兴趣规则调度 #通用内容生产v106 #数码",
+      "summary": "#非P0兴趣规则调度 #通用内容生产v106 #其他-观感专项 #玩转全网会员 #数码 #核心生产链路自部署服务器",
       "summary_zh": "#非P0兴趣规则调度 #通用内容生产v106 #其他-观感专项 #玩转全网会员 #核心生产链路自部署服务器 #数码"
     },
     {
@@ -1465,20 +1479,6 @@
       "summary": "Heads-up for anyone planning to try Sybil while it is free until January 1: New accounts appear to have a 3-day cooldown. If you register no",
       "title_zh": "Sybil 免费至 1 月 1 日 — 新帐户面临 3 天的 API 冷却期",
       "summary_zh": "计划在 1 月 1 日之前免费试用 Sybil 的任何人请注意：新帐户似乎有 3 天的冷却时间。 If you register no",
-      "type": "羊毛"
-    },
-    {
-      "id": "0d5eddc7728d",
-      "title": "Show HN: Free browser-local AI clipping tool (9:16 Shorts, zero watermark)",
-      "url": "https://aiclippingtool.org",
-      "source": "Hacker News",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798289047,
-      "fetched_at": 1798290615,
-      "summary": "",
-      "title_zh": "Show HN：免费的浏览器本地AI剪辑工具（9:16 Shorts，零水印）",
       "type": "羊毛"
     },
     {
