@@ -1,8 +1,50 @@
 {
-  "version": 535,
-  "updatedAt": "2026-12-31T19:49:41+08:00",
-  "fingerprint": "a351715ae04db8999ea525ae83a92ab44491168cb7e136a21844b7886fab38c3",
+  "version": 536,
+  "updatedAt": "2026-12-31T20:33:01+08:00",
+  "fingerprint": "78d80648f7cbd1d628bd5f0829fcf177478cf6a46f0fa09f03ad3e1e58304d38",
   "items": [
+    {
+      "id": "1573a0ad8652",
+      "title": "Workbuddy 部分模型免费半个月",
+      "url": "https://www.nodeseek.com/post-1171476-1",
+      "source": "NodeSeek",
+      "type": "羊毛",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798720254,
+      "fetched_at": 1798720285,
+      "summary": ""
+    },
+    {
+      "id": "6850cc61d89e",
+      "title": "[LAST CALL] RackNerd’s December Giveaway Ends Tonight – Get a 1GB VPS for Only $",
+      "url": "https://t.me/vpsxb/11790",
+      "source": "Telegram",
+      "type": "羊毛",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798718792,
+      "fetched_at": 1798720285,
+      "summary": "[LAST CALL] RackNerd’s December Giveaway Ends Tonight – Get a 1GB VPS for Only $21.99/YEAR! via LowEndBox (author: raindog308)",
+      "summary_zh": "[最后通话] RackNerd 的 12 月赠品今晚结束 – 仅需 21.99 美元/年即可获得 1GB VPS！来自LowEndBox（作者：raindog308）",
+      "title_zh": "[最后一通] RackNerd 的 12 月赠品今晚结束 – 只需 1 美元即可获得 1GB VPS"
+    },
+    {
+      "id": "bf0d78edd8df",
+      "title": "Free personalized chess training platform with AI analysis",
+      "url": "https://tailoredchess.com/",
+      "source": "Hacker News",
+      "type": "羊毛",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798718092,
+      "fetched_at": 1798720285,
+      "summary": "",
+      "title_zh": "具有人工智能分析功能的免费个性化国际象棋训练平台"
+    },
     {
       "id": "52a262a4ee99",
       "title": "Show HN: Rebut – $0-LLM Rust gate to catch weak or tampered AI-written tests",
@@ -30,6 +72,19 @@
       "fetched_at": 1798715190,
       "summary": "OpenAI 连送 5 天免费额度，真在当赛博菩萨？其实是一鱼四吃。",
       "summary_zh": "OpenAI 连送 5 天免费额度，真在当赛博菩萨？其实是一鱼四吃。"
+    },
+    {
+      "id": "0aeb296df568",
+      "title": "ChatGPT Plus 五小时额度不够？Dot 额外额度白嫖！6路AI全程语音开发实测",
+      "url": "https://www.youtube.com/watch?v=Qx-J-FUoPg8",
+      "source": "YouTube",
+      "type": "羊毛",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798713085,
+      "fetched_at": 1798715190,
+      "summary": ""
     },
     {
       "id": "b09c68efe131",
@@ -85,21 +140,8 @@
       "expiry": "",
       "ts": 1798711086,
       "fetched_at": 1798712371,
-      "summary": "#其他-观感专项 #AI新鲜事 #免费云服务器 #云电脑 #AI智能体实测 #薅羊毛 #TeleAgent实测",
+      "summary": "#AI新鲜事 #其他-观感专项 #免费云服务器 #云电脑 #AI智能体实测 #薅羊毛 #TeleAgent实测",
       "summary_zh": "#其他-观感专项 #AI新鲜事 #免费云服务器 #云电脑 #AI智能体实测 #薅羊毛 #TeleAgent实测"
-    },
-    {
-      "id": "0aeb296df568",
-      "title": "ChatGPT Plus 五小时额度不够？Dot 额外额度白嫖！6路AI全程语音开发实测",
-      "url": "https://www.youtube.com/watch?v=Qx-J-FUoPg8",
-      "source": "YouTube",
-      "type": "羊毛",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798710496,
-      "fetched_at": 1798715190,
-      "summary": ""
     },
     {
       "id": "eca015f8d0df",
@@ -128,7 +170,7 @@
       "fetched_at": 1798698008,
       "summary": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning（开源项目，免费使用）",
       "title_zh": "OpenBMB/VoxCPM：VoxCPM2：用于多语言语音生成、创意语音设计和逼真 C 的无分词器 TTS",
-      "zh_fail_at": 1798717696
+      "zh_fail_at": 1798720285
     },
     {
       "id": "739694ac9d5c",
@@ -377,21 +419,8 @@
       "expiry": "",
       "ts": 1798691361,
       "fetched_at": 1798698008,
-      "summary": "#非P0兴趣规则调度 #核心生产链路非自部署服务 #核心生产链路规则调度1 #通用内容生产v102 #其他-观感专项 #数码 #AI新鲜事",
+      "summary": "#AI新鲜事 #其他-观感专项 #非P0兴趣规则调度 #核心生产链路非自部署服务 #核心生产链路规则调度1 #通用内容生产v102 #数码",
       "summary_zh": "#AI新鲜事 #其他-观感专项 #数码 #核心生产链路非自部署服务 #非P0兴趣规则调度 #通用内容生产v102 #核心生产链路规则调度1"
-    },
-    {
-      "id": "d8155b7ee9b9",
-      "title": "别再花钱买住宅IP了！0元白嫖全球原生家宽，3段AI提示词全自动搭建（免VPS/零代码/纯净防封）",
-      "url": "https://www.youtube.com/watch?v=nUWrUJCdfQ4",
-      "source": "YouTube",
-      "type": "羊毛",
-      "category": "服务器与容器",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798688896,
-      "fetched_at": 1798698008,
-      "summary": ""
     },
     {
       "id": "4356e00b06ee",
@@ -407,6 +436,19 @@
       "summary": "Free low-poly 3D city landmarks (near & far GLBs) + open-source MIT AI skill for Claude Code, Codex & Cursor. 49 rights-reviewed models acro",
       "title_zh": "AlbertAZ1992/every-landmark：免费的低多边形 3D 城市地标（近和远 GLB）+ Claude Code、Codex 和 Cursor 的开源 MIT AI 技能。 42 个经过版权审查的模特 acro",
       "summary_zh": "免费的低多边形 3D 城市地标（近和远 GLB）+ Claude Code、Codex 和 Cursor 的开源 MIT AI 技能。 42 个经过版权审查的模特 acro"
+    },
+    {
+      "id": "d8155b7ee9b9",
+      "title": "别再花钱买住宅IP了！0元白嫖全球原生家宽，3段AI提示词全自动搭建（免VPS/零代码/纯净防封）",
+      "url": "https://www.youtube.com/watch?v=nUWrUJCdfQ4",
+      "source": "YouTube",
+      "type": "羊毛",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798687885,
+      "fetched_at": 1798698008,
+      "summary": ""
     },
     {
       "id": "9c852de665e9",
@@ -754,20 +796,6 @@
       "type": "羊毛"
     },
     {
-      "id": "2d1cb8796be8",
-      "title": "ether fi e卡 开户送100刀 大羊毛",
-      "url": "https://www.nodeseek.com/post-1169441-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798646760,
-      "fetched_at": 1798647059,
-      "summary": "好像是圣诞活动，走邀请开户消费100刀直接反现100刀，有想冲ai会员的可以试试看，我抽到3个100刀。必须在kyc之前填邀请码，要不然无效。这卡也是很不错的，免费用户都有3%反现开卡需要地址证明和干净的ip和护照需要的私信我吧，我可以指导一下，瞎搞可能就浪费了",
-      "summary_zh": "好像是圣诞活动，走邀请开户消费100刀直接反现100刀，有想冲ai会员的可以试试看，我抽到3个100刀。必须在kyc之前填邀请码，要不然无效。这卡也是很不错的，免费用户都有3%反现开卡需要地址证明和干净的ip和护照需要的私信我吧，我可以指导一下，瞎搞可能就浪费了",
-      "type": "羊毛"
-    },
-    {
       "id": "b649a9ba0ade",
       "title": "RitOnchain/ai-trader-2027：Become AI Trader: a free 1004 pages ebook and 12,800+ trading resources for Claude, sorted by ",
       "url": "https://github.com/RitOnchain/ai-trader-2027",
@@ -912,6 +940,19 @@
       "type": "羊毛"
     },
     {
+      "id": "076d2832a112",
+      "title": "普通人入局动漫变现的2个低成本玩法｜用AI重做100个传统小生意【第2期】｜GPT-6.3实操｜AI副业AI搞钱",
+      "url": "https://www.youtube.com/watch?v=dLxGhPEHYiE",
+      "source": "YouTube",
+      "type": "羊毛",
+      "category": "AI技巧与变现",
+      "price": "",
+      "expiry": "",
+      "ts": 1798633885,
+      "fetched_at": 1798698008,
+      "summary": ""
+    },
+    {
       "id": "8bbde7e5c6e0",
       "title": "Free AI Credits Are Five Different Animals. A December 2026 Field Guide for Game Makers",
       "url": "https://dev.to/gogashare/free-ai-credits-are-five-different-animals-a-december-2026-field-guide-for-game-makers-2j57",
@@ -969,19 +1010,6 @@
       "summary": "Add routeforge.eu to geocoding API list Added routeforge.eu as a new routing API option with free monthly requests.",
       "title_zh": "免费服务清单更新：将routeforge.eu 添加到地理编码API 列表 添加routeforg",
       "summary_zh": "将routeforge.eu 添加到地理编码API 列表 添加routeforge.eu 作为新的路由API 选项，每月提供免费请求。"
-    },
-    {
-      "id": "076d2832a112",
-      "title": "普通人入局动漫变现的2个低成本玩法｜用AI重做100个传统小生意【第2期】｜GPT-6.3实操｜AI副业AI搞钱",
-      "url": "https://www.youtube.com/watch?v=dLxGhPEHYiE",
-      "source": "YouTube",
-      "type": "羊毛",
-      "category": "AI技巧与变现",
-      "price": "",
-      "expiry": "",
-      "ts": 1798631296,
-      "fetched_at": 1798698008,
-      "summary": ""
     },
     {
       "id": "0409169b01c8",
@@ -1110,7 +1138,7 @@
       "expiry": "",
       "ts": 1798595122,
       "fetched_at": 1798698008,
-      "summary": "#其他-观感专项 #数码 #AI新鲜事 #策略2-同账号频繁投稿但智无标签 #AI替我打工 #AI工具 #最新AI免费资源 #全网AI福利汇总",
+      "summary": "#AI新鲜事 #其他-观感专项 #策略2-同账号频繁投稿但智无标签 #AI替我打工 #AI工具 #最新AI免费资源 #全网AI福利汇总 #数码",
       "summary_zh": "#AI新鲜事 #其他-观感专项 #数码 #策略2-同账号频繁投稿但智无标签 #AI替我打工 #AI工具 #最新AI免费资源 #全网AI福利汇总"
     },
     {
@@ -1360,7 +1388,7 @@
       "category": "AI技巧与变现",
       "price": "",
       "expiry": "",
-      "ts": 1798458496,
+      "ts": 1798461085,
       "fetched_at": 1798698008,
       "summary": ""
     },
@@ -1433,21 +1461,6 @@
       "fetched_at": 1798401549,
       "summary": "",
       "title_zh": "Show HN：Ledge：适用于 MacBook 的免费刘海应用程序（音乐、文件架、控件）",
-      "type": "羊毛"
-    },
-    {
-      "id": "1475bc6801ff",
-      "title": "Made a free pour-over app (iOS / web)",
-      "url": "https://news.ycombinator.com/item?id=51072731",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798370958,
-      "fetched_at": 1798371853,
-      "summary": "Wanted a timer right next to my recipe when I brew, and since I'm a developer anyway I figured I'd build one myself. I know there are alread",
-      "title_zh": "制作了一个免费的手冲应用程序（iOS / Web）",
-      "summary_zh": "当我酿造时，我想在我的食谱旁边放一个计时器，因为我是一名开发人员，所以我想我应该自己制作一个。我知道已经有",
       "type": "羊毛"
     },
     {
