@@ -1,8 +1,65 @@
 {
-  "version": 532,
-  "updatedAt": "2026-12-31T17:29:36+08:00",
-  "fingerprint": "5018ee32ae88f5b2f111c6bd9894f34b09b30e61373040e701153ce8c54f5c2d",
+  "version": 533,
+  "updatedAt": "2026-12-31T18:20:52+08:00",
+  "fingerprint": "9bba5a77699d517983c64d25ccd73762a773ee0d3995da1093b1d5bc95903050",
   "items": [
+    {
+      "id": "ff838ef0ed54",
+      "title": "Claude pricing explained: Free, Pro, Max, Ultra, Team and API",
+      "url": "https://dev.to/geekspark/claude-pricing-explained-free-pro-max-ultra-team-and-api-38o7",
+      "source": "Dev.to",
+      "type": "羊毛",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798711906,
+      "fetched_at": 1798712371,
+      "summary": "Claude has a free plan, and for many people it is enough. The paid plans start at $20 a month in the US and ₹1,999 a month in the iPhone app",
+      "summary_zh": "克劳德有一个免费计划，对于很多人来说这已经足够了。付费套餐在美国起价为每月 20 美元，在 iPhone 应用程序中起价为每月 1,999 卢比",
+      "title_zh": "Claude 定价解释：Free、Pro、Max、Ultra、Team 和 API"
+    },
+    {
+      "id": "f22d53455ee6",
+      "title": "给自家孩子做了一个无广告、低饱和的网页益智小游戏站：慢木思维馆（50 款 / 免费免登录）",
+      "url": "https://www.v2ex.com/t/1269138",
+      "source": "V2EX",
+      "type": "羊毛",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798711474,
+      "fetched_at": 1798712371,
+      "summary": "家里小朋友 3 岁多，平时想找点安静动脑的小游戏一起玩，但市面上大部分网页小游戏站不是满屏弹窗广告，就是高饱和闪烁配色和倒计时催促，玩一会儿孩子容易烦躁，大人收平板也费劲。 于是自己动手做了「慢木思维馆」（SlowWood Mind）： https://slowwoodkids.",
+      "summary_zh": "家里小朋友 3 岁多，平时想找点安静动脑的小游戏一起玩，但市面上大部分网页小游戏站不是满屏弹窗广告，就是高饱和闪烁配色和倒计时催促，玩一会儿孩子容易烦躁，大人收平板也费劲。 于是自己动手做了「慢木思维馆」（SlowWood Mind）："
+    },
+    {
+      "id": "199fda7d666f",
+      "title": "实测：AI领两台免费云电脑，没绑卡没实名",
+      "url": "https://post.smzdm.com/p/a822r9dl/",
+      "source": "什么值得买",
+      "type": "羊毛",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798711086,
+      "fetched_at": 1798712371,
+      "summary": "#其他-观感专项 #AI新鲜事 #免费云服务器 #云电脑 #AI智能体实测 #薅羊毛 #TeleAgent实测",
+      "summary_zh": "#其他-观感专项 #AI新鲜事 #免费云服务器 #云电脑 #AI智能体实测 #薅羊毛 #TeleAgent实测"
+    },
+    {
+      "id": "eca015f8d0df",
+      "title": "【2027最新】允许白嫖！WorkBuddy全套保姆级教程，零基础7天学会AI自动化办公！从安装到工作流搭建，一个视频搞懂全部实战技巧（附全套资料）",
+      "url": "https://www.bilibili.com/video/BV1NB2sz7ERB",
+      "source": "B站",
+      "type": "羊毛",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798709505,
+      "fetched_at": 1798712371,
+      "summary": "从安装到实战，每一步都带实操。你不需要任何基础，跟着点就行。 如果视频对你有用的话请 一键三连【长按点赞】支持一下UP哦，拜托，这对我真的很重要！",
+      "summary_zh": "从安装到实战，每一步都带实操。你不需要任何基础，跟着点就行。 如果视频对你有用的话请 一键三连【长按点赞】支持一下UP哦，拜托，这对我真的很重要！"
+    },
     {
       "id": "0d88eaa1830b",
       "title": "OpenBMB/VoxCPM：VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life C",
@@ -16,7 +73,7 @@
       "fetched_at": 1798698008,
       "summary": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning（开源项目，免费使用）",
       "title_zh": "OpenBMB/VoxCPM：VoxCPM2：用于多语言语音生成、创意语音设计和逼真 C 的无分词器 TTS",
-      "zh_fail_at": 1798709294
+      "zh_fail_at": 1798712371
     },
     {
       "id": "5a10c4d1324f",
@@ -47,6 +104,19 @@
       "summary_zh": "目前可以收验证码可以拿来干什么通过att30天免费试用弄得需要手机支持原生esim然后弄个虚拟定位去美国就可以了是实体号码"
     },
     {
+      "id": "20d80d73b112",
+      "title": "【免费AI图片设计软件，电商封面图详情页一键定制！】#ai生图#ai生图教程免费#ai生图软件推荐#ai图片设计软件#ai图片生成软件手机#图生视频ai免费#封面图制作工具#AI详情页设计#电商详情页",
+      "url": "https://www.youtube.com/watch?v=K1iorza1Fds",
+      "source": "YouTube",
+      "type": "羊毛",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798708771,
+      "fetched_at": 1798712371,
+      "summary": ""
+    },
+    {
       "id": "cef93f0a020b",
       "title": "做了个免费开源的 Mac 本地实时字幕翻译工具，手机麦克风、实时同步剪切板",
       "url": "https://www.v2ex.com/t/1269118",
@@ -59,6 +129,20 @@
       "fetched_at": 1798709294,
       "summary": "1. 实时多语言字幕 直接采集 Mac 的系统声音，不依赖浏览器插件。 看 YouTube、直播、电影、听播客都可以用，只要电脑能播放声音就行。 字幕以悬浮窗的形式显示，上面是原文，下面是翻译，字体大小、窗口宽度这些都可以自己调整。 也支持麦克风输入，可以用来翻译身边的人说话。",
       "summary_zh": "1. 实时多语言字幕 直接采集 Mac 的系统声音，不依赖浏览器插件。 看 YouTube、直播、电影、听播客都可以用，只要电脑能播放声音就行。 字幕以悬浮窗的形式显示，上面是原文，下面是翻译，字体大小、窗口宽度这些都可以自己调整。 也支持麦克风输入，可以用来翻译身边的人说话。"
+    },
+    {
+      "id": "46252a884b21",
+      "title": "【AI漫剧】已付费，可白嫖！B站最全最细的LibTV漫剧制作保姆级教程，AI漫剧创作全流程教学！一个视频搞懂LibTV全套工作流+实战技巧！",
+      "url": "https://www.bilibili.com/video/BV1tL2UzJEiU",
+      "source": "B站",
+      "type": "羊毛",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798707003,
+      "fetched_at": 1798712371,
+      "summary": "创作不易，感谢大家的三连与支持！ 本套教程从最基础的AI漫剧核心开始到AIGC相关技术的宏观运用，名校名师+央企大佬全程结合项目实战，不仅适合零基础小白学习，也适合有一定基础的同学进阶提升、巩固学习。 如果觉得视频对你有帮助，就动手多多转发一下吧",
+      "summary_zh": "创作不易，感谢大家的三连与支持！ 本套教程从最基础的AI漫剧核心开始到AIGC相关技术的宏观运用，名校名师+央企大佬全程结合项目实战，不仅适合零基础小白学习，也适合有一定基础的同学进阶提升、巩固学习。 如果觉得视频对你有帮助，就动手多多转发一下吧"
     },
     {
       "id": "5eade891ca45",
@@ -199,20 +283,6 @@
       "summary_zh": "活动恢复了但是需要有一个有效订单才能兑换奖励。。。。。。。。"
     },
     {
-      "id": "9c8bf03968e3",
-      "title": "【全网首发】ComfyUI漫剧保姆级教程！（附整合包工作流）一期视频讲透本地+云端制作全流程！手把手教你剧本创作+工作流搭建+资产制作+视频生成！学完即可变现",
-      "url": "https://www.bilibili.com/video/BV1A12SzUE2E",
-      "source": "B站",
-      "type": "羊毛",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798697353,
-      "fetched_at": 1798698008,
-      "summary": "一个冷知识:点赞是免费的! 但是可以让辛苦做视频的UP主开心快乐一整天！！！ 持续更新中~“置顶苹论”获取课程资料哟~求一键三连~谢谢各位观众老爷！！！！",
-      "summary_zh": "一个冷知识:点赞是免费的! 但是可以让辛苦做视频的UP主开心快乐一整天！！！ 持续更新中~“置顶苹论”获取课程资料哟~求一键三连~谢谢各位观众老爷！！！！"
-    },
-    {
       "id": "ae3a7d810dff",
       "title": "带\"玻区$200 ChatGPT Pro 订阅\" + \"英区 1 免费 Team Business 订阅\" 的 Google 老号",
       "url": "https://www.v2ex.com/t/1269043",
@@ -279,21 +349,23 @@
       "expiry": "",
       "ts": 1798691361,
       "fetched_at": 1798698008,
-      "summary": "#AI新鲜事 #数码 #其他-观感专项 #核心生产链路非自部署服务 #非P0兴趣规则调度 #通用内容生产v102 #核心生产链路规则调度1",
+      "summary": "#其他-观感专项 #AI新鲜事 #数码 #核心生产链路非自部署服务 #非P0兴趣规则调度 #通用内容生产v102 #核心生产链路规则调度1",
       "summary_zh": "#AI新鲜事 #其他-观感专项 #数码 #核心生产链路非自部署服务 #非P0兴趣规则调度 #通用内容生产v102 #核心生产链路规则调度1"
     },
     {
-      "id": "d8155b7ee9b9",
-      "title": "别再花钱买住宅IP了！0元白嫖全球原生家宽，3段AI提示词全自动搭建（免VPS/零代码/纯净防封）",
-      "url": "https://www.youtube.com/watch?v=nUWrUJCdfQ4",
-      "source": "YouTube",
+      "id": "4356e00b06ee",
+      "title": "AlbertAZ1992/every-landmark：Free low-poly 3D city landmarks (near & far GLBs) + open-source MIT AI skill for Claude Code",
+      "url": "https://github.com/AlbertAZ1992/every-landmark",
+      "source": "GitHub",
       "type": "羊毛",
-      "category": "服务器与容器",
+      "category": "AI额度与工具",
       "price": "免费",
       "expiry": "",
-      "ts": 1798687694,
-      "fetched_at": 1798698008,
-      "summary": ""
+      "ts": 1798688570,
+      "fetched_at": 1798712371,
+      "summary": "Free low-poly 3D city landmarks (near & far GLBs) + open-source MIT AI skill for Claude Code, Codex & Cursor. 42 rights-reviewed models acro",
+      "title_zh": "AlbertAZ1992/every-landmark：免费的低多边形 3D 城市地标（近和远 GLB）+ Claude Code、Codex 和 Cursor 的开源 MIT AI 技能。 42 个经过版权审查的模特 acro",
+      "summary_zh": "免费的低多边形 3D 城市地标（近和远 GLB）+ Claude Code、Codex 和 Cursor 的开源 MIT AI 技能。 42 个经过版权审查的模特 acro"
     },
     {
       "id": "9c852de665e9",
@@ -310,18 +382,17 @@
       "type": "羊毛"
     },
     {
-      "id": "58f6a1a4701c",
-      "title": "【不看后悔】普通人也能轻松抓住变现风口！豆包工作Agent开发零基础教程分享，七天就能从小白到大神！",
-      "url": "https://www.bilibili.com/video/BV1dD2rzGE3f",
-      "source": "B站",
+      "id": "d8155b7ee9b9",
+      "title": "别再花钱买住宅IP了！0元白嫖全球原生家宽，3段AI提示词全自动搭建（免VPS/零代码/纯净防封）",
+      "url": "https://www.youtube.com/watch?v=nUWrUJCdfQ4",
+      "source": "YouTube",
       "type": "羊毛",
-      "category": "其他免费",
+      "category": "服务器与容器",
       "price": "免费",
       "expiry": "",
-      "ts": 1798682700,
+      "ts": 1798687171,
       "fetched_at": 1798698008,
-      "summary": "这是B站非常全的豆包工作Agent免费教程。咱们把付费课程做成了免费课程，有喜欢的也可以一键三连。 零基础也能快速上手的agent实战，每一步都带实操。你不需要任何基础，跟着点就行，让AI给自己提效",
-      "summary_zh": "这是B站非常全的豆包工作Agent免费教程。咱们把付费课程做成了免费课程，有喜欢的也可以一键三连。 零基础也能快速上手的agent实战，每一步都带实操。你不需要任何基础，跟着点就行，让AI给自己提效"
+      "summary": ""
     },
     {
       "id": "9e621b6c8908",
@@ -606,7 +677,7 @@
       "category": "AI额度与工具",
       "price": "免费",
       "expiry": "",
-      "ts": 1798655684,
+      "ts": 1798654771,
       "fetched_at": 1798698008,
       "summary": ""
     },
@@ -870,21 +941,6 @@
       "type": "羊毛"
     },
     {
-      "id": "fafa63f1b733",
-      "title": "Free LLM API update Dec 30, 2026: MiniCPM-o 5.5 weights and MOBIUS-1 Flash free API",
-      "url": "https://dev.to/xdguo19/free-llm-api-update-dec-30-2026-minicpm-o-55-weights-and-mobius-1-flash-free-api-51ia",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798632074,
-      "fetched_at": 1798633632,
-      "summary": "Two new free options verified Dec 30, 2026, plus two deadlines tomorrow. MiniCPM-o 5.5 — open weights OpenBMB released MiniCPM-o 5.5 (35B-A3",
-      "summary_zh": "两个新的免费选项已于 2026 年 12 月 30 日验证，另外两个截止日期为明天。 MiniCPM-o 5.5 — 开放权重 OpenBMB 发布 MiniCPM-o 5.5 (35B-A3",
-      "title_zh": "免费 LLM API 更新于 2026 年 12 月 30 日：MiniCPM-o 5.5 权重和 MOBIUS-1 Flash 免费 API",
-      "type": "羊毛"
-    },
-    {
       "id": "21a3e63339ac",
       "title": "免费服务清单更新：Add routeforge.eu to geocoding API list",
       "url": "https://github.com/ripienaar/free-for-dev/commit/af1dd34eb7e721aa59134b44516416bd965717ff",
@@ -966,7 +1022,7 @@
       "category": "AI技巧与变现",
       "price": "",
       "expiry": "",
-      "ts": 1798622894,
+      "ts": 1798625971,
       "fetched_at": 1798698008,
       "summary": ""
     },
@@ -1014,20 +1070,6 @@
       "summary_zh": "- 看清楚截止日期，就这几天的羊毛 - 用这个是不走你套餐内的 token 量的，每周一小时 - 客户端更新到最新版"
     },
     {
-      "id": "2a8592684d43",
-      "title": "做了个免费免登录的 2027 拼假 & 跨地区多人凑假计算器（含国内调休补班 + 11 个国家/地区）",
-      "url": "https://www.v2ex.com/t/1268772",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798612174,
-      "fetched_at": 1798616252,
-      "summary": "每年底定第二年年假和约朋友出游，最头疼两件事： 1. 很多海外假期工具不支持国内的**调休补班**，算出来的天数全是错的； 2. 情侣或朋友在不同地区（比如上海 + 香港 / 伦敦 / 纽约）或者公司假期制度不一样，想找大家**都省年假、且不踩国内补班**的共同窗口，全靠手算。",
-      "summary_zh": "每年底定第二年年假和约朋友出游，最头疼两件事： 1. 很多海外假期工具不支持国内的**调休补班**，算出来的天数全是错的； 2. 情侣或朋友在不同地区（比如上海 + 香港 / 伦敦 / 纽约）或者公司假期制度不一样，想找大家**都省年假、且不踩国内补班**的共同窗口，全靠手算。",
-      "type": "羊毛"
-    },
-    {
       "id": "fd1b557cfd9f",
       "title": "Kamlesh-s-Organization/ai-engineering-dotnet：A free 12 week course to learn AI engineering in C#",
       "url": "https://github.com/Kamlesh-s-Organization/ai-engineering-dotnet",
@@ -1053,7 +1095,7 @@
       "expiry": "",
       "ts": 1798595122,
       "fetched_at": 1798698008,
-      "summary": "#AI新鲜事 #AI替我打工 #AI工具 #最新AI免费资源 #全网AI福利汇总 #数码 #其他-观感专项 #策略2-同账号频繁投稿但智无标签",
+      "summary": "#其他-观感专项 #AI新鲜事 #AI替我打工 #AI工具 #最新AI免费资源 #全网AI福利汇总 #数码 #策略2-同账号频繁投稿但智无标签",
       "summary_zh": "#AI新鲜事 #其他-观感专项 #数码 #策略2-同账号频繁投稿但智无标签 #AI替我打工 #AI工具 #最新AI免费资源 #全网AI福利汇总"
     },
     {
@@ -1237,21 +1279,6 @@
       "type": "羊毛"
     },
     {
-      "id": "de21fd79f74c",
-      "title": "cafinated/listen-brother：Stop reading. Start listening. A free, open source Mac app that reads or teaches you anything, ",
-      "url": "https://github.com/cafinated/listen-brother",
-      "source": "GitHub",
-      "type": "羊毛",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798477250,
-      "fetched_at": 1798556074,
-      "summary": "Stop reading. Start listening. A free, open source Mac app that reads or teaches you anything, with the AI and voice you choose, even local",
-      "title_zh": "cafinated/listen-brother：别再读书了。开始听。一款免费、开源的 Mac 应用程序，可以使用您选择的 AI 和语音来阅读或教您任何内容，甚至是本地的",
-      "summary_zh": "别再读书了。开始听。一款免费、开源的 Mac 应用程序，可以使用您选择的 AI 和语音来阅读或教您任何内容，甚至是本地的"
-    },
-    {
       "id": "6b473cf78b51",
       "title": "I organized 5k free open-source GitHub tools by everyday task",
       "url": "https://westparkpro.tech",
@@ -1318,7 +1345,7 @@
       "category": "AI技巧与变现",
       "price": "",
       "expiry": "",
-      "ts": 1798450094,
+      "ts": 1798453171,
       "fetched_at": 1798698008,
       "summary": ""
     },
@@ -1335,20 +1362,6 @@
       "fetched_at": 1798445092,
       "summary": "",
       "title_zh": "Show HN：ToTheCent – 免费每日猜价游戏"
-    },
-    {
-      "id": "ce37cb8478c7",
-      "title": "云飞都在充钱的“反重力”出手机版了：先烧免费额度，再说会员",
-      "url": "https://post.smzdm.com/p/arzzgklq/",
-      "source": "什么值得买",
-      "type": "羊毛",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798438251,
-      "fetched_at": 1798698008,
-      "summary": "#非P0兴趣规则调度 #通用内容生产v106 #其他-观感专项 #玩转全网会员 #数码 #核心生产链路自部署服务器",
-      "summary_zh": "#非P0兴趣规则调度 #通用内容生产v106 #其他-观感专项 #玩转全网会员 #核心生产链路自部署服务器 #数码"
     },
     {
       "id": "b0c13a25d811",
