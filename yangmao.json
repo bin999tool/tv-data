@@ -1,8 +1,22 @@
 {
-  "version": 545,
-  "updatedAt": "2027-01-01T04:08:21+08:00",
-  "fingerprint": "ed846360ce54b2b8d676eb6ebd4cec4f541adf16961ac57ed72d80c178211b7f",
+  "version": 546,
+  "updatedAt": "2027-01-01T04:47:01+08:00",
+  "fingerprint": "1e31d6d24a538989be5551395e9014041189512752b0ee6a992a9694378721c9",
   "items": [
+    {
+      "id": "bfbf04f2f0a2",
+      "title": "反重力直接把别家模型删了吧，多加点哈吉米额度",
+      "url": "https://www.nodeseek.com/post-1172439-1",
+      "source": "NodeSeek",
+      "type": "羊毛",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798748542,
+      "fetched_at": 1798749946,
+      "summary": "那点opus额度感觉还不如claude免费的5小时额度多。",
+      "summary_zh": "那点opus额度感觉还不如claude免费的5小时额度多。"
+    },
     {
       "id": "f5db100471a8",
       "title": "热搜电影：以他人之名、沙丘3、可能的爱、峡湾、一切如你所见、罗摩衍那：传奇崛起、故土、纸老虎",
@@ -550,7 +564,7 @@
       "fetched_at": 1798698008,
       "summary": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning（开源项目，免费使用）",
       "title_zh": "OpenBMB/VoxCPM：VoxCPM2：用于多语言语音生成、创意语音设计和逼真 C 的无分词器 TTS",
-      "zh_fail_at": 1798747607
+      "zh_fail_at": 1798749946
     },
     {
       "id": "739694ac9d5c",
@@ -775,20 +789,6 @@
       "summary": "Free low-poly 3D city landmarks (near & far GLBs) + open-source MIT AI skill for Claude Code, Codex & Cursor. 49 rights-reviewed models acro",
       "title_zh": "AlbertAZ1992/every-landmark：免费的低多边形 3D 城市地标（近和远 GLB）+ Claude Code、Codex 和 Cursor 的开源 MIT AI 技能。 42 个经过版权审查的模特 acro",
       "summary_zh": "免费的低多边形 3D 城市地标（近和远 GLB）+ Claude Code、Codex 和 Cursor 的开源 MIT AI 技能。 42 个经过版权审查的模特 acro"
-    },
-    {
-      "id": "9c852de665e9",
-      "title": "你就是斯诺登，我绝对在意你的安全，大家以后可以实现邮箱自由了 ——永久免费",
-      "url": "https://www.nodeseek.com/post-1170190-1",
-      "source": "NodeSeek",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798687269,
-      "fetched_at": 1798687286,
-      "summary": "我自己做了两个邮箱，现在都免费开。一个是企业邮箱，对外联系用。投简历、回客户、谈合作，地址后面是自己的域名。一个是学生邮箱，后缀.edu，有效期写到2083年。学校证明不用，成绩单不用，学费也不用。注册不用身份证，也不用手机号。邀请码是FREESnowden。我把它当长期收件箱用",
-      "summary_zh": "我自己做了两个邮箱，现在都免费开。一个是企业邮箱，对外联系用。投简历、回客户、谈合作，地址后面是自己的域名。一个是学生邮箱，后缀.edu，有效期写到2083年。学校证明不用，成绩单不用，学费也不用。注册不用身份证，也不用手机号。邀请码是FREESnowden。我把它当长期收件箱用",
-      "type": "羊毛"
     },
     {
       "id": "9e621b6c8908",
@@ -1223,7 +1223,7 @@
       "expiry": "",
       "ts": 1798595122,
       "fetched_at": 1798698008,
-      "summary": "#AI新鲜事 #AI替我打工 #AI工具 #最新AI免费资源 #全网AI福利汇总 #其他-观感专项 #策略2-同账号频繁投稿但智无标签 #数码",
+      "summary": "#AI新鲜事 #其他-观感专项 #策略2-同账号频繁投稿但智无标签 #AI替我打工 #AI工具 #最新AI免费资源 #全网AI福利汇总 #数码",
       "summary_zh": "#AI新鲜事 #其他-观感专项 #数码 #策略2-同账号频繁投稿但智无标签 #AI替我打工 #AI工具 #最新AI免费资源 #全网AI福利汇总"
     },
     {
