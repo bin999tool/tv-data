@@ -1,8 +1,22 @@
 {
-  "version": 536,
-  "updatedAt": "2026-12-31T20:33:01+08:00",
-  "fingerprint": "78d80648f7cbd1d628bd5f0829fcf177478cf6a46f0fa09f03ad3e1e58304d38",
+  "version": 537,
+  "updatedAt": "2026-12-31T21:41:35+08:00",
+  "fingerprint": "d8f3c7bb36e6fbd60e790c5d00be0eb72f84ce276005eb31c2c2888c2edd497b",
   "items": [
+    {
+      "id": "609a0d1f936e",
+      "title": "注册每天免费领取一亿token，DeepSeek-V4.1-flash-1214模型可用",
+      "url": "https://www.nodeseek.com/post-1171643-1",
+      "source": "NodeSeek",
+      "type": "羊毛",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798724289,
+      "fetched_at": 1798724401,
+      "summary": "注册每天免费领取一亿token，DeepSeek-V4.1-flash-1214模型可用https://mz.rqez.cn/register?aff=5ULURHT3XU8R",
+      "summary_zh": "注册每天免费领取一亿token，DeepSeek-V4.1-flash-1214模型可用"
+    },
     {
       "id": "1573a0ad8652",
       "title": "Workbuddy 部分模型免费半个月",
@@ -28,8 +42,8 @@
       "ts": 1798718792,
       "fetched_at": 1798720285,
       "summary": "[LAST CALL] RackNerd’s December Giveaway Ends Tonight – Get a 1GB VPS for Only $21.99/YEAR! via LowEndBox (author: raindog308)",
-      "summary_zh": "[最后通话] RackNerd 的 12 月赠品今晚结束 – 仅需 21.99 美元/年即可获得 1GB VPS！来自LowEndBox（作者：raindog308）",
-      "title_zh": "[最后一通] RackNerd 的 12 月赠品今晚结束 – 只需 1 美元即可获得 1GB VPS"
+      "title_zh": "[最后一通] RackNerd 的 12 月赠品今晚结束 – 只需 1 美元即可获得 1GB VPS",
+      "summary_zh": "[最后通话] RackNerd 的 12 月赠品今晚结束 – 仅需 21.99 美元/年即可获得 1GB VPS！来自LowEndBox（作者：raindog308）"
     },
     {
       "id": "bf0d78edd8df",
@@ -58,47 +72,6 @@
       "fetched_at": 1798715190,
       "summary": "",
       "title_zh": "Show HN：Rebut – $0-LLM Rust 门来捕获弱或被篡改的 AI 编写的测试"
-    },
-    {
-      "id": "e8bb90a5dcde",
-      "title": "OpenAI 连送 5 天免费额度，真在当赛博菩萨？其实是一鱼四吃",
-      "url": "https://www.bilibili.com/video/BV1BV2szeEsN",
-      "source": "B站",
-      "type": "羊毛",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798713507,
-      "fetched_at": 1798715190,
-      "summary": "OpenAI 连送 5 天免费额度，真在当赛博菩萨？其实是一鱼四吃。",
-      "summary_zh": "OpenAI 连送 5 天免费额度，真在当赛博菩萨？其实是一鱼四吃。"
-    },
-    {
-      "id": "0aeb296df568",
-      "title": "ChatGPT Plus 五小时额度不够？Dot 额外额度白嫖！6路AI全程语音开发实测",
-      "url": "https://www.youtube.com/watch?v=Qx-J-FUoPg8",
-      "source": "YouTube",
-      "type": "羊毛",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798713085,
-      "fetched_at": 1798715190,
-      "summary": ""
-    },
-    {
-      "id": "b09c68efe131",
-      "title": "DeepSeek智谱限免2周！阿里云秒悟免费用＋七牛1亿额度",
-      "url": "https://www.bilibili.com/video/BV1BQ2szqEf4",
-      "source": "B站",
-      "type": "羊毛",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "2027-01-14",
-      "ts": 1798712886,
-      "fetched_at": 1798715190,
-      "summary": "1. 腾讯WorkBuddy国内版：DeepSeek-V4.1-Flash与GLM-5.3-Flash限免至2027年1月14日，混元Hy4.1 Flash至1月31日，个人版每日有免费额度（订阅用户配额更高） 2. 阿里云秒悟免费版：需阿里云实名认证，新人首月送5000积分加每",
-      "summary_zh": "1. 腾讯WorkBuddy国内版：DeepSeek-V4.1-Flash与GLM-5.3-Flash限免至2027年1月14日，混元Hy4.1 Flash至1月31日，个人版每日有免费额度（订阅用户配额更高） 2. 阿里云秒悟免费版：需阿里云实名认证，新人首月送5000积分加每"
     },
     {
       "id": "ff838ef0ed54",
@@ -140,22 +113,21 @@
       "expiry": "",
       "ts": 1798711086,
       "fetched_at": 1798712371,
-      "summary": "#AI新鲜事 #其他-观感专项 #免费云服务器 #云电脑 #AI智能体实测 #薅羊毛 #TeleAgent实测",
+      "summary": "#免费云服务器 #云电脑 #AI智能体实测 #薅羊毛 #TeleAgent实测 #AI新鲜事 #其他-观感专项",
       "summary_zh": "#其他-观感专项 #AI新鲜事 #免费云服务器 #云电脑 #AI智能体实测 #薅羊毛 #TeleAgent实测"
     },
     {
-      "id": "eca015f8d0df",
-      "title": "【2027最新】允许白嫖！WorkBuddy全套保姆级教程，零基础7天学会AI自动化办公！从安装到工作流搭建，一个视频搞懂全部实战技巧（附全套资料）",
-      "url": "https://www.bilibili.com/video/BV1NB2sz7ERB",
-      "source": "B站",
+      "id": "0aeb296df568",
+      "title": "ChatGPT Plus 五小时额度不够？Dot 额外额度白嫖！6路AI全程语音开发实测",
+      "url": "https://www.youtube.com/watch?v=Qx-J-FUoPg8",
+      "source": "YouTube",
       "type": "羊毛",
-      "category": "其他免费",
+      "category": "AI额度与工具",
       "price": "免费",
       "expiry": "",
-      "ts": 1798709505,
-      "fetched_at": 1798712371,
-      "summary": "从安装到实战，每一步都带实操。你不需要任何基础，跟着点就行。 如果视频对你有用的话请 一键三连【长按点赞】支持一下UP哦，拜托，这对我真的很重要！",
-      "summary_zh": "从安装到实战，每一步都带实操。你不需要任何基础，跟着点就行。 如果视频对你有用的话请 一键三连【长按点赞】支持一下UP哦，拜托，这对我真的很重要！"
+      "ts": 1798710001,
+      "fetched_at": 1798715190,
+      "summary": ""
     },
     {
       "id": "0d88eaa1830b",
@@ -170,7 +142,7 @@
       "fetched_at": 1798698008,
       "summary": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning（开源项目，免费使用）",
       "title_zh": "OpenBMB/VoxCPM：VoxCPM2：用于多语言语音生成、创意语音设计和逼真 C 的无分词器 TTS",
-      "zh_fail_at": 1798720285
+      "zh_fail_at": 1798724401
     },
     {
       "id": "739694ac9d5c",
@@ -212,20 +184,6 @@
       "fetched_at": 1798709294,
       "summary": "1. 实时多语言字幕 直接采集 Mac 的系统声音，不依赖浏览器插件。 看 YouTube、直播、电影、听播客都可以用，只要电脑能播放声音就行。 字幕以悬浮窗的形式显示，上面是原文，下面是翻译，字体大小、窗口宽度这些都可以自己调整。 也支持麦克风输入，可以用来翻译身边的人说话。",
       "summary_zh": "1. 实时多语言字幕 直接采集 Mac 的系统声音，不依赖浏览器插件。 看 YouTube、直播、电影、听播客都可以用，只要电脑能播放声音就行。 字幕以悬浮窗的形式显示，上面是原文，下面是翻译，字体大小、窗口宽度这些都可以自己调整。 也支持麦克风输入，可以用来翻译身边的人说话。"
-    },
-    {
-      "id": "46252a884b21",
-      "title": "【AI漫剧】已付费，可白嫖！B站最全最细的LibTV漫剧制作保姆级教程，AI漫剧创作全流程教学！一个视频搞懂LibTV全套工作流+实战技巧！",
-      "url": "https://www.bilibili.com/video/BV1tL2UzJEiU",
-      "source": "B站",
-      "type": "羊毛",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798707003,
-      "fetched_at": 1798712371,
-      "summary": "创作不易，感谢大家的三连与支持！ 本套教程从最基础的AI漫剧核心开始到AIGC相关技术的宏观运用，名校名师+央企大佬全程结合项目实战，不仅适合零基础小白学习，也适合有一定基础的同学进阶提升、巩固学习。 如果觉得视频对你有帮助，就动手多多转发一下吧",
-      "summary_zh": "创作不易，感谢大家的三连与支持！ 本套教程从最基础的AI漫剧核心开始到AIGC相关技术的宏观运用，名校名师+央企大佬全程结合项目实战，不仅适合零基础小白学习，也适合有一定基础的同学进阶提升、巩固学习。 如果觉得视频对你有帮助，就动手多多转发一下吧"
     },
     {
       "id": "5eade891ca45",
@@ -270,19 +228,6 @@
       "summary_zh": "pokepay没啥亮点图一乐之前开的今天能免费升级了"
     },
     {
-      "id": "a03024d9c7b2",
-      "title": "【全178集】(让你白嫖)绝对是27年最全的AI漫剧零基础全套教程（包含入门篇+进阶篇+实战篇）一周逼自己学完，AI漫剧制作全教程/AI视频制作零基础入门",
-      "url": "https://www.bilibili.com/video/BV17Y2xzzEBU",
-      "source": "B站",
-      "type": "羊毛",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798704688,
-      "fetched_at": 1798706084,
-      "summary": ""
-    },
-    {
       "id": "5217b11db7ee",
       "title": "California outlaws free AI tools that won't tag your pictures",
       "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
@@ -325,20 +270,6 @@
       "summary_zh": "大家好，最近我做了个小工具，叫 [FreeTranscribeOnline]( 做这个工具时，我最想解决的是两个问题：会议录音"
     },
     {
-      "id": "d69060d1b7ad",
-      "title": "想入坑大模型一定别选错赛道！2027 上岸指南：学习路径、简历项目、面试考点、面试技巧、技术栈，一套视频全讲明白！",
-      "url": "https://www.bilibili.com/video/BV1Bo2SzgEFy",
-      "source": "B站",
-      "type": "羊毛",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798699638,
-      "fetched_at": 1798702796,
-      "summary": "目前比较迷茫，有失业找工作，跳槽，转行IT选方向，需要咨询1v1免费职业规划，简历修改和领取Java零基础到架构师学习路线移步评论置顶即可~",
-      "summary_zh": "目前比较迷茫，有失业找工作，跳槽，转行IT选方向，需要咨询1v1免费职业规划，简历修改和领取Java零基础到架构师学习路线移步评论置顶即可~"
-    },
-    {
       "id": "3116c3bb6ccc",
       "title": "免费越南家宽的活动恢复了 BUT。。。。。",
       "url": "https://www.nodeseek.com/post-1170574-1",
@@ -351,6 +282,20 @@
       "fetched_at": 1798698008,
       "summary": "活动恢复了但是需要有一个有效订单才能兑换奖励。。。。。。。。https://www.nodeseek.com/post-1168208-1#0教程帖子",
       "summary_zh": "活动恢复了但是需要有一个有效订单才能兑换奖励。。。。。。。。"
+    },
+    {
+      "id": "4e54392804a3",
+      "title": "发现一个非常值得收藏的宝藏开源项目！！ 真的是不断降低专业门槛！ 用来做小游戏和3D动画可太方便了！ 一款完全免费的3D角色动画制作工具：Neko Animator！ 本身的功能相当丰富： 支持导入 GLB、GLTF、VRM、FBX 模型；",
+      "url": "https://x.com/yyyole/status/2138515779473887745",
+      "source": "X",
+      "type": "羊毛",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798696868,
+      "fetched_at": 1798724401,
+      "summary": "发现一个非常值得收藏的宝藏开源项目！！ 真的是不断降低专业门槛！ 用来做小游戏和3D动画可太方便了！ 一款完全免费的3D角色动画制作工具：Neko Animator！ 本身的功能相当丰富： 支持导入 GLB、GLTF、VRM、FBX 模型； 支持时间轴、关键帧、缓动曲线； 支持手",
+      "summary_zh": "发现一个非常值得收藏的宝藏开源项目！！ 真的是不断降低专业门槛！ 用来做小游戏和3D动画可太方便了！ 一款完全免费的3D角色动画制作工具：Neko Animator！ 本身的功能相当丰富： 支持导入 GLB、GLTF、VRM、FBX 模型； 支持时间轴、关键帧、缓动曲线； 支持手"
     },
     {
       "id": "ae3a7d810dff",
@@ -465,6 +410,21 @@
       "type": "羊毛"
     },
     {
+      "id": "e57c1f782c6c",
+      "title": "FREE 8x10 Photo Print at Walgreens (December 31-January 2) 🔗👇",
+      "url": "https://x.com/Hunt4Freebies/status/2138446690604519760",
+      "source": "X",
+      "type": "羊毛",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798680396,
+      "fetched_at": 1798724401,
+      "summary": "FREE 8x10 Photo Print at Walgreens (December 31-January 2) 🔗👇 src=\" alt=\"Image from Hunt4Freebies (@Hunt4Freebies)\" style=\"max-width:250px;\"",
+      "summary_zh": "Walgreens 免费打印 8x10 照片（12 月 31 日至 1 月 2 日）🔗👇 src=\" alt=\"图片来自 Hunt4Freebies (@Hunt4Freebies)\" style=\"max-width:250px;\"",
+      "title_zh": "Walgreens 免费打印 8x10 照片（12 月 31 日至 1 月 2 日）🔗👇"
+    },
+    {
       "id": "9e621b6c8908",
       "title": "Zero-VPN iOS, CarPlay & WidgetKit OTA Installs on $0 Cloudflare Workers Static Assets (No 25 MiB Cap)",
       "url": "https://dev.to/zacalex/zero-vpn-ios-carplay-widgetkit-ota-installs-on-0-cloudflare-workers-static-assets-no-25-mib-3lik",
@@ -535,6 +495,21 @@
       "summary": "0刀team真的爽哇！",
       "summary_zh": "0刀team真的爽哇！",
       "type": "羊毛"
+    },
+    {
+      "id": "5579ce596610",
+      "title": "FREE Pasley Decal by Mail 🔗👇",
+      "url": "https://x.com/Hunt4Freebies/status/2138415387456802945",
+      "source": "X",
+      "type": "羊毛",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798672932,
+      "fetched_at": 1798724401,
+      "summary": "FREE Pasley Decal by Mail 🔗👇 src=\" alt=\"Image from Hunt4Freebies (@Hunt4Freebies)\" style=\"max-width:250px;\" />",
+      "summary_zh": "邮寄免费 Pasley 贴花 🔗👇 src=\" alt=\"图片来自 Hunt4Freebies (@Hunt4Freebies)\" style=\"max-width:250px;\" />",
+      "title_zh": "邮寄免费帕斯利贴花🔗👇"
     },
     {
       "id": "56b519405268",
@@ -782,20 +757,6 @@
       "type": "羊毛"
     },
     {
-      "id": "944ad0fb6ac4",
-      "title": "Claude 免费用几天再升订阅，会更稳吗？",
-      "url": "https://www.nodeseek.com/post-1169442-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798646784,
-      "fetched_at": 1798647059,
-      "summary": "新号直接升容易弹验证吗？先免费用几天再升是不是好一点，你们怎么升的？",
-      "summary_zh": "新号直接升容易弹验证吗？先免费用几天再升是不是好一点，你们怎么升的？",
-      "type": "羊毛"
-    },
-    {
       "id": "b649a9ba0ade",
       "title": "RitOnchain/ai-trader-2027：Become AI Trader: a free 1004 pages ebook and 12,800+ trading resources for Claude, sorted by ",
       "url": "https://github.com/RitOnchain/ai-trader-2027",
@@ -824,6 +785,19 @@
       "summary": "Put routeforge.eu entry on one line",
       "title_zh": "免费服务清单更新：将routeforge.eu条目放在一行上",
       "summary_zh": "将routeforge.eu条目放在一行上"
+    },
+    {
+      "id": "076d2832a112",
+      "title": "普通人入局动漫变现的2个低成本玩法｜用AI重做100个传统小生意【第2期】｜GPT-6.3实操｜AI副业AI搞钱",
+      "url": "https://www.youtube.com/watch?v=dLxGhPEHYiE",
+      "source": "YouTube",
+      "type": "羊毛",
+      "category": "AI技巧与变现",
+      "price": "",
+      "expiry": "",
+      "ts": 1798638001,
+      "fetched_at": 1798698008,
+      "summary": ""
     },
     {
       "id": "c36c5c275158",
@@ -938,19 +912,6 @@
       "summary": "大家好，来 `/go/create` 分享一个最近跑通的工程实验：**Bloop Game Center**。 👉 线上体验：https://bloop.hiensjtu.workers.dev/discover?utm_source=v2ex&utm_medium=create",
       "summary_zh": "大家好，来 `/go/create` 分享一个最近跑通的工程实验：**Bloop Game Center**。 👉 线上体验：",
       "type": "羊毛"
-    },
-    {
-      "id": "076d2832a112",
-      "title": "普通人入局动漫变现的2个低成本玩法｜用AI重做100个传统小生意【第2期】｜GPT-6.3实操｜AI副业AI搞钱",
-      "url": "https://www.youtube.com/watch?v=dLxGhPEHYiE",
-      "source": "YouTube",
-      "type": "羊毛",
-      "category": "AI技巧与变现",
-      "price": "",
-      "expiry": "",
-      "ts": 1798633885,
-      "fetched_at": 1798698008,
-      "summary": ""
     },
     {
       "id": "8bbde7e5c6e0",
@@ -1138,7 +1099,7 @@
       "expiry": "",
       "ts": 1798595122,
       "fetched_at": 1798698008,
-      "summary": "#AI新鲜事 #其他-观感专项 #策略2-同账号频繁投稿但智无标签 #AI替我打工 #AI工具 #最新AI免费资源 #全网AI福利汇总 #数码",
+      "summary": "#AI新鲜事 #其他-观感专项 #AI替我打工 #AI工具 #数码 #策略2-同账号频繁投稿但智无标签 #最新AI免费资源 #全网AI福利汇总",
       "summary_zh": "#AI新鲜事 #其他-观感专项 #数码 #策略2-同账号频繁投稿但智无标签 #AI替我打工 #AI工具 #最新AI免费资源 #全网AI福利汇总"
     },
     {
@@ -1365,6 +1326,19 @@
       "type": "羊毛"
     },
     {
+      "id": "9bc4191e3185",
+      "title": "9毛9卖12.1万份！3个靠“情绪变现”赚翻的小生意｜用AI重做100个传统小生意【第1期】｜GPT-6.3零成本测款实操｜AI副业 AI搞钱",
+      "url": "https://www.youtube.com/watch?v=zwW_HM25M-o",
+      "source": "YouTube",
+      "type": "羊毛",
+      "category": "AI技巧与变现",
+      "price": "",
+      "expiry": "",
+      "ts": 1798465201,
+      "fetched_at": 1798698008,
+      "summary": ""
+    },
+    {
       "id": "21835c75f887",
       "title": "Show HN: SpriteBuddy – slice, animate and export sprite sheets in the browser",
       "url": "https://spritebuddy.itch.io/spritebuddyfree",
@@ -1378,19 +1352,6 @@
       "summary": "Hi, I made this as part of my 2d workflow and it might prove useful to other 2d/pixel art devs. The free version supports PixiJS, Phaser, Go",
       "title_zh": "Show HN: SpriteBuddy – 在浏览器中切片、动画和导出精灵表",
       "summary_zh": "您好，我将此作为我的 2d 工作流程的一部分，它可能对其他 2d/像素艺术开发人员有用。免费版本支持 PixiJS、Phaser、Go"
-    },
-    {
-      "id": "9bc4191e3185",
-      "title": "9毛9卖12.1万份！3个靠“情绪变现”赚翻的小生意｜用AI重做100个传统小生意【第1期】｜GPT-6.3零成本测款实操｜AI副业 AI搞钱",
-      "url": "https://www.youtube.com/watch?v=zwW_HM25M-o",
-      "source": "YouTube",
-      "type": "羊毛",
-      "category": "AI技巧与变现",
-      "price": "",
-      "expiry": "",
-      "ts": 1798461085,
-      "fetched_at": 1798698008,
-      "summary": ""
     },
     {
       "id": "6f14f2d21849",
