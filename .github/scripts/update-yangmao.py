@@ -689,12 +689,13 @@ def hot_items():
     except Exception as e:
         print(f"[热搜] no hot.json: {e}")
         return out
-    for key, label in (("tv", "热搜剧集"), ("movie", "热搜电影")):
+    for key, label, url in (("tv", "热搜剧集", "https://m.douban.com/tv/"),
+                            ("movie", "热搜电影", "https://m.douban.com/movie/")):
         titles = [t for t in hot.get(key, []) if t]
         if not titles:
             continue
         item = make_item(f"{label}：" + "、".join(titles[:8]),
-                         "https://m.douban.com/movie/", "豆瓣热搜", ts,
+                         url, "豆瓣热搜", ts,
                          "豆瓣热门" + ("剧集" if key == "tv" else "电影") + "：" + "、".join(titles))
         if item:
             item["type"] = "热搜"
