@@ -68,7 +68,7 @@ CARD_REQUIRED = re.compile(
     re.I,
 )
 # 文章类来源：帖子多是文章/讨论，必须有明确免费 offer 才收，裸 free 不算
-ARTICLE_SOURCES = {"Dev.to", "Lobsters", "Hacker News", "Product Hunt"}
+ARTICLE_SOURCES = {"Dev.to", "Lobsters", "Hacker News", "Product Hunt", "YouTube", "B站", "GitHub热门", "什么值得买"}
 ARTICLE_STYLE = re.compile(
     r"(\bi\s+(learned|built|replicated|signed up|tried|tested)\b|things i learned|how i\b|"
     r"lessons learned|day \d+:|audit\b.*first|vs\.?\s|comparison|review:|costs?\s+\d)",
@@ -115,12 +115,29 @@ AI_NEWS = re.compile(
     r"frontier\s+technolog\w*|high[- ]?tech|\bagi\b)",
     re.I,
 )
+# 哥哥 2026-12-31 加的关键词方向：羊毛线报 / AI技巧 / AI变现 等。
+# AI技巧/AI变现是「有用内容」不是免费羊毛：近 7 天可收，但没有明确免费 offer 时 price 留空、不打免费标签，
+# 分类单列「AI技巧与变现」，和真免费羊毛分开。羊毛线报类仍须有免费信号才收（防线报软件广告）。
+AI_SKILL_KEYWORDS = ["AI技巧", "AI变现", "AI赚钱", "AI副业", "AI搞钱", "提示词技巧", "AI工具免费", "薅羊毛", "羊毛线报", "白嫖"]
+AI_SKILL = re.compile(
+    r"(ai\s*(技巧|变现|赚钱|副业|搞钱|教学|教程|玩法)|提示词\s*(技巧|教程)|prompt\s*(技巧|教程|engineering\s+tips)|"
+    r"make\s+money\s+with\s+ai|ai\s+side\s+hustle|ai\s+monetiz\w*)",
+    re.I,
+)
+# 国外源优先（哥哥 2026-12-31 定）：权重国外 > 国内；国内源单源上限更低、筛选更严
+SOURCE_WEIGHT = {"YouTube": 9, "Telegram": 8, "NodeSeek": 8, "GitHub热门": 7, "GitHub": 6,
+                 "Product Hunt": 6, "V2EX": 6, "free-for-dev": 5, "Hacker News": 5,
+                 "Reddit": 5, "LowEndBox": 5, "LowEndTalk": 3, "Dev.to": 3, "Lobsters": 3,
+                 "B站": 2, "什么值得买": 1}
+SOURCE_CAP = {"B站": 6, "什么值得买": 4, "YouTube": 12, "Telegram": 10, "GitHub热门": 8}
+
 # 今天 00:00（上海时间）的 epoch：AI 资讯类只收这个时间之后发布的
 _TODAY8 = datetime.datetime.now(TZ8).replace(hour=0, minute=0, second=0, microsecond=0)
 TODAY_START = int(_TODAY8.timestamp())
 
 # 分类对齐豆包旧羊毛站（aik.yzz.me）：服务器与容器 / AI额度与工具 / 建站与域名 / 其他免费，外加 GPU算力
 CAT_RULES = [
+    ("AI技巧与变现", AI_SKILL),
     # AI 资讯/高科技类并入「AI额度与工具」，不新增分类，免得页面分类对不上（哥哥 2026-12-09 私聊 1516 要求沿用现有分类）
     ("AI额度与工具", AI_NEWS),
     ("GPU算力", re.compile(r"(gpu|显卡|算力|h100|a100|4090|3090|cuda|训练卡|tpu)", re.I)),
@@ -242,11 +259,12 @@ def make_item(title, url, source, ts, summary=""):
     summary = clean(summary)
     if not title or not url:
         return None
-    return {
+    item = {
         "id": hashlib.sha1(norm_url(url).encode()).hexdigest()[:12],
         "title": title,
         "url": url.strip(),
         "source": source,
+        "type": "羊毛",
         "category": classify(title, summary),
         "price": extract_price(title, summary),
         "expiry": extract_expiry(title, summary),
@@ -254,6 +272,10 @@ def make_item(title, url, source, ts, summary=""):
         "fetched_at": NOW,
         "summary": summary,
     }
+    # AI技巧/变现类没有明确免费 offer 时不打「免费」标签（真免费校验，防漏标加重）
+    if item["category"] == "AI技巧与变现" and not OFFER.search(NOTFREE.sub("", title + " " + summary)):
+        item["price"] = ""
+    return item
 
 
 def rss_items(url, source, keyword_filter=False):
@@ -464,7 +486,229 @@ def devto_items():
     return out
 
 
+def _rel_ts(text):
+    """YouTube 相对时间（3天前/2周前/5 hours ago）→ epoch；解析不了返回 0（按太旧处理）。"""
+    t = (text or "").strip()
+    m = re.match(r"(\d+)\s*(分钟|小时|天|周|个月|年)前", t)
+    if m:
+        unit = {"分钟": 60, "小时": 3600, "天": 86400, "周": 7 * 86400, "个月": 30 * 86400, "年": 365 * 86400}[m.group(2)]
+        return NOW - int(m.group(1)) * unit
+    m = re.match(r"(\d+)\s*(minute|hour|day|week|month|year)s?\s+ago", t, re.I)
+    if m:
+        unit = {"minute": 60, "hour": 3600, "day": 86400, "week": 7 * 86400, "month": 30 * 86400, "year": 365 * 86400}[m.group(2).lower()]
+        return NOW - int(m.group(1)) * unit
+    m = re.match(r"(\d+)\s*(m|h|d|w|mo|y)\s+ago", t, re.I)
+    if m:
+        unit = {"m": 60, "h": 3600, "d": 86400, "w": 7 * 86400, "mo": 30 * 86400, "y": 365 * 86400}[m.group(2).lower()]
+        return NOW - int(m.group(1)) * unit
+    return 0
+
+
+def youtube_items():
+    """YouTube 关键词搜索页（免登录，2026-12-31 实测可达）：sp=EgQIAxAB 只看本周，
+    解析 ytInitialData 的 videoRenderer。羊毛线报类须有免费信号（acceptable 把关）；
+    AI技巧/变现类按有用内容收、不打免费标签。"""
+    out = []
+    for kw in ("羊毛线报", "AI技巧", "AI变现", "免费额度 AI", "AI工具免费", "薅羊毛 免费", "白嫖 AI",
+               "free AI credits", "AI side hustle free tools"):
+        url = ("https://www.youtube.com/results?sp=EgQIAxAB&search_query="
+               + urllib.parse.quote(kw))
+        try:
+            page = fetch(url, timeout=25).decode("utf-8", "replace")
+            m = re.search(r"var ytInitialData = (\{.*?\});</script>", page, re.S)
+            data = json.loads(m.group(1)) if m else {}
+        except Exception as e:
+            print(f"[YouTube:{kw}] fail: {e}")
+            continue
+
+        def walk(o):
+            if isinstance(o, dict):
+                if "videoRenderer" in o:
+                    yield o["videoRenderer"]
+                for v in o.values():
+                    yield from walk(v)
+            elif isinstance(o, list):
+                for v in o:
+                    yield from walk(v)
+
+        kept_kw = 0
+        for v in walk(data):
+            if kept_kw >= 8:
+                break
+            vid = v.get("videoId") or ""
+            title = "".join(r.get("text", "") for r in (v.get("title") or {}).get("runs", []))
+            desc = "".join(r.get("text", "") for r in (v.get("descriptionSnippet") or {}).get("runs", []))
+            ts = _rel_ts((v.get("publishedTimeText") or {}).get("simpleText", ""))
+            if not vid or not ts or ts < NOW - FRESH:
+                continue
+            if not (SIGNAL.search(title + " " + desc) or AI_SKILL.search(title + " " + desc)):
+                continue
+            item = make_item(title, f"https://www.youtube.com/watch?v={vid}", "YouTube", ts, desc)
+            if item:
+                out.append(item)
+                kept_kw += 1
+        time.sleep(1)
+    print(f"[YouTube] {len(out)} raw")
+    return out
+
+
+def telegram_items():
+    """电报公开频道预览页 t.me/s/<频道>（免登录，2026-12-31 实测可达）。
+    只接线报/免费类频道，仍须有免费信号才收（acceptable 把关）。"""
+    out = []
+    for ch in ("vpsxb", "freebies"):
+        try:
+            s = fetch(f"https://t.me/s/{ch}", timeout=25).decode("utf-8", "replace")
+        except Exception as e:
+            print(f"[Telegram:{ch}] fail: {e}")
+            continue
+        blocks = re.findall(
+            r'data-post="([^"]+)".*?tgme_widget_message_text[^>]*>(.*?)</div>.*?'
+            r'<time datetime="([^"]+)"', s, re.S)
+        for post, body, when in blocks:
+            ts = parse_ts(when)
+            if ts < NOW - FRESH:
+                continue
+            text = clean(re.sub(r"<br\s*/?>", " ", body), 200)
+            if not (SIGNAL.search(text) or AI_SKILL.search(text)):
+                continue
+            title = text[:80]
+            item = make_item(title, f"https://t.me/{post}", "Telegram", ts, text)
+            if item:
+                out.append(item)
+    print(f"[Telegram] {len(out)} raw")
+    return out
+
+
+def github_trending_items():
+    """GitHub 热门（trending daily，免登录实测可达）：只收带免费/AI 信号的当日热门仓。"""
+    out = []
+    try:
+        s = fetch("https://github.com/trending?since=daily", timeout=25).decode("utf-8", "replace")
+    except Exception as e:
+        print(f"[GitHub热门] fail: {e}")
+        return out
+    for row in s.split("Box-row")[1:]:
+        m = re.search(r'href="/([\w.-]+/[\w.-]+)"', row)
+        if not m:
+            continue
+        repo = m.group(1)
+        pm = re.search(r'<p[^>]*class="[^"]*col-9[^"]*"[^>]*>(.*?)</p>', row, re.S)
+        desc = clean(pm.group(1) if pm else "", 160)
+        if not desc or not (SIGNAL.search(repo + " " + desc) or AI_SKILL.search(desc)
+                            or AI_MODEL.search(desc)):
+            continue
+        item = make_item(f"{repo}：{desc}", f"https://github.com/{repo}", "GitHub热门", NOW,
+                         desc + "（开源项目，免费使用）")
+        if item:
+            item["price"] = "免费"
+            out.append(item)
+    print(f"[GitHub热门] {len(out)} raw")
+    return out
+
+
+def bilibili_items():
+    """B站搜索 API（国内源，权重靠后、筛选更严）：先访问首页拿 cookie 再调搜索接口
+    （2026-12-31 实测：直调 412，带 cookie 200）。只收近 7 天、标题命中关键词的。"""
+    import http.cookiejar
+    out = []
+    cj = http.cookiejar.CookieJar()
+    opener = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(cj))
+    headers = dict(H, Referer="https://www.bilibili.com/")
+    try:
+        opener.open(urllib.request.Request("https://www.bilibili.com/", headers=headers), timeout=20).read()
+    except Exception as e:
+        print(f"[B站] warmup fail: {e}")
+        return out
+    for kw in ("AI变现", "AI技巧", "羊毛线报", "免费额度"):
+        url = ("https://api.bilibili.com/x/web-interface/search/type?search_type=video&order=pubdate"
+               "&keyword=" + urllib.parse.quote(kw))
+        try:
+            req = urllib.request.Request(url, headers=headers)
+            data = json.loads(opener.open(req, timeout=20).read().decode("utf-8", "replace"))
+        except Exception as e:
+            print(f"[B站:{kw}] fail: {e}")
+            continue
+        for r in (data.get("data") or {}).get("result") or []:
+            ts = int(r.get("pubdate") or 0)
+            if ts < NOW - FRESH:
+                continue
+            title = clean(re.sub(r"<[^>]+>", "", r.get("title") or ""), 120)
+            desc = clean(r.get("description") or "", 140)
+            if not (SIGNAL.search(title + " " + desc) or AI_SKILL.search(title)):
+                continue
+            bvid = r.get("bvid") or ""
+            if not bvid:
+                continue
+            item = make_item(title, f"https://www.bilibili.com/video/{bvid}", "B站", ts, desc)
+            if item:
+                out.append(item)
+        time.sleep(1)
+    print(f"[B站] {len(out)} raw")
+    return out
+
+
+def smzdm_items():
+    """什么值得买公开 API（国内源，量大广告多，筛最严）：只收标题明确免费/0元且带
+    AI/额度/工具信号的，普通消费品打折一律不要。"""
+    out = []
+    for kw in ("免费额度", "AI免费", "免费会员"):
+        url = "https://api.smzdm.com/v1/list?limit=20&keyword=" + urllib.parse.quote(kw)
+        try:
+            data = json.loads(fetch(url, timeout=20).decode("utf-8", "replace"))
+        except Exception as e:
+            print(f"[什么值得买:{kw}] fail: {e}")
+            continue
+        for r in ((data.get("data") or {}).get("rows") or []):
+            title = clean(r.get("article_title") or "", 120)
+            price = str(r.get("article_price") or "")
+            ts = int(r.get("publish_date_lt") or 0)
+            if ts < NOW - FRESH or not title:
+                continue
+            # 严筛：价格必须是免费/0元，或标题明确免费且是 AI/额度/工具类；带真实价格的消费品不要
+            if re.search(r"[1-9]\d*(\.\d+)?\s*元", price):
+                continue
+            if not re.search(r"(免费|0\s*元|零元)", title + price):
+                continue
+            if not re.search(r"(ai|额度|api|模型|软件|云服务器|域名|免费会员|会员免费)", title, re.I):
+                continue
+            item = make_item(title, r.get("article_url") or "", "什么值得买", ts, price)
+            if item:
+                out.append(item)
+    print(f"[什么值得买] {len(out)} raw")
+    return out
+
+
+def hot_items():
+    """豆瓣热搜（hot.json）合并进朋友圈流：剧集/电影各一条汇总，type=热搜、price 留空，
+    不冒充免费羊毛。hot.json 由同一 workflow 先更新（见 yangmao.yml），抓不到就用旧的。"""
+    out = []
+    try:
+        hot = json.load(open("hot.json", encoding="utf-8"))
+        ts = parse_ts(hot.get("updatedAt") or "")
+    except Exception as e:
+        print(f"[热搜] no hot.json: {e}")
+        return out
+    for key, label in (("tv", "热搜剧集"), ("movie", "热搜电影")):
+        titles = [t for t in hot.get(key, []) if t]
+        if not titles:
+            continue
+        item = make_item(f"{label}：" + "、".join(titles[:8]),
+                         "https://m.douban.com/movie/", "豆瓣热搜", ts,
+                         "豆瓣热门" + ("剧集" if key == "tv" else "电影") + "：" + "、".join(titles))
+        if item:
+            item["type"] = "热搜"
+            item["category"] = "热搜"
+            item["price"] = ""
+            out.append(item)
+    print(f"[热搜] {len(out)} raw")
+    return out
+
+
 def acceptable(item):
+    # 热搜条目（豆瓣热门合并进来）：不按羊毛规则筛，2 天内有效，永不打免费标签
+    if item.get("type") == "热搜":
+        return item["ts"] >= NOW - 2 * 86400
     blob = item["title"] + " " + item["summary"]
     blob_sig = NOTFREE.sub("", blob)
     title_sig = NOTFREE.sub("", item["title"])
@@ -491,13 +735,18 @@ def acceptable(item):
         return False
     if PAID_BLOB.search(blob) and not has_offer:
         return False
-    if item["source"] in ARTICLE_SOURCES and not has_offer:
-        return False
     ai_news = bool(AI_NEWS.search(blob)) and item["ts"] >= TODAY_START
     if AI_NEWS.search(blob) and item["ts"] < TODAY_START and not has_free:
         return False
+    # AI技巧/变现类（哥哥 2026-12-31 加）：近 7 天的有用内容可收，不要求免费信号，
+    # 但卖课/付费引流不收（标题带真实价格且无免费信号的在上面已拦；这里再拦卖课话术）
+    ai_skill = bool(AI_SKILL.search(blob)) and item["ts"] >= NOW - WEEK
+    if ai_skill and re.search(r"(付费课程|买课|报名费|学费|私教|一对一指导|付费社群|会员价)", blob):
+        return False
+    if item["source"] in ARTICLE_SOURCES and not has_offer and not ai_skill:
+        return False
     # 只收免费：标题带价格且标题没有免费信号 = 付费帖（低价也不要）；今天的 AI 资讯是资讯不按付费帖筛
-    if PAID.search(item["title"]) and not SIGNAL.search(title_sig) and not ai_news:
+    if PAID.search(item["title"]) and not SIGNAL.search(title_sig) and not ai_news and not ai_skill:
         return False
     if item["ts"] < NOW - WEEK:
         return False
@@ -510,8 +759,8 @@ def acceptable(item):
         except Exception:
             pass
     # 只收免费：必须有免费信号；低价付费（$12/yr 等）不再放行。
-    # 例外：今天的 AI 资讯/前景/高科技类是资讯不是羊毛，不要求免费信号（上面已保证是今天的）
-    return bool(SIGNAL.search(blob_sig)) or ai_news
+    # 例外：今天的 AI 资讯/前景/高科技类、近 7 天的 AI技巧/变现类是有用内容，不要求免费信号
+    return bool(SIGNAL.search(blob_sig)) or ai_news or ai_skill
 
 
 def score(item):
@@ -519,7 +768,8 @@ def score(item):
     if item["price"] == "免费":
         s += 50
     s += max(0, 48 - (NOW - item["ts"]) // 3600)
-    s += {"NodeSeek": 8, "V2EX": 6, "LowEndBox": 6, "free-for-dev": 5, "Hacker News": 4, "LowEndTalk": 3, "GitHub": 5, "Reddit": 4, "Dev.to": 3, "Lobsters": 3, "Product Hunt": 3}.get(item["source"], 0)
+    # 国外源优先、国内源靠后（哥哥 2026-12-31 定）
+    s += SOURCE_WEIGHT.get(item["source"], 0)
     if item["expiry"]:
         s += 5
     # 命中哥哥加的 AI 模型类关键词，稍微往前排，方便先看到
@@ -777,6 +1027,14 @@ def main():
     raw += devto_items()
     raw += rss_items("https://lobste.rs/rss", "Lobsters", keyword_filter=True)
     raw += atom_items("https://www.producthunt.com/feed", "Product Hunt")
+    # 2026-12-31 哥哥扩大范围：国外源优先（YouTube/电报/GitHub热门），国内源靠后严筛（B站/什么值得买）
+    raw += youtube_items()
+    raw += telegram_items()
+    raw += github_trending_items()
+    raw += bilibili_items()
+    raw += smzdm_items()
+    # 羊毛+热搜合并一个流（哥哥 2026-12-31 定）
+    raw += hot_items()
 
     if not raw:
         print("all sources failed; keeping old yangmao.json")
@@ -802,9 +1060,17 @@ def main():
             # 首次抓取时间保留最早的，别让旧条目看起来像刚抓到的
             if prev.get("fetched_at") and prev["fetched_at"] < it.get("fetched_at", NOW):
                 it["fetched_at"] = prev["fetched_at"]
-        # 分类规则更新后，旧条目也按新规则重分
-        it["category"] = classify(it["title"], it.get("summary", ""))
-        it["price"] = extract_price(it["title"], it.get("summary", ""))
+        it.setdefault("type", "羊毛")
+        if it["type"] == "热搜":
+            it["category"] = "热搜"
+            it["price"] = ""
+        else:
+            # 分类规则更新后，旧条目也按新规则重分
+            it["category"] = classify(it["title"], it.get("summary", ""))
+            it["price"] = extract_price(it["title"], it.get("summary", ""))
+            if it["category"] == "AI技巧与变现" and not OFFER.search(
+                    NOTFREE.sub("", it["title"] + " " + it.get("summary", ""))):
+                it["price"] = ""
         # 老数据没有 fetched_at 字段，用原发布时间兜底
         it.setdefault("fetched_at", it["ts"])
         pool[it["id"]] = it
@@ -814,6 +1080,9 @@ def main():
     items.sort(key=score, reverse=True)
     kept, fps = [], []
     for it in items:
+        if it.get("type") == "热搜":  # 热搜剧集/电影标题相近，不参与去重
+            kept.append(it)
+            continue
         fp = title_fp(it["title"])
         dup = False
         for kfp in fps:
@@ -829,15 +1098,20 @@ def main():
         mk = merchant_key(it["title"], it["url"])
         if counts.get(mk, 0) >= 3:
             continue
-        # 单源上限：HN 等英文源帖子多，别把国内源挤出列表（2026-12-09 扩大：10→15）
-        if srccounts.get(it["source"], 0) >= 15:
+        # 单源上限：国内源上限更低（哥哥 2026-12-31：国外优先、国内严筛），其余 15
+        if srccounts.get(it["source"], 0) >= SOURCE_CAP.get(it["source"], 15):
             continue
         counts[mk] = counts.get(mk, 0) + 1
         srccounts[it["source"]] = srccounts.get(it["source"], 0) + 1
         final.append(it)
 
     final.sort(key=lambda x: x["ts"], reverse=True)
+    hot_final = [it for it in final if it.get("type") == "热搜"]
     final = final[:120]
+    for it in hot_final:  # 热搜汇总条目不被上限挤掉
+        if it not in final:
+            final.append(it)
+    final.sort(key=lambda x: x["ts"], reverse=True)
 
     if len(final) < 3:
         print(f"too few items ({len(final)}); keeping old yangmao.json")
@@ -858,7 +1132,7 @@ def main():
             print(f"too few items after hold ({len(final)}); keeping old yangmao.json")
             return 1
 
-    fp_src = "|".join(f"{it['id']}:{it['title']}:{it.get('title_zh','')}:{it['price']}:{it['expiry']}:{it['category']}:{it['ts']}" for it in sorted(final, key=lambda x: x["id"]))
+    fp_src = "|".join(f"{it['id']}:{it['title']}:{it.get('title_zh','')}:{it['price']}:{it['expiry']}:{it['category']}:{it.get('type','羊毛')}:{it['ts']}" for it in sorted(final, key=lambda x: x["id"]))
     fp = hashlib.sha256(fp_src.encode()).hexdigest()
     if fp == old_fp:
         print("unchanged; no version bump, no commit")

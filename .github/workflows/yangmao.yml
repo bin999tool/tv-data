@@ -10,16 +10,40 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      # 羊毛+热搜合并一个 workflow 一次提交（2026-12-31）：热搜每天更新一次，
+      # hot.json 超过 20 小时才重抓，抓失败保留旧 hot.json 不影响羊毛
+      - name: Fetch hot titles (daily)
+        run: |
+          python3 - <<'PY'
+          import json, datetime, subprocess, sys
+          try:
+              hot = json.load(open("hot.json"))
+              upd = datetime.datetime.fromisoformat(hot["updatedAt"])
+              age_h = (datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=8))) - upd).total_seconds() / 3600
+          except Exception:
+              age_h = 999
+          if age_h < 20:
+              print(f"hot.json fresh ({age_h:.1f}h), skip")
+          else:
+              r = subprocess.run([sys.executable, ".github/scripts/update-hot.py"])
+              print("update-hot exit", r.returncode, "(failure keeps old hot.json)")
+          PY
       - name: Fetch deals
         run: python3 .github/scripts/update-yangmao.py
       - name: Commit if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add yangmao.json
-          git diff --cached --quiet || git commit -m "Update yangmao deals"
-          git push
+          git add yangmao.json hot.json
+          git diff --cached --quiet || git commit -m "Update yangmao deals + hot titles"
+          # 撞车重试：别人先推了就拉最新 rebase 再推，最多 3 次（2026-12-31 撞车失败后加）
+          for i in 1 2 3; do
+            git push && break
+            echo "push rejected, rebase and retry $i"
+            git pull --rebase || { git rebase --abort; exit 1; }
+          done
       - name: Purge jsDelivr cache
         if: success()
         run: |
           curl -s "https://purge.jsdelivr.net/gh/bin999tool/tv-data@main/yangmao.json" || true
+          curl -s "https://purge.jsdelivr.net/gh/bin999tool/tv-data@main/hot.json" || true
