@@ -1,8 +1,125 @@
 {
-  "version": 541,
-  "updatedAt": "2027-01-01T01:10:11+08:00",
-  "fingerprint": "a1a8f2c32e503d392add977320eb8976484f5c34764026f006cc581ea83fb722",
+  "version": 542,
+  "updatedAt": "2027-01-01T01:53:20+08:00",
+  "fingerprint": "d6af77e7d7fb35425bda2506c79bb4f71f80e85627bb013a6de240fa31266589",
   "items": [
+    {
+      "id": "d70a2e66cb7a",
+      "title": "Cloudflare 免费额度个人用法记录",
+      "url": "https://www.nodeseek.com/post-1172352-1",
+      "source": "NodeSeek",
+      "type": "羊毛",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798739502,
+      "fetched_at": 1798739516,
+      "summary": "记录一下我用Cloudflare免费额度的方式：域名托管、DNS、套一层转发给自己的VPS用，个人场景完全够。配合腾讯云的机器和Neon连接搭建，访问Gemini这类服务一直稳定。免费版注意别滥用，正常个人使用没遇到过限制。",
+      "summary_zh": "记录一下我用Cloudflare免费额度的方式：域名托管、DNS、套一层转发给自己的VPS用，个人场景完全够。配合腾讯云的机器和Neon连接搭建，访问Gemini这类服务一直稳定。免费版注意别滥用，正常个人使用没遇到过限制。"
+    },
+    {
+      "id": "c0a7c469a3be",
+      "title": "腾讯云轻量 + Cloudflare 用 Gemini 的记录",
+      "url": "https://www.nodeseek.com/post-1172349-1",
+      "source": "NodeSeek",
+      "type": "羊毛",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798739422,
+      "fetched_at": 1798739516,
+      "summary": "我有一台腾讯云的VPS，平时配合Neon做连接搭建，再套一层Cloudflare，用来访问Gemini一直比较稳。记录一下自己的用法：VPS负责跑服务，Cloudflare负责域名和转发，延迟可以接受，免费额度也够个人用。唯一注意的是IP纯净度，机房IP偶尔会被风控，重要账号注册",
+      "summary_zh": "我有一台腾讯云的VPS，平时配合Neon做连接搭建，再套一层Cloudflare，用来访问Gemini一直比较稳。记录一下自己的用法：VPS负责跑服务，Cloudflare负责域名和转发，延迟可以接受，免费额度也够个人用。唯一注意的是IP纯净度，机房IP偶尔会被风控，重要账号注册"
+    },
+    {
+      "id": "297029ca415f",
+      "title": "发个免费KEY GPT-6.3-ASTRA",
+      "url": "https://www.nodeseek.com/post-1172348-1",
+      "source": "NodeSeek",
+      "type": "羊毛",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798739332,
+      "fetched_at": 1798739516,
+      "summary": "https://ai.ipp.pubsk-b20a40b28061c8271a331698d45a0189eba8116ecbb23ee3e1cd8d7516b961ee",
+      "summary_zh": "（图片内容，点原帖查看）"
+    },
+    {
+      "id": "e169647886f3",
+      "title": "LAST DAY!! FREE Cookie at Edible Arrangements Through December 31",
+      "url": "https://x.com/VonBeau/status/2138692767933243631",
+      "source": "X",
+      "type": "羊毛",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798739065,
+      "fetched_at": 1798739516,
+      "summary": "LAST DAY!! FREE Cookie at Edible Arrangements Through December 31 src=\" alt=\"FREE Cookie at Edible Arrangements Through December 31\" style=\"",
+      "summary_zh": "最后一天！！ 12 月 31 日之前，Edible Arrangements 提供免费 Cookie src=\" alt=\"12 月 31 日之前，Edible Arrangements 提供免费 Cookie\" style=\"",
+      "title_zh": "最后一天！！ 12 月 31 日之前，Edible Arrangement 提供免费饼干"
+    },
+    {
+      "id": "464d4db96667",
+      "title": "Get a Possible FREE 12 lb Box of Timothy Hay (Apply to Test) 🔗👇",
+      "url": "https://x.com/Hunt4Freebies/status/2138689830145892403",
+      "source": "X",
+      "type": "羊毛",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798738365,
+      "fetched_at": 1798739516,
+      "summary": "Get a Possible FREE 12 lb Box of Timothy Hay (Apply to Test) 🔗👇 src=\" alt=\"Image from Hunt4Freebies (@Hunt4Freebies)\" style=\"max-width:250px",
+      "summary_zh": "可能免费获得一盒 12 磅 Timothy Hay（适用于测试）🔗👇 src=\" alt=\"图片来自 Hunt4Freebies (@Hunt4Freebies)\" style=\"max-width:250px",
+      "title_zh": "可能免费获得一盒 12 磅 Timothy Hay（申请测试）🔗👇"
+    },
+    {
+      "id": "0b0a62f97b5e",
+      "title": "FREE Eskimo Global eSIM With 500MB of Travel Data",
+      "url": "https://x.com/VonBeau/status/2138689148823216288",
+      "source": "X",
+      "type": "羊毛",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798738202,
+      "fetched_at": 1798739516,
+      "summary": "FREE Eskimo Global eSIM With 500MB of Travel Data src=\" alt=\"FREE Eskimo Global eSIM With 500MB of Travel Data\" style=\"max-width:250px;\" />",
+      "summary_zh": "免费 Eskimo Global eSIM，含 500MB 旅行数据 src=\" alt=\"免费 Eskimo Global eSIM，含 500MB 旅行数据\" style=\"max-width:250px;\" />",
+      "title_zh": "免费 Eskimo Global eSIM 含 500MB 旅行数据"
+    },
+    {
+      "id": "8d01a1a278af",
+      "title": "FREE Stampin’ Up! January–April 2027 Craft Catalog by Mail",
+      "url": "https://x.com/VonBeau/status/2138688486886572292",
+      "source": "X",
+      "type": "羊毛",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798738044,
+      "fetched_at": 1798739516,
+      "summary": "FREE Stampin’ Up! January–April 2027 Craft Catalog by Mail src=\" alt=\"FREE Stampin’ Up! January–April 2027 Craft Catalog by Mail\" style=\"max",
+      "summary_zh": "免费踩踏！ 2027 年 1 月至 4 月邮寄工艺品目录 src=\" alt=\"免费盖章！ 2027 年 1 月至 4 月邮寄工艺品目录\" style=\"max",
+      "title_zh": "免费踩踏！ 2027 年 1 月至 4 月邮寄工艺品目录"
+    },
+    {
+      "id": "2f28b671b2dc",
+      "title": "Get FREE Protein Cold Foam at Starbucks (Jan. 1-4) 🔗👇",
+      "url": "https://x.com/Hunt4Freebies/status/2138687891953930574",
+      "source": "X",
+      "type": "羊毛",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798737902,
+      "fetched_at": 1798739516,
+      "summary": "Get FREE Protein Cold Foam at Starbucks (Jan. 1-4) 🔗👇 src=\" alt=\"Image from Hunt4Freebies (@Hunt4Freebies)\" style=\"max-width:250px;\" />",
+      "summary_zh": "在星巴克获取免费蛋白质冷泡沫（1 月 1 日至 4 日）🔗👇 src=\" alt=\"图片来自 Hunt4Freebies (@Hunt4Freebies)\" style=\"max-width:250px;\" />",
+      "title_zh": "在星巴克免费领取蛋白质冷泡沫（1月1日至4日）🔗👇"
+    },
     {
       "id": "6f14ad29c9d4",
       "title": "Get a FREE Black-Eyed Peas Side at Cracker Barrel on New Year's Day 🔗👇",
@@ -75,21 +192,8 @@
       "ts": 1798734601,
       "fetched_at": 1798736914,
       "summary": "See ya in the deep sea 👀 Get Mark of the Deep for FREE during Holiday Sale! Offer ends January 7 at 11 AM ET. Available for free on Android",
-      "summary_zh": "深海见 👀 节日促销期间免费获取深海印记！优惠活动将于美国东部时间 1 月 7 日上午 11 点结束。在 Android 上免费提供",
-      "title_zh": "深海见 👀 节日促销期间免费获取深海印记！优惠活动将于美国东部时间 1 月 7 日上午 11 点结束。可用..."
-    },
-    {
-      "id": "b7f92b9b6551",
-      "title": "2027留学生能白嫖的免费学习工具，有.edu邮箱就能领",
-      "url": "https://www.youtube.com/watch?v=019qxP-LoOA",
-      "source": "YouTube",
-      "type": "羊毛",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798733314,
-      "fetched_at": 1798736914,
-      "summary": ""
+      "title_zh": "深海见 👀 节日促销期间免费获取深海印记！优惠活动将于美国东部时间 1 月 7 日上午 11 点结束。可用...",
+      "summary_zh": "深海见 👀 节日促销期间免费获取深海印记！优惠活动将于美国东部时间 1 月 7 日上午 11 点结束。在 Android 上免费提供"
     },
     {
       "id": "23195fc2443b",
@@ -120,6 +224,19 @@
       "summary": "Get 150 FREE Kindle eBook Downloads 🔗👇 src=\" alt=\"Image from Hunt4Freebies (@Hunt4Freebies)\" style=\"max-width:250px;\" />",
       "summary_zh": "获取 150 份免费 Kindle 电子书下载 🔗👇 src=\" alt=\"来自 Hunt4Freebies (@Hunt4Freebies) 的图片\" style=\"max-width:250px;\" />",
       "title_zh": "获取 150 份免费 Kindle 电子书下载 🔗👇"
+    },
+    {
+      "id": "b7f92b9b6551",
+      "title": "2027留学生能白嫖的免费学习工具，有.edu邮箱就能领",
+      "url": "https://www.youtube.com/watch?v=019qxP-LoOA",
+      "source": "YouTube",
+      "type": "羊毛",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798732316,
+      "fetched_at": 1798736914,
+      "summary": ""
     },
     {
       "id": "1489fd1c6ccd",
@@ -346,7 +463,7 @@
       "expiry": "",
       "ts": 1798711086,
       "fetched_at": 1798712371,
-      "summary": "#AI新鲜事 #其他-观感专项 #免费云服务器 #云电脑 #AI智能体实测 #薅羊毛 #TeleAgent实测",
+      "summary": "#其他-观感专项 #AI新鲜事 #免费云服务器 #云电脑 #AI智能体实测 #薅羊毛 #TeleAgent实测",
       "summary_zh": "#其他-观感专项 #AI新鲜事 #免费云服务器 #云电脑 #AI智能体实测 #薅羊毛 #TeleAgent实测"
     },
     {
@@ -362,7 +479,7 @@
       "fetched_at": 1798698008,
       "summary": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning（开源项目，免费使用）",
       "title_zh": "OpenBMB/VoxCPM：VoxCPM2：用于多语言语音生成、创意语音设计和逼真 C 的无分词器 TTS",
-      "zh_fail_at": 1798736914
+      "zh_fail_at": 1798739516
     },
     {
       "id": "739694ac9d5c",
@@ -504,20 +621,6 @@
       "summary_zh": "活动恢复了但是需要有一个有效订单才能兑换奖励。。。。。。。。"
     },
     {
-      "id": "4e54392804a3",
-      "title": "发现一个非常值得收藏的宝藏开源项目！！ 真的是不断降低专业门槛！ 用来做小游戏和3D动画可太方便了！ 一款完全免费的3D角色动画制作工具：Neko Animator！ 本身的功能相当丰富： 支持导入 GLB、GLTF、VRM、FBX 模型；",
-      "url": "https://x.com/yyyole/status/2138515779473887745",
-      "source": "X",
-      "type": "羊毛",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798696868,
-      "fetched_at": 1798724401,
-      "summary": "发现一个非常值得收藏的宝藏开源项目！！ 真的是不断降低专业门槛！ 用来做小游戏和3D动画可太方便了！ 一款完全免费的3D角色动画制作工具：Neko Animator！ 本身的功能相当丰富： 支持导入 GLB、GLTF、VRM、FBX 模型； 支持时间轴、关键帧、缓动曲线； 支持手",
-      "summary_zh": "发现一个非常值得收藏的宝藏开源项目！！ 真的是不断降低专业门槛！ 用来做小游戏和3D动画可太方便了！ 一款完全免费的3D角色动画制作工具：Neko Animator！ 本身的功能相当丰富： 支持导入 GLB、GLTF、VRM、FBX 模型； 支持时间轴、关键帧、缓动曲线； 支持手"
-    },
-    {
       "id": "ae3a7d810dff",
       "title": "带\"玻区$200 ChatGPT Pro 订阅\" + \"英区 1 免费 Team Business 订阅\" 的 Google 老号",
       "url": "https://www.v2ex.com/t/1269043",
@@ -584,7 +687,7 @@
       "expiry": "",
       "ts": 1798691361,
       "fetched_at": 1798698008,
-      "summary": "#AI新鲜事 #其他-观感专项 #非P0兴趣规则调度 #核心生产链路非自部署服务 #核心生产链路规则调度1 #通用内容生产v102 #数码",
+      "summary": "#其他-观感专项 #核心生产链路非自部署服务 #非P0兴趣规则调度 #通用内容生产v102 #核心生产链路规则调度1 #数码 #AI新鲜事",
       "summary_zh": "#AI新鲜事 #其他-观感专项 #数码 #核心生产链路非自部署服务 #非P0兴趣规则调度 #通用内容生产v102 #核心生产链路规则调度1"
     },
     {
@@ -615,21 +718,6 @@
       "summary": "我自己做了两个邮箱，现在都免费开。一个是企业邮箱，对外联系用。投简历、回客户、谈合作，地址后面是自己的域名。一个是学生邮箱，后缀.edu，有效期写到2083年。学校证明不用，成绩单不用，学费也不用。注册不用身份证，也不用手机号。邀请码是FREESnowden。我把它当长期收件箱用",
       "summary_zh": "我自己做了两个邮箱，现在都免费开。一个是企业邮箱，对外联系用。投简历、回客户、谈合作，地址后面是自己的域名。一个是学生邮箱，后缀.edu，有效期写到2083年。学校证明不用，成绩单不用，学费也不用。注册不用身份证，也不用手机号。邀请码是FREESnowden。我把它当长期收件箱用",
       "type": "羊毛"
-    },
-    {
-      "id": "e57c1f782c6c",
-      "title": "FREE 8x10 Photo Print at Walgreens (December 31-January 2) 🔗👇",
-      "url": "https://x.com/Hunt4Freebies/status/2138446690604519760",
-      "source": "X",
-      "type": "羊毛",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798680396,
-      "fetched_at": 1798724401,
-      "summary": "FREE 8x10 Photo Print at Walgreens (December 31-January 2) 🔗👇 src=\" alt=\"Image from Hunt4Freebies (@Hunt4Freebies)\" style=\"max-width:250px;\"",
-      "title_zh": "Walgreens 免费打印 8x10 照片（12 月 31 日至 1 月 2 日）🔗👇",
-      "summary_zh": "Walgreens 免费打印 8x10 照片（12 月 31 日至 1 月 2 日）🔗👇 src=\" alt=\"图片来自 Hunt4Freebies (@Hunt4Freebies)\" style=\"max-width:250px;\""
     },
     {
       "id": "9e621b6c8908",
@@ -690,49 +778,6 @@
       "type": "羊毛"
     },
     {
-      "id": "516f9f1c9096",
-      "title": "ChatGPT 0刀team继续续费了",
-      "url": "https://www.nodeseek.com/post-1169731-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798673147,
-      "fetched_at": 1798674068,
-      "summary": "0刀team真的爽哇！",
-      "summary_zh": "0刀team真的爽哇！",
-      "type": "羊毛"
-    },
-    {
-      "id": "5579ce596610",
-      "title": "FREE Pasley Decal by Mail 🔗👇",
-      "url": "https://x.com/Hunt4Freebies/status/2138415387456802945",
-      "source": "X",
-      "type": "羊毛",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798672932,
-      "fetched_at": 1798724401,
-      "summary": "FREE Pasley Decal by Mail 🔗👇 src=\" alt=\"Image from Hunt4Freebies (@Hunt4Freebies)\" style=\"max-width:250px;\" />",
-      "title_zh": "邮寄免费帕斯利贴花🔗👇",
-      "summary_zh": "邮寄免费 Pasley 贴花 🔗👇 src=\" alt=\"图片来自 Hunt4Freebies (@Hunt4Freebies)\" style=\"max-width:250px;\" />"
-    },
-    {
-      "id": "56b519405268",
-      "title": "【高价】继续大量收ClaudePro七天免费试用链接",
-      "url": "https://www.nodeseek.com/post-1169726-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798672826,
-      "fetched_at": 1798674068,
-      "summary": "一个链接三次机会，价格为9刀，少一个机会按比例减少，大量收购！",
-      "summary_zh": "一个链接三次机会，价格为9刀，少一个机会按比例减少，大量收购！",
-      "type": "羊毛"
-    },
-    {
       "id": "f5db100471a8",
       "title": "热搜电影：以他人之名、沙丘3、可能的爱、峡湾、一切如你所见、罗摩衍那：传奇崛起、故土、纸老虎",
       "url": "https://m.douban.com/movie/",
@@ -759,20 +804,6 @@
       "fetched_at": 1798698393,
       "summary": "豆瓣热门剧集：美顺与长生、哈利·波特与魔法石、第二个信号、梦响年代、明日乐园、新聊斋、心诉、紫色大丽花、云初令、士兵荣耀、两京十五日、艾米丽在巴黎 第六季、我的有罪之人、小城良方、疾风劲草",
       "summary_zh": "豆瓣热门剧集：美顺与长生、哈利·波特与魔法石、第二个信号、梦响年代、明日乐园、新聊斋、心诉、紫色大丽花、云初令、士兵荣耀、两京十五日、艾米丽在巴黎 第六季、我的有罪之人、小城良方、疾风劲草"
-    },
-    {
-      "id": "d5f46da635bc",
-      "title": "佬们，甲骨文的免费鸡是不是没有啦？",
-      "url": "https://www.nodeseek.com/post-1169717-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798670417,
-      "fetched_at": 1798674068,
-      "summary": "我扫了快一个月了，也没扫到是不是已经没有🐔了我这个号是不是废了？",
-      "summary_zh": "我扫了快一个月了，也没扫到是不是已经没有🐔了我这个号是不是废了？",
-      "type": "羊毛"
     },
     {
       "id": "abcc5d1d2054",
@@ -848,21 +879,6 @@
       "type": "羊毛"
     },
     {
-      "id": "87f49d74166f",
-      "title": "FREE Games to Claim Right Now on Epic, GOG, itch io & Steam",
-      "url": "https://x.com/VonBeau/status/2138375409523658975",
-      "source": "X",
-      "type": "羊毛",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798663401,
-      "fetched_at": 1798727570,
-      "summary": "FREE Games to Claim Right Now on Epic, GOG, itch io & Steam src=\" alt=\"FREE Games to Claim Right Now on Epic, GOG, itch.io & Steam\" style=\"m",
-      "title_zh": "立即在 Epic、GOG、itch io 和 Steam 上领取免费游戏",
-      "summary_zh": "立即在 Epic、GOG、itch.io 和 Steam 上领取免费游戏 src=\" alt=\"立即在 Epic、GOG、itch.io 和 Steam 上领取免费游戏\" style=\"m"
-    },
-    {
       "id": "cd98660661de",
       "title": "Build Your 2026 Archive: Seven Free Tools for Freelancers and Agencies",
       "url": "https://dev.to/coledonmedia/build-your-2026-archive-five-free-tools-for-freelancers-and-agencies-11ip",
@@ -876,21 +892,6 @@
       "summary_zh": "这是 DEV 新年挑战赛的提交内容：构建你的 2026 年档案 我构建了什么 我是 Cole Don。我经营 Cole Don Media，一家网页设计公司，",
       "title_zh": "构建您的 2026 年档案：为自由职业者和机构提供的七种免费工具",
       "type": "羊毛"
-    },
-    {
-      "id": "fc01a9c42573",
-      "title": "FREE Limited-Edition Oracle Cards and Stickers from Peta2",
-      "url": "https://x.com/VonBeau/status/2138368664327876797",
-      "source": "X",
-      "type": "羊毛",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798661793,
-      "fetched_at": 1798727570,
-      "summary": "FREE Limited-Edition Oracle Cards and Stickers from Peta2 src=\" alt=\"FREE Limited-Edition Oracle Cards and Stickers from Peta2\" style=\"max-w",
-      "title_zh": "Peta2 免费限量版神谕卡和贴纸",
-      "summary_zh": "Peta2 的免费限量版 Oracle 卡和贴纸 src=\" alt=\"Peta2 的免费限量版 Oracle 卡和贴纸\" style=\"max-w"
     },
     {
       "id": "521ac600c12c",
@@ -1222,7 +1223,7 @@
       "expiry": "",
       "ts": 1798595122,
       "fetched_at": 1798698008,
-      "summary": "#AI新鲜事 #其他-观感专项 #策略2-同账号频繁投稿但智无标签 #数码 #AI替我打工 #AI工具 #最新AI免费资源 #全网AI福利汇总",
+      "summary": "#其他-观感专项 #数码 #AI新鲜事 #AI替我打工 #AI工具 #策略2-同账号频繁投稿但智无标签 #最新AI免费资源 #全网AI福利汇总",
       "summary_zh": "#AI新鲜事 #其他-观感专项 #数码 #策略2-同账号频繁投稿但智无标签 #AI替我打工 #AI工具 #最新AI免费资源 #全网AI福利汇总"
     },
     {
@@ -1279,7 +1280,7 @@
       "category": "AI技巧与变现",
       "price": "",
       "expiry": "",
-      "ts": 1798564114,
+      "ts": 1798566716,
       "fetched_at": 1798698008,
       "summary": ""
     },
@@ -1556,7 +1557,7 @@
       "category": "AI技巧与变现",
       "price": "",
       "expiry": "",
-      "ts": 1798391314,
+      "ts": 1798393916,
       "fetched_at": 1798698008,
       "summary": ""
     },
