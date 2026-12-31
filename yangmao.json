@@ -1,7 +1,7 @@
 {
-  "version": 550,
-  "updatedAt": "2027-01-01T07:21:24+08:00",
-  "fingerprint": "3c80af02d6173d3dc7e1074f3782f2068c38ca0ec488f549e027aaa6a56e0069",
+  "version": 551,
+  "updatedAt": "2027-01-01T07:55:52+08:00",
+  "fingerprint": "42a34b8b76778d7913e61c9f8209b04a098ffb7653ee9781571b1f455c87b637",
   "items": [
     {
       "id": "0c4668cd1c6b",
@@ -562,7 +562,7 @@
       "expiry": "",
       "ts": 1798711086,
       "fetched_at": 1798712371,
-      "summary": "#AI新鲜事 #其他-观感专项 #免费云服务器 #云电脑 #AI智能体实测 #薅羊毛 #TeleAgent实测",
+      "summary": "#其他-观感专项 #AI新鲜事 #免费云服务器 #云电脑 #AI智能体实测 #薅羊毛 #TeleAgent实测",
       "summary_zh": "#其他-观感专项 #AI新鲜事 #免费云服务器 #云电脑 #AI智能体实测 #薅羊毛 #TeleAgent实测"
     },
     {
@@ -578,7 +578,7 @@
       "fetched_at": 1798698008,
       "summary": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning（开源项目，免费使用）",
       "title_zh": "OpenBMB/VoxCPM：VoxCPM2：用于多语言语音生成、创意语音设计和逼真 C 的无分词器 TTS",
-      "zh_fail_at": 1798759189
+      "zh_fail_at": 1798761242
     },
     {
       "id": "739694ac9d5c",
@@ -800,7 +800,7 @@
       "expiry": "",
       "ts": 1798691361,
       "fetched_at": 1798698008,
-      "summary": "#AI新鲜事 #数码 #其他-观感专项 #非P0兴趣规则调度 #核心生产链路非自部署服务 #核心生产链路规则调度1 #通用内容生产v102",
+      "summary": "#非P0兴趣规则调度 #核心生产链路非自部署服务 #核心生产链路规则调度1 #通用内容生产v102 #其他-观感专项 #数码 #AI新鲜事",
       "summary_zh": "#AI新鲜事 #其他-观感专项 #数码 #核心生产链路非自部署服务 #非P0兴趣规则调度 #通用内容生产v102 #核心生产链路规则调度1"
     },
     {
@@ -980,21 +980,6 @@
       "summary": "Merry Read the discussion on LowEndTalk",
       "title_zh": "@giveaway：Merry 阅读 LowEndTalk 上的讨论",
       "summary_zh": "Merry 阅读 LowEndTalk 上的讨论"
-    },
-    {
-      "id": "b18b8cbabcbd",
-      "title": "OpenRouter & Chutes.ai Free Alternatives for SillyTavern & JanitorAI in 2026: 5 Real Uncensored Paths Benchmarked",
-      "url": "https://dev.to/dan_lab/openrouter-chutesai-free-alternatives-for-sillytavern-janitorai-in-2026-5-real-uncensored-4ooe",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798653894,
-      "fetched_at": 1798655093,
-      "summary": "TL;DR: Between OpenRouter's commercial moderation filters and Chutes.ai retiring its legacy $5 / 200 req/day free tier in March 2026 (moving",
-      "summary_zh": "TL;DR：在 OpenRouter 的商业审核过滤器和 Chutes.ai 之间，Chutes.ai 将于 2026 年 3 月退役其传统的 5 美元/200 请求/天免费套餐（移动",
-      "title_zh": "OpenRouter 和 Chutes.ai 2026 年 SillyTavern 和 JanitorAI 的免费替代品：5 个真实的未经审查的路径基准",
-      "type": "羊毛"
     },
     {
       "id": "3d14ae661250",
@@ -1266,7 +1251,7 @@
       "expiry": "",
       "ts": 1798595122,
       "fetched_at": 1798698008,
-      "summary": "#AI新鲜事 #AI替我打工 #AI工具 #最新AI免费资源 #全网AI福利汇总 #数码 #其他-观感专项 #策略2-同账号频繁投稿但智无标签",
+      "summary": "#其他-观感专项 #数码 #AI新鲜事 #AI替我打工 #AI工具 #最新AI免费资源 #全网AI福利汇总 #策略2-同账号频繁投稿但智无标签",
       "summary_zh": "#AI新鲜事 #其他-观感专项 #数码 #策略2-同账号频繁投稿但智无标签 #AI替我打工 #AI工具 #最新AI免费资源 #全网AI福利汇总"
     },
     {
@@ -1293,7 +1278,7 @@
       "category": "AI技巧与变现",
       "price": "",
       "expiry": "",
-      "ts": 1798581803,
+      "ts": 1798588442,
       "fetched_at": 1798698008,
       "summary": ""
     },
@@ -1534,6 +1519,19 @@
       "type": "羊毛"
     },
     {
+      "id": "9bc4191e3185",
+      "title": "9毛9卖12.1万份！3个靠“情绪变现”赚翻的小生意｜用AI重做100个传统小生意【第1期】｜GPT-6.3零成本测款实操｜AI副业 AI搞钱",
+      "url": "https://www.youtube.com/watch?v=zwW_HM25M-o",
+      "source": "YouTube",
+      "type": "羊毛",
+      "category": "AI技巧与变现",
+      "price": "",
+      "expiry": "",
+      "ts": 1798415642,
+      "fetched_at": 1798698008,
+      "summary": ""
+    },
+    {
       "id": "0e2c51804c49",
       "title": "My framework for AI-free game dev",
       "url": "https://www.joelotter.com/posts/2026/12/ai-free-dev/",
@@ -1546,19 +1544,6 @@
       "summary": "",
       "title_zh": "我的无 AI 游戏开发框架",
       "type": "羊毛"
-    },
-    {
-      "id": "9bc4191e3185",
-      "title": "9毛9卖12.1万份！3个靠“情绪变现”赚翻的小生意｜用AI重做100个传统小生意【第1期】｜GPT-6.3零成本测款实操｜AI副业 AI搞钱",
-      "url": "https://www.youtube.com/watch?v=zwW_HM25M-o",
-      "source": "YouTube",
-      "type": "羊毛",
-      "category": "AI技巧与变现",
-      "price": "",
-      "expiry": "",
-      "ts": 1798409003,
-      "fetched_at": 1798698008,
-      "summary": ""
     },
     {
       "id": "e9b426c4af60",
@@ -1666,5 +1651,20 @@
       "type": "羊毛"
     }
   ],
-  "held": []
+  "held": [
+    {
+      "id": "c548e97e011c",
+      "title": "My 2026 Archive: 39 Contests, 8 Projects, $0 — and Why That's the Point",
+      "url": "https://dev.to/toby_wang/my-2026-archive-39-contests-8-projects-0-and-why-thats-the-point-31o0",
+      "source": "Dev.to",
+      "type": "羊毛",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798759979,
+      "fetched_at": 1798761242,
+      "summary": "This is a submission for the DEV New Year Challenge, “Build Your 2026 Archive” prompt. Prize category: Google AI. What I Built An interactiv",
+      "zh_fail_at": 1798761242
+    }
+  ]
 }
