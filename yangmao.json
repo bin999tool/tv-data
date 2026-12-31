@@ -1,8 +1,37 @@
 {
-  "version": 537,
-  "updatedAt": "2026-12-31T21:41:35+08:00",
-  "fingerprint": "d8f3c7bb36e6fbd60e790c5d00be0eb72f84ce276005eb31c2c2888c2edd497b",
+  "version": 538,
+  "updatedAt": "2026-12-31T22:34:43+08:00",
+  "fingerprint": "3ac283bcb408cd8f048d7a89398b90df00324da2cc55e5adefa9f15dbcc6909c",
   "items": [
+    {
+      "id": "80ad58d3773c",
+      "title": "我的Gemini订阅页面显示学生pro 免费一年",
+      "url": "https://www.nodeseek.com/post-1171749-1",
+      "source": "NodeSeek",
+      "type": "羊毛",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798727536,
+      "fetched_at": 1798727570,
+      "summary": "GoogleAIPro免费畅享12个月¹5TB存储空间²US$0/月（为期12个月），之后价格为US$19.99/月。点击购买提示需要学生认证，是不是认证以后就可以给12个月pro？",
+      "summary_zh": "GoogleAIPro免费畅享12个月¹5TB存储空间²US$0/月（为期12个月），之后价格为US$19.99/月。点击购买提示需要学生认证，是不是认证以后就可以给12个月pro？"
+    },
+    {
+      "id": "6d45b2369c39",
+      "title": "If your drive dies today, what do you lose? A free tool that tells you",
+      "url": "https://dev.to/fwmechboy/if-your-drive-dies-today-what-do-you-lose-a-free-tool-that-tells-you-5hn4",
+      "source": "Dev.to",
+      "type": "羊毛",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798727033,
+      "fetched_at": 1798727570,
+      "summary": "\"I have everything backed up\" often means \"I think I do\". You find out the day the drive doesn't start, and by then it's too late. Headcrash",
+      "summary_zh": "\"I have everything backed up\" often means \"I think I do\". You find out the day the drive doesn't start, and by then it's too late.头撞",
+      "title_zh": "如果您的驱动器今天坏了，您会失去什么？一个免费工具告诉你"
+    },
     {
       "id": "609a0d1f936e",
       "title": "注册每天免费领取一亿token，DeepSeek-V4.1-flash-1214模型可用",
@@ -74,6 +103,19 @@
       "title_zh": "Show HN：Rebut – $0-LLM Rust 门来捕获弱或被篡改的 AI 编写的测试"
     },
     {
+      "id": "0aeb296df568",
+      "title": "ChatGPT Plus 五小时额度不够？Dot 额外额度白嫖！6路AI全程语音开发实测",
+      "url": "https://www.youtube.com/watch?v=Qx-J-FUoPg8",
+      "source": "YouTube",
+      "type": "羊毛",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798713170,
+      "fetched_at": 1798715190,
+      "summary": ""
+    },
+    {
       "id": "ff838ef0ed54",
       "title": "Claude pricing explained: Free, Pro, Max, Ultra, Team and API",
       "url": "https://dev.to/geekspark/claude-pricing-explained-free-pro-max-ultra-team-and-api-38o7",
@@ -117,19 +159,6 @@
       "summary_zh": "#其他-观感专项 #AI新鲜事 #免费云服务器 #云电脑 #AI智能体实测 #薅羊毛 #TeleAgent实测"
     },
     {
-      "id": "0aeb296df568",
-      "title": "ChatGPT Plus 五小时额度不够？Dot 额外额度白嫖！6路AI全程语音开发实测",
-      "url": "https://www.youtube.com/watch?v=Qx-J-FUoPg8",
-      "source": "YouTube",
-      "type": "羊毛",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798710001,
-      "fetched_at": 1798715190,
-      "summary": ""
-    },
-    {
       "id": "0d88eaa1830b",
       "title": "OpenBMB/VoxCPM：VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life C",
       "url": "https://github.com/OpenBMB/VoxCPM",
@@ -142,7 +171,7 @@
       "fetched_at": 1798698008,
       "summary": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning（开源项目，免费使用）",
       "title_zh": "OpenBMB/VoxCPM：VoxCPM2：用于多语言语音生成、创意语音设计和逼真 C 的无分词器 TTS",
-      "zh_fail_at": 1798724401
+      "zh_fail_at": 1798727570
     },
     {
       "id": "739694ac9d5c",
@@ -364,7 +393,7 @@
       "expiry": "",
       "ts": 1798691361,
       "fetched_at": 1798698008,
-      "summary": "#AI新鲜事 #其他-观感专项 #非P0兴趣规则调度 #核心生产链路非自部署服务 #核心生产链路规则调度1 #通用内容生产v102 #数码",
+      "summary": "#AI新鲜事 #其他-观感专项 #核心生产链路非自部署服务 #非P0兴趣规则调度 #通用内容生产v102 #数码 #核心生产链路规则调度1",
       "summary_zh": "#AI新鲜事 #其他-观感专项 #数码 #核心生产链路非自部署服务 #非P0兴趣规则调度 #通用内容生产v102 #核心生产链路规则调度1"
     },
     {
@@ -421,8 +450,8 @@
       "ts": 1798680396,
       "fetched_at": 1798724401,
       "summary": "FREE 8x10 Photo Print at Walgreens (December 31-January 2) 🔗👇 src=\" alt=\"Image from Hunt4Freebies (@Hunt4Freebies)\" style=\"max-width:250px;\"",
-      "summary_zh": "Walgreens 免费打印 8x10 照片（12 月 31 日至 1 月 2 日）🔗👇 src=\" alt=\"图片来自 Hunt4Freebies (@Hunt4Freebies)\" style=\"max-width:250px;\"",
-      "title_zh": "Walgreens 免费打印 8x10 照片（12 月 31 日至 1 月 2 日）🔗👇"
+      "title_zh": "Walgreens 免费打印 8x10 照片（12 月 31 日至 1 月 2 日）🔗👇",
+      "summary_zh": "Walgreens 免费打印 8x10 照片（12 月 31 日至 1 月 2 日）🔗👇 src=\" alt=\"图片来自 Hunt4Freebies (@Hunt4Freebies)\" style=\"max-width:250px;\""
     },
     {
       "id": "9e621b6c8908",
@@ -508,8 +537,8 @@
       "ts": 1798672932,
       "fetched_at": 1798724401,
       "summary": "FREE Pasley Decal by Mail 🔗👇 src=\" alt=\"Image from Hunt4Freebies (@Hunt4Freebies)\" style=\"max-width:250px;\" />",
-      "summary_zh": "邮寄免费 Pasley 贴花 🔗👇 src=\" alt=\"图片来自 Hunt4Freebies (@Hunt4Freebies)\" style=\"max-width:250px;\" />",
-      "title_zh": "邮寄免费帕斯利贴花🔗👇"
+      "title_zh": "邮寄免费帕斯利贴花🔗👇",
+      "summary_zh": "邮寄免费 Pasley 贴花 🔗👇 src=\" alt=\"图片来自 Hunt4Freebies (@Hunt4Freebies)\" style=\"max-width:250px;\" />"
     },
     {
       "id": "56b519405268",
@@ -654,6 +683,21 @@
       "type": "羊毛"
     },
     {
+      "id": "87f49d74166f",
+      "title": "FREE Games to Claim Right Now on Epic, GOG, itch io & Steam",
+      "url": "https://x.com/VonBeau/status/2138375409523658975",
+      "source": "X",
+      "type": "羊毛",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798663401,
+      "fetched_at": 1798727570,
+      "summary": "FREE Games to Claim Right Now on Epic, GOG, itch io & Steam src=\" alt=\"FREE Games to Claim Right Now on Epic, GOG, itch.io & Steam\" style=\"m",
+      "summary_zh": "立即在 Epic、GOG、itch.io 和 Steam 上领取免费游戏 src=\" alt=\"立即在 Epic、GOG、itch.io 和 Steam 上领取免费游戏\" style=\"m",
+      "title_zh": "立即在 Epic、GOG、itch io 和 Steam 上领取免费游戏"
+    },
+    {
       "id": "cd98660661de",
       "title": "Build Your 2026 Archive: Seven Free Tools for Freelancers and Agencies",
       "url": "https://dev.to/coledonmedia/build-your-2026-archive-five-free-tools-for-freelancers-and-agencies-11ip",
@@ -667,6 +711,36 @@
       "summary_zh": "这是 DEV 新年挑战赛的提交内容：构建你的 2026 年档案 我构建了什么 我是 Cole Don。我经营 Cole Don Media，一家网页设计公司，",
       "title_zh": "构建您的 2026 年档案：为自由职业者和机构提供的七种免费工具",
       "type": "羊毛"
+    },
+    {
+      "id": "fc01a9c42573",
+      "title": "FREE Limited-Edition Oracle Cards and Stickers from Peta2",
+      "url": "https://x.com/VonBeau/status/2138368664327876797",
+      "source": "X",
+      "type": "羊毛",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798661793,
+      "fetched_at": 1798727570,
+      "summary": "FREE Limited-Edition Oracle Cards and Stickers from Peta2 src=\" alt=\"FREE Limited-Edition Oracle Cards and Stickers from Peta2\" style=\"max-w",
+      "summary_zh": "Peta2 的免费限量版 Oracle 卡和贴纸 src=\" alt=\"Peta2 的免费限量版 Oracle 卡和贴纸\" style=\"max-w",
+      "title_zh": "Peta2 免费限量版神谕卡和贴纸"
+    },
+    {
+      "id": "127f94acfcf9",
+      "title": "FREE 30,000 CapCut AI Credits for Filmmaking Competition Participants",
+      "url": "https://x.com/VonBeau/status/2138362554133147956",
+      "source": "X",
+      "type": "羊毛",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798660336,
+      "fetched_at": 1798727570,
+      "summary": "FREE 30,000 CapCut AI Credits for Filmmaking Competition Participants src=\" alt=\"FREE 30,000 CapCut AI Credits for Filmmaking Competition Pa",
+      "summary_zh": "为电影制作竞赛参赛者免费提供 30,000 个 CapCut AI 积分 src=\" alt=\"为电影制作竞赛免费提供 30,000 个 CapCut AI 积分 Pa",
+      "title_zh": "为电影制作竞赛参与者免费提供 30,000 个 CapCut AI 积分"
     },
     {
       "id": "521ac600c12c",
@@ -729,6 +803,21 @@
       "type": "羊毛"
     },
     {
+      "id": "f7630aba6257",
+      "title": "Ice in your veins, frost on your whip 🏎️❄️ Get the Yuletide Frost Boost in @RocketLeague for FREE during the Holiday Sal",
+      "url": "https://x.com/EpicGames/status/2138334359895847404",
+      "source": "X",
+      "type": "羊毛",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798653614,
+      "fetched_at": 1798727570,
+      "summary": "Ice in your veins, frost on your whip 🏎️❄️ Get the Yuletide Frost Boost in @RocketLeague for FREE during the Holiday Sale! src=\" alt=\"Image",
+      "summary_zh": "血管里结冰，鞭子上结霜🏎️❄️ 在假日特卖期间免费获得 @RocketLeague 的圣诞霜冻强化！ src=“alt=”图像",
+      "title_zh": "血管里结冰，鞭子上结霜 🏎️❄️ 在节日期间免费获得 @RocketLeague 的圣诞霜冻强化"
+    },
+    {
       "id": "2876224c1db2",
       "title": "[送 30 个 14 天 Pro 体验] 给之前做的「红研」插件开源了零 Cookie 本地 MCP，直接让 Claude Code / Cursor / 豆包分析小红书、抖音、B 站和 YouTube",
       "url": "https://www.v2ex.com/t/1268898",
@@ -740,20 +829,6 @@
       "fetched_at": 1798647059,
       "summary": "三周前在 /go/create 发过自己独立开发的浏览器侧栏插件「红研」，当时还只能看小红书和抖音，收到不少 V 友很实在的建议。这二十多天把呼声最高的两件事啃下来了，今天开源了配套的本地 MCP，顺便给 V 友送 30 个 14 天专业版体验名额求拍砖。 一、支持平台扩到了五端",
       "summary_zh": "三周前在 /go/create 发过自己独立开发的浏览器侧栏插件「红研」，当时还只能看小红书和抖音，收到不少 V 友很实在的建议。这二十多天把呼声最高的两件事啃下来了，今天开源了配套的本地 MCP，顺便给 V 友送 30 个 14 天专业版体验名额求拍砖。 一、支持平台扩到了五端",
-      "type": "羊毛"
-    },
-    {
-      "id": "25406dd37853",
-      "title": "AWS赠金哪里买便宜",
-      "url": "https://www.nodeseek.com/post-1169443-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798646789,
-      "fetched_at": 1798647059,
-      "summary": "mjj，白嫖的光帆sg机器，送的抵扣金哪里可以便宜买",
-      "summary_zh": "mjj，白嫖的光帆sg机器，送的抵扣金哪里可以便宜买",
       "type": "羊毛"
     },
     {
@@ -772,6 +847,21 @@
       "summary_zh": "成为 AI 交易者：一本免费的 1004 页电子书和 Claude 的 12,800 多个交易资源，按工作排序。策略、技能、代理、提示、数据"
     },
     {
+      "id": "51ce41dbac44",
+      "title": "The dragon has fire. Anna has telekinesis. And a talking teddy bear. Anna's Quest is FREE on GOG! Claim this dark, …",
+      "url": "https://x.com/GOGcom/status/2138277705346855395",
+      "source": "X",
+      "type": "羊毛",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798640106,
+      "fetched_at": 1798727570,
+      "summary": "The dragon has fire. Anna has telekinesis. And a talking teddy bear. Anna's Quest is FREE on GOG! Claim this dark, hand-drawn point-and-clic",
+      "summary_zh": "龙有火。安娜有心灵遥感。还有一只会说话的泰迪熊。安娜的任务在 GOG 上是免费的！认领这款深色手绘的点击式画笔",
+      "title_zh": "龙有火。安娜有心灵遥感。还有一只会说话的泰迪熊。安娜的任务在 GOG 上是免费的！声称这黑暗，..."
+    },
+    {
       "id": "794faa140c9d",
       "title": "免费服务清单更新：Put routeforge.eu entry on one line",
       "url": "https://github.com/ripienaar/free-for-dev/commit/3e828bc3fdb28076a96b5fa6d9c37b51e2c58870",
@@ -785,19 +875,6 @@
       "summary": "Put routeforge.eu entry on one line",
       "title_zh": "免费服务清单更新：将routeforge.eu条目放在一行上",
       "summary_zh": "将routeforge.eu条目放在一行上"
-    },
-    {
-      "id": "076d2832a112",
-      "title": "普通人入局动漫变现的2个低成本玩法｜用AI重做100个传统小生意【第2期】｜GPT-6.3实操｜AI副业AI搞钱",
-      "url": "https://www.youtube.com/watch?v=dLxGhPEHYiE",
-      "source": "YouTube",
-      "type": "羊毛",
-      "category": "AI技巧与变现",
-      "price": "",
-      "expiry": "",
-      "ts": 1798638001,
-      "fetched_at": 1798698008,
-      "summary": ""
     },
     {
       "id": "c36c5c275158",
@@ -926,21 +1003,6 @@
       "summary": "Free credits sound like one thing. They are at least five things, and mixing them up is how a balance you thought you saved quietly disappea",
       "summary_zh": "免费积分听起来像是一回事。它们至少有五件事，把它们混在一起就是你以为自己保存下来的平衡会悄然消失的原因",
       "title_zh": "免费人工智能积分是五种不同的动物。 2026 年 12 月游戏制作者实地指南",
-      "type": "羊毛"
-    },
-    {
-      "id": "c5090fe9393a",
-      "title": "Bookmark It! 10 Checks Your Open Source Repo Needs Before You Apply for Free Credits",
-      "url": "https://dev.to/flisk/bookmark-it-10-checks-your-open-source-repo-needs-before-you-apply-for-free-credits-1l8c",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798632439,
-      "fetched_at": 1798633632,
-      "summary": "Programs give credits to open source projects. A person, or a filter, looks at your repository for about a minute first. Make that minute co",
-      "summary_zh": "程序给予开源项目学分。一个人或一个过滤器首先会查看您的存储库大约一分钟。让那一分钟co",
-      "title_zh": "为它添加书签！ 10 在申请免费积分之前检查您的开源存储库需求",
       "type": "羊毛"
     },
     {
@@ -1089,6 +1151,34 @@
       "summary_zh": "为期 12 周的免费课程，用于学习 C# 人工智能工程"
     },
     {
+      "id": "affb6868e062",
+      "title": "牛大发了！这居然是能免费用的！！ 做自媒体起号，真的别再闷头自己想选题了。 刚用 Monid @MonidHQ 免费的社媒接口顺手扒了一圈 TikTok上AI提效赛道的爆款视频，刷完前两条我就给跪了，完全是与神对话。😢 第一条 64.3 万",
+      "url": "https://x.com/yyyole/status/2138134662979653872",
+      "source": "X",
+      "type": "羊毛",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798606002,
+      "fetched_at": 1798727570,
+      "summary": "牛大发了！这居然是能免费用的！！ 做自媒体起号，真的别再闷头自己想选题了。 刚用 Monid @MonidHQ 免费的社媒接口顺手扒了一圈 TikTok上AI提效赛道的爆款视频，刷完前两条我就给跪了，完全是与神对话。😢 第一条 64.3 万播放、8.9 万赞、8358 转发，61",
+      "summary_zh": "牛大发了！这居然是能免费用的！！ 做自媒体起号，真的别再闷头自己想选题了。 刚用 Monid @MonidHQ 免费的社媒接口顺手扒了一圈 TikTok上AI提效赛道的爆款视频，刷完前两条我就给跪了，完全是与神对话。😢 第一条 64.3 万播放、8.9 万赞、8358 转发，61"
+    },
+    {
+      "id": "34bff0d5451f",
+      "title": "内置了好多语音朗读TTS，从18m ，95m，142m到 375m等。 还真不是模型越大越好，个人喜欢前三个小模型。 自然度还行，但跟商用比还有显著差距，但胜在免费。",
+      "url": "https://x.com/vista8/status/2138114747178557663",
+      "source": "X",
+      "type": "羊毛",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798601254,
+      "fetched_at": 1798727570,
+      "summary": "内置了好多语音朗读TTS，从18m ，95m，142m到 375m等。 还真不是模型越大越好，个人喜欢前三个小模型。 自然度还行，但跟商用比还有显著差距，但胜在免费。 向阳乔木 (@vista8) 这三天抽了 6 包烟，每天睡不到 6 个小时！ 终于把 AllinOne 阅读软件",
+      "summary_zh": "内置了好多语音朗读TTS，从18m ，95m，142m到 375m等。 还真不是模型越大越好，个人喜欢前三个小模型。 自然度还行，但跟商用比还有显著差距，但胜在免费。 向阳乔木 (@vista8) 这三天抽了 6 包烟，每天睡不到 6 个小时！ 终于把 AllinOne 阅读软件"
+    },
+    {
       "id": "060e839b04c4",
       "title": "全网 AI 产品免费权益清单（截至 2026.12.30）",
       "url": "https://post.smzdm.com/p/ak8805qr/",
@@ -1099,7 +1189,7 @@
       "expiry": "",
       "ts": 1798595122,
       "fetched_at": 1798698008,
-      "summary": "#AI新鲜事 #其他-观感专项 #AI替我打工 #AI工具 #数码 #策略2-同账号频繁投稿但智无标签 #最新AI免费资源 #全网AI福利汇总",
+      "summary": "#AI新鲜事 #其他-观感专项 #策略2-同账号频繁投稿但智无标签 #AI替我打工 #AI工具 #最新AI免费资源 #全网AI福利汇总 #数码",
       "summary_zh": "#AI新鲜事 #其他-观感专项 #数码 #策略2-同账号频繁投稿但智无标签 #AI替我打工 #AI工具 #最新AI免费资源 #全网AI福利汇总"
     },
     {
@@ -1148,6 +1238,21 @@
       "type": "羊毛"
     },
     {
+      "id": "39718d01bb1d",
+      "title": "12 pikemen fighting, 11 guests puking, 10 people dining… Can you name all 12 games? All DRM-free and the Winter Sale is",
+      "url": "https://x.com/GOGcom/status/2137975488106713187",
+      "source": "X",
+      "type": "羊毛",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798568052,
+      "fetched_at": 1798727570,
+      "summary": "12 pikemen fighting, 11 guests puking, 10 people dining… Can you name all 12 games? All DRM-free and the Winter Sale is on until January 3:",
+      "summary_zh": "12 名长枪兵打斗、11 名客人呕吐、10 人就餐……你能说出所有 12 场比赛吗？全部无 DRM 且冬季特卖持续至 1 月 3 日：",
+      "title_zh": "12 名长枪兵打斗、11 名客人呕吐、10 人就餐……你能说出所有 12 场比赛吗？全部无 DRM 且冬季特卖"
+    },
+    {
       "id": "6aeb8ef26b0f",
       "title": "CrestMechanic/free-fire-diamond-generator：Free Fire Diamond Generator — Generate valid Free Fire diamond tokens and veri",
       "url": "https://github.com/CrestMechanic/free-fire-diamond-generator",
@@ -1191,6 +1296,19 @@
       "summary": "Bitcoin Price Tracker 2026 – Live Crypto Charts and Alerts for Windows — Free bitcoin price tracker for Windows 10/11: follow live BTC and c",
       "title_zh": "Inertiapiwrench/bitcoin-price-tracker：Bitcoin Price Tracker 2026 – Live Crypto Charts and Alerts for Windows — 适用于 Windo",
       "summary_zh": "Bitcoin Price Tracker 2026 – Live Crypto Charts and Alerts for Windows — 适用于 Windows 10/11 的免费比特币价格跟踪器：关注实时 BTC 和 c"
+    },
+    {
+      "id": "076d2832a112",
+      "title": "普通人入局动漫变现的2个低成本玩法｜用AI重做100个传统小生意【第2期】｜GPT-6.3实操｜AI副业AI搞钱",
+      "url": "https://www.youtube.com/watch?v=dLxGhPEHYiE",
+      "source": "YouTube",
+      "type": "羊毛",
+      "category": "AI技巧与变现",
+      "price": "",
+      "expiry": "",
+      "ts": 1798554770,
+      "fetched_at": 1798698008,
+      "summary": ""
     },
     {
       "id": "63ac58128f5d",
@@ -1326,17 +1444,18 @@
       "type": "羊毛"
     },
     {
-      "id": "9bc4191e3185",
-      "title": "9毛9卖12.1万份！3个靠“情绪变现”赚翻的小生意｜用AI重做100个传统小生意【第1期】｜GPT-6.3零成本测款实操｜AI副业 AI搞钱",
-      "url": "https://www.youtube.com/watch?v=zwW_HM25M-o",
-      "source": "YouTube",
+      "id": "6fa1fc6e19c6",
+      "title": "卧槽，这是真牛逼了兄弟们，一分钱不用花，$0 硬件、100 分钟免费云手机、50 个隔离环境免费用 15 天！！ 做海外社媒矩阵这下直接不花钱起步了！！ 说实话大家都觉得做矩阵号难在内容生产，但真上手你就知道——最烧钱的根本不是内容，是让每",
+      "url": "https://x.com/yaohui12138/status/2137532455343300688",
+      "source": "X",
       "type": "羊毛",
-      "category": "AI技巧与变现",
-      "price": "",
+      "category": "其他免费",
+      "price": "免费",
       "expiry": "",
-      "ts": 1798465201,
-      "fetched_at": 1798698008,
-      "summary": ""
+      "ts": 1798462425,
+      "fetched_at": 1798727570,
+      "summary": "卧槽，这是真牛逼了兄弟们，一分钱不用花，$0 硬件、100 分钟免费云手机、50 个隔离环境免费用 15 天！！ 做海外社媒矩阵这下直接不花钱起步了！！ 说实话大家都觉得做矩阵号难在内容生产，但真上手你就知道——最烧钱的根本不是内容，是让每个号「不串环境」 十几个 TikTok",
+      "summary_zh": "卧槽，这是真牛逼了兄弟们，一分钱不用花，$0 硬件、100 分钟免费云手机、50 个隔离环境免费用 15 天！！ 做海外社媒矩阵这下直接不花钱起步了！！ 说实话大家都觉得做矩阵号难在内容生产，但真上手你就知道——最烧钱的根本不是内容，是让每个号「不串环境」 十几个 TikTok"
     },
     {
       "id": "21835c75f887",
@@ -1423,6 +1542,19 @@
       "summary": "",
       "title_zh": "Show HN：Ledge：适用于 MacBook 的免费刘海应用程序（音乐、文件架、控件）",
       "type": "羊毛"
+    },
+    {
+      "id": "9bc4191e3185",
+      "title": "9毛9卖12.1万份！3个靠“情绪变现”赚翻的小生意｜用AI重做100个传统小生意【第1期】｜GPT-6.3零成本测款实操｜AI副业 AI搞钱",
+      "url": "https://www.youtube.com/watch?v=zwW_HM25M-o",
+      "source": "YouTube",
+      "type": "羊毛",
+      "category": "AI技巧与变现",
+      "price": "",
+      "expiry": "",
+      "ts": 1798381970,
+      "fetched_at": 1798698008,
+      "summary": ""
     },
     {
       "id": "e9b426c4af60",
