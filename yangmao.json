@@ -1,8 +1,22 @@
 {
-  "version": 549,
-  "updatedAt": "2027-01-01T06:44:34+08:00",
-  "fingerprint": "918f507a6fb2f5225229c579fa77173e2ad730860e94bbe6a7f3b127cfae224c",
+  "version": 550,
+  "updatedAt": "2027-01-01T07:21:24+08:00",
+  "fingerprint": "3c80af02d6173d3dc7e1074f3782f2068c38ca0ec488f549e027aaa6a56e0069",
   "items": [
+    {
+      "id": "0c4668cd1c6b",
+      "title": "Free 5k hosted training credits",
+      "url": "https://physionlabs.ai/nexcloud/icml",
+      "source": "Hacker News",
+      "type": "羊毛",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798757674,
+      "fetched_at": 1798759189,
+      "summary": "",
+      "title_zh": "免费 5k 托管培训学分"
+    },
     {
       "id": "bfbf04f2f0a2",
       "title": "反重力直接把别家模型删了吧，多加点哈吉米额度",
@@ -564,7 +578,7 @@
       "fetched_at": 1798698008,
       "summary": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning（开源项目，免费使用）",
       "title_zh": "OpenBMB/VoxCPM：VoxCPM2：用于多语言语音生成、创意语音设计和逼真 C 的无分词器 TTS",
-      "zh_fail_at": 1798756974
+      "zh_fail_at": 1798759189
     },
     {
       "id": "739694ac9d5c",
@@ -786,7 +800,7 @@
       "expiry": "",
       "ts": 1798691361,
       "fetched_at": 1798698008,
-      "summary": "#AI新鲜事 #其他-观感专项 #非P0兴趣规则调度 #核心生产链路非自部署服务 #核心生产链路规则调度1 #通用内容生产v102 #数码",
+      "summary": "#AI新鲜事 #数码 #其他-观感专项 #非P0兴趣规则调度 #核心生产链路非自部署服务 #核心生产链路规则调度1 #通用内容生产v102",
       "summary_zh": "#AI新鲜事 #其他-观感专项 #数码 #核心生产链路非自部署服务 #非P0兴趣规则调度 #通用内容生产v102 #核心生产链路规则调度1"
     },
     {
@@ -1252,7 +1266,7 @@
       "expiry": "",
       "ts": 1798595122,
       "fetched_at": 1798698008,
-      "summary": "#AI新鲜事 #AI替我打工 #AI工具 #最新AI免费资源 #全网AI福利汇总 #其他-观感专项 #策略2-同账号频繁投稿但智无标签 #数码",
+      "summary": "#AI新鲜事 #AI替我打工 #AI工具 #最新AI免费资源 #全网AI福利汇总 #数码 #其他-观感专项 #策略2-同账号频繁投稿但智无标签",
       "summary_zh": "#AI新鲜事 #其他-观感专项 #数码 #策略2-同账号频繁投稿但智无标签 #AI替我打工 #AI工具 #最新AI免费资源 #全网AI福利汇总"
     },
     {
@@ -1545,20 +1559,6 @@
       "ts": 1798409003,
       "fetched_at": 1798698008,
       "summary": ""
-    },
-    {
-      "id": "935e6887d93a",
-      "title": "Show HN: Ledge: a free notch app for MacBooks (music, file shelf, controls)",
-      "url": "https://ledge-psi-five.vercel.app",
-      "source": "Hacker News",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798399715,
-      "fetched_at": 1798401549,
-      "summary": "",
-      "title_zh": "Show HN：Ledge：适用于 MacBook 的免费刘海应用程序（音乐、文件架、控件）",
-      "type": "羊毛"
     },
     {
       "id": "e9b426c4af60",
