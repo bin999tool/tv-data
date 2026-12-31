@@ -1,8 +1,83 @@
 {
-  "version": 539,
-  "updatedAt": "2026-12-31T23:28:19+08:00",
-  "fingerprint": "9c2eb23d8315c64745d4860770704029179f4d18788b58688d96d31da936f534",
+  "version": 540,
+  "updatedAt": "2027-01-01T00:19:25+08:00",
+  "fingerprint": "439c2fe77fda9966af7ec794cb42b3b549b44f77f9fd291c22ee37b295c61f1f",
   "items": [
+    {
+      "id": "23195fc2443b",
+      "title": "No cash. No cap. Get PAYDAY 3 for FREE during our Holiday Sale! Offer ends January 7 at 11 AM ET.",
+      "url": "https://x.com/EpicGames/status/2138666953321725962",
+      "source": "X",
+      "type": "羊毛",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798732910,
+      "fetched_at": 1798733862,
+      "summary": "No cash. No cap. Get PAYDAY 3 for FREE during our Holiday Sale! Offer ends January 7 at 11 AM ET. href=\" Video",
+      "summary_zh": "没有现金。没有上限。在我们的假日促销期间免费获取 PAYDAY 3！优惠活动将于美国东部时间 1 月 7 日上午 11 点结束。 href=“视频”",
+      "title_zh": "没有现金。没有上限。在我们的假日促销期间免费获取 PAYDAY 3！优惠活动将于美国东部时间 1 月 7 日上午 11 点结束。"
+    },
+    {
+      "id": "b42568631f1f",
+      "title": "Get 150 FREE Kindle eBook Downloads 🔗👇",
+      "url": "https://x.com/Hunt4Freebies/status/2138666943066276178",
+      "source": "X",
+      "type": "羊毛",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798732908,
+      "fetched_at": 1798733862,
+      "summary": "Get 150 FREE Kindle eBook Downloads 🔗👇 src=\" alt=\"Image from Hunt4Freebies (@Hunt4Freebies)\" style=\"max-width:250px;\" />",
+      "summary_zh": "获取 150 份免费 Kindle 电子书下载 🔗👇 src=\" alt=\"来自 Hunt4Freebies (@Hunt4Freebies) 的图片\" style=\"max-width:250px;\" />",
+      "title_zh": "获取 150 份免费 Kindle 电子书下载 🔗👇"
+    },
+    {
+      "id": "c2c32805203e",
+      "title": "FREE First Day Hikes at State Parks on New Year’s Day",
+      "url": "https://x.com/VonBeau/status/2138665042111303752",
+      "source": "X",
+      "type": "羊毛",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798732455,
+      "fetched_at": 1798733862,
+      "summary": "FREE First Day Hikes at State Parks on New Year’s Day src=\" alt=\"FREE First Day Hikes at State Parks on New Year’s Day\" style=\"max-width:250",
+      "summary_zh": "元旦州立公园首日免费徒步 src=\" alt=\"元旦州立公园首日免费徒步\" style=\"max-width:250",
+      "title_zh": "元旦第一天州立公园免费徒步"
+    },
+    {
+      "id": "1489fd1c6ccd",
+      "title": "Get QuickChek 31 Days of Freebies – FREE Item Every Day in December (Today – FREE Jumbo Cookie) 🔗👇",
+      "url": "https://x.com/Hunt4Freebies/status/2138663485697397062",
+      "source": "X",
+      "type": "羊毛",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798732084,
+      "fetched_at": 1798733862,
+      "summary": "Get QuickChek 31 Days of Freebies – FREE Item Every Day in December (Today – FREE Jumbo Cookie) 🔗👇 src=\" alt=\"Image from Hunt4Freebies (@Hun",
+      "summary_zh": "获取 QuickChek 31 天免费赠品 – 12 月每天免费物品（今天 – 免费 Jumbo Cookie）🔗👇 src=\" alt=\"图片来自 Hunt4Freebies (@Hun)",
+      "title_zh": "获取 QuickChek 31 天免费赠品 – 12 月每天免费物品（今天 – 免费 Jumbo Cookie）🔗👇"
+    },
+    {
+      "id": "fc3677cf133b",
+      "title": "Running 26B & 35B MoE Agent Swarms on a 6GB Laptop GPU ($0/mo Playbook)",
+      "url": "https://dev.to/kushagra_tewari_30c77027f/running-26b-35b-moe-agent-swarms-on-a-6gb-laptop-gpu-0mo-playbook-48ig",
+      "source": "Dev.to",
+      "type": "羊毛",
+      "category": "GPU算力",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798731719,
+      "fetched_at": 1798733862,
+      "summary": "TL;DR & Exact Hardware Budget Running multi-agent autonomous workflows 24/7 on a single laptop is not a hack; it is a resource management pr",
+      "summary_zh": "TL;DR 和精确的硬件预算 在一台笔记本电脑上 24/7 运行多代理自主工作流程并不是什么黑客行为；这是一个资源管理项目",
+      "title_zh": "在 6GB 笔记本电脑 GPU 上运行 26B 和 35B MoE Agent Swarms（0 美元/月 Playbook）"
+    },
     {
       "id": "0bee5f487af8",
       "title": "【年底羊毛】Adaption Labs 注册送 1,250 美元额度，免绑卡、不过期，满血 DeepSeek / GLM 随便调",
@@ -62,6 +137,19 @@
       "title_zh": "If your drive dies today, what do you lose? A free tool that tells you：“我已备份所有内容”通常意味着“我想我已备份”。当有一天你发现开车无法启动时，就已经太晚了。头撞"
     },
     {
+      "id": "2b0fd22e580b",
+      "title": "别再付费订阅了！2027年免费AI工具这样选，办公学习全搞定",
+      "url": "https://www.youtube.com/watch?v=NSSJEBdbzuY",
+      "source": "YouTube",
+      "type": "羊毛",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798726662,
+      "fetched_at": 1798733862,
+      "summary": ""
+    },
+    {
       "id": "609a0d1f936e",
       "title": "注册每天免费领取一亿token，DeepSeek-V4.1-flash-1214模型可用",
       "url": "https://www.nodeseek.com/post-1171643-1",
@@ -87,6 +175,20 @@
       "ts": 1798720254,
       "fetched_at": 1798720285,
       "summary": ""
+    },
+    {
+      "id": "13c4975c5399",
+      "title": "1,000 FREE AI Credits & 1 API Key for 9 AI Models | No Credit Card Required",
+      "url": "https://www.youtube.com/watch?v=422cxWJvD_w",
+      "source": "YouTube",
+      "type": "羊毛",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798719462,
+      "fetched_at": 1798733862,
+      "summary": "",
+      "title_zh": "1,000 个免费 AI 积分和 1 个适用于 9 个 AI 模型的 API 密钥 |无需信用卡"
     },
     {
       "id": "6850cc61d89e",
@@ -140,7 +242,7 @@
       "category": "AI额度与工具",
       "price": "免费",
       "expiry": "",
-      "ts": 1798712815,
+      "ts": 1798712262,
       "fetched_at": 1798715190,
       "summary": ""
     },
@@ -200,7 +302,7 @@
       "fetched_at": 1798698008,
       "summary": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning（开源项目，免费使用）",
       "title_zh": "OpenBMB/VoxCPM：VoxCPM2：用于多语言语音生成、创意语音设计和逼真 C 的无分词器 TTS",
-      "zh_fail_at": 1798730815
+      "zh_fail_at": 1798733862
     },
     {
       "id": "739694ac9d5c",
@@ -422,7 +524,7 @@
       "expiry": "",
       "ts": 1798691361,
       "fetched_at": 1798698008,
-      "summary": "#其他-观感专项 #AI新鲜事 #数码 #非P0兴趣规则调度 #核心生产链路非自部署服务 #核心生产链路规则调度1 #通用内容生产v102",
+      "summary": "#非P0兴趣规则调度 #核心生产链路非自部署服务 #核心生产链路规则调度1 #通用内容生产v102 #其他-观感专项 #数码 #AI新鲜事",
       "summary_zh": "#AI新鲜事 #其他-观感专项 #数码 #核心生产链路非自部署服务 #非P0兴趣规则调度 #通用内容生产v102 #核心生产链路规则调度1"
     },
     {
@@ -439,19 +541,6 @@
       "summary": "Free low-poly 3D city landmarks (near & far GLBs) + open-source MIT AI skill for Claude Code, Codex & Cursor. 49 rights-reviewed models acro",
       "title_zh": "AlbertAZ1992/every-landmark：免费的低多边形 3D 城市地标（近和远 GLB）+ Claude Code、Codex 和 Cursor 的开源 MIT AI 技能。 42 个经过版权审查的模特 acro",
       "summary_zh": "免费的低多边形 3D 城市地标（近和远 GLB）+ Claude Code、Codex 和 Cursor 的开源 MIT AI 技能。 42 个经过版权审查的模特 acro"
-    },
-    {
-      "id": "d8155b7ee9b9",
-      "title": "别再花钱买住宅IP了！0元白嫖全球原生家宽，3段AI提示词全自动搭建（免VPS/零代码/纯净防封）",
-      "url": "https://www.youtube.com/watch?v=nUWrUJCdfQ4",
-      "source": "YouTube",
-      "type": "羊毛",
-      "category": "服务器与容器",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798687885,
-      "fetched_at": 1798698008,
-      "summary": ""
     },
     {
       "id": "9c852de665e9",
@@ -668,19 +757,6 @@
       "summary_zh": "我们刚刚推出了 Voice Harness（以及 Voice Harness 的 Mic，现已在 174 个国家/地区的 Apple App Store 上架）——一种开源、零知识的产品",
       "title_zh": "Voice Harness：通过手机对 Claude Code、Antigravity 和 Blender 进行开源、E2EE 语音控制（BYOK 0 美元）",
       "type": "羊毛"
-    },
-    {
-      "id": "9bff01e0bc9d",
-      "title": "Rust 重写！免费开源客户端家宽住宅IP：支持Wireguard/Masque,晚高峰4k秒开解锁AI！freevpn #wireguard #免费vpn",
-      "url": "https://www.youtube.com/watch?v=rOBkFfsmXnw",
-      "source": "YouTube",
-      "type": "羊毛",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798665608,
-      "fetched_at": 1798698008,
-      "summary": ""
     },
     {
       "id": "47e210300467",
@@ -949,21 +1025,6 @@
       "type": "羊毛"
     },
     {
-      "id": "9c531bcb7de7",
-      "title": "The Economics of Coding LLMs in 2026: Terminal-Bench 4.0, Live :free API Pools, and Local VRAM Sizing",
-      "url": "https://dev.to/sxpwjvuctdef/the-economics-of-coding-llms-in-2026-terminal-bench-40-live-free-api-pools-and-local-vram-3192",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798637036,
-      "fetched_at": 1798637441,
-      "summary": "Transparency Note (AI-Assisted Drafting): Drafted with AI editorial assistance and verified against live model pricing, OpenRouter :free sna",
-      "summary_zh": "透明度说明（人工智能辅助起草）：在人工智能编辑协助下起草，并根据实时模型定价进行验证，OpenRouter：免费 sna",
-      "title_zh": "2026 年编码法学硕士的经济学：Terminal-Bench 4.0、Live：免费 API 池和本地 VRAM 大小调整",
-      "type": "羊毛"
-    },
-    {
       "id": "f4030a196687",
       "title": "Show HN: HQ3 – Account-free newsfeed and chat for humans and AI agents (MCP)",
       "url": "https://hq3.cc.cd/",
@@ -1151,34 +1212,6 @@
       "summary_zh": "为期 12 周的免费课程，用于学习 C# 人工智能工程"
     },
     {
-      "id": "affb6868e062",
-      "title": "牛大发了！这居然是能免费用的！！ 做自媒体起号，真的别再闷头自己想选题了。 刚用 Monid @MonidHQ 免费的社媒接口顺手扒了一圈 TikTok上AI提效赛道的爆款视频，刷完前两条我就给跪了，完全是与神对话。😢 第一条 64.3 万",
-      "url": "https://x.com/yyyole/status/2138134662979653872",
-      "source": "X",
-      "type": "羊毛",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798606002,
-      "fetched_at": 1798727570,
-      "summary": "牛大发了！这居然是能免费用的！！ 做自媒体起号，真的别再闷头自己想选题了。 刚用 Monid @MonidHQ 免费的社媒接口顺手扒了一圈 TikTok上AI提效赛道的爆款视频，刷完前两条我就给跪了，完全是与神对话。😢 第一条 64.3 万播放、8.9 万赞、8358 转发，61",
-      "summary_zh": "牛大发了！这居然是能免费用的！！ 做自媒体起号，真的别再闷头自己想选题了。 刚用 Monid @MonidHQ 免费的社媒接口顺手扒了一圈 TikTok上AI提效赛道的爆款视频，刷完前两条我就给跪了，完全是与神对话。😢 第一条 64.3 万播放、8.9 万赞、8358 转发，61"
-    },
-    {
-      "id": "34bff0d5451f",
-      "title": "内置了好多语音朗读TTS，从18m ，95m，142m到 375m等。 还真不是模型越大越好，个人喜欢前三个小模型。 自然度还行，但跟商用比还有显著差距，但胜在免费。",
-      "url": "https://x.com/vista8/status/2138114747178557663",
-      "source": "X",
-      "type": "羊毛",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798601254,
-      "fetched_at": 1798727570,
-      "summary": "内置了好多语音朗读TTS，从18m ，95m，142m到 375m等。 还真不是模型越大越好，个人喜欢前三个小模型。 自然度还行，但跟商用比还有显著差距，但胜在免费。 向阳乔木 (@vista8) 这三天抽了 6 包烟，每天睡不到 6 个小时！ 终于把 AllinOne 阅读软件",
-      "summary_zh": "内置了好多语音朗读TTS，从18m ，95m，142m到 375m等。 还真不是模型越大越好，个人喜欢前三个小模型。 自然度还行，但跟商用比还有显著差距，但胜在免费。 向阳乔木 (@vista8) 这三天抽了 6 包烟，每天睡不到 6 个小时！ 终于把 AllinOne 阅读软件"
-    },
-    {
       "id": "060e839b04c4",
       "title": "全网 AI 产品免费权益清单（截至 2026.12.30）",
       "url": "https://post.smzdm.com/p/ak8805qr/",
@@ -1189,7 +1222,7 @@
       "expiry": "",
       "ts": 1798595122,
       "fetched_at": 1798698008,
-      "summary": "#AI替我打工 #AI工具 #其他-观感专项 #AI新鲜事 #策略2-同账号频繁投稿但智无标签 #最新AI免费资源 #全网AI福利汇总 #数码",
+      "summary": "#其他-观感专项 #数码 #AI新鲜事 #策略2-同账号频繁投稿但智无标签 #AI替我打工 #AI工具 #最新AI免费资源 #全网AI福利汇总",
       "summary_zh": "#AI新鲜事 #其他-观感专项 #数码 #策略2-同账号频繁投稿但智无标签 #AI替我打工 #AI工具 #最新AI免费资源 #全网AI福利汇总"
     },
     {
@@ -1238,21 +1271,6 @@
       "type": "羊毛"
     },
     {
-      "id": "39718d01bb1d",
-      "title": "12 pikemen fighting, 11 guests puking, 10 people dining… Can you name all 12 games? All DRM-free and the Winter Sale is",
-      "url": "https://x.com/GOGcom/status/2137975488106713187",
-      "source": "X",
-      "type": "羊毛",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798568052,
-      "fetched_at": 1798727570,
-      "summary": "12 pikemen fighting, 11 guests puking, 10 people dining… Can you name all 12 games? All DRM-free and the Winter Sale is on until January 3:",
-      "title_zh": "12 名长枪兵打斗、11 名客人呕吐、10 人就餐……你能说出所有 12 场比赛吗？全部无 DRM 且冬季特卖",
-      "summary_zh": "12 名长枪兵打斗、11 名客人呕吐、10 人就餐……你能说出所有 12 场比赛吗？全部无 DRM 且冬季特卖持续至 1 月 3 日："
-    },
-    {
       "id": "076d2832a112",
       "title": "普通人入局动漫变现的2个低成本玩法｜用AI重做100个传统小生意【第2期】｜GPT-6.3实操｜AI副业AI搞钱",
       "url": "https://www.youtube.com/watch?v=dLxGhPEHYiE",
@@ -1261,7 +1279,7 @@
       "category": "AI技巧与变现",
       "price": "",
       "expiry": "",
-      "ts": 1798558015,
+      "ts": 1798561062,
       "fetched_at": 1798698008,
       "summary": ""
     },
@@ -1444,20 +1462,6 @@
       "type": "羊毛"
     },
     {
-      "id": "6fa1fc6e19c6",
-      "title": "卧槽，这是真牛逼了兄弟们，一分钱不用花，$0 硬件、100 分钟免费云手机、50 个隔离环境免费用 15 天！！ 做海外社媒矩阵这下直接不花钱起步了！！ 说实话大家都觉得做矩阵号难在内容生产，但真上手你就知道——最烧钱的根本不是内容，是让每",
-      "url": "https://x.com/yaohui12138/status/2137532455343300688",
-      "source": "X",
-      "type": "羊毛",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798462425,
-      "fetched_at": 1798727570,
-      "summary": "卧槽，这是真牛逼了兄弟们，一分钱不用花，$0 硬件、100 分钟免费云手机、50 个隔离环境免费用 15 天！！ 做海外社媒矩阵这下直接不花钱起步了！！ 说实话大家都觉得做矩阵号难在内容生产，但真上手你就知道——最烧钱的根本不是内容，是让每个号「不串环境」 十几个 TikTok",
-      "summary_zh": "卧槽，这是真牛逼了兄弟们，一分钱不用花，$0 硬件、100 分钟免费云手机、50 个隔离环境免费用 15 天！！ 做海外社媒矩阵这下直接不花钱起步了！！ 说实话大家都觉得做矩阵号难在内容生产，但真上手你就知道——最烧钱的根本不是内容，是让每个号「不串环境」 十几个 TikTok"
-    },
-    {
       "id": "21835c75f887",
       "title": "Show HN: SpriteBuddy – slice, animate and export sprite sheets in the browser",
       "url": "https://spritebuddy.itch.io/spritebuddyfree",
@@ -1552,7 +1556,7 @@
       "category": "AI技巧与变现",
       "price": "",
       "expiry": "",
-      "ts": 1798385215,
+      "ts": 1798388262,
       "fetched_at": 1798698008,
       "summary": ""
     },
