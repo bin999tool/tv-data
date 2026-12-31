@@ -68,7 +68,7 @@ CARD_REQUIRED = re.compile(
     re.I,
 )
 # 文章类来源：帖子多是文章/讨论，必须有明确免费 offer 才收，裸 free 不算
-ARTICLE_SOURCES = {"Dev.to", "Lobsters", "Hacker News", "Product Hunt", "YouTube", "B站", "GitHub热门", "什么值得买"}
+ARTICLE_SOURCES = {"Dev.to", "Lobsters", "Hacker News", "Product Hunt", "YouTube", "GitHub热门", "什么值得买"}
 ARTICLE_STYLE = re.compile(
     r"(\bi\s+(learned|built|replicated|signed up|tried|tested)\b|things i learned|how i\b|"
     r"lessons learned|day \d+:|audit\b.*first|vs\.?\s|comparison|review:|costs?\s+\d)",
@@ -125,11 +125,11 @@ AI_SKILL = re.compile(
     re.I,
 )
 # 国外源优先（哥哥 2026-12-31 定）：权重国外 > 国内；国内源单源上限更低、筛选更严
-SOURCE_WEIGHT = {"YouTube": 9, "Telegram": 8, "NodeSeek": 8, "GitHub热门": 7, "GitHub": 6,
+SOURCE_WEIGHT = {"YouTube": 9, "X": 8, "Telegram": 8, "NodeSeek": 8, "GitHub热门": 7, "GitHub": 6,
                  "Product Hunt": 6, "V2EX": 6, "free-for-dev": 5, "Hacker News": 5,
                  "Reddit": 5, "LowEndBox": 5, "LowEndTalk": 3, "Dev.to": 3, "Lobsters": 3,
-                 "B站": 2, "什么值得买": 1}
-SOURCE_CAP = {"B站": 6, "什么值得买": 4, "YouTube": 12, "Telegram": 10, "GitHub热门": 8}
+                 "什么值得买": 1}
+SOURCE_CAP = {"什么值得买": 4, "YouTube": 12, "X": 12, "Telegram": 10, "GitHub热门": 8}
 
 # 今天 00:00（上海时间）的 epoch：AI 资讯类只收这个时间之后发布的
 _TODAY8 = datetime.datetime.now(TZ8).replace(hour=0, minute=0, second=0, microsecond=0)
@@ -607,44 +607,54 @@ def github_trending_items():
     return out
 
 
-def bilibili_items():
-    """B站搜索 API（国内源，权重靠后、筛选更严）：先访问首页拿 cookie 再调搜索接口
-    （2026-12-31 实测：直调 412，带 cookie 200）。只收近 7 天、标题命中关键词的。"""
-    import http.cookiejar
+# X 账号（2026-12-31 逐个用镜像 RSS 验证存在、近期更新、内容对口）：
+# 中文 AI/变现：宝玉、归藏、卡兹克、哥飞、AYi、柿子、沐阳、向阳乔木、苍何；
+# 英文 AI 工具：Matt Wolfe；免费线报：VonBeau、Hunt4Freebies、Epic Games、GOG。
+X_ACCOUNTS = ("dotey", "op7418", "Khazix0918", "gefei55", "AYi_AInotes", "yaohui12138",
+              "yyyole", "vista8", "canghe", "mreflow", "VonBeau", "Hunt4Freebies",
+              "EpicGames", "GOGcom")
+# X 镜像（2026-12-31 实测账号 RSS 均可达；关键词搜索页返回空，只能订账号）多镜像轮换，哪个通走哪个
+X_MIRRORS = ("nitter.cf", "nitter.gq", "xitter.cf", "teapaw.org", "teapawt.net")
+
+
+def x_items():
+    """X（推特）经 Nitter 社区镜像订账号 RSS（国外源，权重靠前）。
+    镜像挂了自动换下一个；全挂静默跳过，不覆盖旧数据。仍须免费信号/AI技巧变现/
+    当天 AI 资讯才收（acceptable 把关），AI技巧变现类不打免费标签。"""
     out = []
-    cj = http.cookiejar.CookieJar()
-    opener = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(cj))
-    headers = dict(H, Referer="https://www.bilibili.com/")
-    try:
-        opener.open(urllib.request.Request("https://www.bilibili.com/", headers=headers), timeout=20).read()
-    except Exception as e:
-        print(f"[B站] warmup fail: {e}")
-        return out
-    for kw in ("AI变现", "AI技巧", "羊毛线报", "免费额度"):
-        url = ("https://api.bilibili.com/x/web-interface/search/type?search_type=video&order=pubdate"
-               "&keyword=" + urllib.parse.quote(kw))
-        try:
-            req = urllib.request.Request(url, headers=headers)
-            data = json.loads(opener.open(req, timeout=20).read().decode("utf-8", "replace"))
-        except Exception as e:
-            print(f"[B站:{kw}] fail: {e}")
+    for acc in X_ACCOUNTS:
+        root = None
+        for host in X_MIRRORS:
+            try:
+                root = ET.fromstring(fetch(f"https://{host}/{acc}/rss", timeout=20))
+                break
+            except Exception as e:
+                print(f"[X:{acc}@{host}] fail: {e}")
+        if root is None:
             continue
-        for r in (data.get("data") or {}).get("result") or []:
-            ts = int(r.get("pubdate") or 0)
-            if ts < NOW - FRESH:
+        # 单账号限条：免费线报号一天几十条美国邮寄样品，别冲掉中文 AI 内容
+        acc_cap = 3 if acc in ("VonBeau", "Hunt4Freebies", "EpicGames", "GOGcom") else 5
+        acc_kept = 0
+        for it in root.iter("item"):
+            if acc_kept >= acc_cap:
+                break
+            title = clean(re.sub(r"https?://\S+", " ", it.findtext("title") or ""), 120)
+            desc = clean(re.sub(r"https?://\S+", " ", it.findtext("description") or ""), 200)
+            ts = parse_ts(it.findtext("pubDate") or "")
+            guid = (it.findtext("guid") or "").strip()
+            if not title or not guid or ts < NOW - FRESH:
                 continue
-            title = clean(re.sub(r"<[^>]+>", "", r.get("title") or ""), 120)
-            desc = clean(r.get("description") or "", 140)
-            if not (SIGNAL.search(title + " " + desc) or AI_SKILL.search(title)):
+            if title.startswith(("Pinned:", "R to @", "RT by @")):
                 continue
-            bvid = r.get("bvid") or ""
-            if not bvid:
+            if not (SIGNAL.search(title + " " + desc) or AI_SKILL.search(title + " " + desc)
+                    or AI_NEWS.search(title + " " + desc)):
                 continue
-            item = make_item(title, f"https://www.bilibili.com/video/{bvid}", "B站", ts, desc)
+            item = make_item(title, f"https://x.com/{acc}/status/{guid}", "X", ts, desc)
             if item:
                 out.append(item)
-        time.sleep(1)
-    print(f"[B站] {len(out)} raw")
+                acc_kept += 1
+        time.sleep(0.5)
+    print(f"[X] {len(out)} raw")
     return out
 
 
@@ -710,6 +720,8 @@ def acceptable(item):
     # 热搜条目（豆瓣热门合并进来）：不按羊毛规则筛，2 天内有效，永不打免费标签
     if item.get("type") == "热搜":
         return item["ts"] >= NOW - 2 * 86400
+    if item["source"] == "B站":  # 哥哥 2026-12-31 定：去掉 B站源，旧条目一并下架
+        return False
     blob = item["title"] + " " + item["summary"]
     blob_sig = NOTFREE.sub("", blob)
     title_sig = NOTFREE.sub("", item["title"])
@@ -1028,11 +1040,11 @@ def main():
     raw += devto_items()
     raw += rss_items("https://lobste.rs/rss", "Lobsters", keyword_filter=True)
     raw += atom_items("https://www.producthunt.com/feed", "Product Hunt")
-    # 2026-12-31 哥哥扩大范围：国外源优先（YouTube/电报/GitHub热门），国内源靠后严筛（B站/什么值得买）
+    # 2026-12-31 哥哥扩大范围：国外源优先（YouTube/X/电报/GitHub热门），国内源靠后严筛（什么值得买；B站已按哥哥要求去掉）
     raw += youtube_items()
     raw += telegram_items()
     raw += github_trending_items()
-    raw += bilibili_items()
+    raw += x_items()
     raw += smzdm_items()
     # 羊毛+热搜合并一个流（哥哥 2026-12-31 定）
     raw += hot_items()
