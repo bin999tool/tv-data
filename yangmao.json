@@ -1,7 +1,7 @@
 {
-  "version": 547,
-  "updatedAt": "2027-01-01T05:24:27+08:00",
-  "fingerprint": "7f56463855e3b4d71f8719ce7842384ed0f3d450c22cf9b5d39444d3e5dbf49f",
+  "version": 548,
+  "updatedAt": "2027-01-01T06:04:47+08:00",
+  "fingerprint": "463514c5d2466f9fc75b2b29f44e2818ea8cff8ea428f8c5d6553b5c41b68c42",
   "items": [
     {
       "id": "bfbf04f2f0a2",
@@ -548,7 +548,7 @@
       "expiry": "",
       "ts": 1798711086,
       "fetched_at": 1798712371,
-      "summary": "#AI新鲜事 #其他-观感专项 #免费云服务器 #云电脑 #AI智能体实测 #薅羊毛 #TeleAgent实测",
+      "summary": "#免费云服务器 #云电脑 #AI智能体实测 #薅羊毛 #TeleAgent实测 #AI新鲜事 #其他-观感专项",
       "summary_zh": "#其他-观感专项 #AI新鲜事 #免费云服务器 #云电脑 #AI智能体实测 #薅羊毛 #TeleAgent实测"
     },
     {
@@ -564,7 +564,7 @@
       "fetched_at": 1798698008,
       "summary": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning（开源项目，免费使用）",
       "title_zh": "OpenBMB/VoxCPM：VoxCPM2：用于多语言语音生成、创意语音设计和逼真 C 的无分词器 TTS",
-      "zh_fail_at": 1798752168
+      "zh_fail_at": 1798754603
     },
     {
       "id": "739694ac9d5c",
@@ -786,7 +786,7 @@
       "expiry": "",
       "ts": 1798691361,
       "fetched_at": 1798698008,
-      "summary": "#AI新鲜事 #其他-观感专项 #非P0兴趣规则调度 #核心生产链路非自部署服务 #核心生产链路规则调度1 #通用内容生产v102 #数码",
+      "summary": "#AI新鲜事 #其他-观感专项 #核心生产链路非自部署服务 #非P0兴趣规则调度 #通用内容生产v102 #数码 #核心生产链路规则调度1",
       "summary_zh": "#AI新鲜事 #其他-观感专项 #数码 #核心生产链路非自部署服务 #非P0兴趣规则调度 #通用内容生产v102 #核心生产链路规则调度1"
     },
     {
@@ -1256,6 +1256,19 @@
       "summary_zh": "文档：在停止免费层后删除mockfly工具"
     },
     {
+      "id": "076d2832a112",
+      "title": "普通人入局动漫变现的2个低成本玩法｜用AI重做100个传统小生意【第2期】｜GPT-6.3实操｜AI副业AI搞钱",
+      "url": "https://www.youtube.com/watch?v=dLxGhPEHYiE",
+      "source": "YouTube",
+      "type": "羊毛",
+      "category": "AI技巧与变现",
+      "price": "",
+      "expiry": "",
+      "ts": 1798581803,
+      "fetched_at": 1798698008,
+      "summary": ""
+    },
+    {
       "id": "4fa2354892c8",
       "title": "kantiai/kanti-android-voice：Kanti Voice: a free, open source English voice and article reader for Android. Works offline",
       "url": "https://github.com/kantiai/kanti-android-voice",
@@ -1269,19 +1282,6 @@
       "summary": "Kanti Voice: a free, open source English voice and article reader for Android. Works offline.",
       "title_zh": "kantiai/kanti-android-voice：Kanti Voice：适用于 Android 的免费开源英语语音和文章阅读器。离线工作。",
       "summary_zh": "Kanti Voice：适用于 Android 的免费开源英语语音和文章阅读器。离线工作。"
-    },
-    {
-      "id": "076d2832a112",
-      "title": "普通人入局动漫变现的2个低成本玩法｜用AI重做100个传统小生意【第2期】｜GPT-6.3实操｜AI副业AI搞钱",
-      "url": "https://www.youtube.com/watch?v=dLxGhPEHYiE",
-      "source": "YouTube",
-      "type": "羊毛",
-      "category": "AI技巧与变现",
-      "price": "",
-      "expiry": "",
-      "ts": 1798579368,
-      "fetched_at": 1798698008,
-      "summary": ""
     },
     {
       "id": "7fcfae5cebfa",
@@ -1542,7 +1542,7 @@
       "category": "AI技巧与变现",
       "price": "",
       "expiry": "",
-      "ts": 1798406568,
+      "ts": 1798409003,
       "fetched_at": 1798698008,
       "summary": ""
     },
