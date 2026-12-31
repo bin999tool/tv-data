@@ -1,8 +1,50 @@
 {
-  "version": 533,
-  "updatedAt": "2026-12-31T18:20:52+08:00",
-  "fingerprint": "9bba5a77699d517983c64d25ccd73762a773ee0d3995da1093b1d5bc95903050",
+  "version": 534,
+  "updatedAt": "2026-12-31T19:07:39+08:00",
+  "fingerprint": "0fb21ea34dac452ce4ea5c86d042d9a9345ff9dcf221e1b328fdc244092a4b64",
   "items": [
+    {
+      "id": "52a262a4ee99",
+      "title": "Show HN: Rebut – $0-LLM Rust gate to catch weak or tampered AI-written tests",
+      "url": "https://github.com/tensegral/rebut",
+      "source": "Hacker News",
+      "type": "羊毛",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798713831,
+      "fetched_at": 1798715190,
+      "summary": "",
+      "title_zh": "Show HN：Rebut – $0-LLM Rust 门来捕获弱或被篡改的 AI 编写的测试"
+    },
+    {
+      "id": "e8bb90a5dcde",
+      "title": "OpenAI 连送 5 天免费额度，真在当赛博菩萨？其实是一鱼四吃",
+      "url": "https://www.bilibili.com/video/BV1BV2szeEsN",
+      "source": "B站",
+      "type": "羊毛",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798713507,
+      "fetched_at": 1798715190,
+      "summary": "OpenAI 连送 5 天免费额度，真在当赛博菩萨？其实是一鱼四吃。",
+      "summary_zh": "OpenAI 连送 5 天免费额度，真在当赛博菩萨？其实是一鱼四吃。"
+    },
+    {
+      "id": "b09c68efe131",
+      "title": "DeepSeek智谱限免2周！阿里云秒悟免费用＋七牛1亿额度",
+      "url": "https://www.bilibili.com/video/BV1BQ2szqEf4",
+      "source": "B站",
+      "type": "羊毛",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "2027-01-14",
+      "ts": 1798712886,
+      "fetched_at": 1798715190,
+      "summary": "1. 腾讯WorkBuddy国内版：DeepSeek-V4.1-Flash与GLM-5.3-Flash限免至2027年1月14日，混元Hy4.1 Flash至1月31日，个人版每日有免费额度（订阅用户配额更高） 2. 阿里云秒悟免费版：需阿里云实名认证，新人首月送5000积分加每",
+      "summary_zh": "1. 腾讯WorkBuddy国内版：DeepSeek-V4.1-Flash与GLM-5.3-Flash限免至2027年1月14日，混元Hy4.1 Flash至1月31日，个人版每日有免费额度（订阅用户配额更高） 2. 阿里云秒悟免费版：需阿里云实名认证，新人首月送5000积分加每"
+    },
     {
       "id": "ff838ef0ed54",
       "title": "Claude pricing explained: Free, Pro, Max, Ultra, Team and API",
@@ -17,6 +59,19 @@
       "summary": "Claude has a free plan, and for many people it is enough. The paid plans start at $20 a month in the US and ₹1,999 a month in the iPhone app",
       "summary_zh": "克劳德有一个免费计划，对于很多人来说这已经足够了。付费套餐在美国起价为每月 20 美元，在 iPhone 应用程序中起价为每月 1,999 卢比",
       "title_zh": "Claude 定价解释：Free、Pro、Max、Ultra、Team 和 API"
+    },
+    {
+      "id": "0aeb296df568",
+      "title": "ChatGPT Plus 五小时额度不够？Dot 额外额度白嫖！6路AI全程语音开发实测",
+      "url": "https://www.youtube.com/watch?v=Qx-J-FUoPg8",
+      "source": "YouTube",
+      "type": "羊毛",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798711590,
+      "fetched_at": 1798715190,
+      "summary": ""
     },
     {
       "id": "f22d53455ee6",
@@ -73,21 +128,7 @@
       "fetched_at": 1798698008,
       "summary": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning（开源项目，免费使用）",
       "title_zh": "OpenBMB/VoxCPM：VoxCPM2：用于多语言语音生成、创意语音设计和逼真 C 的无分词器 TTS",
-      "zh_fail_at": 1798712371
-    },
-    {
-      "id": "5a10c4d1324f",
-      "title": "免费请大家吃鸡腿，发放免费的ai额度，感兴趣的朋友可以试一下，不要白不要！",
-      "url": "https://www.bilibili.com/video/BV1u32xz9EJJ",
-      "source": "B站",
-      "type": "羊毛",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798708900,
-      "fetched_at": 1798709294,
-      "summary": "-",
-      "summary_zh": "（图片内容，点原帖查看）"
+      "zh_fail_at": 1798715190
     },
     {
       "id": "739694ac9d5c",
@@ -185,19 +226,6 @@
       "fetched_at": 1798706084,
       "summary": "pokepay没啥亮点图一乐之前开的今天能免费升级了",
       "summary_zh": "pokepay没啥亮点图一乐之前开的今天能免费升级了"
-    },
-    {
-      "id": "4af550dd32d3",
-      "title": "靠AI免费生成AI音乐去打工，1个月收获2.6W！附工具教程！零基础也能轻松学会的Ai音乐教学！更多AI音乐提示词和进阶教程已备好，暴走开肝~",
-      "url": "https://www.bilibili.com/video/BV1ec2xzhEUG",
-      "source": "B站",
-      "type": "羊毛",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798705470,
-      "fetched_at": 1798706084,
-      "summary": ""
     },
     {
       "id": "a03024d9c7b2",
@@ -349,7 +377,7 @@
       "expiry": "",
       "ts": 1798691361,
       "fetched_at": 1798698008,
-      "summary": "#其他-观感专项 #AI新鲜事 #数码 #核心生产链路非自部署服务 #非P0兴趣规则调度 #通用内容生产v102 #核心生产链路规则调度1",
+      "summary": "#核心生产链路非自部署服务 #非P0兴趣规则调度 #通用内容生产v102 #其他-观感专项 #AI新鲜事 #数码 #核心生产链路规则调度1",
       "summary_zh": "#AI新鲜事 #其他-观感专项 #数码 #核心生产链路非自部署服务 #非P0兴趣规则调度 #通用内容生产v102 #核心生产链路规则调度1"
     },
     {
@@ -390,7 +418,7 @@
       "category": "服务器与容器",
       "price": "免费",
       "expiry": "",
-      "ts": 1798687171,
+      "ts": 1798686390,
       "fetched_at": 1798698008,
       "summary": ""
     },
@@ -667,19 +695,6 @@
       "summary": "Merry Read the discussion on LowEndTalk",
       "title_zh": "@giveaway：Merry 阅读 LowEndTalk 上的讨论",
       "summary_zh": "Merry 阅读 LowEndTalk 上的讨论"
-    },
-    {
-      "id": "d1fe47860ed2",
-      "title": "2026 年底最猛 5 款免费开源 AI！MAGI-2 音画视频、MiniCPM-o 5.5、Marlin-4B、VoxCPM2 实测｜GitHub 盘点",
-      "url": "https://www.youtube.com/watch?v=cJXT6HfdLj8",
-      "source": "YouTube",
-      "type": "羊毛",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798654771,
-      "fetched_at": 1798698008,
-      "summary": ""
     },
     {
       "id": "b18b8cbabcbd",
@@ -971,6 +986,19 @@
       "type": "羊毛"
     },
     {
+      "id": "076d2832a112",
+      "title": "普通人入局动漫变现的2个低成本玩法｜用AI重做100个传统小生意【第2期】｜GPT-6.3实操｜AI副业AI搞钱",
+      "url": "https://www.youtube.com/watch?v=dLxGhPEHYiE",
+      "source": "YouTube",
+      "type": "羊毛",
+      "category": "AI技巧与变现",
+      "price": "",
+      "expiry": "",
+      "ts": 1798628790,
+      "fetched_at": 1798698008,
+      "summary": ""
+    },
+    {
       "id": "df0c683a78ad",
       "title": "RoxyBrowser v4.1.6 更新：新增云手机，可免费体验 30 分钟！",
       "url": "https://www.v2ex.com/t/1268853",
@@ -1012,19 +1040,6 @@
       "title_zh": "Show HN：带有可视化歌曲地图和乐器混音器的免费练习工具",
       "summary_zh": "嘿，HN！我是一名音乐家和开发人员。我创建了 SongMap，因为我的乐队在排练时总是忘记新歌和老歌的结构",
       "type": "羊毛"
-    },
-    {
-      "id": "076d2832a112",
-      "title": "普通人入局动漫变现的2个低成本玩法｜用AI重做100个传统小生意【第2期】｜GPT-6.3实操｜AI副业AI搞钱",
-      "url": "https://www.youtube.com/watch?v=dLxGhPEHYiE",
-      "source": "YouTube",
-      "type": "羊毛",
-      "category": "AI技巧与变现",
-      "price": "",
-      "expiry": "",
-      "ts": 1798625971,
-      "fetched_at": 1798698008,
-      "summary": ""
     },
     {
       "id": "b6e00ac072a9",
@@ -1095,7 +1110,7 @@
       "expiry": "",
       "ts": 1798595122,
       "fetched_at": 1798698008,
-      "summary": "#其他-观感专项 #AI新鲜事 #AI替我打工 #AI工具 #最新AI免费资源 #全网AI福利汇总 #数码 #策略2-同账号频繁投稿但智无标签",
+      "summary": "#其他-观感专项 #AI新鲜事 #策略2-同账号频繁投稿但智无标签 #AI替我打工 #AI工具 #最新AI免费资源 #全网AI福利汇总 #数码",
       "summary_zh": "#AI新鲜事 #其他-观感专项 #数码 #策略2-同账号频繁投稿但智无标签 #AI替我打工 #AI工具 #最新AI免费资源 #全网AI福利汇总"
     },
     {
@@ -1345,7 +1360,7 @@
       "category": "AI技巧与变现",
       "price": "",
       "expiry": "",
-      "ts": 1798453171,
+      "ts": 1798455990,
       "fetched_at": 1798698008,
       "summary": ""
     },
@@ -1448,20 +1463,6 @@
       "summary": "Hello, I have a few web applications deployed on another free hosting provider. I want to deploy them on another node myself. If any provide",
       "title_zh": "请求理想的副项目虚拟机",
       "summary_zh": "您好，我在另一个免费托管提供商上部署了一些 Web 应用程序。我想自己将它们部署到另一个节点上。如果有的话提供",
-      "type": "羊毛"
-    },
-    {
-      "id": "d462191706c3",
-      "title": "Show HN: Pantheon of Mind – $0 continual-learning sleep/memory for local LLMs",
-      "url": "https://github.com/luco-ship-it/pantheon-of-mind",
-      "source": "Hacker News",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798308811,
-      "fetched_at": 1798309012,
-      "summary": "",
-      "title_zh": "心灵万神殿 为当地法学硕士提供 0 美元持续学习睡眠/记忆",
       "type": "羊毛"
     },
     {
