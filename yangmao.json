@@ -1,8 +1,96 @@
 {
-  "version": 540,
-  "updatedAt": "2027-01-01T00:19:25+08:00",
-  "fingerprint": "439c2fe77fda9966af7ec794cb42b3b549b44f77f9fd291c22ee37b295c61f1f",
+  "version": 541,
+  "updatedAt": "2027-01-01T01:10:11+08:00",
+  "fingerprint": "a1a8f2c32e503d392add977320eb8976484f5c34764026f006cc581ea83fb722",
   "items": [
+    {
+      "id": "6f14ad29c9d4",
+      "title": "Get a FREE Black-Eyed Peas Side at Cracker Barrel on New Year's Day 🔗👇",
+      "url": "https://x.com/Hunt4Freebies/status/2138682107312693727",
+      "source": "X",
+      "type": "羊毛",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798736523,
+      "fetched_at": 1798736914,
+      "summary": "Get a FREE Black-Eyed Peas Side at Cracker Barrel on New Year's Day 🔗👇 src=\" alt=\"Image from Hunt4Freebies (@Hunt4Freebies)\" style=\"max-widt",
+      "summary_zh": "元旦在 Cracker Barrel 获得免费黑眼豌豆配菜 🔗👇 src=\" alt=\"图片来自 Hunt4Freebies (@Hunt4Freebies)\" style=\"max-widt",
+      "title_zh": "元旦当天在 Cracker Barrel 获得免费黑眼豌豆配菜 🔗👇"
+    },
+    {
+      "id": "415f5e581338",
+      "title": "10 Best Free AI Tools for Developers (2027) That Still Work",
+      "url": "https://dev.to/thedevcheatcode/10-best-free-ai-tools-for-developers-2027-that-still-work-1ob",
+      "source": "Dev.to",
+      "type": "羊毛",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798736401,
+      "fetched_at": 1798736914,
+      "summary": "Several free AI coding plans quietly changed, got acquired, or shut down in 2026 — here is the verified list of 10 free developer AI tools t",
+      "summary_zh": "几个免费的人工智能编码计划在 2026 年悄然发生变化、被收购或关闭——以下是 10 个免费开发者人工智能工具的经过验证的列表",
+      "title_zh": "10 个仍然有效的面向开发人员的最佳免费 AI 工具 (2027)"
+    },
+    {
+      "id": "9cd4cc0309d1",
+      "title": "Get FREE First Day Hikes at State Parks on New Year's Day 🔗👇",
+      "url": "https://x.com/Hunt4Freebies/status/2138681207768367492",
+      "source": "X",
+      "type": "羊毛",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798736309,
+      "fetched_at": 1798736914,
+      "summary": "Get FREE First Day Hikes at State Parks on New Year's Day 🔗👇 src=\" alt=\"Image from Hunt4Freebies (@Hunt4Freebies)\" style=\"max-width:250px;\"",
+      "summary_zh": "新年第一天在州立公园免费徒步 🔗👇 src=\" alt=\"图片来自 Hunt4Freebies (@Hunt4Freebies)\" style=\"max-width:250px;\"",
+      "title_zh": "元旦第一天在州立公园免费徒步🔗👇"
+    },
+    {
+      "id": "f39eb6cc06a4",
+      "title": "FREE Things to Do This Weekend January 1–3, 2027",
+      "url": "https://x.com/VonBeau/status/2138676630155571335",
+      "source": "X",
+      "type": "羊毛",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798735217,
+      "fetched_at": 1798736914,
+      "summary": "FREE Things to Do This Weekend January 1–3, 2027 src=\" alt=\"FREE Things to Do This Weekend January 1–3, 2027\" style=\"max-width:250px;\" />",
+      "summary_zh": "2027 年 1 月 1 日至 3 日本周末免费活动 src=\" alt=\"2027 年 1 月 1 日至 3 日本周末免费活动\" style=\"max-width:250px;\" />",
+      "title_zh": "2027 年 1 月 1 日至 3 日本周末免费活动"
+    },
+    {
+      "id": "ab1f52764896",
+      "title": "See ya in the deep sea 👀 Get Mark of the Deep for FREE during Holiday Sale! Offer ends January 7 at 11 AM ET. Avail…",
+      "url": "https://x.com/EpicGames/status/2138674045092769864",
+      "source": "X",
+      "type": "羊毛",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798734601,
+      "fetched_at": 1798736914,
+      "summary": "See ya in the deep sea 👀 Get Mark of the Deep for FREE during Holiday Sale! Offer ends January 7 at 11 AM ET. Available for free on Android",
+      "summary_zh": "深海见 👀 节日促销期间免费获取深海印记！优惠活动将于美国东部时间 1 月 7 日上午 11 点结束。在 Android 上免费提供",
+      "title_zh": "深海见 👀 节日促销期间免费获取深海印记！优惠活动将于美国东部时间 1 月 7 日上午 11 点结束。可用..."
+    },
+    {
+      "id": "b7f92b9b6551",
+      "title": "2027留学生能白嫖的免费学习工具，有.edu邮箱就能领",
+      "url": "https://www.youtube.com/watch?v=019qxP-LoOA",
+      "source": "YouTube",
+      "type": "羊毛",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798733314,
+      "fetched_at": 1798736914,
+      "summary": ""
+    },
     {
       "id": "23195fc2443b",
       "title": "No cash. No cap. Get PAYDAY 3 for FREE during our Holiday Sale! Offer ends January 7 at 11 AM ET.",
@@ -15,8 +103,8 @@
       "ts": 1798732910,
       "fetched_at": 1798733862,
       "summary": "No cash. No cap. Get PAYDAY 3 for FREE during our Holiday Sale! Offer ends January 7 at 11 AM ET. href=\" Video",
-      "summary_zh": "没有现金。没有上限。在我们的假日促销期间免费获取 PAYDAY 3！优惠活动将于美国东部时间 1 月 7 日上午 11 点结束。 href=“视频”",
-      "title_zh": "没有现金。没有上限。在我们的假日促销期间免费获取 PAYDAY 3！优惠活动将于美国东部时间 1 月 7 日上午 11 点结束。"
+      "title_zh": "没有现金。没有上限。在我们的假日促销期间免费获取 PAYDAY 3！优惠活动将于美国东部时间 1 月 7 日上午 11 点结束。",
+      "summary_zh": "没有现金。没有上限。在我们的假日促销期间免费获取 PAYDAY 3！优惠活动将于美国东部时间 1 月 7 日上午 11 点结束。 href=“视频”"
     },
     {
       "id": "b42568631f1f",
@@ -32,21 +120,6 @@
       "summary": "Get 150 FREE Kindle eBook Downloads 🔗👇 src=\" alt=\"Image from Hunt4Freebies (@Hunt4Freebies)\" style=\"max-width:250px;\" />",
       "summary_zh": "获取 150 份免费 Kindle 电子书下载 🔗👇 src=\" alt=\"来自 Hunt4Freebies (@Hunt4Freebies) 的图片\" style=\"max-width:250px;\" />",
       "title_zh": "获取 150 份免费 Kindle 电子书下载 🔗👇"
-    },
-    {
-      "id": "c2c32805203e",
-      "title": "FREE First Day Hikes at State Parks on New Year’s Day",
-      "url": "https://x.com/VonBeau/status/2138665042111303752",
-      "source": "X",
-      "type": "羊毛",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798732455,
-      "fetched_at": 1798733862,
-      "summary": "FREE First Day Hikes at State Parks on New Year’s Day src=\" alt=\"FREE First Day Hikes at State Parks on New Year’s Day\" style=\"max-width:250",
-      "summary_zh": "元旦州立公园首日免费徒步 src=\" alt=\"元旦州立公园首日免费徒步\" style=\"max-width:250",
-      "title_zh": "元旦第一天州立公园免费徒步"
     },
     {
       "id": "1489fd1c6ccd",
@@ -234,19 +307,6 @@
       "title_zh": "Show HN：Rebut – $0-LLM Rust 门来捕获弱或被篡改的 AI 编写的测试"
     },
     {
-      "id": "0aeb296df568",
-      "title": "ChatGPT Plus 五小时额度不够？Dot 额外额度白嫖！6路AI全程语音开发实测",
-      "url": "https://www.youtube.com/watch?v=Qx-J-FUoPg8",
-      "source": "YouTube",
-      "type": "羊毛",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798712262,
-      "fetched_at": 1798715190,
-      "summary": ""
-    },
-    {
       "id": "ff838ef0ed54",
       "title": "Claude pricing explained: Free, Pro, Max, Ultra, Team and API",
       "url": "https://dev.to/geekspark/claude-pricing-explained-free-pro-max-ultra-team-and-api-38o7",
@@ -286,7 +346,7 @@
       "expiry": "",
       "ts": 1798711086,
       "fetched_at": 1798712371,
-      "summary": "#其他-观感专项 #AI新鲜事 #免费云服务器 #云电脑 #AI智能体实测 #薅羊毛 #TeleAgent实测",
+      "summary": "#AI新鲜事 #其他-观感专项 #免费云服务器 #云电脑 #AI智能体实测 #薅羊毛 #TeleAgent实测",
       "summary_zh": "#其他-观感专项 #AI新鲜事 #免费云服务器 #云电脑 #AI智能体实测 #薅羊毛 #TeleAgent实测"
     },
     {
@@ -302,7 +362,7 @@
       "fetched_at": 1798698008,
       "summary": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning（开源项目，免费使用）",
       "title_zh": "OpenBMB/VoxCPM：VoxCPM2：用于多语言语音生成、创意语音设计和逼真 C 的无分词器 TTS",
-      "zh_fail_at": 1798733862
+      "zh_fail_at": 1798736914
     },
     {
       "id": "739694ac9d5c",
@@ -524,7 +584,7 @@
       "expiry": "",
       "ts": 1798691361,
       "fetched_at": 1798698008,
-      "summary": "#非P0兴趣规则调度 #核心生产链路非自部署服务 #核心生产链路规则调度1 #通用内容生产v102 #其他-观感专项 #数码 #AI新鲜事",
+      "summary": "#AI新鲜事 #其他-观感专项 #非P0兴趣规则调度 #核心生产链路非自部署服务 #核心生产链路规则调度1 #通用内容生产v102 #数码",
       "summary_zh": "#AI新鲜事 #其他-观感专项 #数码 #核心生产链路非自部署服务 #非P0兴趣规则调度 #通用内容生产v102 #核心生产链路规则调度1"
     },
     {
@@ -833,21 +893,6 @@
       "summary_zh": "Peta2 的免费限量版 Oracle 卡和贴纸 src=\" alt=\"Peta2 的免费限量版 Oracle 卡和贴纸\" style=\"max-w"
     },
     {
-      "id": "127f94acfcf9",
-      "title": "FREE 30,000 CapCut AI Credits for Filmmaking Competition Participants",
-      "url": "https://x.com/VonBeau/status/2138362554133147956",
-      "source": "X",
-      "type": "羊毛",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798660336,
-      "fetched_at": 1798727570,
-      "summary": "FREE 30,000 CapCut AI Credits for Filmmaking Competition Participants src=\" alt=\"FREE 30,000 CapCut AI Credits for Filmmaking Competition Pa",
-      "title_zh": "为电影制作竞赛参与者免费提供 30,000 个 CapCut AI 积分",
-      "summary_zh": "为电影制作竞赛参赛者免费提供 30,000 个 CapCut AI 积分 src=\" alt=\"为电影制作竞赛免费提供 30,000 个 CapCut AI 积分 Pa"
-    },
-    {
       "id": "521ac600c12c",
       "title": "The $0 Archive: 114 Entries, 0 Followers, and the Rules My Losses Bought",
       "url": "https://dev.to/adhais23/the-0-archive-114-entries-0-followers-and-the-rules-my-losses-bought-2m97",
@@ -908,21 +953,6 @@
       "type": "羊毛"
     },
     {
-      "id": "f7630aba6257",
-      "title": "Ice in your veins, frost on your whip 🏎️❄️ Get the Yuletide Frost Boost in @RocketLeague for FREE during the Holiday Sal",
-      "url": "https://x.com/EpicGames/status/2138334359895847404",
-      "source": "X",
-      "type": "羊毛",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798653614,
-      "fetched_at": 1798727570,
-      "summary": "Ice in your veins, frost on your whip 🏎️❄️ Get the Yuletide Frost Boost in @RocketLeague for FREE during the Holiday Sale! src=\" alt=\"Image",
-      "title_zh": "血管里结冰，鞭子上结霜 🏎️❄️ 在节日期间免费获得 @RocketLeague 的圣诞霜冻强化",
-      "summary_zh": "血管里结冰，鞭子上结霜🏎️❄️ 在假日特卖期间免费获得 @RocketLeague 的圣诞霜冻强化！ src=“alt=”图像"
-    },
-    {
       "id": "2876224c1db2",
       "title": "[送 30 个 14 天 Pro 体验] 给之前做的「红研」插件开源了零 Cookie 本地 MCP，直接让 Claude Code / Cursor / 豆包分析小红书、抖音、B 站和 YouTube",
       "url": "https://www.v2ex.com/t/1268898",
@@ -950,21 +980,6 @@
       "summary": "Become AI Trader: a free 1004 pages ebook and 12,800+ trading resources for Claude, sorted by job. Strategies, skills, agents, prompts, data",
       "title_zh": "RitOnchain/ai-trader-2027：成为 AI 交易者：一本免费的 1004 页电子书和 Claude 的 12,800 多个交易资源，按工作排序。策略、技能、代理、提示、数据",
       "summary_zh": "成为 AI 交易者：一本免费的 1004 页电子书和 Claude 的 12,800 多个交易资源，按工作排序。策略、技能、代理、提示、数据"
-    },
-    {
-      "id": "51ce41dbac44",
-      "title": "The dragon has fire. Anna has telekinesis. And a talking teddy bear. Anna's Quest is FREE on GOG! Claim this dark, …",
-      "url": "https://x.com/GOGcom/status/2138277705346855395",
-      "source": "X",
-      "type": "羊毛",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798640106,
-      "fetched_at": 1798727570,
-      "summary": "The dragon has fire. Anna has telekinesis. And a talking teddy bear. Anna's Quest is FREE on GOG! Claim this dark, hand-drawn point-and-clic",
-      "title_zh": "龙有火。安娜有心灵遥感。还有一只会说话的泰迪熊。安娜的任务在 GOG 上是免费的！声称这黑暗，...",
-      "summary_zh": "龙有火。安娜有心灵遥感。还有一只会说话的泰迪熊。安娜的任务在 GOG 上是免费的！认领这款深色手绘的点击式画笔"
     },
     {
       "id": "794faa140c9d",
@@ -1008,21 +1023,6 @@
       "fetched_at": 1798637441,
       "summary": "",
       "title_zh": "Show HN：哪些电影于 2027 年 1 月 1 日进入美国公共领域（免费数据集）"
-    },
-    {
-      "id": "b2a1e0ef5dfd",
-      "title": "I Open-Sourced 4 Free Zero-Login Web Tools Inside One Installable PWA Hub (Next.js Monorepo)",
-      "url": "https://dev.to/imj_stocks/i-open-sourced-4-free-zero-login-web-tools-inside-one-installable-pwa-hub-nextjs-monorepo-17m5",
-      "source": "Dev.to",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798637205,
-      "fetched_at": 1798637441,
-      "summary": "I bundled four free, zero-login web utilities into one installable PWA command center — and just open-sourced the entire monorepo on GitHub.",
-      "summary_zh": "我将四个免费、零登录的 Web 实用程序捆绑到一个可安装的 PWA 命令中心中，并在 GitHub 上开源了整个 monorepo。",
-      "title_zh": "我在一个可安装的 PWA Hub 中开源了 4 个免费的零登录 Web 工具 (Next.js Monorepo)",
-      "type": "羊毛"
     },
     {
       "id": "f4030a196687",
@@ -1222,7 +1222,7 @@
       "expiry": "",
       "ts": 1798595122,
       "fetched_at": 1798698008,
-      "summary": "#其他-观感专项 #数码 #AI新鲜事 #策略2-同账号频繁投稿但智无标签 #AI替我打工 #AI工具 #最新AI免费资源 #全网AI福利汇总",
+      "summary": "#AI新鲜事 #其他-观感专项 #策略2-同账号频繁投稿但智无标签 #数码 #AI替我打工 #AI工具 #最新AI免费资源 #全网AI福利汇总",
       "summary_zh": "#AI新鲜事 #其他-观感专项 #数码 #策略2-同账号频繁投稿但智无标签 #AI替我打工 #AI工具 #最新AI免费资源 #全网AI福利汇总"
     },
     {
@@ -1279,7 +1279,7 @@
       "category": "AI技巧与变现",
       "price": "",
       "expiry": "",
-      "ts": 1798561062,
+      "ts": 1798564114,
       "fetched_at": 1798698008,
       "summary": ""
     },
@@ -1556,7 +1556,7 @@
       "category": "AI技巧与变现",
       "price": "",
       "expiry": "",
-      "ts": 1798388262,
+      "ts": 1798391314,
       "fetched_at": 1798698008,
       "summary": ""
     },
