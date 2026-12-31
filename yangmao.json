@@ -1,7 +1,7 @@
 {
-  "version": 546,
-  "updatedAt": "2027-01-01T04:47:01+08:00",
-  "fingerprint": "1e31d6d24a538989be5551395e9014041189512752b0ee6a992a9694378721c9",
+  "version": 547,
+  "updatedAt": "2027-01-01T05:24:27+08:00",
+  "fingerprint": "7f56463855e3b4d71f8719ce7842384ed0f3d450c22cf9b5d39444d3e5dbf49f",
   "items": [
     {
       "id": "bfbf04f2f0a2",
@@ -564,7 +564,7 @@
       "fetched_at": 1798698008,
       "summary": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning（开源项目，免费使用）",
       "title_zh": "OpenBMB/VoxCPM：VoxCPM2：用于多语言语音生成、创意语音设计和逼真 C 的无分词器 TTS",
-      "zh_fail_at": 1798749946
+      "zh_fail_at": 1798752168
     },
     {
       "id": "739694ac9d5c",
@@ -692,6 +692,20 @@
       "summary_zh": "大家好，最近我做了个小工具，叫 [FreeTranscribeOnline]( 做这个工具时，我最想解决的是两个问题：会议录音"
     },
     {
+      "id": "14d19755f5bc",
+      "title": "changrichu/muse-free-vps-vpn-node：Muse skill：用免费VPS搭自用VPN节点，账号和人机验证用户自己来，建机装节点套隧道生成订阅Muse全程操控",
+      "url": "https://github.com/changrichu/muse-free-vps-vpn-node",
+      "source": "GitHub",
+      "type": "羊毛",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798700943,
+      "fetched_at": 1798752168,
+      "summary": "Muse skill：用免费VPS搭自用VPN节点，账号和人机验证用户自己来，建机装节点套隧道生成订阅Muse全程操控",
+      "summary_zh": "Muse skill：用免费VPS搭自用VPN节点，账号和人机验证用户自己来，建机装节点套隧道生成订阅Muse全程操控"
+    },
+    {
       "id": "3116c3bb6ccc",
       "title": "免费越南家宽的活动恢复了 BUT。。。。。",
       "url": "https://www.nodeseek.com/post-1170574-1",
@@ -772,7 +786,7 @@
       "expiry": "",
       "ts": 1798691361,
       "fetched_at": 1798698008,
-      "summary": "#AI新鲜事 #其他-观感专项 #数码 #非P0兴趣规则调度 #核心生产链路非自部署服务 #核心生产链路规则调度1 #通用内容生产v102",
+      "summary": "#AI新鲜事 #其他-观感专项 #非P0兴趣规则调度 #核心生产链路非自部署服务 #核心生产链路规则调度1 #通用内容生产v102 #数码",
       "summary_zh": "#AI新鲜事 #其他-观感专项 #数码 #核心生产链路非自部署服务 #非P0兴趣规则调度 #通用内容生产v102 #核心生产链路规则调度1"
     },
     {
@@ -1265,7 +1279,7 @@
       "category": "AI技巧与变现",
       "price": "",
       "expiry": "",
-      "ts": 1798574807,
+      "ts": 1798579368,
       "fetched_at": 1798698008,
       "summary": ""
     },
@@ -1274,6 +1288,7 @@
       "title": "thetinyfoundry/gpu-taxi-cloud：A Google Colab GPU for Unsloth and any OpenAI-compatible app, at one local address. Free, ",
       "url": "https://github.com/thetinyfoundry/gpu-taxi-cloud",
       "source": "GitHub",
+      "type": "羊毛",
       "category": "GPU算力",
       "price": "免费",
       "expiry": "",
@@ -1281,8 +1296,7 @@
       "fetched_at": 1798640946,
       "summary": "A Google Colab GPU for Unsloth and any OpenAI-compatible app, at one local address. Free, beta",
       "title_zh": "thetinyfoundry/gpu-taxi-cloud：一个用于 Unsloth 和任何 OpenAI 兼容应用程序的 Google Colab GPU，位于一个本地地址。免费，测试版",
-      "summary_zh": "一个用于 Unsloth 和任何 OpenAI 兼容应用程序的 Google Colab GPU，位于一个本地地址。免费，测试版",
-      "type": "羊毛"
+      "summary_zh": "一个用于 Unsloth 和任何 OpenAI 兼容应用程序的 Google Colab GPU，位于一个本地地址。免费，测试版"
     },
     {
       "id": "6aeb8ef26b0f",
@@ -1334,6 +1348,7 @@
       "title": "jacksonjp0311-gif/rayzero：Zero-neural-weight, vendor-free real-time GPU path tracer and Closed-Loop Symplectic Denoiser ",
       "url": "https://github.com/jacksonjp0311-gif/rayzero",
       "source": "GitHub",
+      "type": "羊毛",
       "category": "GPU算力",
       "price": "免费",
       "expiry": "",
@@ -1341,8 +1356,7 @@
       "fetched_at": 1798640946,
       "summary": "Zero-neural-weight, vendor-free real-time GPU path tracer and Closed-Loop Symplectic Denoiser (Rust wgpu DX12/Vulkan/Metal, Live WebGPU, WGS",
       "title_zh": "jacksonjp0311-gif/rayzero：零神经权重、无供应商的实时 GPU 路径追踪器和闭环辛降噪器（Rust wgpu DX12/Vulkan/Metal、Live WebGPU、WGS",
-      "summary_zh": "零神经权重、无供应商的实时 GPU 路径追踪器和闭环辛降噪器（Rust wgpu DX12/Vulkan/Metal、Live WebGPU、WGS",
-      "type": "羊毛"
+      "summary_zh": "零神经权重、无供应商的实时 GPU 路径追踪器和闭环辛降噪器（Rust wgpu DX12/Vulkan/Metal、Live WebGPU、WGS"
     },
     {
       "id": "ce10367e45a9",
@@ -1403,21 +1417,6 @@
       "summary": "Run big AI models on small laptops. A free, open source local LLM engine with 3x speedup compared to llama.cppp",
       "title_zh": "AvichalKhanna/sparecore：在小型笔记本电脑上运行大型人工智能模型。一个免费、开源的本地 LLM 引擎，与 llama.cppp 相比，速度提高了 3 倍",
       "summary_zh": "在小型笔记本电脑上运行大型人工智能模型。一个免费、开源的本地 LLM 引擎，与 llama.cppp 相比，速度提高了 3 倍"
-    },
-    {
-      "id": "6d09ba845d3d",
-      "title": "gouthamganeshm/live-dub：Chrome extension that dubs English videos into everyday spoken Kannada, with open models on a fr",
-      "url": "https://github.com/gouthamganeshm/live-dub",
-      "source": "GitHub",
-      "category": "GPU算力",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798482265,
-      "fetched_at": 1798640946,
-      "summary": "Chrome extension that dubs English videos into everyday spoken Kannada, with open models on a free Colab GPU",
-      "title_zh": "gouthamganeshm/live-dub：Chrome 扩展程序，可将英语视频配音为日常卡纳达语口语，并在免费的 Colab GPU 上提供开放模型",
-      "summary_zh": "Chrome 扩展程序，可将英语视频配音为日常卡纳达语口语，并在免费的 Colab GPU 上提供开放模型",
-      "type": "羊毛"
     },
     {
       "id": "6b473cf78b51",
@@ -1543,7 +1542,7 @@
       "category": "AI技巧与变现",
       "price": "",
       "expiry": "",
-      "ts": 1798402007,
+      "ts": 1798406568,
       "fetched_at": 1798698008,
       "summary": ""
     },
