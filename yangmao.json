@@ -1,8 +1,47 @@
 {
-  "version": 526,
-  "updatedAt": "2026-12-31T11:23:28+08:00",
-  "fingerprint": "d48194c4a7167566032e8193f697557e813291755e82ad92a033346303e412ad",
+  "version": 527,
+  "updatedAt": "2026-12-31T13:26:22+08:00",
+  "fingerprint": "4797b3fe537bbf783dd524f3241691246e512f401fae5ec326275d51dd087296",
   "items": [
+    {
+      "id": "d8cc5086d504",
+      "title": "voxi英国手机号一不小心plan到期了，万能的MJJ能告诉我怎么办吗",
+      "url": "https://www.nodeseek.com/post-1170442-1",
+      "source": "NodeSeek",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798694678,
+      "fetched_at": 1798694740,
+      "summary": "现在能收短信但是进系统后台看显示Noactiveplan选择plan里也没有0元的了",
+      "summary_zh": "现在能收短信但是进系统后台看显示Noactiveplan选择plan里也没有0元的了"
+    },
+    {
+      "id": "df76ce23ed10",
+      "title": "美国公司注册送1000美元额度大模型额度",
+      "url": "https://www.nodeseek.com/post-1170439-1",
+      "source": "NodeSeek",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798694624,
+      "fetched_at": 1798694740,
+      "summary": "不是中转站，大公司注册送1000美元额度，不用绑卡，地址选美国，用下边邀请地址再多送250美金https://adaptionlabs.ai/app/auth/referral?ref=161c7f21f40b14969360475b",
+      "summary_zh": "不是中转站，大公司注册送1000美元额度，不用绑卡，地址选美国，用下边邀请地址再多送250美金"
+    },
+    {
+      "id": "d2bbcdc7e24e",
+      "title": "做了个能跨屏去同事屏幕举牌带话的像素办公桌宠：支持头顶像素称号、下班倒计时与今日战报（Win/Mac）",
+      "url": "https://www.v2ex.com/t/1269037",
+      "source": "V2EX",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798692762,
+      "fetched_at": 1798694740,
+      "summary": "平时上班想喊工位搭子喝杯咖啡，切微信总怕背后路过老板；市面上的桌宠又大多只能单机发呆或者广告满天飞。 所以自己从零画了 48×48 像素精灵，做了一个轻量跨屏联机办公桌宠 **噗叽搭子（Puji）**，Win / Mac 免费无广告。 **核心功能：** 1. **跨屏串门 +",
+      "summary_zh": "平时上班想喊工位搭子喝杯咖啡，切微信总怕背后路过老板；市面上的桌宠又大多只能单机发呆或者广告满天飞。 所以自己从零画了 48×48 像素精灵，做了一个轻量跨屏联机办公桌宠 **噗叽搭子（Puji）**，Win / Mac 免费无广告。 **核心功能：** 1. **跨屏串门 +"
+    },
     {
       "id": "9c852de665e9",
       "title": "你就是斯诺登，我绝对在意你的安全，大家以后可以实现邮箱自由了 ——永久免费",
@@ -472,19 +511,6 @@
       "summary_zh": "大家好，来 `/go/create` 分享一个最近跑通的工程实验：**Bloop Game Center**。 👉 线上体验："
     },
     {
-      "id": "3ebe2b70814d",
-      "title": "再出 哥大校友无限别名 @gsb.columbia.edu",
-      "url": "https://www.nodeseek.com/post-1168964-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798633431,
-      "fetched_at": 1798633632,
-      "summary": "6000元出，非诚勿扰，我要吃饭，万事AI，海鲜便宜，自撸免费一号四大无限别名：uid@columbia.edu转发@gsb.columbia.edu_下划线规则的无限别名@caa.columbia.edu无限别名秒生效官网设置别名@london.edu无限主域别名秒生效@con",
-      "summary_zh": "6000元出，非诚勿扰，我要吃饭，万事AI，海鲜便宜，自撸免费一号四大无限别名：uid@columbia.edu转发@gsb.columbia.edu_下划线规则的无限别名@caa.columbia.edu无限别名秒生效官网设置别名@london.edu无限主域别名秒生效@con"
-    },
-    {
       "id": "8bbde7e5c6e0",
       "title": "Free AI Credits Are Five Different Animals. A December 2026 Field Guide for Game Makers",
       "url": "https://dev.to/gogashare/free-ai-credits-are-five-different-animals-a-december-2026-field-guide-for-game-makers-2j57",
@@ -633,19 +659,6 @@
       "fetched_at": 1798622760,
       "summary": "之前用的 finalshell，内存占用太大了，果断换 rust 写了一个 finalshell 的核心功能都有，完全免费 ![themes.png](https://pic1.imgdd.cc/i/035Na6OW6FHA6Nv3oNCdMu.png) 地址：https://g",
       "summary_zh": "之前用的 finalshell，内存占用太大了，果断换 rust 写了一个 finalshell 的核心功能都有，完全免费 地址："
-    },
-    {
-      "id": "22eecb5baaad",
-      "title": "白拿 130 元大模型额度！SophNet 注册送 100，用邀请链接再得 30，主流国产模型随便调",
-      "url": "https://www.nodeseek.com/post-1168470-1",
-      "source": "NodeSeek",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798619546,
-      "fetched_at": 1798619594,
-      "summary": "最近在用算能旗下的SophNet大模型平台，通过我的邀请链接注册，可以直接拿到130元额度：👉https://sophteam.sophnet.com/?invite=5IOHM1注册完后打开模型广场，选好模型就能创建APIKey：👉https://www.sophnet.com",
-      "summary_zh": "最近在用算能旗下的SophNet大模型平台，通过我的邀请链接注册，可以直接拿到130元额度：👉"
     },
     {
       "id": "a68548801b9b",
@@ -822,19 +835,6 @@
       "fetched_at": 1798556074,
       "summary": "ios 版入口：https://apps.apple.com/cn/app/id6843831021 本来是给家里小朋友买的石膏娃娃：每次涂都要腾桌子、铺报纸、摆颜料，画错一笔擦不掉，试两次就泄气。干脆做了个数字版放 iPad 上，结果我和朋友两个成年人先玩上头了 —— 一人挑一",
       "summary_zh": "ios 版入口： 本来是给家里小朋友买的石膏娃娃：每次涂都要腾桌子、铺报纸、摆颜料，画错一笔擦不掉，试两次就泄气。干脆做了个数字版放 iPad 上，结果我和朋友两个成年人先玩上头了 —— 一人挑一"
-    },
-    {
-      "id": "78fb90d1be32",
-      "title": "[独立开发] 做了个 Windows 11 原生白噪音 + 动态氛围软件 Calmio（WinUI 3 / Win2D），来 V 站送 20 个兑换码",
-      "url": "https://www.v2ex.com/t/1268585",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798546773,
-      "fetched_at": 1798549622,
-      "summary": "平时写代码喜欢挂点雨声或者篝火声，但 Windows 上一直没找到特别顺手的白噪音软件——要么是套壳 Electron 开着吃几百兆内存，要么满屏广告或者按月订阅，有的 UI 还停留在十年前。 前段时间干脆自己用 **WinUI 3 + Win2D + Windows.UI.Co",
-      "summary_zh": "平时写代码喜欢挂点雨声或者篝火声，但 Windows 上一直没找到特别顺手的白噪音软件——要么是套壳 Electron 开着吃几百兆内存，要么满屏广告或者按月订阅，有的 UI 还停留在十年前。 前段时间干脆自己用 **WinUI 3 + Win2D + Windows.UI.Co"
     },
     {
       "id": "63ac58128f5d",
