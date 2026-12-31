@@ -1,7 +1,7 @@
 {
-  "version": 544,
-  "updatedAt": "2027-01-01T03:26:38+08:00",
-  "fingerprint": "e3d4cb0f8f60d772e86d74cbcb0b884902baaa22c5906a27bdb807801e5646fe",
+  "version": 545,
+  "updatedAt": "2027-01-01T04:08:21+08:00",
+  "fingerprint": "ed846360ce54b2b8d676eb6ebd4cec4f541adf16961ac57ed72d80c178211b7f",
   "items": [
     {
       "id": "f5db100471a8",
@@ -282,6 +282,19 @@
       "summary_zh": "深海见 👀 节日促销期间免费获取深海印记！优惠活动将于美国东部时间 1 月 7 日上午 11 点结束。在 Android 上免费提供"
     },
     {
+      "id": "b7f92b9b6551",
+      "title": "2027留学生能白嫖的免费学习工具，有.edu邮箱就能领",
+      "url": "https://www.youtube.com/watch?v=019qxP-LoOA",
+      "source": "YouTube",
+      "type": "羊毛",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798733207,
+      "fetched_at": 1798736914,
+      "summary": ""
+    },
+    {
       "id": "23195fc2443b",
       "title": "No cash. No cap. Get PAYDAY 3 for FREE during our Holiday Sale! Offer ends January 7 at 11 AM ET.",
       "url": "https://x.com/EpicGames/status/2138666953321725962",
@@ -325,19 +338,6 @@
       "summary": "TL;DR & Exact Hardware Budget Running multi-agent autonomous workflows 24/7 on a single laptop is not a hack; it is a resource management pr",
       "summary_zh": "TL;DR 和精确的硬件预算 在一台笔记本电脑上 24/7 运行多代理自主工作流程并不是什么黑客行为；这是一个资源管理项目",
       "title_zh": "在 6GB 笔记本电脑 GPU 上运行 26B 和 35B MoE Agent Swarms（0 美元/月 Playbook）"
-    },
-    {
-      "id": "b7f92b9b6551",
-      "title": "2027留学生能白嫖的免费学习工具，有.edu邮箱就能领",
-      "url": "https://www.youtube.com/watch?v=019qxP-LoOA",
-      "source": "YouTube",
-      "type": "羊毛",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798731451,
-      "fetched_at": 1798736914,
-      "summary": ""
     },
     {
       "id": "0bee5f487af8",
@@ -406,7 +406,7 @@
       "category": "AI额度与工具",
       "price": "免费",
       "expiry": "",
-      "ts": 1798726662,
+      "ts": 1798726007,
       "fetched_at": 1798733862,
       "summary": ""
     },
@@ -534,7 +534,7 @@
       "expiry": "",
       "ts": 1798711086,
       "fetched_at": 1798712371,
-      "summary": "#其他-观感专项 #AI新鲜事 #免费云服务器 #云电脑 #AI智能体实测 #薅羊毛 #TeleAgent实测",
+      "summary": "#AI新鲜事 #其他-观感专项 #免费云服务器 #云电脑 #AI智能体实测 #薅羊毛 #TeleAgent实测",
       "summary_zh": "#其他-观感专项 #AI新鲜事 #免费云服务器 #云电脑 #AI智能体实测 #薅羊毛 #TeleAgent实测"
     },
     {
@@ -550,7 +550,7 @@
       "fetched_at": 1798698008,
       "summary": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning（开源项目，免费使用）",
       "title_zh": "OpenBMB/VoxCPM：VoxCPM2：用于多语言语音生成、创意语音设计和逼真 C 的无分词器 TTS",
-      "zh_fail_at": 1798745129
+      "zh_fail_at": 1798747607
     },
     {
       "id": "739694ac9d5c",
@@ -758,7 +758,7 @@
       "expiry": "",
       "ts": 1798691361,
       "fetched_at": 1798698008,
-      "summary": "#其他-观感专项 #AI新鲜事 #非P0兴趣规则调度 #核心生产链路非自部署服务 #核心生产链路规则调度1 #通用内容生产v102 #数码",
+      "summary": "#AI新鲜事 #其他-观感专项 #数码 #非P0兴趣规则调度 #核心生产链路非自部署服务 #核心生产链路规则调度1 #通用内容生产v102",
       "summary_zh": "#AI新鲜事 #其他-观感专项 #数码 #核心生产链路非自部署服务 #非P0兴趣规则调度 #通用内容生产v102 #核心生产链路规则调度1"
     },
     {
@@ -1223,7 +1223,7 @@
       "expiry": "",
       "ts": 1798595122,
       "fetched_at": 1798698008,
-      "summary": "#其他-观感专项 #AI新鲜事 #AI替我打工 #AI工具 #最新AI免费资源 #全网AI福利汇总 #策略2-同账号频繁投稿但智无标签 #数码",
+      "summary": "#AI新鲜事 #AI替我打工 #AI工具 #最新AI免费资源 #全网AI福利汇总 #其他-观感专项 #策略2-同账号频繁投稿但智无标签 #数码",
       "summary_zh": "#AI新鲜事 #其他-观感专项 #数码 #策略2-同账号频繁投稿但智无标签 #AI替我打工 #AI工具 #最新AI免费资源 #全网AI福利汇总"
     },
     {
@@ -1265,7 +1265,7 @@
       "category": "AI技巧与变现",
       "price": "",
       "expiry": "",
-      "ts": 1798572329,
+      "ts": 1798574807,
       "fetched_at": 1798698008,
       "summary": ""
     },
@@ -1535,6 +1535,19 @@
       "type": "羊毛"
     },
     {
+      "id": "9bc4191e3185",
+      "title": "9毛9卖12.1万份！3个靠“情绪变现”赚翻的小生意｜用AI重做100个传统小生意【第1期】｜GPT-6.3零成本测款实操｜AI副业 AI搞钱",
+      "url": "https://www.youtube.com/watch?v=zwW_HM25M-o",
+      "source": "YouTube",
+      "type": "羊毛",
+      "category": "AI技巧与变现",
+      "price": "",
+      "expiry": "",
+      "ts": 1798402007,
+      "fetched_at": 1798698008,
+      "summary": ""
+    },
+    {
       "id": "935e6887d93a",
       "title": "Show HN: Ledge: a free notch app for MacBooks (music, file shelf, controls)",
       "url": "https://ledge-psi-five.vercel.app",
@@ -1547,19 +1560,6 @@
       "summary": "",
       "title_zh": "Show HN：Ledge：适用于 MacBook 的免费刘海应用程序（音乐、文件架、控件）",
       "type": "羊毛"
-    },
-    {
-      "id": "9bc4191e3185",
-      "title": "9毛9卖12.1万份！3个靠“情绪变现”赚翻的小生意｜用AI重做100个传统小生意【第1期】｜GPT-6.3零成本测款实操｜AI副业 AI搞钱",
-      "url": "https://www.youtube.com/watch?v=zwW_HM25M-o",
-      "source": "YouTube",
-      "type": "羊毛",
-      "category": "AI技巧与变现",
-      "price": "",
-      "expiry": "",
-      "ts": 1798399529,
-      "fetched_at": 1798698008,
-      "summary": ""
     },
     {
       "id": "e9b426c4af60",
