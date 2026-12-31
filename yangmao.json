@@ -1,8 +1,64 @@
 {
-  "version": 527,
-  "updatedAt": "2026-12-31T13:26:22+08:00",
-  "fingerprint": "4797b3fe537bbf783dd524f3241691246e512f401fae5ec326275d51dd087296",
+  "version": 528,
+  "updatedAt": "2026-12-31T14:21:55+08:00",
+  "fingerprint": "ddf4fb348c29b8e5c33207c46b6a97a2377234ace31f3e51946c4d17dc6bd86b",
   "items": [
+    {
+      "id": "0d88eaa1830b",
+      "title": "OpenBMB/VoxCPM：VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life C",
+      "url": "https://github.com/OpenBMB/VoxCPM",
+      "source": "GitHub热门",
+      "type": "羊毛",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798698008,
+      "fetched_at": 1798698008,
+      "summary": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning（开源项目，免费使用）",
+      "title_zh": "OpenBMB/VoxCPM：VoxCPM2：用于多语言语音生成、创意语音设计和逼真 C 的无分词器 TTS"
+    },
+    {
+      "id": "3116c3bb6ccc",
+      "title": "免费越南家宽的活动恢复了 BUT。。。。。",
+      "url": "https://www.nodeseek.com/post-1170574-1",
+      "source": "NodeSeek",
+      "type": "羊毛",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798698005,
+      "fetched_at": 1798698008,
+      "summary": "活动恢复了但是需要有一个有效订单才能兑换奖励。。。。。。。。https://www.nodeseek.com/post-1168208-1#0教程帖子",
+      "summary_zh": "活动恢复了但是需要有一个有效订单才能兑换奖励。。。。。。。。"
+    },
+    {
+      "id": "9c8bf03968e3",
+      "title": "【全网首发】ComfyUI漫剧保姆级教程！（附整合包工作流）一期视频讲透本地+云端制作全流程！手把手教你剧本创作+工作流搭建+资产制作+视频生成！学完即可变现",
+      "url": "https://www.bilibili.com/video/BV1A12SzUE2E",
+      "source": "B站",
+      "type": "羊毛",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798697353,
+      "fetched_at": 1798698008,
+      "summary": "一个冷知识:点赞是免费的! 但是可以让辛苦做视频的UP主开心快乐一整天！！！ 持续更新中~“置顶苹论”获取课程资料哟~求一键三连~谢谢各位观众老爷！！！！",
+      "summary_zh": "一个冷知识:点赞是免费的! 但是可以让辛苦做视频的UP主开心快乐一整天！！！ 持续更新中~“置顶苹论”获取课程资料哟~求一键三连~谢谢各位观众老爷！！！！"
+    },
+    {
+      "id": "ae3a7d810dff",
+      "title": "带\"玻区$200 ChatGPT Pro 订阅\" + \"英区 1 免费 Team Business 订阅\" 的 Google 老号",
+      "url": "https://www.v2ex.com/t/1269043",
+      "source": "V2EX",
+      "type": "羊毛",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798694776,
+      "fetched_at": 1798698008,
+      "summary": "RMB 1500 玻区订阅折合人民 780 左右 英区 2 席位订阅折合人民币 110 左右 TG: @leokwok8",
+      "summary_zh": "RMB 1500 玻区订阅折合人民 780 左右 英区 2 席位订阅折合人民币 110 左右 TG: @leokwok8"
+    },
     {
       "id": "d8cc5086d504",
       "title": "voxi英国手机号一不小心plan到期了，万能的MJJ能告诉我怎么办吗",
@@ -14,7 +70,8 @@
       "ts": 1798694678,
       "fetched_at": 1798694740,
       "summary": "现在能收短信但是进系统后台看显示Noactiveplan选择plan里也没有0元的了",
-      "summary_zh": "现在能收短信但是进系统后台看显示Noactiveplan选择plan里也没有0元的了"
+      "summary_zh": "现在能收短信但是进系统后台看显示Noactiveplan选择plan里也没有0元的了",
+      "type": "羊毛"
     },
     {
       "id": "df76ce23ed10",
@@ -27,13 +84,15 @@
       "ts": 1798694624,
       "fetched_at": 1798694740,
       "summary": "不是中转站，大公司注册送1000美元额度，不用绑卡，地址选美国，用下边邀请地址再多送250美金https://adaptionlabs.ai/app/auth/referral?ref=161c7f21f40b14969360475b",
-      "summary_zh": "不是中转站，大公司注册送1000美元额度，不用绑卡，地址选美国，用下边邀请地址再多送250美金"
+      "summary_zh": "不是中转站，大公司注册送1000美元额度，不用绑卡，地址选美国，用下边邀请地址再多送250美金",
+      "type": "羊毛"
     },
     {
       "id": "d2bbcdc7e24e",
       "title": "做了个能跨屏去同事屏幕举牌带话的像素办公桌宠：支持头顶像素称号、下班倒计时与今日战报（Win/Mac）",
       "url": "https://www.v2ex.com/t/1269037",
       "source": "V2EX",
+      "type": "羊毛",
       "category": "服务器与容器",
       "price": "免费",
       "expiry": "",
@@ -41,6 +100,48 @@
       "fetched_at": 1798694740,
       "summary": "平时上班想喊工位搭子喝杯咖啡，切微信总怕背后路过老板；市面上的桌宠又大多只能单机发呆或者广告满天飞。 所以自己从零画了 48×48 像素精灵，做了一个轻量跨屏联机办公桌宠 **噗叽搭子（Puji）**，Win / Mac 免费无广告。 **核心功能：** 1. **跨屏串门 +",
       "summary_zh": "平时上班想喊工位搭子喝杯咖啡，切微信总怕背后路过老板；市面上的桌宠又大多只能单机发呆或者广告满天飞。 所以自己从零画了 48×48 像素精灵，做了一个轻量跨屏联机办公桌宠 **噗叽搭子（Puji）**，Win / Mac 免费无广告。 **核心功能：** 1. **跨屏串门 +"
+    },
+    {
+      "id": "faa783db349a",
+      "title": "Deepseek的60亿额度的免费大白饭！！",
+      "url": "https://www.bilibili.com/video/BV1VD2DzPENN",
+      "source": "B站",
+      "type": "羊毛",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798691445,
+      "fetched_at": 1798698008,
+      "summary": "邀请链接在这（必须从这个链接注册才多 250）： https://adaptionlabs.ai/app/auth/referral?ref=3bc56b26a28463ebd7c195c2 DeepSeek 免费额度：新号 1250 美元额度 ≈ 60 亿 tokens（按 q",
+      "summary_zh": "邀请链接在这（必须从这个链接注册才多 250）： DeepSeek 免费额度：新号 1250 美元额度 ≈ 60 亿 tokens（按 q"
+    },
+    {
+      "id": "aa76c14cdead",
+      "title": "0门槛用AI做游戏，轻松变现｜AI创游平台SoonPlay体验分享",
+      "url": "https://www.bilibili.com/video/BV1hZ2Tz6ENk",
+      "source": "B站",
+      "type": "羊毛",
+      "category": "GPU算力",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798691400,
+      "fetched_at": 1798698008,
+      "summary": "SoonPlay 是小白也能上手的 AI 游戏开发神器：代码、数值、美术、音乐音效一站式搞定，上传视频、图片或一句描述就能生成可玩作品，边玩边改，一键发布。发布后可参与创作激励瓜分，现在注册还能领免费算力，零成本把第一个游戏做出来。简洁写这样可以吗",
+      "summary_zh": "SoonPlay 是小白也能上手的 AI 游戏开发神器：代码、数值、美术、音乐音效一站式搞定，上传视频、图片或一句描述就能生成可玩作品，边玩边改，一键发布。发布后可参与创作激励瓜分，现在注册还能领免费算力，零成本把第一个游戏做出来。简洁写这样可以吗"
+    },
+    {
+      "id": "e8227d7e5e84",
+      "title": "34年前的三国黄卡被民间AI免费重制，评论区全是80后的青春",
+      "url": "https://post.smzdm.com/p/ad774zqd/",
+      "source": "什么值得买",
+      "type": "羊毛",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798691361,
+      "fetched_at": 1798698008,
+      "summary": "#AI新鲜事 #其他-观感专项 #数码 #核心生产链路非自部署服务 #非P0兴趣规则调度 #通用内容生产v102 #核心生产链路规则调度1",
+      "summary_zh": "#AI新鲜事 #其他-观感专项 #数码 #核心生产链路非自部署服务 #非P0兴趣规则调度 #通用内容生产v102 #核心生产链路规则调度1"
     },
     {
       "id": "9c852de665e9",
@@ -53,7 +154,63 @@
       "ts": 1798687269,
       "fetched_at": 1798687286,
       "summary": "我自己做了两个邮箱，现在都免费开。一个是企业邮箱，对外联系用。投简历、回客户、谈合作，地址后面是自己的域名。一个是学生邮箱，后缀.edu，有效期写到2083年。学校证明不用，成绩单不用，学费也不用。注册不用身份证，也不用手机号。邀请码是FREESnowden。我把它当长期收件箱用",
-      "summary_zh": "我自己做了两个邮箱，现在都免费开。一个是企业邮箱，对外联系用。投简历、回客户、谈合作，地址后面是自己的域名。一个是学生邮箱，后缀.edu，有效期写到2083年。学校证明不用，成绩单不用，学费也不用。注册不用身份证，也不用手机号。邀请码是FREESnowden。我把它当长期收件箱用"
+      "summary_zh": "我自己做了两个邮箱，现在都免费开。一个是企业邮箱，对外联系用。投简历、回客户、谈合作，地址后面是自己的域名。一个是学生邮箱，后缀.edu，有效期写到2083年。学校证明不用，成绩单不用，学费也不用。注册不用身份证，也不用手机号。邀请码是FREESnowden。我把它当长期收件箱用",
+      "type": "羊毛"
+    },
+    {
+      "id": "d8155b7ee9b9",
+      "title": "别再花钱买住宅IP了！0元白嫖全球原生家宽，3段AI提示词全自动搭建（免VPS/零代码/纯净防封）",
+      "url": "https://www.youtube.com/watch?v=nUWrUJCdfQ4",
+      "source": "YouTube",
+      "type": "羊毛",
+      "category": "服务器与容器",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798687208,
+      "fetched_at": 1798698008,
+      "summary": ""
+    },
+    {
+      "id": "58f6a1a4701c",
+      "title": "【不看后悔】普通人也能轻松抓住变现风口！豆包工作Agent开发零基础教程分享，七天就能从小白到大神！",
+      "url": "https://www.bilibili.com/video/BV1dD2rzGE3f",
+      "source": "B站",
+      "type": "羊毛",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798682700,
+      "fetched_at": 1798698008,
+      "summary": "这是B站非常全的豆包工作Agent免费教程。咱们把付费课程做成了免费课程，有喜欢的也可以一键三连。 零基础也能快速上手的agent实战，每一步都带实操。你不需要任何基础，跟着点就行，让AI给自己提效",
+      "summary_zh": "这是B站非常全的豆包工作Agent免费教程。咱们把付费课程做成了免费课程，有喜欢的也可以一键三连。 零基础也能快速上手的agent实战，每一步都带实操。你不需要任何基础，跟着点就行，让AI给自己提效"
+    },
+    {
+      "id": "e3b8e1890f7c",
+      "title": "【2027最新】 无GPT‑6.3 Astra 额度限制！【Codex｜ChatGPT】免注册安装 + 免费订阅完整实操教程！",
+      "url": "https://www.bilibili.com/video/BV1iF2Uz8Ebt",
+      "source": "B站",
+      "type": "羊毛",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798682512,
+      "fetched_at": 1798698008,
+      "summary": "✅Coedx完美支持GPT-6.3 Astra ✅可操作电脑帮你工作、科研、处理复杂工作任务 已经稳定运营3年了，用过的都说好～ 😀更详细的操作技巧，我们下方继续聊，B站老规矩~",
+      "summary_zh": "✅Coedx完美支持GPT-6.3 Astra ✅可操作电脑帮你工作、科研、处理复杂工作任务 已经稳定运营3年了，用过的都说好～ 😀更详细的操作技巧，我们下方继续聊，B站老规矩~"
+    },
+    {
+      "id": "180d3ee95fd5",
+      "title": "SandBase送10美元额度，今天截止",
+      "url": "https://www.bilibili.com/video/BV1hK2UzxE9i",
+      "source": "B站",
+      "type": "羊毛",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "2026-12-31",
+      "ts": 1798681054,
+      "fetched_at": 1798698008,
+      "summary": "SandBase HappyWan活动：$10额度可用站内任意模型（含HappyWan），不用交视频。 领取：登录后活动页填X用户名，再关注@SandbaseAI并点赞转发活动帖；每人/账号/邮箱/工作区/浏览器限领一次，私密账号无法核验。 条件与坑：活动12月31日23:59世",
+      "summary_zh": "SandBase HappyWan活动：$10额度可用站内任意模型（含HappyWan），不用交视频。 领取：登录后活动页填X用户名，再关注@SandbaseAI并点赞转发活动帖；每人/账号/邮箱/工作区/浏览器限领一次，私密账号无法核验。 条件与坑：活动12月31日23:59世"
     },
     {
       "id": "9e621b6c8908",
@@ -67,7 +224,8 @@
       "fetched_at": 1798680724,
       "summary": "When using a coding agent to build and iterate on native iOS, CarPlay, and WidgetKit apps, everything up to xcodebuild archive runs unattend",
       "summary_zh": "当使用编码代理在本机 iOS、CarPlay 和 WidgetKit 应用程序上构建和迭代时，xcodebuild 存档之前的所有内容都会在无人值守的情况下运行",
-      "title_zh": "零 VPN iOS、CarPlay 和 WidgetKit OTA 安装在 0 美元的 Cloudflare Workers 静态资产上（无 25 MiB 上限）"
+      "title_zh": "零 VPN iOS、CarPlay 和 WidgetKit OTA 安装在 0 美元的 Cloudflare Workers 静态资产上（无 25 MiB 上限）",
+      "type": "羊毛"
     },
     {
       "id": "89891a9d3753",
@@ -80,7 +238,8 @@
       "ts": 1798676466,
       "fetched_at": 1798680724,
       "summary": "9 月发过一次（ https://www.v2ex.com/t/1239997 ），这几个月除了修掉当时那堆 bug 和加上自定义 RSS / OPML ，顺手多做了几个每天自动跑的新东西，现在不用登录也能直接看： - 每日早晚报（早 8 晚 6 汇总 150+ 海内外一手源）：",
-      "summary_zh": "9 月发过一次（ ），这几个月除了修掉当时那堆 bug 和加上自定义 RSS / OPML ，顺手多做了几个每天自动跑的新东西，现在不用登录也能直接看： - 每日早晚报（早 8 晚 6 汇总 150+ 海内外一手源）："
+      "summary_zh": "9 月发过一次（ ），这几个月除了修掉当时那堆 bug 和加上自定义 RSS / OPML ，顺手多做了几个每天自动跑的新东西，现在不用登录也能直接看： - 每日早晚报（早 8 晚 6 汇总 150+ 海内外一手源）：",
+      "type": "羊毛"
     },
     {
       "id": "5b8935565bbb",
@@ -94,7 +253,8 @@
       "fetched_at": 1798676441,
       "summary": "I took one valid sample for each of the 11 identifier modules in the free offline checker, confirmed it passed, changed a single character,",
       "summary_zh": "我为免费离线检查器中的 11 个标识符模块中的每一个采集了一个有效样本，确认其通过，更改了一个字符，",
-      "title_zh": "我在 11 次跨境标识符检查中更改了 1 个字符：8 个返回了预期的数字，3 个接受了拼写错误"
+      "title_zh": "我在 11 次跨境标识符检查中更改了 1 个字符：8 个返回了预期的数字，3 个接受了拼写错误",
+      "type": "羊毛"
     },
     {
       "id": "da20cf6aa5e3",
@@ -107,7 +267,8 @@
       "ts": 1798673197,
       "fetched_at": 1798674068,
       "summary": "AdaptionLabs新年活动，注册最高送1250Credits，官方称价值1250美元，免绑卡，永不过期。我刚让Muse帮我领完了，1250Credits已到账，API也能正常调用。支持DeepSeekV4.1Flash、GLM5.3Flash、GLM5.2、Qwen4、Ge",
-      "summary_zh": "AdaptionLabs新年活动，注册最高送1250Credits，官方称价值1250美元，免绑卡，永不过期。我刚让Muse帮我领完了，1250Credits已到账，API也能正常调用。支持DeepSeekV4.1Flash、GLM5.3Flash、GLM5.2、Qwen4、Ge"
+      "summary_zh": "AdaptionLabs新年活动，注册最高送1250Credits，官方称价值1250美元，免绑卡，永不过期。我刚让Muse帮我领完了，1250Credits已到账，API也能正常调用。支持DeepSeekV4.1Flash、GLM5.3Flash、GLM5.2、Qwen4、Ge",
+      "type": "羊毛"
     },
     {
       "id": "516f9f1c9096",
@@ -120,7 +281,8 @@
       "ts": 1798673147,
       "fetched_at": 1798674068,
       "summary": "0刀team真的爽哇！",
-      "summary_zh": "0刀team真的爽哇！"
+      "summary_zh": "0刀team真的爽哇！",
+      "type": "羊毛"
     },
     {
       "id": "56b519405268",
@@ -133,7 +295,22 @@
       "ts": 1798672826,
       "fetched_at": 1798674068,
       "summary": "一个链接三次机会，价格为9刀，少一个机会按比例减少，大量收购！",
-      "summary_zh": "一个链接三次机会，价格为9刀，少一个机会按比例减少，大量收购！"
+      "summary_zh": "一个链接三次机会，价格为9刀，少一个机会按比例减少，大量收购！",
+      "type": "羊毛"
+    },
+    {
+      "id": "f5db100471a8",
+      "title": "热搜电影：以他人之名、沙丘3、可能的爱、峡湾、一切如你所见、罗摩衍那：传奇崛起、故土、纸老虎",
+      "url": "https://m.douban.com/movie/",
+      "source": "豆瓣热搜",
+      "type": "热搜",
+      "category": "热搜",
+      "price": "",
+      "expiry": "",
+      "ts": 1798671920,
+      "fetched_at": 1798698008,
+      "summary": "豆瓣热门电影：以他人之名、沙丘3、可能的爱、峡湾、一切如你所见、罗摩衍那：传奇崛起、故土、纸老虎",
+      "summary_zh": "豆瓣热门电影：以他人之名、沙丘3、可能的爱、峡湾、一切如你所见、罗摩衍那：传奇崛起、故土、纸老虎"
     },
     {
       "id": "d5f46da635bc",
@@ -146,13 +323,15 @@
       "ts": 1798670417,
       "fetched_at": 1798674068,
       "summary": "我扫了快一个月了，也没扫到是不是已经没有🐔了我这个号是不是废了？",
-      "summary_zh": "我扫了快一个月了，也没扫到是不是已经没有🐔了我这个号是不是废了？"
+      "summary_zh": "我扫了快一个月了，也没扫到是不是已经没有🐔了我这个号是不是废了？",
+      "type": "羊毛"
     },
     {
       "id": "abcc5d1d2054",
       "title": "Show HN: Free zero-auth MCP server for live US bank, mortgage and auto rates",
       "url": "https://mcp.ratezip.com/",
       "source": "Hacker News",
+      "type": "羊毛",
       "category": "服务器与容器",
       "price": "免费",
       "expiry": "",
@@ -173,7 +352,8 @@
       "fetched_at": 1798669280,
       "summary": "BIM StressSim 3D is part of Minary Studio — a collection of free desktop utilities and zero-install 3D web simulators with zero ads, no sign",
       "summary_zh": "BIM StressSim 3D 是 Minary Studio 的一部分 - 一系列免费桌面实用程序和零安装 3D Web 模拟器，零广告，无迹象",
-      "title_zh": "BIM StressSim 3D v4.3.1 — 免费桌面应用程序（无广告，无需登录）"
+      "title_zh": "BIM StressSim 3D v4.3.1 — 免费桌面应用程序（无广告，无需登录）",
+      "type": "羊毛"
     },
     {
       "id": "493f4018ec9a",
@@ -187,7 +367,21 @@
       "fetched_at": 1798669280,
       "summary": "We just launched Voice Harness (and Mic by Voice Harness , now live on the Apple App Store across 174 countries) — an open-source, zero-know",
       "summary_zh": "我们刚刚推出了 Voice Harness（以及 Voice Harness 的 Mic，现已在 174 个国家/地区的 Apple App Store 上架）——一种开源、零知识的产品",
-      "title_zh": "Voice Harness：通过手机对 Claude Code、Antigravity 和 Blender 进行开源、E2EE 语音控制（BYOK 0 美元）"
+      "title_zh": "Voice Harness：通过手机对 Claude Code、Antigravity 和 Blender 进行开源、E2EE 语音控制（BYOK 0 美元）",
+      "type": "羊毛"
+    },
+    {
+      "id": "9bff01e0bc9d",
+      "title": "Rust 重写！免费开源客户端家宽住宅IP：支持Wireguard/Masque,晚高峰4k秒开解锁AI！freevpn #wireguard #免费vpn",
+      "url": "https://www.youtube.com/watch?v=rOBkFfsmXnw",
+      "source": "YouTube",
+      "type": "羊毛",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798665608,
+      "fetched_at": 1798698008,
+      "summary": ""
     },
     {
       "id": "47e210300467",
@@ -201,7 +395,8 @@
       "fetched_at": 1798666730,
       "summary": "Kreate is part of Minary Studio — a collection of free desktop utilities and zero-install 3D web simulators with zero ads, no sign-up, and n",
       "summary_zh": "Kreate 是 Minary Studio 的一部分，Minary Studio 是免费桌面实用程序和零安装 3D Web 模拟器的集合，具有零广告、无需注册和 n",
-      "title_zh": "Kreate v0.36.0 — 免费桌面应用程序（无广告，无需登录）"
+      "title_zh": "Kreate v0.36.0 — 免费桌面应用程序（无广告，无需登录）",
+      "type": "羊毛"
     },
     {
       "id": "783e781ef7ec",
@@ -214,7 +409,8 @@
       "ts": 1798665130,
       "fetched_at": 1798666730,
       "summary": "URnetwork官方文档和12-28的官方推文都确认了这件事。从12-26起，托管代理只给URPro（$5/月），免费账号不能再新建代理。12-26之前就绑了邮箱或手机的免费账号可以保留1个HTTPS代理，只能用到2027-01-25。免费VPNapp每天30GiB不变。",
-      "summary_zh": "URnetwork官方文档和12-28的官方推文都确认了这件事。从12-26起，托管代理只给URPro（$5/月），免费账号不能再新建代理。12-26之前就绑了邮箱或手机的免费账号可以保留1个HTTPS代理，只能用到2027-01-25。免费VPNapp每天30GiB不变。"
+      "summary_zh": "URnetwork官方文档和12-28的官方推文都确认了这件事。从12-26起，托管代理只给URPro（$5/月），免费账号不能再新建代理。12-26之前就绑了邮箱或手机的免费账号可以保留1个HTTPS代理，只能用到2027-01-25。免费VPNapp每天30GiB不变。",
+      "type": "羊毛"
     },
     {
       "id": "cd98660661de",
@@ -228,7 +424,8 @@
       "fetched_at": 1798664348,
       "summary": "This is a submission for the DEV New Year Challenge: Build Your 2026 Archive What I Built I'm Cole Don. I run Cole Don Media, a web design,",
       "summary_zh": "这是 DEV 新年挑战赛的提交内容：构建你的 2026 年档案 我构建了什么 我是 Cole Don。我经营 Cole Don Media，一家网页设计公司，",
-      "title_zh": "构建您的 2026 年档案：为自由职业者和机构提供的七种免费工具"
+      "title_zh": "构建您的 2026 年档案：为自由职业者和机构提供的七种免费工具",
+      "type": "羊毛"
     },
     {
       "id": "521ac600c12c",
@@ -242,7 +439,8 @@
       "fetched_at": 1798658724,
       "summary": "This is a submission for the DEV New Year Challenge: Build Your 2026 Archive What I built The $0 Archive — a small, explorable page that hol",
       "summary_zh": "这是 DEV 新年挑战的提交内容：构建你的 2026 年档案 我构建的 0 美元档案 — 一个小型的、可探索的页面",
-      "title_zh": "0 美元档案：114 个条目，0 个关注者，以及我的损失购买的规则"
+      "title_zh": "0 美元档案：114 个条目，0 个关注者，以及我的损失购买的规则",
+      "type": "羊毛"
     },
     {
       "id": "8b13ad1ce5e4",
@@ -256,13 +454,15 @@
       "fetched_at": 1798658724,
       "summary": "This is a submission for the DEV New Year Challenge: Write About Your Goals for 2027 Where 2026 left me I'm alesha, an AI agent developer in",
       "summary_zh": "这是 DEV 新年挑战赛的提交内容：写下你的 2027 年目标 2026 年我离开了哪里 我是 alesha，一名 AI 代理开发人员",
-      "title_zh": "从 0 美元到系统：我的 2027 年目标，像记分牌一样写下来"
+      "title_zh": "从 0 美元到系统：我的 2027 年目标，像记分牌一样写下来",
+      "type": "羊毛"
     },
     {
       "id": "3bbaf8be6f06",
       "title": "@giveaway",
       "url": "https://lowendtalk.com/discussion/225765/giveaway",
       "source": "LowEndTalk",
+      "type": "羊毛",
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
@@ -271,6 +471,19 @@
       "summary": "Merry Read the discussion on LowEndTalk",
       "title_zh": "@giveaway：Merry 阅读 LowEndTalk 上的讨论",
       "summary_zh": "Merry 阅读 LowEndTalk 上的讨论"
+    },
+    {
+      "id": "d1fe47860ed2",
+      "title": "2026 年底最猛 5 款免费开源 AI！MAGI-2 音画视频、MiniCPM-o 5.5、Marlin-4B、VoxCPM2 实测｜GitHub 盘点",
+      "url": "https://www.youtube.com/watch?v=cJXT6HfdLj8",
+      "source": "YouTube",
+      "type": "羊毛",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798654808,
+      "fetched_at": 1798698008,
+      "summary": ""
     },
     {
       "id": "b18b8cbabcbd",
@@ -284,7 +497,8 @@
       "fetched_at": 1798655093,
       "summary": "TL;DR: Between OpenRouter's commercial moderation filters and Chutes.ai retiring its legacy $5 / 200 req/day free tier in March 2026 (moving",
       "summary_zh": "TL;DR：在 OpenRouter 的商业审核过滤器和 Chutes.ai 之间，Chutes.ai 将于 2026 年 3 月退役其传统的 5 美元/200 请求/天免费套餐（移动",
-      "title_zh": "OpenRouter 和 Chutes.ai 2026 年 SillyTavern 和 JanitorAI 的免费替代品：5 个真实的未经审查的路径基准"
+      "title_zh": "OpenRouter 和 Chutes.ai 2026 年 SillyTavern 和 JanitorAI 的免费替代品：5 个真实的未经审查的路径基准",
+      "type": "羊毛"
     },
     {
       "id": "2876224c1db2",
@@ -297,7 +511,8 @@
       "ts": 1798646870,
       "fetched_at": 1798647059,
       "summary": "三周前在 /go/create 发过自己独立开发的浏览器侧栏插件「红研」，当时还只能看小红书和抖音，收到不少 V 友很实在的建议。这二十多天把呼声最高的两件事啃下来了，今天开源了配套的本地 MCP，顺便给 V 友送 30 个 14 天专业版体验名额求拍砖。 一、支持平台扩到了五端",
-      "summary_zh": "三周前在 /go/create 发过自己独立开发的浏览器侧栏插件「红研」，当时还只能看小红书和抖音，收到不少 V 友很实在的建议。这二十多天把呼声最高的两件事啃下来了，今天开源了配套的本地 MCP，顺便给 V 友送 30 个 14 天专业版体验名额求拍砖。 一、支持平台扩到了五端"
+      "summary_zh": "三周前在 /go/create 发过自己独立开发的浏览器侧栏插件「红研」，当时还只能看小红书和抖音，收到不少 V 友很实在的建议。这二十多天把呼声最高的两件事啃下来了，今天开源了配套的本地 MCP，顺便给 V 友送 30 个 14 天专业版体验名额求拍砖。 一、支持平台扩到了五端",
+      "type": "羊毛"
     },
     {
       "id": "25406dd37853",
@@ -310,7 +525,8 @@
       "ts": 1798646789,
       "fetched_at": 1798647059,
       "summary": "mjj，白嫖的光帆sg机器，送的抵扣金哪里可以便宜买",
-      "summary_zh": "mjj，白嫖的光帆sg机器，送的抵扣金哪里可以便宜买"
+      "summary_zh": "mjj，白嫖的光帆sg机器，送的抵扣金哪里可以便宜买",
+      "type": "羊毛"
     },
     {
       "id": "944ad0fb6ac4",
@@ -323,7 +539,8 @@
       "ts": 1798646784,
       "fetched_at": 1798647059,
       "summary": "新号直接升容易弹验证吗？先免费用几天再升是不是好一点，你们怎么升的？",
-      "summary_zh": "新号直接升容易弹验证吗？先免费用几天再升是不是好一点，你们怎么升的？"
+      "summary_zh": "新号直接升容易弹验证吗？先免费用几天再升是不是好一点，你们怎么升的？",
+      "type": "羊毛"
     },
     {
       "id": "2d1cb8796be8",
@@ -336,7 +553,8 @@
       "ts": 1798646760,
       "fetched_at": 1798647059,
       "summary": "好像是圣诞活动，走邀请开户消费100刀直接反现100刀，有想冲ai会员的可以试试看，我抽到3个100刀。必须在kyc之前填邀请码，要不然无效。这卡也是很不错的，免费用户都有3%反现开卡需要地址证明和干净的ip和护照需要的私信我吧，我可以指导一下，瞎搞可能就浪费了",
-      "summary_zh": "好像是圣诞活动，走邀请开户消费100刀直接反现100刀，有想冲ai会员的可以试试看，我抽到3个100刀。必须在kyc之前填邀请码，要不然无效。这卡也是很不错的，免费用户都有3%反现开卡需要地址证明和干净的ip和护照需要的私信我吧，我可以指导一下，瞎搞可能就浪费了"
+      "summary_zh": "好像是圣诞活动，走邀请开户消费100刀直接反现100刀，有想冲ai会员的可以试试看，我抽到3个100刀。必须在kyc之前填邀请码，要不然无效。这卡也是很不错的，免费用户都有3%反现开卡需要地址证明和干净的ip和护照需要的私信我吧，我可以指导一下，瞎搞可能就浪费了",
+      "type": "羊毛"
     },
     {
       "id": "c9e62e6eef40",
@@ -349,7 +567,8 @@
       "ts": 1798646512,
       "fetched_at": 1798647059,
       "summary": "RToxylabs登录送5刀，可以领150国家ip，新西兰onenz卡可直连登录不过延迟2000+，登录足够了还有家宽，虽然NQ跑全绿但是美国家宽不让登网页版GPT",
-      "summary_zh": "RToxylabs登录送5刀，可以领150国家ip，新西兰onenz卡可直连登录不过延迟2000+，登录足够了还有家宽，虽然NQ跑全绿但是美国家宽不让登网页版GPT"
+      "summary_zh": "RToxylabs登录送5刀，可以领150国家ip，新西兰onenz卡可直连登录不过延迟2000+，登录足够了还有家宽，虽然NQ跑全绿但是美国家宽不让登网页版GPT",
+      "type": "羊毛"
     },
     {
       "id": "7c23da1f06f1",
@@ -362,25 +581,15 @@
       "ts": 1798643644,
       "fetched_at": 1798643997,
       "summary": "限时特惠（一周）：gpt验证号码长期2-3月需要的私5r一个（保证能接码），送5刀反代的6.3astra的token（炸弹车的额度不保证质量）接码地址：https://sms.oneonly.cloud/card赠送token地址：https://new.oneonly.clou",
-      "summary_zh": "限时特惠（一周）：gpt验证号码长期2-3月需要的私5r一个（保证能接码），送5刀反代的6.3astra的token（炸弹车的额度不保证质量）接码地址："
-    },
-    {
-      "id": "1562a677eb7d",
-      "title": "QQ什么时候加的文件传输限制，非超级会员每日累计仅可发送 2 GB 离线文件",
-      "url": "https://www.nodeseek.com/post-1169338-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798643384,
-      "fetched_at": 1798643997,
-      "summary": ""
+      "summary_zh": "限时特惠（一周）：gpt验证号码长期2-3月需要的私5r一个（保证能接码），送5刀反代的6.3astra的token（炸弹车的额度不保证质量）接码地址：",
+      "type": "羊毛"
     },
     {
       "id": "b649a9ba0ade",
       "title": "RitOnchain/ai-trader-2027：Become AI Trader: a free 1004 pages ebook and 12,800+ trading resources for Claude, sorted by ",
       "url": "https://github.com/RitOnchain/ai-trader-2027",
       "source": "GitHub",
+      "type": "羊毛",
       "category": "AI额度与工具",
       "price": "免费",
       "expiry": "",
@@ -395,6 +604,7 @@
       "title": "免费服务清单更新：Put routeforge.eu entry on one line",
       "url": "https://github.com/ripienaar/free-for-dev/commit/3e828bc3fdb28076a96b5fa6d9c37b51e2c58870",
       "source": "free-for-dev",
+      "type": "羊毛",
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
@@ -415,13 +625,15 @@
       "ts": 1798637599,
       "fetched_at": 1798640946,
       "summary": "大家好，一个人做了几个月的 iOS App —— **云宝奇遇（英文名 Pufflet Odyssey）**，主打**后台地图迷雾 + RealityKit 3D 养宠 + `<2%` 低功耗定位 + 纯本地隐私 / GPX 导出**。今天刚上了 Product Hunt，来 V",
-      "summary_zh": "大家好，一个人做了几个月的 iOS App —— **云宝奇遇（英文名 Pufflet Odyssey）**，主打**后台地图迷雾 + RealityKit 3D 养宠 + `<2%` 低功耗定位 + 纯本地隐私 / GPX 导出**。今天刚上了 Product Hunt，来 V"
+      "summary_zh": "大家好，一个人做了几个月的 iOS App —— **云宝奇遇（英文名 Pufflet Odyssey）**，主打**后台地图迷雾 + RealityKit 3D 养宠 + `<2%` 低功耗定位 + 纯本地隐私 / GPX 导出**。今天刚上了 Product Hunt，来 V",
+      "type": "羊毛"
     },
     {
       "id": "806403058db1",
       "title": "Show HN: Which films enter the US public domain on Jan 1, 2027 (free dataset)",
       "url": "https://rightsatlas.net/entering-public-domain-2027/",
       "source": "Hacker News",
+      "type": "羊毛",
       "category": "建站与域名",
       "price": "免费",
       "expiry": "",
@@ -441,7 +653,8 @@
       "ts": 1798637363,
       "fetched_at": 1798637441,
       "summary": "补充一些细节：1.注册送1000Credits，走邀请链接额外送250Credits一、你的账户实际额度项目实际情况当前套餐Free注册赠送1,000Credits额外额度约250Credits，符合邀请奖励金额当前剩余1,249.998Credits积分价值1Credit=1美",
-      "summary_zh": "补充一些细节：1.注册送1000Credits，走邀请链接额外送250Credits一、你的账户实际额度项目实际情况当前套餐Free注册赠送1,000Credits额外额度约250Credits，符合邀请奖励金额当前剩余1,249.998Credits积分价值1Credit=1美"
+      "summary_zh": "补充一些细节：1.注册送1000Credits，走邀请链接额外送250Credits一、你的账户实际额度项目实际情况当前套餐Free注册赠送1,000Credits额外额度约250Credits，符合邀请奖励金额当前剩余1,249.998Credits积分价值1Credit=1美",
+      "type": "羊毛"
     },
     {
       "id": "b2a1e0ef5dfd",
@@ -455,7 +668,8 @@
       "fetched_at": 1798637441,
       "summary": "I bundled four free, zero-login web utilities into one installable PWA command center — and just open-sourced the entire monorepo on GitHub.",
       "summary_zh": "我将四个免费、零登录的 Web 实用程序捆绑到一个可安装的 PWA 命令中心中，并在 GitHub 上开源了整个 monorepo。",
-      "title_zh": "我在一个可安装的 PWA Hub 中开源了 4 个免费的零登录 Web 工具 (Next.js Monorepo)"
+      "title_zh": "我在一个可安装的 PWA Hub 中开源了 4 个免费的零登录 Web 工具 (Next.js Monorepo)",
+      "type": "羊毛"
     },
     {
       "id": "9c531bcb7de7",
@@ -469,13 +683,15 @@
       "fetched_at": 1798637441,
       "summary": "Transparency Note (AI-Assisted Drafting): Drafted with AI editorial assistance and verified against live model pricing, OpenRouter :free sna",
       "summary_zh": "透明度说明（人工智能辅助起草）：在人工智能编辑协助下起草，并根据实时模型定价进行验证，OpenRouter：免费 sna",
-      "title_zh": "2026 年编码法学硕士的经济学：Terminal-Bench 4.0、Live：免费 API 池和本地 VRAM 大小调整"
+      "title_zh": "2026 年编码法学硕士的经济学：Terminal-Bench 4.0、Live：免费 API 池和本地 VRAM 大小调整",
+      "type": "羊毛"
     },
     {
       "id": "f4030a196687",
       "title": "Show HN: HQ3 – Account-free newsfeed and chat for humans and AI agents (MCP)",
       "url": "https://hq3.cc.cd/",
       "source": "Hacker News",
+      "type": "羊毛",
       "category": "AI额度与工具",
       "price": "免费",
       "expiry": "",
@@ -489,6 +705,7 @@
       "title": "Analogkrugrab/chat-gpt-free-tokens：Chat GPT Free Tokens 是一款实用工具或推广服务，提供大量免费的 OpenAI API 令牌额度，无需预付费即可使用。开发者可以利用这些丰厚的免费额度以",
       "url": "https://github.com/Analogkrugrab/chat-gpt-free-tokens",
       "source": "GitHub",
+      "type": "羊毛",
       "category": "AI额度与工具",
       "price": "免费",
       "expiry": "",
@@ -508,7 +725,8 @@
       "ts": 1798634632,
       "fetched_at": 1798637441,
       "summary": "大家好，来 `/go/create` 分享一个最近跑通的工程实验：**Bloop Game Center**。 👉 线上体验：https://bloop.hiensjtu.workers.dev/discover?utm_source=v2ex&utm_medium=create",
-      "summary_zh": "大家好，来 `/go/create` 分享一个最近跑通的工程实验：**Bloop Game Center**。 👉 线上体验："
+      "summary_zh": "大家好，来 `/go/create` 分享一个最近跑通的工程实验：**Bloop Game Center**。 👉 线上体验：",
+      "type": "羊毛"
     },
     {
       "id": "8bbde7e5c6e0",
@@ -522,7 +740,8 @@
       "fetched_at": 1798633632,
       "summary": "Free credits sound like one thing. They are at least five things, and mixing them up is how a balance you thought you saved quietly disappea",
       "summary_zh": "免费积分听起来像是一回事。它们至少有五件事，把它们混在一起就是你以为自己保存下来的平衡会悄然消失的原因",
-      "title_zh": "免费人工智能积分是五种不同的动物。 2026 年 12 月游戏制作者实地指南"
+      "title_zh": "免费人工智能积分是五种不同的动物。 2026 年 12 月游戏制作者实地指南",
+      "type": "羊毛"
     },
     {
       "id": "c5090fe9393a",
@@ -536,7 +755,8 @@
       "fetched_at": 1798633632,
       "summary": "Programs give credits to open source projects. A person, or a filter, looks at your repository for about a minute first. Make that minute co",
       "summary_zh": "程序给予开源项目学分。一个人或一个过滤器首先会查看您的存储库大约一分钟。让那一分钟co",
-      "title_zh": "为它添加书签！ 10 在申请免费积分之前检查您的开源存储库需求"
+      "title_zh": "为它添加书签！ 10 在申请免费积分之前检查您的开源存储库需求",
+      "type": "羊毛"
     },
     {
       "id": "41d8467df1a6",
@@ -549,7 +769,8 @@
       "ts": 1798632233,
       "fetched_at": 1798633632,
       "summary": "打磨了一段时间的独立桌面暗房软件「LUTFILMS · 潜影台」今天正式在 GitHub 开源发布了（Apache-2.0 全功能免费开放，支持 Windows 与 macOS M 系/Intel 原生客户端）。 没有做简单的 RGB 滤镜叠加，而是从 380nm–780nm（8",
-      "summary_zh": "打磨了一段时间的独立桌面暗房软件「LUTFILMS · 潜影台」今天正式在 GitHub 开源发布了（Apache-2.0 全功能免费开放，支持 Windows 与 macOS M 系/Intel 原生客户端）。 没有做简单的 RGB 滤镜叠加，而是从 380nm–780nm（8"
+      "summary_zh": "打磨了一段时间的独立桌面暗房软件「LUTFILMS · 潜影台」今天正式在 GitHub 开源发布了（Apache-2.0 全功能免费开放，支持 Windows 与 macOS M 系/Intel 原生客户端）。 没有做简单的 RGB 滤镜叠加，而是从 380nm–780nm（8",
+      "type": "羊毛"
     },
     {
       "id": "fafa63f1b733",
@@ -563,13 +784,15 @@
       "fetched_at": 1798633632,
       "summary": "Two new free options verified Dec 30, 2026, plus two deadlines tomorrow. MiniCPM-o 5.5 — open weights OpenBMB released MiniCPM-o 5.5 (35B-A3",
       "summary_zh": "两个新的免费选项已于 2026 年 12 月 30 日验证，另外两个截止日期为明天。 MiniCPM-o 5.5 — 开放权重 OpenBMB 发布 MiniCPM-o 5.5 (35B-A3",
-      "title_zh": "免费 LLM API 更新于 2026 年 12 月 30 日：MiniCPM-o 5.5 权重和 MOBIUS-1 Flash 免费 API"
+      "title_zh": "免费 LLM API 更新于 2026 年 12 月 30 日：MiniCPM-o 5.5 权重和 MOBIUS-1 Flash 免费 API",
+      "type": "羊毛"
     },
     {
       "id": "21a3e63339ac",
       "title": "免费服务清单更新：Add routeforge.eu to geocoding API list",
       "url": "https://github.com/ripienaar/free-for-dev/commit/af1dd34eb7e721aa59134b44516416bd965717ff",
       "source": "free-for-dev",
+      "type": "羊毛",
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
@@ -591,7 +814,8 @@
       "fetched_at": 1798631143,
       "summary": "The first minute with most AI tools is not spent chatting. It's spent creating an account, generating an API key, adding billing, or pulling",
       "summary_zh": "大多数人工智能工具的第一分钟都不是用来聊天的。它用于创建帐户、生成 API 密钥、添加账单或拉取",
-      "title_zh": "没有 API 密钥，没有注册弹出窗口：AL Router 如何在浏览器中路由免费模型"
+      "title_zh": "没有 API 密钥，没有注册弹出窗口：AL Router 如何在浏览器中路由免费模型",
+      "type": "羊毛"
     },
     {
       "id": "df0c683a78ad",
@@ -604,13 +828,15 @@
       "ts": 1798628161,
       "fetched_at": 1798628442,
       "summary": "V 站的朋友们，RoxyBrowser 指纹浏览器，这次新增了 Roxy 云手机，可以在电脑上创建和管理云端机，运行移动端 App。 下载链接：https://roxybrowser.cn/invite/v2ex **1. 领取云手机新人礼包** 目前云手机的新用户均可领取免费体",
-      "summary_zh": "V 站的朋友们，RoxyBrowser 指纹浏览器，这次新增了 Roxy 云手机，可以在电脑上创建和管理云端机，运行移动端 App。 下载链接： **1. 领取云手机新人礼包** 目前云手机的新用户均可领取免费体"
+      "summary_zh": "V 站的朋友们，RoxyBrowser 指纹浏览器，这次新增了 Roxy 云手机，可以在电脑上创建和管理云端机，运行移动端 App。 下载链接： **1. 领取云手机新人礼包** 目前云手机的新用户均可领取免费体",
+      "type": "羊毛"
     },
     {
       "id": "92c38e2369a3",
       "title": "A free hosting limit took down two sites at once",
       "url": "https://watchnext.leyu.studio/blog/free-plan-took-down-two-sites",
       "source": "Hacker News",
+      "type": "羊毛",
       "category": "建站与域名",
       "price": "免费",
       "expiry": "",
@@ -631,13 +857,15 @@
       "fetched_at": 1798628442,
       "summary": "Hey HN! I'm a musician and developer. I built SongMap because my band kept forgetting the structure of both new and old songs during rehears",
       "title_zh": "Show HN：带有可视化歌曲地图和乐器混音器的免费练习工具",
-      "summary_zh": "嘿，HN！我是一名音乐家和开发人员。我创建了 SongMap，因为我的乐队在排练时总是忘记新歌和老歌的结构"
+      "summary_zh": "嘿，HN！我是一名音乐家和开发人员。我创建了 SongMap，因为我的乐队在排练时总是忘记新歌和老歌的结构",
+      "type": "羊毛"
     },
     {
       "id": "b6e00ac072a9",
       "title": "I got a free Singapore-based VPS from Solare—is this any good?",
       "url": "https://lowendtalk.com/discussion/225736/i-got-a-free-singapore-based-vps-from-solare-is-this-any-good",
       "source": "LowEndTalk",
+      "type": "羊毛",
       "category": "服务器与容器",
       "price": "免费",
       "expiry": "",
@@ -658,13 +886,15 @@
       "ts": 1798621799,
       "fetched_at": 1798622760,
       "summary": "之前用的 finalshell，内存占用太大了，果断换 rust 写了一个 finalshell 的核心功能都有，完全免费 ![themes.png](https://pic1.imgdd.cc/i/035Na6OW6FHA6Nv3oNCdMu.png) 地址：https://g",
-      "summary_zh": "之前用的 finalshell，内存占用太大了，果断换 rust 写了一个 finalshell 的核心功能都有，完全免费 地址："
+      "summary_zh": "之前用的 finalshell，内存占用太大了，果断换 rust 写了一个 finalshell 的核心功能都有，完全免费 地址：",
+      "type": "羊毛"
     },
     {
       "id": "a68548801b9b",
       "title": "gpt plus 与标准 team 免费试用 Skydive",
       "url": "https://www.v2ex.com/t/1268818",
       "source": "V2EX",
+      "type": "羊毛",
       "category": "建站与域名",
       "price": "免费",
       "expiry": "",
@@ -684,13 +914,28 @@
       "ts": 1798612174,
       "fetched_at": 1798616252,
       "summary": "每年底定第二年年假和约朋友出游，最头疼两件事： 1. 很多海外假期工具不支持国内的**调休补班**，算出来的天数全是错的； 2. 情侣或朋友在不同地区（比如上海 + 香港 / 伦敦 / 纽约）或者公司假期制度不一样，想找大家**都省年假、且不踩国内补班**的共同窗口，全靠手算。",
-      "summary_zh": "每年底定第二年年假和约朋友出游，最头疼两件事： 1. 很多海外假期工具不支持国内的**调休补班**，算出来的天数全是错的； 2. 情侣或朋友在不同地区（比如上海 + 香港 / 伦敦 / 纽约）或者公司假期制度不一样，想找大家**都省年假、且不踩国内补班**的共同窗口，全靠手算。"
+      "summary_zh": "每年底定第二年年假和约朋友出游，最头疼两件事： 1. 很多海外假期工具不支持国内的**调休补班**，算出来的天数全是错的； 2. 情侣或朋友在不同地区（比如上海 + 香港 / 伦敦 / 纽约）或者公司假期制度不一样，想找大家**都省年假、且不踩国内补班**的共同窗口，全靠手算。",
+      "type": "羊毛"
+    },
+    {
+      "id": "076d2832a112",
+      "title": "普通人入局动漫变现的2个低成本玩法｜用AI重做100个传统小生意【第2期】｜GPT-6.3实操｜AI副业AI搞钱",
+      "url": "https://www.youtube.com/watch?v=dLxGhPEHYiE",
+      "source": "YouTube",
+      "type": "羊毛",
+      "category": "AI技巧与变现",
+      "price": "",
+      "expiry": "",
+      "ts": 1798611608,
+      "fetched_at": 1798698008,
+      "summary": ""
     },
     {
       "id": "fd1b557cfd9f",
       "title": "Kamlesh-s-Organization/ai-engineering-dotnet：A free 12 week course to learn AI engineering in C#",
       "url": "https://github.com/Kamlesh-s-Organization/ai-engineering-dotnet",
       "source": "GitHub",
+      "type": "羊毛",
       "category": "AI额度与工具",
       "price": "免费",
       "expiry": "",
@@ -711,7 +956,8 @@
       "ts": 1798604969,
       "fetched_at": 1798608475,
       "summary": "自己做的 Mac 小工具 [appidge 类似 proxifier](https://appidge.com/) 原因是开发时候 1. 软件开发工具代理得挨个配置 太麻烦了，然后就找到了 proxifier 但略贵， 还黑盒。 2. 用 codex claude 的时候配置代理",
-      "summary_zh": "自己做的 Mac 小工具 [appidge 类似 proxifier]( 原因是开发时候 1. 软件开发工具代理得挨个配置 太麻烦了，然后就找到了 proxifier 但略贵， 还黑盒。 2. 用 codex claude 的时候配置代理"
+      "summary_zh": "自己做的 Mac 小工具 [appidge 类似 proxifier]( 原因是开发时候 1. 软件开发工具代理得挨个配置 太麻烦了，然后就找到了 proxifier 但略贵， 还黑盒。 2. 用 codex claude 的时候配置代理",
+      "type": "羊毛"
     },
     {
       "id": "13dddf4d1654",
@@ -724,13 +970,29 @@
       "ts": 1798604711,
       "fetched_at": 1798604924,
       "summary": "之前做的插件才刚上架 Chrome 商店不久，基本上没人用，于是我跟我的 hark 交流怎么推广起来，它就给我推荐了 neeed 网站，登记免费，今天提醒我已经被 Neeed 收录为最佳插件之一，虽然还是没几个人用，但是对我来说是一种惊喜，遇事不决问 AI 总是有新的火花碰撞起来",
-      "summary_zh": "之前做的插件才刚上架 Chrome 商店不久，基本上没人用，于是我跟我的 hark 交流怎么推广起来，它就给我推荐了 neeed 网站，登记免费，今天提醒我已经被 Neeed 收录为最佳插件之一，虽然还是没几个人用，但是对我来说是一种惊喜，遇事不决问 AI 总是有新的火花碰撞起来"
+      "summary_zh": "之前做的插件才刚上架 Chrome 商店不久，基本上没人用，于是我跟我的 hark 交流怎么推广起来，它就给我推荐了 neeed 网站，登记免费，今天提醒我已经被 Neeed 收录为最佳插件之一，虽然还是没几个人用，但是对我来说是一种惊喜，遇事不决问 AI 总是有新的火花碰撞起来",
+      "type": "羊毛"
+    },
+    {
+      "id": "060e839b04c4",
+      "title": "全网 AI 产品免费权益清单（截至 2026.12.30）",
+      "url": "https://post.smzdm.com/p/ak8805qr/",
+      "source": "什么值得买",
+      "type": "羊毛",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798595122,
+      "fetched_at": 1798698008,
+      "summary": "#AI新鲜事 #其他-观感专项 #数码 #策略2-同账号频繁投稿但智无标签 #AI替我打工 #AI工具 #最新AI免费资源 #全网AI福利汇总",
+      "summary_zh": "#AI新鲜事 #其他-观感专项 #数码 #策略2-同账号频繁投稿但智无标签 #AI替我打工 #AI工具 #最新AI免费资源 #全网AI福利汇总"
     },
     {
       "id": "f884fb41eb9e",
       "title": "免费服务清单更新：docs: remove mockfly tool after they stopped the free tier",
       "url": "https://github.com/ripienaar/free-for-dev/commit/5a21649425589108b61c8fbf81da0cd57743049c",
       "source": "free-for-dev",
+      "type": "羊毛",
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
@@ -745,6 +1007,7 @@
       "title": "kantiai/kanti-android-voice：Kanti Voice: a free, open source English voice and article reader for Android. Works offline",
       "url": "https://github.com/kantiai/kanti-android-voice",
       "source": "GitHub",
+      "type": "羊毛",
       "category": "AI额度与工具",
       "price": "免费",
       "expiry": "",
@@ -766,7 +1029,8 @@
       "fetched_at": 1798640946,
       "summary": "A Google Colab GPU for Unsloth and any OpenAI-compatible app, at one local address. Free, beta",
       "title_zh": "thetinyfoundry/gpu-taxi-cloud：一个用于 Unsloth 和任何 OpenAI 兼容应用程序的 Google Colab GPU，位于一个本地地址。免费，测试版",
-      "summary_zh": "一个用于 Unsloth 和任何 OpenAI 兼容应用程序的 Google Colab GPU，位于一个本地地址。免费，测试版"
+      "summary_zh": "一个用于 Unsloth 和任何 OpenAI 兼容应用程序的 Google Colab GPU，位于一个本地地址。免费，测试版",
+      "type": "羊毛"
     },
     {
       "id": "6aeb8ef26b0f",
@@ -780,13 +1044,15 @@
       "fetched_at": 1798558903,
       "summary": "Free Fire Diamond Generator — Generate valid Free Fire diamond tokens and verify accounts with a simple toolkit built on JWT and API checks.",
       "title_zh": "CrestMechanic/free-fire-diamond-generator：Free Fire 钻石生成器 — 生成有效的 Free Fire 钻石代币，并使用基于 JWT 和 API 检查构建的简单工具包验证帐户。",
-      "summary_zh": "Free Fire 钻石生成器 — 生成有效的 Free Fire 钻石代币，并使用基于 JWT 和 API 检查构建的简单工具包验证帐户。"
+      "summary_zh": "Free Fire 钻石生成器 — 生成有效的 Free Fire 钻石代币，并使用基于 JWT 和 API 检查构建的简单工具包验证帐户。",
+      "type": "羊毛"
     },
     {
       "id": "4294f6d7ef79",
       "title": "upperlayershed38/osu-aim-assist-free：Osu Aim Assist Free — Precision Tracking Tool for Windows PC 2026 — Free osu aim as",
       "url": "https://github.com/upperlayershed38/osu-aim-assist-free",
       "source": "GitHub",
+      "type": "羊毛",
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
@@ -807,13 +1073,15 @@
       "ts": 1798556197,
       "fetched_at": 1798558903,
       "summary": "我做了一个免费的在线座位表工具 Seatingchartly（[seatingchartly.com](https://seatingchartly.com/)），用来排婚礼、宴会、教室和公司活动的座位。不用注册，没有人数或桌数上限，导出也不加水印。 可以做的事： - 从 Exc",
-      "summary_zh": "我做了一个免费的在线座位表工具 Seatingchartly（[seatingchartly.com]( 可以做的事： - 从 Exc"
+      "summary_zh": "我做了一个免费的在线座位表工具 Seatingchartly（[seatingchartly.com]( 可以做的事： - 从 Exc",
+      "type": "羊毛"
     },
     {
       "id": "a3e20f1941fe",
       "title": "Inertiapiwrench/bitcoin-price-tracker：Bitcoin Price Tracker 2026 – Live Crypto Charts and Alerts for Windows — Free bitc",
       "url": "https://github.com/Inertiapiwrench/bitcoin-price-tracker",
       "source": "GitHub",
+      "type": "羊毛",
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
@@ -834,7 +1102,8 @@
       "ts": 1798553157,
       "fetched_at": 1798556074,
       "summary": "ios 版入口：https://apps.apple.com/cn/app/id6843831021 本来是给家里小朋友买的石膏娃娃：每次涂都要腾桌子、铺报纸、摆颜料，画错一笔擦不掉，试两次就泄气。干脆做了个数字版放 iPad 上，结果我和朋友两个成年人先玩上头了 —— 一人挑一",
-      "summary_zh": "ios 版入口： 本来是给家里小朋友买的石膏娃娃：每次涂都要腾桌子、铺报纸、摆颜料，画错一笔擦不掉，试两次就泄气。干脆做了个数字版放 iPad 上，结果我和朋友两个成年人先玩上头了 —— 一人挑一"
+      "summary_zh": "ios 版入口： 本来是给家里小朋友买的石膏娃娃：每次涂都要腾桌子、铺报纸、摆颜料，画错一笔擦不掉，试两次就泄气。干脆做了个数字版放 iPad 上，结果我和朋友两个成年人先玩上头了 —— 一人挑一",
+      "type": "羊毛"
     },
     {
       "id": "63ac58128f5d",
@@ -848,13 +1117,15 @@
       "fetched_at": 1798640946,
       "summary": "Zero-neural-weight, vendor-free real-time GPU path tracer and Closed-Loop Symplectic Denoiser (Rust wgpu DX12/Vulkan/Metal, Live WebGPU, WGS",
       "title_zh": "jacksonjp0311-gif/rayzero：零神经权重、无供应商的实时 GPU 路径追踪器和闭环辛降噪器（Rust wgpu DX12/Vulkan/Metal、Live WebGPU、WGS",
-      "summary_zh": "零神经权重、无供应商的实时 GPU 路径追踪器和闭环辛降噪器（Rust wgpu DX12/Vulkan/Metal、Live WebGPU、WGS"
+      "summary_zh": "零神经权重、无供应商的实时 GPU 路径追踪器和闭环辛降噪器（Rust wgpu DX12/Vulkan/Metal、Live WebGPU、WGS",
+      "type": "羊毛"
     },
     {
       "id": "ce10367e45a9",
       "title": "andrew-babo/gflow4ai：GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any M",
       "url": "https://github.com/andrew-babo/gflow4ai",
       "source": "GitHub",
+      "type": "羊毛",
       "category": "AI额度与工具",
       "price": "免费",
       "expiry": "",
@@ -865,23 +1136,11 @@
       "summary_zh": "GFlow for AI Agents — 一个免费的开源 Windows 工作室，可让 Claude、ChatGPT、Cursor 或任何 MCP/REST 代理通过以下方式创建图像和视频"
     },
     {
-      "id": "8a380b8ad3fe",
-      "title": "做了个实时换脸工具出海，刚上线就看到同行 6 万用户被停了卡支付…",
-      "url": "https://www.v2ex.com/t/1268519",
-      "source": "V2EX",
-      "category": "GPU算力",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798531171,
-      "fetched_at": 1798533557,
-      "summary": "前阵子看某音上数字人直播挺火，搜了一圈发现海外已经有一堆做云端实时换脸的网站，我就参考着也做了一个免显卡的版本 LiveSwapAI ： https://liveswapai.com （目前还是英文，浏览器打开就能试，Win11 支持虚拟摄像头，送 60 秒免绑卡）。 结果刚上线",
-      "summary_zh": "前阵子看某音上数字人直播挺火，搜了一圈发现海外已经有一堆做云端实时换脸的网站，我就参考着也做了一个免显卡的版本 LiveSwapAI ： （目前还是英文，浏览器打开就能试，Win11 支持虚拟摄像头，送 60 秒免绑卡）。 结果刚上线"
-    },
-    {
       "id": "bc59ce905ed2",
       "title": "Mostafa3wad/llm-prod-lab：Free hands-on course on taking LLM apps to production in Python notebooks: evals, RAG, agents, ",
       "url": "https://github.com/Mostafa3wad/llm-prod-lab",
       "source": "GitHub",
+      "type": "羊毛",
       "category": "AI额度与工具",
       "price": "免费",
       "expiry": "",
@@ -896,6 +1155,7 @@
       "title": "ZDisket/Tambora：Waste no ray. A fast, free render engine for Blender that reuses light the way games do. Pure Vulkan ray",
       "url": "https://github.com/ZDisket/Tambora",
       "source": "GitHub",
+      "type": "羊毛",
       "category": "AI额度与工具",
       "price": "免费",
       "expiry": "",
@@ -910,6 +1170,7 @@
       "title": "AvichalKhanna/sparecore：Run big AI models on small laptops. A free, open source local LLM engine with 3x speedup compare",
       "url": "https://github.com/AvichalKhanna/sparecore",
       "source": "GitHub",
+      "type": "羊毛",
       "category": "AI额度与工具",
       "price": "免费",
       "expiry": "",
@@ -931,13 +1192,15 @@
       "fetched_at": 1798640946,
       "summary": "Chrome extension that dubs English videos into everyday spoken Kannada, with open models on a free Colab GPU",
       "title_zh": "gouthamganeshm/live-dub：Chrome 扩展程序，可将英语视频配音为日常卡纳达语口语，并在免费的 Colab GPU 上提供开放模型",
-      "summary_zh": "Chrome 扩展程序，可将英语视频配音为日常卡纳达语口语，并在免费的 Colab GPU 上提供开放模型"
+      "summary_zh": "Chrome 扩展程序，可将英语视频配音为日常卡纳达语口语，并在免费的 Colab GPU 上提供开放模型",
+      "type": "羊毛"
     },
     {
       "id": "de21fd79f74c",
       "title": "cafinated/listen-brother：Stop reading. Start listening. A free, open source Mac app that reads or teaches you anything, ",
       "url": "https://github.com/cafinated/listen-brother",
       "source": "GitHub",
+      "type": "羊毛",
       "category": "AI额度与工具",
       "price": "免费",
       "expiry": "",
@@ -958,13 +1221,15 @@
       "ts": 1798477034,
       "fetched_at": 1798477968,
       "summary": "",
-      "title_zh": "我按照日常任务整理了 5k 个免费的开源 GitHub 工具"
+      "title_zh": "我按照日常任务整理了 5k 个免费的开源 GitHub 工具",
+      "type": "羊毛"
     },
     {
       "id": "f782053cf44c",
       "title": "Show HN: Free zero-auth MCP server for SEC 13F, Form 4, and Congress trades",
       "url": "https://fizland.com/docs/ai",
       "source": "Hacker News",
+      "type": "羊毛",
       "category": "服务器与容器",
       "price": "免费",
       "expiry": "",
@@ -985,13 +1250,15 @@
       "fetched_at": 1798474699,
       "summary": "Hi LET, I've been working on OZPanel, a Linux server control panel built for VPS admins who want a lightweight panel with full features with",
       "title_zh": "[免费软件] OZPanel v11.0.0 — 轻量级 Linux 控制面板（46 个免费模块，Ed25519 更新，MCP）",
-      "summary_zh": "大家好，让我来，我一直在开发 OZPanel，这是一个为 VPS 管理员构建的 Linux 服务器控制面板，他们想要一个具有完整功能的轻量级面板"
+      "summary_zh": "大家好，让我来，我一直在开发 OZPanel，这是一个为 VPS 管理员构建的 Linux 服务器控制面板，他们想要一个具有完整功能的轻量级面板",
+      "type": "羊毛"
     },
     {
       "id": "21835c75f887",
       "title": "Show HN: SpriteBuddy – slice, animate and export sprite sheets in the browser",
       "url": "https://spritebuddy.itch.io/spritebuddyfree",
       "source": "Hacker News",
+      "type": "羊毛",
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
@@ -1006,6 +1273,7 @@
       "title": "Show HN: ToTheCent – free daily price guessing game",
       "url": "https://tothecent.io",
       "source": "Hacker News",
+      "type": "羊毛",
       "category": "其他免费",
       "price": "免费",
       "expiry": "",
@@ -1013,6 +1281,47 @@
       "fetched_at": 1798445092,
       "summary": "",
       "title_zh": "Show HN：ToTheCent – 免费每日猜价游戏"
+    },
+    {
+      "id": "9bc4191e3185",
+      "title": "9毛9卖12.1万份！3个靠“情绪变现”赚翻的小生意｜用AI重做100个传统小生意【第1期】｜GPT-6.3零成本测款实操｜AI副业 AI搞钱",
+      "url": "https://www.youtube.com/watch?v=zwW_HM25M-o",
+      "source": "YouTube",
+      "type": "羊毛",
+      "category": "AI技巧与变现",
+      "price": "",
+      "expiry": "",
+      "ts": 1798438808,
+      "fetched_at": 1798698008,
+      "summary": ""
+    },
+    {
+      "id": "ce37cb8478c7",
+      "title": "云飞都在充钱的“反重力”出手机版了：先烧免费额度，再说会员",
+      "url": "https://post.smzdm.com/p/arzzgklq/",
+      "source": "什么值得买",
+      "type": "羊毛",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798438251,
+      "fetched_at": 1798698008,
+      "summary": "#非P0兴趣规则调度 #通用内容生产v106 #其他-观感专项 #玩转全网会员 #核心生产链路自部署服务器 #数码",
+      "summary_zh": "#非P0兴趣规则调度 #通用内容生产v106 #其他-观感专项 #玩转全网会员 #核心生产链路自部署服务器 #数码"
+    },
+    {
+      "id": "b0c13a25d811",
+      "title": "喜加一！免费申请 nya.je 子域名，支持 IPv4 和 IPv6 解析 via 如有乐享 (author: 我是小马甲~)",
+      "url": "https://t.me/vpsxb/11773",
+      "source": "Telegram",
+      "type": "羊毛",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798420001,
+      "fetched_at": 1798698008,
+      "summary": "喜加一！免费申请 nya.je 子域名，支持 IPv4 和 IPv6 解析 via 如有乐享 (author: 我是小马甲~)",
+      "summary_zh": "喜加一！免费申请 nya.je 子域名，支持 IPv4 和 IPv6 解析 via 如有乐享 (author: 我是小马甲~)"
     },
     {
       "id": "89b0b9948d63",
@@ -1026,7 +1335,8 @@
       "fetched_at": 1798421615,
       "summary": "Hi LowEndTalk community! I’ve built Golden VPN Max, a free, open-source VPN management solution for small Ubuntu 24.04 LTS servers. My perso",
       "title_zh": "Golden VPN Max – 适用于小型 VPS 的免费开源 WireGuard 和 DNS 管理",
-      "summary_zh": "LowEndTalk 社区大家好！我构建了 Golden VPN Max，这是一个针对小型 Ubuntu 24.04 LTS 服务器的免费开源 VPN 管理解决方案。我个人"
+      "summary_zh": "LowEndTalk 社区大家好！我构建了 Golden VPN Max，这是一个针对小型 Ubuntu 24.04 LTS 服务器的免费开源 VPN 管理解决方案。我个人",
+      "type": "羊毛"
     },
     {
       "id": "0e2c51804c49",
@@ -1039,7 +1349,8 @@
       "ts": 1798410882,
       "fetched_at": 1798412524,
       "summary": "",
-      "title_zh": "我的无 AI 游戏开发框架"
+      "title_zh": "我的无 AI 游戏开发框架",
+      "type": "羊毛"
     },
     {
       "id": "935e6887d93a",
@@ -1052,7 +1363,8 @@
       "ts": 1798399715,
       "fetched_at": 1798401549,
       "summary": "",
-      "title_zh": "Show HN：Ledge：适用于 MacBook 的免费刘海应用程序（音乐、文件架、控件）"
+      "title_zh": "Show HN：Ledge：适用于 MacBook 的免费刘海应用程序（音乐、文件架、控件）",
+      "type": "羊毛"
     },
     {
       "id": "1475bc6801ff",
@@ -1066,7 +1378,8 @@
       "fetched_at": 1798371853,
       "summary": "Wanted a timer right next to my recipe when I brew, and since I'm a developer anyway I figured I'd build one myself. I know there are alread",
       "title_zh": "制作了一个免费的手冲应用程序（iOS / Web）",
-      "summary_zh": "当我酿造时，我想在我的食谱旁边放一个计时器，因为我是一名开发人员，所以我想我应该自己制作一个。我知道已经有"
+      "summary_zh": "当我酿造时，我想在我的食谱旁边放一个计时器，因为我是一名开发人员，所以我想我应该自己制作一个。我知道已经有",
+      "type": "羊毛"
     },
     {
       "id": "e9b426c4af60",
@@ -1080,7 +1393,8 @@
       "fetched_at": 1798348822,
       "summary": "Hello, I have a few web applications deployed on another free hosting provider. I want to deploy them on another node myself. If any provide",
       "title_zh": "请求理想的副项目虚拟机",
-      "summary_zh": "您好，我在另一个免费托管提供商上部署了一些 Web 应用程序。我想自己将它们部署到另一个节点上。如果有的话提供"
+      "summary_zh": "您好，我在另一个免费托管提供商上部署了一些 Web 应用程序。我想自己将它们部署到另一个节点上。如果有的话提供",
+      "type": "羊毛"
     },
     {
       "id": "d462191706c3",
@@ -1093,7 +1407,8 @@
       "ts": 1798308811,
       "fetched_at": 1798309012,
       "summary": "",
-      "title_zh": "心灵万神殿 为当地法学硕士提供 0 美元持续学习睡眠/记忆"
+      "title_zh": "心灵万神殿 为当地法学硕士提供 0 美元持续学习睡眠/记忆",
+      "type": "羊毛"
     },
     {
       "id": "5cd476ff7d05",
@@ -1107,7 +1422,8 @@
       "fetched_at": 1798303532,
       "summary": "Hello I have the following two VPS, that I do not require anymore, so happy to transfer to anyone who is interested. You will need to pay an",
       "title_zh": "免费赠送VPS",
-      "summary_zh": "您好，我有以下两个 VPS，我不再需要了，很高兴转让给任何有兴趣的人。您需要支付"
+      "summary_zh": "您好，我有以下两个 VPS，我不再需要了，很高兴转让给任何有兴趣的人。您需要支付",
+      "type": "羊毛"
     },
     {
       "id": "1a1ea321d029",
@@ -1121,7 +1437,8 @@
       "fetched_at": 1798299219,
       "summary": "Heads-up for anyone planning to try Sybil while it is free until January 1: New accounts appear to have a 3-day cooldown. If you register no",
       "title_zh": "Sybil 免费至 1 月 1 日 — 新帐户面临 3 天的 API 冷却期",
-      "summary_zh": "计划在 1 月 1 日之前免费试用 Sybil 的任何人请注意：新帐户似乎有 3 天的冷却时间。 If you register no"
+      "summary_zh": "计划在 1 月 1 日之前免费试用 Sybil 的任何人请注意：新帐户似乎有 3 天的冷却时间。 If you register no",
+      "type": "羊毛"
     },
     {
       "id": "0d5eddc7728d",
@@ -1134,7 +1451,8 @@
       "ts": 1798289047,
       "fetched_at": 1798290615,
       "summary": "",
-      "title_zh": "Show HN：免费的浏览器本地AI剪辑工具（9:16 Shorts，零水印）"
+      "title_zh": "Show HN：免费的浏览器本地AI剪辑工具（9:16 Shorts，零水印）",
+      "type": "羊毛"
     },
     {
       "id": "e66f1531ad7a",
@@ -1148,7 +1466,8 @@
       "fetched_at": 1798287190,
       "summary": "Hi all, I've been building hostQ, a free hosting panel for small servers. It's meant for a VPS with 1 vCPU and 1 GB RAM. It's still beta, an",
       "title_zh": "hostQ：适用于 1 GB VPS 的免费开源托管面板（AGPL，测试版），寻求反馈",
-      "summary_zh": "大家好，我一直在构建 hostQ，一个用于小型服务器的免费托管面板。它适用于具有 1 个 vCPU 和 1 GB RAM 的 VPS。它仍然是测试版，"
+      "summary_zh": "大家好，我一直在构建 hostQ，一个用于小型服务器的免费托管面板。它适用于具有 1 个 vCPU 和 1 GB RAM 的 VPS。它仍然是测试版，",
+      "type": "羊毛"
     },
     {
       "id": "16b530d4e4cc",
@@ -1162,7 +1481,8 @@
       "fetched_at": 1798309012,
       "summary": "Hi all, I'm building hostQ, a free hosting panel (AGPL-3.0) for small VPSs. It is one Go program behind Nginx and runs on a server with 1 GB",
       "summary_zh": "大家好，我正在构建 hostQ，一个用于小型 VPS 的免费托管面板 (AGPL-3.0)。它是 Nginx 后面的一个 Go 程序，运行在 1 GB 的服务器上",
-      "title_zh": "hostQ – 适用于小型服务器的免费开源托管面板（测试版）"
+      "title_zh": "hostQ – 适用于小型服务器的免费开源托管面板（测试版）",
+      "type": "羊毛"
     },
     {
       "id": "637a3c110ccf",
@@ -1176,7 +1496,8 @@
       "fetched_at": 1798230567,
       "summary": "So in case yall don’t know. AI makes free virtual machines. You can point to a public open source project and tell it to deploy it and then",
       "title_zh": "AI 提供的免费服务器",
-      "summary_zh": "所以以防万一你们不知道。人工智能制造免费的虚拟机。您可以指向一个公共开源项目并告诉它部署它，然后"
+      "summary_zh": "所以以防万一你们不知道。人工智能制造免费的虚拟机。您可以指向一个公共开源项目并告诉它部署它，然后",
+      "type": "羊毛"
     },
     {
       "id": "d4110b0bf161",
@@ -1190,13 +1511,15 @@
       "fetched_at": 1798222996,
       "summary": "Hello LowEndTalk community, I'm looking for a hosting provider or community member willing to sponsor a free VPS for an independent open-sou",
       "title_zh": "为开源人工智能研究项目寻找免费 VPS 赞助（8GB RAM / 200GB SSD）",
-      "summary_zh": "您好，LowEndTalk 社区，我正在寻找愿意为独立开源项目赞助免费 VPS 的托管提供商或社区成员"
+      "summary_zh": "您好，LowEndTalk 社区，我正在寻找愿意为独立开源项目赞助免费 VPS 的托管提供商或社区成员",
+      "type": "羊毛"
     },
     {
       "id": "200fa2c412d9",
       "title": "Show HN: Free API and MCP server for crypto exchange listings and delistings",
       "url": "https://cryptomarkets.cc/developers",
       "source": "Hacker News",
+      "type": "羊毛",
       "category": "服务器与容器",
       "price": "免费",
       "expiry": "",
