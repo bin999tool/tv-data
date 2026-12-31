@@ -1,8 +1,22 @@
 {
-  "version": 523,
-  "updatedAt": "2026-12-31T07:41:46+08:00",
-  "fingerprint": "68a78c1c3cbb07967d71952f8c3d2ba4f680315e925acd68dfc1611e486a997f",
+  "version": 524,
+  "updatedAt": "2026-12-31T08:21:48+08:00",
+  "fingerprint": "370fa2ea4853a9c7c4b537b17249afee3aa3f5ede6ada43443ff09007e05b7ef",
   "items": [
+    {
+      "id": "5b8935565bbb",
+      "title": "I changed one character in 11 cross-border identifier checks: 8 returned the expected digit, 3 accepted the typo",
+      "url": "https://dev.to/ai-era/i-changed-one-character-in-11-cross-border-identifier-checks-8-returned-the-expected-digit-3-1dk6",
+      "source": "Dev.to",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798675934,
+      "fetched_at": 1798676441,
+      "summary": "I took one valid sample for each of the 11 identifier modules in the free offline checker, confirmed it passed, changed a single character,",
+      "summary_zh": "我为免费离线检查器中的 11 个标识符模块中的每一个采集了一个有效样本，确认其通过，更改了一个字符，",
+      "title_zh": "我在 11 次跨境标识符检查中更改了 1 个字符：8 个返回了预期的数字，3 个接受了拼写错误"
+    },
     {
       "id": "da20cf6aa5e3",
       "title": "免费送 1250 美元 API 额度！！年底终于来大羊毛了！",
@@ -282,6 +296,20 @@
       "ts": 1798643384,
       "fetched_at": 1798643997,
       "summary": ""
+    },
+    {
+      "id": "b649a9ba0ade",
+      "title": "RitOnchain/ai-trader-2027：Become AI Trader: a free 1004 pages ebook and 12,800+ trading resources for Claude, sorted by ",
+      "url": "https://github.com/RitOnchain/ai-trader-2027",
+      "source": "GitHub",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798641193,
+      "fetched_at": 1798676441,
+      "summary": "Become AI Trader: a free 1004 pages ebook and 12,800+ trading resources for Claude, sorted by job. Strategies, skills, agents, prompts, data",
+      "title_zh": "RitOnchain/ai-trader-2027：成为 AI 交易者：一本免费的 1004 页电子书和 Claude 的 12,800 多个交易资源，按工作排序。策略、技能、代理、提示、数据",
+      "summary_zh": "成为 AI 交易者：一本免费的 1004 页电子书和 Claude 的 12,800 多个交易资源，按工作排序。策略、技能、代理、提示、数据"
     },
     {
       "id": "794faa140c9d",
@@ -633,18 +661,18 @@
       "title_zh": "开源美国 50 个州的销售单模板并以 JSON 格式对奇特的 DMV 规则进行建模"
     },
     {
-      "id": "f3820d1c9168",
-      "title": "Perplexity Free Plan Test: How to Spend 3 Pro Searches a Day Without Wasting Them",
-      "url": "https://dev.to/signaldeck/perplexity-free-plan-test-how-to-spend-3-pro-searches-a-day-without-wasting-them-1d8p",
-      "source": "Dev.to",
+      "id": "fd1b557cfd9f",
+      "title": "Kamlesh-s-Organization/ai-engineering-dotnet：A free 12 week course to learn AI engineering in C#",
+      "url": "https://github.com/Kamlesh-s-Organization/ai-engineering-dotnet",
+      "source": "GitHub",
       "category": "AI额度与工具",
       "price": "免费",
       "expiry": "",
-      "ts": 1798608009,
-      "fetched_at": 1798608475,
-      "summary": "The biggest risk in AI research is a confident answer with sources that do not exist. Perplexity's free plan offers basic search with almost",
-      "summary_zh": "人工智能研究中最大的风险是对不存在的来源给出自信的答案。 Perplexity 的免费计划提供基本搜索，几乎",
-      "title_zh": "无困惑计划测试：如何每天进行 3 次专业搜索而不浪费它们"
+      "ts": 1798607228,
+      "fetched_at": 1798676441,
+      "summary": "A free 12 week course to learn AI engineering in C#",
+      "title_zh": "Kamlesh-s-Organization/ai-engineering-dotnet：为期 12 周的免费课程，用于学习 C# 人工智能工程",
+      "summary_zh": "为期 12 周的免费课程，用于学习 C# 人工智能工程"
     },
     {
       "id": "10b142c67590",
@@ -933,20 +961,6 @@
       "title_zh": "我按照日常任务整理了 5k 个免费的开源 GitHub 工具"
     },
     {
-      "id": "fc088687e346",
-      "title": "aisarva-labs/thekitiki：The Kitiki: free, open-source skills, prompts and Blender code for making 3D explainer films with",
-      "url": "https://github.com/aisarva-labs/thekitiki",
-      "source": "GitHub",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798476881,
-      "fetched_at": 1798608475,
-      "summary": "The Kitiki: free, open-source skills, prompts and Blender code for making 3D explainer films with AI agents",
-      "title_zh": "aisarva-labs/thekitiki：Kitiki：使用 AI 代理制作 3D 解说电影的免费开源技能、提示和 Blender 代码",
-      "summary_zh": "Kitiki：使用 AI 代理制作 3D 解说电影的免费开源技能、提示和 Blender 代码"
-    },
-    {
       "id": "f782053cf44c",
       "title": "Show HN: Free zero-auth MCP server for SEC 13F, Form 4, and Congress trades",
       "url": "https://fizland.com/docs/ai",
@@ -986,20 +1000,6 @@
       "summary": "Hi, I made this as part of my 2d workflow and it might prove useful to other 2d/pixel art devs. The free version supports PixiJS, Phaser, Go",
       "title_zh": "Show HN: SpriteBuddy – 在浏览器中切片、动画和导出精灵表",
       "summary_zh": "您好，我将此作为我的 2d 工作流程的一部分，它可能对其他 2d/像素艺术开发人员有用。免费版本支持 PixiJS、Phaser、Go"
-    },
-    {
-      "id": "ee1398ce7be8",
-      "title": "mohammedkmo/simrelay：Send SMS from your own systems through your own Android phone and SIM. Self-hosted, free and open s",
-      "url": "https://github.com/mohammedkmo/simrelay",
-      "source": "GitHub",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798456835,
-      "fetched_at": 1798488969,
-      "summary": "Send SMS from your own systems through your own Android phone and SIM. Self-hosted, free and open source.",
-      "title_zh": "mohammedkmo/simrelay：通过您自己的 Android 手机和 SIM 卡从您自己的系统发送短信。自托管、免费且开源。",
-      "summary_zh": "通过您自己的 Android 手机和 SIM 卡从您自己的系统发送短信。自托管、免费且开源。"
     },
     {
       "id": "6f14f2d21849",
