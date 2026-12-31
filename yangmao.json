@@ -1,8 +1,37 @@
 {
-  "version": 538,
-  "updatedAt": "2026-12-31T22:34:43+08:00",
-  "fingerprint": "3ac283bcb408cd8f048d7a89398b90df00324da2cc55e5adefa9f15dbcc6909c",
+  "version": 539,
+  "updatedAt": "2026-12-31T23:28:19+08:00",
+  "fingerprint": "9c2eb23d8315c64745d4860770704029179f4d18788b58688d96d31da936f534",
   "items": [
+    {
+      "id": "0bee5f487af8",
+      "title": "【年底羊毛】Adaption Labs 注册送 1,250 美元额度，免绑卡、不过期，满血 DeepSeek / GLM 随便调",
+      "url": "https://www.nodeseek.com/post-1171866-1",
+      "source": "NodeSeek",
+      "type": "羊毛",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798730694,
+      "fetched_at": 1798730815,
+      "summary": "刚注册了一个，亲测到账1,250Credits（官方口径1Credit=1美元），API已经跑通了。•注册送1,000，走下面的邀请链接再多送250•不用绑卡、不用实名，邮箱就能注册•官方文档写明额度不过期、不清零•OpenAI兼容接口，BaseURL：api.prod.adap",
+      "summary_zh": "刚注册了一个，亲测到账1,250Credits（官方口径1Credit=1美元），API已经跑通了。•注册送1,000，走下面的邀请链接再多送250•不用绑卡、不用实名，邮箱就能注册•官方文档写明额度不过期、不清零•OpenAI兼容接口，BaseURL：api.prod.adap"
+    },
+    {
+      "id": "6c3f75f46712",
+      "title": "Building a Self-Healing, $0 Contract Decoder with Parallel LLM Routers",
+      "url": "https://dev.to/yuvan_shankar/building-a-self-healing-0-contract-decoder-with-parallel-llm-routers-2f02",
+      "source": "Dev.to",
+      "type": "羊毛",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798730602,
+      "fetched_at": 1798730815,
+      "summary": "This is a submission for the MLH x DEV Writing Challenge What I Built Legal tech has an awkward habit: it asks you to upload your most sensi",
+      "summary_zh": "这是 MLH x DEV 写作挑战赛的提交内容法律技术有一个尴尬的习惯：它要求您上传您最敏感的内容",
+      "title_zh": "使用并行 LLM 路由器构建自我修复、0 美元合约解码器"
+    },
     {
       "id": "80ad58d3773c",
       "title": "我的Gemini订阅页面显示学生pro 免费一年",
@@ -29,8 +58,8 @@
       "ts": 1798727033,
       "fetched_at": 1798727570,
       "summary": "\"I have everything backed up\" often means \"I think I do\". You find out the day the drive doesn't start, and by then it's too late. Headcrash",
-      "summary_zh": "\"I have everything backed up\" often means \"I think I do\". You find out the day the drive doesn't start, and by then it's too late.头撞",
-      "title_zh": "如果您的驱动器今天坏了，您会失去什么？一个免费工具告诉你"
+      "summary_zh": "“我已备份所有内容”通常意味着“我想我已备份”。当有一天你发现开车无法启动时，就已经太晚了。头撞",
+      "title_zh": "If your drive dies today, what do you lose? A free tool that tells you：“我已备份所有内容”通常意味着“我想我已备份”。当有一天你发现开车无法启动时，就已经太晚了。头撞"
     },
     {
       "id": "609a0d1f936e",
@@ -111,7 +140,7 @@
       "category": "AI额度与工具",
       "price": "免费",
       "expiry": "",
-      "ts": 1798713170,
+      "ts": 1798712815,
       "fetched_at": 1798715190,
       "summary": ""
     },
@@ -155,7 +184,7 @@
       "expiry": "",
       "ts": 1798711086,
       "fetched_at": 1798712371,
-      "summary": "#免费云服务器 #云电脑 #AI智能体实测 #薅羊毛 #TeleAgent实测 #AI新鲜事 #其他-观感专项",
+      "summary": "#其他-观感专项 #AI新鲜事 #免费云服务器 #云电脑 #AI智能体实测 #薅羊毛 #TeleAgent实测",
       "summary_zh": "#其他-观感专项 #AI新鲜事 #免费云服务器 #云电脑 #AI智能体实测 #薅羊毛 #TeleAgent实测"
     },
     {
@@ -171,7 +200,7 @@
       "fetched_at": 1798698008,
       "summary": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning（开源项目，免费使用）",
       "title_zh": "OpenBMB/VoxCPM：VoxCPM2：用于多语言语音生成、创意语音设计和逼真 C 的无分词器 TTS",
-      "zh_fail_at": 1798727570
+      "zh_fail_at": 1798730815
     },
     {
       "id": "739694ac9d5c",
@@ -393,7 +422,7 @@
       "expiry": "",
       "ts": 1798691361,
       "fetched_at": 1798698008,
-      "summary": "#AI新鲜事 #其他-观感专项 #核心生产链路非自部署服务 #非P0兴趣规则调度 #通用内容生产v102 #数码 #核心生产链路规则调度1",
+      "summary": "#其他-观感专项 #AI新鲜事 #数码 #非P0兴趣规则调度 #核心生产链路非自部署服务 #核心生产链路规则调度1 #通用内容生产v102",
       "summary_zh": "#AI新鲜事 #其他-观感专项 #数码 #核心生产链路非自部署服务 #非P0兴趣规则调度 #通用内容生产v102 #核心生产链路规则调度1"
     },
     {
@@ -694,8 +723,8 @@
       "ts": 1798663401,
       "fetched_at": 1798727570,
       "summary": "FREE Games to Claim Right Now on Epic, GOG, itch io & Steam src=\" alt=\"FREE Games to Claim Right Now on Epic, GOG, itch.io & Steam\" style=\"m",
-      "summary_zh": "立即在 Epic、GOG、itch.io 和 Steam 上领取免费游戏 src=\" alt=\"立即在 Epic、GOG、itch.io 和 Steam 上领取免费游戏\" style=\"m",
-      "title_zh": "立即在 Epic、GOG、itch io 和 Steam 上领取免费游戏"
+      "title_zh": "立即在 Epic、GOG、itch io 和 Steam 上领取免费游戏",
+      "summary_zh": "立即在 Epic、GOG、itch.io 和 Steam 上领取免费游戏 src=\" alt=\"立即在 Epic、GOG、itch.io 和 Steam 上领取免费游戏\" style=\"m"
     },
     {
       "id": "cd98660661de",
@@ -724,8 +753,8 @@
       "ts": 1798661793,
       "fetched_at": 1798727570,
       "summary": "FREE Limited-Edition Oracle Cards and Stickers from Peta2 src=\" alt=\"FREE Limited-Edition Oracle Cards and Stickers from Peta2\" style=\"max-w",
-      "summary_zh": "Peta2 的免费限量版 Oracle 卡和贴纸 src=\" alt=\"Peta2 的免费限量版 Oracle 卡和贴纸\" style=\"max-w",
-      "title_zh": "Peta2 免费限量版神谕卡和贴纸"
+      "title_zh": "Peta2 免费限量版神谕卡和贴纸",
+      "summary_zh": "Peta2 的免费限量版 Oracle 卡和贴纸 src=\" alt=\"Peta2 的免费限量版 Oracle 卡和贴纸\" style=\"max-w"
     },
     {
       "id": "127f94acfcf9",
@@ -739,8 +768,8 @@
       "ts": 1798660336,
       "fetched_at": 1798727570,
       "summary": "FREE 30,000 CapCut AI Credits for Filmmaking Competition Participants src=\" alt=\"FREE 30,000 CapCut AI Credits for Filmmaking Competition Pa",
-      "summary_zh": "为电影制作竞赛参赛者免费提供 30,000 个 CapCut AI 积分 src=\" alt=\"为电影制作竞赛免费提供 30,000 个 CapCut AI 积分 Pa",
-      "title_zh": "为电影制作竞赛参与者免费提供 30,000 个 CapCut AI 积分"
+      "title_zh": "为电影制作竞赛参与者免费提供 30,000 个 CapCut AI 积分",
+      "summary_zh": "为电影制作竞赛参赛者免费提供 30,000 个 CapCut AI 积分 src=\" alt=\"为电影制作竞赛免费提供 30,000 个 CapCut AI 积分 Pa"
     },
     {
       "id": "521ac600c12c",
@@ -814,8 +843,8 @@
       "ts": 1798653614,
       "fetched_at": 1798727570,
       "summary": "Ice in your veins, frost on your whip 🏎️❄️ Get the Yuletide Frost Boost in @RocketLeague for FREE during the Holiday Sale! src=\" alt=\"Image",
-      "summary_zh": "血管里结冰，鞭子上结霜🏎️❄️ 在假日特卖期间免费获得 @RocketLeague 的圣诞霜冻强化！ src=“alt=”图像",
-      "title_zh": "血管里结冰，鞭子上结霜 🏎️❄️ 在节日期间免费获得 @RocketLeague 的圣诞霜冻强化"
+      "title_zh": "血管里结冰，鞭子上结霜 🏎️❄️ 在节日期间免费获得 @RocketLeague 的圣诞霜冻强化",
+      "summary_zh": "血管里结冰，鞭子上结霜🏎️❄️ 在假日特卖期间免费获得 @RocketLeague 的圣诞霜冻强化！ src=“alt=”图像"
     },
     {
       "id": "2876224c1db2",
@@ -858,8 +887,8 @@
       "ts": 1798640106,
       "fetched_at": 1798727570,
       "summary": "The dragon has fire. Anna has telekinesis. And a talking teddy bear. Anna's Quest is FREE on GOG! Claim this dark, hand-drawn point-and-clic",
-      "summary_zh": "龙有火。安娜有心灵遥感。还有一只会说话的泰迪熊。安娜的任务在 GOG 上是免费的！认领这款深色手绘的点击式画笔",
-      "title_zh": "龙有火。安娜有心灵遥感。还有一只会说话的泰迪熊。安娜的任务在 GOG 上是免费的！声称这黑暗，..."
+      "title_zh": "龙有火。安娜有心灵遥感。还有一只会说话的泰迪熊。安娜的任务在 GOG 上是免费的！声称这黑暗，...",
+      "summary_zh": "龙有火。安娜有心灵遥感。还有一只会说话的泰迪熊。安娜的任务在 GOG 上是免费的！认领这款深色手绘的点击式画笔"
     },
     {
       "id": "794faa140c9d",
@@ -903,20 +932,6 @@
       "fetched_at": 1798637441,
       "summary": "",
       "title_zh": "Show HN：哪些电影于 2027 年 1 月 1 日进入美国公共领域（免费数据集）"
-    },
-    {
-      "id": "8a902f993732",
-      "title": "Adaption Labs — 免费 $1,250 开源模型 API 额度",
-      "url": "https://www.nodeseek.com/post-1169114-1",
-      "source": "NodeSeek",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798637363,
-      "fetched_at": 1798637441,
-      "summary": "补充一些细节：1.注册送1000Credits，走邀请链接额外送250Credits一、你的账户实际额度项目实际情况当前套餐Free注册赠送1,000Credits额外额度约250Credits，符合邀请奖励金额当前剩余1,249.998Credits积分价值1Credit=1美",
-      "summary_zh": "补充一些细节：1.注册送1000Credits，走邀请链接额外送250Credits一、你的账户实际额度项目实际情况当前套餐Free注册赠送1,000Credits额外额度约250Credits，符合邀请奖励金额当前剩余1,249.998Credits积分价值1Credit=1美",
-      "type": "羊毛"
     },
     {
       "id": "b2a1e0ef5dfd",
@@ -988,21 +1003,6 @@
       "fetched_at": 1798637441,
       "summary": "大家好，来 `/go/create` 分享一个最近跑通的工程实验：**Bloop Game Center**。 👉 线上体验：https://bloop.hiensjtu.workers.dev/discover?utm_source=v2ex&utm_medium=create",
       "summary_zh": "大家好，来 `/go/create` 分享一个最近跑通的工程实验：**Bloop Game Center**。 👉 线上体验：",
-      "type": "羊毛"
-    },
-    {
-      "id": "8bbde7e5c6e0",
-      "title": "Free AI Credits Are Five Different Animals. A December 2026 Field Guide for Game Makers",
-      "url": "https://dev.to/gogashare/free-ai-credits-are-five-different-animals-a-december-2026-field-guide-for-game-makers-2j57",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798632806,
-      "fetched_at": 1798633632,
-      "summary": "Free credits sound like one thing. They are at least five things, and mixing them up is how a balance you thought you saved quietly disappea",
-      "summary_zh": "免费积分听起来像是一回事。它们至少有五件事，把它们混在一起就是你以为自己保存下来的平衡会悄然消失的原因",
-      "title_zh": "免费人工智能积分是五种不同的动物。 2026 年 12 月游戏制作者实地指南",
       "type": "羊毛"
     },
     {
@@ -1189,7 +1189,7 @@
       "expiry": "",
       "ts": 1798595122,
       "fetched_at": 1798698008,
-      "summary": "#AI新鲜事 #其他-观感专项 #策略2-同账号频繁投稿但智无标签 #AI替我打工 #AI工具 #最新AI免费资源 #全网AI福利汇总 #数码",
+      "summary": "#AI替我打工 #AI工具 #其他-观感专项 #AI新鲜事 #策略2-同账号频繁投稿但智无标签 #最新AI免费资源 #全网AI福利汇总 #数码",
       "summary_zh": "#AI新鲜事 #其他-观感专项 #数码 #策略2-同账号频繁投稿但智无标签 #AI替我打工 #AI工具 #最新AI免费资源 #全网AI福利汇总"
     },
     {
@@ -1249,8 +1249,21 @@
       "ts": 1798568052,
       "fetched_at": 1798727570,
       "summary": "12 pikemen fighting, 11 guests puking, 10 people dining… Can you name all 12 games? All DRM-free and the Winter Sale is on until January 3:",
-      "summary_zh": "12 名长枪兵打斗、11 名客人呕吐、10 人就餐……你能说出所有 12 场比赛吗？全部无 DRM 且冬季特卖持续至 1 月 3 日：",
-      "title_zh": "12 名长枪兵打斗、11 名客人呕吐、10 人就餐……你能说出所有 12 场比赛吗？全部无 DRM 且冬季特卖"
+      "title_zh": "12 名长枪兵打斗、11 名客人呕吐、10 人就餐……你能说出所有 12 场比赛吗？全部无 DRM 且冬季特卖",
+      "summary_zh": "12 名长枪兵打斗、11 名客人呕吐、10 人就餐……你能说出所有 12 场比赛吗？全部无 DRM 且冬季特卖持续至 1 月 3 日："
+    },
+    {
+      "id": "076d2832a112",
+      "title": "普通人入局动漫变现的2个低成本玩法｜用AI重做100个传统小生意【第2期】｜GPT-6.3实操｜AI副业AI搞钱",
+      "url": "https://www.youtube.com/watch?v=dLxGhPEHYiE",
+      "source": "YouTube",
+      "type": "羊毛",
+      "category": "AI技巧与变现",
+      "price": "",
+      "expiry": "",
+      "ts": 1798558015,
+      "fetched_at": 1798698008,
+      "summary": ""
     },
     {
       "id": "6aeb8ef26b0f",
@@ -1296,19 +1309,6 @@
       "summary": "Bitcoin Price Tracker 2026 – Live Crypto Charts and Alerts for Windows — Free bitcoin price tracker for Windows 10/11: follow live BTC and c",
       "title_zh": "Inertiapiwrench/bitcoin-price-tracker：Bitcoin Price Tracker 2026 – Live Crypto Charts and Alerts for Windows — 适用于 Windo",
       "summary_zh": "Bitcoin Price Tracker 2026 – Live Crypto Charts and Alerts for Windows — 适用于 Windows 10/11 的免费比特币价格跟踪器：关注实时 BTC 和 c"
-    },
-    {
-      "id": "076d2832a112",
-      "title": "普通人入局动漫变现的2个低成本玩法｜用AI重做100个传统小生意【第2期】｜GPT-6.3实操｜AI副业AI搞钱",
-      "url": "https://www.youtube.com/watch?v=dLxGhPEHYiE",
-      "source": "YouTube",
-      "type": "羊毛",
-      "category": "AI技巧与变现",
-      "price": "",
-      "expiry": "",
-      "ts": 1798554770,
-      "fetched_at": 1798698008,
-      "summary": ""
     },
     {
       "id": "63ac58128f5d",
@@ -1552,7 +1552,7 @@
       "category": "AI技巧与变现",
       "price": "",
       "expiry": "",
-      "ts": 1798381970,
+      "ts": 1798385215,
       "fetched_at": 1798698008,
       "summary": ""
     },
@@ -1636,6 +1636,7 @@
       "title": "Free Servers from AI",
       "url": "https://lowendtalk.com/discussion/225550/free-servers-from-ai",
       "source": "LowEndTalk",
+      "type": "羊毛",
       "category": "AI额度与工具",
       "price": "免费",
       "expiry": "",
@@ -1643,8 +1644,7 @@
       "fetched_at": 1798230567,
       "summary": "So in case yall don’t know. AI makes free virtual machines. You can point to a public open source project and tell it to deploy it and then",
       "title_zh": "AI 提供的免费服务器",
-      "summary_zh": "所以以防万一你们不知道。人工智能制造免费的虚拟机。您可以指向一个公共开源项目并告诉它部署它，然后",
-      "type": "羊毛"
+      "summary_zh": "所以以防万一你们不知道。人工智能制造免费的虚拟机。您可以指向一个公共开源项目并告诉它部署它，然后"
     },
     {
       "id": "d4110b0bf161",
