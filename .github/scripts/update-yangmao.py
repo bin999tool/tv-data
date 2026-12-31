@@ -234,7 +234,7 @@ def title_fp(t):
 FORUM_HOSTS = {"nodeseek.com", "www.nodeseek.com", "v2ex.com", "www.v2ex.com",
                "lowendtalk.com", "www.lowendtalk.com", "lobste.rs", "dev.to",
                "producthunt.com", "www.producthunt.com", "old.reddit.com",
-               "www.reddit.com", "reddit.com", "news.ycombinator.com"}
+               "www.reddit.com", "reddit.com", "news.ycombinator.com", "x.com", "t.me"}
 
 
 def merchant_key(title, url):
