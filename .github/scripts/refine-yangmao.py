@@ -11,7 +11,7 @@ import urllib.parse, urllib.request, xml.etree.ElementTree as ET
 NOW = int(datetime.datetime.now(datetime.timezone.utc).timestamp())
 TZ8 = datetime.timezone(datetime.timedelta(hours=8))
 WEEK = 7 * 86400
-H = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/120 Safari/537.36"}
+H = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/120 Safari/537.36", "Accept-Encoding": "identity"}
 
 FREE = re.compile(r"(free|免费|0\s*元|零元|giveaway|免费额度|送额度|free\s+credits?|免费试用|free\s+trial|赠送|白嫖|free\s+tier|免费领|限时免费|注册送|新用户送|首月免费|免费体验|no\s+cost|free\s+forever|永久免费|免费版|free\s+plan)", re.I)
 STRONG = re.compile(r"(免费额度|送额度|free\s+[\w/ ]{0,24}?credits?|giveaway|免费领|注册送|限时免费|免费试用|free\s+trial|赠送|白嫖|\$\s*0\b|0\s*元|零元|free\s+for\s+(everyone|all)|免费开放|免费提供)", re.I)
@@ -227,20 +227,57 @@ def _intake(items, mode):
             out.append(i)
     return out
 
+
+def linuxdo_items():
+    """Linux.do 直连被 Cloudflare 拦机房 IP（GH Actions/VM 实测 403）。
+    多路兜底：直连福利版 -> Feedly 中转（cloud.feedly.com 公开 streams 接口）-> 直连 latest。
+    Feedly 缓存可能旧，make() 的一周过滤会挡掉过期条目，不会把旧帖当新帖。"""
+    items = rss("https://linux.do/c/welfare/36.rss", "Linux.do", need_free=False)
+    if items:
+        return items
+    try:
+        stream = urllib.parse.quote("feed/https://linux.do/c/welfare/36.rss", safe="")
+        doc = json.loads(fetch(f"https://cloud.feedly.com/v3/streams/contents?count=30&streamId={stream}"))
+        out = []
+        for e in doc.get("items", []):
+            link = ""
+            for a in e.get("alternate", []):
+                if a.get("href"):
+                    link = a["href"]; break
+            desc = (e.get("summary") or {}).get("content", "")
+            ts = int(e.get("published", NOW * 1000)) // 1000
+            it = make(e.get("title", ""), link, "Linux.do", ts, desc)
+            if it:
+                out.append(it)
+        print(f"[Linux.do:feedly] {len(out)} raw")
+        if out:
+            return out
+    except Exception as e:
+        print(f"[Linux.do:feedly] fail: {e}")
+    return rss("https://linux.do/latest.rss", "Linux.do", need_free=False)
+
 def extra_items():
     out = []
     # 大厂官方源：博客很少写免费二字，入选改免费信号+相关主题，失败静默
+    # Adobe/Canva 博客 RSS 已 404/403（2027-01-01 实测），换能通的官方源
     for url, src in (("https://www.blog.google/rss/", "Google官方"),
                      ("https://workspaceupdates.googleblog.com/feeds/posts/default?alt=rss", "Google官方"),
+                     ("https://deepmind.google/blog/rss.xml", "Google官方"),
                      ("https://blogs.microsoft.com/feed/", "Microsoft官方"),
-                     ("https://blog.adobe.com/en/feed.xml", "Adobe官方"),
-                     ("https://www.canva.com/newsroom/feed/", "Canva官方")):
+                     ("https://openai.com/news/rss.xml", "OpenAI官方"),
+                     ("https://blog.cloudflare.com/rss/", "Cloudflare官方"),
+                     ("https://github.blog/feed/", "GitHub官方"),
+                     ("https://developer.nvidia.com/blog/feed/", "NVIDIA官方")):
         out += _intake(rss(url, src, need_free=False), "official")
     # 大型知名论坛：Linux.do 抓福利羊毛版（latest 是杂谈洪流，羊毛帖被冲没）
-    out += _intake(rss("https://linux.do/c/welfare/36.rss", "Linux.do", need_free=False), "forum")
+    out += _intake(linuxdo_items(), "forum")
     out += _intake(rss("https://www.uscardforum.com/latest.rss", "美卡论坛", need_free=False), "forum")
     out += _intake(rss("https://meta.discourse.org/latest.rss", "Discourse Meta", need_free=False), "strong")
     out += _intake(rss("https://slickdeals.net/newsearch.php?searchin=first&forumchoice%5B%5D=4&rss=1", "Slickdeals", need_free=False), "forum")
+    out += _intake(rss("https://lowendtalk.com/discussions/feed.rss", "LowEndTalk", need_free=False), "forum")
+    out += _intake(rss("https://lowendbox.com/feed/", "LowEndBox", need_free=False), "forum")
+    out += _intake(rss("https://www.v2ex.com/feed/free.xml", "V2EX", need_free=False), "forum")
+    out += _intake(rss("https://www.v2ex.com/feed/promotions.xml", "V2EX", need_free=False), "forum")
     # Reddit（Wang 指定）：官方 RSS 已于 2026-11 停服（.rss 回 404 空），改 OpenRSS 替代源
     for sub in ("eFreebies", "freebies", "deals", "selfhosted",
                 "LocalLLaMA", "opensource", "VPS", "webhosting"):
@@ -250,9 +287,10 @@ def extra_items():
     for acc in ("Google", "Microsoft", "Adobe", "canva",
                 "VonBeau", "Hunt4Freebies", "dotey", "op7418", "Khazix0918"):
         root = None
-        for host in ("nitter.cf", "nitter.gq", "xitter.cf", "xitter.gq",
+        # xcopy.uk 是 2027-01-01 实测唯一 plain RSS 能通的镜像，放最前
+        for host in ("xcopy.uk", "nitter.cf", "nitter.gq", "xitter.cf", "xitter.gq",
                      "teapaw.org", "teapawt.net", "teapawt.org",
-                     "nitter.mizuki.st", "nitter.cz"):
+                     "nitter.netbub.com", "nitter.mizuki.st", "nitter.cz"):
             try:
                 root = ET.fromstring(fetch(f"https://{host}/{acc}/rss", timeout=15))
                 break
@@ -262,17 +300,18 @@ def extra_items():
             print(f"[X:{acc}] all mirrors fail")
             continue
         kept = 0
-        for e in root.iter("item"):
+        entries = sorted(root.iter("item"), key=lambda e: parse_ts(e.findtext("pubDate") or ""), reverse=True)
+        for e in entries:
             if kept >= 3:
                 break
             title = clean(re.sub(r"https?://\S+", " ", e.findtext("title") or ""), 120)
             desc = clean(re.sub(r"https?://\S+", " ", e.findtext("description") or ""))
             guid = (e.findtext("guid") or "").strip()
             ts = parse_ts(e.findtext("pubDate") or "")
-            if not title or not guid or title.startswith(("Pinned:", "R to @", "RT by @")):
+            if not title or not guid or title.startswith(("Pinned:", "R to @")):
                 continue
             blob = title + " " + desc
-            if not ((FREE.search(blob) or AI_SKILL.search(blob)) and RELEVANT.search(blob)):
+            if not ((OFFER.search(blob) or AI_SKILL.search(blob)) and RELEVANT.search(blob)):
                 continue
             it = make(title, f"https://x.com/{acc}/status/{guid}", "X", ts, desc)
             if it:
@@ -401,6 +440,18 @@ def main():
     if len(final) < TARGET_MIN:
         for it in medium_items:
             if len(final) >= TARGET_MIN:
+                break
+            take(it)
+    # 第四遍仍不足 40：相关主题即可补位（游戏/影视/热搜/买卖等硬垃圾仍由 junk 剔）
+    if len(final) < 40:
+        weak_items = [it for it in deduped if id(it) not in chosen
+                      and RELEVANT.search(it["title"] + " " + it.get("summary", ""))
+                      and not GAME.search(it["title"] + it.get("summary", ""))
+                      and not JUNK.search(it["title"] + it.get("summary", ""))
+                      and it.get("type") != "热搜"]
+        weak_items.sort(key=lambda x: (score(x), x["ts"]), reverse=True)
+        for it in weak_items:
+            if len(final) >= 40:
                 break
             take(it)
     final.sort(key=lambda x: (score(x), x["ts"]), reverse=True)
