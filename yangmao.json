@@ -1,7 +1,7 @@
 {
-  "version": 556,
-  "updatedAt": "2027-01-01T12:42:54+08:00",
-  "fingerprint": "3d4e25b154481c8a2df4bc5cf64283e45d9f975b8f43454af0f5890f16b0c6b1",
+  "version": 557,
+  "updatedAt": "2027-01-01T13:44:01+08:00",
+  "fingerprint": "2ff42cdb5f79e27bc6a70f4597fa26b7439f08745d81354ff00ede87bd1d0ed3",
   "items": [
     {
       "id": "28b1605f6fdf",
@@ -42,8 +42,21 @@
       "expiry": "",
       "ts": 1798772439,
       "fetched_at": 1798774803,
-      "summary": "#AI新鲜事 #数码 #非P0兴趣规则调度 #产品对比-观感专项 #通用内容生产v106 #CMP-03-观感专项",
+      "summary": "#非P0兴趣规则调度 #数码 #AI新鲜事 #产品对比-观感专项 #通用内容生产v106 #CMP-03-观感专项",
       "summary_zh": "#数码 #AI新鲜事 #非P0兴趣规则调度 #通用内容生产v106 #产品对比-观感专项 #CMP-03-观感专项"
+    },
+    {
+      "id": "cdbd917ec6ad",
+      "title": "小火箭/Clash订阅导入教程：免费订阅链接怎么用，转换工具基础模式一步生成，纯小白照着点就行｜Clash Shadowrocket Tutorial",
+      "url": "https://www.youtube.com/watch?v=_SOmnZH0I_Q",
+      "source": "YouTube",
+      "type": "羊毛",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798771357,
+      "fetched_at": 1798782157,
+      "summary": ""
     },
     {
       "id": "042f96b12a7f",
@@ -56,7 +69,7 @@
       "expiry": "2027-01-14",
       "ts": 1798765547,
       "fetched_at": 1798768371,
-      "summary": "#AI新鲜事 #数码 #其他-观感专项 #P0兴趣规则调度 #通用内容生产v110",
+      "summary": "#其他-观感专项 #数码 #AI新鲜事 #P0兴趣规则调度 #通用内容生产v110",
       "summary_zh": "#其他-观感专项 #数码 #AI新鲜事 #P0兴趣规则调度 #通用内容生产v110"
     },
     {
@@ -70,7 +83,7 @@
       "expiry": "",
       "ts": 1798764544,
       "fetched_at": 1798768371,
-      "summary": "#AI新鲜事 #数码 #非P0兴趣规则调度 #通用内容生产v102 #产品对比-观感专项",
+      "summary": "#非P0兴趣规则调度 #通用内容生产v102 #数码 #AI新鲜事 #产品对比-观感专项",
       "summary_zh": "#非P0兴趣规则调度 #通用内容生产v102 #数码 #AI新鲜事 #产品对比-观感专项"
     },
     {
@@ -82,7 +95,7 @@
       "category": "AI额度与工具",
       "price": "免费",
       "expiry": "",
-      "ts": 1798760484,
+      "ts": 1798760557,
       "fetched_at": 1798764219,
       "summary": "",
       "title_zh": "12 个最佳 Google AI 技巧：9 使用免费计划"
@@ -540,19 +553,6 @@
       "title_zh": "If your drive dies today, what do you lose? A free tool that tells you：“我已备份所有内容”通常意味着“我想我已备份”。当有一天你发现开车无法启动时，就已经太晚了。头撞"
     },
     {
-      "id": "2b0fd22e580b",
-      "title": "别再付费订阅了！2027年免费AI工具这样选，办公学习全搞定",
-      "url": "https://www.youtube.com/watch?v=NSSJEBdbzuY",
-      "source": "YouTube",
-      "type": "羊毛",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798724619,
-      "fetched_at": 1798733862,
-      "summary": ""
-    },
-    {
       "id": "609a0d1f936e",
       "title": "注册每天免费领取一亿token，DeepSeek-V4.1-flash-1214模型可用",
       "url": "https://www.nodeseek.com/post-1171643-1",
@@ -623,6 +623,21 @@
       "title_zh": "Show HN：Rebut – $0-LLM Rust 门来捕获弱或被篡改的 AI 编写的测试"
     },
     {
+      "id": "18b6658b4291",
+      "title": "免费服务清单更新：Add Cronlark for Monitoring",
+      "url": "https://github.com/ripienaar/free-for-dev/commit/83df55f4734598a22408b706f06c02e05f10cf0c",
+      "source": "free-for-dev",
+      "type": "羊毛",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798713489,
+      "fetched_at": 1798782157,
+      "summary": "Add Cronlark for Monitoring",
+      "summary_zh": "添加Cronlark进行监控",
+      "title_zh": "免费服务清单更新：添加Cronlark进行监控"
+    },
+    {
       "id": "ff838ef0ed54",
       "title": "Claude pricing explained: Free, Pro, Max, Ultra, Team and API",
       "url": "https://dev.to/geekspark/claude-pricing-explained-free-pro-max-ultra-team-and-api-38o7",
@@ -664,7 +679,7 @@
       "fetched_at": 1798698008,
       "summary": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning（开源项目，免费使用）",
       "title_zh": "OpenBMB/VoxCPM：VoxCPM2：用于多语言语音生成、创意语音设计和逼真 C 的无分词器 TTS",
-      "zh_fail_at": 1798778484
+      "zh_fail_at": 1798782157
     },
     {
       "id": "739694ac9d5c",
@@ -1270,6 +1285,19 @@
       "summary_zh": "免费 API 中转站导航 | 免费/公益大模型 API 中转站与额度清单 | Free API Gateway Directory | Free/Community AI API Gateway and Credits List"
     },
     {
+      "id": "076d2832a112",
+      "title": "普通人入局动漫变现的2个低成本玩法｜用AI重做100个传统小生意【第2期】｜GPT-6.3实操｜AI副业AI搞钱",
+      "url": "https://www.youtube.com/watch?v=dLxGhPEHYiE",
+      "source": "YouTube",
+      "type": "羊毛",
+      "category": "AI技巧与变现",
+      "price": "",
+      "expiry": "",
+      "ts": 1798609357,
+      "fetched_at": 1798698008,
+      "summary": ""
+    },
+    {
       "id": "fd1b557cfd9f",
       "title": "Kamlesh-s-Organization/ai-engineering-dotnet：A free 12 week course to learn AI engineering in C#",
       "url": "https://github.com/Kamlesh-s-Organization/ai-engineering-dotnet",
@@ -1283,34 +1311,6 @@
       "summary": "A free 12 week course to learn AI engineering in C#",
       "title_zh": "Kamlesh-s-Organization/ai-engineering-dotnet：为期 12 周的免费课程，用于学习 C# 人工智能工程",
       "summary_zh": "为期 12 周的免费课程，用于学习 C# 人工智能工程"
-    },
-    {
-      "id": "076d2832a112",
-      "title": "普通人入局动漫变现的2个低成本玩法｜用AI重做100个传统小生意【第2期】｜GPT-6.3实操｜AI副业AI搞钱",
-      "url": "https://www.youtube.com/watch?v=dLxGhPEHYiE",
-      "source": "YouTube",
-      "type": "羊毛",
-      "category": "AI技巧与变现",
-      "price": "",
-      "expiry": "",
-      "ts": 1798605684,
-      "fetched_at": 1798698008,
-      "summary": ""
-    },
-    {
-      "id": "f884fb41eb9e",
-      "title": "免费服务清单更新：docs: remove mockfly tool after they stopped the free tier",
-      "url": "https://github.com/ripienaar/free-for-dev/commit/5a21649425589108b61c8fbf81da0cd57743049c",
-      "source": "free-for-dev",
-      "type": "羊毛",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798592756,
-      "fetched_at": 1798608475,
-      "summary": "docs: remove mockfly tool after they stopped the free tier",
-      "title_zh": "免费服务清单更新：文档：在停止免费层后删除mockfly工具",
-      "summary_zh": "文档：在停止免费层后删除mockfly工具"
     },
     {
       "id": "4fa2354892c8",
@@ -1498,7 +1498,7 @@
       "category": "AI技巧与变现",
       "price": "",
       "expiry": "",
-      "ts": 1798432884,
+      "ts": 1798436557,
       "fetched_at": 1798698008,
       "summary": ""
     },
