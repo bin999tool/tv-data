@@ -164,6 +164,11 @@ def make(title, url, source, ts, summary=""):
     title, summary = clean(title, 120), clean(summary)
     if not title or not url or ts < NOW - WEEK:
         return None
+    # 页面只留近3天：X/Reddit旧帖进items也看不见，只收近3天
+    if source in ("X", "Reddit", "Linux.do") and ts < NOW - 3*86400:
+        return None
+    if source in ("X", "Reddit", "Linux.do") and not title.startswith(f"【{source}】"):
+        title = f"【{source}】" + title
     it = {"id": hashlib.sha1(url.strip().encode()).hexdigest()[:12], "title": title,
           "url": url.strip(), "source": source, "type": "羊毛",
           "category": classify(title, summary), "price": "免费" if FREE.search(title + summary) else "",
@@ -229,32 +234,43 @@ def _intake(items, mode):
 
 
 def linuxdo_items():
-    """Linux.do 直连被 Cloudflare 拦机房 IP（GH Actions/VM 实测 403）。
-    多路兜底：直连福利版 -> Feedly 中转（cloud.feedly.com 公开 streams 接口）-> 直连 latest。
-    Feedly 缓存可能旧，make() 的一周过滤会挡掉过期条目，不会把旧帖当新帖。"""
-    items = rss("https://linux.do/c/welfare/36.rss", "Linux.do", need_free=False)
-    if items:
-        return items
+    """Linux.do直连被Cloudflare拦机房IP。Feedly中转优先(实测200)，rss2json备，直连兜底。"""
+    for attempt in range(3):
+        try:
+            u="https://api.rss2json.com/v1/api.json?rss_url="+urllib.parse.quote("https://linux.do/c/welfare/36.rss",safe="")
+            doc=json.loads(fetch(u));out=[]
+            for e in doc.get("items",[]):
+                it=make(e.get("title",""),e.get("link",""),"Linux.do",parse_ts(e.get("pubDate","")),e.get("description",""))
+                if it: out.append(it)
+            print(f"[Linux.do:rss2json] {len(out)} raw")
+            if out: return out
+        except Exception as e:
+            print(f"[Linux.do:rss2json] fail: {e}")
+            import time;time.sleep(8)
+    for attempt in range(1):
+        try:
+            stream=urllib.parse.quote("feed/https://linux.do/c/welfare/36.rss",safe="")
+            doc=json.loads(fetch(f"https://feedly.com/v3/streams/contents?count=30&streamId={stream}"));out=[]
+            for e in doc.get("items",[]):
+                link=next((a["href"] for a in e.get("alternate",[]) if a.get("href")),"")
+                it=make(e.get("title",""),link,"Linux.do",int(e.get("published",NOW*1000))//1000,(e.get("summary") or {}).get("content",""))
+                if it: out.append(it)
+            print(f"[Linux.do:feedly] {len(out)} raw")
+            if out: return out
+        except Exception as e:
+            print(f"[Linux.do:feedly] fail: {e}")
+            if attempt==0:
+                import time;time.sleep(5)
     try:
-        stream = urllib.parse.quote("feed/https://linux.do/c/welfare/36.rss", safe="")
-        doc = json.loads(fetch(f"https://cloud.feedly.com/v3/streams/contents?count=30&streamId={stream}"))
-        out = []
-        for e in doc.get("items", []):
-            link = ""
-            for a in e.get("alternate", []):
-                if a.get("href"):
-                    link = a["href"]; break
-            desc = (e.get("summary") or {}).get("content", "")
-            ts = int(e.get("published", NOW * 1000)) // 1000
-            it = make(e.get("title", ""), link, "Linux.do", ts, desc)
-            if it:
-                out.append(it)
-        print(f"[Linux.do:feedly] {len(out)} raw")
-        if out:
-            return out
-    except Exception as e:
-        print(f"[Linux.do:feedly] fail: {e}")
-    return rss("https://linux.do/latest.rss", "Linux.do", need_free=False)
+        u="https://api.rss2json.com/v1/api.json?rss_url="+urllib.parse.quote("https://linux.do/c/welfare/36.rss",safe="")
+        doc=json.loads(fetch(u));out=[]
+        for e in doc.get("items",[]):
+            it=make(e.get("title",""),e.get("link",""),"Linux.do",parse_ts(e.get("pubDate","")),e.get("description",""))
+            if it: out.append(it)
+        print(f"[Linux.do:rss2json] {len(out)} raw")
+        if out: return out
+    except Exception as e: print(f"[Linux.do:rss2json] fail: {e}")
+    return rss("https://linux.do/c/welfare/36.rss","Linux.do",need_free=False)
 
 def extra_items():
     out = []
@@ -284,8 +300,10 @@ def extra_items():
         items = rss(f"https://openrss.org/feed/www.reddit.com/r/{sub}/new", "Reddit", need_free=False)
         out += _intake(items, "forum")
     # X（Wang 指定）：公开镜像订官方/线报账号，镜像多备几个，入选放宽到免费+相关
-    for acc in ("Google", "Microsoft", "Adobe", "canva",
-                "VonBeau", "Hunt4Freebies", "dotey", "op7418", "Khazix0918"):
+    for acc in ("Google", "Microsoft", "Adobe", "canva", "OpenAI", "AnthropicAI",
+                "Cloudflare", "github", "nvidia", "huggingface",
+                "VonBeau", "Hunt4Freebies", "dotey", "op7418", "Khazix0918",
+                "freebies", "deals", "ProductHunt"):
         root = None
         # xcopy.uk 是 2027-01-01 实测唯一 plain RSS 能通的镜像，放最前
         for host in ("xcopy.uk", "nitter.cf", "nitter.gq", "xitter.cf", "xitter.gq",
@@ -398,7 +416,10 @@ def main():
                     if not it.get(k) and prev.get(k):
                         it[k] = prev[k]
             pool[key] = it
-    deduped = list(pool.values())
+    deduped = [it for it in pool.values() if not (it.get("source") in ("X","Reddit","Linux.do") and it.get("ts",0) < NOW-3*86400)]
+    for it in deduped:
+        if it.get("source") in ("X","Reddit","Linux.do") and not it["title"].startswith(f"【{it['source']}】"):
+            it["title"]=f"【{it['source']}】"+it["title"]
     strong_items = [it for it in deduped if not junk(it)]
     medium_items = [it for it in deduped if junk(it) and not junk(it, allow_medium=True)]
     items = strong_items + medium_items
@@ -454,7 +475,8 @@ def main():
             if len(final) >= 40:
                 break
             take(it)
-    final.sort(key=lambda x: (score(x), x["ts"]), reverse=True)
+    # X/Reddit置顶可见（Wang指定源），其余按价值分
+    final.sort(key=lambda x: (x["source"] in ("X", "Reddit", "Linux.do"), score(x), x["ts"]), reverse=True)
     print(f"tiers: strong={len(strong_items)} medium={len(medium_items)} final={len(final)}")
     if len(final) < 3:
         print("too few after refine; keep old")
