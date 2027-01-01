@@ -1,7 +1,10 @@
 #!/usr/bin/env python3
 """朋友圈精选层（2027-01-01 Wang 定）：在原抓取后补官方/大论坛/Reddit/X，
 剔垃圾、修分类摘要、按价值分排序、总量压到 60 条。仅标准库，失败不毁旧数据。
-同日再收紧：Bloop/游戏平台/象棋/热搜/影视等弱相关全剔，只留强相关。"""
+同日再收紧：Bloop/游戏平台/象棋/热搜/影视等弱相关全剔。
+同日晚修正条数太少/新源没进来：Reddit 官方 RSS 已停改 OpenRSS、Linux.do 改
+福利羊毛版 RSS、入选信号放宽、强相关不够时中档相关补位到约 45 条、
+给 Reddit/X/大论坛/官方留名额保多样性。"""
 import datetime, email.utils, hashlib, html, json, re, sys
 import urllib.parse, urllib.request, xml.etree.ElementTree as ET
 
@@ -15,7 +18,7 @@ STRONG = re.compile(r"(免费额度|送额度|free\s+[\w/ ]{0,24}?credits?|givea
 JUNK = re.compile(
     r"(gpt-?6|gemini\s*4\s*neon|gpt-?5\.5|claude\s*5\b|免费机场|机场订阅|节点订阅分享|"
     r"先充值|充值\s*1\s*元|充\s*1\s*元|首充|费用问题|收费吗|多少钱一个月|"
-    r"代充|代付|母号|拼车|合租|出售|转让|求购|收购|加群|入群|电报频道|telegram\s*频道|"
+    r"代充|代付|母号|拼车|合租|出售|转让|求购|收购|加群|入群|电报频道|telegram\s*频道|porn|成人视频|色情|"
     r"付费课程|买课|报名费|学费|私教|代认证|包过|验卡|绑卡才能|需要绑卡|credit\s+card\s+required)", re.I)
 QUESTION = re.compile(r"^(ask\s*hn|what|how|why|which|请问|求助|有没有|怎么|如何|哪个好|求推荐|looking\s+for|request\s+for|.*[？?]\s*$)|求帮|求一个|求推荐|is\s+this\s+any\s+good|sponsorship\s+request", re.I)
 BRAND = re.compile(r"(google|microsoft|adobe|canva|openai|anthropic|amazon|aws|azure|cloudflare|github|nvidia|apple|meta|阿里|腾讯|字节|百度|华为)", re.I)
@@ -37,7 +40,10 @@ WEAK = re.compile(
     r"outlaws?\b|立法|法规|政策新闻|ai\s*健身|fitness|trading\s+rules|ai\s*trader|"
     r"\bcourse\b|课程|培训班|ebook|电子书|暗房|darkroom|star\s*\d+\s*并拿到赞助|"
     r"path\s*tracer|ray\s*tracing|low-poly|landmarks?|article\s+reader|voice\s+reader|"
-    r"took\s+down|vpn\s+management|looking\s+for\s+feedback|删了吧|感觉还不如)", re.I)
+    r"took\s+down|vpn\s+management|looking\s+for\s+feedback|删了吧|感觉还不如|"
+    r"播放器|media\s+player|authorization\s+fails|oauth.*fails|报错求助|求助帖)", re.I)
+# 入选信号（比 FREE 宽）：论坛羊毛帖常只写送/抽/兑换码/公益站，不写免费二字
+OFFER = re.compile(r"(免费|free|白嫖|羊毛|送\s*\d|赠送|抽奖|抽\s*\d+\s*(个|份|名)|兑换码|注册码|邀请码|额度|credits?|token|试用|体验卡|公益站|学生.*(免费|认证|优惠)|0\s*元|零元|\$\s*0|giveaway|限时|注册送|新用户|首月|永久免费|always\s+free)", re.I)
 RELEVANT = re.compile(r"(ai\b|人工智能|大模型|模型|token|\bapi\b|gpt|claude|gemini|deepseek|llm|chatgpt|openai|anthropic|额度|credits?|配音|tts|语音合成|声音克隆|视频生成|ai\s*视频|vids|\bgpu\b|显卡|算力|h100|a100|4090|cuda|tpu|vps|云服务器|云主机|免费主机|虚拟主机|hosting|云电脑|ec2|ecs|域名|domain|ssl|证书|建站|wordpress|dns|cloudflare|对象存储|存储桶|数据库|database|ai\s*(技巧|变现|赚钱|副业|搞钱|教程)|提示词)", re.I)
 
 def strong_relevant(blob, source=""):
@@ -71,6 +77,18 @@ def strong_relevant(blob, source=""):
     if source.endswith("官方") and STRONG.search(blob):
         return True
     return False
+def medium_relevant(blob, source=""):
+    """中档相关（强相关不够 45 条时补位）：相关主题 + 可领/可用信号。
+    例: 开源 TTS/生图工具、免费档清单、学生免费、公益站、免费域名/主机经验帖。
+    游戏/影视/热搜/提问/买卖仍由 junk() 先剔，不靠这里放行。"""
+    if not RELEVANT.search(blob):
+        return False
+    if OFFER.search(blob) or FREE.search(blob):
+        return True
+    if re.search(r"(开源|open[-\s]?source|自托管|self-hosted|docker|nas|本地部署)", blob, re.I) \
+            and re.search(r"(ai\b|模型|tts|配音|生图|视频生成|llm|gpt|claude|gemini|浏览器|服务器|主机)", blob, re.I):
+        return True
+    return False
 QUOTA = re.compile(r"(\d+\s*(条|次|个|token|tokens|credits?|美元|刀|\$|元|gb|tb|核|g内存)|额度|quota|credits?)", re.I)
 NOCARD = re.compile(r"(免绑卡|不用绑卡|无需绑卡|no\s+credit\s+card|免注册|无需注册|no\s+sign[- ]?up|免手机|不用手机号)", re.I)
 AI_SKILL = re.compile(r"(ai\s*(技巧|变现|赚钱|副业|搞钱|教程)|提示词\s*(技巧|教程))", re.I)
@@ -79,9 +97,16 @@ SOURCE_W = {"Google官方": 30, "Microsoft官方": 28, "Adobe官方": 26, "Canva
             "Slickdeals": 14, "Discourse Meta": 10, "Reddit": 13, "X": 15,
             "YouTube": 10, "NodeSeek": 9, "GitHub热门": 8, "V2EX": 7,
             "Product Hunt": 7, "Hacker News": 6, "什么值得买": 1, "Dev.to": 2, "Lobsters": 2}
-SOURCE_CAP = {"什么值得买": 3, "Dev.to": 3, "Lobsters": 3, "LowEndTalk": 4,
-              "Reddit": 8, "X": 10, "Linux.do": 8, "美卡论坛": 5, "Slickdeals": 6,
-              "NodeSeek": 8, "V2EX": 7, "YouTube": 8, "Telegram": 6}
+SOURCE_CAP = {"什么值得买": 3, "Dev.to": 3, "Lobsters": 3, "LowEndTalk": 6,
+              "Reddit": 12, "X": 12, "Linux.do": 12, "美卡论坛": 6, "Slickdeals": 8,
+              "NodeSeek": 10, "V2EX": 8, "YouTube": 8, "Telegram": 6,
+              "GitHub": 8, "GitHub热门": 8, "Discourse Meta": 4}
+# 保多样性名额：这些源只要有合格条目，先留这么多，免得被 NodeSeek/GitHub 挤没
+SOURCE_RESERVE = {"Reddit": 6, "X": 6, "Linux.do": 6, "Google官方": 3,
+                  "Microsoft官方": 2, "Adobe官方": 2, "Canva官方": 2,
+                  "美卡论坛": 3, "Slickdeals": 3}
+TARGET_MIN = 45   # 强相关不够时中档补位到这个数
+TARGET_MAX = 60
 
 def fetch(url, timeout=20):
     req = urllib.request.Request(url, headers=H)
@@ -186,29 +211,48 @@ def rss(url, source, need_free=True):
     print(f"[{source}] {len(out)} raw")
     return out
 
+def _intake(items, mode):
+    """新源入选过滤。mode: official=免费+相关; forum=相关+可领信号; strong=强信号+相关。
+    以前只认 STRONG，普通 Free 帖/送额度帖全被挡，新源一条进不来。"""
+    out = []
+    for i in items:
+        blob = i["title"] + " " + i["summary"]
+        if mode == "official":
+            ok = (FREE.search(blob) or STRONG.search(blob)) and RELEVANT.search(blob)
+        elif mode == "strong":
+            ok = STRONG.search(blob) and RELEVANT.search(blob)
+        else:
+            ok = RELEVANT.search(blob) and (OFFER.search(blob) or AI_SKILL.search(blob))
+        if ok:
+            out.append(i)
+    return out
+
 def extra_items():
     out = []
-    # 大厂官方源：只收带免费信号的活动，失败静默
-    out += rss("https://www.blog.google/rss/", "Google官方")
-    out += rss("https://workspaceupdates.googleblog.com/feeds/posts/default?alt=rss", "Google官方")
-    out += rss("https://blogs.microsoft.com/feed/", "Microsoft官方")
-    out += rss("https://blog.adobe.com/en/feed.xml", "Adobe官方")
-    out += rss("https://www.canva.com/newsroom/feed/", "Canva官方")
-    # 大型知名论坛：公开 RSS，仍须免费/AI技巧信号
-    out += rss("https://linux.do/latest.rss", "Linux.do")
-    out += rss("https://www.uscardforum.com/latest.rss", "美卡论坛")
-    out += rss("https://meta.discourse.org/latest.rss", "Discourse Meta")
-    out += rss("https://slickdeals.net/newsearch.php?searchin=first&forumchoice%5B%5D=4&rss=1", "Slickdeals")
-    # Reddit（Wang 指定）：公开 RSS，多版块，强免费信号才收，单源封顶
+    # 大厂官方源：博客很少写免费二字，入选改免费信号+相关主题，失败静默
+    for url, src in (("https://www.blog.google/rss/", "Google官方"),
+                     ("https://workspaceupdates.googleblog.com/feeds/posts/default?alt=rss", "Google官方"),
+                     ("https://blogs.microsoft.com/feed/", "Microsoft官方"),
+                     ("https://blog.adobe.com/en/feed.xml", "Adobe官方"),
+                     ("https://www.canva.com/newsroom/feed/", "Canva官方")):
+        out += _intake(rss(url, src, need_free=False), "official")
+    # 大型知名论坛：Linux.do 抓福利羊毛版（latest 是杂谈洪流，羊毛帖被冲没）
+    out += _intake(rss("https://linux.do/c/welfare/36.rss", "Linux.do", need_free=False), "forum")
+    out += _intake(rss("https://www.uscardforum.com/latest.rss", "美卡论坛", need_free=False), "forum")
+    out += _intake(rss("https://meta.discourse.org/latest.rss", "Discourse Meta", need_free=False), "strong")
+    out += _intake(rss("https://slickdeals.net/newsearch.php?searchin=first&forumchoice%5B%5D=4&rss=1", "Slickdeals", need_free=False), "forum")
+    # Reddit（Wang 指定）：官方 RSS 已于 2026-11 停服（.rss 回 404 空），改 OpenRSS 替代源
     for sub in ("eFreebies", "freebies", "deals", "selfhosted",
-                "LocalLLaMA", "opensource", "VPS"):
-        items = rss(f"https://www.reddit.com/r/{sub}/new.rss", "Reddit")
-        out += [i for i in items if STRONG.search(i["title"] + " " + i["summary"])]
-    # X（Wang 指定）：公开镜像订官方/线报账号，强信号才收
+                "LocalLLaMA", "opensource", "VPS", "webhosting"):
+        items = rss(f"https://openrss.org/feed/www.reddit.com/r/{sub}/new", "Reddit", need_free=False)
+        out += _intake(items, "forum")
+    # X（Wang 指定）：公开镜像订官方/线报账号，镜像多备几个，入选放宽到免费+相关
     for acc in ("Google", "Microsoft", "Adobe", "canva",
                 "VonBeau", "Hunt4Freebies", "dotey", "op7418", "Khazix0918"):
         root = None
-        for host in ("nitter.cf", "nitter.gq", "xitter.cf", "teapaw.org"):
+        for host in ("nitter.cf", "nitter.gq", "xitter.cf", "xitter.gq",
+                     "teapaw.org", "teapawt.net", "teapawt.org",
+                     "nitter.mizuki.st", "nitter.cz"):
             try:
                 root = ET.fromstring(fetch(f"https://{host}/{acc}/rss", timeout=15))
                 break
@@ -227,7 +271,8 @@ def extra_items():
             ts = parse_ts(e.findtext("pubDate") or "")
             if not title or not guid or title.startswith(("Pinned:", "R to @", "RT by @")):
                 continue
-            if not (STRONG.search(title + desc) or AI_SKILL.search(title + desc)):
+            blob = title + " " + desc
+            if not ((FREE.search(blob) or AI_SKILL.search(blob)) and RELEVANT.search(blob)):
                 continue
             it = make(title, f"https://x.com/{acc}/status/{guid}", "X", ts, desc)
             if it:
@@ -236,7 +281,7 @@ def extra_items():
         print(f"[X:{acc}] {kept} raw")
     return out
 
-def junk(it):
+def junk(it, allow_medium=False):
     blob = it["title"] + " " + it.get("summary", "")
     # 热搜全剔（豆瓣热搜电影/剧集等弱相关，Wang 2027-01-01 再收紧），不再豁免
     if it.get("type") == "热搜" or it.get("category") == "热搜" or "热搜" in it.get("source", ""):
@@ -255,10 +300,13 @@ def junk(it):
     # Show HN / HN 小工具、装修家居等不相干一律剔（Wang 2027-01-01）
     if re.search(r"(show\s*hn|装修|家居|家装|室内设计|renovation|interior\s*design|home\s*design)", blob, re.I):
         return True
-    # 只强相关：沾边话题（cloud/server/api/model 单词）不算，必须过 strong_relevant
+    # 相关性门槛：先强相关；补位轮次 allow_medium 时中档相关也可进
     if not strong_relevant(blob, it.get("source", "")):
-        return True
-    if QUESTION.search(it["title"].strip()) and not STRONG.search(blob):
+        if not (allow_medium and medium_relevant(blob, it.get("source", ""))):
+            return True
+    # 提问/求助帖剔（哪怕标题带免费优惠，如“免费1个月怎么支付求支招”）；
+    # 明确是活动公告（注册送/领取入口）的不算提问
+    if QUESTION.search(it["title"].strip()) and not re.search(r"(注册送|领取入口|活动入口|免费领取|限时免费领)", blob):
         return True
     # 文章类无明确 offer 不收（Dev.to 无名小工具等）
     if it["source"] in ("Dev.to", "Lobsters", "什么值得买") and not STRONG.search(blob):
@@ -311,7 +359,10 @@ def main():
                     if not it.get(k) and prev.get(k):
                         it[k] = prev[k]
             pool[key] = it
-    items = [it for it in pool.values() if not junk(it)]
+    deduped = list(pool.values())
+    strong_items = [it for it in deduped if not junk(it)]
+    medium_items = [it for it in deduped if junk(it) and not junk(it, allow_medium=True)]
+    items = strong_items + medium_items
     for it in items:
         if it.get("type") != "热搜":
             it["category"] = classify(it["title"], it.get("summary", ""))
@@ -323,16 +374,37 @@ def main():
                 it["summary"] = vs or clean(re.sub(r"#\S+", "", summ))
                 if it.get("summary_zh") and len(re.findall(r"#\S+", it["summary_zh"])) >= 3:
                     it["summary_zh"] = it["summary"]
-    items.sort(key=lambda x: (score(x), x["ts"]), reverse=True)
-    counts, final = {}, []
-    for it in items:
-        cap = SOURCE_CAP.get(it["source"], 10)
-        if counts.get(it["source"], 0) >= cap:
-            continue
+    strong_items.sort(key=lambda x: (score(x), x["ts"]), reverse=True)
+    medium_items.sort(key=lambda x: (score(x), x["ts"]), reverse=True)
+    counts, final, chosen = {}, [], set()
+    def take(it):
+        if id(it) in chosen or len(final) >= TARGET_MAX:
+            return False
+        if counts.get(it["source"], 0) >= SOURCE_CAP.get(it["source"], 10):
+            return False
+        chosen.add(id(it))
         counts[it["source"]] = counts.get(it["source"], 0) + 1
         final.append(it)
-        if len(final) >= 60:
-            break
+        return True
+    # 第一遍保名额：Reddit/X/大论坛/官方先留位，免得被旧源挤没看不到
+    for src, quota in SOURCE_RESERVE.items():
+        n = 0
+        for it in strong_items + medium_items:
+            if n >= quota:
+                break
+            if it["source"] == src and take(it):
+                n += 1
+    # 第二遍强相关按价值分填
+    for it in strong_items:
+        take(it)
+    # 第三遍强相关不够 TARGET_MIN 时中档补位（保 40-60 条质量，不凑垃圾）
+    if len(final) < TARGET_MIN:
+        for it in medium_items:
+            if len(final) >= TARGET_MIN:
+                break
+            take(it)
+    final.sort(key=lambda x: (score(x), x["ts"]), reverse=True)
+    print(f"tiers: strong={len(strong_items)} medium={len(medium_items)} final={len(final)}")
     if len(final) < 3:
         print("too few after refine; keep old")
         return 1
