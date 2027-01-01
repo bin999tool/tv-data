@@ -1,7 +1,7 @@
 {
-  "version": 578,
-  "updatedAt": "2027-01-01T18:30:28+08:00",
-  "fingerprint": "246c25ba604d56dc8724a5cb6f308951607c1c20c2a886d3c90aad8ef235e2f7",
+  "version": 580,
+  "updatedAt": "2027-01-01T18:42:39+08:00",
+  "fingerprint": "f224f42683ac96bcf60b8936449114bf4f81f4e25c6e898a19e20e0bce7db22a",
   "items": [
     {
       "id": "81ff2336a0b4",
@@ -27,8 +27,10 @@
       "price": "",
       "expiry": "",
       "ts": 1798705996,
-      "fetched_at": 1798799407,
-      "summary": "after my last thread on local coding agents on a 12GB desktop GPU, two follow-up questions kept coming up in the comments: how well offline local coding agents actually hold up on "
+      "fetched_at": 1798800135,
+      "summary": "after my last thread on local coding agents on a 12GB desktop GPU, two follow-up questions kept coming up in the comments: how well offline local coding agents actually hold up on ",
+      "title_zh": "【Reddit】在后台运行的长编码代理任务（从手机检查）与在 Apple Silicon Mac 上完全离线运行",
+      "summary_zh": "在我上一篇关于 12GB 桌面 GPU 上的本地编码代理的帖子之后，评论中不断出现两个后续问题：离线本地编码代理实际上保持得如何"
     },
     {
       "id": "5e9d860edf07",
@@ -54,8 +56,10 @@
       "price": "",
       "expiry": "",
       "ts": 1798578169,
-      "fetched_at": 1798799407,
-      "summary": "🚨 Only a few more days to enter the Details 👇 GitHub (@github) Today is GitHub Copilot Day! To celebrate, we’re giving away $200 in GitHub Shop credit to 20 winners 🎉 To enter: 1."
+      "fetched_at": 1798800135,
+      "summary": "🚨 Only a few more days to enter the Details 👇 GitHub (@github) Today is GitHub Copilot Day! To celebrate, we’re giving away $200 in GitHub Shop credit to 20 winners 🎉 To enter: 1.",
+      "title_zh": "【X】🚨 只需几天时间即可参加 #CopilotFusionSweepstakes，并有机会赢得 200 美元的 GitHub 商店积分！细节",
+      "summary_zh": "🚨 距离进入详细信息还有几天时间 👇 GitHub (@github) 今天是 GitHub Copilot Day！为了庆祝，我们将向 20 名获奖者赠送 200 美元的 GitHub 商店积分 🎉 参与方式： 1."
     },
     {
       "id": "e51e9b64bf33",
@@ -67,8 +71,10 @@
       "price": "",
       "expiry": "",
       "ts": 1798729700,
-      "fetched_at": 1798799407,
-      "summary": "How do you feel about model efficiency? For everyday searches, the kind of thing you’d normally just Google, I think models should be efficient and right. I made Moon-Beam at Tabli"
+      "fetched_at": 1798800135,
+      "summary": "How do you feel about model efficiency? For everyday searches, the kind of thing you’d normally just Google, I think models should be efficient and right. I made Moon-Beam at Tabli",
+      "title_zh": "【Reddit】我制作了一个模型，可以减少完成令牌（中位数 894 → 617，均为 8B MoE）—— Tablinum Moon-Beam 1.5",
+      "summary_zh": "您对模型效率有何看法？对于日常搜索，通常只是谷歌搜索，我认为模型应该是高效且正确的。我在 Tabli 做了月光"
     },
     {
       "id": "b0b6944be90f",
@@ -80,8 +86,10 @@
       "price": "",
       "expiry": "",
       "ts": 1798706897,
-      "fetched_at": 1798799407,
-      "summary": "GitHub open-source repository: Model weights: In-depth technical explanation in Chinese, written by the author: • Global KV Cache GPU memory usage reduced by 90% • Retains 95.5% of"
+      "fetched_at": 1798800135,
+      "summary": "GitHub open-source repository: Model weights: In-depth technical explanation in Chinese, written by the author: • Global KV Cache GPU memory usage reduced by 90% • Retains 95.5% of",
+      "title_zh": "【Reddit】号称彻底解决KV Cache挑战的中国研究员蔡泽凡已正式开源",
+      "summary_zh": "GitHub 开源仓库：模型权重：中文深度技术讲解，作者撰写： • Global KV Cache GPU 内存占用减少 90% • 保留 95.5%"
     },
     {
       "id": "23789419e2e3",
@@ -93,7 +101,7 @@
       "price": "",
       "expiry": "",
       "ts": 1798781162,
-      "fetched_at": 1798799407,
+      "fetched_at": 1798800135,
       "summary": "公益模板 (click for more details) 好久不见啊佬友们，新的一年奶啤喵祝佬友们天天开心，万事顺遂 公益站主贴： 骨折价-100刀CDK： cdk.linux.do LINUX DO CDK Linux Do 社区 CDK 快速分享平台 - 让分享变得更简单 15 posts - 12 participants Read full top"
     },
     {
@@ -106,8 +114,10 @@
       "price": "",
       "expiry": "",
       "ts": 1798713187,
-      "fetched_at": 1798799407,
-      "summary": "This is really just an appreciation post for strata. I personally have an old repurposed laptop that I now use as an LLM server. It has an A2000 (8gb vram) and 32gb RAM, and gosh s"
+      "fetched_at": 1798800135,
+      "summary": "This is really just an appreciation post for strata. I personally have an old repurposed laptop that I now use as an LLM server. It has an A2000 (8gb vram) and 32gb RAM, and gosh s",
+      "title_zh": "【Reddit】新的 Strata 版本在低 (8GB) VRAM GPU 上表现出色",
+      "summary_zh": "这实际上只是一篇对strata的赞赏帖子。我个人有一台旧的改装笔记本电脑，现在用作法学硕士服务器。它有一个 A2000 (8gb vram) 和 32gb RAM，天哪"
     },
     {
       "id": "8746bdf5920f",
@@ -119,8 +129,10 @@
       "price": "",
       "expiry": "",
       "ts": 1798691552,
-      "fetched_at": 1798799407,
-      "summary": "- (/u/MundanePercentage674) December 30, 2026"
+      "fetched_at": 1798800135,
+      "summary": "- (/u/MundanePercentage674) December 30, 2026",
+      "title_zh": "【Reddit】HyperAccel Bertha 500：高达 256 GB LPDDR5X 的 AI 加速器计划于 2027 年进入量产",
+      "summary_zh": "- (/u/MundanePercentage674) 2026 年 12 月 30 日"
     },
     {
       "id": "878ca6e16e6b",
@@ -132,8 +144,10 @@
       "price": "",
       "expiry": "",
       "ts": 1798675080,
-      "fetched_at": 1798799407,
-      "summary": "16g mac mini m6. Using Qwen4 35b a3b 2bit It created Bomberman correctly in one shot. 32tps max, prefill (like 98 tokens per second, 128K needs around 20min, very slow, but seems O"
+      "fetched_at": 1798800135,
+      "summary": "16g mac mini m6. Using Qwen4 35b a3b 2bit It created Bomberman correctly in one shot. 32tps max, prefill (like 98 tokens per second, 128K needs around 20min, very slow, but seems O",
+      "title_zh": "【Reddit】16 GB Mac mini 现在很疯狂。 （qwen4 35b a3b 2 位）",
+      "summary_zh": "16克Mac迷你m6。使用Qwen4 35b a3b 2bit 一键正确创建了炸弹人。最大 32tps，预填充（例如每秒 98 个令牌，128K 需要大约 20 分钟，非常慢，但似乎 O"
     },
     {
       "id": "0bee5f487af8",
@@ -314,7 +328,7 @@
       "price": "",
       "expiry": "",
       "ts": 1798685557,
-      "fetched_at": 1798799407,
+      "fetched_at": 1798800135,
       "summary": "最近 Tibo 天天重置，蹬起来实在有点费力，索性给在用的 AI 网关加入了一键分享短链，分享给别人后，可以使用你设置的订阅套餐的百分比 Token（比如我只分享 50% 的额度给好友）。全程可以走局域网，也可以走部署的 CF 加密隧道。欢迎体验 github 地址："
     },
     {
@@ -411,7 +425,7 @@
       "price": "",
       "expiry": "",
       "ts": 1798794974,
-      "fetched_at": 1798799407,
+      "fetched_at": 1798800135,
       "summary": "用Claude 撸羊毛 报税的 恐迎来最大反 ！ 11 个帖子 - 9 位参与者 阅读完整话题"
     },
     {
@@ -424,7 +438,7 @@
       "price": "",
       "expiry": "",
       "ts": 1798781581,
-      "fetched_at": 1798799407,
+      "fetched_at": 1798800135,
       "summary": "忘记薅了 什么CHASE SHOP 报废了750刀好像 SOUTHWEST报废了1000刀 还有什么， amex的几个航空报销都没薅 RITZ 300刀也报废了 。。。 元旦第一天。。 哎， 难受的1b 6 个帖子 - 6 位参与者 阅读完整话题"
     },
     {
@@ -437,7 +451,7 @@
       "price": "",
       "expiry": "",
       "ts": 1798780833,
-      "fetched_at": 1798799407,
+      "fetched_at": 1798800135,
       "summary": "前段时间回上海csr edit赶紧薅一把 住了kimpton 首先入住付了600多刀 但csr只报销500 设施一般 风景3/10 服务6/10 感觉很多服务员知道你是薅信用卡的态度不好 早餐还行 $100 credit根本没法用 简直妥妥被反薅 不推荐！ 36 个帖子 - 21 位参与者 阅读完整话题"
     },
     {
@@ -464,7 +478,7 @@
       "price": "",
       "expiry": "",
       "ts": 1798774557,
-      "fetched_at": 1798799407,
+      "fetched_at": 1798800135,
       "summary": "还能拿到今年的credit吗？这几天都没注意单子的状态 13 个帖子 - 11 位参与者 阅读完整话题"
     },
     {
@@ -506,7 +520,7 @@
       "price": "",
       "expiry": "",
       "ts": 1798791392,
-      "fetched_at": 1798799407,
+      "fetched_at": 1798800135,
       "summary": "之前分享过我们做的多模态 AI 聚合 API 网关 HiAPI （150+ 视频/图像/音频/文本模型，单 Key 按量付费，失败自动退额，现在有 15 个托管 MCP 可连 Claude Code / Cursor / Codex），方便 AI 直接操作。 跨年想认真收集 200 份开发者的真实体验 （延迟、价格、文档、缺什么模型都欢迎直接吐槽），准备了一"
     },
     {
