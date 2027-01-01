@@ -1,8 +1,36 @@
 {
-  "version": 554,
-  "updatedAt": "2027-01-01T10:47:24+08:00",
-  "fingerprint": "b95001e83b46ce77a8ba9a27d5e41e27e64f34006394a85b8521c4ddd618525e",
+  "version": 555,
+  "updatedAt": "2027-01-01T11:41:33+08:00",
+  "fingerprint": "06dcfe72e63299d52b7e69c7f1130ae81440e3668c15a2f331504705f5e0d537",
   "items": [
+    {
+      "id": "831a9a06cf90",
+      "title": "元旦免费不降智的chatgpt不来薅一把?",
+      "url": "https://www.nodeseek.com/post-1172833-1",
+      "source": "NodeSeek",
+      "type": "羊毛",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798774625,
+      "fetched_at": 1798774803,
+      "summary": "https://ai.vpsnat.com/register?redirect=%2Fpurchase%3Famount%3D5海报上说充5元,其实充1元就行了,因为如果余额是0的话,没法发出请求.老板说要是人多的话,就再加点额度,现在还在免费",
+      "summary_zh": "（图片内容，点原帖查看）"
+    },
+    {
+      "id": "a2627e797455",
+      "title": "AI大厂跨年互送福利：三款模型免费用，先看清这三个坑再上手",
+      "url": "https://post.smzdm.com/p/ae66rpzq/",
+      "source": "什么值得买",
+      "type": "羊毛",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798772439,
+      "fetched_at": 1798774803,
+      "summary": "#数码 #AI新鲜事 #非P0兴趣规则调度 #通用内容生产v106 #产品对比-观感专项 #CMP-03-观感专项",
+      "summary_zh": "#数码 #AI新鲜事 #非P0兴趣规则调度 #通用内容生产v106 #产品对比-观感专项 #CMP-03-观感专项"
+    },
     {
       "id": "042f96b12a7f",
       "title": "跨年AI编程白嫖清单：两款免费到1月14日，还有500万token",
@@ -14,7 +42,7 @@
       "expiry": "2027-01-14",
       "ts": 1798765547,
       "fetched_at": 1798768371,
-      "summary": "#AI新鲜事 #其他-观感专项 #数码 #P0兴趣规则调度 #通用内容生产v110",
+      "summary": "#P0兴趣规则调度 #通用内容生产v110 #其他-观感专项 #数码 #AI新鲜事",
       "summary_zh": "#其他-观感专项 #数码 #AI新鲜事 #P0兴趣规则调度 #通用内容生产v110"
     },
     {
@@ -28,7 +56,7 @@
       "expiry": "",
       "ts": 1798764544,
       "fetched_at": 1798768371,
-      "summary": "#AI新鲜事 #非P0兴趣规则调度 #通用内容生产v102 #产品对比-观感专项 #数码",
+      "summary": "#数码 #AI新鲜事 #非P0兴趣规则调度 #产品对比-观感专项 #通用内容生产v102",
       "summary_zh": "#非P0兴趣规则调度 #通用内容生产v102 #数码 #AI新鲜事 #产品对比-观感专项"
     },
     {
@@ -40,7 +68,7 @@
       "category": "AI额度与工具",
       "price": "免费",
       "expiry": "",
-      "ts": 1798760761,
+      "ts": 1798760403,
       "fetched_at": 1798764219,
       "summary": "",
       "title_zh": "12 个最佳 Google AI 技巧：9 使用免费计划"
@@ -610,20 +638,6 @@
       "summary_zh": "家里小朋友 3 岁多，平时想找点安静动脑的小游戏一起玩，但市面上大部分网页小游戏站不是满屏弹窗广告，就是高饱和闪烁配色和倒计时催促，玩一会儿孩子容易烦躁，大人收平板也费劲。 于是自己动手做了「慢木思维馆」（SlowWood Mind）："
     },
     {
-      "id": "199fda7d666f",
-      "title": "实测：AI领两台免费云电脑，没绑卡没实名",
-      "url": "https://post.smzdm.com/p/a822r9dl/",
-      "source": "什么值得买",
-      "type": "羊毛",
-      "category": "服务器与容器",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798711086,
-      "fetched_at": 1798712371,
-      "summary": "#免费云服务器 #云电脑 #AI智能体实测 #薅羊毛 #TeleAgent实测 #AI新鲜事 #其他-观感专项",
-      "summary_zh": "#其他-观感专项 #AI新鲜事 #免费云服务器 #云电脑 #AI智能体实测 #薅羊毛 #TeleAgent实测"
-    },
-    {
       "id": "0d88eaa1830b",
       "title": "OpenBMB/VoxCPM：VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life C",
       "url": "https://github.com/OpenBMB/VoxCPM",
@@ -636,7 +650,7 @@
       "fetched_at": 1798698008,
       "summary": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning（开源项目，免费使用）",
       "title_zh": "OpenBMB/VoxCPM：VoxCPM2：用于多语言语音生成、创意语音设计和逼真 C 的无分词器 TTS",
-      "zh_fail_at": 1798771561
+      "zh_fail_at": 1798774803
     },
     {
       "id": "739694ac9d5c",
@@ -806,20 +820,6 @@
       "summary_zh": "RMB 1500 玻区订阅折合人民 780 左右 英区 2 席位订阅折合人民币 110 左右 TG: @leokwok8"
     },
     {
-      "id": "d8cc5086d504",
-      "title": "voxi英国手机号一不小心plan到期了，万能的MJJ能告诉我怎么办吗",
-      "url": "https://www.nodeseek.com/post-1170442-1",
-      "source": "NodeSeek",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798694678,
-      "fetched_at": 1798694740,
-      "summary": "现在能收短信但是进系统后台看显示Noactiveplan选择plan里也没有0元的了",
-      "summary_zh": "现在能收短信但是进系统后台看显示Noactiveplan选择plan里也没有0元的了",
-      "type": "羊毛"
-    },
-    {
       "id": "df76ce23ed10",
       "title": "美国公司注册送1000美元额度大模型额度",
       "url": "https://www.nodeseek.com/post-1170439-1",
@@ -858,7 +858,7 @@
       "expiry": "",
       "ts": 1798688570,
       "fetched_at": 1798712371,
-      "summary": "Free low-poly 3D city landmarks (near & far GLBs) + open-source MIT AI skill for Claude Code, Codex & Cursor. 49 rights-reviewed models acro",
+      "summary": "Free low-poly 3D city landmarks (near & far GLBs) + open-source MIT AI skill for Claude Code, Codex & Cursor. 86 rights-reviewed models acro",
       "title_zh": "AlbertAZ1992/every-landmark：免费的低多边形 3D 城市地标（近和远 GLB）+ Claude Code、Codex 和 Cursor 的开源 MIT AI 技能。 42 个经过版权审查的模特 acro",
       "summary_zh": "免费的低多边形 3D 城市地标（近和远 GLB）+ Claude Code、Codex 和 Cursor 的开源 MIT AI 技能。 42 个经过版权审查的模特 acro"
     },
@@ -1307,7 +1307,7 @@
       "category": "AI技巧与变现",
       "price": "",
       "expiry": "",
-      "ts": 1798598761,
+      "ts": 1798602003,
       "fetched_at": 1798698008,
       "summary": ""
     },
@@ -1512,7 +1512,7 @@
       "category": "AI技巧与变现",
       "price": "",
       "expiry": "",
-      "ts": 1798425961,
+      "ts": 1798429203,
       "fetched_at": 1798698008,
       "summary": ""
     },
