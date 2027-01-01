@@ -1,7 +1,7 @@
 {
-  "version": 562,
-  "updatedAt": "2027-01-01T15:16:36+08:00",
-  "fingerprint": "bc461bf2f8dc0f5deeaded344cc1f155bead279a54c104fca020224c5bf36013",
+  "version": 564,
+  "updatedAt": "2027-01-01T15:24:52+08:00",
+  "fingerprint": "90134eda91fff269b7161d5a10600e52195121beef25c4446ce74be37b2e1d0b",
   "items": [
     {
       "id": "0bee5f487af8",
@@ -88,77 +88,6 @@
       "type": "羊毛"
     },
     {
-      "id": "c548e97e011c",
-      "title": "My 2026 Archive: 39 Contests, 8 Projects, $0 — and Why That's the Point",
-      "url": "https://dev.to/toby_wang/my-2026-archive-39-contests-8-projects-0-and-why-thats-the-point-31o0",
-      "source": "Dev.to",
-      "type": "羊毛",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798759979,
-      "fetched_at": 1798761242,
-      "summary": "This is a submission for the DEV New Year Challenge, “Build Your 2026 Archive” prompt. Prize category: Google AI. What I Built An interactiv",
-      "summary_zh": "这是针对 DEV 新年挑战“构建您的 2026 年档案”提示的提交内容。奖项类别：谷歌人工智能。我构建了什么互动",
-      "title_zh": "我的 2026 年档案：39 个竞赛、8 个项目、0 美元——以及为什么这就是重点"
-    },
-    {
-      "id": "20190f570f5d",
-      "title": "做了一套全自动维护、持续自我更新的边缘 HTML5 游戏平台 Bloop：71 款精品（23 款已自动迭代至百关），Cloudflare 免费栈月成本 $0",
-      "url": "https://www.v2ex.com/t/1268875",
-      "source": "V2EX",
-      "category": "服务器与容器",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798634632,
-      "fetched_at": 1798637441,
-      "summary": "大家好，来 `/go/create` 分享一个最近跑通的工程实验：**Bloop Game Center**。 👉 线上体验：https://bloop.hiensjtu.workers.dev/discover?utm_source=v2ex&utm_medium=create",
-      "summary_zh": "大家好，来 `/go/create` 分享一个最近跑通的工程实验：**Bloop Game Center**。 👉 线上体验：",
-      "type": "羊毛"
-    },
-    {
-      "id": "41d8467df1a6",
-      "title": "[开源自荐] 自己使用 AI 开发一款独立桌面暗房软件「LUTFILMS · 潜影台」今天正式在 GitHub 开源发布了。",
-      "url": "https://www.v2ex.com/t/1268868",
-      "source": "V2EX",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798632233,
-      "fetched_at": 1798633632,
-      "summary": "打磨了一段时间的独立桌面暗房软件「LUTFILMS · 潜影台」今天正式在 GitHub 开源发布了（Apache-2.0 全功能免费开放，支持 Windows 与 macOS M 系/Intel 原生客户端）。 没有做简单的 RGB 滤镜叠加，而是从 380nm–780nm（8",
-      "summary_zh": "打磨了一段时间的独立桌面暗房软件「LUTFILMS · 潜影台」今天正式在 GitHub 开源发布了（Apache-2.0 全功能免费开放，支持 Windows 与 macOS M 系/Intel 原生客户端）。 没有做简单的 RGB 滤镜叠加，而是从 380nm–780nm（8",
-      "type": "羊毛"
-    },
-    {
-      "id": "5eade891ca45",
-      "title": "ChatGPT Plus 免费 1 个月优惠 支付验证过不了 求帮开",
-      "url": "https://www.v2ex.com/t/1269115",
-      "source": "V2EX",
-      "type": "羊毛",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798706567,
-      "fetched_at": 1798709294,
-      "summary": "# ChatGPT Plus 免费 1 个月优惠，支付验证过不了，求帮开 试了 Master 卡和 Apple Pay 皆无法通过验证，页面显示的是 Plus 的 **free offer**（限免 1 个月，之后 $20/月，可随时取消）。 ![ChatGPT 定价页面](ht",
-      "summary_zh": "# ChatGPT Plus 免费 1 个月优惠，支付验证过不了，求帮开 试了 Master 卡和 Apple Pay 皆无法通过验证，页面显示的是 Plus 的 **free offer**（限免 1 个月，之后 $20/月，可随时取消）。 ![ChatGPT 定价页面](ht"
-    },
-    {
-      "id": "0c4668cd1c6b",
-      "title": "Free 5k hosted training credits",
-      "url": "https://physionlabs.ai/nexcloud/icml",
-      "source": "Hacker News",
-      "type": "羊毛",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798757674,
-      "fetched_at": 1798759189,
-      "summary": "免费",
-      "title_zh": "免费 5k 托管培训学分"
-    },
-    {
       "id": "6850cc61d89e",
       "title": "[LAST CALL] RackNerd’s December Giveaway Ends Tonight – Get a 1GB VPS for Only $",
       "url": "https://t.me/vpsxb/11790",
@@ -182,7 +111,7 @@
       "category": "AI额度与工具",
       "price": "免费",
       "expiry": "",
-      "ts": 1798762466,
+      "ts": 1798762999,
       "fetched_at": 1798764219,
       "summary": "免费",
       "title_zh": "12 个最佳 Google AI 技巧：9 使用免费计划"
@@ -200,75 +129,6 @@
       "fetched_at": 1798724401,
       "summary": "注册每天免费领取一亿token，DeepSeek-V4.1-flash-1214模型可用https://mz.rqez.cn/register?aff=5ULURHT3XU8R",
       "summary_zh": "注册每天免费领取一亿token，DeepSeek-V4.1-flash-1214模型可用"
-    },
-    {
-      "id": "5217b11db7ee",
-      "title": "California outlaws free AI tools that won't tag your pictures",
-      "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
-      "source": "Hacker News",
-      "type": "羊毛",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798704001,
-      "fetched_at": 1798706084,
-      "summary": "免费",
-      "title_zh": "加州亡命徒免费人工智能工具不会标记你的照片"
-    },
-    {
-      "id": "ae3a7d810dff",
-      "title": "带\"玻区$200 ChatGPT Pro 订阅\" + \"英区 1 免费 Team Business 订阅\" 的 Google 老号",
-      "url": "https://www.v2ex.com/t/1269043",
-      "source": "V2EX",
-      "type": "羊毛",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798694776,
-      "fetched_at": 1798698008,
-      "summary": "RMB 1500 玻区订阅折合人民 780 左右 英区 2 席位订阅折合人民币 110 左右 TG: @leokwok8",
-      "summary_zh": "RMB 1500 玻区订阅折合人民 780 左右 英区 2 席位订阅折合人民币 110 左右 TG: @leokwok8"
-    },
-    {
-      "id": "bfbf04f2f0a2",
-      "title": "反重力直接把别家模型删了吧，多加点哈吉米额度",
-      "url": "https://www.nodeseek.com/post-1172439-1",
-      "source": "NodeSeek",
-      "type": "羊毛",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798748542,
-      "fetched_at": 1798749946,
-      "summary": "那点opus额度感觉还不如claude免费的5小时额度多。",
-      "summary_zh": "那点opus额度感觉还不如claude免费的5小时额度多。"
-    },
-    {
-      "id": "84da0d784587",
-      "title": "Keeping Discourse AI web search working after the Google Custom Search shutdown",
-      "url": "https://meta.discourse.org/t/keeping-discourse-ai-web-search-working-after-the-google-custom-search-shutdown/421353",
-      "source": "Discourse Meta",
-      "type": "羊毛",
-      "category": "AI额度与工具",
-      "price": "",
-      "expiry": "",
-      "ts": 1798729448,
-      "fetched_at": 1798787791,
-      "summary": "Google’s Custom Search JSON API shuts down on January 1, 2027. If one of your Discourse AI agents uses the Google search tool, you can switch that tool to Scavio by changing two si"
-    },
-    {
-      "id": "042f96b12a7f",
-      "title": "跨年AI编程白嫖清单：两款免费到1月14日，还有500万token",
-      "url": "https://post.smzdm.com/p/a700rxo9/",
-      "source": "什么值得买",
-      "type": "羊毛",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "2027-01-14",
-      "ts": 1798765547,
-      "fetched_at": 1798768371,
-      "summary": "截止：2027-01-14；免费",
-      "summary_zh": "截止：2027-01-14；免费"
     },
     {
       "id": "7e0d613e47c0",
@@ -300,21 +160,6 @@
       "summary_zh": "一个用于 Unsloth 和任何 OpenAI 兼容应用程序的 Google Colab GPU，位于一个本地地址。免费，测试版"
     },
     {
-      "id": "63ac58128f5d",
-      "title": "jacksonjp0311-gif/rayzero：Zero-neural-weight, vendor-free real-time GPU path tracer and Closed-Loop Symplectic Denoiser ",
-      "url": "https://github.com/jacksonjp0311-gif/rayzero",
-      "source": "GitHub",
-      "type": "羊毛",
-      "category": "GPU算力",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798539199,
-      "fetched_at": 1798640946,
-      "summary": "Zero-neural-weight, vendor-free real-time GPU path tracer and Closed-Loop Symplectic Denoiser (Rust wgpu DX12/Vulkan/Metal, Live WebGPU, WGS",
-      "title_zh": "jacksonjp0311-gif/rayzero：零神经权重、无供应商的实时 GPU 路径追踪器和闭环辛降噪器（Rust wgpu DX12/Vulkan/Metal、Live WebGPU、WGS",
-      "summary_zh": "零神经权重、无供应商的实时 GPU 路径追踪器和闭环辛降噪器（Rust wgpu DX12/Vulkan/Metal、Live WebGPU、WGS"
-    },
-    {
       "id": "2876224c1db2",
       "title": "[送 30 个 14 天 Pro 体验] 给之前做的「红研」插件开源了零 Cookie 本地 MCP，直接让 Claude Code / Cursor / 豆包分析小红书、抖音、B 站和 YouTube",
       "url": "https://www.v2ex.com/t/1268898",
@@ -327,47 +172,6 @@
       "summary": "三周前在 /go/create 发过自己独立开发的浏览器侧栏插件「红研」，当时还只能看小红书和抖音，收到不少 V 友很实在的建议。这二十多天把呼声最高的两件事啃下来了，今天开源了配套的本地 MCP，顺便给 V 友送 30 个 14 天专业版体验名额求拍砖。 一、支持平台扩到了五端",
       "summary_zh": "三周前在 /go/create 发过自己独立开发的浏览器侧栏插件「红研」，当时还只能看小红书和抖音，收到不少 V 友很实在的建议。这二十多天把呼声最高的两件事啃下来了，今天开源了配套的本地 MCP，顺便给 V 友送 30 个 14 天专业版体验名额求拍砖。 一、支持平台扩到了五端",
       "type": "羊毛"
-    },
-    {
-      "id": "cdbd917ec6ad",
-      "title": "机场太贵别续费了！免费订阅每天换新，韩国节点4K实测，不用搭服务器纯小白一键导入科学上网｜Free Subscription",
-      "url": "https://www.youtube.com/watch?v=_SOmnZH0I_Q",
-      "source": "YouTube",
-      "type": "羊毛",
-      "category": "服务器与容器",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798773266,
-      "fetched_at": 1798782157,
-      "summary": "免费"
-    },
-    {
-      "id": "f5db100471a8",
-      "title": "热搜电影：以他人之名、沙丘3、可能的爱、峡湾、一切如你所见、罗摩衍那：传奇崛起、故土、纸老虎",
-      "url": "https://m.douban.com/movie/",
-      "source": "豆瓣热搜",
-      "type": "热搜",
-      "category": "热搜",
-      "price": "",
-      "expiry": "",
-      "ts": 1798745129,
-      "fetched_at": 1798698008,
-      "summary": "豆瓣热门电影：以他人之名、沙丘3、可能的爱、峡湾、一切如你所见、罗摩衍那：传奇崛起、故土、纸老虎",
-      "summary_zh": "豆瓣热门电影：以他人之名、沙丘3、可能的爱、峡湾、一切如你所见、罗摩衍那：传奇崛起、故土、纸老虎"
-    },
-    {
-      "id": "78a4749337dc",
-      "title": "热搜剧集：美顺与长生、哈利·波特与魔法石、第二个信号、梦响年代、明日乐园、我们生活在南京、士兵荣耀、心诉",
-      "url": "https://m.douban.com/tv/",
-      "source": "豆瓣热搜",
-      "type": "热搜",
-      "category": "热搜",
-      "price": "",
-      "expiry": "",
-      "ts": 1798745129,
-      "fetched_at": 1798698393,
-      "summary": "豆瓣热门剧集：美顺与长生、哈利·波特与魔法石、第二个信号、梦响年代、明日乐园、我们生活在南京、士兵荣耀、心诉、新聊斋、紫色大丽花、云初令、两京十五日、小城良方、我的有罪之人、艾米丽在巴黎 第六季",
-      "summary_zh": "豆瓣热门剧集：美顺与长生、哈利·波特与魔法石、第二个信号、梦响年代、明日乐园、新聊斋、心诉、紫色大丽花、云初令、士兵荣耀、两京十五日、艾米丽在巴黎 第六季、我的有罪之人、小城良方、疾风劲草"
     },
     {
       "id": "768b649f84a0",
@@ -443,20 +247,6 @@
       "summary_zh": "最佳免费人工智能图像和逼真视频生成工具：https://pornsamurai.com/"
     },
     {
-      "id": "bf0d78edd8df",
-      "title": "Free personalized chess training platform with AI analysis",
-      "url": "https://tailoredchess.com/",
-      "source": "Hacker News",
-      "type": "羊毛",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798718092,
-      "fetched_at": 1798720285,
-      "summary": "免费",
-      "title_zh": "具有人工智能分析功能的免费个性化国际象棋训练平台"
-    },
-    {
       "id": "14d19755f5bc",
       "title": "changrichu/muse-free-vps-vpn-node：Muse skill：用免费VPS搭自用VPN节点，账号和人机验证用户自己来，建机装节点套隧道生成订阅Muse全程操控",
       "url": "https://github.com/changrichu/muse-free-vps-vpn-node",
@@ -469,21 +259,6 @@
       "fetched_at": 1798787666,
       "summary": "Muse skill：用免费VPS搭自用VPN节点，账号和人机验证用户自己来，建机装节点套隧道生成订阅Muse全程操控",
       "summary_zh": "Muse skill：用免费VPS搭自用VPN节点，账号和人机验证用户自己来，建机装节点套隧道生成订阅Muse全程操控"
-    },
-    {
-      "id": "4356e00b06ee",
-      "title": "AlbertAZ1992/every-landmark：Free low-poly 3D city landmarks (near & far GLBs) + open-source MIT AI skill for Claude Code",
-      "url": "https://github.com/AlbertAZ1992/every-landmark",
-      "source": "GitHub",
-      "type": "羊毛",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798688570,
-      "fetched_at": 1798787666,
-      "summary": "Free low-poly 3D city landmarks (near & far GLBs) + open-source MIT AI skill for Claude Code, Codex & Cursor. 86 rights-reviewed models acro",
-      "title_zh": "AlbertAZ1992/every-landmark：免费的低多边形 3D 城市地标（近和远 GLB）+ Claude Code、Codex 和 Cursor 的开源 MIT AI 技能。 86 个经过版权审查的模特 acro",
-      "summary_zh": "免费的低多边形 3D 城市地标（近和远 GLB）+ Claude Code、Codex 和 Cursor 的开源 MIT AI 技能。 86 个经过版权审查的模特 acro"
     },
     {
       "id": "3d14ae661250",
@@ -501,50 +276,6 @@
       "summary_zh": "免费克劳德代码技能：打造属于你自己的希格斯菲尔德式AI图像和视频工作室。使用您自己的 f 密钥在您的计算机上运行。迈克·富蒂"
     },
     {
-      "id": "b649a9ba0ade",
-      "title": "RitOnchain/ai-trader-2027：Become AI Trader: a free 1004 pages ebook and 12,800+ trading resources for Claude, sorted by ",
-      "url": "https://github.com/RitOnchain/ai-trader-2027",
-      "source": "GitHub",
-      "type": "羊毛",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798641193,
-      "fetched_at": 1798787666,
-      "summary": "Become AI Trader: a free 1004 pages ebook and 12,800+ trading resources for Claude, sorted by job. Strategies, skills, agents, prompts, data",
-      "title_zh": "RitOnchain/ai-trader-2027：成为 AI 交易者：一本免费的 1004 页电子书和 Claude 的 12,800 多个交易资源，按工作排序。策略、技能、代理、提示、数据",
-      "summary_zh": "成为 AI 交易者：一本免费的 1004 页电子书和 Claude 的 12,800 多个交易资源，按工作排序。策略、技能、代理、提示、数据"
-    },
-    {
-      "id": "92c38e2369a3",
-      "title": "A free hosting limit took down two sites at once",
-      "url": "https://watchnext.leyu.studio/blog/free-plan-took-down-two-sites",
-      "source": "Hacker News",
-      "type": "羊毛",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798626557,
-      "fetched_at": 1798787666,
-      "summary": "免费",
-      "title_zh": "免费托管限制同时关闭了两个网站"
-    },
-    {
-      "id": "21a3e63339ac",
-      "title": "免费服务清单更新：Add routeforge.eu to geocoding API list",
-      "url": "https://github.com/ripienaar/free-for-dev/commit/af1dd34eb7e721aa59134b44516416bd965717ff",
-      "source": "free-for-dev",
-      "type": "羊毛",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798631307,
-      "fetched_at": 1798787666,
-      "summary": "Add routeforge.eu to geocoding API list Added routeforge.eu as a new routing API option with free monthly requests.",
-      "summary_zh": "将routeforge.eu 添加到地理编码API 列表 添加routeforge.eu 作为新的路由API 选项，每月提供免费请求。",
-      "title_zh": "免费服务清单更新：将routeforge.eu 添加到地理编码API 列表 添加routeforg"
-    },
-    {
       "id": "25d9d85f4ac4",
       "title": "MCP OAuth authorization fails on Free hosting with both ChatGPT and MCP Inspector",
       "url": "https://meta.discourse.org/t/mcp-oauth-authorization-fails-on-free-hosting-with-both-chatgpt-and-mcp-inspector/421016",
@@ -555,7 +286,24 @@
       "expiry": "",
       "ts": 1798207575,
       "fetched_at": 1798787791,
-      "summary": "I’m developing a private human–AI collaboration community using Discourse’s Free hosting plan. Both ChatGPT and MCP Inspector encounter the same error during OAuth authorization: “"
+      "summary": "I’m developing a private human–AI collaboration community using Discourse’s Free hosting plan. Both ChatGPT and MCP Inspector encounter the same error during OAuth authorization: “",
+      "summary_zh": "我正在使用 Discourse 的免费托管计划开发一个私人人类与人工智能协作社区。 ChatGPT 和 MCP Inspector 在 OAuth 授权期间都遇到相同的错误：“",
+      "title_zh": "使用 ChatGPT 和 MCP Inspector 进行免费托管时，MCP OAuth 授权失败"
+    },
+    {
+      "id": "740b725b3545",
+      "title": "rico-ember/free-tier-watch：Verified, dated list of free AI API tiers from legit providers. Re-checked weekly; last_verif",
+      "url": "https://github.com/rico-ember/free-tier-watch",
+      "source": "GitHub",
+      "type": "羊毛",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798276140,
+      "fetched_at": 1798788199,
+      "summary": "Verified, dated list of free AI API tiers from legit providers. Re-checked weekly; last_verified per provider, graveyard for the dead ones.",
+      "title_zh": "rico-ember/free-tier-watch：来自合法提供商的经过验证且已注明日期的免费 AI API 层列表。每周重新检查一次；每个提供商的last_verified，死者的墓地。",
+      "summary_zh": "来自合法提供商的经过验证且已注明日期的免费 AI API 层列表。每周重新检查一次；每个提供商的last_verified，死者的墓地。"
     },
     {
       "id": "637a3c110ccf",
@@ -569,8 +317,8 @@
       "ts": 1798229952,
       "fetched_at": 1798787666,
       "summary": "So in case yall don’t know. AI makes free virtual machines. You can point to a public open source project and tell it to deploy it and then",
-      "summary_zh": "所以以防万一你们不知道。人工智能制造免费的虚拟机。您可以指向一个公共开源项目并告诉它部署它，然后",
-      "title_zh": "AI 提供的免费服务器"
+      "title_zh": "AI 提供的免费服务器",
+      "summary_zh": "所以以防万一你们不知道。人工智能制造免费的虚拟机。您可以指向一个公共开源项目并告诉它部署它，然后"
     }
   ],
   "held": []
