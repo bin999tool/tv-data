@@ -1,7 +1,7 @@
 {
-  "version": 570,
-  "updatedAt": "2027-01-01T17:36:58+08:00",
-  "fingerprint": "964805202205bdcd2740fc034c2d8249eccd4c3d12edc0b7647f5ffd423db8c0",
+  "version": 572,
+  "updatedAt": "2027-01-01T17:39:30+08:00",
+  "fingerprint": "803ee1ad4747e5b87399102efd11c07d00b0d434ecba94f15a50056ba9f63fb6",
   "items": [
     {
       "id": "0bee5f487af8",
@@ -28,7 +28,8 @@
       "expiry": "",
       "ts": 1798788836,
       "fetched_at": 1798796036,
-      "summary": "免费"
+      "summary": "免费",
+      "summary_zh": "免费"
     },
     {
       "id": "8e7291701dcb",
@@ -158,6 +159,19 @@
       "summary_zh": "注册每天免费领取一亿token，DeepSeek-V4.1-flash-1214模型可用"
     },
     {
+      "id": "e51e9b64bf33",
+      "title": "I made a model that cuts down completion tokens (894 → 617 median, both 8B MoE) — Tablinum Moon-Beam 1.5",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yy65qe/i_made_a_model_that_cuts_down_completion_tokens/",
+      "source": "Reddit",
+      "type": "羊毛",
+      "category": "AI额度与工具",
+      "price": "",
+      "expiry": "",
+      "ts": 1798729700,
+      "fetched_at": 1798796350,
+      "summary": "How do you feel about model efficiency? For everyday searches, the kind of thing you’d normally just Google, I think models should be efficient and right. I made Moon-Beam at Tabli"
+    },
+    {
       "id": "21b11768159a",
       "title": "ChatGPT Plus 免费1个月优惠，到底怎么支付啊？求大佬们支招",
       "url": "https://www.nodeseek.com/post-1173313-1",
@@ -195,7 +209,7 @@
       "price": "",
       "expiry": "",
       "ts": 1798794974,
-      "fetched_at": 1798796202,
+      "fetched_at": 1798796350,
       "summary": "用Claude 撸羊毛 报税的 恐迎来最大反 ！ 4 个帖子 - 4 位参与者 阅读完整话题"
     },
     {
@@ -208,7 +222,7 @@
       "price": "",
       "expiry": "",
       "ts": 1798781581,
-      "fetched_at": 1798796202,
+      "fetched_at": 1798796350,
       "summary": "忘记薅了 什么CHASE SHOP 报废了750刀好像 SOUTHWEST报废了1000刀 还有什么， amex的几个航空报销都没薅 RITZ 300刀也报废了 。。。 元旦第一天。。 哎， 难受的1b 6 个帖子 - 6 位参与者 阅读完整话题"
     },
     {
@@ -221,7 +235,7 @@
       "price": "",
       "expiry": "",
       "ts": 1798780833,
-      "fetched_at": 1798796202,
+      "fetched_at": 1798796350,
       "summary": "前段时间回上海csr edit赶紧薅一把 住了kimpton 首先入住付了600多刀 但csr只报销500 设施一般 风景3/10 服务6/10 感觉很多服务员知道你是薅信用卡的态度不好 早餐还行 $100 credit根本没法用 简直妥妥被反薅 不推荐！ 36 个帖子 - 21 位参与者 阅读完整话题"
     },
     {
@@ -248,7 +262,7 @@
       "price": "",
       "expiry": "",
       "ts": 1798774557,
-      "fetched_at": 1798796202,
+      "fetched_at": 1798796350,
       "summary": "还能拿到今年的credit吗？这几天都没注意单子的状态 13 个帖子 - 11 位参与者 阅读完整话题"
     },
     {
@@ -281,6 +295,19 @@
       "type": "羊毛"
     },
     {
+      "id": "878ca6e16e6b",
+      "title": "16 GB Mac mini is crazy now. (qwen4 35b a3b 2bit)",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yxpaur/16_gb_mac_mini_is_crazy_now_qwen4_35b_a3b_2bit/",
+      "source": "Reddit",
+      "type": "羊毛",
+      "category": "AI额度与工具",
+      "price": "",
+      "expiry": "",
+      "ts": 1798675080,
+      "fetched_at": 1798796350,
+      "summary": "16g mac mini m6. Using Qwen4 35b a3b 2bit It created Bomberman correctly in one shot. 32tps max, prefill (like 98 tokens per second, 128K needs around 20min, very slow, but seems O"
+    },
+    {
       "id": "b6f22dd3500e",
       "title": "[开源] Browser Station — 基于 Docker 的自托管远程浏览器工作站，支持多浏览器隔离、状态持久化和实时画面传输",
       "url": "https://www.v2ex.com/t/1269259",
@@ -307,6 +334,21 @@
       "fetched_at": 1798768371,
       "summary": "免费 API 中转站导航 | 免费/公益大模型 API 中转站与额度清单 | Free API Gateway Directory | Free/Community AI API Gateway and Credits List",
       "summary_zh": "免费 API 中转站导航 | 免费/公益大模型 API 中转站与额度清单 | Free API Gateway Directory | Free/Community AI API Gateway and Credits List"
+    },
+    {
+      "id": "b50d429a9b37",
+      "title": "PrefixBay | First month free for 20 LET members: rDNS, abuse desk, RPKI + blacklist monitoring for y",
+      "url": "https://lowendtalk.com/discussion/225828/prefixbay-first-month-free-for-20-let-members-rdns-abuse-desk-rpki-blacklist-monitoring-for-y",
+      "source": "LowEndTalk",
+      "type": "羊毛",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798792615,
+      "fetched_at": 1798796286,
+      "summary": "Hi LET, I'm Khawaja from PrefixBay Ltd, a new UK company. Disclosure: I also run OBHost LLC. This post is about one thing: technical service",
+      "summary_zh": "大家好，请让，我是来自 PrefixBay Ltd 的 Khawaja，这是一家新成立的英国公司。披露：我还经营 OBHost LLC。这篇文章只讲一件事：技术服务",
+      "title_zh": "前缀湾 | 20 个 LET 成员第一个月免费：rDNS、滥用服务台、RPKI + 黑名单监控"
     },
     {
       "id": "4e893a9ed345",
@@ -339,6 +381,19 @@
       "zh_fail_at": 1798796036
     },
     {
+      "id": "b3ed873f7662",
+      "title": "LexA: Scaling Language Model Adaptation Beyond GPU Memory",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yy5m42/lexa_scaling_language_model_adaptation_beyond_gpu/",
+      "source": "Reddit",
+      "type": "羊毛",
+      "category": "GPU算力",
+      "price": "",
+      "expiry": "",
+      "ts": 1798728215,
+      "fetched_at": 1798796350,
+      "summary": "I found this paper LexA which keeps most trainable adapter weights in system RAM, pairing a small gated GPU module with a CPU bank of TF-IDF-selected 1- to 3-gram embeddings. Token"
+    },
+    {
       "id": "14d19755f5bc",
       "title": "changrichu/muse-free-vps-vpn-node：Muse skill：用免费VPS搭自用VPN节点，账号和人机验证用户自己来，建机装节点套隧道生成订阅Muse全程操控",
       "url": "https://github.com/changrichu/muse-free-vps-vpn-node",
@@ -351,6 +406,19 @@
       "fetched_at": 1798787666,
       "summary": "Muse skill：用免费VPS搭自用VPN节点，账号和人机验证用户自己来，建机装节点套隧道生成订阅Muse全程操控",
       "summary_zh": "Muse skill：用免费VPS搭自用VPN节点，账号和人机验证用户自己来，建机装节点套隧道生成订阅Muse全程操控"
+    },
+    {
+      "id": "9315311ac0ba",
+      "title": "LPTune solved 9.1% more tasks than Swift using 4.4% fewer tokens per solve on SWE-bench Pro HARD-51, with zero modificat",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yxplyk/lptune_solved_91_more_tasks_than_swift_using_44/",
+      "source": "Reddit",
+      "type": "羊毛",
+      "category": "AI额度与工具",
+      "price": "",
+      "expiry": "",
+      "ts": 1798675654,
+      "fetched_at": 1798796350,
+      "summary": "I released LPTune a couple of weeks ago and have since been benchmarking it against Swift. For those who missed the original post, LPTune is a 63 MB adapter that edits the recurren"
     },
     {
       "id": "3d14ae661250",
