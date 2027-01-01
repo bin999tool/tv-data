@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """朋友圈精选层（2027-01-01 Wang 定）：在原抓取后补官方/大论坛/Reddit/X，
-剔垃圾、修分类摘要、按价值分排序、总量压到 60 条。仅标准库，失败不毁旧数据。"""
+剔垃圾、修分类摘要、按价值分排序、总量压到 60 条。仅标准库，失败不毁旧数据。
+同日再收紧：Bloop/游戏平台/象棋/热搜/影视等弱相关全剔，只留强相关。"""
 import datetime, email.utils, hashlib, html, json, re, sys
 import urllib.parse, urllib.request, xml.etree.ElementTree as ET
 
@@ -16,11 +17,60 @@ JUNK = re.compile(
     r"先充值|充值\s*1\s*元|充\s*1\s*元|首充|费用问题|收费吗|多少钱一个月|"
     r"代充|代付|母号|拼车|合租|出售|转让|求购|收购|加群|入群|电报频道|telegram\s*频道|"
     r"付费课程|买课|报名费|学费|私教|代认证|包过|验卡|绑卡才能|需要绑卡|credit\s+card\s+required)", re.I)
-QUESTION = re.compile(r"^(ask\s*hn|what|how|why|which|请问|求助|有没有|怎么|如何|哪个好|求推荐|.*[？?]\s*$)", re.I)
+QUESTION = re.compile(r"^(ask\s*hn|what|how|why|which|请问|求助|有没有|怎么|如何|哪个好|求推荐|looking\s+for|request\s+for|.*[？?]\s*$)|求帮|求一个|求推荐|is\s+this\s+any\s+good|sponsorship\s+request", re.I)
 BRAND = re.compile(r"(google|microsoft|adobe|canva|openai|anthropic|amazon|aws|azure|cloudflare|github|nvidia|apple|meta|阿里|腾讯|字节|百度|华为)", re.I)
 # Wang 2027-01-01: 游戏等不相干全剔，只留 AI额度/工具/免费主机/域名/GPU/AI技巧
-GAME = re.compile(r"(epic|gog|steam|免费游戏|游戏免费|限时免费领.*游戏|payday|游戏入库|game\s+giveaway|free\s+game|主机游戏|单机游戏|手游|网游|游戏礼包|游戏皮肤|dlc\b)", re.I)
-RELEVANT = re.compile(r"(ai\b|人工智能|大模型|模型|token|api|gpt|claude|gemini|deepseek|llm|chatgpt|openai|anthropic|额度|credits?|配音|tts|语音合成|声音克隆|视频生成|ai\s*视频|vids|gpu|显卡|算力|h100|a100|4090|cuda|tpu|vps|云服务器|云主机|免费主机|虚拟主机|hosting|云电脑|cloud|ec2|ecs|服务器|容器|docker|kubernetes|域名|domain|ssl|证书|建站|wordpress|dns|cloudflare|对象存储|存储桶|数据库|database|ai\s*(技巧|变现|赚钱|副业|搞钱|教程)|提示词)", re.I)
+# 再收紧: Bloop/游戏平台/象棋/热搜/影视弱相关全剔，只强相关（见 strong_relevant）
+GAME = re.compile(
+    r"(epic|gog|steam|bloop|免费游戏|游戏免费|限时免费领.*游戏|payday|游戏入库|"
+    r"game\s+giveaway|free\s+game|主机游戏|单机游戏|手游|网游|游戏礼包|游戏皮肤|dlc\b|"
+    r"游戏平台|游戏站|小游戏|益智游戏|html5\s*游戏|game\s*(dev|development|platform)|"
+    r"象棋|国际象棋|\bchess\b|围棋|五子棋|棋牌|free\s*fire|osu\b|sprite\s*sheet|"
+    r"guessing\s+game|养宠|桌宠|磁带播放器)", re.I)
+# 影视弱相关: 电影/剧集/综艺/热搜影视等; AI生成/配音/AI变现的强相关不误杀（junk 里放行）
+FILM = re.compile(r"(热搜电影|热搜剧集|电影|剧集|电视剧|综艺|影视|影评|票房|豆瓣|"
+                  r"\bfilms?\b|\bmovies?\b|public\s+domain\s+films)", re.I)
+FILM_OK = re.compile(r"(ai\s*(视频|生成|变现|副业|赚钱)|视频生成|图生视频|配音|tts|声音克隆)", re.I)
+# 弱相关新闻/讨论/课程: 只有话题没有可领的额度/工具，一律剔
+WEAK = re.compile(
+    r"(pricing\s+explained|prices?\s+(double|rise|increase)|涨价|价格说明|定价说明|"
+    r"outlaws?\b|立法|法规|政策新闻|ai\s*健身|fitness|trading\s+rules|ai\s*trader|"
+    r"\bcourse\b|课程|培训班|ebook|电子书|暗房|darkroom|star\s*\d+\s*并拿到赞助|"
+    r"path\s*tracer|ray\s*tracing|low-poly|landmarks?|article\s+reader|voice\s+reader|"
+    r"took\s+down|vpn\s+management|looking\s+for\s+feedback|删了吧|感觉还不如)", re.I)
+RELEVANT = re.compile(r"(ai\b|人工智能|大模型|模型|token|\bapi\b|gpt|claude|gemini|deepseek|llm|chatgpt|openai|anthropic|额度|credits?|配音|tts|语音合成|声音克隆|视频生成|ai\s*视频|vids|\bgpu\b|显卡|算力|h100|a100|4090|cuda|tpu|vps|云服务器|云主机|免费主机|虚拟主机|hosting|云电脑|ec2|ecs|域名|domain|ssl|证书|建站|wordpress|dns|cloudflare|对象存储|存储桶|数据库|database|ai\s*(技巧|变现|赚钱|副业|搞钱|教程)|提示词)", re.I)
+
+def strong_relevant(blob, source=""):
+    """只强相关: 必须同时有强主题 + 可领/可用信号，沾边话题不算。
+    强主题 = AI额度/token/API、免费云主机/VPS/域名/GPU、配音/转写/视频生成工具、AI变现。
+    例: Bloop(Cloudflare免费栈+游戏平台)、象棋(AI分析)、热搜影视 都过不了这一关。"""
+    b = blob.lower()
+    offer = bool(STRONG.search(blob) or FREE.search(blob) or QUOTA.search(blob)
+                 or AI_SKILL.search(blob)
+                 or re.search(r"(开源|open[-\s]?source|不用登录|无需登录|不限次数|送\s*\d|体验|试用|清单|导航|白嫖|薅)", blob, re.I))
+    if not offer:
+        return False
+    # AI 额度/模型/API: 模型词 + 额度类词，两者都要有
+    if (re.search(r"(ai\b|大模型|llm|gpt|claude|gemini|deepseek|chatgpt|openai|anthropic|模型|人工智能)", b)
+            and re.search(r"(额度|credits?|token|api|免费|free|送|试用|订阅|pro\b|plus\b|key\b|令牌|中转站|工具|tools?)", b)):
+        return True
+    # 免费基础设施: 免费信号 + VPS/主机/域名/GPU/存储等
+    if (re.search(r"(免费|free|giveaway|送|0\s*元|\$\s*0|白嫖)", b)
+            and re.search(r"(vps|云主机|云服务器|云电脑|虚拟主机|hosting|域名|domain|子域名|\bgpu\b|算力|显卡|colab|ssl|证书|对象存储|存储桶|数据库|database|服务器|server|cloudflare|workers)", b)):
+        # VPN/节点/代理类弱相关不算基础设施羊毛
+        if re.search(r"(\bvpn\b|节点|代理|机场|科学上网|wireguard)", b) and not re.search(r"(vps|云主机|域名)", b):
+            return False
+        return True
+    # 配音/转写/字幕/AI视频生图工具
+    if re.search(r"(配音|tts|语音合成|声音克隆|转文字|语音转|字幕|视频生成|ai\s*视频|vids|生图|图生视频|image\s+generation|video\s+generation)", b):
+        return True
+    # AI 技巧变现
+    if AI_SKILL.search(blob):
+        return True
+    # 大厂官方活动 + 明确免费 offer
+    if source.endswith("官方") and STRONG.search(blob):
+        return True
+    return False
 QUOTA = re.compile(r"(\d+\s*(条|次|个|token|tokens|credits?|美元|刀|\$|元|gb|tb|核|g内存)|额度|quota|credits?)", re.I)
 NOCARD = re.compile(r"(免绑卡|不用绑卡|无需绑卡|no\s+credit\s+card|免注册|无需注册|no\s+sign[- ]?up|免手机|不用手机号)", re.I)
 AI_SKILL = re.compile(r"(ai\s*(技巧|变现|赚钱|副业|搞钱|教程)|提示词\s*(技巧|教程))", re.I)
@@ -188,19 +238,25 @@ def extra_items():
 
 def junk(it):
     blob = it["title"] + " " + it.get("summary", "")
-    if it.get("type") == "热搜":
-        return False
+    # 热搜全剔（豆瓣热搜电影/剧集等弱相关，Wang 2027-01-01 再收紧），不再豁免
+    if it.get("type") == "热搜" or it.get("category") == "热搜" or "热搜" in it.get("source", ""):
+        return True
+    # Bloop/游戏平台/象棋/游戏等全剔，哪怕沾 Cloudflare/AI 边
     if GAME.search(blob) or it["source"] in ("Epic官方", "GOG官方"):
         return True
-    if JUNK.search(blob):
+    # 影视弱相关全剔；AI视频生成/配音/AI变现强相关放行到强相关门槛再判
+    if FILM.search(blob) and not FILM_OK.search(blob):
+        return True
+    if JUNK.search(blob) or WEAK.search(blob):
+        return True
+    # 账号/席位买卖（600出48Team、老号带订阅等）
+    if re.search(r"(\d+\s*(个|元)?\s*出|出\s*\d+\s*(个|team)|老号|账号出售|卖号)", blob, re.I):
         return True
     # Show HN / HN 小工具、装修家居等不相干一律剔（Wang 2027-01-01）
     if re.search(r"(show\s*hn|装修|家居|家装|室内设计|renovation|interior\s*design|home\s*design)", blob, re.I):
         return True
-    if it["source"] in ("Hacker News", "Product Hunt", "Dev.to", "Lobsters", "GitHub热门") and not re.search(r"(ai\b|大模型|模型|token|api\s*额度|credits?|配音|tts|gpu|算力|vps|云主机|免费主机|域名|hosting)", blob, re.I):
-        return True
-    # 只留相关：AI额度/模型/配音视频/免费云主机/域名/GPU/AI技巧，其余不相干剔除
-    if not RELEVANT.search(blob):
+    # 只强相关：沾边话题（cloud/server/api/model 单词）不算，必须过 strong_relevant
+    if not strong_relevant(blob, it.get("source", "")):
         return True
     if QUESTION.search(it["title"].strip()) and not STRONG.search(blob):
         return True
@@ -218,8 +274,6 @@ def junk(it):
 def score(it):
     blob = it["title"] + " " + it.get("summary", "")
     s = SOURCE_W.get(it["source"], 5)
-    if it.get("type") == "热搜":
-        return 40
     if BRAND.search(blob):
         s += 18
     if STRONG.search(blob):
