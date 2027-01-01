@@ -1,7 +1,7 @@
 {
-  "version": 553,
-  "updatedAt": "2027-01-01T09:54:07+08:00",
-  "fingerprint": "f0c3b9eb953eb8362cdd62b47be060d3cb84f72db8bc2973844113abef98bd4d",
+  "version": 554,
+  "updatedAt": "2027-01-01T10:47:24+08:00",
+  "fingerprint": "b95001e83b46ce77a8ba9a27d5e41e27e64f34006394a85b8521c4ddd618525e",
   "items": [
     {
       "id": "042f96b12a7f",
@@ -14,7 +14,7 @@
       "expiry": "2027-01-14",
       "ts": 1798765547,
       "fetched_at": 1798768371,
-      "summary": "#其他-观感专项 #数码 #AI新鲜事 #P0兴趣规则调度 #通用内容生产v110",
+      "summary": "#AI新鲜事 #其他-观感专项 #数码 #P0兴趣规则调度 #通用内容生产v110",
       "summary_zh": "#其他-观感专项 #数码 #AI新鲜事 #P0兴趣规则调度 #通用内容生产v110"
     },
     {
@@ -28,7 +28,7 @@
       "expiry": "",
       "ts": 1798764544,
       "fetched_at": 1798768371,
-      "summary": "#非P0兴趣规则调度 #通用内容生产v102 #数码 #AI新鲜事 #产品对比-观感专项",
+      "summary": "#AI新鲜事 #非P0兴趣规则调度 #通用内容生产v102 #产品对比-观感专项 #数码",
       "summary_zh": "#非P0兴趣规则调度 #通用内容生产v102 #数码 #AI新鲜事 #产品对比-观感专项"
     },
     {
@@ -40,7 +40,7 @@
       "category": "AI额度与工具",
       "price": "免费",
       "expiry": "",
-      "ts": 1798761171,
+      "ts": 1798760761,
       "fetched_at": 1798764219,
       "summary": "",
       "title_zh": "12 个最佳 Google AI 技巧：9 使用免费计划"
@@ -620,7 +620,7 @@
       "expiry": "",
       "ts": 1798711086,
       "fetched_at": 1798712371,
-      "summary": "#其他-观感专项 #AI新鲜事 #免费云服务器 #云电脑 #AI智能体实测 #薅羊毛 #TeleAgent实测",
+      "summary": "#免费云服务器 #云电脑 #AI智能体实测 #薅羊毛 #TeleAgent实测 #AI新鲜事 #其他-观感专项",
       "summary_zh": "#其他-观感专项 #AI新鲜事 #免费云服务器 #云电脑 #AI智能体实测 #薅羊毛 #TeleAgent实测"
     },
     {
@@ -636,7 +636,7 @@
       "fetched_at": 1798698008,
       "summary": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning（开源项目，免费使用）",
       "title_zh": "OpenBMB/VoxCPM：VoxCPM2：用于多语言语音生成、创意语音设计和逼真 C 的无分词器 TTS",
-      "zh_fail_at": 1798768371
+      "zh_fail_at": 1798771561
     },
     {
       "id": "739694ac9d5c",
@@ -1307,7 +1307,7 @@
       "category": "AI技巧与变现",
       "price": "",
       "expiry": "",
-      "ts": 1798595571,
+      "ts": 1798598761,
       "fetched_at": 1798698008,
       "summary": ""
     },
@@ -1512,7 +1512,7 @@
       "category": "AI技巧与变现",
       "price": "",
       "expiry": "",
-      "ts": 1798422771,
+      "ts": 1798425961,
       "fetched_at": 1798698008,
       "summary": ""
     },
