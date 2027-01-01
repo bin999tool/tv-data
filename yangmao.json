@@ -1,8 +1,37 @@
 {
-  "version": 551,
-  "updatedAt": "2027-01-01T07:55:52+08:00",
-  "fingerprint": "42a34b8b76778d7913e61c9f8209b04a098ffb7653ee9781571b1f455c87b637",
+  "version": 552,
+  "updatedAt": "2027-01-01T08:45:39+08:00",
+  "fingerprint": "008e7fef62960aebd1d55250036141b66f139ee3ead4c4e645e013b160c4e431",
   "items": [
+    {
+      "id": "9b05d985b07c",
+      "title": "12 Best Google AI Tips: 9 Work on the Free Plan",
+      "url": "https://www.youtube.com/watch?v=KplqJxYRkPk",
+      "source": "YouTube",
+      "type": "羊毛",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798760619,
+      "fetched_at": 1798764219,
+      "summary": "",
+      "title_zh": "12 个最佳 Google AI 技巧：9 使用免费计划"
+    },
+    {
+      "id": "c548e97e011c",
+      "title": "My 2026 Archive: 39 Contests, 8 Projects, $0 — and Why That's the Point",
+      "url": "https://dev.to/toby_wang/my-2026-archive-39-contests-8-projects-0-and-why-thats-the-point-31o0",
+      "source": "Dev.to",
+      "type": "羊毛",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798759979,
+      "fetched_at": 1798761242,
+      "summary": "This is a submission for the DEV New Year Challenge, “Build Your 2026 Archive” prompt. Prize category: Google AI. What I Built An interactiv",
+      "summary_zh": "这是针对 DEV 新年挑战“构建您的 2026 年档案”提示的提交内容。奖项类别：谷歌人工智能。我构建了什么互动",
+      "title_zh": "我的 2026 年档案：39 个竞赛、8 个项目、0 美元——以及为什么这就是重点"
+    },
     {
       "id": "0c4668cd1c6b",
       "title": "Free 5k hosted training credits",
@@ -16,6 +45,21 @@
       "fetched_at": 1798759189,
       "summary": "",
       "title_zh": "免费 5k 托管培训学分"
+    },
+    {
+      "id": "e73853252f5a",
+      "title": "destacalestari56/wan-motion-review：Best Free AI Image And Realistic Video Generation Tools: https://pornsamurai.com/",
+      "url": "https://github.com/destacalestari56/wan-motion-review",
+      "source": "GitHub",
+      "type": "羊毛",
+      "category": "建站与域名",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798750636,
+      "fetched_at": 1798764219,
+      "summary": "Best Free AI Image And Realistic Video Generation Tools: https://pornsamurai.com/",
+      "title_zh": "destacalestari56/wan-motion-review：最佳免费人工智能图像和逼真视频生成工具：https://pornsamurai.com/",
+      "summary_zh": "最佳免费人工智能图像和逼真视频生成工具：https://pornsamurai.com/"
     },
     {
       "id": "bfbf04f2f0a2",
@@ -310,19 +354,6 @@
       "summary_zh": "深海见 👀 节日促销期间免费获取深海印记！优惠活动将于美国东部时间 1 月 7 日上午 11 点结束。在 Android 上免费提供"
     },
     {
-      "id": "b7f92b9b6551",
-      "title": "2027留学生能白嫖的免费学习工具，有.edu邮箱就能领",
-      "url": "https://www.youtube.com/watch?v=019qxP-LoOA",
-      "source": "YouTube",
-      "type": "羊毛",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798733207,
-      "fetched_at": 1798736914,
-      "summary": ""
-    },
-    {
       "id": "23195fc2443b",
       "title": "No cash. No cap. Get PAYDAY 3 for FREE during our Holiday Sale! Offer ends January 7 at 11 AM ET.",
       "url": "https://x.com/EpicGames/status/2138666953321725962",
@@ -351,6 +382,19 @@
       "summary": "Get 150 FREE Kindle eBook Downloads 🔗👇 src=\" alt=\"Image from Hunt4Freebies (@Hunt4Freebies)\" style=\"max-width:250px;\" />",
       "summary_zh": "获取 150 份免费 Kindle 电子书下载 🔗👇 src=\" alt=\"来自 Hunt4Freebies (@Hunt4Freebies) 的图片\" style=\"max-width:250px;\" />",
       "title_zh": "获取 150 份免费 Kindle 电子书下载 🔗👇"
+    },
+    {
+      "id": "b7f92b9b6551",
+      "title": "2027留学生能白嫖的免费学习工具，有.edu邮箱就能领",
+      "url": "https://www.youtube.com/watch?v=019qxP-LoOA",
+      "source": "YouTube",
+      "type": "羊毛",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798731819,
+      "fetched_at": 1798736914,
+      "summary": ""
     },
     {
       "id": "fc3677cf133b",
@@ -434,7 +478,7 @@
       "category": "AI额度与工具",
       "price": "免费",
       "expiry": "",
-      "ts": 1798726007,
+      "ts": 1798724619,
       "fetched_at": 1798733862,
       "summary": ""
     },
@@ -464,20 +508,6 @@
       "ts": 1798720254,
       "fetched_at": 1798720285,
       "summary": ""
-    },
-    {
-      "id": "13c4975c5399",
-      "title": "1,000 FREE AI Credits & 1 API Key for 9 AI Models | No Credit Card Required",
-      "url": "https://www.youtube.com/watch?v=422cxWJvD_w",
-      "source": "YouTube",
-      "type": "羊毛",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798719462,
-      "fetched_at": 1798733862,
-      "summary": "",
-      "title_zh": "1,000 个免费 AI 积分和 1 个适用于 9 个 AI 模型的 API 密钥 |无需信用卡"
     },
     {
       "id": "6850cc61d89e",
@@ -562,7 +592,7 @@
       "expiry": "",
       "ts": 1798711086,
       "fetched_at": 1798712371,
-      "summary": "#其他-观感专项 #AI新鲜事 #免费云服务器 #云电脑 #AI智能体实测 #薅羊毛 #TeleAgent实测",
+      "summary": "#AI新鲜事 #其他-观感专项 #免费云服务器 #云电脑 #AI智能体实测 #薅羊毛 #TeleAgent实测",
       "summary_zh": "#其他-观感专项 #AI新鲜事 #免费云服务器 #云电脑 #AI智能体实测 #薅羊毛 #TeleAgent实测"
     },
     {
@@ -578,7 +608,7 @@
       "fetched_at": 1798698008,
       "summary": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning（开源项目，免费使用）",
       "title_zh": "OpenBMB/VoxCPM：VoxCPM2：用于多语言语音生成、创意语音设计和逼真 C 的无分词器 TTS",
-      "zh_fail_at": 1798761242
+      "zh_fail_at": 1798764219
     },
     {
       "id": "739694ac9d5c",
@@ -800,7 +830,7 @@
       "expiry": "",
       "ts": 1798691361,
       "fetched_at": 1798698008,
-      "summary": "#非P0兴趣规则调度 #核心生产链路非自部署服务 #核心生产链路规则调度1 #通用内容生产v102 #其他-观感专项 #数码 #AI新鲜事",
+      "summary": "#AI新鲜事 #数码 #其他-观感专项 #非P0兴趣规则调度 #核心生产链路非自部署服务 #核心生产链路规则调度1 #通用内容生产v102",
       "summary_zh": "#AI新鲜事 #其他-观感专项 #数码 #核心生产链路非自部署服务 #非P0兴趣规则调度 #通用内容生产v102 #核心生产链路规则调度1"
     },
     {
@@ -1251,7 +1281,7 @@
       "expiry": "",
       "ts": 1798595122,
       "fetched_at": 1798698008,
-      "summary": "#其他-观感专项 #数码 #AI新鲜事 #AI替我打工 #AI工具 #最新AI免费资源 #全网AI福利汇总 #策略2-同账号频繁投稿但智无标签",
+      "summary": "#AI新鲜事 #AI替我打工 #AI工具 #最新AI免费资源 #全网AI福利汇总 #数码 #其他-观感专项 #策略2-同账号频繁投稿但智无标签",
       "summary_zh": "#AI新鲜事 #其他-观感专项 #数码 #策略2-同账号频繁投稿但智无标签 #AI替我打工 #AI工具 #最新AI免费资源 #全网AI福利汇总"
     },
     {
@@ -1278,7 +1308,7 @@
       "category": "AI技巧与变现",
       "price": "",
       "expiry": "",
-      "ts": 1798588442,
+      "ts": 1798591419,
       "fetched_at": 1798698008,
       "summary": ""
     },
@@ -1403,21 +1433,6 @@
       "summary_zh": "关于在 Python 笔记本中将 LLM 应用程序投入生产的免费实践课程：评估、RAG、代理、MCP、工具调用、提示注入、服务。"
     },
     {
-      "id": "0096a7f4c176",
-      "title": "ZDisket/Tambora：Waste no ray. A fast, free render engine for Blender that reuses light the way games do. Pure Vulkan ray",
-      "url": "https://github.com/ZDisket/Tambora",
-      "source": "GitHub",
-      "type": "羊毛",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798497012,
-      "fetched_at": 1798608475,
-      "summary": "Waste no ray. A fast, free render engine for Blender that reuses light the way games do. Pure Vulkan ray tracing with AI denoising.",
-      "title_zh": "ZDisket/Tambora：不浪费任何光线。一个快速、免费的 Blender 渲染引擎，可以像游戏一样重复使用光线。具有 AI 去噪功能的纯 Vulkan 光线追踪。",
-      "summary_zh": "不浪费任何光线。一个快速、免费的 Blender 渲染引擎，可以像游戏一样重复使用光线。具有 AI 去噪功能的纯 Vulkan 光线追踪。"
-    },
-    {
       "id": "6b473cf78b51",
       "title": "I organized 5k free open-source GitHub tools by everyday task",
       "url": "https://westparkpro.tech",
@@ -1504,6 +1519,19 @@
       "summary_zh": "喜加一！免费申请 nya.je 子域名，支持 IPv4 和 IPv6 解析 via 如有乐享 (author: 我是小马甲~)"
     },
     {
+      "id": "9bc4191e3185",
+      "title": "9毛9卖12.1万份！3个靠“情绪变现”赚翻的小生意｜用AI重做100个传统小生意【第1期】｜GPT-6.3零成本测款实操｜AI副业 AI搞钱",
+      "url": "https://www.youtube.com/watch?v=zwW_HM25M-o",
+      "source": "YouTube",
+      "type": "羊毛",
+      "category": "AI技巧与变现",
+      "price": "",
+      "expiry": "",
+      "ts": 1798418619,
+      "fetched_at": 1798698008,
+      "summary": ""
+    },
+    {
       "id": "89b0b9948d63",
       "title": "Golden VPN Max – Free Open-Source WireGuard & DNS Management for Small VPSs",
       "url": "https://lowendtalk.com/discussion/225629/golden-vpn-max-free-open-source-wireguard-dns-management-for-small-vpss",
@@ -1517,19 +1545,6 @@
       "title_zh": "Golden VPN Max – 适用于小型 VPS 的免费开源 WireGuard 和 DNS 管理",
       "summary_zh": "LowEndTalk 社区大家好！我构建了 Golden VPN Max，这是一个针对小型 Ubuntu 24.04 LTS 服务器的免费开源 VPN 管理解决方案。我个人",
       "type": "羊毛"
-    },
-    {
-      "id": "9bc4191e3185",
-      "title": "9毛9卖12.1万份！3个靠“情绪变现”赚翻的小生意｜用AI重做100个传统小生意【第1期】｜GPT-6.3零成本测款实操｜AI副业 AI搞钱",
-      "url": "https://www.youtube.com/watch?v=zwW_HM25M-o",
-      "source": "YouTube",
-      "type": "羊毛",
-      "category": "AI技巧与变现",
-      "price": "",
-      "expiry": "",
-      "ts": 1798415642,
-      "fetched_at": 1798698008,
-      "summary": ""
     },
     {
       "id": "0e2c51804c49",
@@ -1651,20 +1666,5 @@
       "type": "羊毛"
     }
   ],
-  "held": [
-    {
-      "id": "c548e97e011c",
-      "title": "My 2026 Archive: 39 Contests, 8 Projects, $0 — and Why That's the Point",
-      "url": "https://dev.to/toby_wang/my-2026-archive-39-contests-8-projects-0-and-why-thats-the-point-31o0",
-      "source": "Dev.to",
-      "type": "羊毛",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798759979,
-      "fetched_at": 1798761242,
-      "summary": "This is a submission for the DEV New Year Challenge, “Build Your 2026 Archive” prompt. Prize category: Google AI. What I Built An interactiv",
-      "zh_fail_at": 1798761242
-    }
-  ]
+  "held": []
 }
