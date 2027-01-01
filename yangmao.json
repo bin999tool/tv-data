@@ -1,8 +1,36 @@
 {
-  "version": 552,
-  "updatedAt": "2027-01-01T08:45:39+08:00",
-  "fingerprint": "008e7fef62960aebd1d55250036141b66f139ee3ead4c4e645e013b160c4e431",
+  "version": 553,
+  "updatedAt": "2027-01-01T09:54:07+08:00",
+  "fingerprint": "f0c3b9eb953eb8362cdd62b47be060d3cb84f72db8bc2973844113abef98bd4d",
   "items": [
+    {
+      "id": "042f96b12a7f",
+      "title": "跨年AI编程白嫖清单：两款免费到1月14日，还有500万token",
+      "url": "https://post.smzdm.com/p/a700rxo9/",
+      "source": "什么值得买",
+      "type": "羊毛",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "2027-01-14",
+      "ts": 1798765547,
+      "fetched_at": 1798768371,
+      "summary": "#其他-观感专项 #数码 #AI新鲜事 #P0兴趣规则调度 #通用内容生产v110",
+      "summary_zh": "#其他-观感专项 #数码 #AI新鲜事 #P0兴趣规则调度 #通用内容生产v110"
+    },
+    {
+      "id": "853fdabc962e",
+      "title": "一个人用AI造了12款免费Adobe平替，但先别动主力机",
+      "url": "https://post.smzdm.com/p/anvv7kzv/",
+      "source": "什么值得买",
+      "type": "羊毛",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798764544,
+      "fetched_at": 1798768371,
+      "summary": "#非P0兴趣规则调度 #通用内容生产v102 #数码 #AI新鲜事 #产品对比-观感专项",
+      "summary_zh": "#非P0兴趣规则调度 #通用内容生产v102 #数码 #AI新鲜事 #产品对比-观感专项"
+    },
     {
       "id": "9b05d985b07c",
       "title": "12 Best Google AI Tips: 9 Work on the Free Plan",
@@ -12,7 +40,7 @@
       "category": "AI额度与工具",
       "price": "免费",
       "expiry": "",
-      "ts": 1798760619,
+      "ts": 1798761171,
       "fetched_at": 1798764219,
       "summary": "",
       "title_zh": "12 个最佳 Google AI 技巧：9 使用免费计划"
@@ -592,7 +620,7 @@
       "expiry": "",
       "ts": 1798711086,
       "fetched_at": 1798712371,
-      "summary": "#AI新鲜事 #其他-观感专项 #免费云服务器 #云电脑 #AI智能体实测 #薅羊毛 #TeleAgent实测",
+      "summary": "#其他-观感专项 #AI新鲜事 #免费云服务器 #云电脑 #AI智能体实测 #薅羊毛 #TeleAgent实测",
       "summary_zh": "#其他-观感专项 #AI新鲜事 #免费云服务器 #云电脑 #AI智能体实测 #薅羊毛 #TeleAgent实测"
     },
     {
@@ -608,7 +636,7 @@
       "fetched_at": 1798698008,
       "summary": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning（开源项目，免费使用）",
       "title_zh": "OpenBMB/VoxCPM：VoxCPM2：用于多语言语音生成、创意语音设计和逼真 C 的无分词器 TTS",
-      "zh_fail_at": 1798764219
+      "zh_fail_at": 1798768371
     },
     {
       "id": "739694ac9d5c",
@@ -818,20 +846,6 @@
       "fetched_at": 1798694740,
       "summary": "平时上班想喊工位搭子喝杯咖啡，切微信总怕背后路过老板；市面上的桌宠又大多只能单机发呆或者广告满天飞。 所以自己从零画了 48×48 像素精灵，做了一个轻量跨屏联机办公桌宠 **噗叽搭子（Puji）**，Win / Mac 免费无广告。 **核心功能：** 1. **跨屏串门 +",
       "summary_zh": "平时上班想喊工位搭子喝杯咖啡，切微信总怕背后路过老板；市面上的桌宠又大多只能单机发呆或者广告满天飞。 所以自己从零画了 48×48 像素精灵，做了一个轻量跨屏联机办公桌宠 **噗叽搭子（Puji）**，Win / Mac 免费无广告。 **核心功能：** 1. **跨屏串门 +"
-    },
-    {
-      "id": "e8227d7e5e84",
-      "title": "34年前的三国黄卡被民间AI免费重制，评论区全是80后的青春",
-      "url": "https://post.smzdm.com/p/ad774zqd/",
-      "source": "什么值得买",
-      "type": "羊毛",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798691361,
-      "fetched_at": 1798698008,
-      "summary": "#AI新鲜事 #数码 #其他-观感专项 #非P0兴趣规则调度 #核心生产链路非自部署服务 #核心生产链路规则调度1 #通用内容生产v102",
-      "summary_zh": "#AI新鲜事 #其他-观感专项 #数码 #核心生产链路非自部署服务 #非P0兴趣规则调度 #通用内容生产v102 #核心生产链路规则调度1"
     },
     {
       "id": "4356e00b06ee",
@@ -1256,6 +1270,20 @@
       "summary_zh": "- 看清楚截止日期，就这几天的羊毛 - 用这个是不走你套餐内的 token 量的，每周一小时 - 客户端更新到最新版"
     },
     {
+      "id": "768b649f84a0",
+      "title": "w1207433681/ai-welfare-api-invites：免费 API 中转站导航 | 免费/公益大模型 API 中转站与额度清单 | Free API Gateway Directory | Free/Community AI",
+      "url": "https://github.com/w1207433681/ai-welfare-api-invites",
+      "source": "GitHub",
+      "type": "羊毛",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798615925,
+      "fetched_at": 1798768371,
+      "summary": "免费 API 中转站导航 | 免费/公益大模型 API 中转站与额度清单 | Free API Gateway Directory | Free/Community AI API Gateway and Credits List",
+      "summary_zh": "免费 API 中转站导航 | 免费/公益大模型 API 中转站与额度清单 | Free API Gateway Directory | Free/Community AI API Gateway and Credits List"
+    },
+    {
       "id": "fd1b557cfd9f",
       "title": "Kamlesh-s-Organization/ai-engineering-dotnet：A free 12 week course to learn AI engineering in C#",
       "url": "https://github.com/Kamlesh-s-Organization/ai-engineering-dotnet",
@@ -1271,18 +1299,17 @@
       "summary_zh": "为期 12 周的免费课程，用于学习 C# 人工智能工程"
     },
     {
-      "id": "060e839b04c4",
-      "title": "全网 AI 产品免费权益清单（截至 2026.12.30）",
-      "url": "https://post.smzdm.com/p/ak8805qr/",
-      "source": "什么值得买",
+      "id": "076d2832a112",
+      "title": "普通人入局动漫变现的2个低成本玩法｜用AI重做100个传统小生意【第2期】｜GPT-6.3实操｜AI副业AI搞钱",
+      "url": "https://www.youtube.com/watch?v=dLxGhPEHYiE",
+      "source": "YouTube",
       "type": "羊毛",
-      "category": "AI额度与工具",
-      "price": "免费",
+      "category": "AI技巧与变现",
+      "price": "",
       "expiry": "",
-      "ts": 1798595122,
+      "ts": 1798595571,
       "fetched_at": 1798698008,
-      "summary": "#AI新鲜事 #AI替我打工 #AI工具 #最新AI免费资源 #全网AI福利汇总 #数码 #其他-观感专项 #策略2-同账号频繁投稿但智无标签",
-      "summary_zh": "#AI新鲜事 #其他-观感专项 #数码 #策略2-同账号频繁投稿但智无标签 #AI替我打工 #AI工具 #最新AI免费资源 #全网AI福利汇总"
+      "summary": ""
     },
     {
       "id": "f884fb41eb9e",
@@ -1298,19 +1325,6 @@
       "summary": "docs: remove mockfly tool after they stopped the free tier",
       "title_zh": "免费服务清单更新：文档：在停止免费层后删除mockfly工具",
       "summary_zh": "文档：在停止免费层后删除mockfly工具"
-    },
-    {
-      "id": "076d2832a112",
-      "title": "普通人入局动漫变现的2个低成本玩法｜用AI重做100个传统小生意【第2期】｜GPT-6.3实操｜AI副业AI搞钱",
-      "url": "https://www.youtube.com/watch?v=dLxGhPEHYiE",
-      "source": "YouTube",
-      "type": "羊毛",
-      "category": "AI技巧与变现",
-      "price": "",
-      "expiry": "",
-      "ts": 1798591419,
-      "fetched_at": 1798698008,
-      "summary": ""
     },
     {
       "id": "4fa2354892c8",
@@ -1418,21 +1432,6 @@
       "summary_zh": "GFlow for AI Agents — 一个免费的开源 Windows 工作室，可让 Claude、ChatGPT、Cursor 或任何 MCP/REST 代理通过以下方式创建图像和视频"
     },
     {
-      "id": "bc59ce905ed2",
-      "title": "Mostafa3wad/llm-prod-lab：Free hands-on course on taking LLM apps to production in Python notebooks: evals, RAG, agents, ",
-      "url": "https://github.com/Mostafa3wad/llm-prod-lab",
-      "source": "GitHub",
-      "type": "羊毛",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798506400,
-      "fetched_at": 1798640946,
-      "summary": "Free hands-on course on taking LLM apps to production in Python notebooks: evals, RAG, agents, MCP, tool calling, prompt injection, serving.",
-      "title_zh": "Mostafa3wad/llm-prod-lab：关于在 Python 笔记本中将 LLM 应用程序投入生产的免费实践课程：评估、RAG、代理、MCP、工具调用、提示注入、服务。",
-      "summary_zh": "关于在 Python 笔记本中将 LLM 应用程序投入生产的免费实践课程：评估、RAG、代理、MCP、工具调用、提示注入、服务。"
-    },
-    {
       "id": "6b473cf78b51",
       "title": "I organized 5k free open-source GitHub tools by everyday task",
       "url": "https://westparkpro.tech",
@@ -1505,6 +1504,19 @@
       "title_zh": "Show HN：ToTheCent – 免费每日猜价游戏"
     },
     {
+      "id": "9bc4191e3185",
+      "title": "9毛9卖12.1万份！3个靠“情绪变现”赚翻的小生意｜用AI重做100个传统小生意【第1期】｜GPT-6.3零成本测款实操｜AI副业 AI搞钱",
+      "url": "https://www.youtube.com/watch?v=zwW_HM25M-o",
+      "source": "YouTube",
+      "type": "羊毛",
+      "category": "AI技巧与变现",
+      "price": "",
+      "expiry": "",
+      "ts": 1798422771,
+      "fetched_at": 1798698008,
+      "summary": ""
+    },
+    {
       "id": "b0c13a25d811",
       "title": "喜加一！免费申请 nya.je 子域名，支持 IPv4 和 IPv6 解析 via 如有乐享 (author: 我是小马甲~)",
       "url": "https://t.me/vpsxb/11773",
@@ -1517,19 +1529,6 @@
       "fetched_at": 1798698008,
       "summary": "喜加一！免费申请 nya.je 子域名，支持 IPv4 和 IPv6 解析 via 如有乐享 (author: 我是小马甲~)",
       "summary_zh": "喜加一！免费申请 nya.je 子域名，支持 IPv4 和 IPv6 解析 via 如有乐享 (author: 我是小马甲~)"
-    },
-    {
-      "id": "9bc4191e3185",
-      "title": "9毛9卖12.1万份！3个靠“情绪变现”赚翻的小生意｜用AI重做100个传统小生意【第1期】｜GPT-6.3零成本测款实操｜AI副业 AI搞钱",
-      "url": "https://www.youtube.com/watch?v=zwW_HM25M-o",
-      "source": "YouTube",
-      "type": "羊毛",
-      "category": "AI技巧与变现",
-      "price": "",
-      "expiry": "",
-      "ts": 1798418619,
-      "fetched_at": 1798698008,
-      "summary": ""
     },
     {
       "id": "89b0b9948d63",
