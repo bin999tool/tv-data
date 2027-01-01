@@ -1,8 +1,25 @@
 {
-  "version": 604,
-  "updatedAt": "2027-01-02T02:17:04+08:00",
-  "fingerprint": "c07160998fd982ffb0b86adaf587919a66ff8bad419e642d1845b6009dfea2e8",
+  "version": 606,
+  "updatedAt": "2027-01-02T03:12:02+08:00",
+  "fingerprint": "7b6d3fe4f25d9c87c17243e7c10d15f6aeea4fdde2cec2b6faf795427ba44331",
   "items": [
+    {
+      "id": "6e8ed34fb1cd",
+      "title": "【X】Want to win a free month of the $200 ChatGPT subscription? Check out our giveaway at If you use either Ombud (our altern",
+      "url": "https://x.com/DennisonBertram/status/2139061040126349357",
+      "source": "X",
+      "type": "羊毛",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798826868,
+      "fetched_at": 1798830668,
+      "summary": "Want to win a free month of the $200 ChatGPT subscription? Check out our giveaway at If you use either Ombud (our alternative to GitHub, unlike Tanstack Source, is currently availa",
+      "x_verified_at": 1798830668,
+      "x_author": "Dennison",
+      "title_zh": "【X】想要赢得一个月免费的 200 美元 ChatGPT 订阅吗？如果您使用 Ombud（我们的替代方案），请查看我们的赠品",
+      "summary_zh": "想要赢得一个月免费的 200 美元 ChatGPT 订阅吗？如果您使用 Ombud，请查看我们的赠品（我们的 GitHub 替代方案，与 Tanstack Source 不同，目前可用"
+    },
     {
       "id": "2d52db66bf57",
       "title": "Santa Ana admiral club不错",
@@ -13,9 +30,8 @@
       "price": "",
       "expiry": "",
       "ts": 1798826962,
-      "fetched_at": 1798827336,
-      "summary": "今天一大早，oc大雨滂沱，从附近酒店直接开车来到SNA，budget还车，然后直接进来admiral club，里面人不算多，但是吃的东西很赞，比酒店好多了 点赞一下citi aadvantage globe信用卡，这次splurge 撸到了100刀的酒店羊毛，还有飞机上100刀inflight credit 话说AA上花掉100刀并不容易，最终买了6盒sn",
-      "title_zh": "圣安娜的Admiral Club不错。"
+      "fetched_at": 1798830668,
+      "summary": "今天一大早，oc大雨滂沱，从附近酒店直接开车来到SNA，budget还车，然后直接进来admiral club，里面人不算多，但是吃的东西很赞，比酒店好多了 点赞一下citi aadvantage globe信用卡，这次splurge 撸到了100刀的酒店羊毛，还有飞机上100刀inflight credit 话说AA上花掉100刀并不容易，最终买了6盒sn"
     },
     {
       "id": "2ce197e84b36",
@@ -46,6 +62,23 @@
       "summary_zh": "以下三款： Hy4.1 flash Deepseek-V4.1-Flash GLM-5.3-Flash 不过感觉原先 0.03的倍率其实和免费差不多了 1 post - 1 participant Read full topic"
     },
     {
+      "id": "af75544fb7a7",
+      "title": "【X】Get up to $36K in free AI credits for ur startup and projects 1. Abstract - $25,000 in credits to run robot models like ",
+      "url": "https://x.com/Weichuang145683/status/2138976258461700118",
+      "source": "X",
+      "type": "羊毛",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798806654,
+      "fetched_at": 1798830668,
+      "summary": "Get up to $36K in free AI credits for ur startup and projects 1. Abstract - $25,000 in credits to run robot models like π0.5, Rho from Microsoft and FLUX 3 Action, plus open LLMs -",
+      "x_verified_at": 1798830668,
+      "x_author": "小黑豆",
+      "title_zh": "【X】为您的初创公司和项目获得高达 36,000 美元的免费 AI 积分 1.摘要 - 25,000 美元的积分用于运行机器人模型，例如",
+      "summary_zh": "为您的初创公司和项目获得高达 36,000 美元的免费 AI 积分 1. 摘要 - 25,000 美元的积分用于运行 π0.5、Microsoft 的 Rho 和 FLUX 3 Action 等机器人模型，以及开放式法学硕士 -"
+    },
+    {
       "id": "d4df280f5832",
       "title": "【X】OpenAI openai-live-esp32 is an experimental Live API SDK for ESP32 boards, not free voice credit. OpenAI says plainly in",
       "url": "https://x.com/okeyccronald/status/2138912640525025281",
@@ -61,40 +94,6 @@
       "x_author": "Bobo 🦎 Free AI Deals",
       "summary_zh": "OpenAI openai-live-esp32 是一个用于 ESP32 板的实验性 Live API SDK，不是免费的语音积分。 OpenAI 在 README 中明确表示它不受官方支持并且带有",
       "title_zh": "【X】OpenAI openai-live-esp32 是一个针对 ESP32 板的实验性 Live API SDK，不是免费的语音积分。 OpenAI 明确表示"
-    },
-    {
-      "id": "bd8d20662123",
-      "title": "【X】OpenAI’s $2,500 gift to ChatGPT Pro users could be GONE this week! 😳 If you got the 62,500 free credits in September, op",
-      "url": "https://x.com/SoonCrush/status/2138857320561930672",
-      "source": "X",
-      "type": "羊毛",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798778297,
-      "fetched_at": 1798827336,
-      "summary": "OpenAI’s $2,500 gift to ChatGPT Pro users could be GONE this week! 😳 If you got the 62,500 free credits in September, open Settings → Usage and check how many you have left. One re",
-      "x_verified_at": 1798827336,
-      "x_author": "Crush",
-      "title_zh": "【X】OpenAI向ChatGPT Pro用户赠送的2500美元礼金本周可能就要没了！😳 如果您在9月份获得了62,500个免费积分，那么",
-      "summary_zh": "OpenAI向ChatGPT Pro用户赠送的2500美元礼金可能本周就会用完！😳 如果您在9月份获得了62,500个免费积分，请打开“设置” → “使用情况”，查看您还剩多少积分。1次"
-    },
-    {
-      "id": "c7c69f8b6dba",
-      "title": "【X】Adoption Labs gives you 1,000 free credits worth $1,000 You can use frontier models like DeepSeek, Qwen, GLM. No expirat",
-      "url": "https://x.com/Weichuang145683/status/2138976258461700118",
-      "source": "X",
-      "type": "羊毛",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798806654,
-      "fetched_at": 1798827336,
-      "summary": "Adoption Labs gives you 1,000 free credits worth $1,000 You can use frontier models like DeepSeek, Qwen, GLM. No expiration, No KYC, no credit card Sign up through my referral link",
-      "x_verified_at": 1798827336,
-      "x_author": "小黑豆",
-      "title_zh": "【X】Adoption Labs 为您提供价值 1,000 美元的 1,000 点免费积分。您可以使用 DeepSeek、Qwen、GLM 等前沿模型。无有效期限制。",
-      "summary_zh": "Adoption Labs 为您提供 1,000 点免费积分，价值 1,000 美元。您可以使用 DeepSeek、Qwen、GLM 等前沿模型。无有效期，无需KYC，无需信用卡通过我的邀请链接注册"
     },
     {
       "id": "f7d35469a0d1",
@@ -114,8 +113,8 @@
       "summary_zh": "明天，Google 将 Gemini 3.8 Flash 和 3.6 Flash 的标准付费 API 费率提高一倍 每百万代币，投入从 0.75 美元增至 1.50 美元，产出从 3.75 美元增至 7.50 美元 免费套餐"
     },
     {
-      "id": "6e8ed34fb1cd",
-      "title": "【X】Want to win a free month of the $200 ChatGPT subscription? Check out our giveaway at If you use either Ombud (our altern",
+      "id": "0cde3e94b270",
+      "title": "【X】Claude Pro 1 Year Giveaway! 🚨 Claude Opus 5.5 5x More Usage Claude Code + Projects + Research Artifacts, Design & Docs M",
       "url": "https://x.com/k2sbhai/status/2138928975368135005",
       "source": "X",
       "type": "羊毛",
@@ -123,16 +122,16 @@
       "price": "免费",
       "expiry": "",
       "ts": 1798795381,
-      "fetched_at": 1798827336,
-      "summary": "Want to win a free month of the $200 ChatGPT subscription? Check out our giveaway at If you use either Ombud (our alternative to GitHub, unlike Tanstack Source, is currently availa",
-      "x_verified_at": 1798827336,
+      "fetched_at": 1798830668,
+      "summary": "Claude Pro 1 Year Giveaway! 🚨 Claude Opus 5.5 5x More Usage Claude Code + Projects + Research Artifacts, Design & Docs Microsoft 365 + Chrome Integration V X",
+      "x_verified_at": 1798830668,
       "x_author": "K2S",
-      "title_zh": "【X】想赢取价值200美元的ChatGPT订阅服务，免费使用一个月吗？请查看我们的赠品活动。如果您使用Ombud（我们的替代方案）",
-      "summary_zh": "想赢取价值200美元的ChatGPT订阅，免费使用一个月吗？请查看我们的赠品活动。如果您使用 Ombud（我们提供的 GitHub 替代方案，与 Tanstack Source 不同，目前已上线），"
+      "title_zh": "【X】Claude Pro 1 年赠品！ 🚨 Claude Opus 5.5 5 倍更多使用 Claude 代码 + 项目 + 研究文物、设计和文档 M",
+      "summary_zh": "Claude Pro 1 年赠品！ 🚨 Claude Opus 5.5 5 倍更多使用 Claude 代码 + 项目 + 研究工件、设计和文档 Microsoft 365 + Chrome 集成 V X"
     },
     {
-      "id": "0cde3e94b270",
-      "title": "【X】Claude Pro 1 Year Giveaway! 🚨 Claude Opus 5.5 5x More Usage Claude Code + Projects + Research Artifacts, Design & Docs M",
+      "id": "c7c69f8b6dba",
+      "title": "【X】Adoption Labs gives you 1,000 free credits worth $1,000 You can use frontier models like DeepSeek, Qwen, GLM. No expirat",
       "url": "https://x.com/pra_codes/status/2138828036200161457",
       "source": "X",
       "type": "羊毛",
@@ -140,12 +139,12 @@
       "price": "免费",
       "expiry": "",
       "ts": 1798771315,
-      "fetched_at": 1798827336,
-      "summary": "Claude Pro 1 Year Giveaway! 🚨 Claude Opus 5.5 5x More Usage Claude Code + Projects + Research Artifacts, Design & Docs Microsoft 365 + Chrome Integration V X",
-      "x_verified_at": 1798827336,
+      "fetched_at": 1798830668,
+      "summary": "Adoption Labs gives you 1,000 free credits worth $1,000 You can use frontier models like DeepSeek, Qwen, GLM. No expiration, No KYC, no credit card Sign up through my referral link",
+      "x_verified_at": 1798830668,
       "x_author": "pra",
-      "title_zh": "【X】Claude Pro 1年免费赠送！🚨 Claude Opus 5.5 5倍使用额度 Claude Code + 项目 + 研究工件、设计和文档 M",
-      "summary_zh": "Claude Pro 1年免费赠送！🚨 Claude Opus 5.5 5倍使用额度Claude Code + 项目 + 研究产物、设计与文档Microsoft 365 + Chrome集成V X"
+      "title_zh": "【X】Adoption Labs 为您提供 1,000 个免费积分，价值 1,000 美元。您可以使用 DeepSeek、Qwen、GLM 等前沿模型。没有过期",
+      "summary_zh": "Adoption Labs 为您提供 1,000 个免费积分，价值 1,000 美元。您可以使用 DeepSeek、Qwen、GLM 等前沿模型。无到期日、无 KYC、无信用卡 通过我的推荐链接注册"
     },
     {
       "id": "a0bc4379b453",
@@ -157,29 +156,12 @@
       "price": "免费",
       "expiry": "",
       "ts": 1798793349,
-      "fetched_at": 1798827336,
+      "fetched_at": 1798830668,
       "summary": "Get $50 in Perplexity credits with ur GitHub - free plan gets $25, Pro and Max get $50 - GitHub has to be 90+ days old no card models u can use > Claude Sonnet 5.6 > Claude Opus 5.",
-      "x_verified_at": 1798827336,
+      "x_verified_at": 1798830668,
       "x_author": "anya",
-      "title_zh": "【X】使用您的 GitHub 账户即可获得 $50 的 Perplexity 积分——免费套餐可获得 $25，Pro 和 Max 套餐可获得 $50——GitHub 账户必须已注册 90 天以上。",
-      "summary_zh": "使用您的 GitHub 账户获得 $50 的 Perplexity 积分——免费套餐可获得 $25，Pro 和 Max 套餐可获得 $50。GitHub 账户必须已注册 90 天以上。您可以使用以下模型 > Claude Sonnet 5.6 > Claude Opus 5。"
-    },
-    {
-      "id": "cd5f44e478f9",
-      "title": "【X】AI startups can get funding and FREE credits from Venice’s $2.5M Incentive Fund Here’s what you get: > Cash and free cre",
-      "url": "https://x.com/0xrux/status/2138946496951169212",
-      "source": "X",
-      "type": "羊毛",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798799559,
-      "fetched_at": 1798827336,
-      "summary": "AI startups can get funding and FREE credits from Venice’s $2.5M Incentive Fund Here’s what you get: > Cash and free credits. > VVV tokens distributed across selected teams. > Acce",
-      "x_verified_at": 1798827336,
-      "x_author": "RUX",
-      "title_zh": "【X】人工智能初创企业可以从威尼斯的250万美元激励基金中获得资金和免费积分。您将获得以下内容： > 现金和免费积分",
-      "summary_zh": "人工智能初创企业可以从Venice的250万美元激励基金中获得资金和免费积分。您将获得以下内容： > 现金和免费积分。> 向选定的团队分发VVV代币。> Acce"
+      "title_zh": "【X】通过 GitHub 获得 50 美元的 Perplexity 积分 - 免费计划获得 25 美元，Pro 和 Max 获得 50 美元 - GitHub 必须已存在 90 天以上 n",
+      "summary_zh": "通过 GitHub 获得 50 美元的 Perplexity 积分 - 免费计划获得 25 美元，Pro 和 Max 获得 50 美元 - GitHub 必须有 90 天以上的历史，没有卡模型可以使用 > Claude Sonnet 5.6 > Claude Opus 5。"
     },
     {
       "id": "1dffc9158cf3",
@@ -225,6 +207,20 @@
       "fetched_at": 1798798574,
       "summary": "看坛子里有人说这个key免费但是有限制,注册机跑了一些key发给大家 cdk.linux.do LINUX DO CDK Linux Do 社区 CDK 快速分享平台 - 让分享变得更简单 2 posts - 2 participants Read full topic",
       "summary_zh": "看坛子里有人说这个key免费但是有限制,注册机跑了一些key发给大家 cdk.linux.do LINUX DO CDK Linux Do 社区 CDK 快速分享平台 - 让分享变得更简单 2 posts - 2 participants Read full topic"
+    },
+    {
+      "id": "be5df87f8fec",
+      "title": "【Linux.do】【Claude Kyc 验证】继续给佬友上福利、免费验证Kcy、订阅Kyc、门户验证、继续免费Kyc，随机抽取中！",
+      "url": "https://linux.do/t/topic/3466223",
+      "source": "Linux.do",
+      "type": "羊毛",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798815762,
+      "fetched_at": 1798830668,
+      "summary": "62 posts - 62 participants Read full topic",
+      "summary_zh": "62 条帖子 - 62 名参与者 阅读完整主题"
     },
     {
       "id": "d70a2e66cb7a",
@@ -278,8 +274,8 @@
       "price": "免费",
       "expiry": "",
       "ts": 1798807608,
-      "fetched_at": 1798827336,
-      "summary": "5/31过期，需要点进csr offer拉到最底下能看到。 从term来看买满$69就行。 有Whoop的可以买三条表带，没有的或者已经卖给BG的可以考虑买衣服。虽然溢价但是白嫖 这条短裤刚好$69 内裤$29，x3相当于$9三条？ 15 个帖子 - 12 位参与者 阅读完整话题"
+      "fetched_at": 1798830668,
+      "summary": "5/31过期，需要点进csr offer拉到最底下能看到。 从term来看买满$69就行。 有Whoop的可以买三条表带，没有的或者已经卖给BG的可以考虑买衣服。虽然溢价但是白嫖 这条短裤刚好$69 内裤$29，x3相当于$9三条？ 22 个帖子 - 19 位参与者 阅读完整话题"
     },
     {
       "id": "891f7151d5c0",
@@ -290,7 +286,7 @@
       "category": "AI额度与工具",
       "price": "免费",
       "expiry": "",
-      "ts": 1798805636,
+      "ts": 1798805383,
       "fetched_at": 1798807768,
       "summary": "额度：1000美元；免费"
     },
@@ -376,7 +372,7 @@
       "price": "",
       "expiry": "",
       "ts": 1798791392,
-      "fetched_at": 1798827336,
+      "fetched_at": 1798830668,
       "summary": "之前分享过我们做的多模态 AI 聚合 API 网关 HiAPI （150+ 视频/图像/音频/文本模型，单 Key 按量付费，失败自动退额，现在有 15 个托管 MCP 可连 Claude Code / Cursor / Codex），方便 AI 直接操作。 跨年想认真收集 200 份开发者的真实体验 （延迟、价格、文档、缺什么模型都欢迎直接吐槽），准备了一"
     },
     {
@@ -403,10 +399,10 @@
       "price": "免费",
       "expiry": "",
       "ts": 1798817141,
-      "fetched_at": 1798827336,
+      "fetched_at": 1798830668,
       "summary": "Hi everyone, and happy new year! I am renting a KVM VPS located currently in Brussels, Belgium with this specs and price: CPU: AMD Ryzen 9 9900X vCores: 2 (free upgrade to 4 vCores",
       "title_zh": "KVM VPS 亚太地区",
-      "summary_zh": "大家好，祝大家新年快乐！我正在租用一台目前位于比利时布鲁塞尔的KVM VPS，其规格和价格如下：CPU：AMD Ryzen 9 9900X vCore：2（免费升级至4个vCore）"
+      "summary_zh": "大家好，新年快乐！我正在租用目前位于比利时布鲁塞尔的 KVM VPS，其规格和价格如下： CPU：AMD Ryzen 9 9900X vCores：2（免费升级到 4 个 vCores）"
     },
     {
       "id": "89048c80b60d",
@@ -424,8 +420,8 @@
       "summary_zh": "超过 9 个部门的 3,992 多个实时真实审核的免费 AI、照片/视频生成、解析/SERP、AI 同事、沙箱、开发工具和补助金"
     },
     {
-      "id": "af75544fb7a7",
-      "title": "【X】Get up to $36K in free AI credits for ur startup and projects 1. Abstract - $25,000 in credits to run robot models like ",
+      "id": "bd8d20662123",
+      "title": "【X】OpenAI’s $2,500 gift to ChatGPT Pro users could be GONE this week! 😳 If you got the 62,500 free credits in September, op",
       "url": "https://x.com/EnvolDev/status/2138417348201890013",
       "source": "X",
       "type": "羊毛",
@@ -433,12 +429,29 @@
       "price": "免费",
       "expiry": "",
       "ts": 1798673400,
-      "fetched_at": 1798827336,
-      "summary": "Get up to $36K in free AI credits for ur startup and projects 1. Abstract - $25,000 in credits to run robot models like π0.5, Rho from Microsoft and FLUX 3 Action, plus open LLMs -",
-      "x_verified_at": 1798827336,
+      "fetched_at": 1798830668,
+      "summary": "OpenAI’s $2,500 gift to ChatGPT Pro users could be GONE this week! 😳 If you got the 62,500 free credits in September, open Settings → Usage and check how many you have left. One re",
+      "x_verified_at": 1798830668,
       "x_author": "Tony",
-      "title_zh": "【X】为您的初创公司和项目获得高达 3.6 万美元的免费 AI 积分 1。摘要 - 25,000美元的积分，用于运行机器人模型，例如",
-      "summary_zh": "为您的初创公司和项目获得高达 $36,000 的免费 AI 积分 1。摘要 - 提供价值 25,000 美元的积分，用于运行 π0.5、Microsoft 的 Rho 和 FLUX 3 Action 等机器人模型，以及开源 LLM -"
+      "title_zh": "【X】OpenAI 向 ChatGPT Pro 用户提供的 2,500 美元礼物可能会在本周消失！ 😳 如果您在 9 月份获得了 62,500 个免费积分，op",
+      "summary_zh": "OpenAI 向 ChatGPT Pro 用户提供的 2,500 美元礼物可能会在本周消失！ 😳 如果您在 9 月份获得了 62,500 个免费积分，请打开“设置”→“使用情况”并检查还剩多少。一重新"
+    },
+    {
+      "id": "8a50ccd38a11",
+      "title": "【X】I'll do a proper Alpha launch next week, but I'm giving away free credits to try out @tryfreepi Ultra Private mode. End ",
+      "url": "https://x.com/just_some_dev/status/2138423917110849840",
+      "source": "X",
+      "type": "羊毛",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798674966,
+      "fetched_at": 1798830668,
+      "summary": "I'll do a proper Alpha launch next week, but I'm giving away free credits to try out @tryfreepi Ultra Private mode. End to end TEE encrypted inference in the most powerful AI CLI y",
+      "x_verified_at": 1798830668,
+      "x_author": "Astrid",
+      "title_zh": "【X】下周我将进行一次适当的 Alpha 发布，但我将赠送免费积分来尝试 @tryfreepi 超私人模式。结尾",
+      "summary_zh": "下周我将进行一次适当的 Alpha 发布，但我将赠送免费积分来尝试 @tryfreepi 超私人模式。最强大的 AI CLI 中的端到端 TEE 加密推理"
     },
     {
       "id": "05abbf8dc677",
@@ -450,10 +463,10 @@
       "price": "",
       "expiry": "",
       "ts": 1798705996,
-      "fetched_at": 1798827336,
+      "fetched_at": 1798830668,
       "summary": "after my last thread on local coding agents on a 12GB desktop GPU, two follow-up questions kept coming up in the comments: how well offline local coding agents actually hold up on ",
-      "title_zh": "【Reddit】在后台运行的长代码代理任务（从手机检查）与在 Apple Silicon Mac 上完全离线运行的对比",
-      "summary_zh": "在我上一篇关于12 GB台式机GPU上本地编码代理的帖子之后，评论中不断出现两个后续问题：离线本地编码代理在实际使用中表现如何？"
+      "title_zh": "【Reddit】在后台运行的长编码代理任务（从手机检查）与在 Apple Silicon Mac 上完全离线运行",
+      "summary_zh": "在我上一篇关于 12GB 桌面 GPU 上的本地编码代理的帖子之后，评论中不断出现两个后续问题：离线本地编码代理实际上保持得如何"
     },
     {
       "id": "e51e9b64bf33",
@@ -465,10 +478,10 @@
       "price": "",
       "expiry": "",
       "ts": 1798729700,
-      "fetched_at": 1798827336,
+      "fetched_at": 1798830668,
       "summary": "How do you feel about model efficiency? For everyday searches, the kind of thing you’d normally just Google, I think models should be efficient and right. I made Moon-Beam at Tabli",
-      "title_zh": "【Reddit】我制作了一个可以减少完成令牌的模型（中位数从 894 个减少到 617 个，均为 8B MoE）—— Tablinum Moon-Beam 1.5",
-      "summary_zh": "您如何看待模型的效率？对于日常搜索，也就是您通常会在谷歌上搜索的那种内容，我认为模型应该高效且准确。我在Tabli制作了Moon-Beam"
+      "title_zh": "【Reddit】我制作了一个模型，可以减少完成令牌（中位数 894 → 617，均为 8B MoE）—— Tablinum Moon-Beam 1.5",
+      "summary_zh": "您对模型效率有何看法？对于日常搜索，通常只是谷歌搜索，我认为模型应该是高效且正确的。我在 Tabli 做了月光"
     },
     {
       "id": "b0b6944be90f",
@@ -480,10 +493,10 @@
       "price": "",
       "expiry": "",
       "ts": 1798706897,
-      "fetched_at": 1798827336,
+      "fetched_at": 1798830668,
       "summary": "GitHub open-source repository: Model weights: In-depth technical explanation in Chinese, written by the author: • Global KV Cache GPU memory usage reduced by 90% • Retains 95.5% of",
-      "title_zh": "【Reddit】蔡泽凡，这位声称已彻底解决 KV 缓存挑战的中国研究人员，已正式开源。",
-      "summary_zh": "GitHub 开源代码库：模型权重：作者撰写的中文版深入技术说明： • 全局 KV 缓存 GPU 内存使用量减少 90% • 保留 95.5% 的"
+      "title_zh": "【Reddit】号称彻底解决KV Cache挑战的中国研究员蔡泽凡已正式开源",
+      "summary_zh": "GitHub 开源仓库：模型权重：中文深度技术讲解，作者撰写： • Global KV Cache GPU 内存占用减少 90% • 保留 95.5%"
     },
     {
       "id": "635642390066",
@@ -495,10 +508,10 @@
       "price": "",
       "expiry": "",
       "ts": 1798713187,
-      "fetched_at": 1798827336,
+      "fetched_at": 1798830668,
       "summary": "This is really just an appreciation post for strata. I personally have an old repurposed laptop that I now use as an LLM server. It has an A2000 (8gb vram) and 32gb RAM, and gosh s",
-      "title_zh": "【Reddit】新版 Strata 在低 VRAM（8GB）显卡上的表现令人惊叹",
-      "summary_zh": "这其实只是一篇对strata的感谢帖。我个人有一台旧的改造笔记本电脑，现在用作LLM服务器。它配备A2000（8GB VRAM）和32GB RAM，天哪……"
+      "title_zh": "【Reddit】新的 Strata 版本在低 (8GB) VRAM GPU 上表现出色",
+      "summary_zh": "这实际上只是一篇对strata的赞赏帖子。我个人有一台旧的改装笔记本电脑，现在用作法学硕士服务器。它有一个 A2000 (8gb vram) 和 32gb RAM，天哪"
     },
     {
       "id": "8746bdf5920f",
@@ -510,10 +523,10 @@
       "price": "",
       "expiry": "",
       "ts": 1798691552,
-      "fetched_at": 1798827336,
+      "fetched_at": 1798830668,
       "summary": "- (/u/MundanePercentage674) December 30, 2026",
-      "title_zh": "【Reddit】HyperAccel Bertha 500：配备高达 256 GB LPDDR5X 的 AI 加速器，计划于 2027 年投入量产",
-      "summary_zh": "- (/u/MundanePercentage674) 2026年12月30日"
+      "title_zh": "【Reddit】HyperAccel Bertha 500：高达 256 GB LPDDR5X 的 AI 加速器计划于 2027 年进入量产",
+      "summary_zh": "- (/u/MundanePercentage674) 2026 年 12 月 30 日"
     },
     {
       "id": "878ca6e16e6b",
@@ -525,10 +538,10 @@
       "price": "",
       "expiry": "",
       "ts": 1798675080,
-      "fetched_at": 1798827336,
+      "fetched_at": 1798830668,
       "summary": "16g mac mini m6. Using Qwen4 35b a3b 2bit It created Bomberman correctly in one shot. 32tps max, prefill (like 98 tokens per second, 128K needs around 20min, very slow, but seems O",
-      "title_zh": "【Reddit】16 GB 的 Mac mini 现在太疯狂了。（qwen4 35b a3b 2bit）",
-      "summary_zh": "16g mac mini m6。使用Qwen4 35b a3b 2bit，它一次就正确地创建了炸弹人。最高32tps，预填充（大约每秒98个token，128K需要约20分钟，非常慢，但似乎没问题）"
+      "title_zh": "【Reddit】16 GB Mac mini 现在很疯狂。 （qwen4 35b a3b 2 位）",
+      "summary_zh": "16克Mac迷你m6。使用Qwen4 35b a3b 2bit 一键正确创建了炸弹人。最大 32tps，预填充（例如每秒 98 个令牌，128K 需要大约 20 分钟，非常慢，但似乎 O"
     },
     {
       "id": "0bee5f487af8",
@@ -732,6 +745,20 @@
       "summary_zh": "免费 API 中转站导航 | 免费/公益大模型 API 中转站与额度清单 | Free API Gateway Directory | Free/Community AI API Gateway and Credits List"
     },
     {
+      "id": "341e1e291ef2",
+      "title": "zzzdoi/free-ai-api：【1000家免费AI中转站】免费AI导航测评比价，免费AI中转站；免费AI羊毛福利；免费AI token；免费试用AIAPI；免费Deepseek；免费GPT；免费gemini；免费Claude；Fre",
+      "url": "https://github.com/zzzdoi/free-ai-api",
+      "source": "GitHub",
+      "type": "羊毛",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798451428,
+      "fetched_at": 1798830583,
+      "summary": "【1000家免费AI中转站】免费AI导航测评比价，免费AI中转站；免费AI羊毛福利；免费AI token；免费试用AIAPI；免费Deepseek；免费GPT；免费gemini；免费Claude；Free AI API, free AI token, AI relay, AI n",
+      "summary_zh": "【1000家免费AI中转站】免费AI导航测评比价，免费AI中转站；免费AI羊毛福利；免费AI token；免费试用AIAPI；免费Deepseek；免费GPT；免费gemini；免费Claude；Free AI API, free AI token, AI relay, AI n"
+    },
+    {
       "id": "4e893a9ed345",
       "title": "ShogunCenter/qoder-cn-api-proxy-free：Qoder CN API Proxy Free is a local, open-source proxy wrapper that exposes Qoder CN",
       "url": "https://github.com/ShogunCenter/qoder-cn-api-proxy-free",
@@ -759,21 +786,6 @@
       "fetched_at": 1798787666,
       "summary": "我那台甲骨文是 4 核 24G，PAYG 账号，常开。上个月账单出来，计算费一分没扣，只扣了对象存储两分钱新币。 前阵子查超额单价，翻到 Always Free 说明页，上面写的免费额度是每月 1500 OCPU 小时、9000 GB 小时。按这个口径算，我这台 4 核 24G",
       "summary_zh": "我那台甲骨文是 4 核 24G，PAYG 账号，常开。上个月账单出来，计算费一分没扣，只扣了对象存储两分钱新币。 前阵子查超额单价，翻到 Always Free 说明页，上面写的免费额度是每月 1500 OCPU 小时、9000 GB 小时。按这个口径算，我这台 4 核 24G"
-    },
-    {
-      "id": "abe336f79236",
-      "title": "aniflax/Instance-Sniper：Serverless capacity sniper for Oracle Cloud (OCI) Always Free ARM: cron-driven GitHub Actions + ",
-      "url": "https://github.com/aniflax/Instance-Sniper",
-      "source": "GitHub",
-      "type": "羊毛",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798223253,
-      "fetched_at": 1798790249,
-      "summary": "Serverless capacity sniper for Oracle Cloud (OCI) Always Free ARM: cron-driven GitHub Actions + Python SDK poll the Compute API for VM.Stand",
-      "title_zh": "aniflax/Instance-Sniper：Oracle Cloud (OCI) Always Free ARM 的无服务器容量狙击手：cron 驱动的 GitHub Actions + Python SDK 轮询 VM.Stand 的",
-      "summary_zh": "Oracle Cloud (OCI) Always Free ARM 的无服务器容量狙击手：cron 驱动的 GitHub Actions + Python SDK 轮询 VM.Stand 的计算 API"
     },
     {
       "id": "637a3c110ccf",
