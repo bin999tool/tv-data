@@ -1,7 +1,7 @@
 {
-  "version": 564,
-  "updatedAt": "2027-01-01T15:24:52+08:00",
-  "fingerprint": "90134eda91fff269b7161d5a10600e52195121beef25c4446ce74be37b2e1d0b",
+  "version": 566,
+  "updatedAt": "2027-01-01T15:58:56+08:00",
+  "fingerprint": "07bf498100e2bf95a4dd97d01d2fea153746b71ea5557c6c6f3ab7ccdf559289",
   "items": [
     {
       "id": "0bee5f487af8",
@@ -111,7 +111,7 @@
       "category": "AI额度与工具",
       "price": "免费",
       "expiry": "",
-      "ts": 1798762999,
+      "ts": 1798761449,
       "fetched_at": 1798764219,
       "summary": "免费",
       "title_zh": "12 个最佳 Google AI 技巧：9 使用免费计划"
@@ -129,6 +129,20 @@
       "fetched_at": 1798724401,
       "summary": "注册每天免费领取一亿token，DeepSeek-V4.1-flash-1214模型可用https://mz.rqez.cn/register?aff=5ULURHT3XU8R",
       "summary_zh": "注册每天免费领取一亿token，DeepSeek-V4.1-flash-1214模型可用"
+    },
+    {
+      "id": "21b11768159a",
+      "title": "ChatGPT Plus 免费1个月优惠，到底怎么支付啊？求大佬们支招",
+      "url": "https://www.nodeseek.com/post-1173313-1",
+      "source": "NodeSeek",
+      "type": "羊毛",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798789576,
+      "fetched_at": 1798790249,
+      "summary": "Bybit的U卡和大陆的信用卡都没办法支付。。想问下大佬们这个到底怎么开的？虚拟卡能支付得了吗？（新人不知道怎么放图片，但是大佬们应该知道我说的是哪个优惠）",
+      "summary_zh": "Bybit的U卡和大陆的信用卡都没办法支付。。想问下大佬们这个到底怎么开的？虚拟卡能支付得了吗？（新人不知道怎么放图片，但是大佬们应该知道我说的是哪个优惠）"
     },
     {
       "id": "7e0d613e47c0",
@@ -174,18 +188,18 @@
       "type": "羊毛"
     },
     {
-      "id": "768b649f84a0",
-      "title": "w1207433681/ai-welfare-api-invites：免费 API 中转站导航 | 免费/公益大模型 API 中转站与额度清单 | Free API Gateway Directory | Free/Community AI",
-      "url": "https://github.com/w1207433681/ai-welfare-api-invites",
-      "source": "GitHub",
+      "id": "e9ea243bd086",
+      "title": "做了个能直接放 NAS 视频的安卓播放器：暮映 Duskreel，免费无广告",
+      "url": "https://www.v2ex.com/t/1269265",
+      "source": "V2EX",
       "type": "羊毛",
-      "category": "AI额度与工具",
+      "category": "服务器与容器",
       "price": "免费",
       "expiry": "",
-      "ts": 1798615925,
-      "fetched_at": 1798768371,
-      "summary": "免费 API 中转站导航 | 免费/公益大模型 API 中转站与额度清单 | Free API Gateway Directory | Free/Community AI API Gateway and Credits List",
-      "summary_zh": "免费 API 中转站导航 | 免费/公益大模型 API 中转站与额度清单 | Free API Gateway Directory | Free/Community AI API Gateway and Credits List"
+      "ts": 1798788284,
+      "fetched_at": 1798790249,
+      "summary": "我是开发者。不想为了看几部片子专门架一套媒体服务器，就做了这个播放器：填上 SMB 或 WebDAV 地址，打开文件夹直接放；同一 Wi-Fi 下的 DLNA 服务器会自动发现。 - 按文件夹连续播放，记住进度，同目录字幕自动匹配（SMB / WebDAV） - 手机不支持 AC",
+      "summary_zh": "我是开发者。不想为了看几部片子专门架一套媒体服务器，就做了这个播放器：填上 SMB 或 WebDAV 地址，打开文件夹直接放；同一 Wi-Fi 下的 DLNA 服务器会自动发现。 - 按文件夹连续播放，记住进度，同目录字幕自动匹配（SMB / WebDAV） - 手机不支持 AC"
     },
     {
       "id": "b6f22dd3500e",
@@ -202,6 +216,20 @@
       "summary_zh": "## 项目介绍 它是一个基于 Docker 的自托管远程浏览器工作站，可以部署在自己的 NAS、家庭服务器或其他支持 Docker 的设备上，通过 Web 页面远程创建、管理和操作多个独立的浏览器实例。 ## 开发目的 1 为了获取 twitch TV 的免费 drop 皮肤，同"
     },
     {
+      "id": "768b649f84a0",
+      "title": "w1207433681/ai-welfare-api-invites：免费 API 中转站导航 | 免费/公益大模型 API 中转站与额度清单 | Free API Gateway Directory | Free/Community AI",
+      "url": "https://github.com/w1207433681/ai-welfare-api-invites",
+      "source": "GitHub",
+      "type": "羊毛",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798615925,
+      "fetched_at": 1798768371,
+      "summary": "免费 API 中转站导航 | 免费/公益大模型 API 中转站与额度清单 | Free API Gateway Directory | Free/Community AI API Gateway and Credits List",
+      "summary_zh": "免费 API 中转站导航 | 免费/公益大模型 API 中转站与额度清单 | Free API Gateway Directory | Free/Community AI API Gateway and Credits List"
+    },
+    {
       "id": "0d88eaa1830b",
       "title": "OpenBMB/VoxCPM：VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life C",
       "url": "https://github.com/OpenBMB/VoxCPM",
@@ -214,7 +242,7 @@
       "fetched_at": 1798698008,
       "summary": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning（开源项目，免费使用）",
       "title_zh": "OpenBMB/VoxCPM：VoxCPM2：用于多语言语音生成、创意语音设计和逼真 C 的无分词器 TTS",
-      "zh_fail_at": 1798787666
+      "zh_fail_at": 1798790249
     },
     {
       "id": "4e893a9ed345",
@@ -276,6 +304,21 @@
       "summary_zh": "免费克劳德代码技能：打造属于你自己的希格斯菲尔德式AI图像和视频工作室。使用您自己的 f 密钥在您的计算机上运行。迈克·富蒂"
     },
     {
+      "id": "abe336f79236",
+      "title": "aniflax/Instance-Sniper：Serverless capacity sniper for Oracle Cloud (OCI) Always Free ARM: cron-driven GitHub Actions + ",
+      "url": "https://github.com/aniflax/Instance-Sniper",
+      "source": "GitHub",
+      "type": "羊毛",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798223253,
+      "fetched_at": 1798790249,
+      "summary": "Serverless capacity sniper for Oracle Cloud (OCI) Always Free ARM: cron-driven GitHub Actions + Python SDK poll the Compute API for VM.Stand",
+      "title_zh": "aniflax/Instance-Sniper：Oracle Cloud (OCI) Always Free ARM 的无服务器容量狙击手：cron 驱动的 GitHub Actions + Python SDK 轮询 VM.Stand 的",
+      "summary_zh": "Oracle Cloud (OCI) Always Free ARM 的无服务器容量狙击手：cron 驱动的 GitHub Actions + Python SDK 轮询 VM.Stand 的计算 API"
+    },
+    {
       "id": "25d9d85f4ac4",
       "title": "MCP OAuth authorization fails on Free hosting with both ChatGPT and MCP Inspector",
       "url": "https://meta.discourse.org/t/mcp-oauth-authorization-fails-on-free-hosting-with-both-chatgpt-and-mcp-inspector/421016",
@@ -319,6 +362,21 @@
       "summary": "So in case yall don’t know. AI makes free virtual machines. You can point to a public open source project and tell it to deploy it and then",
       "title_zh": "AI 提供的免费服务器",
       "summary_zh": "所以以防万一你们不知道。人工智能制造免费的虚拟机。您可以指向一个公共开源项目并告诉它部署它，然后"
+    },
+    {
+      "id": "ab1278da2145",
+      "title": "celticmatheus/claude-new-shorts-channels：Free Claude Code skill that finds new YouTube channels with viral Shorts. Publi",
+      "url": "https://github.com/celticmatheus/claude-new-shorts-channels",
+      "source": "GitHub",
+      "type": "羊毛",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798215470,
+      "fetched_at": 1798790249,
+      "summary": "Free Claude Code skill that finds new YouTube channels with viral Shorts. Public data from the official YouTube Data API, with your own free",
+      "title_zh": "celticmatheus/claude-new-shorts-channels：免费的 Claude Code 技能可通过病毒式 Shorts 找到新的 YouTube 频道。来自官方 YouTube Data API 的公共数据，以及您",
+      "summary_zh": "免费的 Claude Code 技能可通过病毒式 Shorts 找到新的 YouTube 频道。来自官方 YouTube Data API 的公共数据，以及您自己的免费数据"
     }
   ],
   "held": []
