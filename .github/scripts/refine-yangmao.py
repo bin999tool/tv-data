@@ -250,7 +250,7 @@ def linuxdo_items():
     for attempt in range(1):
         try:
             stream=urllib.parse.quote("feed/https://linux.do/c/welfare/36.rss",safe="")
-            doc=json.loads(fetch(f"https://feedly.com/v3/streams/contents?count=30&streamId={stream}"));out=[]
+            doc=json.loads(fetch(f"https://feedly.com/v3/streams/contents?count=50&streamId={stream}"));out=[]
             for e in doc.get("items",[]):
                 link=next((a["href"] for a in e.get("alternate",[]) if a.get("href")),"")
                 it=make(e.get("title",""),link,"Linux.do",int(e.get("published",NOW*1000))//1000,(e.get("summary") or {}).get("content",""))
@@ -293,7 +293,7 @@ def reddit_items():
         time.sleep(1)
     # 第二路 rss2json：只补第一路没抓到的版块，匿名限流严，间隔+重试
     elig = lambda: sum(1 for i in got if not junk(i, allow_medium=True))
-    if elig() < 8:
+    if elig() < 12:
         for sub in subs:
             if sub in raw_ok:
                 continue
@@ -314,10 +314,10 @@ def reddit_items():
                     print(f"[Reddit:{sub}:rss2json] fail: {e}")
                     time.sleep(12)
             time.sleep(5)
-            if elig() >= 8:
+            if elig() >= 12:
                 break
     # 第三路 Google News site: 搜索：GH Actions 上最稳的兜底
-    if elig() < 8:
+    if elig() < 12:
         for sub in subs:
             q = urllib.parse.quote(f"site:reddit.com/r/{sub} when:3d")
             items = rss(f"https://news.google.com/rss/search?q={q}&hl=en-US&gl=US&ceid=US:en",
@@ -328,7 +328,7 @@ def reddit_items():
                 if not i["title"].startswith("【Reddit】"):
                     i["title"] = "【Reddit】" + i["title"]
             collect(sub, items, "gnews")
-            if elig() >= 8:
+            if elig() >= 12:
                 break
     print(f"[Reddit] total ok={len(got)}")
     return got
@@ -382,7 +382,7 @@ def extra_items():
         kept = 0
         entries = sorted(root.iter("item"), key=lambda e: parse_ts(e.findtext("pubDate") or ""), reverse=True)
         for e in entries:
-            if kept >= 3:
+            if kept >= 5:
                 break
             title = clean(re.sub(r"https?://\S+", " ", e.findtext("title") or ""), 120)
             desc = clean(re.sub(r"https?://\S+", " ", e.findtext("description") or ""))
@@ -594,7 +594,13 @@ def main():
                 break
             if it["source"] == src and take(it):
                 n += 1
-    # 第二遍强相关按价值分填
+    # 第二遍今日新帖优先入选：顶部计数与时间线同口径，今天合格条目先占位，
+    # 不让昨天的置顶/高分帖把今天的挤出精选（2027-01-01 Wang 实锤对不上）
+    today0 = datetime.datetime.now(TZ8).replace(hour=0, minute=0, second=0, microsecond=0).timestamp()
+    for it in strong_items + medium_items:
+        if it.get("ts", 0) >= today0:
+            take(it)
+    # 第三遍强相关按价值分填
     for it in strong_items:
         take(it)
     # 第三遍强相关不够 TARGET_MIN 时中档补位（保 40-60 条质量，不凑垃圾）
@@ -615,8 +621,11 @@ def main():
             if len(final) >= 40:
                 break
             take(it)
-    # X/Reddit置顶可见（Wang指定源），其余按价值分
-    final.sort(key=lambda x: (x["source"] in ("X", "Reddit", "Linux.do"), score(x), x["ts"]), reverse=True)
+    # 时间线与计数同口径：先按原帖日期（今天→昨天→更早），同日三家置顶，
+    # 其余按价值分。顶部“今日新帖N条”即列表最前面连续N条。
+    def day_bucket(x):
+        return datetime.datetime.fromtimestamp(x.get("ts", 0), TZ8).date().toordinal()
+    final.sort(key=lambda x: (day_bucket(x), x["source"] in ("X", "Reddit", "Linux.do"), score(x), x["ts"]), reverse=True)
     add_translations(final)
     print(f"tiers: strong={len(strong_items)} medium={len(medium_items)} final={len(final)}")
     if len(final) < 3:
