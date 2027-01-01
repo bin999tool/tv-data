@@ -17,12 +17,15 @@ JUNK = re.compile(
     r"代充|代付|母号|拼车|合租|出售|转让|求购|收购|加群|入群|电报频道|telegram\s*频道|"
     r"付费课程|买课|报名费|学费|私教|代认证|包过|验卡|绑卡才能|需要绑卡|credit\s+card\s+required)", re.I)
 QUESTION = re.compile(r"^(ask\s*hn|what|how|why|which|请问|求助|有没有|怎么|如何|哪个好|求推荐|.*[？?]\s*$)", re.I)
-BRAND = re.compile(r"(google|microsoft|adobe|canva|epic|gog|openai|anthropic|amazon|aws|azure|cloudflare|github|nvidia|apple|meta|阿里|腾讯|字节|百度|华为)", re.I)
+BRAND = re.compile(r"(google|microsoft|adobe|canva|openai|anthropic|amazon|aws|azure|cloudflare|github|nvidia|apple|meta|阿里|腾讯|字节|百度|华为)", re.I)
+# Wang 2027-01-01: 游戏等不相干全剔，只留 AI额度/工具/免费主机/域名/GPU/AI技巧
+GAME = re.compile(r"(epic|gog|steam|免费游戏|游戏免费|限时免费领.*游戏|payday|游戏入库|game\s+giveaway|free\s+game|主机游戏|单机游戏|手游|网游|游戏礼包|游戏皮肤|dlc\b)", re.I)
+RELEVANT = re.compile(r"(ai\b|人工智能|大模型|模型|token|api|gpt|claude|gemini|deepseek|llm|chatgpt|openai|anthropic|额度|credits?|配音|tts|语音合成|声音克隆|视频生成|ai\s*视频|vids|gpu|显卡|算力|h100|a100|4090|cuda|tpu|vps|云服务器|云主机|免费主机|虚拟主机|hosting|云电脑|cloud|ec2|ecs|服务器|容器|docker|kubernetes|域名|domain|ssl|证书|建站|wordpress|dns|cloudflare|对象存储|存储桶|数据库|database|ai\s*(技巧|变现|赚钱|副业|搞钱|教程)|提示词)", re.I)
 QUOTA = re.compile(r"(\d+\s*(条|次|个|token|tokens|credits?|美元|刀|\$|元|gb|tb|核|g内存)|额度|quota|credits?)", re.I)
 NOCARD = re.compile(r"(免绑卡|不用绑卡|无需绑卡|no\s+credit\s+card|免注册|无需注册|no\s+sign[- ]?up|免手机|不用手机号)", re.I)
 AI_SKILL = re.compile(r"(ai\s*(技巧|变现|赚钱|副业|搞钱|教程)|提示词\s*(技巧|教程))", re.I)
 SOURCE_W = {"Google官方": 30, "Microsoft官方": 28, "Adobe官方": 26, "Canva官方": 24,
-            "Epic官方": 30, "GOG官方": 26, "Linux.do": 16, "美卡论坛": 12,
+            "Linux.do": 16, "美卡论坛": 12,
             "Slickdeals": 14, "Discourse Meta": 10, "Reddit": 13, "X": 15,
             "YouTube": 10, "NodeSeek": 9, "GitHub热门": 8, "V2EX": 7,
             "Product Hunt": 7, "Hacker News": 6, "什么值得买": 1, "Dev.to": 2, "Lobsters": 2}
@@ -133,37 +136,6 @@ def rss(url, source, need_free=True):
     print(f"[{source}] {len(out)} raw")
     return out
 
-def epic_items():
-    out = []
-    url = ("https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions"
-           "?locale=zh-CN&country=US&allowCountries=US")
-    try:
-        data = json.loads(fetch(url))
-        els = data["data"]["Catalog"]["searchStore"]["elements"]
-    except Exception as e:
-        print(f"[Epic官方] fail: {e}")
-        return out
-    for el in els:
-        promos = ((el.get("promotions") or {}).get("promotionalOffers") or [])
-        if not promos:
-            continue
-        offers = promos[0].get("promotionalOffers") or []
-        end = offers[0].get("endDate", "") if offers else ""
-        slug = ""
-        for mp in el.get("offerMappings") or []:
-            slug = mp.get("pageSlug") or slug
-        slug = slug or el.get("productSlug") or ""
-        title = f"Epic 免费游戏：{el.get('title','')}"
-        summary = f"Epic 官方限时免费领取，截止 {end[:10]}，领了永久入库。" if end else "Epic 官方限时免费领取，领了永久入库。"
-        it = make(title, f"https://store.epicgames.com/zh-CN/p/{slug}" if slug else "https://store.epicgames.com/zh-CN/free-games",
-                  "Epic官方", NOW, summary)
-        if it:
-            if end:
-                it["expiry"] = end[:10]
-            out.append(it)
-    print(f"[Epic官方] {len(out)} raw")
-    return out
-
 def extra_items():
     out = []
     # 大厂官方源：只收带免费信号的活动，失败静默
@@ -172,19 +144,18 @@ def extra_items():
     out += rss("https://blogs.microsoft.com/feed/", "Microsoft官方")
     out += rss("https://blog.adobe.com/en/feed.xml", "Adobe官方")
     out += rss("https://www.canva.com/newsroom/feed/", "Canva官方")
-    out += epic_items()
     # 大型知名论坛：公开 RSS，仍须免费/AI技巧信号
     out += rss("https://linux.do/latest.rss", "Linux.do")
     out += rss("https://www.uscardforum.com/latest.rss", "美卡论坛")
     out += rss("https://meta.discourse.org/latest.rss", "Discourse Meta")
     out += rss("https://slickdeals.net/newsearch.php?searchin=first&forumchoice%5B%5D=4&rss=1", "Slickdeals")
     # Reddit（Wang 指定）：公开 RSS，多版块，强免费信号才收，单源封顶
-    for sub in ("FreeGameFindings", "eFreebies", "freebies", "deals", "selfhosted",
+    for sub in ("eFreebies", "freebies", "deals", "selfhosted",
                 "LocalLLaMA", "opensource", "VPS"):
         items = rss(f"https://www.reddit.com/r/{sub}/new.rss", "Reddit")
         out += [i for i in items if STRONG.search(i["title"] + " " + i["summary"])]
     # X（Wang 指定）：公开镜像订官方/线报账号，强信号才收
-    for acc in ("EpicGames", "GOGcom", "Google", "Microsoft", "Adobe", "canva",
+    for acc in ("Google", "Microsoft", "Adobe", "canva",
                 "VonBeau", "Hunt4Freebies", "dotey", "op7418", "Khazix0918"):
         root = None
         for host in ("nitter.cf", "nitter.gq", "xitter.cf", "teapaw.org"):
@@ -219,7 +190,17 @@ def junk(it):
     blob = it["title"] + " " + it.get("summary", "")
     if it.get("type") == "热搜":
         return False
+    if GAME.search(blob) or it["source"] in ("Epic官方", "GOG官方"):
+        return True
     if JUNK.search(blob):
+        return True
+    # Show HN / HN 小工具、装修家居等不相干一律剔（Wang 2027-01-01）
+    if re.search(r"(show\s*hn|装修|家居|家装|室内设计|renovation|interior\s*design|home\s*design)", blob, re.I):
+        return True
+    if it["source"] in ("Hacker News", "Product Hunt", "Dev.to", "Lobsters", "GitHub热门") and not re.search(r"(ai\b|大模型|模型|token|api\s*额度|credits?|配音|tts|gpu|算力|vps|云主机|免费主机|域名|hosting)", blob, re.I):
+        return True
+    # 只留相关：AI额度/模型/配音视频/免费云主机/域名/GPU/AI技巧，其余不相干剔除
+    if not RELEVANT.search(blob):
         return True
     if QUESTION.search(it["title"].strip()) and not STRONG.search(blob):
         return True
