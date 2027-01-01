@@ -465,6 +465,81 @@ def score(it):
             pass
     return s
 
+def needs_zh(text):
+    """外文待翻：剥链接/图片后字母够多且基本没中文（同 update-yangmao 口径）。"""
+    t = re.sub(r"!\[[^\]]*\]\([^)]*\)", " ", text or "")
+    t = re.sub(r"https?://\S+", " ", t)
+    letters = [c for c in t if c.isalpha()]
+    if len(letters) < 8:
+        return False
+    cjk = sum(1 for c in letters if 0x4E00 <= ord(c) <= 0x9FFF)
+    return cjk / len(letters) < 0.1
+
+def translate_zh(text):
+    """免费翻译：Google dict-chrome-ex → gtx → MyMemory；全失败返回空，页面回退原文。"""
+    q = urllib.parse.quote(text[:450])
+    for url in (
+        f"https://translate.googleapis.com/translate_a/t?client=dict-chrome-ex&sl=auto&tl=zh-CN&q={q}",
+        f"https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=zh-CN&dt=t&q={q}",
+    ):
+        try:
+            data = json.loads(fetch(url, timeout=15))
+            out = ""
+            if isinstance(data, list) and data:
+                if isinstance(data[0], str):
+                    out = data[0].strip()
+                elif isinstance(data[0], list):
+                    out = "".join(seg[0] for seg in data[0]
+                                  if isinstance(seg, list) and seg and isinstance(seg[0], str)).strip()
+            if out:
+                return out
+        except Exception:
+            continue
+    try:
+        data = json.loads(fetch(
+            f"https://api.mymemory.translated.net/get?q={q}&langpair=en|zh-CN&de=yangmao@bin999tool.github.io",
+            timeout=15))
+        if str(data.get("responseStatus")) == "200":
+            out = (data.get("responseData") or {}).get("translatedText", "").strip()
+            if out and "MYMEMORY WARNING" not in out.upper():
+                return out
+    except Exception:
+        pass
+    return ""
+
+def add_translations(items, limit=40):
+    """给精选层补进来的外文条目（Linux.do/X/Reddit 等）补中文标题/摘要。
+
+    原抓取脚本的翻译在 refine 之前跑，refine 新补的源没经过翻译，页面就挂英文
+    （2027-01-01 Wang 实锤）。只补 title_zh/summary_zh，原文 title/summary/url 不动，
+    页面中文优先、原文小字、原帖链接照旧。已有译文不重复翻。"""
+    done = 0
+    for it in items:
+        if done >= limit:
+            break
+        title = it.get("title", "")
+        prefix = ""
+        m = re.match(r"^(【[^】]+】)\s*", title)
+        if m:
+            prefix, title = m.group(1), title[m.end():]
+        summary = it.get("summary", "")
+        did = False
+        if needs_zh(title) and not it.get("title_zh"):
+            zh = translate_zh(title)
+            if zh and zh != title:
+                it["title_zh"] = clean(prefix + zh, 120)
+                did = True
+        if needs_zh(summary) and not it.get("summary_zh"):
+            zh = translate_zh(summary)
+            if zh and zh != summary:
+                it["summary_zh"] = clean(zh, 200)
+                did = True
+        if did:
+            done += 1
+    if done:
+        print(f"translated {done} items in refine")
+    return done
+
 def main():
     try:
         doc = json.load(open("yangmao.json", encoding="utf-8"))
@@ -542,11 +617,12 @@ def main():
             take(it)
     # X/Reddit置顶可见（Wang指定源），其余按价值分
     final.sort(key=lambda x: (x["source"] in ("X", "Reddit", "Linux.do"), score(x), x["ts"]), reverse=True)
+    add_translations(final)
     print(f"tiers: strong={len(strong_items)} medium={len(medium_items)} final={len(final)}")
     if len(final) < 3:
         print("too few after refine; keep old")
         return 1
-    fp_src = "|".join(f"{i['id']}:{i['title']}:{i.get('category','')}:{i['ts']}" for i in final)
+    fp_src = "|".join(f"{i['id']}:{i['title']}:{i.get('title_zh','')}:{i.get('summary_zh','')}:{i.get('category','')}:{i['ts']}" for i in final)
     fp = hashlib.sha256(fp_src.encode()).hexdigest()
     if fp == doc.get("fingerprint"):
         print("refine unchanged")
