@@ -1,7 +1,7 @@
 {
-  "version": 566,
-  "updatedAt": "2027-01-01T15:58:56+08:00",
-  "fingerprint": "07bf498100e2bf95a4dd97d01d2fea153746b71ea5557c6c6f3ab7ccdf559289",
+  "version": 568,
+  "updatedAt": "2027-01-01T16:50:34+08:00",
+  "fingerprint": "118f0df6ddb9da78eb3f49c656f7dca6802ebd544f4184fc3d25629c9645d429",
   "items": [
     {
       "id": "0bee5f487af8",
@@ -103,18 +103,17 @@
       "summary_zh": "[最后通话] RackNerd 的 12 月赠品今晚结束 – 仅需 21.99 美元/年即可获得 1GB VPS！来自LowEndBox（作者：raindog308）"
     },
     {
-      "id": "9b05d985b07c",
-      "title": "12 Best Google AI Tips: 9 Work on the Free Plan",
-      "url": "https://www.youtube.com/watch?v=KplqJxYRkPk",
+      "id": "2dd4c086de64",
+      "title": "白嫖 AI 写歌！一句话免费出两首歌，ACE-Step 1.5 在线版完整实测。",
+      "url": "https://www.youtube.com/watch?v=U1fjlkiO-iQ",
       "source": "YouTube",
       "type": "羊毛",
       "category": "AI额度与工具",
       "price": "免费",
       "expiry": "",
-      "ts": 1798761449,
-      "fetched_at": 1798764219,
-      "summary": "免费",
-      "title_zh": "12 个最佳 Google AI 技巧：9 使用免费计划"
+      "ts": 1798775330,
+      "fetched_at": 1798793330,
+      "summary": "免费"
     },
     {
       "id": "609a0d1f936e",
@@ -242,7 +241,7 @@
       "fetched_at": 1798698008,
       "summary": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning（开源项目，免费使用）",
       "title_zh": "OpenBMB/VoxCPM：VoxCPM2：用于多语言语音生成、创意语音设计和逼真 C 的无分词器 TTS",
-      "zh_fail_at": 1798790249
+      "zh_fail_at": 1798793330
     },
     {
       "id": "4e893a9ed345",
