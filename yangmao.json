@@ -1,8 +1,22 @@
 {
-  "version": 555,
-  "updatedAt": "2027-01-01T11:41:33+08:00",
-  "fingerprint": "06dcfe72e63299d52b7e69c7f1130ae81440e3668c15a2f331504705f5e0d537",
+  "version": 556,
+  "updatedAt": "2027-01-01T12:42:54+08:00",
+  "fingerprint": "3d4e25b154481c8a2df4bc5cf64283e45d9f975b8f43454af0f5890f16b0c6b1",
   "items": [
+    {
+      "id": "28b1605f6fdf",
+      "title": "GCP IP费用问题",
+      "url": "https://www.nodeseek.com/post-1172955-1",
+      "source": "NodeSeek",
+      "type": "羊毛",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798778267,
+      "fetched_at": 1798778484,
+      "summary": "rt，官网写的是每个结算账号每个月只有一个小时的免费ipv4，我开了好几天台湾机器实测了一下并没有收，据说每个结算账号可以免费用一个ipv4，是这样的吗，求各位老哥解答",
+      "summary_zh": "rt，官网写的是每个结算账号每个月只有一个小时的免费ipv4，我开了好几天台湾机器实测了一下并没有收，据说每个结算账号可以免费用一个ipv4，是这样的吗，求各位老哥解答"
+    },
     {
       "id": "831a9a06cf90",
       "title": "元旦免费不降智的chatgpt不来薅一把?",
@@ -28,7 +42,7 @@
       "expiry": "",
       "ts": 1798772439,
       "fetched_at": 1798774803,
-      "summary": "#数码 #AI新鲜事 #非P0兴趣规则调度 #通用内容生产v106 #产品对比-观感专项 #CMP-03-观感专项",
+      "summary": "#AI新鲜事 #数码 #非P0兴趣规则调度 #产品对比-观感专项 #通用内容生产v106 #CMP-03-观感专项",
       "summary_zh": "#数码 #AI新鲜事 #非P0兴趣规则调度 #通用内容生产v106 #产品对比-观感专项 #CMP-03-观感专项"
     },
     {
@@ -42,7 +56,7 @@
       "expiry": "2027-01-14",
       "ts": 1798765547,
       "fetched_at": 1798768371,
-      "summary": "#P0兴趣规则调度 #通用内容生产v110 #其他-观感专项 #数码 #AI新鲜事",
+      "summary": "#AI新鲜事 #数码 #其他-观感专项 #P0兴趣规则调度 #通用内容生产v110",
       "summary_zh": "#其他-观感专项 #数码 #AI新鲜事 #P0兴趣规则调度 #通用内容生产v110"
     },
     {
@@ -56,7 +70,7 @@
       "expiry": "",
       "ts": 1798764544,
       "fetched_at": 1798768371,
-      "summary": "#数码 #AI新鲜事 #非P0兴趣规则调度 #产品对比-观感专项 #通用内容生产v102",
+      "summary": "#AI新鲜事 #数码 #非P0兴趣规则调度 #通用内容生产v102 #产品对比-观感专项",
       "summary_zh": "#非P0兴趣规则调度 #通用内容生产v102 #数码 #AI新鲜事 #产品对比-观感专项"
     },
     {
@@ -68,7 +82,7 @@
       "category": "AI额度与工具",
       "price": "免费",
       "expiry": "",
-      "ts": 1798760403,
+      "ts": 1798760484,
       "fetched_at": 1798764219,
       "summary": "",
       "title_zh": "12 个最佳 Google AI 技巧：9 使用免费计划"
@@ -650,7 +664,7 @@
       "fetched_at": 1798698008,
       "summary": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning（开源项目，免费使用）",
       "title_zh": "OpenBMB/VoxCPM：VoxCPM2：用于多语言语音生成、创意语音设计和逼真 C 的无分词器 TTS",
-      "zh_fail_at": 1798774803
+      "zh_fail_at": 1798778484
     },
     {
       "id": "739694ac9d5c",
@@ -790,20 +804,6 @@
       "fetched_at": 1798752168,
       "summary": "Muse skill：用免费VPS搭自用VPN节点，账号和人机验证用户自己来，建机装节点套隧道生成订阅Muse全程操控",
       "summary_zh": "Muse skill：用免费VPS搭自用VPN节点，账号和人机验证用户自己来，建机装节点套隧道生成订阅Muse全程操控"
-    },
-    {
-      "id": "3116c3bb6ccc",
-      "title": "免费越南家宽的活动恢复了 BUT。。。。。",
-      "url": "https://www.nodeseek.com/post-1170574-1",
-      "source": "NodeSeek",
-      "type": "羊毛",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798698005,
-      "fetched_at": 1798698008,
-      "summary": "活动恢复了但是需要有一个有效订单才能兑换奖励。。。。。。。。https://www.nodeseek.com/post-1168208-1#0教程帖子",
-      "summary_zh": "活动恢复了但是需要有一个有效订单才能兑换奖励。。。。。。。。"
     },
     {
       "id": "ae3a7d810dff",
@@ -1256,20 +1256,6 @@
       "type": "羊毛"
     },
     {
-      "id": "a68548801b9b",
-      "title": "gpt plus 与标准 team 免费试用 Skydive",
-      "url": "https://www.v2ex.com/t/1268818",
-      "source": "V2EX",
-      "type": "羊毛",
-      "category": "建站与域名",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798619419,
-      "fetched_at": 1798619594,
-      "summary": "- 看清楚截止日期，就这几天的羊毛 - 用这个是不走你套餐内的 token 量的，每周一小时 - 客户端更新到最新版 https://i.imgur.com/cp8QLCR.png",
-      "summary_zh": "- 看清楚截止日期，就这几天的羊毛 - 用这个是不走你套餐内的 token 量的，每周一小时 - 客户端更新到最新版"
-    },
-    {
       "id": "768b649f84a0",
       "title": "w1207433681/ai-welfare-api-invites：免费 API 中转站导航 | 免费/公益大模型 API 中转站与额度清单 | Free API Gateway Directory | Free/Community AI",
       "url": "https://github.com/w1207433681/ai-welfare-api-invites",
@@ -1307,7 +1293,7 @@
       "category": "AI技巧与变现",
       "price": "",
       "expiry": "",
-      "ts": 1798602003,
+      "ts": 1798605684,
       "fetched_at": 1798698008,
       "summary": ""
     },
@@ -1512,7 +1498,7 @@
       "category": "AI技巧与变现",
       "price": "",
       "expiry": "",
-      "ts": 1798429203,
+      "ts": 1798432884,
       "fetched_at": 1798698008,
       "summary": ""
     },
@@ -1633,6 +1619,20 @@
       "summary_zh": "大家好，我正在构建 hostQ，一个用于小型 VPS 的免费托管面板 (AGPL-3.0)。它是 Nginx 后面的一个 Go 程序，运行在 1 GB 的服务器上",
       "title_zh": "hostQ – 适用于小型服务器的免费开源托管面板（测试版）",
       "type": "羊毛"
+    },
+    {
+      "id": "08f348ef32a8",
+      "title": "业余每天 1 小时，9 个月把开源项目做到 Star 2120 并拿到赞助",
+      "url": "https://www.v2ex.com/t/1267760",
+      "source": "V2EX",
+      "type": "羊毛",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "2027-03-21",
+      "ts": 1798256939,
+      "fetched_at": 1798778484,
+      "summary": "MatrixMedia 是一个开源免费的自媒体矩阵发布工具，Electron + Puppeteer，一条视频一键同步到抖音、快手、B 站、头条等八个平台。3 月 21 日第一个 commit，业余每天 1 小时，9 个月后 Star 2120、Fork 340+，12 月还挂上",
+      "summary_zh": "MatrixMedia 是一个开源免费的自媒体矩阵发布工具，Electron + Puppeteer，一条视频一键同步到抖音、快手、B 站、头条等八个平台。3 月 21 日第一个 commit，业余每天 1 小时，9 个月后 Star 2120、Fork 340+，12 月还挂上"
     },
     {
       "id": "637a3c110ccf",
