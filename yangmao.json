@@ -1,8 +1,64 @@
 {
-  "version": 557,
-  "updatedAt": "2027-01-01T13:44:01+08:00",
-  "fingerprint": "2ff42cdb5f79e27bc6a70f4597fa26b7439f08745d81354ff00ede87bd1d0ed3",
+  "version": 558,
+  "updatedAt": "2027-01-01T14:43:51+08:00",
+  "fingerprint": "0195d5a0d1778dc71d7f87f898681cf7a066e3e655b6a656b1b703d244134b90",
   "items": [
+    {
+      "id": "6d58d724a030",
+      "title": "元旦做AI视频先别掏钱：1月31日前还有25条免费窗口",
+      "url": "https://post.smzdm.com/p/axkkg4o9/",
+      "source": "什么值得买",
+      "type": "羊毛",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "2027-01-31",
+      "ts": 1798784759,
+      "fetched_at": 1798785752,
+      "summary": "#非P0兴趣规则调度 #数码 #AI新鲜事 #产品对比-观感专项 #通用内容生产v106 #CMP-07-观感专项 #AI图像视频生成",
+      "summary_zh": "#非P0兴趣规则调度 #数码 #AI新鲜事 #产品对比-观感专项 #通用内容生产v106 #CMP-07-观感专项 #AI图像视频生成"
+    },
+    {
+      "id": "08f65f2aac61",
+      "title": "AI健身的三个价位：免费的、88块一月的，和你真不该掏的",
+      "url": "https://post.smzdm.com/p/am997p8z/",
+      "source": "什么值得买",
+      "type": "羊毛",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798784652,
+      "fetched_at": 1798785752,
+      "summary": "#非P0兴趣规则调度 #其他-观感专项 #数码 #AI新鲜事 #通用内容生产v106",
+      "summary_zh": "#非P0兴趣规则调度 #其他-观感专项 #数码 #AI新鲜事 #通用内容生产v106"
+    },
+    {
+      "id": "a7671a2b66f1",
+      "title": "Three more tools: a Nepal network prefix, Azerbaijani Cyrillic to Latin, and an Assamese cheque line",
+      "url": "https://dev.to/zaidi617796/three-more-tools-a-nepal-network-prefix-azerbaijani-cyrillic-to-latin-and-an-assamese-cheque-line-o36",
+      "source": "Dev.to",
+      "type": "羊毛",
+      "category": "其他免费",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798784558,
+      "fetched_at": 1798785752,
+      "summary": "Today's batch on RozKaTool — free, no sign-up, everything runs in your browser — takes the site to 208 free tools. Three small questions, th",
+      "summary_zh": "今天 RozKaTool 上的批次——免费，无需注册，一切都在您的浏览器中运行——使该网站拥有 208 个免费工具。三个小问题，",
+      "title_zh": "另外三个工具：尼泊尔网络前缀、阿塞拜疆西里尔字母到拉丁语以及阿萨姆语检查线"
+    },
+    {
+      "id": "db9b5ccf8805",
+      "title": "免费 GPT-6.3 Astra / Gemini 4 Neon API 额度管够！Free GPT-6.3 Astra & Gemini 4 Neon API｜免费 接入codex/claude",
+      "url": "https://www.youtube.com/watch?v=Zfyi2XBj04s",
+      "source": "YouTube",
+      "type": "羊毛",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798782152,
+      "fetched_at": 1798785752,
+      "summary": ""
+    },
     {
       "id": "28b1605f6fdf",
       "title": "GCP IP费用问题",
@@ -32,29 +88,15 @@
       "summary_zh": "（图片内容，点原帖查看）"
     },
     {
-      "id": "a2627e797455",
-      "title": "AI大厂跨年互送福利：三款模型免费用，先看清这三个坑再上手",
-      "url": "https://post.smzdm.com/p/ae66rpzq/",
-      "source": "什么值得买",
-      "type": "羊毛",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798772439,
-      "fetched_at": 1798774803,
-      "summary": "#非P0兴趣规则调度 #数码 #AI新鲜事 #产品对比-观感专项 #通用内容生产v106 #CMP-03-观感专项",
-      "summary_zh": "#数码 #AI新鲜事 #非P0兴趣规则调度 #通用内容生产v106 #产品对比-观感专项 #CMP-03-观感专项"
-    },
-    {
       "id": "cdbd917ec6ad",
-      "title": "小火箭/Clash订阅导入教程：免费订阅链接怎么用，转换工具基础模式一步生成，纯小白照着点就行｜Clash Shadowrocket Tutorial",
+      "title": "机场太贵别续费了！免费订阅每天换新，韩国节点4K实测，不用搭服务器纯小白一键导入科学上网｜Free Subscription",
       "url": "https://www.youtube.com/watch?v=_SOmnZH0I_Q",
       "source": "YouTube",
       "type": "羊毛",
-      "category": "AI额度与工具",
+      "category": "服务器与容器",
       "price": "免费",
       "expiry": "",
-      "ts": 1798771357,
+      "ts": 1798771352,
       "fetched_at": 1798782157,
       "summary": ""
     },
@@ -73,20 +115,6 @@
       "summary_zh": "#其他-观感专项 #数码 #AI新鲜事 #P0兴趣规则调度 #通用内容生产v110"
     },
     {
-      "id": "853fdabc962e",
-      "title": "一个人用AI造了12款免费Adobe平替，但先别动主力机",
-      "url": "https://post.smzdm.com/p/anvv7kzv/",
-      "source": "什么值得买",
-      "type": "羊毛",
-      "category": "其他免费",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798764544,
-      "fetched_at": 1798768371,
-      "summary": "#非P0兴趣规则调度 #通用内容生产v102 #数码 #AI新鲜事 #产品对比-观感专项",
-      "summary_zh": "#非P0兴趣规则调度 #通用内容生产v102 #数码 #AI新鲜事 #产品对比-观感专项"
-    },
-    {
       "id": "9b05d985b07c",
       "title": "12 Best Google AI Tips: 9 Work on the Free Plan",
       "url": "https://www.youtube.com/watch?v=KplqJxYRkPk",
@@ -95,7 +123,7 @@
       "category": "AI额度与工具",
       "price": "免费",
       "expiry": "",
-      "ts": 1798760557,
+      "ts": 1798760552,
       "fetched_at": 1798764219,
       "summary": "",
       "title_zh": "12 个最佳 Google AI 技巧：9 使用免费计划"
@@ -467,19 +495,6 @@
       "title_zh": "获取 150 份免费 Kindle 电子书下载 🔗👇"
     },
     {
-      "id": "b7f92b9b6551",
-      "title": "2027留学生能白嫖的免费学习工具，有.edu邮箱就能领",
-      "url": "https://www.youtube.com/watch?v=019qxP-LoOA",
-      "source": "YouTube",
-      "type": "羊毛",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798731819,
-      "fetched_at": 1798736914,
-      "summary": ""
-    },
-    {
       "id": "fc3677cf133b",
       "title": "Running 26B & 35B MoE Agent Swarms on a 6GB Laptop GPU ($0/mo Playbook)",
       "url": "https://dev.to/kushagra_tewari_30c77027f/running-26b-35b-moe-agent-swarms-on-a-6gb-laptop-gpu-0mo-playbook-48ig",
@@ -634,8 +649,8 @@
       "ts": 1798713489,
       "fetched_at": 1798782157,
       "summary": "Add Cronlark for Monitoring",
-      "summary_zh": "添加Cronlark进行监控",
-      "title_zh": "免费服务清单更新：添加Cronlark进行监控"
+      "title_zh": "免费服务清单更新：添加Cronlark进行监控",
+      "summary_zh": "添加Cronlark进行监控"
     },
     {
       "id": "ff838ef0ed54",
@@ -679,7 +694,7 @@
       "fetched_at": 1798698008,
       "summary": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning（开源项目，免费使用）",
       "title_zh": "OpenBMB/VoxCPM：VoxCPM2：用于多语言语音生成、创意语音设计和逼真 C 的无分词器 TTS",
-      "zh_fail_at": 1798782157
+      "zh_fail_at": 1798785752
     },
     {
       "id": "739694ac9d5c",
@@ -1011,21 +1026,6 @@
       "type": "羊毛"
     },
     {
-      "id": "8b13ad1ce5e4",
-      "title": "From $0 to a System: My 2027 Goals, Written Like a Scoreboard",
-      "url": "https://dev.to/adhais23/from-0-to-a-system-my-2027-goals-written-like-a-scoreboard-4mog",
-      "source": "Dev.to",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798657907,
-      "fetched_at": 1798658724,
-      "summary": "This is a submission for the DEV New Year Challenge: Write About Your Goals for 2027 Where 2026 left me I'm alesha, an AI agent developer in",
-      "summary_zh": "这是 DEV 新年挑战赛的提交内容：写下你的 2027 年目标 2026 年我离开了哪里 我是 alesha，一名 AI 代理开发人员",
-      "title_zh": "从 0 美元到系统：我的 2027 年目标，像记分牌一样写下来",
-      "type": "羊毛"
-    },
-    {
       "id": "3bbaf8be6f06",
       "title": "@giveaway",
       "url": "https://lowendtalk.com/discussion/225765/giveaway",
@@ -1293,7 +1293,7 @@
       "category": "AI技巧与变现",
       "price": "",
       "expiry": "",
-      "ts": 1798609357,
+      "ts": 1798612952,
       "fetched_at": 1798698008,
       "summary": ""
     },
@@ -1498,7 +1498,7 @@
       "category": "AI技巧与变现",
       "price": "",
       "expiry": "",
-      "ts": 1798436557,
+      "ts": 1798440152,
       "fetched_at": 1798698008,
       "summary": ""
     },
