@@ -91,7 +91,7 @@ def medium_relevant(blob, source=""):
     return False
 QUOTA = re.compile(r"(\d+\s*(条|次|个|token|tokens|credits?|美元|刀|\$|元|gb|tb|核|g内存)|额度|quota|credits?)", re.I)
 NOCARD = re.compile(r"(免绑卡|不用绑卡|无需绑卡|no\s+credit\s+card|免注册|无需注册|no\s+sign[- ]?up|免手机|不用手机号)", re.I)
-AI_SKILL = re.compile(r"(ai\s*(技巧|变现|赚钱|副业|搞钱|教程)|提示词\s*(技巧|教程))", re.I)
+AI_SKILL = re.compile(r"(ai\s*(技巧|变现|赚钱|副业|搞钱|教程|线报|情报)|提示词\s*(技巧|教程)|免费薅|薅羊毛|线报|情报)", re.I)
 SOURCE_W = {"Google官方": 30, "Microsoft官方": 28, "Adobe官方": 26, "Canva官方": 24,
             "Linux.do": 16, "美卡论坛": 12,
             "Slickdeals": 14, "Discourse Meta": 10, "Reddit": 13, "X": 15,
@@ -107,6 +107,23 @@ SOURCE_RESERVE = {"Reddit": 6, "X": 6, "Linux.do": 6, "Google官方": 3,
                   "美卡论坛": 3, "Slickdeals": 3}
 TARGET_MIN = 45   # 强相关不够时中档补位到这个数
 TARGET_MAX = 60
+# Wang 自己在朋友圈输入框填的抓取关键词：每轮从聊天站读，作用到 X 搜索+筛选优先
+USER_KW = []
+USER_KW_RE = None
+def load_user_keywords():
+    global USER_KW, USER_KW_RE
+    kws = ["AI线报", "情报", "免费薅", "AI变现", "免费额度"]
+    try:
+        doc = json.loads(fetch("https://chat.sxwhb.ggff.net/yangmao.php?keywords=1", timeout=15))
+        got = [w for w in re.split(r"[\s,，、;；]+", str(doc.get("keywords", ""))) if w]
+        if got:
+            kws = got
+    except Exception as e:
+        print(f"[keywords] fail, use default: {e}")
+    USER_KW = kws[:20]
+    USER_KW_RE = re.compile("|".join(re.escape(w) for w in USER_KW), re.I) if USER_KW else None
+    print(f"[keywords] {USER_KW}")
+    return USER_KW
 
 def fetch(url, timeout=20):
     req = urllib.request.Request(url, headers=H)
@@ -333,7 +350,49 @@ def reddit_items():
     print(f"[Reddit] total ok={len(got)}")
     return got
 
+
+def x_search_items():
+    """X 关键词搜索（Google News site:x.com）：镜像缓存多停在上月、官方号很少发免费，
+    只订账号今天只有 1 条旧帖（Wang 2027-01-01 实锤）。改关键词搜今日帖：
+    用户词 + 免费额度类词，近 2 天，相关+可领才收，垃圾仍由 junk 剔。"""
+    queries = []
+    for w in USER_KW:
+        queries.append(w)
+    queries += ['"free credits" AI', '"free API" credits', '"free tokens" AI',
+                '"free tier" API', 'Perplexity credits free', '"free GPU"',
+                '"giveaway" Claude OR ChatGPT OR Gemini', '"免费额度" AI',
+                '"白嫖" AI OR GPT OR Claude', '"free trial" AI tool']
+    out, seen = [], set()
+    for q in queries:
+        qq = urllib.parse.quote(f"site:x.com {q} when:2d")
+        items = rss(f"https://news.google.com/rss/search?q={qq}&hl=en-US&gl=US&ceid=US:en",
+                    "X", need_free=False)
+        kept = 0
+        for i in items:
+            i["title"] = re.sub(r"\s*-\s*X\s*$", "", i["title"])
+            if not i["title"].startswith("【X】"):
+                i["title"] = "【X】" + i["title"]
+            blob = i["title"] + " " + i.get("summary", "")
+            # 标题是账号名/回复列表的空帖不要
+            if re.search(r"(@\w+\)\s*-?\s*X?$|Replies by|Reposts by|on X$)", i["title"]):
+                continue
+            # 放宽但不灌水：须强可领信号（免费额度/送/giveaway/试用等）+相关主题；
+            # 用户词命中也须带可领信号，纯话题帖不进
+            if not (RELEVANT.search(blob) and (STRONG.search(blob) or FREE.search(blob)
+                    or re.search(r"(free\s+\d|\d+\s*(free\s+)?(credits?|tokens)|额度|送\s*\d|giveaway|抽奖)", blob, re.I))):
+                continue
+            if i["title"].startswith("【X】@"):
+                continue
+            tkey = re.sub(r"[^0-9a-z\u4e00-\u9fff]+", "", i["title"].lower())[:60]
+            if i["id"] in seen or tkey in seen:
+                continue
+            seen.add(i["id"]); seen.add(tkey); out.append(i); kept += 1
+        print(f"[X:search:{q}] kept={kept}")
+    print(f"[X:search] total={len(out)}")
+    return out
+
 def extra_items():
+    load_user_keywords()
     out = []
     # 大厂官方源：博客很少写免费二字，入选改免费信号+相关主题，失败静默
     # Adobe/Canva 博客 RSS 已 404/403（2027-01-01 实测），换能通的官方源
@@ -361,18 +420,17 @@ def extra_items():
     # Feedly 缓存停在数月前不用。入选放宽：版块本身即主题，标题沾相关或
     # 可领信号即可，垃圾仍由 junk() 剔（Reddit 中档门槛同步放宽）。
     out += reddit_items()
+    out += x_search_items()
     # X（Wang 指定）：公开镜像订官方/线报账号，镜像多备几个，入选放宽到免费+相关
     for acc in ("Google", "Microsoft", "Adobe", "canva", "OpenAI", "AnthropicAI",
                 "Cloudflare", "github", "nvidia", "huggingface",
-                "VonBeau", "Hunt4Freebies", "dotey", "op7418", "Khazix0918",
+                "VonBeau", "Hunt4Freebies", "dotey", "op7418", "Khazix0918", "PerplexityAI", "GitHubCopilot", "cursor_ai", "windsurf_ai", "replit", "vercel", "supabase", "railway", "render", "flyio", "huggingface", "ollama", "lmstudio",
                 "freebies", "deals", "ProductHunt"):
         root = None
         # xcopy.uk 是 2027-01-01 实测唯一 plain RSS 能通的镜像，放最前
-        for host in ("xcopy.uk", "nitter.cf", "nitter.gq", "xitter.cf", "xitter.gq",
-                     "teapaw.org", "teapawt.net", "teapawt.org",
-                     "nitter.netbub.com", "nitter.mizuki.st", "nitter.cz"):
+        for host in ("xcopy.uk", "nitter.cz"):
             try:
-                root = ET.fromstring(fetch(f"https://{host}/{acc}/rss", timeout=15))
+                root = ET.fromstring(fetch(f"https://{host}/{acc}/rss", timeout=8))
                 break
             except Exception:
                 continue
@@ -424,7 +482,9 @@ def junk(it, allow_medium=False):
         # Reddit 版块本身即主题（LocalLLaMA/selfhosted 等），标题沾相关词即中档，
         # 否则 GNews 中转只有标题、凑不齐"相关+可领"双信号，线上永远 0 条
         reddit_med = (it.get("source") == "Reddit" and RELEVANT.search(blob))
-        if not (allow_medium and (medium_relevant(blob, it.get("source", "")) or reddit_med)):
+        x_med = (it.get("source") == "X" and (RELEVANT.search(blob) or OFFER.search(blob)))
+        kw_med = bool(USER_KW_RE and USER_KW_RE.search(blob) and (RELEVANT.search(blob) or OFFER.search(blob)))
+        if not (allow_medium and (medium_relevant(blob, it.get("source", "")) or reddit_med or x_med or kw_med)):
             return True
     # 提问/求助帖剔（哪怕标题带免费优惠，如“免费1个月怎么支付求支招”）；
     # 明确是活动公告（注册送/领取入口）的不算提问
@@ -444,6 +504,8 @@ def junk(it, allow_medium=False):
 def score(it):
     blob = it["title"] + " " + it.get("summary", "")
     s = SOURCE_W.get(it["source"], 5)
+    if USER_KW_RE and USER_KW_RE.search(blob):
+        s += 20
     if BRAND.search(blob):
         s += 18
     if STRONG.search(blob):
