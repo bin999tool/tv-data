@@ -272,6 +272,67 @@ def linuxdo_items():
     except Exception as e: print(f"[Linux.do:rss2json] fail: {e}")
     return rss("https://linux.do/c/welfare/36.rss","Linux.do",need_free=False)
 
+def _reddit_ok(it):
+    blob = it["title"] + " " + it.get("summary", "")
+    return bool(RELEVANT.search(blob) or OFFER.search(blob) or AI_SKILL.search(blob))
+
+def reddit_items():
+    import time
+    subs = ("LocalLLaMA", "selfhosted", "opensource", "VPS", "webhosting", "eFreebies")
+    got, raw_ok = [], set()
+    def collect(sub, items, relay):
+        ok = [i for i in items if _reddit_ok(i)]
+        print(f"[Reddit:{sub}:{relay}] raw={len(items)} ok={len(ok)}")
+        if items:
+            raw_ok.add(sub)
+        got.extend(ok)
+    # 第一路 OpenRSS
+    for sub in subs:
+        collect(sub, rss(f"https://openrss.org/feed/www.reddit.com/r/{sub}/new",
+                         "Reddit", need_free=False), "openrss")
+        time.sleep(1)
+    # 第二路 rss2json：只补第一路没抓到的版块，匿名限流严，间隔+重试
+    elig = lambda: sum(1 for i in got if not junk(i, allow_medium=True))
+    if elig() < 8:
+        for sub in subs:
+            if sub in raw_ok:
+                continue
+            for attempt in range(2):
+                try:
+                    u = ("https://api.rss2json.com/v1/api.json?rss_url=" +
+                         urllib.parse.quote(f"https://www.reddit.com/r/{sub}/new/.rss", safe=""))
+                    doc = json.loads(fetch(u))
+                    items = []
+                    for e in doc.get("items", []):
+                        it = make(e.get("title", ""), e.get("link", ""), "Reddit",
+                                  parse_ts(e.get("pubDate", "")), e.get("description", ""))
+                        if it:
+                            items.append(it)
+                    collect(sub, items, "rss2json")
+                    break
+                except Exception as e:
+                    print(f"[Reddit:{sub}:rss2json] fail: {e}")
+                    time.sleep(12)
+            time.sleep(5)
+            if elig() >= 8:
+                break
+    # 第三路 Google News site: 搜索：GH Actions 上最稳的兜底
+    if elig() < 8:
+        for sub in subs:
+            q = urllib.parse.quote(f"site:reddit.com/r/{sub} when:3d")
+            items = rss(f"https://news.google.com/rss/search?q={q}&hl=en-US&gl=US&ceid=US:en",
+                        "Reddit", need_free=False)
+            # GNews 摘要只有来源名、标题带 " - Reddit" 后缀，清洗后入选
+            for i in items:
+                i["title"] = re.sub(r"\s*-\s*Reddit\s*$", "", i["title"])
+                if not i["title"].startswith("【Reddit】"):
+                    i["title"] = "【Reddit】" + i["title"]
+            collect(sub, items, "gnews")
+            if elig() >= 8:
+                break
+    print(f"[Reddit] total ok={len(got)}")
+    return got
+
 def extra_items():
     out = []
     # 大厂官方源：博客很少写免费二字，入选改免费信号+相关主题，失败静默
@@ -294,11 +355,12 @@ def extra_items():
     out += _intake(rss("https://lowendbox.com/feed/", "LowEndBox", need_free=False), "forum")
     out += _intake(rss("https://www.v2ex.com/feed/free.xml", "V2EX", need_free=False), "forum")
     out += _intake(rss("https://www.v2ex.com/feed/promotions.xml", "V2EX", need_free=False), "forum")
-    # Reddit（Wang 指定）：官方 RSS 已于 2026-11 停服（.rss 回 404 空），改 OpenRSS 替代源
-    for sub in ("eFreebies", "freebies", "deals", "selfhosted",
-                "LocalLLaMA", "opensource", "VPS", "webhosting"):
-        items = rss(f"https://openrss.org/feed/www.reddit.com/r/{sub}/new", "Reddit", need_free=False)
-        out += _intake(items, "forum")
+    # Reddit（Wang 指定）：官方 RSS 已停服、直连 403；OpenRSS 在 GH Actions 上
+    # 503/429 全灭致线上 0 条（2027-01-01 实测）。三路中转兜底：
+    # OpenRSS → rss2json（限流重试）→ Google News site: 搜索（GH 上最稳）。
+    # Feedly 缓存停在数月前不用。入选放宽：版块本身即主题，标题沾相关或
+    # 可领信号即可，垃圾仍由 junk() 剔（Reddit 中档门槛同步放宽）。
+    out += reddit_items()
     # X（Wang 指定）：公开镜像订官方/线报账号，镜像多备几个，入选放宽到免费+相关
     for acc in ("Google", "Microsoft", "Adobe", "canva", "OpenAI", "AnthropicAI",
                 "Cloudflare", "github", "nvidia", "huggingface",
@@ -359,7 +421,10 @@ def junk(it, allow_medium=False):
         return True
     # 相关性门槛：先强相关；补位轮次 allow_medium 时中档相关也可进
     if not strong_relevant(blob, it.get("source", "")):
-        if not (allow_medium and medium_relevant(blob, it.get("source", ""))):
+        # Reddit 版块本身即主题（LocalLLaMA/selfhosted 等），标题沾相关词即中档，
+        # 否则 GNews 中转只有标题、凑不齐"相关+可领"双信号，线上永远 0 条
+        reddit_med = (it.get("source") == "Reddit" and RELEVANT.search(blob))
+        if not (allow_medium and (medium_relevant(blob, it.get("source", "")) or reddit_med)):
             return True
     # 提问/求助帖剔（哪怕标题带免费优惠，如“免费1个月怎么支付求支招”）；
     # 明确是活动公告（注册送/领取入口）的不算提问
