@@ -1,28 +1,28 @@
 {
-  "version": 630,
-  "updatedAt": "2027-01-02T11:52:40+08:00",
-  "fingerprint": "bcb358fd556b27a161fdd660e32b727ce1480f84974558d79759c7084c82d7f8",
+  "version": 632,
+  "updatedAt": "2027-01-02T12:42:29+08:00",
+  "fingerprint": "60badb3f0c43dc48851d463e131d6a200ea89c6c60da6dc34db57d8ce00d5b1b",
   "items": [
     {
-      "id": "b97ebee3f58f",
-      "title": "【X】Perplexity is handing out free Computer credits for GitHub accounts: Free users: $25 (2,500 credits) Pro/Max: $50 (5,000",
-      "url": "https://x.com/Luna_Diii/status/2139133486502121621",
+      "id": "bb99a172cde7",
+      "title": "【X】Get up to $500K+ in credits FREE. 12 remote startup programs for early-stage founders: 1. OpenAI for Startups (up to $50",
+      "url": "https://x.com/DevAdventur3s/status/2139191713520644332",
       "source": "X",
       "type": "羊毛",
       "category": "AI额度与工具",
       "price": "免费",
       "expiry": "",
-      "ts": 1798844141,
-      "fetched_at": 1798861909,
-      "summary": "Perplexity is handing out free Computer credits for GitHub accounts: Free users: $25 (2,500 credits) Pro/Max: $50 (5,000 credits) No card. Just a 90+ day GitHub account, public pro",
-      "x_verified_at": 1798861909,
-      "x_author": "Luna",
-      "title_zh": "【X】Perplexity 正在为 GitHub 帐户提供免费的计算机积分： 免费用户：25 美元（2,500 积分） Pro/Max：50 美元（5,000 积分）",
-      "summary_zh": "Perplexity 正在为 GitHub 帐户提供免费的计算机积分： 免费用户：25 美元（2,500 积分） Pro/Max：50 美元（5,000 积分） 无卡。只需一个 90 多天的 GitHub 帐户，公共专业版"
+      "ts": 1798858023,
+      "fetched_at": 1798864842,
+      "summary": "Get up to $500K+ in credits FREE. 12 remote startup programs for early-stage founders: 1. OpenAI for Startups (up to $50,000 in API credits) 2. Claude for Startups (free API credit",
+      "x_verified_at": 1798864842,
+      "x_author": "Developing Adventures",
+      "title_zh": "【X】免费获得高达50多万美元的积分。面向早期创始人的12个远程初创企业计划：1. OpenAI for Startups（最高$50",
+      "summary_zh": "免费获得高达50多万美元的额度。面向早期创始人的12个远程初创企业计划： 1. OpenAI for Startups（高达 $50,000 的 API 额度）2. Claude for Startups（免费API额度）"
     },
     {
-      "id": "bb99a172cde7",
-      "title": "【X】Get up to $500K+ in credits FREE. 12 remote startup programs for early-stage founders: 1. OpenAI for Startups (up to $50",
+      "id": "e00bb47eb2d8",
+      "title": "【X】perplexity is giving you Free 5000 credits for the new year connect an old GitHub account and they’re giving you up to $",
       "url": "https://x.com/qinshihuang818/status/2139131697094336773",
       "source": "X",
       "type": "羊毛",
@@ -30,12 +30,12 @@
       "price": "免费",
       "expiry": "",
       "ts": 1798843714,
-      "fetched_at": 1798861909,
-      "summary": "Get up to $500K+ in credits FREE. 12 remote startup programs for early-stage founders: 1. OpenAI for Startups (up to $50,000 in API credits) 2. Claude for Startups (free API credit",
-      "x_verified_at": 1798861909,
+      "fetched_at": 1798864842,
+      "summary": "perplexity is giving you Free 5000 credits for the new year connect an old GitHub account and they’re giving you up to $50 worth. > pro/max users get $50 (5,000 credits) > free acc",
+      "x_verified_at": 1798864842,
       "x_author": "大肥鱼",
-      "title_zh": "【X】免费获得高达 50 万美元以上的积分。 12 个针对早期创始人的远程启动计划： 1. OpenAI for Startups（最高 50 美元）",
-      "summary_zh": "免费获得高达 50 万美元以上的积分。 12 个针对早期创始人的远程启动计划： 1. OpenAI for Startups（高达 50,000 美元的 API 积分） 2. Claude for Startups（免费 API 积分）"
+      "title_zh": "【X】Perplexity 为您送上新年免费 5000 点积分。关联一个旧的 GitHub 账户，即可获得高达 $ 的奖励。",
+      "summary_zh": "Perplexity 正在为新年送上 5000 点免费积分。关联一个旧的 GitHub 账户，他们将为您提供价值高达 50 美元的积分。> Pro/Max 用户可获得 50 美元（5000 点积分）> 免费账户"
     },
     {
       "id": "d24fae3ca49f",
@@ -72,6 +72,23 @@
       "summary_zh": "OpenAI openai-live-esp32 是一个用于 ESP32 板的实验性 Live API SDK，不是免费的语音积分。 OpenAI 在 README 中明确表示它不受官方支持并且带有"
     },
     {
+      "id": "b97ebee3f58f",
+      "title": "【X】Perplexity is handing out free Computer credits for GitHub accounts: Free users: $25 (2,500 credits) Pro/Max: $50 (5,000",
+      "url": "https://x.com/launch_llama/status/2139119797648683122",
+      "source": "X",
+      "type": "羊毛",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798840877,
+      "fetched_at": 1798864842,
+      "summary": "Perplexity is handing out free Computer credits for GitHub accounts: Free users: $25 (2,500 credits) Pro/Max: $50 (5,000 credits) No card. Just a 90+ day GitHub account, public pro",
+      "x_verified_at": 1798864842,
+      "x_author": "Tom Otto",
+      "title_zh": "【X】Perplexity 正在为 GitHub 账户发放免费的 Computer 积分：免费用户：$25（2,500 积分）Pro/Max：$50（5,000 积分）",
+      "summary_zh": "Perplexity正在为GitHub账户发放免费的Computer积分：免费用户：25美元（2,500积分）Pro/Max：50美元（5,000积分）无需银行卡。只需一个已注册超过90天的GitHub账户，公开的Pro版"
+    },
+    {
       "id": "0cde3e94b270",
       "title": "【X】Claude Pro 1 Year Giveaway! 🚨 Claude Opus 5.5 5x More Usage Claude Code + Projects + Research Artifacts, Design & Docs M",
       "url": "https://x.com/Luna_Diii/status/2139133486502121621",
@@ -89,89 +106,55 @@
       "summary_zh": "Claude Pro 1 年赠品！ 🚨 Claude Opus 5.5 5 倍更多使用 Claude 代码 + 项目 + 研究工件、设计和文档 Microsoft 365 + Chrome 集成 V X"
     },
     {
-      "id": "c05ebc81794b",
-      "title": "【X】🔥 $100 in free sandbox credits, no credit card to start E2B gives AI agents isolated cloud machines to run code. New Hob",
-      "url": "https://x.com/launch_llama/status/2139119797648683122",
+      "id": "ad742e940028",
+      "title": "【X】Source: Articul8's official Bivia page, checked today — the \"1 billion tokens free, no subscription, no credit card\" off",
+      "url": "https://x.com/Luna_Diii/status/2139133486502121621",
       "source": "X",
       "type": "羊毛",
       "category": "AI额度与工具",
       "price": "免费",
       "expiry": "",
-      "ts": 1798840877,
-      "fetched_at": 1798861909,
-      "summary": "🔥 $100 in free sandbox credits, no credit card to start E2B gives AI agents isolated cloud machines to run code. New Hobby accounts get a one-time $100 usage credit, and compute is",
-      "x_verified_at": 1798861909,
-      "x_author": "Tom Otto",
-      "title_zh": "【X】🔥 100 美元的免费沙盒积分，无需信用卡即可启动 E2B，为 AI 代理提供隔离的云机器来运行代码。新炉灶",
-      "summary_zh": "🔥 100 美元的免费沙盒积分，无需信用卡即可启动 E2B，为 AI 代理提供隔离的云机器来运行代码。新的 Hobby 帐户可获得 100 美元的一次性使用积分，并且计算量为"
-    },
-    {
-      "id": "f7d35469a0d1",
-      "title": "【X】Google doubles standard paid API rates for Gemini 3.8 Flash and 3.6 Flash tomorrow Per million tokens, input goes from $",
-      "url": "https://x.com/Luna_Diii/status/2139083716270158333",
-      "source": "X",
-      "type": "羊毛",
-      "category": "GPU算力",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798832274,
-      "fetched_at": 1798861909,
-      "summary": "Google doubles standard paid API rates for Gemini 3.8 Flash and 3.6 Flash tomorrow Per million tokens, input goes from $0.75 to $1.50 and output from $3.75 to $7.50 The free tier s",
-      "x_verified_at": 1798861909,
+      "ts": 1798844141,
+      "fetched_at": 1798864842,
+      "summary": "Source: Articul8's official Bivia page, checked today — the \"1 billion tokens free, no subscription, no credit card\" offer and the $0.042/M input pricing are both stated there: X",
+      "x_verified_at": 1798864842,
       "x_author": "Luna",
-      "title_zh": "【X】谷歌明天将 Gemini 3.8 Flash 和 3.6 Flash 的标准付费 API 费率提高一倍 每百万代币，投入从 $",
-      "summary_zh": "明天，Google 将 Gemini 3.8 Flash 和 3.6 Flash 的标准付费 API 费率提高一倍 每百万代币，投入从 0.75 美元增至 1.50 美元，产出从 3.75 美元增至 7.50 美元 免费套餐"
+      "title_zh": "【X】来源：Articul8的官方Bivia页面，今日查看——“10亿枚代币免费，无需订阅，无需信用卡”优惠",
+      "summary_zh": "来源：Articul8的官方Bivia页面，今天查看——“10亿个代币免费，无需订阅，无需信用卡”的优惠和0.042美元/百万个字符的输入定价均在此处列出：X"
     },
     {
-      "id": "876a3f950091",
-      "title": "【X】can someone at @Cloudflare explain how a free trial of AI Search to index a single domain ended up costing us $746 in on",
-      "url": "https://x.com/Luna_Diii/status/2139069315332923406",
+      "id": "6cfaec456018",
+      "title": "【X】We shut down our startup program at @RequestyAI. Most applications were just people farming free credits haha If you're ",
+      "url": "https://x.com/ThibaultJaigu/status/2139102109702484244",
       "source": "X",
       "type": "羊毛",
       "category": "AI额度与工具",
       "price": "免费",
       "expiry": "",
-      "ts": 1798828841,
-      "fetched_at": 1798861909,
-      "summary": "can someone at @Cloudflare explain how a free trial of AI Search to index a single domain ended up costing us $746 in one month? that's enough to rent multiple VPS instances, rent ",
-      "x_verified_at": 1798861909,
-      "x_author": "Luna",
-      "title_zh": "【X】@Cloudflare 的有人可以解释一下，用于索引单个域的 AI 搜索免费试用版最终花费了 746 美元吗？",
-      "summary_zh": "@Cloudflare 的有人可以解释一下，用于索引单个域的 AI Search 免费试用版为何在一个月内花费了 746 美元吗？足以租用多个VPS实例，租用"
+      "ts": 1798836660,
+      "fetched_at": 1798864842,
+      "summary": "We shut down our startup program at @RequestyAI. Most applications were just people farming free credits haha If you're actually building something, DM me and I'll sort you out. X",
+      "x_verified_at": 1798864842,
+      "x_author": "Thibault Jaigu",
+      "title_zh": "【X】我们关闭了@RequestyAI的初创企业计划。大多数申请者只是在薅免费积分的羊毛，哈哈。如果你是",
+      "summary_zh": "我们关闭了@RequestyAI的初创企业计划。大多数申请者只是在薅免费积分的羊毛，哈哈。如果你真的在打造什么东西，请私信我，我会帮你搞定。X"
     },
     {
       "id": "94aaaed9acd3",
       "title": "【X】💸 Ouch — Gemini 3.8 Flash just doubled in price overnight Google's official pricing page shows the new Standard rates ki",
-      "url": "https://x.com/DevAdventur3s/status/2139191713520644332",
+      "url": "https://x.com/Luna_Diii/status/2139083716270158333",
       "source": "X",
       "type": "羊毛",
       "category": "AI额度与工具",
       "price": "",
       "expiry": "",
-      "ts": 1798858023,
-      "fetched_at": 1798861909,
+      "ts": 1798832274,
+      "fetched_at": 1798864842,
       "summary": "💸 Ouch — Gemini 3.8 Flash just doubled in price overnight Google's official pricing page shows the new Standard rates kicked in on January 1, 2027. 🔹 Input: $0.75 → $1.50 per 1M to",
-      "x_verified_at": 1798861909,
-      "x_author": "Developing Adventures",
-      "title_zh": "【X】💸 哎呀——Gemini 3.8 Flash 的价格一夜之间翻了一番，谷歌的官方定价页面显示了新的标准费率 ki",
-      "summary_zh": "💸 哎呀 — Gemini 3.8 Flash 的价格一夜之间翻了一番。 Google 的官方定价页面显示，新的标准费率将于 2027 年 1 月 1 日开始生效。 🔹 输入：0.75 美元 → 每 100 万美元 1.50 美元"
-    },
-    {
-      "id": "3b100c9254ad",
-      "title": "【X】🚨 Less than 38 hours left to grab $15 in free Render credits Render is giving new and free-tier workspaces $15 with code",
-      "url": "https://x.com/Luna_Diii/status/2139063769640870007",
-      "source": "X",
-      "type": "羊毛",
-      "category": "GPU算力",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798827519,
-      "fetched_at": 1798861909,
-      "summary": "🚨 Less than 38 hours left to grab $15 in free Render credits Render is giving new and free-tier workspaces $15 with code GITPUSH2027 — but the redemption window slams shut tomorrow",
-      "x_verified_at": 1798861909,
+      "x_verified_at": 1798864842,
       "x_author": "Luna",
-      "title_zh": "【X】🚨 还剩不到 38 小时即可获得 15 美元的免费 Render 积分 Render 正在为新的免费工作区提供 15 美元的代码",
-      "summary_zh": "🚨 距离获取 15 美元免费 Render 积分还有不到 38 小时 Render 正在通过代码 GITPUSH2027 为新的免费层工作区提供 15 美元 — 但兑换窗口明天将关闭"
+      "title_zh": "【X】💸 哎呀——Gemini 3.8 Flash的价格一夜之间翻了一番。Google的官方定价页面显示了新的标准费率。",
+      "summary_zh": "💸 哎呀——Gemini 3.8 Flash的价格一夜之间翻了一番。Google的官方定价页面显示，新的标准费率已于2027年1月1日生效。🔹 输入：$0.75 → $1.50/百万个token"
     },
     {
       "id": "ef52a9c785a7",
@@ -183,7 +166,7 @@
       "price": "",
       "expiry": "",
       "ts": 1798828944,
-      "fetched_at": 1798861909,
+      "fetched_at": 1798864842,
       "summary": "顺便爽吃 0.1LDC低保 credit.linux.do 你收到一个LDC红包 点击打开领取 14 posts - 11 participants Read full topic"
     },
     {
@@ -215,19 +198,6 @@
       "summary": "Gamma's free plan gives 400 AI credits once, and they do not refresh. For someone who makes one deck a month, that credit cliff is the real",
       "summary_zh": "Gamma 的免费计划一次提供 400 个 AI 积分，并且不会刷新。对于每个月制作一副牌的人来说，信用悬崖才是真正的问题",
       "title_zh": "伽玛积分消失了？ Google Slides 2027 中的 SlidesAI"
-    },
-    {
-      "id": "86298c39b03f",
-      "title": "Uber 新年暖心升级",
-      "url": "https://www.uscardforum.com/t/topic/557418",
-      "source": "美卡论坛",
-      "type": "羊毛",
-      "category": "其他免费",
-      "price": "",
-      "expiry": "",
-      "ts": 1798837538,
-      "fetched_at": 1798861909,
-      "summary": "想用Amex uber credit 付昨天的ride,但发现switch payment 不行了，写了一条新规定：You won’t be able to switch to or from Apply Pay, Google Pay, American Express reward points or cash. 是不是uber这条路也dead 了？ 4"
     },
     {
       "id": "57daa7830d2e",
@@ -297,10 +267,10 @@
       "price": "免费",
       "expiry": "",
       "ts": 1798834460,
-      "fetched_at": 1798861909,
+      "fetched_at": 1798864842,
       "summary": "Hello LET users, Happy New Year 2027! 🎉 To celebrate, we're giving away $100, split among 10 lucky winners ($10 each). To participate, simply comment anything on this post. Winners",
-      "title_zh": "Servitro - 2027 年新年快乐！法兰克福 100 美元赠品 + EPYC/Ryzen KVM VPS 每年 12 美元起",
-      "summary_zh": "LET用户大家好，2027年新年快乐！ 🎉 为了庆祝，我们将赠送 100 美元，分给 10 名幸运获奖者（每人 10 美元）。要参与，只需对此帖子发表评论即可。获奖者"
+      "title_zh": "Servitro - 2027 年新年快乐！100 美元赠送 + 法兰克福 EPYC/Ryzen KVM VPS，起价 12 美元/年",
+      "summary_zh": "LET用户大家好，2027年新年快乐！🎉 为了庆祝，我们将送出 100 美元，由 10 名幸运获奖者平分（每人 10 美元）。要参与活动，只需在此帖下留言即可。获奖者"
     },
     {
       "id": "3d98e274c148",
@@ -332,6 +302,19 @@
       "summary_zh": "我昨天从 Hoody (hoody.com) 获得了一个免费服务器，并想分享我的第一印象，因为我找不到任何关于该服务器的讨论"
     },
     {
+      "id": "1cebc1396c17",
+      "title": "Resort world Las Vegas Conrad 前台checkin建议三明治$20",
+      "url": "https://www.uscardforum.com/t/topic/557481",
+      "source": "美卡论坛",
+      "type": "羊毛",
+      "category": "其他免费",
+      "price": "",
+      "expiry": "",
+      "ts": 1798864362,
+      "fetched_at": 1798864842,
+      "summary": "Resort world Las Vegas Conrad 大胆给小费。 第一次conrad万圣节三明治给$20，升级1b suite。 第二次跨年2晚conrad积分房全部卖完，前台给$20说没suite，问有没有fb credit，钻石breakfast额外给了$90，还有late checkout。 fyi 在不忙的时候定最便宜的希尔顿可以邮件esta"
+    },
+    {
       "id": "ee1214cc0f8f",
       "title": "5–6 月毕业离境申卡咨询",
       "url": "https://www.uscardforum.com/t/topic/557468",
@@ -341,23 +324,8 @@
       "price": "",
       "expiry": "",
       "ts": 1798858990,
-      "fetched_at": 1798861909,
+      "fetched_at": 1798864842,
       "summary": "如题，请教各位大佬，目前应该以什么样的一个顺序去申卡？申请什么样的卡？ 背景 ：刚下来 SSN（BOA 出过一次账单） ，平均信用历史11 个月，0/6，1/12，2/24，现有 BOA 321（开卡 1 年 2 个月，额度 $2000）和 BOA Premium 非 Elite（额度 $4000），TransUnion FICO 分数 753，另外两家未出"
-    },
-    {
-      "id": "00cc082b95ab",
-      "title": "Chase CFF & CF Q2 Category Released (Bug by AI?)",
-      "url": "https://www.uscardforum.com/t/topic/557420",
-      "source": "美卡论坛",
-      "type": "羊毛",
-      "category": "AI额度与工具",
-      "price": "免费",
-      "expiry": "",
-      "ts": 1798840022,
-      "fetched_at": 1798861909,
-      "summary": "chase.com Here’s what you need to know to get your 5% cash back. - Chase Freedom: Cash... Explore new categories every quarter and start earning. Gas Stations、Public Transit、EV Cha",
-      "title_zh": "Chase CFF & CF Q2 类别发布（AI 错误？）",
-      "summary_zh": "chase.com 以下是您获得 5% 现金返还所需了解的信息。 - 追逐自由：现金...每季度探索新类别并开始赚钱。加油站、公交、电动车"
     },
     {
       "id": "2ce197e84b36",
@@ -397,12 +365,29 @@
       "price": "免费",
       "expiry": "",
       "ts": 1798778297,
-      "fetched_at": 1798861909,
+      "fetched_at": 1798864842,
       "summary": "$1,000 in FREE AI API credits, no credit card, and credits don't expire?! 🤯🐋 Thought this was another fake airdrop — so I actually checked Adaption Labs' official docs. It's real. ",
-      "x_verified_at": 1798861909,
+      "x_verified_at": 1798864842,
       "x_author": "Crush",
-      "title_zh": "【X】1,000 美元的免费 AI API 积分，无需信用卡，并且积分不会过期？！ 🤯🐋 以为这是又一个假空投 — 所以",
-      "summary_zh": "1,000 美元的免费 AI API 积分，无需信用卡，并且积分不会过期？！ 🤯🐋 以为这又是一次假空投——所以我实际上检查了 Adaption Labs 的官方文档。这是真的。"
+      "title_zh": "【X】$1,000的免费AI API积分，无需信用卡，且积分永不过期？！🤯🐋 我还以为这是又一个虚假的空投——所以",
+      "summary_zh": "$1,000的免费AI API积分，无需信用卡，积分永不过期？！🤯🐋 我以为这是又一个虚假的空投，所以我特地查看了Adaption Labs的官方文档。是真的。"
+    },
+    {
+      "id": "c05ebc81794b",
+      "title": "【X】🔥 $100 in free sandbox credits, no credit card to start E2B gives AI agents isolated cloud machines to run code. New Hob",
+      "url": "https://x.com/nex_ify/status/2138855206116897251",
+      "source": "X",
+      "type": "羊毛",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798777793,
+      "fetched_at": 1798864842,
+      "summary": "🔥 $100 in free sandbox credits, no credit card to start E2B gives AI agents isolated cloud machines to run code. New Hobby accounts get a one-time $100 usage credit, and compute is",
+      "x_verified_at": 1798864842,
+      "x_author": "Nexx",
+      "title_zh": "【X】🔥 $100 免费沙盒积分，无需信用卡即可开始使用。E2B 为 AI 代理提供隔离的云机器来运行代码。新工作",
+      "summary_zh": "🔥 $100 免费沙盒额度，无需信用卡即可开始使用。E2B 为 AI 代理提供隔离的云机器来运行代码。新Hobby账户可获得一次性100美元使用额度，计算费用为"
     },
     {
       "id": "0c09c855bfc0",
@@ -484,7 +469,7 @@
       "category": "AI额度与工具",
       "price": "免费",
       "expiry": "",
-      "ts": 1798804212,
+      "ts": 1798803556,
       "fetched_at": 1798807768,
       "summary": "额度：1000美元；免费"
     },
@@ -542,7 +527,7 @@
       "price": "",
       "expiry": "",
       "ts": 1798791392,
-      "fetched_at": 1798861909,
+      "fetched_at": 1798864842,
       "summary": "之前分享过我们做的多模态 AI 聚合 API 网关 HiAPI （150+ 视频/图像/音频/文本模型，单 Key 按量付费，失败自动退额，现在有 15 个托管 MCP 可连 Claude Code / Cursor / Codex），方便 AI 直接操作。 跨年想认真收集 200 份开发者的真实体验 （延迟、价格、文档、缺什么模型都欢迎直接吐槽），准备了一"
     },
     {
@@ -569,10 +554,10 @@
       "price": "免费",
       "expiry": "",
       "ts": 1798817141,
-      "fetched_at": 1798861909,
+      "fetched_at": 1798864842,
       "summary": "Hi everyone, and happy new year! I am renting a KVM VPS located currently in Brussels, Belgium with this specs and price: CPU: AMD Ryzen 9 9900X vCores: 2 (free upgrade to 4 vCores",
       "title_zh": "KVM VPS 亚太地区",
-      "summary_zh": "大家好，新年快乐！我正在租用目前位于比利时布鲁塞尔的 KVM VPS，其规格和价格如下： CPU：AMD Ryzen 9 9900X vCores：2（免费升级到 4 个 vCores）"
+      "summary_zh": "大家好，新年快乐！我正在租用一台目前位于比利时布鲁塞尔的 KVM VPS，其规格和价格如下：CPU：AMD Ryzen 9 9900X vCore：2 个（可免费升级至 4 个 vCore）"
     },
     {
       "id": "89048c80b60d",
@@ -590,6 +575,23 @@
       "summary_zh": "超过 9 个部门的 3,992 多个实时真实审核的免费 AI、照片/视频生成、解析/SERP、AI 同事、沙箱、开发工具和补助金"
     },
     {
+      "id": "876a3f950091",
+      "title": "【X】can someone at @Cloudflare explain how a free trial of AI Search to index a single domain ended up costing us $746 in on",
+      "url": "https://x.com/KalshiAI/status/2138665502759383506",
+      "source": "X",
+      "type": "羊毛",
+      "category": "AI额度与工具",
+      "price": "免费",
+      "expiry": "",
+      "ts": 1798732564,
+      "fetched_at": 1798864842,
+      "summary": "can someone at @Cloudflare explain how a free trial of AI Search to index a single domain ended up costing us $746 in one month? that's enough to rent multiple VPS instances, rent ",
+      "x_verified_at": 1798864842,
+      "x_author": "Kalshi AI",
+      "title_zh": "【X】有没有@Cloudflare的人能解释一下，为什么免费试用AI搜索来索引单个域最终却让我们花了746美元？",
+      "summary_zh": "有没有@Cloudflare的人能解释一下，为什么一个用于为单个域名建立索引的AI搜索免费试用版最终在一个月内让我们花费了746美元？这笔钱足够租用多个VPS实例了，租用"
+    },
+    {
       "id": "05abbf8dc677",
       "title": "【Reddit】long coding agent tasks running in the background (checking from phone) vs running fully offline on an Apple Silicon Mac",
       "url": "https://www.reddit.com/r/selfhosted/comments/1yxz6vu/long_coding_agent_tasks_running_in_the_background/",
@@ -599,10 +601,10 @@
       "price": "",
       "expiry": "",
       "ts": 1798705996,
-      "fetched_at": 1798861909,
+      "fetched_at": 1798864842,
       "summary": "after my last thread on local coding agents on a 12GB desktop GPU, two follow-up questions kept coming up in the comments: how well offline local coding agents actually hold up on ",
-      "title_zh": "【Reddit】在后台运行的长编码代理任务（通过手机检查）与在 Apple Silicon Mac 上完全离线运行",
-      "summary_zh": "在我上一篇关于 12GB 桌面 GPU 上的本地编码代理的帖子之后，评论中不断出现两个后续问题：离线本地编码代理实际上保持得如何"
+      "title_zh": "【Reddit】在后台运行的长代码代理任务（从手机检查）与在 Apple Silicon Mac 上完全离线运行的对比",
+      "summary_zh": "在我上一篇关于12 GB台式机GPU上本地编码代理的帖子之后，评论中不断出现两个后续问题：离线本地编码代理在实际使用中表现如何？"
     },
     {
       "id": "e51e9b64bf33",
@@ -614,10 +616,10 @@
       "price": "",
       "expiry": "",
       "ts": 1798729700,
-      "fetched_at": 1798861909,
+      "fetched_at": 1798864842,
       "summary": "How do you feel about model efficiency? For everyday searches, the kind of thing you’d normally just Google, I think models should be efficient and right. I made Moon-Beam at Tabli",
-      "title_zh": "【Reddit】我制作了一个模型，可以减少完成令牌（中位数 894 → 617，均为 8B MoE）—— Tablinum Moon-Beam 1.5",
-      "summary_zh": "您对模型效率有何看法？对于日常搜索，通常只是谷歌搜索，我认为模型应该是高效且正确的。我在 Tabli 做了月光"
+      "title_zh": "【Reddit】我制作了一个可以减少完成令牌的模型（中位数从 894 个减少到 617 个，均为 8B MoE）—— Tablinum Moon-Beam 1.5",
+      "summary_zh": "您如何看待模型的效率？对于日常搜索，也就是您通常会在谷歌上搜索的那种内容，我认为模型应该高效且准确。我在Tabli制作了Moon-Beam"
     },
     {
       "id": "b0b6944be90f",
@@ -629,10 +631,10 @@
       "price": "",
       "expiry": "",
       "ts": 1798706897,
-      "fetched_at": 1798861909,
+      "fetched_at": 1798864842,
       "summary": "GitHub open-source repository: Model weights: In-depth technical explanation in Chinese, written by the author: • Global KV Cache GPU memory usage reduced by 90% • Retains 95.5% of",
-      "title_zh": "【Reddit】号称彻底解决KV Cache挑战的中国研究员蔡泽凡已正式开源",
-      "summary_zh": "GitHub 开源仓库：模型权重：中文深度技术讲解，作者撰写： • Global KV Cache GPU 内存占用减少 90% • 保留 95.5%"
+      "title_zh": "【Reddit】蔡泽凡，这位声称已彻底解决 KV 缓存挑战的中国研究人员，已正式开源。",
+      "summary_zh": "GitHub 开源代码库：模型权重：作者撰写的中文版深入技术说明： • 全局 KV 缓存 GPU 内存使用量减少 90% • 保留 95.5% 的"
     },
     {
       "id": "635642390066",
@@ -644,10 +646,10 @@
       "price": "",
       "expiry": "",
       "ts": 1798713187,
-      "fetched_at": 1798861909,
+      "fetched_at": 1798864842,
       "summary": "This is really just an appreciation post for strata. I personally have an old repurposed laptop that I now use as an LLM server. It has an A2000 (8gb vram) and 32gb RAM, and gosh s",
-      "title_zh": "【Reddit】新的 Strata 版本在低 (8GB) VRAM GPU 上表现出色",
-      "summary_zh": "这实际上只是一篇对strata的赞赏帖子。我个人有一台旧的改装笔记本电脑，现在用作法学硕士服务器。它有一个 A2000 (8gb vram) 和 32gb RAM，天哪"
+      "title_zh": "【Reddit】新版 Strata 在低 VRAM（8GB）显卡上的表现令人惊叹",
+      "summary_zh": "这其实只是一篇对Strata的感谢帖。我个人有一台旧的改造笔记本电脑，现在用作LLM服务器。它配备A2000（8GB VRAM）和32GB RAM，天哪……"
     },
     {
       "id": "8746bdf5920f",
@@ -659,10 +661,10 @@
       "price": "",
       "expiry": "",
       "ts": 1798691552,
-      "fetched_at": 1798861909,
+      "fetched_at": 1798864842,
       "summary": "- (/u/MundanePercentage674) December 30, 2026",
-      "title_zh": "【Reddit】HyperAccel Bertha 500：高达 256 GB LPDDR5X 的 AI 加速器计划于 2027 年进入量产",
-      "summary_zh": "- (/u/MundanePercentage674) 2026 年 12 月 30 日"
+      "title_zh": "【Reddit】HyperAccel Bertha 500：配备高达 256 GB LPDDR5X 的 AI 加速器，计划于 2027 年投入量产",
+      "summary_zh": "- (/u/MundanePercentage674) 2026年12月30日"
     },
     {
       "id": "878ca6e16e6b",
@@ -674,10 +676,10 @@
       "price": "",
       "expiry": "",
       "ts": 1798675080,
-      "fetched_at": 1798861909,
+      "fetched_at": 1798864842,
       "summary": "16g mac mini m6. Using Qwen4 35b a3b 2bit It created Bomberman correctly in one shot. 32tps max, prefill (like 98 tokens per second, 128K needs around 20min, very slow, but seems O",
-      "title_zh": "【Reddit】16 GB Mac mini 现在很疯狂。 （qwen4 35b a3b 2 位）",
-      "summary_zh": "16克Mac迷你m6。使用Qwen4 35b a3b 2bit 一键正确创建了炸弹人。最大 32tps，预填充（例如每秒 98 个令牌，128K 需要大约 20 分钟，非常慢，但似乎 O"
+      "title_zh": "【Reddit】16 GB 的 Mac mini 现在太疯狂了。（qwen4 35b a3b 2bit）",
+      "summary_zh": "16g mac mini m6。使用Qwen4 35b a3b 2bit，它一次就正确地创建了炸弹人。最高32tps，预填充（大约每秒98个token，128K需要大约20分钟，非常慢，但似乎没问题）"
     },
     {
       "id": "0bee5f487af8",
